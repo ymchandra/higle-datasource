@@ -1,17 +1,18 @@
 {
   "date": "11-30",
   "display_date": "November 30",
-  "last_updated": "2026-11-24T11:20:41Z",
+  "last_updated": "2026-11-29T05:26:13Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,87 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-11-30-6fe1669c",
-      "fact": "On November 30, 1999: Exxon and Mobil sign a US$73.7 billion agreement to merge, thus creating ExxonMobil, the world's largest company.",
-      "tag": "Oddities",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cube_xom_mine.png/330px-Cube_xom_mine.png",
+      "id": "dyk-11-30-953cadb3",
+      "fact": "...that Jules Maincave's commitment to good food may have led to his death?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Jules_Maincave_%28cropped%29.jpg/330px-Jules_Maincave_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Lanzao0o1",
+        "author": "Les Annales Politiques et Littéraires",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Jules_Maincave_(cropped).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Jules_Maincave",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-11-30-6c874111",
+      "fact": "...that the Luther Draffen Bridge was the first bridge where prefabricated tied-arches were slid horizontally into place during construction?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Luther_Draffen_Bridge_2022a.jpg/330px-Luther_Draffen_Bridge_2022a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Antony-22",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Cube_xom_mine.png"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Luther_Draffen_Bridge_2022a.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/ExxonMobil",
+      "source_url": "https://en.wikipedia.org/wiki/Luther_Draffen_Bridge",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-11-30-c95a2895",
-      "fact": "On November 30, 2005: John Sentamu becomes the first black archbishop in the Church of England with his enthronement as the 97th Archbishop of York.",
+      "id": "dyk-11-30-577ff7e0",
+      "fact": "...that a Spanish poem by Mercedes Roffé included complex wordplay that she asked her translators to reproduce in their respective languages?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Official_portrait_of_The_Lord_Archbishop_of_York_crop_2.jpg/330px-Official_portrait_of_The_Lord_Archbishop_of_York_crop_2.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mercedes_Roff%C3%A9%2C_Poes%C3%ADa_en_la_Casa.jpg/330px-Mercedes_Roff%C3%A9%2C_Poes%C3%ADa_en_la_Casa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Roger Harris",
+        "author": "Poesía en la Casa",
         "license": "CC BY 3.0",
         "license_url": "https://creativecommons.org/licenses/by/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_The_Lord_Archbishop_of_York_crop_2.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Mercedes_Roff%C3%A9,_Poes%C3%ADa_en_la_Casa.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/John_Sentamu",
+      "source_url": "https://en.wikipedia.org/wiki/Mercedes_Roffé",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-11-30-73af4536",
-      "fact": "On November 30, 1936: English mathematician Alan Turing published the first details of the Turing machine, an abstract device that can simulate the logic of any computer algorithm by manipulating symbols.",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alan_turing_header.jpg/330px-Alan_turing_header.jpg",
-      "image_credit": {
-        "author": "Elliott & Fry",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Alan_Turing",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-11-30-6c3564a4",
-      "fact": "On November 30, 1803: In New Orleans, Spanish representatives officially transfer the Louisiana Territory to the French First Republic.",
+      "id": "dyk-11-30-4b87fe67",
+      "fact": "...that agriculture rapidly expanded into Europe during the 7th millennium BC?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Flag_of_the_United_States_%281795%E2%80%931818%29.svg/330px-Flag_of_the_United_States_%281795%E2%80%931818%29.svg.png",
-      "image_credit": {
-        "author": "Carl Lindberg",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1795%E2%80%931818).svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Louisiana_Territory",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/7th_millennium_BC",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-11-30-517dc57d",
-      "fact": "On November 30, 1999: British Aerospace and Marconi Electronic Systems merge to form BAE Systems, Europe's largest defense contractor and the fourth largest aerospace firm in the world.",
-      "tag": "Oddities",
+      "id": "dyk-11-30-ccf919a0",
+      "fact": "...that On-anong Piyanatavajirabaddha, a royal concubine of King Vajiralongkorn of Thailand, also holds the military rank of lieutenant general?",
+      "tag": "History Trivia",
       "image_url": null,
-      "source_url": "https://en.wikipedia.org/wiki/British_Aerospace",
+      "source_url": "https://en.wikipedia.org/wiki/On-anong_Piyanatavajirabaddha",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -241,12 +240,12 @@
       "category": "events",
       "title": "Barbados, a Commonwealth realm for 55 years since gaining independence on this day in 1966, became…",
       "summary": "Barbados, a Commonwealth realm for 55 years since gaining independence on this day in 1966, became a republic, with Sandra Mason (pictured) taking office as the inaugural President of Barbados.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/330px-Flag_of_Barbados.svg.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Flag_of_Barbados_%28alternate_construction%29.svg/330px-Flag_of_Barbados_%28alternate_construction%29.svg.png",
       "image_credit": {
-        "author": "User:Denelson83",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg"
+        "author": "LivLovisa",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados_(alternate_construction).svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Barbados",
       "is_featured": true,
@@ -1031,26 +1030,6 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
-    },
-    {
-      "id": "11-30-1942-bb5fb539",
-      "year": 1942,
-      "year_display": "1942",
-      "category": "events",
-      "title": "World War II: Japanese warships defeated the U.S. Navy in a nighttime naval battle off…",
-      "summary": "World War II: Japanese warships defeated the U.S. Navy in a nighttime naval battle off Tassafaronga, Guadalcanal.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg",
-      "image_credit": {
-        "author": "Richard Opitz",
-        "license": "CC BY-SA 3.0 de",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-646-5188-17,_Flugzeuge_Junkers_Ju_87.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/World_War_II",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
       ]
     },
     {
@@ -1887,6 +1866,26 @@
       ]
     },
     {
+      "id": "11-30-1652-c3d08bf8",
+      "year": 1652,
+      "year_display": "1652",
+      "category": "events",
+      "title": "The Dutch fleet under Maarten Tromp defeats the English fleet under Robert Blake in the battle of…",
+      "summary": "The Dutch fleet under Maarten Tromp defeats the English fleet under Robert Blake in the battle of Dungeness during the First Anglo-Dutch War.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Maarten_Harpertszoon_Tromp.jpg/330px-Maarten_Harpertszoon_Tromp.jpg",
+      "image_credit": {
+        "author": "After Jan Lievens",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Maarten_Harpertszoon_Tromp.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Maarten_Tromp",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ]
+    },
+    {
       "id": "11-30-1508-49ce0633",
       "year": 1508,
       "year_display": "1508",
@@ -1975,7 +1974,7 @@
       "year_display": "",
       "category": "holidays",
       "title": "Christian feast day: Andrew and its related observances",
-      "summary": "Christian feast day: Andrew and its related observances.",
+      "summary": "Christian feast day: November 30 (Eastern Orthodox liturgics)",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Rubens_apostel_andreas_grt.jpg/330px-Rubens_apostel_andreas_grt.jpg",
       "image_credit": {
         "author": "Peter Paul Rubens",
@@ -2024,26 +2023,6 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Joseph_Marchand.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Joseph_Marchand",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "11-30-0-8252cec7",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Christian feast day: November 30 (Eastern Orthodox liturgics)",
-      "summary": "Christian feast day: November 30 (Eastern Orthodox liturgics)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/East-Ortho-cross.svg/330px-East-Ortho-cross.svg.png",
-      "image_credit": {
-        "author": "njk92",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:East-Ortho-cross.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/November_30_(Eastern_Orthodox_liturgics)",
       "is_featured": false,
       "providers": [
         "wikimedia"
@@ -2099,6 +2078,21 @@
       "image_url": null,
       "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/Day_to_Mark_the_Departure_and_Expulsion_of_Jews_from_the_Arab_Countries_and_Iran",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ]
+    },
+    {
+      "id": "11-30-0-a17fc15c",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Independence Day, celebrates the independence of Barbados from the United Kingdom in 1966",
+      "summary": "Independence Day, celebrates the independence of Barbados from the United Kingdom in 1966",
+      "image_url": null,
+      "image_credit": null,
+      "source_url": "https://en.wikipedia.org/wiki/Public_holidays_in_Barbados",
       "is_featured": false,
       "providers": [
         "wikimedia"
