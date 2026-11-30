@@ -1,17 +1,18 @@
 {
   "date": "12-01",
   "display_date": "December 1",
-  "last_updated": "2026-11-24T11:20:41Z",
+  "last_updated": "2026-11-30T05:57:32Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,86 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-01-4655d72d",
-      "fact": "December 1 is observed as First President Day (Kazakhstan).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Egemen_Archive_Nazarbayev_Innaugration.jpg/330px-Egemen_Archive_Nazarbayev_Innaugration.jpg",
-      "image_credit": {
-        "author": "EgemenMedia",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Egemen_Archive_Nazarbayev_Innaugration.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/First_President's_Day_(Kazakhstan)",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-01-6baf6e4b",
-      "fact": "On December 1, 2018: The Oulu Police informed the public about the first offence of the much larger child sexual exploitation in Oulu, Finland.",
+      "id": "dyk-12-01-f4c7d5c9",
+      "fact": "...that the gravesite of dance caller Dudley Laufman (video shown) was marked by a bouquet of timothy grass?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Oulu_Courthouse_20090920.JPG/330px-Oulu_Courthouse_20090920.JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Dudley_Laufman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "image_credit": {
-        "author": "Estormiz",
+        "author": "Tom Pich",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Oulu_Courthouse_20090920.JPG"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Dudley_Laufman.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Oulu_child_sexual_exploitation_scandal",
+      "source_url": "https://en.wikipedia.org/wiki/Dudley_Laufman",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-01-47fdc133",
-      "fact": "On December 1, 2000: Vicente Fox Quesada is inaugurated as the president of Mexico, marking the first peaceful transfer of executive federal power to an opposing political party following a free and democratic election in Mexico's history.",
+      "id": "dyk-12-01-720008a4",
+      "fact": "...that England's native pool frog population died out because it was treated as non-native?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vicente_Fox_Official_Photo_2000_%28Cropped%29_%28b%29.jpg/330px-Vicente_Fox_Official_Photo_2000_%28Cropped%29_%28b%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Rana_lessonae.jpg/330px-Rana_lessonae.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Unknown authorUnknown author",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Vicente_Fox_Official_Photo_2000_(Cropped)_(b).jpg"
+        "author": null,
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Rana_lessonae.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Vicente_Fox",
+      "source_url": "https://en.wikipedia.org/wiki/Pool_frog",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-01-f69bdb48",
-      "fact": "On December 1, 1924: The National Hockey League's first United States–based franchise, the Boston Bruins, plays their first game in league play at home, at the still-extant Boston Arena indoor hockey facility.",
-      "tag": "Sports",
+      "id": "dyk-12-01-b6726ac3",
+      "fact": "...that French gynaecologist Michèle Barzach was recognised for her \"political courage in the face of AIDS\" as health minister?",
+      "tag": "History Trivia",
       "image_url": null,
-      "source_url": "https://en.wikipedia.org/wiki/National_Hockey_League",
+      "source_url": "https://en.wikipedia.org/wiki/Michèle_Barzach",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-01-64eb8a68",
-      "fact": "December 1 is observed as Great Union Day, celebrates the union of Transylvania with Romania in 1918 (Romania).",
+      "id": "dyk-12-01-4c39e9ee",
+      "fact": "...that an Israeli radio station played the song \"Marhabtayn Marhabtayn\" to tell an Iraqi pilot that his defection to Israel with a MiG-21 was a go?",
       "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/AsambleaDeAlbaIulia19181201.jpg/330px-AsambleaDeAlbaIulia19181201.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Faris_Hamdan_Radio.jpg/330px-Faris_Hamdan_Radio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Samoilă Mârza",
+        "author": "Théodore Brauner",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:AsambleaDeAlbaIulia19181201.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Faris_Hamdan_Radio.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Great_Union_Day",
+      "source_url": "https://en.wikipedia.org/wiki/Kol_Yisrael_in_Arabic",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-01-d93f9a18",
+      "fact": "...that Shubhalakshmi Panse switched her studies from embryology to banking and became the first woman to head one of India's public-sector banks?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Shubhalakshmi_Panse",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -654,8 +654,8 @@
       "year": 1968,
       "year_display": "1968",
       "category": "deaths",
-      "title": "Darío Moreno",
-      "summary": "Darío Moreno, Turkish singer-songwriter, guitarist, and actor (born 1921)",
+      "title": "Dario Moreno",
+      "summary": "Dario Moreno, Turkish singer-songwriter, guitarist, and actor (born 1921)",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/DarioMoreno-Harcourt-1952.jpg/330px-DarioMoreno-Harcourt-1952.jpg",
       "image_credit": {
         "author": "Studio Harcourt",
@@ -859,7 +859,7 @@
       "year": 1948,
       "year_display": "1948",
       "category": "births",
-      "title": "Patrick Ibrahim Yakowa",
+      "title": "Patrick Yakowa",
       "summary": "Patrick Ibrahim Yakowa, Nigerian civil servant and politician, Governor of Kaduna State (died 2012)",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/A_Bust_of_Patrick_Yakowa.jpg/330px-A_Bust_of_Patrick_Yakowa.jpg",
       "image_credit": {
@@ -1973,7 +1973,7 @@
       "year_display": "",
       "category": "holidays",
       "title": "Christian feast day: Alexander Briant",
-      "summary": "Christian feast day: December 1 (Eastern Orthodox liturgics)",
+      "summary": "Christian feast day: Blessed Marie-Clémentine Anuarite Nengapeta",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Alexander_Briant.jpg/330px-Alexander_Briant.jpg",
       "image_credit": {
         "author": "Matthaus Greuter",
