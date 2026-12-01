@@ -40,7 +40,9 @@ Entries were selected, normalised (HTML removed, years parsed, headline titles s
 with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted.
 Summaries keep the source wording. `did_you_know` facts are Wikipedia "Did you know" hooks (plain text, leading
 "..." normalised) or short adaptations of the day's events and holidays (prefixed with the date, trimmed to 240
-characters). Image links are unmodified Wikimedia URLs.
+characters). `extract` fields are Wikipedia article text (CC BY-SA 4.0) shortened to complete sentences (at most three paragraphs /
+1400 characters); `popularity` is a number computed from Wikimedia pageview and Wikidata sitelink statistics. Image links are
+unmodified Wikimedia URLs.
 
 ## Images are **not** covered by this licence
 
