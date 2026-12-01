@@ -1,17 +1,18 @@
 {
   "date": "12-02",
   "display_date": "December 2",
-  "last_updated": "2026-11-24T11:20:41Z",
+  "last_updated": "2026-12-01T00:56:31Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,92 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-02-9c1073ad",
-      "fact": "On December 2, 1991: Canada and Poland become the first nations to recognize the independence of Ukraine from the Soviet Union.",
+      "id": "dyk-12-02-f4c7d5c9",
+      "fact": "...that the gravesite of dance caller Dudley Laufman (video shown) was marked by a bouquet of timothy grass?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/330px-Flag_of_Ukraine.svg.png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Dudley_Laufman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "image_credit": {
-        "author": "Government of Ukraine",
+        "author": "Tom Pich",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Dudley_Laufman.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Ukraine",
+      "source_url": "https://en.wikipedia.org/wiki/Dudley_Laufman",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-02-2f58b95c",
-      "fact": "On December 2, 1988: Benazir Bhutto (pictured) took office as Prime Minister of Pakistan, becoming the first woman to head the government of a Muslim-majority state.",
+      "id": "dyk-12-02-720008a4",
+      "fact": "...that England's native pool frog population died out because it was treated as non-native?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg/330px-Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Rana_lessonae.jpg/330px-Rana_lessonae.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Oliver Mark",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Oliver_Mark_-_Benazir_Bhutto,_Dubai_2006_(cropped).jpg"
+        "author": null,
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Rana_lessonae.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Benazir_Bhutto",
+      "source_url": "https://en.wikipedia.org/wiki/Pool_frog",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-02-bf21569a",
-      "fact": "December 2 is observed as National Day (United Arab Emirates).",
+      "id": "dyk-12-02-b6726ac3",
+      "fact": "...that French gynaecologist Michèle Barzach was recognised for her \"political courage in the face of AIDS\" as health minister?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Michèle_Barzach",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-02-4c39e9ee",
+      "fact": "...that an Israeli radio station played the song \"Marhabtayn Marhabtayn\" to tell an Iraqi pilot that his defection to Israel with a MiG-21 was a go?",
       "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/EID_AL_ETIHAD_LOGO_2024-01.jpg/330px-EID_AL_ETIHAD_LOGO_2024-01.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Faris_Hamdan_Radio.jpg/330px-Faris_Hamdan_Radio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Spworld2",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:EID_AL_ETIHAD_LOGO_2024-01.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Lao_National_Day",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-02-40b6b32a",
-      "fact": "December 2 is observed as Armed Forces Day (Cuba).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ilham_Aliyev_attended_the_parade_10.jpg/330px-Ilham_Aliyev_attended_the_parade_10.jpg",
-      "image_credit": {
-        "author": "Presidential Press and Information Office",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_attended_the_parade_10.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Armed_Forces_Day",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-02-d17dee0f",
-      "fact": "On December 2, 1993: Space Shuttle program: STS-61: NASA launches the Space Shuttle Endeavour on a mission to repair the Hubble Space Telescope.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Shuttle_Patch.svg/330px-Shuttle_Patch.svg.png",
-      "image_credit": {
-        "author": "Original: NASA Vector: Murraybuckley",
+        "author": "Théodore Brauner",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Shuttle_Patch.svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Faris_Hamdan_Radio.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Space_Shuttle_program",
+      "source_url": "https://en.wikipedia.org/wiki/Kol_Yisrael_in_Arabic",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-02-d93f9a18",
+      "fact": "...that Shubhalakshmi Panse switched her studies from embryology to banking and became the first woman to head one of India's public-sector banks?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Shubhalakshmi_Panse",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
