@@ -1,7 +1,7 @@
 {
   "date": "11-29",
   "display_date": "November 29",
-  "last_updated": "2026-11-29T05:25:22Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs",
@@ -12,7 +12,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -39,7 +39,7 @@
       "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -131,7 +131,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40
     },
     {
       "id": "11-29-2024-47e849a4",
@@ -147,7 +148,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Marshall Jacob Brickman (August 25, 1939 – November 29, 2024) was an American screenwriter and director, best known for his collaborations with Woody Allen, with whom he shared the 1977 Academy Award for Best Original Screenplay for Annie Hall. He was previously the head writer for Johnny Carson, writing scripts for recurring characters such as Carnac the Magnificent. He is also known for playing the mandolin and banjo with Eric Weissberg in the 1960s, for a series of comical parodies published in The New Yorker, and for his co-authoring the books for the Broadway musicals Jersey Boys and The Addams Family Musical with Rick Elice."
     },
     {
       "id": "11-29-2021-677eb7ef",
@@ -168,7 +171,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32
     },
     {
       "id": "11-29-2019-023f8738",
@@ -189,7 +193,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Yasuhiro Nakasone (中曽根 康弘, Nakasone Yasuhiro; 27 May 1918 – 29 November 2019) was a Japanese politician who served as Prime Minister of Japan from 1982 to 1987. His political term was best known for pushing through the privatization of state-owned companies, pursuing a hawkish and pro-United States foreign policy and his support of neoliberalism.\n\nBorn in Gunma Prefecture, Nakasone graduated from Tokyo Imperial University and served in the imperial navy during the Pacific War. After the war, he entered the National Diet in 1947 and rose through the ranks of the Liberal Democratic Party, serving as chief of the Defense Agency from 1970 to 1971 under Eisaku Satō, international trade and industry minister from 1972 to 1974 under Kakuei Tanaka, and administration minister from 1980 to 1982 under Zenkō Suzuki. As prime minister, he passed large defense budgets and controversially visited the Yasukuni Shrine. A conservative contemporary of U.S. president Ronald Reagan, Nakasone privatized the Japanese National Railways and telephone systems, and favored closer ties with the U.S., once calling Japan an \"unsinkable aircraft carrier\". After leaving office in 1987, he was implicated in the Recruit scandal, causing the influence of his LDP faction to wane before he retired from the Diet in 2003."
     },
     {
       "id": "11-29-2016-9f5f3dc9",
@@ -210,7 +216,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28
     },
     {
       "id": "11-29-2015-4d45418e",
@@ -231,7 +238,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16
     },
     {
       "id": "11-29-2014-1ede24d5",
@@ -247,7 +255,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Mark Strand (April 11, 1934 – November 29, 2014) was a Canadian-born American poet, essayist and translator. He was appointed Poet Laureate Consultant in Poetry to the Library of Congress in 1990 and received the Wallace Stevens Award in 2004. Strand was a professor of English and Comparative Literature at Columbia University from 2005 until his death in 2014."
     },
     {
       "id": "11-29-2013-9d7c47df",
@@ -263,7 +273,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65
     },
     {
       "id": "11-29-2009-004dd8fe",
@@ -279,7 +290,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36
     },
     {
       "id": "11-29-2007-17c7c7db",
@@ -300,7 +312,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74
     },
     {
       "id": "11-29-2001-e18aed0e",
@@ -321,7 +334,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "George Harrison (25 February 1943 – 29 November 2001) was an English musician who achieved international fame with the Beatles, in which he initially played lead guitar and later adopted rhythm and bass guitar, organ, and non-Western instruments. Known as \"the quiet Beatle\", Harrison played a significant role in shaping the band's musical direction and established a successful solo career, particularly through his interest in Eastern musical influences.\n\nAlthough most of the band's songs were written by John Lennon and Paul McCartney, most Beatles albums contained at least one Harrison composition. These included \"Taxman\", \"Within You Without You\", \"While My Guitar Gently Weeps\", \"Something\" and \"Here Comes the Sun\". Harrison's earliest musical influences included George Formby and Django Reinhardt; subsequent influences were Carl Perkins, Chet Atkins and Chuck Berry. By 1965, he had begun to lead the Beatles into folk rock through his interest in Bob Dylan and the Byrds, and towards Indian classical music, which he had become acquainted with on the set of the film Help! He played sitar on numerous Beatles songs, starting with \"Norwegian Wood (This Bird Has Flown)\". Having initiated the band's embrace of Transcendental Meditation in 1967, he subsequently developed an association with the Hare Krishna movement."
     },
     {
       "id": "11-29-1993-e343ff3e",
@@ -342,7 +357,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Jehangir Ratanji Dadabhoy Tata (29 July 1904 – 29 November 1993) was a French-born Indian industrialist, and aviator, who was the chairman of Tata Sons and Tata Group from 1938 to 1991.\n\nBorn into the Tata family, he was the son of noted businessman Ratanji Dadabhoy Tata and his French wife Suzanne RD Tata. He is best known for being the founder of several industries under the Tata Group, including Tata Consultancy Services, Tata Motors, Titan Industries, Tata Salt, Voltas and Tata Airlines. In 1982, he was awarded the French Legion of Honour and in 1955 and 1992, he received two of India's highest civilian awards: the Padma Vibhushan and the Bharat Ratna. These honours were bestowed on him for his contributions to Indian industry."
     },
     {
       "id": "11-29-1987-7a973b4c",
@@ -363,7 +380,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52
     },
     {
       "id": "11-29-1986-b9d1d56b",
@@ -379,7 +397,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38
     },
     {
       "id": "11-29-1982-a7bd6707",
@@ -400,7 +419,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Michael Joseph Jackson (August 29, 1958 – June 25, 2009) was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most significant cultural figures of the 20th century. His musical achievements broke American racial barriers and made him a dominant figure worldwide. Through his songs, music videos, concerts, and fashion, he transformed visual performance in popular music, popularizing street dance moves such as the moonwalk, the robot, and the anti-gravity lean. Jackson is often deemed the greatest entertainer of all time.\n\nThe eighth of 10 children in the Jackson family, Jackson made his public debut at age six as the lead singer of the Jackson 5. He rose to solo stardom with Off the Wall (1979) and achieved unprecedented global success with Thriller (1982), which became the best-selling album in history. The music videos for \"Thriller\", \"Beat It\", and \"Billie Jean\" redefined the medium. Bad (1987) was the first album to produce five US Billboard Hot 100 number-one singles: \"I Just Can't Stop Loving You\", \"Bad\", \"The Way You Make Me Feel\", \"Man in the Mirror\", and \"Dirty Diana\". Jackson engaged with a multitude of genres on the commercial blockbuster Dangerous (1991). HIStory (1995) was also successful. Jackson's final album, Invincible (2001), is the most expensive ever made."
     },
     {
       "id": "11-29-1980-191a1d9d",
@@ -421,7 +442,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80
     },
     {
       "id": "11-29-1972-f5529cfe",
@@ -442,7 +464,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66
     },
     {
       "id": "11-29-1967-aa1a400d",
@@ -463,7 +486,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88
     },
     {
       "id": "11-29-1967-254da97b",
@@ -484,7 +508,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Ferenc Münnich (18 November 1886 – 29 November 1967) was a Hungarian Communist politician who served as Chairman of the Council of Ministers of the People's Republic of Hungary from 1958 to 1961.\n\nOf German descent, he served in the Austro-Hungarian Army in World War I, and fought in the Eastern front, stationed at Sighetu Marmației, where he received a decoration for bravery and was promoted to a major. His unit was captured in October 1915 and were deported to a prisoner of war camp in Tomsk, Siberia. While in Tomsk, Münnich joined the Communist Party of the Soviet Union, then served as a commander of an international POW unit fighting for the Bolsheviks. In 1918 he became a regimental commander, but returned to Hungary in September 1918 to help form the Hungarian Communist Party. Ferenc headed the Organization Department of the War Commissariat for the Hungarian Soviet Republic, and then became a war commissar for the Slovak Soviet Republic. After the dissolution of the HSR, he joined Béla Kun's faction and participated in the March Action in the Weimar Republic, which led to his arrest and deportation back to Hungary. Münnich resided in the Soviet Union from 1922-1936, and joined the board of the Hammer and Sickle magazine (Sarló és Kalapács (folyóirat)), also serving as the editor from 1931-1933."
     },
     {
       "id": "11-29-1963-b5aa0891",
@@ -505,7 +531,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73
     },
     {
       "id": "11-29-1963-ed662c05",
@@ -526,7 +553,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81
     },
     {
       "id": "11-29-1963-3b631c9d",
@@ -547,7 +575,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Lyndon Baines Johnson (August 27, 1908 – January 22, 1973), also known as LBJ, was the 36th president of the United States, serving from 1963 to 1969. The 37th vice president, he assumed the presidency following the assassination of John F. Kennedy. Johnson was a Southern Democrat who represented Texas in both houses of the U.S. Congress and earned a reputation as a talented and persuasive legislator. His presidency was marked by the passage of landmark civil rights legislation, the creation of Great Society programs such as Medicare and Medicaid, and a significant escalation in U.S. involvement in the Vietnam War.\n\nBorn in Stonewall, Texas, Johnson worked as a teacher and a congressional aide before winning election to the U.S. House of Representatives in 1937. In 1948, he was controversially declared the winner in the Democratic primary for the U.S. Senate election in Texas before winning the general election. He became Senate majority whip in 1951, Senate Democratic leader in 1953 and majority leader in 1954. Senator Kennedy bested Johnson and his other rivals for the 1960 Democratic presidential nomination before surprising many by offering to make Johnson his vice presidential running mate in order to balance the ticket and appeal to Southern voters. The Kennedy–Johnson ticket won the general election. Johnson assumed the presidency in 1963, after Kennedy was assassinated."
     },
     {
       "id": "11-29-1961-d358a9f8",
@@ -568,7 +598,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44
     },
     {
       "id": "11-29-1958-9c7f599b",
@@ -589,7 +620,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83
     },
     {
       "id": "11-29-1957-5388faf9",
@@ -610,7 +642,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74
     },
     {
       "id": "11-29-1956-eb064ad0",
@@ -626,7 +659,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46
     },
     {
       "id": "11-29-1952-5534895f",
@@ -647,7 +681,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Dwight David Eisenhower (October 14, 1890 – March 28, 1969) was the 34th president of the United States, serving from 1953 to 1961, and a U.S. Army general who commanded the Allied Expeditionary Force in the invasions of Normandy and Nazi Germany in World War II.\n\nEisenhower graduated from West Point in 1915. During World War I, he was denied a request to serve in Europe and instead commanded a unit that trained tank crews. Between the wars he served in staff positions in the US and the Philippines, reaching the rank of brigadier general shortly before the entry of the US into World War II in 1941. After further promotion Eisenhower oversaw the Allied invasions of North Africa and Sicily before supervising the invasions of France and Germany. After the war ended in Europe, he served as military governor of the American-occupied zone of Germany (1945), as Army Chief of Staff (1945–1948), president of Columbia University (1948–1953), and as the first supreme commander of NATO (1951–1952).\n\nIn 1952, Eisenhower entered the presidential race as a Republican, in part to block the presidential prospects of Senator Robert A. Taft, who opposed NATO and sought to undo the New Deal. Eisenhower won that year's election and the 1956 election in landslides, both times defeating Adlai Stevenson II."
     },
     {
       "id": "11-29-1952-72bd1186",
@@ -668,7 +704,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53
     },
     {
       "id": "11-29-1947-31249baa",
@@ -689,7 +726,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35
     },
     {
       "id": "11-29-1947-9e96d548",
@@ -710,7 +748,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The United Nations General Assembly (UNGA or GA) is one of the six principal organs of the United Nations (UN), serving as its main deliberative, policymaking, and representative organ. Currently in its 81st session, its powers, composition, functions, and procedures are set out in Chapter IV of the United Nations Charter.\n\nThe United Nations General Assembly is responsible for the United Nations budget, appointing the non-permanent members to the Security Council, appointing the secretary-general of the United Nations, receiving reports from other parts of the United Nations System, and making recommendations through resolutions. It also establishes numerous subsidiary organs to advance or assist in its broad mandate. The United Nations General Assembly is the only United Nations organ where all member states have equal representation.\n\nThe General Assembly meets under its president or the United Nations secretary-general in annual sessions at the General Assembly Building, within the United Nations headquarters in New York City. The primary phase of these meetings generally runs from September through part of January until all issues are addressed, which is often before the next session starts. It can also reconvene for special and emergency special sessions."
     },
     {
       "id": "11-29-1947-53a9f793",
@@ -731,7 +771,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Ronald Douglas Montrose (November 29, 1947 – March 3, 2012) was an American guitarist who founded and led the rock bands Montrose and Gamma. He also performed and did session work with a variety of musicians, including Van Morrison, Herbie Hancock, Beaver & Krause, Boz Scaggs, Edgar Winter, Gary Wright, The Beau Brummels, Dan Hartman, Tony Williams, The Neville Brothers, Marc Bonilla and Sammy Hagar.\n\nMontrose's 1973 debut album has often been cited as \"America's answer to Led Zeppelin\". Ronnie Montrose is often recognized as one of the most influential guitarists in early hard rock."
     },
     {
       "id": "11-29-1945-4c13b274",
@@ -752,7 +794,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Socialist Federal Republic of Yugoslavia, known from 1945 to 1963 as the Federal People's Republic of Yugoslavia, and commonly referred to as Yugoslavia, was a country in Central and Southeast Europe. It was established in 1945, following World War II, and lasted until 1992, dissolving amid the onset of the Yugoslav Wars. Spanning an area of 255,804 square kilometres (98,766 sq mi) in the Balkans, Yugoslavia was bordered by the Adriatic Sea and Italy to the west, Austria and Hungary to the north, Bulgaria and Romania to the east, and Albania and Greece to the south. It was a one-party socialist state and federation governed by the League of Communists of Yugoslavia, and had six constituent republics: Bosnia and Herzegovina, Croatia, Macedonia, Montenegro, Serbia, and Slovenia. Within Serbia was the Yugoslav capital city of Belgrade as well as two autonomous Yugoslav provinces: Kosovo and Vojvodina.\n\nThe country emerged as Democratic Federal Yugoslavia on 29 November 1943, during the second session of the Anti-Fascist Council for the National Liberation of Yugoslavia amid World War II in Yugoslavia. Recognised by the Allies of World War II at the Tehran Conference as the legal successor state to Kingdom of Yugoslavia, it was a provisionally governed state formed to unite the Yugoslav resistance movement."
     },
     {
       "id": "11-29-1944-53985367",
@@ -773,7 +817,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Albania, officially the Republic of Albania, is a country in Southeastern Europe. It is located in the Balkans, on the Adriatic and Ionian Seas within the Mediterranean Sea, and shares land borders with Montenegro to the northwest, Kosovo to the northeast, North Macedonia to the east and Greece to the south. With an area of 28,748 km2 (11,100 sq mi), it has a varied range of climatic, geological, hydrological and morphological conditions. Landscapes range from rugged snow-capped mountains in the Albanian Alps and the Korab, Skanderbeg, Pindus and Ceraunian Mountains, to fertile lowland plains extending from the Adriatic and Ionian sea coasts. Tirana is the capital and largest city, followed by Durrës, Vlorë, and Shkodër.\n\nAlbania was inhabited by several Illyrian tribes, among them the Ardiaei, Bylliones, Dassaretii, Enchele, and Taulantians, with the Chaonians settled in the southwest. Several colonies were founded by the Ancient Greeks along the Albanian coast, most notably Apollonia. The Illyrians were the dominant power before the rise of Macedon. Following the Illyrian Wars, Albania was integrated into the Roman Empire and remained in the Byzantine Empire after its partition. During the Middle Ages, several Albanian principalities emerged, most notably the Principality of Arbanon, Kingdom of Albania, Principality of Albania and Albania Veneta."
     },
     {
       "id": "11-29-1943-5b081fa9",
@@ -789,7 +835,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48
     },
     {
       "id": "11-29-1942-1599d34c",
@@ -810,7 +857,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "11-29-1941-1be8e21a",
@@ -831,7 +879,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40
     },
     {
       "id": "11-29-1939-a3c38f53",
@@ -852,7 +901,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Philipp Heinrich Scheidemann (26 July 1865 – 29 November 1939) was a German politician of the Social Democratic Party of Germany (SPD). In the first quarter of the 20th century, he played a leading role in both his party and in the young Weimar Republic. During the German Revolution of 1918–1919 that broke out after Germany's defeat in World War I, Scheidemann proclaimed the German Republic from a balcony of the Reichstag building. In 1919, he was elected Reich Minister President by the National Assembly meeting in Weimar to write a constitution for the republic. He resigned the office the same year due to a lack of unanimity in the cabinet on whether or not to accept the terms of the Treaty of Versailles.\n\nScheidemann continued to be a member of the Reichstag until 1933 and served as mayor of his native city of Kassel from 1920 to 1925. After Adolf Hitler and the Nazi Party came to power in 1933, he went into exile because he was considered one of the \"November criminals\" held to be responsible for Germany's defeat in the war and the collapse of the German Empire. While in exile, he wrote extensively about German politics. He died in Copenhagen, Denmark, in 1939."
     },
     {
       "id": "11-29-1932-f450f6d0",
@@ -873,7 +924,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Jacques René Chirac (UK:, US:; 29 November 1932 – 26 September 2019) was President of France from 1995 to 2007. He was previously Prime Minister of France from 1974 to 1976 and 1986 to 1988, as well as Mayor of Paris from 1977 to 1995.\n\nAfter attending the École nationale d'administration, Chirac began his career as a high-level civil servant, entering politics shortly thereafter. Chirac occupied various senior positions, including minister of agriculture and minister of the interior. In 1981 and 1988, he unsuccessfully ran for president as the standard-bearer for the conservative Gaullist party Rally for the Republic (RPR). Chirac's internal policies initially included lower tax rates, the removal of price controls, strong punishment for crime and terrorism, and business privatisation.\n\nAfter pursuing these policies in his second term as prime minister, Chirac changed his views. He argued for different economic policies and was elected president in 1995, with 52.6% of the vote in the second round, beating Socialist Lionel Jospin, after campaigning on a platform of healing the \"social rift\" (fracture sociale)."
     },
     {
       "id": "11-29-1929-7f3a2e28",
@@ -894,7 +947,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Richard Evelyn Byrd Jr. (October 25, 1888 – March 11, 1957) was an American naval officer, and pioneering aviator, polar explorer, and organizer of polar logistics. Aircraft flights in which he served as a navigator and expedition leader crossed the Atlantic Ocean, a segment of the Arctic Ocean, and a segment of the Antarctic Plateau. He is also known for discovering Mount Sidley, the largest dormant volcano in Antarctica.\n\nByrd claimed to be the first to reach both the North and South Poles by air. However, there is some controversy as to whether he was actually the first person to reach the North Pole. It is generally believed that the distance he claimed to have flown was longer than the possible fuel range of his airplane.\n\nHe was a recipient of the Medal of Honor, the United States Armed Forces' highest military decoration, and the Navy Cross, the second highest honor for valor given by the U.S. Navy."
     },
     {
       "id": "11-29-1928-75463e60",
@@ -915,7 +970,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57
     },
     {
       "id": "11-29-1926-7d6f583c",
@@ -936,7 +992,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Beji Caid Essebsi (or es-Sebsi; Arabic: الباجي قائد السبسي, romanized: al-Bājī Qā’id as-Sibsī,; 29 November 1926 – 25 July 2019) was a Tunisian politician who served as the fourth president of Tunisia from 2014 until his death in 2019. Previously, he served as minister of foreign affairs from 1981 to 1986 and prime minister from February to December 2011.\n\nEssebsi's political career spanned six decades, culminating in his leadership of Tunisia in its transition to democracy. Essebsi was the founder of the Nidaa Tounes political party, which won a plurality in the 2014 parliamentary election. In December 2014, he won the first regular presidential election following the Tunisian Revolution, becoming Tunisia's first democratically elected president."
     },
     {
       "id": "11-29-1922-020628a9",
@@ -952,7 +1010,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40
     },
     {
       "id": "11-29-1920-cebbb4d9",
@@ -968,7 +1027,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16
     },
     {
       "id": "11-29-1920-2bfd1a1a",
@@ -989,7 +1049,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Joseph Clois Shivers Jr. (November 29, 1920 – September 1, 2014) was an American textile chemist who was based in West Chester, Pennsylvania, best known for his role in the structural development of Spandex, a thermoplastic elastomer, in the 1950s, while employed at DuPont.\n\nShivers was born in 1920 in Marlton, New Jersey. He received his B.Sc., M.A. and Ph.D. (in organic chemistry) from Duke University in the 1940s. During the course of the war, still as a student, he worked with the United States government to develop a drug to counter malaria for use by troops overseas. Shivers began working for DuPont in 1946 as a researcher on polymers. After working on other polyester projects, Shivers joined a project to synthesize a \"synthetic elastomer to replace rubber\", which was common in garments at the time. Though the project was shelved at some point, Shivers made a breakthrough in the 1950s when he attempted a modification of the polyester Dacron, which produced a stretchy fibre that could withstand heat, be spun into filaments, and stretch 5 times its original length while retaining elasticity. The results were favorable and Shivers, along with other employees, set out to perfect the new polyester. In 1959 it was completed and released under the name Fibre K, later changed to Lycra. He was promoted to supervisor after the breakthrough."
     },
     {
       "id": "11-29-1919-f926ef98",
@@ -1005,7 +1067,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Josef Weider (November 29, 1919 – March 23, 2013) was a Canadian publisher and entrepreneur who co-founded the International Federation of BodyBuilders (IFBB) alongside his brother Ben Weider. He was also the creator of Mr. Olympia, Ms. Olympia, and the Masters Olympia bodybuilding contests. He was the publisher of various bodybuilding and fitness-related magazines, most notably Muscle & Fitness, Flex, Men's Fitness, and Shape, and the manufacturer of a line of fitness equipment and fitness supplements. In 2014, he was inducted into the International Sports Hall of Fame."
     },
     {
       "id": "11-29-1904-cb32f8bc",
@@ -1026,7 +1090,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Margaret Barr (29 November 1904 – 29 May 1991) was an Australian choreographer and teacher of dance-drama who worked in the United States, England, New Zealand and Australia. During a career of more than sixty years, she created over eighty works.\n\nBorn in India, she spent parts of her adulthood in England and the United States. As an adult, she studied dance with Martha Graham in New York, and then moved to England. There, she formed dance groups in London, taught dance-mime at Dartington Hall School in Devon, and choreographed and produced dance-dramas on contemporary topics. In 1939, after marrying a conscientious objector, she moved with him to New Zealand, where she taught dance, movement and improvisation and developed further works. Around 1950, she left New Zealand for Australia, where she spent the rest of her life. For about forty years, she taught dance-drama classes developed from the ideas of Martha Graham and Konstantin Stanislavski. She led the Margaret Barr Dance Drama Group, mounting major productions every year. She also taught movement and improvisation at the National Institute of Dramatic Art for seventeen years. Her works explored many social issues, including the environment, relationships between peoples, strong women, pacificism, and ideas from works of art and literature."
     },
     {
       "id": "11-29-1901-545fc9ca",
@@ -1047,7 +1113,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42
     },
     {
       "id": "11-29-1900-851eb732",
@@ -1068,7 +1135,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Mildred Elizabeth Gillars (née Sisk; November 29, 1900 – June 25, 1988) was an American broadcaster employed by Nazi Germany to disseminate Axis propaganda during World War II. Following her capture in post-war Berlin, Gillars became the first woman to be convicted of treason against the United States. In March 1949, she was sentenced to ten to thirty years' imprisonment. Gillars was paroled in 1961. Along with Rita Zucca she was nicknamed \"Axis Sally\"."
     },
     {
       "id": "11-29-1899-12e57b32",
@@ -1084,7 +1153,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99
     },
     {
       "id": "11-29-1899-bfd03359",
@@ -1105,7 +1175,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Emma Martina Luigia Morano (29 November 1899 – 15 April 2017) was an Italian supercentenarian. She was the world's oldest living person from 13 May 2016 until her death on 15 April 2017, aged 117 years and 137 days. She was also the last living person verified to have been born in the 1800s. She remains the oldest Italian person ever to be documented and the fourth-oldest European ever."
     },
     {
       "id": "11-29-1895-d1a2ea59",
@@ -1126,7 +1198,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68
     },
     {
       "id": "11-29-1894-98ca9a04",
@@ -1147,7 +1220,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Juan Nepomuceno Laureano Méndez Sánchez (2 July 1824 – 29 November 1894) was a Mexican general, a Liberal politician and confidant of Porfirio Díaz, and interim president of the Republic for a few months during the Porfiriato. He served from 6 December 1876 until 17 February 1877."
     },
     {
       "id": "11-29-1891-dea2b6b9",
@@ -1163,7 +1238,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44
     },
     {
       "id": "11-29-1890-a30aaa60",
@@ -1184,7 +1260,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64
     },
     {
       "id": "11-29-1877-344ae4e5",
@@ -1205,7 +1282,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Thomas Alva Edison (February 11, 1847 – October 18, 1931) was an American inventor and businessman known for his work on the incandescent light bulb, the phonograph, electric power distribution and early motion pictures. The merger of the Edison General Electric Company and the competitor Thomson-Houston Electric Company resulted in the formation of General Electric. Edison registered 1,093 patents in the United States.\n\nEdison was born in Milan, Ohio, but grew up in Michigan with little formal schooling. He became deaf as a child and learned through books and tinkering. Edison began working at a young age; as a railroad telegrapher, he spent much of his time inventing improvements to telegraph systems. By the age of 22, he had sold a few of his early inventions and moved to New York City to focus on engineering. He had three children with his first wife, Mary, but Edison was neglectful. She died at 29 years old. Edison had troubled relationships with his children for the rest of his life. With the help of friends, the inventor attracted investment and grew his company. By the age of 29, he owned a telegraph recorder factory in Newark with over one hundred employees.\n\nEdison expanded, developing Menlo Park, now considered the first industrial research laboratory."
     },
     {
       "id": "11-29-1876-0fd23ffc",
@@ -1226,7 +1305,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Nellie Davis Tayloe Ross (née Tayloe; November 29, 1876 – December 19, 1977) was an American educator and politician who served as the 14th governor of Wyoming from 1925 to 1927, and as the 28th and first female director of the United States Mint from 1933 to 1953. She was the first woman to serve as governor of a U.S. state, and remains the only woman to have served as governor of Wyoming. She was a Democrat and supported Prohibition.\n\nRoss was born in St. Joseph, Missouri, to James Wynns Tayloe, a native of Tennessee, and Elizabeth Blair Green, who owned a plantation on the Missouri River. Her family moved to Miltonvale, Kansas, in 1884, and she graduated from Miltonvale High School in 1892. She attended a teacher-training college for two years and taught kindergarten for four years.\n\nOn September 11, 1902, Ross married William B. Ross, whom she had met when visiting relatives in Tennessee in 1900. William B. Ross was governor of Wyoming from 1923 to his death on October 2, 1924. Ross succeeded her husband's successor Frank Lucas as governor when she won the special election, becoming the first female American governor on January 5, 1925. She was a staunch supporter of Prohibition during the 1920s. She lost re-election in 1926, but remained an active member of the Democratic Party."
     },
     {
       "id": "11-29-1874-e3d92b5a",
@@ -1247,7 +1328,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73
     },
     {
       "id": "11-29-1872-57d45846",
@@ -1268,7 +1350,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46
     },
     {
       "id": "11-29-1872-1dfd0420",
@@ -1289,7 +1372,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70
     },
     {
       "id": "11-29-1864-adfc6760",
@@ -1310,7 +1394,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51
     },
     {
       "id": "11-29-1864-2618c9fe",
@@ -1331,7 +1416,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38
     },
     {
       "id": "11-29-1863-6f4b49be",
@@ -1352,7 +1438,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "11-29-1856-47ad1b27",
@@ -1373,7 +1461,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Theobald Theodor Friedrich Alfred von Bethmann Hollweg (29 November 1856 – 1 January 1921) was a German politician who was imperial chancellor of the German Empire from 1909 to 1917. He oversaw the German entry into World War I and played a key role during its first three years. He was replaced as chancellor in July 1917 due in large part to opposition to his policies by leaders in the military.\n\nBetween 1884 and 1899 Bethmann Hollweg rose rapidly through positions in the Prussian government and served briefly as a member of the Reichstag in 1890. The experience left him unsympathetic to the party system and an independent for the remainder of his political life. Emperor Wilhelm II appointed him chancellor in 1909, in part because he approved of his conciliatory political style. His eight years as chancellor showed him to be cautiously supportive of some liberalization but also a firm believer that a authoritarian monarchy was the best form of government for Germany.\n\nDuring World War I, Bethmann Hollweg thought that Germany was so threatened that it needed to take all necessary measures to survive. He assured Austria-Hungary of Germany's full backing and supported its aggressive demands against Serbia. He held back on German mobilization until after Russia's so that Germany would not appear to be the aggressor."
     },
     {
       "id": "11-29-1850-ab097b4d",
@@ -1389,7 +1479,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35
     },
     {
       "id": "11-29-1847-e1d4de73",
@@ -1410,7 +1501,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41
     },
     {
       "id": "11-29-1847-c9d844f7",
@@ -1431,7 +1523,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66
     },
     {
       "id": "11-29-1830-85bdf5a5",
@@ -1452,7 +1545,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74
     },
     {
       "id": "11-29-1823-4714c7df",
@@ -1473,7 +1567,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "11-29-1818-4e605e69",
@@ -1494,7 +1589,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48
     },
     {
       "id": "11-29-1816-9fcce977",
@@ -1515,7 +1611,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49
     },
     {
       "id": "11-29-1807-c4b89d89",
@@ -1536,7 +1633,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80
     },
     {
       "id": "11-29-1803-f5f9e467",
@@ -1557,7 +1655,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Gottfried Semper (29 November 1803 – 15 May 1879) was a German architect, art critic, and professor of architecture who designed and built the Semper Opera House in Dresden between 1838 and 1841. In 1849 he took part in the May Uprising in Dresden and was put on the government's wanted list. He fled first to Zürich and later to London. He returned to Germany after the 1862 amnesty granted to the revolutionaries.\n\nSemper wrote extensively on the origins of architecture, especially in his book The Four Elements of Architecture (1851), and was one of the major figures in the controversy surrounding the polychrome architectural style of ancient Greece. He designed works at all scales—from major urban interventions such as the redesign of the Ringstraße in Vienna, to a baton for Richard Wagner. His unrealised design for an opera house in Munich was, without permission, adapted by Wagner for the Bayreuth Festspielhaus."
     },
     {
       "id": "11-29-1798-6a1d9c71",
@@ -1578,7 +1678,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23
     },
     {
       "id": "11-29-1781-9a039441",
@@ -1594,7 +1695,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83
     },
     {
       "id": "11-29-1780-56ea20f6",
@@ -1615,7 +1717,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Maria Theresa (Maria Theresia Walburga Amalia Christina; 13 May 1717 – 29 November 1780) ruled the Habsburg monarchy from 1740 until her death in 1780, and the only woman to hold the position in her own right. She was the sovereign of Austria, Hungary, Croatia, Bohemia, Transylvania, Slavonia, Mantua, Milan, Moravia, Galicia and Lodomeria, Dalmatia, Austrian Netherlands, Carinthia, Carniola, Gorizia and Gradisca, Austrian Silesia, Tyrol, Styria, and Parma. By marriage, she was Duchess of Lorraine, Grand Duchess of Tuscany, and Holy Roman Empress.\n\nMaria Theresa started her 40-year reign when her father, Charles VI, Holy Roman Emperor, died on 20 October 1740. Charles VI paved the way for her accession with the Pragmatic Sanction of 1713 and spent his entire reign securing it through international diplomacy. He neglected the advice of Prince Eugene of Savoy, who believed that a strong military and a rich treasury were more important than mere signatures. Eventually, Charles VI left behind a weakened and impoverished state, particularly due to the War of the Polish Succession and the Russo-Turkish War (1735–1739). Moreover, upon his death, Saxony, Prussia, Bavaria, and France all repudiated the sanction they had recognised during his lifetime."
     },
     {
       "id": "11-29-1777-9c2e5c14",
@@ -1636,7 +1740,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "11-29-1776-77f5a8dd",
@@ -1657,7 +1762,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "11-29-1732-e486a36e",
@@ -1673,7 +1780,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6
     },
     {
       "id": "11-29-1729-c992dd03",
@@ -1694,7 +1802,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59
     },
     {
       "id": "11-29-1695-0c491887",
@@ -1715,7 +1824,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "11-29-1628-0e012fc0",
@@ -1736,7 +1846,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50
     },
     {
       "id": "11-29-1612-c25243be",
@@ -1757,7 +1868,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35
     },
     {
       "id": "11-29-1549-8a3c0723",
@@ -1778,7 +1890,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "11-29-1530-1605d0c1",
@@ -1799,7 +1912,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "Thomas Wolsey (WUUL-zee; c. March 1473 – 29 November 1530) was an English statesman and Catholic cardinal. When Henry VIII became King of England in 1509, Wolsey became the king's almoner. Wolsey's affairs prospered and by 1514 he had become the controlling figure in virtually all matters of state. He also held important ecclesiastical appointments. These included the Archbishop of York—the second most important role in the English church—and that of papal legate. His appointment as a cardinal by Pope Leo X in 1515 gave him precedence over all other English clergy.\n\nThe highest political position Wolsey attained was Lord Chancellor, the king's chief adviser (formally, as his successor and disciple Thomas Cromwell was not). In that position, he enjoyed great freedom and was often depicted as the alter rex (\"other king\"). After failing to negotiate an annulment of Henry's marriage to Catherine of Aragon, Wolsey fell out of favour and was stripped of his government titles. He retreated to York to fulfil his ecclesiastical duties as archbishop, a position he nominally held but had neglected during his years in government. He was recalled to London to answer to charges of treason—charges Henry commonly used against ministers who fell out of his favour—but died from natural causes on the way."
     },
     {
       "id": "11-29-1338-5ea38d6d",
@@ -1820,7 +1935,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Lionel of Antwerp, Duke of Clarence (Norman: Leonell Duc de Clarence; 29 November 1338 – 17 October 1368) was an English prince, Earl of Ulster jure uxoris from 1347, Duke of Clarence from 1362, Guardian of England in 1345–46, Lord Lieutenant of Ireland in 1361–66, Knight of the Garter from 1361, third son (second surviving) of King Edward III of England and Philippa of Hainault. He was named after his birthplace, at Antwerp in the Duchy of Brabant.\n\nIn 1355–60, Lionel took part in the Hundred Years' War with France and the Second War of Scottish Independence. After the Treaty of Brétigny, much of the Prince's later career was linked to Ireland. Through his first marriage to Elizabeth de Burgh, 4th Countess of Ulster, he inherited large holdings in Northern, Western and South-Western Ireland, as well as the title of Earl of Ulster. In 1361, Edward III appointed his son the royal lieutenant (viceroy) of Ireland, and in 1362 he created the title of Duke of Clarence for him, making Lionel the first among the Irish peers. The prince remained viceroy until 1366 (with two short breaks in 1364 and 1365, when he went to England). During this time, Lionel led several military campaigns on the island and adopted the Statutes of Kilkenny in February 1366, which became his most important legacy for the Irish government.\n\nLionel's first wife died in 1363."
     },
     {
       "id": "11-29-1330-91c96afa",
@@ -1841,7 +1958,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Roger Mortimer, 3rd Baron Mortimer of Wigmore, 1st Earl of March (25 April 1287 – 29 November 1330), was an English nobleman and powerful marcher lord who gained many estates in the Welsh Marches and Ireland following his advantageous marriage to the wealthy heiress Joan de Geneville, 2nd Baroness Geneville. In November 1316, he was appointed Lord Lieutenant of Ireland. He was imprisoned in the Tower of London in 1322 for having led the marcher lords in a revolt against King Edward II in what became known as the Despenser War.\n\nHe later escaped to France, where he was joined by Edward's wife, Queen Isabella, where they had an affair. After he and Isabella led a successful invasion and rebellion, Edward was deposed; Mortimer allegedly arranged his murder at Berkeley Castle. For three years, Mortimer was de facto ruler of England before being himself overthrown by Isabella and Edward's eldest son, Edward III. Accused of assuming royal power and other crimes, Mortimer was executed by hanging at Tyburn."
     },
     {
       "id": "11-29-1114-33295e4c",
@@ -1857,7 +1976,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "11-29-903-665369dc",
@@ -1878,7 +1998,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Abbasid Caliphate or Abbasid Empire was the third Islamic caliphate, ruled by the Abbasid dynasty. The dynasty was descended from Muhammad's uncle, Abbas ibn Abd al-Muttalib (d. 653), after whom it is named. The Abbasids rose to power in 750, when the Abbasid revolution overthrew the preceding Umayyad Caliphate. They ruled as caliphs from their base in Iraq until 1258, with Baghdad as their capital for most of their history.\n\nThe Abbasid Revolution had its origins and first successes in the easterly region of Khurasan, far from the Syrian center of Umayyad influence. The Abbasids first centered their government in Kufa, Iraq, but in 762 the second caliph al-Mansur founded the city of Baghdad and made it the capital. Baghdad became a center of science, culture, arts, and invention, ushering in what became known as the Golden Age of Islam. It hosted several key academic institutions, such as the House of Wisdom, as well as a multi-ethnic and multi-religious population, which made the city famous as a centre of learning across the world. The Abbasid period was marked by the use of bureaucrats in government, including the vizier, as well as a growing inclusion of non-Arab Muslims in the ummah (Muslim community) and among the political elites.\n\nThe height of Abbasid power and prestige is traditionally associated with the reign of Harun al-Rashid (r. 786–809)."
     },
     {
       "id": "11-29-618-597de1f2",
@@ -1899,7 +2021,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The Tang dynasty was an imperial dynasty of China that ruled from 618 to 907, with an interregnum between 690 and 705. It was preceded by the Sui dynasty and followed by the Five Dynasties and Ten Kingdoms period. Historians generally regard the Tang as a high point of Chinese civilisation, and a golden age of cosmopolitan culture. Tang territory, acquired through the military campaigns of its early rulers, surpassed that of the Han dynasty.\n\nThe Li family founded the dynasty after taking advantage of a period of Sui decline and precipitating their final collapse, in turn inaugurating a period of progress and stability in the first half of the dynasty's rule. The dynasty was formally interrupted from 690 to 705 when Empress Wu Zetian seized the throne, proclaiming the Wu Zhou dynasty and becoming the only legitimate Chinese female emperor. The An Lushan rebellion (755–763) led to devastation and the decline of central authority during the latter half of the dynasty. The Tang maintained a civil-service system by recruiting scholar-officials through standardised examinations and recommendations to office. The rise of regional military governors known as jiedushi during the 9th century undermined civil order."
     },
     {
       "id": "11-29-561-7138f018",
@@ -1920,7 +2044,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71
     },
     {
       "id": "11-29-528-1590044d",
@@ -1936,7 +2061,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10
     },
     {
       "id": "11-29-0-8a0ccb91",
@@ -1956,7 +2082,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "11-29-0-c2ba0fe1",
@@ -1976,7 +2104,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "11-29-0-9ef5cf32",
@@ -1996,7 +2125,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "11-29-0-b28ce5dd",
@@ -2016,7 +2146,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 43
     },
     {
       "id": "11-29-0-b68ed0b3",
@@ -2036,7 +2167,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 32
     },
     {
       "id": "11-29-0-bfa10056",
@@ -2056,7 +2188,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "11-29-0-658b7e33",
@@ -2071,7 +2204,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 43
     },
     {
       "id": "11-29-0-03c251fc",
@@ -2086,7 +2220,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "This is a list of public holidays in Vanuatu."
     },
     {
       "id": "11-29-0-2f227634",
@@ -2106,7 +2242,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "The following are public holidays in Liberia."
     }
   ]
 }

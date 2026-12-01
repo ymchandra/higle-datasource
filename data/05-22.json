@@ -1,7 +1,7 @@
 {
   "date": "05-22",
   "display_date": "May 22",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T12:02:19Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -139,7 +139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Richard Alfred Tapia (March 25, 1938 – May 22, 2026) was an American mathematician and academic. He held the title of University Professor at Rice University in Houston, Texas, the university's highest academic rank. In 1996 President Bill Clinton awarded Tapia the Presidential Award for Mathematics, Science, and Engineering Mentoring. In 2011 President Barack Obama awarded Tapia the National Medal of Science. He was the Maxfield and Oshman professor of engineering; associate director of graduate studies, Office of Research and Graduate Studies; and director of the Center for Excellence and Equity in Education at Rice University.\n\nTapia's mathematical research was centered on mathematical optimization and iterative methods for nonlinear problems, with his most recent work focused on algorithms for constrained optimization and interior point methods for linear and nonlinear programming."
     },
     {
       "id": "05-22-2020-6e3ccc3c",
@@ -155,7 +157,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "On 22 May 2020, Pakistan International Airlines Flight 8303, a scheduled domestic passenger flight from Lahore to Karachi, crashed while on approach to Jinnah International Airport, killing 97 out of the 99 people on board as well as an additional person on the ground. The aircraft, an Airbus A320 with 91 passengers and 8 crew members on board, was on an unstable approach to Jinnah International Airport, with an excessively high airspeed and altitude. The aircraft subsequently belly landed nearly half-way down the airport runway before the flight crew conducted a go-around. During the go-around, both engines started to fail due to damage sustained during the belly landing. Whilst attempting to land back on the runway, the aircraft lost airspeed and crashed into buildings in Kazimabad. All 8 crew members and 89 out of the 91 passengers on board were killed by the impact and post-crash fire. One person who was inside the buildings died ten days after the crash due to burn injuries.\n\nThe investigation, conducted by the Aircraft Accident Investigation Board of Pakistan, determined that both the captain and first officer made multiple errors over an extended period during both the approach and landing. The crew lacked crew resource management, which led to unsafe flight operations and a lack of adherence to standard operating procedures."
     },
     {
       "id": "05-22-2017-af33e240",
@@ -176,7 +180,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\n\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics. He became the president of his family's real estate business in 1971, renamed it the Trump Organization, and began acquiring and building skyscrapers, hotels, casinos, and golf courses. He launched side ventures, many licensing the Trump name, and filed for six business bankruptcies in the 1990s and 2000s. From 2004 to 2015, he hosted the reality television show The Apprentice, bolstering his reputation as a wealthy tycoon. Presenting himself as a political outsider, Trump won the 2016 presidential election against Democratic Party nominee Hillary Clinton.\n\nDuring his first presidency, Trump imposed a travel ban on seven Muslim-majority countries, expanded the Mexico–United States border wall, and enforced a family separation policy on the border. He rolled back environmental and business regulations, signed the Tax Cuts and Jobs Act, and appointed three Supreme Court justices. He withdrew the U.S. from agreements on climate and trade and started a trade war with China."
     },
     {
       "id": "05-22-2015-1969b59b",
@@ -197,7 +203,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Ireland, also known as the Republic of Ireland (Poblacht na hÉireann), is a country in Northwestern Europe. It consists of 26 of the 32 counties of the island of Ireland, with a population of about 5.5 million. Its capital and largest city is Dublin, on the eastern side of the island, with a population of over 1.5 million. The sovereign state shares its only land border with Northern Ireland, which is part of the United Kingdom. It is otherwise surrounded by the Atlantic Ocean, with the Celtic Sea to the south, St George's Channel to the south-east and the Irish Sea to the east. It is a unitary, parliamentary republic. The legislature, the Oireachtas, consists of a lower house, Dáil Éireann; an upper house, Seanad Éireann; and an elected president (Uachtarán) who serves as the largely ceremonial head of state, but with some important powers and duties. The head of government is the Taoiseach (prime minister, lit. 'chief'), elected by the Dáil and appointed by the president, who appoints other government ministers.\n\nThe Irish Free State was created with Dominion status in 1922, following the Anglo-Irish Treaty. In 1937, a new constitution was adopted, in which the state was named \"Ireland\" and effectively became a republic, with an elected non-executive president. It was officially declared a republic in 1949, following The Republic of Ireland Act 1948."
     },
     {
       "id": "05-22-2014-f566c15f",
@@ -218,7 +226,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "On the morning of 22 May 2014, two sport utility vehicles (SUVs) carrying five assailants were driven into a busy street market in Ürümqi, the capital of China's Xinjiang Uyghur Autonomous Region. Up to a dozen explosives were thrown at shoppers from the windows of the SUVs. The SUVs crashed into shoppers, then collided with each other and exploded. Forty-three people were killed, including four of the assailants; more than 90 were wounded, making this the deadliest attack of the Xinjiang conflict. The event was designated as a terrorist attack."
     },
     {
       "id": "05-22-2014-bb7f13b6",
@@ -239,7 +249,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Prayut Chan-o-cha (born 21 March 1954) is a Thai former politician and military officer who became the 29th prime minister of Thailand after seizing power in the 2014 coup d'état and served until 2023. He was concurrently the minister of defence in his own government from 2019 to 2023. Prayut served as commander-in-chief of the Royal Thai Army from 2010 to 2014 and led the coup d'état which installed the National Council for Peace and Order (NCPO), the military junta which governed Thailand between 22 May 2014 and 10 July 2019.\n\nAfter his appointment as army chief in 2010, Prayut was characterised as a royalist and an opponent of former prime minister Thaksin Shinawatra. Considered a hardliner within the military, he was one of the leading proponents of military crackdowns on the Red Shirt demonstrations of April 2009 and April–May 2010. He later sought to moderate his profile, talking to relatives of protesters who were killed in the bloody conflict and cooperating with the government of Yingluck Shinawatra, who won parliamentary elections in July 2011.\n\nDuring the political crisis that began in November 2013 and involved protests against the caretaker government of Yingluck, Prayut claimed that the army was neutral and would not launch a coup."
     },
     {
       "id": "05-22-2013-209c627e",
@@ -260,7 +272,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Sigurd Ottovich Schmidt (Russian: Сигурд Оттович Шмидт; né Golosovker; 15 May 1922 – 22 May 2013) was a Russian historian, ethnographer and teacher."
     },
     {
       "id": "05-22-2012-b653cfae",
@@ -281,7 +295,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "SpaceX COTS Demo Flight 2 (COTS 2), also known as Dragon C2+, was the second test-flight for SpaceX's uncrewed Cargo Dragon spacecraft. It launched in May 2012 on the third flight of the company's two-stage Falcon 9 launch vehicle. The flight was performed under a funded agreement from NASA as the second Dragon demonstration mission in the Commercial Orbital Transportation Services (COTS) program. The purpose of the COTS program is to develop and demonstrate commercial sources for cargo re-supply of the International Space Station (ISS). The Dragon C2+ spacecraft was the first American vehicle to visit the ISS since the end of the Space Shuttle program. It was also the first commercial spacecraft to rendezvous and berth with another spacecraft.\n\nInitially, the objectives of the C2+ mission were to have been accomplished by two separate missions; Dragon C2 would have carried out a fly-by of the ISS, practiced rendezvous maneuvers and communications with the station, before returning to Earth. A second mission, Dragon C3, would have been the first mission to berth with the station. In July 2011, NASA gave tentative approval to combine the objectives of the two missions. In December 2011, NASA formally approved the merger of the COTS 2 and 3 missions into the Dragon C2+ flight."
     },
     {
       "id": "05-22-2012-52b80d74",
@@ -302,7 +318,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "Tokyo Skytree (東京スカイツリー, Tōkyō Sukaitsurī), a.k.a Tokyo Sky Tree, is a broadcasting and observation tower, located in Sumida, Tokyo, Japan. It has been the tallest tower in Japan since opening in 2012, and reached its full height of 634 m (2,080 ft) in early 2011, making it the tallest tower in the world, displacing the Canton Tower, and the third tallest structure in the world behind Merdeka 118 (678.9 m (2,227 ft) and Burj Khalifa (829.8 m or 2,722 ft).\n\nThe tower is the primary television and radio broadcast site for the Kantō region; the older Tokyo Tower no longer gives complete digital terrestrial television broadcasting coverage because it is surrounded by high-rise buildings. Skytree was completed on Leap Day, 29 February 2012, with the tower opening to the public on 22 May 2012. The tower is the centerpiece of a large commercial development funded by Tobu Railway (which owns the complex) and a group of six terrestrial broadcasters headed by NHK. Trains stop at the adjacent Tokyo Skytree Station and nearby Oshiage Station. The complex is seven km (4.3 mi) northeast of Tokyo Station. Sumida Aquarium is in the Tokyo Solamachi complex."
     },
     {
       "id": "05-22-2011-f49b2ec3",
@@ -323,7 +341,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "The Joplin tornado was a catastrophic EF5 tornado that struck the city of Joplin, Missouri during the early evening hours of May 22, 2011, causing extreme damage to Joplin and surrounding regions. As part of a larger late-May sequence of tornadic activity, the extremely violent tornado began just west of Joplin at about 5:34 p.m. CDT (UTC–05:00) and quickly reached a peak width of nearly 1 mile (1.6 km) as it tracked through the southern part of the city, before later impacting rural Jasper and Newton counties and dissipating after 38 minutes on the ground at 6:12 p.m. The tornado was on the ground for a total of 21.62 miles (34.79 km).\n\nThe tornado devastated a large portion of the city of Joplin, damaging nearly 8,000 buildings and destroying over 4,000 houses. The damage—which included major facilities like one of Joplin's two hospitals as well as much of its basic infrastructure—amounted to a total of $2.8 billion (equivalent to about $4 billion today), making the Joplin tornado the costliest single tornado in U.S. history. The insurance payout was the highest in Missouri history, breaking the previous $2 billion record from the hailstorm of April 10, 2001."
     },
     {
       "id": "05-22-2011-44957154",
@@ -339,7 +359,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Joseph Brooks (born Joseph Kaplan; March 11, 1938 – May 22, 2011) was an American songwriter, composer, and filmmaker. He was a successful author of commercial jingles during the 1960s, before pivoting to a filmmaking career. His 1977 romantic drama You Light Up My Life, which he wrote, directed, produced, and scored, spawned the hit song of the same name, earning Brooks an Academy Award, Golden Globe Award, and a Grammy Award.\n\nBrooks became the subject of an investigation after being accused of a series of rapes. He was indicted in 2009, but killed himself on May 22, 2011, before his trial."
     },
     {
       "id": "05-22-2010-5fe1ebe9",
@@ -360,7 +382,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Football Club Internazionale Milano, widely referred to in Italian as Internazionale or simply Inter, and commonly known as Inter Milan in English-speaking countries, is an Italian professional football club based in Milan, Lombardy. Inter is the only team to have an unbroken presence in the top division of Italian football, currently Serie A, since its debut in 1909, having never been relegated to Serie B. Since 1947, Inter has shared the San Siro stadium, the largest stadium in Italy, with AC Milan, with whom it contests the long-standing Derby della Madonnina, one of the most widely followed rivalries in world football.\n\nThe club was founded on 9 March 1908 after a split within the Milan Foot-Ball and Cricket Club (now AC Milan), and won its first championship in 1910. Since its formation, the club has won 39 domestic trophies, including 21 league titles, 10 Coppa Italia, and 8 Supercoppa Italiana. From 2006 to 2010, the club won five successive league titles, equaling the all-time record at that time. It has won the European Cup/Champions League three times. Its latest win in 2010 completed an unprecedented Italian seasonal treble, with Inter also winning the Serie A title and the Coppa Italia in the same year. The club has also won three UEFA Cups, two Intercontinental Cups, and one FIFA Club World Cup."
     },
     {
       "id": "05-22-2010-bfd78143",
@@ -381,7 +405,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Mangaluru, formerly called Mangalore, is a major industrial port city in the Indian state of Karnataka and on the west coast of India. It is located between the Arabian Sea and the Western Ghats about 352 km (219 mi) west of Bengaluru, the state capital, 14 km (8+1⁄2 mi) north of the Karnataka–Kerala border and 297 km (185 mi) south of Goa. Mangaluru is the state's only city to have all four modes of transport—air, road, rail and sea. The population of the urban agglomeration was 619,664 according to the 2011 national census of India. It is known for being one of the locations of the Indian strategic petroleum reserves.\n\nThe city developed as a port in the Laccadive Sea during ancient times, and after Independence a new port was constructed in 1968 and has since become a major port of India that handles 75 percent of India's coffee and cashew exports. It is also the country's seventh largest container port. Mangaluru has been ruled by several major powers, including the Mauryan empire, Kadambas, Alupas, Vijayanagara Empire, and Keladi Nayaks. The city was a source of contention between the British and the Kingdom of Mysore rulers Hyder Ali and Tipu Sultan, and was eventually annexed by the British in 1799. Mangaluru remained part of the Madras Presidency until India's independence in 1947 and was unified with Mysore State (now called Karnataka) in 1956."
     },
     {
       "id": "05-22-2010-0854624a",
@@ -402,7 +428,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Martin Gardner (October 21, 1914 – May 22, 2010) was an American writer on popular mathematics and popular science. His interests also encompassed magic, scientific skepticism, micromagic, philosophy, religion, and literature – especially the writings of Lewis Carroll, L. Frank Baum, and G. K. Chesterton. He was a leading authority on Lewis Carroll; The Annotated Alice, which incorporated the text of Carroll's two Alice books, was his most successful work and sold over a million copies. He had a lifelong interest in magic and illusion and in 1999, MAGIC magazine named him as one of the \"100 Most Influential Magicians of the Twentieth Century\". He was considered the doyen of American puzzlers. He was a prolific and versatile author, publishing more than 100 books.\n\nGardner was best known for creating and sustaining interest in recreational mathematics—and by extension, mathematics in general—throughout the latter half of the 20th century, principally through his \"Mathematical Games\" columns. These appeared for twenty-five years in Scientific American, and his subsequent books collecting them.\n\nGardner was one of the foremost anti-pseudoscience polemicists of the 20th century. His 1957 book Fads and Fallacies in the Name of Science is a seminal work of the skeptical movement."
     },
     {
       "id": "05-22-2002-eb55e44f",
@@ -423,7 +451,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The civil rights movement was a social movement in the United States from 1954 to 1968 which aimed to abolish legalized racial segregation, discrimination, and disenfranchisement in the country, which most commonly affected African Americans. The movement had origins in the Reconstruction era in the late 19th century, and modern roots in the 1940s and in Mahatma Gandhi's nonviolent movement in India. After years of nonviolent protests and civil disobedience campaigns, the civil rights movement achieved many of its legislative goals in the 1960s, during which it secured new protections in federal law for the civil rights of all Americans, including the Civil Rights Act of 1964, the Voting Rights Act of 1965, and the Civil Rights Act of 1968.\n\nFollowing the American Civil War (1861–1865), the three Reconstruction Amendments to the U.S. Constitution abolished slavery and granted citizenship to all African Americans, the majority of whom had recently been enslaved in the southern states. During Reconstruction, African-American men in the South voted and held political office, but after 1877 they were increasingly deprived of civil rights under racist Jim Crow laws (which for example banned interracial marriage, introduced literacy tests for voters, and segregated schools) and were subjected to violence from white supremacists during the nadir of American race relations."
     },
     {
       "id": "05-22-2000-54b6d798",
@@ -444,7 +474,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Sri Lanka, officially the Democratic Socialist Republic of Sri Lanka, formerly known as Ceylon, is an island country in South Asia. It is located in the Indian Ocean, southwest of the Bay of Bengal, and is separated from India by the Gulf of Mannar and the Palk Strait. Sri Lanka shares a maritime border with the Maldives to the southwest and India to the northwest, and lies across the Bay of Bengal from Bangladesh and Myanmar to the northeast and the Andaman and Nicobar Islands of India to the east. Its executive and judicial capital is Colombo, which is also its largest city and the political, financial and cultural centre of the country; neighboring Sri Jayawardenepura Kotte is the legislative capital. Sri Lanka's population is 22 million. About 74% of the population are Sinhalese, who speak the Sinhala language, and about 15% are Tamils who speak the Tamil language. Other long-established ethnic groups include the Moors, Indian Tamils, Burghers, Malays, Chinese, and Vedda.\n\nThe island has a documented history of over 3,000 years, with evidence of prehistoric human settlement dating back 125,000 years. Sri Lanka has been given various names throughout its long history, with Ceylon most notably being used prior to its independence in 1948. The earliest known Buddhist writings in the island, known collectively as the Pali Canon, date back to 29 BCE."
     },
     {
       "id": "05-22-1998-a052021b",
@@ -465,7 +497,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The United States Secret Service (USSS or Secret Service) is a federal law enforcement agency under the United States Department of Homeland Security. It is tasked with conducting criminal investigations and providing protection to American political leaders, their families, and visiting heads of state or government.\n\nThe Secret Service was, until 2003, part of the United States Department of the Treasury, due to their initial mandate of combating counterfeiting of United States currency. The agency has protected United States presidents and presidential candidates since 1901."
     },
     {
       "id": "05-22-1997-5bbe035e",
@@ -486,7 +520,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Alfred Day Hershey (December 4, 1908 – May 22, 1997) was an American Nobel Prize–winning bacteriologist and geneticist."
     },
     {
       "id": "05-22-1996-b4ae3fd4",
@@ -507,7 +543,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Aung San Suu Kyi (born 19 June 1945) is a Burmese politician, diplomat, and author who served as the State Counsellor and Union Minister for Foreign Affairs from 2016 to 2021. She has served as the General Secretary of the National League for Democracy (NLD) since the party's founding in 1988 and was registered as its Chairperson while it was a legal party from 2011 to 2023. She played a vital role in Myanmar's transition from military junta to partial democracy in the 2010s. She has been widely described as the de facto leader of Myanmar from 2016 to 2021. She was awarded the 1991 Nobel Peace Prize.\n\nThe youngest daughter of Aung San, Father of the Nation of modern-day Myanmar, and Khin Kyi, Aung San Suu Kyi was born in Rangoon, British Burma. After graduating from the University of Delhi in 1964 and St Hugh's College, Oxford, in 1968, she worked at the United Nations for three years. She married Michael Aris in 1972, with whom she had two children. Aung San Suu Kyi rose to prominence in the 8888 Uprising of 8 August 1988 and became the General Secretary of the NLD, which she had newly formed with the help of several retired army officials who criticised the military junta. In the 1990 general election, the NLD won 81% of the seats in Parliament."
     },
     {
       "id": "05-22-1994-70b1351b",
@@ -528,7 +566,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Haiti, officially the Republic of Haiti, is a country in the Caribbean on the island of Hispaniola in the Caribbean Sea, east of Cuba and Jamaica and south of the Bahamas. It occupies the western side of the island, which it shares with the Dominican Republic. Haiti is the third largest country in the Caribbean by area, and with an estimated population of 11.4 million, it is the most populous Caribbean country. The capital and largest city is Port-au-Prince.\n\nHaiti was originally inhabited by Indigenous peoples, known as the Taíno. In 1492, Christopher Columbus established the first European settlement in the Americas, La Navidad, on its northeastern coast. The island was part of the Spanish Empire until 1697, when the western portion was ceded to France and became Saint-Domingue, a French colony based on sugarcane plantations worked by enslaved Africans. The 1791–1804 Haitian Revolution made Haiti the first sovereign state in the Caribbean, the second republic in the Americas, the first country in the Americas to officially abolish slavery, and the only country in history established by a slave revolt. The independent state began as an empire, later splitting into two nations before reunifying in 1820; a second empire was established under Faustin Soulouque before the return of the republic in 1859."
     },
     {
       "id": "05-22-1987-3efacb07",
@@ -544,7 +584,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "The 1987 Rugby World Cup was the first Rugby World Cup. It was co-hosted by New Zealand and Australia – New Zealand hosted 21 matches (17 pool stage matches, two quarter-finals, the third-place play-off and the final) while Australia hosted 11 matches (seven pool matches, two quarter-finals and both semi-finals). The tournament was won by New Zealand, who were the strong favourites and won all their matches comfortably. New Zealand defeated France 29–9 in the final at Eden Park in Auckland. The New Zealand team was captained by David Kirk and included such rugby greats as Sean Fitzpatrick, John Kirwan, Grant Fox and Michael Jones. Wales finished third, and Australia fourth, after conceding crucial tries in the dying seconds of both their semi-final against France and the third-place play-off against Wales.\n\nSeven of the sixteen participating teams were the International Rugby Football Board (IRFB) members – New Zealand, Australia, England, Scotland, Ireland, Wales and France. South Africa was unable to compete because of the international sporting boycott due to apartheid. Invitations were given to Argentina, Fiji, Italy, Canada, Romania, Tonga, Japan, Zimbabwe and the United States. This left Western Samoa controversially excluded, despite their better playing standard than some of the teams invited."
     },
     {
       "id": "05-22-1985-b5a80fd3",
@@ -560,7 +602,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Wolfgang Reitherman (June 26, 1909 – May 22, 1985), sometimes credited or casually referred to as Woolie Reitherman, was a German-American animator, director and producer. As a member of the \"Nine Old Men\" at Walt Disney Productions, Reitherman was known for his action-oriented animation sequences.\n\nBorn in Munich, Reitherman relocated to the United States with his family in 1911. He attended Pasadena Junior College and afterwards worked as a draftsman for Douglas Aircraft Company. Desiring a career in visual arts, Reitherman studied at the Chouinard Art Institute. On the advice of an art instructor, Reitherman was hired as an animator for Walt Disney Productions. Reitherman animated on several Silly Symphonies cartoon shorts. He next animated the Slave in the Magic Mirror in Snow White and the Seven Dwarfs (1937), Monstro in Pinocchio (1940), and the climactic dinosaur fight in Igor Stravinsky's \"Rite of Spring\" segment of Fantasia (1940).\n\nIn 1941, Reitherman enlisted in the United States Army Air Forces (USAAF) during World War II. While in the military, he flew on several combat missions and was awarded the Distinguished Flying Cross. Following World War II, Reitherman returned to the Disney studios as an animator in 1947. Within a few years, he became a member of Disney's \"Nine Old Men\"."
     },
     {
       "id": "05-22-1984-5735da18",
@@ -581,7 +625,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Karl-August Fagerholm (31 December 1901, in Siuntio – 22 May 1984, in Helsinki) was a Finnish politician. Fagerholm served as Speaker of Parliament and three times as Prime Minister of Finland (1948–50, 1956–57, and 1958–59). Fagerholm became one of the leading politicians of the Social Democrats after the armistice in the Continuation War. As a Scandinavia-oriented Swedish-speaking Finn, he was believed to be more to the taste of the Soviet Union's leadership than his predecessor, Väinö Tanner. Fagerholm's postwar career was, however, marked by fierce opposition from both the Soviet Union and the Communist Party of Finland. He narrowly lost the presidential election to Urho Kekkonen in 1956."
     },
     {
       "id": "05-22-1983-42afee81",
@@ -602,7 +648,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Albert Claude (24 August 1899 – 22 May 1983) was a Belgian-American cell biologist and medical doctor who shared the Nobel Prize in Physiology or Medicine in 1974 with Christian de Duve and George Emil Palade. His elementary education started in a comprehensive primary school at Longlier, his birthplace. He served in the British Intelligence Service during the First World War, and got imprisoned in concentration camps twice. In recognition of his service, he was granted enrolment at the University of Liège in Belgium to study medicine without any formal education required for the course. He earned his Doctor of Medicine degree in 1928. Devoted to medical research, he initially joined German institutes in Berlin. In 1929 he found an opportunity to join the Rockefeller Institute in New York. At Rockefeller University he made his most groundbreaking achievements in cell biology. In 1930 he developed the technique of cell fractionation, by which he discovered the agent of the Rous sarcoma, as well as components of cell organelles such as the mitochondrion, chloroplast, endoplasmic reticulum, Golgi apparatus, ribosome, and lysosome. He was the first to employ the electron microscope in the field of biology. In 1945 he published the first detailed structure of cell. His collective works established the complex functional and structural properties of cells."
     },
     {
       "id": "05-22-1982-34fc0886",
@@ -623,7 +671,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Ahmet Cevdet Sunay (10 February 1899 – 22 May 1982) was a Turkish politician and military officer who served as the president of Turkey from 1966 to 1973."
     },
     {
       "id": "05-22-1974-98bd6de5",
@@ -639,7 +689,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Irmgard Flügge-Lotz, née Lotz (16 July 1903 – 22 May 1974) was a German-American mathematician and aerospace engineer. She was a pioneer in the development of the theory of discontinuous automatic control, which has found wide application in hysteresis control systems; such applications include guidance systems, electronics, fire-control systems, and temperature regulation."
     },
     {
       "id": "05-22-1972-f7cc5522",
@@ -660,7 +712,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Derry, officially Londonderry, is a cathedral city in Northern Ireland. Located in County Londonderry, the city now covers both banks of the River Foyle. Cityside and the old walled city are on the west bank and Waterside is on the east, with two road bridges and one footbridge crossing the river in between.\n\nThe population of the city was 85,279 in the 2021 census, making it the second-largest city in Northern Ireland after Belfast. The Derry Urban Area had a population of 105,066 in 2011. The district administered by Derry City and Strabane District Council contains both Londonderry Port and City of Derry Airport. Derry is close to the border with County Donegal, with which it has had a close link for many centuries. The person traditionally seen as the founder of the original Derry is Saint Colmcille, a holy man from Tír Chonaill, the old name for almost all of modern County Donegal, of which the west bank of the Foyle was part before 1610.\n\nIn 2013, Derry was the inaugural UK City of Culture, having been awarded the title in 2010."
     },
     {
       "id": "05-22-1972-6651aa48",
@@ -681,7 +735,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "The Dominion of Ceylon, officially Ceylon, was an independent country in the Commonwealth of Nations from 1948 to 1972, that shared a monarch with other dominions of the Commonwealth. In 1948, the British Colony of Ceylon was granted independence as Ceylon. In 1972, the country became a republic within the Commonwealth, and its name was changed to Sri Lanka."
     },
     {
       "id": "05-22-1968-f030db8e",
@@ -702,7 +758,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "A submarine (often shortened to sub) is a watercraft capable of independent operation underwater. (It differs from a submersible, which has more limited underwater capability.) The term \"submarine\" is also sometimes used historically or informally to refer to remotely operated vehicles and robots, or to medium-sized or smaller vessels (such as the midget submarine and the wet sub). Submarines are referred to as boats rather than ships regardless of their size.\n\nAlthough experimental submarines had been built earlier, submarine design took off during the 19th century, and submarines were adopted by several navies. They were first used widely during World War I (1914–1918), and are now used in many navies, large and small. Their military uses include: attacking enemy surface ships (merchant and military) or other submarines; aircraft carrier protection; blockade running; nuclear deterrence; stealth operations in denied areas when gathering intelligence and doing reconnaissance; denying or influencing enemy movements; conventional land attacks (for example, launching a cruise missile); and covert insertion of frogmen or special forces. Their civilian uses include: marine science; salvage; exploration; and facility inspection and maintenance. Submarines can be modified for specialized functions such as search-and-rescue missions and undersea cable repair."
     },
     {
       "id": "05-22-1967-46f6bd64",
@@ -723,7 +781,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "The L'Innovation fire was a fire that took place at the À L'Innovation department store on the Rue Neuve/Nieuwstraat in central Brussels, Belgium, on 22 May 1967. More than 150 firefighters were mobilised to fight it, 251 people were killed, 62 injured, and the department store itself, the work of the Art Nouveau architect Victor Horta, was destroyed.\n\nThe L'Innovation fire remains the deadliest fire in Belgian history."
     },
     {
       "id": "05-22-1967-1dc3bb1b",
@@ -739,7 +799,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Charlotte Serber (née Leof; July 26, 1911 – May 22, 1967) was an American journalist, statistician and librarian. She was the librarian of the Manhattan Project's Los Alamos Laboratory during World War II, and the laboratory's only female group leader. After the war she attempted to secure a position as a librarian at the Radiation Laboratory in Berkeley, but was rejected for lack of a security clearance; the likely reason was due to her political views. She later became a production assistant for the Broadway Theatre, and an interviewer for Louis Harris."
     },
     {
       "id": "05-22-1967-7f79b0d0",
@@ -760,7 +822,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "James Mercer Langston Hughes (February 1, 1901 – May 22, 1967) was an American poet, social activist, novelist, playwright, and columnist from Joplin, Missouri. An early innovator of jazz poetry, Hughes is best known as a leader of the Harlem Renaissance.\n\nGrowing up in the Midwest, Hughes became a prolific writer at an early age. He moved to New York City as a young man, where he made his career. He studied at Columbia University in New York City. Although he dropped out, he gained notice from New York publishers, first in The Crisis magazine and then from book publishers, subsequently becoming known in the Harlem creative community. His first poetry collection, The Weary Blues, was published in 1926. Hughes eventually graduated from Lincoln University.\n\nIn addition to poetry, Hughes wrote plays and published short story collections, novels, and several nonfiction works. From 1942 to 1962, as the civil rights movement gained traction, Hughes wrote an in-depth weekly opinion column in a leading black newspaper, The Chicago Defender."
     },
     {
       "id": "05-22-1963-20d8c78d",
@@ -776,7 +840,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Grigoris Lambrakis (Greek: Γρηγόρης Λαμπράκης; 3 April 1912 – 27 May 1963) was a Greek politician, physician, athlete, and lecturer. He participated in track and field sports and was a member of the faculty of the School of Medicine at the University of Athens. A member of the Greek resistance to Axis rule during World War II, he later became a prominent anti-war activist. His assassination by right-wing extremists that were allegedly supported by the police and military provoked mass protests and led to a political crisis."
     },
     {
       "id": "05-22-1962-6a98a6d7",
@@ -792,7 +858,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Continental Airlines Flight 11, registration N70775, was a Boeing 707 aircraft which exploded in the vicinity of Centerville, Iowa, United States, while en route from O'Hare Airport, Chicago, Illinois, to Kansas City, Missouri, on May 22, 1962. The aircraft crashed in a clover field near Unionville, in Putnam County, Missouri, killing all 45 crew and passengers on board. The investigation determined the cause of the crash was a suicide bombing, committed as insurance fraud."
     },
     {
       "id": "05-22-1960-6da38391",
@@ -813,7 +881,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "On 22 May 1960, an earthquake and tsunami occurred in Chile, devastating the city of Valdivia. Most studies have placed it at 9.4–9.6 on the moment magnitude scale, making it the strongest earthquake ever recorded, while some studies have placed the magnitude lower than 9.4. It occurred in the afternoon (19:11:14 UTC, 15:11:14 local time), and lasted 10 minutes. The resulting tsunamis affected southern Chile, Hawaii, Japan, the Philippines, eastern New Zealand, southeast Australia, and the Aleutian Islands.\n\nThe epicenter of this megathrust earthquake was near Lumaco, approximately 570 kilometres (350 mi) south of Santiago, with Valdivia being the most affected city. The tremor caused localized tsunamis that severely battered the Chilean coast, with waves up to 25 metres (82 ft). The main tsunami traveled across the Pacific Ocean and devastated Hilo, Hawaii, where waves as high as 10.7 metres (35 ft) were recorded over 10,000 kilometres (6,200 mi) from the epicenter.\n\nThe death toll and monetary losses arising from this widespread disaster are not certain."
     },
     {
       "id": "05-22-1958-24e39d15",
@@ -834,7 +904,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "The first island-wide ethnic riots and pogrom to target the minority Tamils in the Dominion of Ceylon lasted from 22 May until 29 May 1958. The estimates of the murders range, based on recovered bodies, from 158 to 1,500. Although most of the victims were Tamils, Sinhalese and their property were also affected by retaliatory attacks by Tamil mobs throughout the Batticaloa and Jaffna districts. As the first full-scale race riot in the country in over forty years, the events of 1958 shattered the trust the communities had in one another and led to further polarisation."
     },
     {
       "id": "05-22-1954-0eb8c559",
@@ -850,7 +922,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Barbara May Cameron (May 22, 1954 – February 12, 2002) was a Native American photographer, poet, writer, and human rights activist in the fields of lesbian/gay rights, women's rights, and Native American rights."
     },
     {
       "id": "05-22-1954-471e7580",
@@ -871,7 +945,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Shuji Nakamura (中村 修二, Nakamura Shūji; born May 22, 1954) is a Japanese–American electrical engineer and co-inventor of the blue LED, a major breakthrough in lighting technology. For this achievement, Nakamura, together with Isamu Akasaki and Hiroshi Amano, received the Nobel Prize in Physics in 2014.\n\nNakamura specializes in the field of semiconductor technology. He is Professor of Materials and of Electrical and Computer Engineering at the University of California, Santa Barbara (UCSB) since 1999."
     },
     {
       "id": "05-22-1950-eff03d1a",
@@ -892,7 +968,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Alfonso Quiñónez Molina (11 January 1874 – 22 May 1950) was a Salvadoran politician and physician who served as the 24th President of El Salvador from 1923 to 1927. He also served as the country's acting president on two separate occasions (1914–1915 and 1918–1919) and twice served as Vice President of El Salvador under his brothers-in-law Carlos and Jorge Meléndez. The presidencies of Quiñónez and the Meléndez brothers from 1913 to 1927 are collectively known as the Meléndez–Quiñónez dynasty.\n\nQuiñónez studied medicine and surgery at the University of El Salvador. He practiced medicine and served as an administrator of several Salvadoran hospitals from the late 1890s to early 1900s. He entered politics in 1899, becoming an alderman on the municipal council of San Salvador (El Salvador's capital city). He served as both mayor of San Salvador and an alternate member of the Legislative Assembly of El Salvador in 1912. He was El Salvador's interior minister and war minister from 1913 to 1914. Quiñónez became provisional president of El Salvador in August 1914 while Carlos Meléndez (the incumbent president) ran in the 1915 presidential election; Carlos Meléndez won and appointed Quiñónez as vice president.\n\nQuiñónez ran for president during the 1919 presidential election and established the Red League, a paramilitary organization, to attack and intimidate his political opponents."
     },
     {
       "id": "05-22-1948-df87e55a",
@@ -913,7 +991,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Juho Kusti Paasikivi (27 November 1870 – 14 December 1956) was a Finnish politician who served as the president of Finland from 1946 to 1956. Representing the Finnish Party until its dissolution in 1918 and then the National Coalition Party, he previously served as senator, member of parliament (1907–1909, 1910–1914), envoy to Stockholm (1936–1939) and Moscow (1940–1941), and Prime Minister of Finland (1918 and 1944–1946). He also held several other positions of trust, and was an influential figure in Finnish economics and politics for over fifty years.\n\nPaasikivi has been remembered as a tenacious and temperamental character, but also as a realistic peace negotiator and a main architect of Finland's foreign policy after the Second World War; for example, the Paasikivi Society (Paasikivi-seura), founded in 1958 under the leadership of Jan-Magnus Jansson, sought to nurture Paasikivi's political legacy, especially during the Cold War, by promoting 'fact-based foreign policy thinking' in Finland and making Finland's policy of neutrality internationally known. Paasikivi was also the last Finnish president born in the 1800s and the \"lowest\" in terms of social origin."
     },
     {
       "id": "05-22-1943-bee62abc",
@@ -934,7 +1014,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Elizabeth Williams (née Smyth; 22 May 1943 – 17 March 2020) was a peace activist from Northern Ireland. She was a co-recipient with Mairead Corrigan of the Nobel Peace Prize in 1976 for her work as a cofounder of Community of Peace People, an organisation dedicated to promoting a peaceful resolution to the Troubles in Northern Ireland.\n\nWilliams headed the Global Children's Foundation and was the President of the World Centre of Compassion for Children International. She was also the Chair of Institute for Asian Democracy in Washington D.C. She lectured widely on topics of peace, education, inter-cultural and inter-faith understanding, anti-extremism, and children's rights.\n\nWilliams was a founding member of the Nobel Laureate Summit, which has taken place annually since 2000."
     },
     {
       "id": "05-22-1942-1fcd69f1",
@@ -955,7 +1037,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Theodore John Kaczynski (May 22, 1942 – June 10, 2023), also known as the Unabomber, was an American mathematician and domestic terrorist. A mathematics prodigy, he abandoned his academic career to pursue a reclusive primitive lifestyle and lone wolf terrorism campaign.\n\nKaczynski murdered three people and injured 23 others between 1978 and 1995 in a nationwide mail bombing campaign against those he believed to be advancing modern technology and the destruction of the natural environment. He authored a roughly 35,000-word manifesto and social critique, Industrial Society and Its Future (1995), which opposes all forms of technology, rejects leftism, advocates cultural primitivism, and ultimately suggests violent revolution.\n\nIn 1971, Kaczynski moved to a remote cabin without electricity or running water near Lincoln, Montana, where he lived as a recluse while learning survival skills to become self-sufficient. After witnessing the destruction of the wilderness surrounding his cabin, he concluded that living in nature was becoming impossible and resolved to fight industrialization and its destruction of nature through terrorism. In 1979, Kaczynski became the subject of what was, by the time of his arrest in 1996, the longest and most expensive investigation in the history of the Federal Bureau of Investigation (FBI)."
     },
     {
       "id": "05-22-1933-7f57f3ee",
@@ -976,7 +1060,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Tsengeltiin Jigjidjav (Mongolian: Цэнгэлтийн Жигжиджав; 1894 – May 22, 1933) was prime minister of Mongolia from 1930 to 1932."
     },
     {
       "id": "05-22-1932-d29df513",
@@ -997,7 +1083,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Isabella Augusta, Lady Gregory (née Persse; 15 March 1852 – 22 May 1932) was an Anglo-Irish dramatist, folklorist and theatre manager. With William Butler Yeats and Edward Martyn, she co-founded the Irish Literary Theatre and the Abbey Theatre, and wrote numerous short works for both companies. Lady Gregory produced a number of books of retellings of stories taken from Irish mythology. Born into a class that identified closely with British rule, she turned against it. Her conversion to cultural nationalism, as evidenced by her writings, was emblematic of many of the political struggles that occurred in Ireland during her lifetime.\n\nLady Gregory is mainly remembered for her work behind the Irish Literary Revival. Her home at Coole Park in County Galway served as an important meeting place for leading Revival figures, and her early work as a member of the board of the Abbey was at least as important as her creative writings for that theatre's development. Lady Gregory's motto was taken from Aristotle: \"To think like a wise man, but to express oneself like the common people.\"\n\nAs a solo playwright, Lady Gregory is known for Spreading the News (1904), a short one-act comic play which she wrote for the opening night of the Abbey Theatre, and Grania (1912). She is also known for her collaboration with W.B. Yeats on the play Cathleen ni Houlihan (1902)."
     },
     {
       "id": "05-22-1930-def71e71",
@@ -1018,7 +1106,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Kenneth Daniel Ball (22 May 1930 – 7 March 2013) was an English jazz musician, best known as the bandleader, lead trumpet player and vocalist in Kenny Ball and His Jazzmen."
     },
     {
       "id": "05-22-1928-6c868893",
@@ -1034,7 +1124,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Raymond Edward Brown (May 22, 1928 – August 8, 1998) was an American Sulpician priest and prominent biblical scholar. He was a specialist on the hypothetical Johannine community, which he speculated contributed to the authorship of the Gospel of John, and he also wrote studies on the birth and death of Jesus.\n\nBrown was professor emeritus at Union Theological Seminary (UTS) in New York City, where he taught for 29 years. He was the first Catholic professor to gain tenure there, where he earned a reputation as a superior lecturer."
     },
     {
       "id": "05-22-1927-9e88979f",
@@ -1055,7 +1147,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Xining is the capital and most populous city of Qinghai province in western China and the largest city on the Tibetan Plateau. As of the 2020 census, it had 2,467,965 inhabitants (2,208,708 as of 2010), of whom 1,954,795 lived in the built-up (or metro) area made of 5 urban districts. The city lies in the Huangshui River Valley, also known as Tsongkha (Tibetan: ཙོང་ཁ་), and owing to its high altitude, has a cool climate on the borderline between cool semi-arid and dry winter humid continental.\n\nXining was a commercial hub along the Northern Silk Road's Hexi Corridor for over 2000 years, and was a stronghold of the Han, Sui, Tang, and Song dynasties' resistance against nomadic attacks from the west. Although long a part of Gansu province, Xining was added to Qinghai in 1928. Xining holds sites of religious significance to Muslims and Buddhists, including the Dongguan Mosque and Kumbum Monastery. It is connected by the Qinghai–Tibet railway to Lhasa, Tibet and connected by a high-speed railway to Lanzhou, Gansu and Ürümqi, Xinjiang.\n\nThe city is home to Qinghai University, a comprehensive university and the only Double First-Class University in Xining."
     },
     {
       "id": "05-22-1927-ecddfb12",
@@ -1076,7 +1170,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "George Andrew Olah (born Oláh András György; May 22, 1927 – March 8, 2017) was a Hungarian-American chemist. His research involved the generation and reactivity of carbocations via superacids. For this research, Olah was awarded a Nobel Prize in Chemistry in 1994 \"for his contribution to carbocation chemistry.\" He was also awarded the Priestley Medal, the highest honor granted by the American Chemical Society and F.A. Cotton Medal for Excellence in Chemical Research of the American Chemical Society in 1996.\n\nAfter the Hungarian Revolution of 1956, he immigrated to the United Kingdom, which he left for Canada in 1964, finally resettling in the United States in 1965. According to György Marx, he was one of The Martians."
     },
     {
       "id": "05-22-1927-f2cad9fc",
@@ -1097,7 +1193,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Peter Matthiessen (May 22, 1927 – April 5, 2014) was an American novelist, naturalist, wilderness writer, zen teacher, and onetime CIA agent. A co-founder of the literary magazine The Paris Review, he is the only writer to have won the National Book Award in both nonfiction (The Snow Leopard, 1979, category Contemporary Thought) and fiction (Shadow Country, 2008). He was also a prominent environmental activist.\n\nMatthiessen's nonfiction featured nature and travel, notably The Snow Leopard (1978) and American Indian issues and history, such as a detailed and controversial study of the Leonard Peltier case, In the Spirit of Crazy Horse (1983). His fiction was adapted for film: the early story \"Travelin' Man\" was made into The Young One (1960) by Luis Buñuel and the novel At Play in the Fields of the Lord (1965) into the 1991 film of the same name.\n\nIn 2008, at age 81, Matthiessen received the National Book Award for Fiction for Shadow Country, a one-volume, 890-page revision of his three novels set in frontier Florida that had been published in the 1990s. According to critic Michael Dirda, \"No one writes more lyrically [than Matthiessen] about animals or describes more movingly the spiritual experience of mountaintops, savannas, and the sea.\""
     },
     {
       "id": "05-22-1924-c140b3a7",
@@ -1118,7 +1216,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Charles Aznavour (Armenian: Շահնուր Վաղինակ Ազնավուրյան; born Shahnur Vaghinak Aznavourian; 22 May 1924 – 1 October 2018) was a French and Armenian singer-songwriter, actor, and diplomat. Aznavour was known for his distinctive vibrato tenor voice: clear and ringing in its upper reaches, with gravelly and profound low notes. In a career as a singer and songwriter, spanning over 70 years, he recorded more than 1,200 songs, in various languages. Moreover, he wrote or co-wrote more than 1,000 songs for himself and others. Aznavour is regarded as one of the greatest songwriters in history and an icon of 20th-century pop culture.\n\nAznavour sang for presidents, popes and royalty, as well as at humanitarian events. In response to the 1988 Armenian earthquake, he founded the charitable organization Aznavour for Armenia along with his long-time friend, impresario Lévon Sayan. Since 1994, he was appointed Ambassador and Permanent Delegate of Armenia to UNESCO until his death in 2018. In 2008, he was granted Armenian citizenship and was appointed ambassador of Armenia to Switzerland the following year, as well as Armenia's permanent delegate to the United Nations at Geneva.\n\nOne of France's most popular and enduring singers, he was dubbed France's Frank Sinatra, while music critic Stephen Holden described Aznavour as a \"French pop deity\"."
     },
     {
       "id": "05-22-1920-083cfa59",
@@ -1134,7 +1234,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Thomas Gold (May 22, 1920 – June 22, 2004) was an Austrian-born astrophysicist, who also held British and American citizenship. He was a professor of astronomy at Cornell University, a member of the U.S. National Academy of Sciences, and a Fellow of the Royal Society (London). Gold was one of three young Cambridge scientists who in 1948 proposed the now mostly abandoned \"steady state\" hypothesis of the universe. Gold's work crossed boundaries of academic and scientific disciplines, into biophysics, astronomy, aerospace engineering, and geophysics."
     },
     {
       "id": "05-22-1919-c7056c12",
@@ -1155,7 +1257,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Paul Emile François Henri Vanden Boeynants (Dutch: [ˈpʌul vɑndə (m) ˈbuinɑnts], French: [pɔl vandən bujnants]; 22 May 1919 – 9 January 2001) was a Belgian politician. He served as the prime minister of Belgium for two brief periods (1966–68 and 1978–79)."
     },
     {
       "id": "05-22-1916-4f68005c",
@@ -1176,7 +1280,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "The British Army during the First World War fought the largest and most costly war in its long history. Unlike the French and German Armies, the British Army was made up exclusively of volunteers, as opposed to conscripts, at the beginning of the conflict. Furthermore, the British Army was considerably smaller than its French and German counterparts. During the First World War, there were four distinct British armies. The first comprised approximately 247,000 soldiers of the regular army, over half of whom were posted overseas to garrison the British Empire, supported by some 210,000 reserves and a potential 60,000 additional reserves.\n\nThis component formed the backbone of the British Expeditionary Force (BEF), which was formed for service in France and became known as the Old Contemptibles. The second army was provided by the approximately 246,000-strong Territorial Force, initially allocated to home defence but used to reinforce the BEF after the regular army suffered heavy losses in the opening battles of the war. The third army was Kitchener's Army, which was composed of men who answered Lord Kitchener's call for volunteers in 1914–1915 and went into action at the Battle of the Somme in 1916. The fourth army was the reinforcement of existing formations with conscripts after the introduction of compulsory service in January 1916."
     },
     {
       "id": "05-22-1915-60b3a614",
@@ -1197,7 +1303,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Lassen Peak, commonly referred to as Mount Lassen, is a 10,457-foot (3,187 m) lava dome volcano in Lassen Volcanic National Park in Northern California. Located in the Shasta Cascade region above the northern Sacramento Valley, it is the southernmost active volcano in the Cascade Range of the Western United States, and part of the Cascade Volcanic Arc stretching from southwestern British Columbia to Northern California. It supports many flora and fauna among its diverse habitats, which reach high elevations and are subject to frequent snowfall.\n\nLassen Peak has a volume of 0.6 cu mi (2.5 km3), making it the largest lava dome on Earth with a peak elevation of 10,457 feet (3,187 m). The volcano arose from the former northern flank of now-eroded Mount Tehama about 27,000 years ago, from a series of eruptions over the course of a few years. The mountain has been significantly eroded by glaciers over the last 25,000 years, and is now covered in talus deposits.\n\nOn May 22, 1915, a powerful explosive eruption at Lassen Peak devastated nearby areas, and spread volcanic ash as far as 280 mi (450 km) to the east. This explosion was the most powerful in a series of eruptions from 1914 through 1917. Lassen Peak and Mount St. Helens in Washington were the only two volcanoes within the contiguous United States to erupt during the 20th century."
     },
     {
       "id": "05-22-1915-fa396e32",
@@ -1218,7 +1326,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "A multi-train rail crash occurred on 22 May 1915 outside the Quintinshill signal box near Gretna Green in Dumfriesshire, Scotland. It resulted in the deaths of over 200 people and remains the worst rail disaster in British history.\n\nThe Quintinshill signal box controlled two passing loops, one on each side of the double-track Caledonian Main Line linking Glasgow and Carlisle (part of the West Coast Main Line). At the time of the accident, both passing loops were occupied with goods trains, and a northbound local passenger train was standing on the southbound main line.\n\nThe first collision occurred when a southbound troop train travelling from Larbert to Liverpool collided with the stationary local train. A minute later the wreckage was struck by a northbound sleeping car express train travelling from London Euston to Glasgow Central. Gas from the Pintsch gas lighting system of the old wooden carriages of the troop train ignited, starting a fire which soon engulfed all five trains."
     },
     {
       "id": "05-22-1912-5d218fac",
@@ -1234,7 +1344,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Herbert Charles Brown (22 May 1912 – 19 December 2004) was an American chemist and recipient of the 1979 Nobel Prize in Chemistry for his work with organoboranes."
     },
     {
       "id": "05-22-1905-0d0ceebf",
@@ -1255,7 +1367,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Abdülhamid II or Abdul Hamid II (Ottoman Turkish: عبد الحميد ثانی, romanized: Abd ul-Hamid-i s̱ānī; Turkish: II. Abdülhamid; 21 September 1842 – 10 February 1918) was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state. He oversaw a period of decline with rebellions (particularly in the Balkans), and presided over an unsuccessful war with the Russian Empire (1877–78), the loss of Egypt, Cyprus, Bulgaria, Serbia, Montenegro, Tunisia, and Thessaly from Ottoman control (1877–1882), followed by a successful war against Greece in 1897, though Ottoman gains were tempered by subsequent Western European intervention.\n\nElevated to power in the wake of the 1876 Ottoman coup d'état, he promulgated the Ottoman Empire's first constitution, a sign of the progressive thinking that marked his early rule. But his enthronement came in the context of the Great Eastern Crisis, which began with the Empire's default on its loans, uprisings by Christian Balkan minorities, and a war with the Russian Empire. At the end of the crisis, Ottoman rule in the Balkans and its international prestige were severely diminished, and the Empire lost its economic sovereignty as its finances came under the control of the Great Powers through the Ottoman Public Debt Administration."
     },
     {
       "id": "05-22-1901-7a07a283",
@@ -1276,7 +1390,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Maurice Joseph Tobin (May 22, 1901 – July 19, 1953) was an American politician serving as 46th mayor of Boston, the 56th governor of Massachusetts and 6th United States secretary of labor. He was a member of the Democratic Party and a liberal that supported the New Deal and Fair Deal programs, and was outspoken in his support for labor unions. However, he had little success battling against the conservative majorities in the Massachusetts legislature, and the U.S. Congress."
     },
     {
       "id": "05-22-1901-f9a2f038",
@@ -1297,7 +1413,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Gaetano Bresci (11 November 1869 – 22 May 1901) was an Italian anarchist who assassinated King Umberto I of Italy. His experience working as a young weaver led him to the conclusion that he had faced exploitation in the workplace, which attracted him to anarchism. Bresci emigrated to the United States, where he became involved with other Italian immigrant anarchists in Paterson, New Jersey. News of the Bava Beccaris massacre motivated him to return to Italy, where he planned to assassinate Umberto in response. Local police knew of his return but did not mobilize. Bresci killed the king in July 1900 during Umberto's scheduled appearance in Monza amid a sparse police presence.\n\nThe government of Italy suspected that Bresci had been a part of a conspiracy, but no evidence was found to indicate that others were involved. He was consequently sentenced to life imprisonment for murder and confined on Santo Stefano Island in Latina, Lazio, where he was found dead of an apparent suicide within the year. After his death, Bresci gained the status of a martyr within the Italian anarchist movement, who defended his regicidal act. Bresci inspired some anarchists to carry out their own acts of propaganda by deed, most prominently Leon Czolgosz's assassination of United States President William McKinley."
     },
     {
       "id": "05-22-1900-71532fe6",
@@ -1318,7 +1436,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Juan Nepomuceno Arvizu Santelices (known as Juan Arvizu; May 22, 1900 – November 19, 1985), was an acclaimed lyric tenor in Mexico and a noted interpreter of the Latin American bolero and tango on the international concert stage, on the radio and in film. He was widely noted for his interpretations of the works of Agustin Lara and María Grever and was nicknamed \"The Tenor With the Silken Voice\"."
     },
     {
       "id": "05-22-1879-ce3c3e22",
@@ -1339,7 +1459,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Symon Vasyliovych Petliura (22 May [O.S. 10 May] 1879 – 25 May 1926) was a Ukrainian revolutionary, politician and journalist. He was the Supreme Commander of the Ukrainian People's Army (UNA) and led the Ukrainian People's Republic during the Ukrainian War of Independence, a part of the wider Russian Civil War.\n\nPetliura was born to a family of Cossack heritage in Poltava. From an early age he embraced socialism and Ukrainian nationalism, which he advocated through his highly prolific career as a journalist. After the 1917 February Revolution overthrew the Tsarist monarchy, the Ukrainian People's Republic was proclaimed and Petliura was elected head of its military. The Republic was briefly interrupted by the pro-German Ukrainian State, but in late 1918 Petliura, along with other members of the socialist Directorate of Ukraine, organised a revolt and overthrew the regime, restoring the Republic. He became the leader of the Directorate in early 1919, after the Bolsheviks invaded Ukraine and captured its capital. Facing imminent defeat, Petliura entered an alliance with Józef Piłsudski's Poland. The Polish–Soviet War concluded with Poland remaining independent and gaining some Ukrainian and Belarusian lands, while most of Ukraine remained under Soviet control, forcing Petliura into exile. He initially directed the government-in-exile from Poland, but eventually settled in Paris."
     },
     {
       "id": "05-22-1874-5c606a64",
@@ -1360,7 +1482,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Giuseppe Fortunino Francesco Verdi (VAIR-dee; 9 or 10 October 1813 – 27 January 1901) was an Italian composer best known for his operas. He was born near Busseto, a small town in the modern province of Parma, to a family of moderate means, receiving a musical education with the help of a local patron named Antonio Barezzi.\n\nVerdi came to dominate the Italian opera scene after the era of Gioachino Rossini, Vincenzo Bellini, and Gaetano Donizetti, whose works significantly influenced him. He was also strongly influenced by the French Grand opera style, particularly Giacomo Meyerbeer and Gaspare Spontini.\n\nIn his early operas, Verdi demonstrated sympathy with the Risorgimento movement which sought the unification of Italy. He also served briefly as an elected politician. The chorus \"Va, pensiero\" from his early opera Nabucco (1842), and similar choruses in later operas, were much in the spirit of the unification movement, and the composer himself became esteemed as a representative of these ideals. Macbeth (1847) has been called his first masterpiece."
     },
     {
       "id": "05-22-1874-21a76da9",
@@ -1381,7 +1505,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Daniël François Malan (22 May 1874 – 7 February 1959) was a South African politician who served as the fourth prime minister of South Africa from 1948 to 1954. The National Party implemented the system of apartheid, which enforced racial segregation laws, during his tenure as prime minister."
     },
     {
       "id": "05-22-1872-0cc00f5d",
@@ -1402,7 +1528,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The Reconstruction era, often simply called Reconstruction, was a period in United States history that followed the American Civil War (1861–1865) and was dominated by the legal, social, and political challenges of the abolition of slavery and federal control over, and reintegration of, the former Confederate States into the United States. Three amendments were added to the United States Constitution to grant citizenship and equal civil rights to the newly freed slaves. To circumvent these, former Confederate states imposed poll taxes and literacy tests and sought to intimidate and control the Black population and discourage or prevent them from voting.\n\nThroughout the war, the Union was confronted with the issue of how to administer captured areas and handle slaves escaping to Union lines. The United States Army played a vital role in establishing a free labor economy in the South, protecting freedmen's rights and creating educational and religious institutions. Despite its reluctance to interfere with slavery, Congress passed the Confiscation Acts to seize Confederates' slaves, providing a precedent for President Abraham Lincoln to issue the Emancipation Proclamation. Congress established a Freedmen's Bureau to provide much-needed food and shelter to the newly freed slaves. As it became clear the Union would win, Congress debated the process for readmission of seceded states."
     },
     {
       "id": "05-22-1863-6bb64f92",
@@ -1423,7 +1551,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "05-22-1859-09cf5d6a",
@@ -1444,7 +1574,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Tsubouchi Shōyō (坪内 逍遥; May 22, 1859 – February 28, 1935) was a Japanese author, critic, playwright, translator, editor, educator, and professor at Waseda University. He has been referred to as a seminal figure in Japanese drama."
     },
     {
       "id": "05-22-1858-1e4e4f60",
@@ -1465,7 +1597,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Belmiro Barbosa de Almeida (22 May 1858 –12 June 1935) was a Brazilian painter, illustrator, sculptor and caricaturist. He is the Patron of the 39th chair of the Brazilian Academy of Fine Arts."
     },
     {
       "id": "05-22-1856-20c527c8",
@@ -1486,7 +1620,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The United States House of Representatives is a chamber of the bicameral United States Congress; it is the lower house, with the United States Senate being the upper house. Together, the House and Senate have the authority under Article One of the Constitution of the United States in enumerated matters to pass or defeat federal legislation, known as bills. Those that are also passed by the Senate are sent to the president for signature or veto. The House's exclusive powers include initiating all revenue bills, impeaching federal officers, and electing the president if no candidate receives a majority of votes in the Electoral College.\n\nMembers of the House serve a fixed term of two years, with each seat up for election before the start of the next Congress. Special elections may occur in the case of a vacancy. The House's composition was established by Article One of the United States Constitution. The House is composed of representatives who, pursuant to the Uniform Congressional District Act, sit in single member congressional districts allocated to each state on the basis of population as measured by the United States census, provided that each state gets at least one representative. Since its inception in 1789, all representatives have been directly elected."
     },
     {
       "id": "05-22-1849-2f463e26",
@@ -1507,7 +1643,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Abraham Lincoln (February 12, 1809 – April 15, 1865) was the 16th president of the United States, from 1861 until his assassination in 1865. He led the United States through the American Civil War, defeating the Confederacy and playing a major role in the abolition of slavery.\n\nBorn in a one-room log cabin in Kentucky, Lincoln was raised on the frontier. He was self-educated and became a lawyer, Illinois state legislator, and U.S. representative. Angered by the Kansas–Nebraska Act of 1854, which opened the territories to slavery, he became a leader of the new Republican Party. He reached a national audience in the 1858 Senate campaign debates against Stephen A. Douglas. Lincoln won the 1860 presidential election, becoming the first Republican president. His victory prompted a majority of the slave states to begin seceding and form the Confederate States. A month after Lincoln assumed the presidency, Confederate forces attacked Fort Sumter, starting the Civil War.\n\nAs a moderate Republican, Lincoln had to navigate conflicting political opinions from contentious factions during the war effort. He closely supervised the Union's strategy and tactics, including the selection of generals and the implementation of a naval blockade of Southern ports."
     },
     {
       "id": "05-22-1846-e7cb47d3",
@@ -1528,7 +1666,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Rita Cetina Gutiérrez (22 May 1846 – 11 October 1908) was a 19th-century Mexican educator, writer, and feminist who promoted women's education in Mérida, Yucatán. She helped found a literary society, a periodical, and a school with Gertrudis Tenorio Zavala and Cristina Farfán. All three were called La Siempreviva (transl. 'Liveforever'). She also taught at and served as director of the La Siempreviva school.\n\nIn 1877, Cetina left her position at the La Siempreviva school to serve as director of the Girls' Literary Institute, a public school for girls. Two years later, she returned to the La Siempreviva school. Several years after that, she returned once again to the Institute, where she faced many difficulties, including budget cuts and criticism from the state government for teaching pedagogy and natural science. She eventually retired from teaching due to poor health.\n\nCetina's literary output included poetry and fiction. Her poetry was published in many local journals and newspapers, sometimes under the pen name \"Cristobela\". Due to the nationalist themes of many of her poems, she has been called the \"cantora de la patria\" (transl. 'singer of the homeland'). She also wrote short stories, plays, and a single novel, Julia, which was one of the first novels ever to be published by a Mexican woman."
     },
     {
       "id": "05-22-1833-52850c03",
@@ -1549,7 +1689,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Manuel Ruiz Zorrilla (22 March 1833 – 13 June 1895) was a Spanish politician. He served as Prime Minister of Spain for a little over ten weeks, in the summer of 1871, and again for eight months, between June 1872 and February 1873."
     },
     {
       "id": "05-22-1826-a4a59706",
@@ -1570,7 +1712,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "HMS Beagle was a Cherokee-class 10-gun brig-sloop of the Royal Navy, one of more than 100 ships of this class. The vessel, constructed at a cost of £7,803, was launched on 11 May 1820 from the Woolwich Dockyard on the River Thames. Later reports say the ship took part in celebrations of the coronation of George IV, passing under the old London Bridge, and was the first rigged man-of-war afloat upriver of the bridge. There was no immediate need for Beagle, so she \"lay in ordinary\", moored afloat but without masts or rigging. She was then adapted as a survey barque and took part in three survey expeditions.\n\nThe second voyage of HMS Beagle is notable for carrying the recently graduated naturalist Charles Darwin around the world. While the survey work was carried out, Darwin travelled and researched geology, natural history and ethnology onshore. He gained fame by publishing his diary journal, best known as The Voyage of the Beagle, and his findings played a pivotal role in the formation of his scientific theories on evolution and natural selection."
     },
     {
       "id": "05-22-1819-50445f36",
@@ -1591,7 +1735,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "SS Savannah was an American hybrid sailing ship/sidewheel steamer built in 1818. She was the first steamship to cross the Atlantic Ocean, transiting mainly under sail power from May to June 1819. In spite of this historic voyage, the great space taken up by her large engine and its fuel at the expense of cargo, and the public's anxiety over embracing her revolutionary steam power, kept Savannah from being a commercial success as a steamship. Originally laid down as a sailing packet, she was, following a severe and unrelated reversal of the financial fortunes of her owners, converted back into a sailing ship shortly after returning from Europe.\n\nSavannah was wrecked off Long Island, New York in 1821. No other American-owned steamship would cross the Atlantic for almost thirty years after Savannah's pioneering voyage. Two British sidewheel steamships, Brunel's SS Great Western and Menzies' SS Sirius, raced to New York in 1838, both voyages being made under steam power alone."
     },
     {
       "id": "05-22-1816-04ceb3ae",
@@ -1612,7 +1758,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "The Ely and Littleport riots occurred between 22 and 24 May 1816 in the Isle of Ely, Cambridgeshire, caused by high unemployment and rising grain costs, similar to the general unrest which spread throughout England following the Napoleonic Wars.\n\nThe Littleport riot broke out when a group of residents met at The Globe Inn. Fuelled by alcohol, they left the inn and began intimidating wealthier Littleport residents, demanding money and destroying property. The riot spread to Ely where magistrates attempted to calm the protests by ordering poor relief and fixing a minimum wage. The following day, encouraged by Lord Liverpool's government, a militia of the citizens of Ely, led by Sir Henry Bate Dudley and backed by the 1st The Royal Dragoons, rounded up the rioters. In the ensuing altercation at The George and Dragon in Littleport, a trooper was injured, one rioter was killed, and at least one went on the run.\n\nEdward Christian, brother of Fletcher Christian, had been appointed Chief Justice of the Isle of Ely in 1800 by the Bishop of Ely. As the Chief Justice, Christian was entitled to try the rioters alone. The government, in this case via the Home Secretary, Lord Sidmouth, nevertheless appointed a Special Commission, consisting of Justice Abbott and Justice Burrough. The rioters were tried in the assizes at Ely during the week commencing 17 June 1816."
     },
     {
       "id": "05-22-1811-b86077f5",
@@ -1633,7 +1781,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Henry Pelham Fiennes Pelham-Clinton, 5th Duke of Newcastle-under-Lyne, (22 May 1811 – 18 October 1864), styled Earl of Lincoln before 1851, was a British politician and aristocrat."
     },
     {
       "id": "05-22-1809-c0824e82",
@@ -1654,7 +1804,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "In the Battle of Aspern–Essling (21–22 May 1809), Napoleon crossed the Danube near Vienna, but the French and their allies were attacked and forced back across the river by the Austrians under Archduke Charles. It was the first time Napoleon had been personally defeated in a major battle, as well as his first battle defeat in 10 years since the siege of Acre, and his first battle defeat as head of state, although he did suffer a tactical defeat in the Battle of Caldiero and in the Second Battle of Bassano. Archduke Charles drove out the French but fell short of destroying their army. The French lost approximately 23,000 men, including one of Napoleon's ablest field commanders and closest friends, Marshal Jean Lannes."
     },
     {
       "id": "05-22-1804-ac47b6a4",
@@ -1675,7 +1827,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Lewis and Clark Expedition, also known as the Corps of Discovery Expedition, was the United States expedition to cross the newly acquired western portion of the country after the Louisiana Purchase. The Corps of Discovery was a select group of U.S. Army and civilian volunteers under the command of Captain Meriwether Lewis and his close friend Second Lieutenant William Clark. Clark, along with 30 others, set out from Camp Dubois (Camp Wood), Illinois, on May 14, 1804, met Lewis and ten other members of the group in St. Charles, Missouri, then went up the Missouri River. The expedition crossed the Continental Divide of the Americas near the Lemhi Pass, eventually coming to the Columbia River, and the Pacific Ocean in 1805. The return voyage began on March 23, 1806, at Fort Clatsop, Oregon, ending six months later on September 23.\n\nPresident Thomas Jefferson commissioned the expedition, shortly after the Louisiana Purchase of 1803, to explore and detail as much of the new territory as possible. Furthermore, he wished to find a practical travel route across the western half of the continent—directly avoiding the hot and desolate desert southwest—and to establish an American presence in the new lands before European powers attempted to establish claims of their own."
     },
     {
       "id": "05-22-1795-e7bc9c04",
@@ -1696,7 +1850,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Ewald Friedrich Graf von Hertzberg (2 September 1725 – 22 May 1795) was a Prussian statesman."
     },
     {
       "id": "05-22-1783-eba98cbe",
@@ -1717,7 +1873,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "William Sturgeon (22 May 1783 – 4 December 1850) was an English electrical engineer and inventor who made the first electromagnet and the first practical electric motor."
     },
     {
       "id": "05-22-1782-e88de7ba",
@@ -1738,7 +1896,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Hirose Tanso (広瀬 淡窓; 22 May 1782 – 28 November 1856) was a neo-Confucian scholar, teacher and writer in late Edo Period Japan."
     },
     {
       "id": "05-22-1715-7515c955",
@@ -1759,7 +1919,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "François-Joachim de Pierre de Bernis, comte de Lyonnais (22 May 1715 – 3 November 1794) was a French cardinal and diplomat. He was the sixth member elected to occupy Seat 3 of the Académie française in 1744. Bernis was a prominent figure in the autobiography of Giacomo Casanova, Histoire de ma vie (Story of My Life), starting from the chapter on \"Convent Affairs\"."
     },
     {
       "id": "05-22-1665-a77f4bd2",
@@ -1780,7 +1942,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Count Magnus Stenbock (22 May 1665 – 23 February 1717) was a Swedish field marshal (Fältmarskalk) and Royal Councillor. A commander of the Carolean Army during the Great Northern War, he was a prominent member of the Stenbock family. He studied at Uppsala University and joined the Swedish Army during the Nine Years' War, participating in the Battle of Fleurus in 1690. After the battle, he was appointed lieutenant colonel, entered Holy Roman service as Adjutant General, and married Eva Magdalena Oxenstierna, daughter of statesman Bengt Gabrielsson Oxenstierna. Returning to Swedish service he received colonelcy of a regiment in Wismar, and later became colonel of the Kalmar and then Dalarna regiments.\n\nDuring the Great Northern War, Stenbock served under King Charles XII in his military campaigns in the Baltic and Polish fronts. As director of the General War Commissariat, Stenbock collected substantial funds and supplies for the maintenance of the Swedish army, earning the admiration of Charles XII. In 1705, he was appointed general of the infantry and Governor General of Scania. As acting governor, Stenbock displayed his administrative skills and organized Scania's defense against an invading Danish army, which he defeated at the Battle of Helsingborg in 1710."
     },
     {
       "id": "05-22-1629-f8ccb60a",
@@ -1801,7 +1965,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Albrecht Wenzel Eusebius von Wallenstein, Duke of Friedland (24 September 1583 – 25 February 1634), also von Waldstein (Czech: Albrecht Václav Eusebius z Valdštejna), was a Bohemian military leader, statesman and a major figure of the Thirty Years' War, fighting on the Catholic side as supreme commander of the armies of Holy Roman Emperor Ferdinand II. His successful martial career made him one of the richest and most influential men in the Holy Roman Empire by the time of his death. He is considered one of the most important military leaders produced by the early modern period.\n\nWallenstein was born in the Kingdom of Bohemia into a poor Czech Protestant noble family, affiliated with the Utraquist Hussites. He acquired a multilingual university education across Europe and converted to Catholicism in 1606. A marriage in 1609 to the wealthy widow of a Bohemian landowner gave him access to considerable estates and wealth after her death at an early age in 1614. Three years later, Wallenstein embarked on a career as a mercenary by raising forces for the Holy Roman Emperor in the Uskok War against the Republic of Venice.\n\nWallenstein fought for the Catholics in the Protestant Bohemian Revolt of 1618 and was awarded estates confiscated from the rebels after their defeat at White Mountain in 1620."
     },
     {
       "id": "05-22-1520-d8bb4018",
@@ -1822,7 +1988,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "The Massacre in the Great Temple, also called the Toxcatl Massacre, or the Alvarado Massacre, was an event on 22 May 1520, in the Mexica, also known as the Aztec, capital of Tenochtitlan during the Spanish conquest of the Aztec Empire, in which the celebration of the Feast of Toxcatl ended in a massacre of Mexica elites.\n\nIn late April of 1520, Cuban Governor Diego Velázquez de Cuéllar ordered Spanish conquistador Pánfilo de Narváez to arrest Hernán Cortés while he was in Tenochtitlan. Cortés heard about Narváez coming from Cuba, so he and some of his army left the city of Tenochtitlan to fight them. Before he departed, he entrusted one of his captains, Pedro de Alvarado, with governing both the Spanish and Mexica. During his absence, the Mexica emperor Moctezuma, also known as Montezuma, asked Alvarado for permission to celebrate the festival of Toxcatl, a Mexica festivity in honor of Tezcatlipoca, one of their main gods. Moctezuma had previously gotten authorization to celebrate the festival of Toxcatl from Cortés. However, Alvarado suspected that the Mexica were using Toxcatl as cover for a rebellion against the Spaniards. After the festivities had started, Alvarado turned on the Mexica, killing performers, spectators, and nobles celebrating inside Tenochtitlan's Great Temple."
     },
     {
       "id": "05-22-1490-7654af55",
@@ -1843,7 +2011,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Edmund Grey, 1st Earl of Kent, KB (26 October 1416 – 22 May 1490) was an English administrator, nobleman and magnate, and the son of Sir John Grey, KG and Constance Holland. His main residence was at Wrest near Silsoe, Bedfordshire."
     },
     {
       "id": "05-22-1455-5f9d6224",
@@ -1864,7 +2034,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The Wars of the Roses, known at the time and in the following centuries as the Civil Wars, were a series of armed confrontations, machinations, battles and campaigns fought for control of the English throne from 1455 to 1487. The conflict was fought between supporters of the House of York (whose emblem was a white rose) and the House of Lancaster (whose emblem, by 1485, was a red rose), two rival cadet branches of the royal House of Plantagenet. The conflict resulted in the end of Lancaster's male line in 1471, leaving the Tudor family to inherit, through the female line, the Lancaster claim to the throne. The conflict was largely brought to an end upon the union of the two houses through marriage, creating the Tudor dynasty that would subsequently rule England.\n\nThe Wars of the Roses were rooted in English socio-economic troubles caused by the Hundred Years' War (1337–1453) with France, as well as the quasi-military bastard feudalism resulting from the powerful duchies created by King Edward III (died 1377). The mental instability of the House of Lancaster's King Henry VI (first reign: 1422 to 1461) revived his cousin Richard of York, 3rd Duke of York's interest in a claim to the throne. Warfare began in 1455 with York's capture of Henry at the First Battle of St Albans, upon which York was appointed Lord Protector by Parliament."
     },
     {
       "id": "05-22-1455-7f364ea1",
@@ -1885,7 +2057,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Thomas Clifford, 8th Baron de Clifford, also 8th Lord of Skipton (25 March 1414 – 22 May 1455), was the elder son of John, 7th Baron de Clifford, and Elizabeth Percy."
     },
     {
       "id": "05-22-1377-db7dc307",
@@ -1906,7 +2080,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Pope Gregory XI (Latin: Gregorius XI; born Pierre Roger de Beaufort; c. 1329 – 27 March 1378) was head of the Catholic Church from 30 December 1370 to his death, in March 1378. He was the seventh and last Avignon pope and the most recent French pope. In 1377, Gregory XI returned the papal court to Rome, ending nearly 70 years of papal residency in Avignon, in modern-day France. His death was swiftly followed by the Western Schism involving two Avignon-based antipopes."
     },
     {
       "id": "05-22-1370-854cc41c",
@@ -1927,7 +2103,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "The Brussels massacre was an antisemitic episode in Brussels (then within the Duchy of Brabant) in 1370 in connection with an alleged host desecration at the Brussels synagogue. In May 1370, a number of Jews, variously given as six or about twenty, were executed or otherwise killed, while the rest of the small community was banished. Many Jews from then on migrated further east to both modern day Germany and the Polish–Lithuanian Commonwealth.\n\nThe supposedly recovered hosts became objects of veneration for local Christians as the Sacrament of Miracle. The cult survived until after the Second World War and the Holocaust, after which its antisemitic elements pushed the local church to derecognise it. It was claimed that the hosts had been stabbed by Jews and had miraculously shed blood, but been otherwise unharmed. The reliquary (without the hosts) is currently preserved in the cathedral's treasury (the hosts may have been present inside it as late as the year 2000)."
     },
     {
       "id": "05-22-1310-500e3b07",
@@ -1948,7 +2126,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Saint Humility (Latin: Humilitas; Italian: Umiltà) (c. 1226 – 22 May 1310), known as Saint Roxanne (Italian: Santa Rosanna) was the founder of the Vallumbrosan Nuns."
     },
     {
       "id": "05-22-0-c51c5a7c",
@@ -1968,7 +2148,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Abolitionism, or the abolitionist movement, is the political movement to end slavery and liberate enslaved individuals around the world. It gained momentum in the western world in the late 18th and 19th centuries.\n\nThe first country to fully outlaw slavery was France in 1315, though it was later used in its colonies. The first country to abolish and punish slavery for indigenous people was Spain with the New Laws in 1542.\n\nUnder the actions of Toyotomi Hideyoshi, chattel slavery was abolished across Japan since 1590, though other forms of forced labor were used during World War II. The first and only country to self-liberate from slavery was a former French colony, Haiti, as a result of the Revolution of 1791–1804. The British abolitionist movement began in the late 18th century, and the 1772 Somersett case established that slavery did not exist in English law. In 1807, the slave trade was made illegal throughout the British Empire, though existing slaves in British colonies were not liberated until the Slavery Abolition Act 1833. In the United States, Pennsylvania and Vermont were the first states to abolish slavery, Vermont in 1777 and Pennsylvania in 1780 (Vermont did not join the Union until 1791). By 1804, the rest of the northern states had abolished slavery, but it remained legal in southern states."
     },
     {
       "id": "05-22-0-4e94a4d8",
@@ -1983,7 +2165,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "The Aromanian National Day (Aromanian: Dzua Natsionalã a Armãnjilor) is the national day of the Aromanians, an ethnic group of the Balkans scattered in Albania, Bulgaria, Greece, North Macedonia, Romania and Serbia. It is normally celebrated by Aromanians from various countries in which they are native and also by the Aromanian diaspora, but many Aromanians of Greece do not observe it.\n\nAs Aromanian associations and organizations declared in 1991, its day of observation is 23 May, as this was the day in which it was announced that the Sultan of the Ottoman Empire Abdul Hamid II had recognized the Ullah millet (\"Vlach millet\") for the Aromanians a day earlier on 22 May 1905. This day for the announcement of its recognition may have been chosen because it coincided with the day of the anniversary of the Romanian Declaration of Independence at the time. The creation of the Ullah millet was achieved with the help of Romania and external powers, notably Austria-Hungary and the German Empire, and it granted the Aromanians the right to have their own churches and to have more autonomy over education. Due to the importance of the recognition itself, the holiday is sometimes celebrated on 22 May instead."
     },
     {
       "id": "05-22-0-7494d8fc",
@@ -2003,7 +2187,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Saints Castus and Emilius (died 250 AD) are venerated as saints and martyrs by the Eastern Orthodox and Roman Catholic Churches.\n\nThey are mentioned by St. Cyprian as having been martyred sometime during the Decian persecution, and were praised by Augustine of Hippo. When they were imprisoned, Castus and Emilius denied that they were Christians under torture and were released. When they were arrested a second time, they refused to abjure Christianity and were burned to death. Their feast day is May 22."
     },
     {
       "id": "05-22-0-4f49d357",
@@ -2018,7 +2204,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Harvey Milk Day is organized by the Harvey Milk Foundation and celebrated each year on May 22, especially in California, in memory of Harvey Milk, a gay rights activist who was assassinated in 1978. Milk was a prominent gay activist during the 20th century. He ran for office three times before becoming the first openly gay person elected to California public office, where he served as a San Francisco city supervisor. Harvey Milk Day came about as a day to remember and teach about Milk's life and his work to stop discrimination against the LGBTQIA+ community."
     },
     {
       "id": "05-22-0-21552e33",
@@ -2038,7 +2226,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "The International Day for Biological Diversity (or World Biodiversity Day) is a United Nations–sanctioned international day for the promotion of biodiversity issues. It is currently held on May 22.\n\nThe International Day for Biological Diversity falls within the scope of the UN Post-2015 Development Agenda's Sustainable Development Goals. In this larger initiative of international cooperation, the topic of biodiversity concerns stakeholders in sustainable agriculture; desertification, land degradation and drought; water and sanitation; health and sustainable development; energy; science, technology and innovation, knowledge-sharing and capacity-building; urban resilience and adaptation; sustainable transport; climate change and disaster risk reduction; oceans and seas; forests; vulnerable groups including indigenous peoples; and food security. The critical role of biodiversity in sustainable development was recognized in a Rio+20 outcome document, “The World We Want: A Future for All”.\n\nFrom its creation by the Second Committee of the UN General Assembly in 1993 until 2000, it was held on December 29 to celebrate the day the Convention on Biological Diversity went into effect."
     },
     {
       "id": "05-22-0-cad30695",
@@ -2058,7 +2248,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "The culture of Sri Lanka mixes modern elements with traditional aspects and is known for its regional diversity. Sri Lankan culture has long been influenced by the heritage of Theravada Buddhism and the religion's legacy is particularly strong in Sri Lanka below the northern region. South Indian cultural influences are especially pronounced in the northernmost reaches of the country. The history of colonial occupation has also left a mark on Sri Lanka's identity, with Portuguese, Dutch, and British elements having intermingled with various traditional facets of Sri Lankan culture. Culturally, Sri Lanka possesses strong links to both India and Southeast Asia. For over 5000 years, India and Sri Lanka have nurtured a legacy of historical, cultural, religious, spiritual, and linguistic connections.\n\nThe country has a rich artistic tradition, with distinct creative forms that encompass music, dance, and the visual arts. Sri Lankan culture is internationally associated with cricket, a distinct cuisine, an indigenous holistic medicine practice, religious iconography such as the Buddhist flag, and exports such as tea, cinnamon, and gemstones, as well as a robust tourism industry. Sri Lanka has longstanding ties with the Indian subcontinent that can be traced back to prehistory."
     },
     {
       "id": "05-22-0-ec7c8498",
@@ -2078,7 +2270,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "The Translation of the Relics of Saint Nicholas from Myra to Bari is a religious and folk holiday among the East Slavs and, to a lesser extent, the South Slavs and Eastern Romance peoples. It is celebrated on May 9 each year. For Old (Julian) Calendar churches, May 9 falls on May 22 of the New (Gregorian) Calendar. The feast commemorates the translation (movement) of the relics of Saint Nicholas from Myra (in present-day Turkey) to Bari, on the Italian Peninsula. To this day, the relics remain at the Basilica of Saint Nicholas."
     },
     {
       "id": "05-22-0-3fecc1bb",
@@ -2098,7 +2292,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "National Maritime Day is a United States federal observance created to recognize the maritime industry. It is observed on May 22, the date in 1819 that the American steamship Savannah set sail from Savannah, Georgia on the first ever transoceanic voyage under steam power. The holiday was created by the United States Congress on May 20, 1933.\n\nOn May 22, 2002, the Military Sealift Command observed National Maritime Day with a memorial service held in Washington, DC. Rear Adm. David L. Brewer III, Commander, Military Sealift Command, and Gordon R. England, Secretary of the Navy, tossed a wreath into the Anacostia River at the Washington Navy Yard in honor of fallen mariners.\n\nIn 2013, National Maritime Day was celebrated with family picnics and boat tours at the Port of San Diego, and with maritime career fairs in Seattle and the Port of Baltimore, as well as with traditional memorial ceremonies."
     },
     {
       "id": "05-22-0-03b31674",
@@ -2118,7 +2314,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Unity Day of Yemen (also called National Unity Day, National Day, Republic Day, National Day of the Republic of Yemen; Arabic: اليوم الوطني للجمهورية اليمنية) is a Yemeni national holiday held on 22 May. It commemorates the unification of North Yemen and South Yemen, which took place on this date in 1990. On this day, the president makes a speech broadcast on television and radio, and awards state decorations and orders to Yemeni citizens."
     },
     {
       "id": "05-22-0-d8503e54",
@@ -2133,7 +2331,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "World Goth Day is an event observed annually on 22 May, defined by the World Goth Day website as \"a day where the goth scene gets to celebrate its own being, and an opportunity to make its presence known to the rest of the world.\"\n\nIt originated in the United Kingdom in 2009 as Goth Day, a smaller scale celebration of the gothic subculture inspired from the broadcasting of a special set of shows on BBC Radio 6. These shows planned to focus on various music subcultures throughout a week of May 2009, including goth music, which was aired on 22 May.\n\nUK-based goth DJ Lee Meadows a.k.a. DJ Cruel Britannia (currently known as BatBoy Slim) wrote a MySpace blog suggesting the idea of initiating a 'Goth Day' to a very positive reception. In 2010, he and London-based DJ martin oldgoth decided to take the concept global, both 'as a bit of fun' and to create an environment of positivity and unity within the goth community. An official website and social media presence were created with the aim of promoting the idea of a World Goth Day and to provide a comprehensive list of international events on or around the chosen date of 22 May. In early June John Holley stepped in to manage the official Facebook page and still does to this day.."
     }
   ]
 }

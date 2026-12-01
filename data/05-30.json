@@ -1,7 +1,7 @@
 {
   "date": "05-30",
   "display_date": "May 30",
-  "last_updated": "2026-11-24T11:20:17Z",
+  "last_updated": "2026-12-01T12:06:01Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -137,7 +137,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\n\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics. He became the president of his family's real estate business in 1971, renamed it the Trump Organization, and began acquiring and building skyscrapers, hotels, casinos, and golf courses. He launched side ventures, many licensing the Trump name, and filed for six business bankruptcies in the 1990s and 2000s. From 2004 to 2015, he hosted the reality television show The Apprentice, bolstering his reputation as a wealthy tycoon. Presenting himself as a political outsider, Trump won the 2016 presidential election against Democratic Party nominee Hillary Clinton.\n\nDuring his first presidency, Trump imposed a travel ban on seven Muslim-majority countries, expanded the Mexico–United States border wall, and enforced a family separation policy on the border. He rolled back environmental and business regulations, signed the Tax Cuts and Jobs Act, and appointed three Supreme Court justices. He withdrew the U.S. from agreements on climate and trade and started a trade war with China."
     },
     {
       "id": "05-30-2020-6a5c0cf9",
@@ -158,7 +160,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Crew Dragon Demo-2 (officially Crew Demo-2, SpaceX Demo-2, or Demonstration Mission-2) was the first crewed test flight of the Crew Dragon spacecraft. The spacecraft, named Endeavour, launched on May 30, 2020 on a Falcon 9 rocket, and carried NASA astronauts Doug Hurley and Bob Behnken to the International Space Station in the first crewed orbital spaceflight launched from the United States since the final Space Shuttle mission in 2011, and the first ever operated by a commercial provider. Demo-2 was also the first two-person orbital spaceflight launched from the United States since STS-4 in 1982. Demo-2 completed the validation of crewed spaceflight operations using SpaceX hardware and received human-rating certification for the spacecraft, including astronaut testing of Crew Dragon capabilities on orbit.\n\nDocking was autonomously controlled by the Crew Dragon, but monitored by the flight crew in case manual intervention became necessary. The spacecraft soft docked with the International Space Station on May 31, 2020, nineteen hours after launch. Following soft capture, 12 hooks were closed to complete a hard capture 11 minutes later. Hurley and Behnken worked alongside the crew of Expedition 63 for 62 days, including four spacewalks by Behnken with fellow American astronaut Chris Cassidy to replace batteries brought up by a Japanese cargo vehicle."
     },
     {
       "id": "05-30-2015-a8968265",
@@ -179,7 +183,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Joseph Robinette \"Beau\" Biden III (February 3, 1969 – May 30, 2015) was an American politician, lawyer, and Army National Guard officer who served as the 44th attorney general of Delaware from 2007 to 2015. A member of the Biden family and the Democratic Party, he was the eldest child of 46th U.S. president Joe Biden and Neilia Hunter Biden.\n\nAfter graduating from the University of Pennsylvania and Syracuse Law School, Biden joined the Delaware Army National Guard in 1995 and served as an officer in the Army Judge Advocate General's Corps, deploying to Iraq in 2008. He went on to work as a law clerk for a district judge before serving as a federal prosecutor until 2004. In 2006, Biden was elected Attorney General of Delaware. After his father's election as vice president in 2008, Biden considered running in the 2010 special election for his father's old U.S. Senate seat, but instead ran for re-election.\n\nIn April 2014, Biden announced his candidacy for the Democratic nomination for governor of Delaware in 2016. He died of glioblastoma, an aggressive form of brain cancer, in May 2015. His death generated national attention, and a portion of the 21st Century Cures Act was named the Beau Biden Cancer Moonshot initiative in his honor."
     },
     {
       "id": "05-30-2015-a77a20cd",
@@ -200,7 +206,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Lowell Tom Perry (August 5, 1922 – May 30, 2015) was an American businessman and religious leader who was a member of the Quorum of the Twelve Apostles of the Church of Jesus Christ of Latter-day Saints (LDS Church) from 1974 until his death."
     },
     {
       "id": "05-30-2012-a6659916",
@@ -221,7 +229,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The president of the Republic of Liberia is the head of state and government of Liberia. The president serves as the leader of the executive branch and as commander-in-chief of the Armed Forces of Liberia.\n\nPrior to the independence of Liberia in 1847, executive power in the Commonwealth of Liberia was held by the governor of Liberia, who was appointed by the American Colonization Society. The 1847 Constitution transferred the executive powers of the governorship to the presidency, which was largely modeled on the presidency of the United States.\n\nBetween 1847 and 1980, the presidency was exclusively held by Americo-Liberians, the original American settlers of Liberia and their descendants. The original two-party system, with the Republican Party and the True Whig Party, ended in 1878, when the election of Anthony W. Gardner marked the beginning of 102 years of one-party rule by the True Whigs. Following a coup d'état by disgruntled army NCOs and soldiers led by Samuel Doe in 1980, one-party rule of the True Whigs ended and the presidency was vacated until the election of Doe in the 1985 general election. After his overthrow and murder in 1990, the presidency was again vacated for seven years during the First Liberian Civil War and again for two years following the conclusion of the Second Liberian Civil War in 2003."
     },
     {
       "id": "05-30-2012-beeb8267",
@@ -242,7 +252,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Sir Andrew Fielding Huxley (22 November 1917 – 30 May 2012) was an English physiologist and biophysicist. He was born into the prominent Huxley family. After leaving Westminster School in central London, he went to Trinity College, Cambridge, on a scholarship, after which he joined Alan Hodgkin to study nerve impulses. Their eventual discovery of the basis for propagation of nerve impulses (called an action potential) earned them the Nobel Prize in Physiology or Medicine in 1963. They made their discovery from the giant axon of the Atlantic squid. Soon after the outbreak of the Second World War, Huxley was recruited by the British Anti-Aircraft Command and later transferred to the Admiralty. After the war he resumed research at the University of Cambridge, where he developed interference microscopy that would be suitable for studying muscle fibres.\n\nIn 1952, he was joined by a German physiologist Rolf Niedergerke. Together they discovered in 1954 the mechanism of muscle contraction, popularly called the \"sliding filament theory\", which is the foundation of our modern understanding of muscle mechanics. In 1960 he became head of the Department of Physiology at University College London. He was elected a Fellow of the Royal Society in 1955, and President in 1980."
     },
     {
       "id": "05-30-2011-6c4450a6",
@@ -263,7 +275,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Rosalyn Sussman Yalow (July 19, 1921 – May 30, 2011) was an American medical physicist, and a co-winner of the 1977 Nobel Prize in Physiology or Medicine (together with Roger Guillemin and Andrew Schally) for development of the radioimmunoassay technique. She was the second woman (after Gerty Cori), and the first American-born woman, to be awarded the Nobel Prize in Physiology or Medicine."
     },
     {
       "id": "05-30-2010-55798567",
@@ -279,7 +293,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Charles Dufferin \"Duff\" Roblin Jr. (June 17, 1917 – May 30, 2010) was a Canadian businessman and politician. He served as the 14th premier of Manitoba from 1958 to 1967. Roblin was appointed to the Senate of Canada on the advice of Prime Minister Pierre Trudeau. In the government of Brian Mulroney, he served as government leader in the Senate. He was the grandson of Sir Rodmond Roblin, who also served as Manitoba premier. His ancestor John Roblin served in the Upper Canada assembly."
     },
     {
       "id": "05-30-2009-e06b1491",
@@ -300,7 +316,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Ephraim Katzir (Hebrew: אֶפְרַיִם קָצִיר, romanized: Ep̄rayim Qaṣir; 16 May [O.S. 3 May] 1916 – 30 May 2009) was an Israeli biophysicist and Labor Party politician. He was the president of Israel from 1973 until 1978."
     },
     {
       "id": "05-30-2008-e979574e",
@@ -316,7 +334,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "TACA Flight 390 was a scheduled flight on May 30, 2008, by TACA International from San Salvador, El Salvador, to Miami, Florida, United States, with intermediate stops at Tegucigalpa and San Pedro Sula in Honduras. The aircraft, an Airbus A320, overran the runway after landing at Tegucigalpa's Toncontín International Airport and rolled out into a street, crashing into an embankment and smashing several cars in the process.\n\nEl Salvador's Civil Aviation Authority spearheaded the investigation, which attributed the accident to pilot error. The crew opted to go around after failing to stabilise their first approach. The pilots, who became increasingly frustrated due to the deteriorating weather condition and their difficult approach, misjudged the distance that they required for landing. The aircraft touched down well beyond its recommended zone. The preceding tailwind, heavy weight of the aircraft, and wet runway hindered the aircraft's deceleration during the roll, causing the aircraft to not lose speed quickly enough and eventually to run off the runway."
     },
     {
       "id": "05-30-2008-18f41e13",
@@ -337,7 +357,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "The Convention on Cluster Munitions (CCM) is an international treaty that prohibits all use, transfer, production, and stockpiling of cluster munitions, a type of explosive weapon which scatters submunitions (\"bomblets\") over an area. Additionally, the convention establishes a framework to support victim assistance, clearance of contaminated sites, risk reduction education, and stockpile destruction. The convention was adopted on 30 May 2008 in Dublin, and was opened for signature on 3 December 2008 in Oslo. It entered into force on 1 August 2010, six months after it was ratified by 30 states."
     },
     {
       "id": "05-30-2006-458a105a",
@@ -353,7 +375,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Shōhei Imamura (今村昌平, Imamura Shōhei; 15 September 1926 – 30 May 2006) was a Japanese film director. His main interest as a filmmaker lay in the depiction of the lower strata of Japanese society. A key figure in the Japanese New Wave, who continued working into the 21st century, Imamura is the only director from Japan to win two Palme d'Or awards, doing so with The Ballad of Narayama (1983) and The Eel (1997)."
     },
     {
       "id": "05-30-1998-43151272",
@@ -374,7 +398,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Nuclear weapons tests are experiments carried out to determine the performance of nuclear weapons and the effects of their explosion. Over 2,000 nuclear weapons tests have been carried out since 1945. Nuclear testing is a sensitive political issue. Governments have often performed tests to signal strength. Because of their destruction and fallout, testing has seen opposition by civilians as well as governments, with international bans having been agreed on. Thousands of tests have been performed, with most in the second half of the 20th century.\n\nThe first nuclear device was detonated as a test by the United States at the Trinity site in New Mexico on July 16, 1945, with a yield approximately equivalent to 20 kilotons of TNT. The first thermonuclear weapon technology test of an engineered device, codenamed Ivy Mike, was tested at the Enewetak Atoll in the Marshall Islands on November 1, 1952 (local date), also by the United States. The largest nuclear weapon ever tested was the Tsar Bomba of the Soviet Union at Novaya Zemlya on October 30, 1961, with the largest yield ever seen, an estimated 50–58 megatons."
     },
     {
       "id": "05-30-1994-36c252e2",
@@ -395,7 +421,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Ezra Taft Benson (August 4, 1899 – May 30, 1994) was an American farmer, federal government official, and religious leader. He served as the 15th United States Secretary of Agriculture during the entirety of both presidential terms of Dwight D. Eisenhower; he was the 13th president of the Church of Jesus Christ of Latter-day Saints (LDS Church) from 1985 until his death in 1994."
     },
     {
       "id": "05-30-1990-286e8c0b",
@@ -416,7 +444,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "The Croatian Parliament (Croatian: Hrvatski sabor) or the Sabor is the unicameral legislature of Croatia. Under the terms of the Croatian Constitution, the Sabor represents the people and is vested with legislative power. The Sabor is composed of 151 members elected to a four-year term on the basis of direct, universal and equal suffrage by secret ballot. Seats are allocated according to the Croatian Parliament electoral districts: 140 members of the parliament are elected in multi-seat constituencies. An additional three seats are reserved for the diaspora and Croats in Bosnia and Herzegovina, while national minorities have eight places reserved in parliament. The Sabor is presided over by a Speaker, who is assisted by at least one deputy speaker (usually four or five deputies).\n\nThe Sabor's powers are defined by the Constitution and they include: defining economic, legal and political relations in Croatia, preservation and use of its heritage and entering into alliances. The Sabor has the right to deploy the Croatian Armed Forces abroad, and it may restrict some constitutional rights and liberties in wartime or in cases of imminent war or following natural disasters."
     },
     {
       "id": "05-30-1989-d6954af4",
@@ -437,7 +467,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Protests led by students and workers, known in China as the June Fourth Incident, were held in Tiananmen Square in Beijing, China, from 15 April to 4 June 1989. After weeks of unsuccessful attempts between the demonstrators and the Chinese government to find a peaceful resolution, the Chinese government initiated martial law in late May and deployed troops to occupy the square on the night of 3 June in what is referred to as the Tiananmen Square massacre. The events are sometimes called the '89 Democracy Movement, the Tiananmen Square Incident, or the Tiananmen uprising. The Chinese government terms the events the political turmoil between the spring and summer of 1989.\n\nThe protests were initiated by the death of former pro-reform Chinese Communist Party (CCP) general secretary Hu Yaobang in April 1989, amid the backdrop of rapid economic development and social change in post-Mao China. The movement's goals reflected anxieties among the people and political elite about the nation's future. Common grievances at the time included inflation, corruption, dismantling of the \"iron rice bowl\" and subsequent loss of stable employment by the policy of \"xiagang\", limited preparedness of graduates for the new economy, and restrictions on political participation."
     },
     {
       "id": "05-30-1986-c3c49551",
@@ -453,7 +485,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Perry Edwin Ellis (March 3, 1940 – May 30, 1986) was an American fashion designer who founded his eponymous sportswear house in the mid-1970s. Ellis's influence on the fashion industry has been called \"a huge turning point\" because he introduced new patterns and proportions to a market which was dominated by more traditional men's clothing."
     },
     {
       "id": "05-30-1981-2350dccd",
@@ -474,7 +508,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Ziaur Rahman (19 January 1936 – 30 May 1981) was a Bangladeshi military leader and politician who served as the sixth president of Bangladesh from 1977 until his assassination in 1981. One of the leading figures of the country's independence war, Zia broadcast the Bangladeshi declaration of independence in March 1971 from Chittagong. In the aftermath of the Sipahi-Janata revolution in 1975, he consolidated power to lead Bangladesh with pragmatic policies through economic liberalisation and civic nationalism that significantly contributed to the economic recovery of the country. He is often referred to as the Shaheed President (lit. 'Martyr President') in Bangladesh. He also founded the Bangladesh Nationalist Party (BNP).\n\nZiaur, sometimes known as Zia, was born in Gabtali and trained at the Pakistan Military Academy in Abbottabad. He served as a company commander in the Pakistan Army in the Second Kashmir War against the Indian Army. Ziaur was a prominent Bangladesh Forces commander during the country's war in 1971. He broadcast the declaration of independence on 27 March from the Swadhin Bangla Betar Kendra radio station in Kalurghat, Chittagong, and was since known as the \"Announcer of the Liberation\"."
     },
     {
       "id": "05-30-1979-763b714a",
@@ -495,7 +531,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Downeast Airlines Flight 46 was a scheduled airline service in the United States from Boston's Logan International Airport to Rockland, Maine, operated by Downeast Airlines. On May 30, 1979, the de Havilland Canada DHC-6 Twin Otter operating the flight crashed during a nonprecision approach to Rockland's Knox County Regional Airport. All but one of the 18 people on board were killed. The cause of the accident was controlled flight into terrain (CFIT) after the failure of the flight crew to stop the aircraft's descent below the minimum descent altitude for the non-precision approach at Knox County airport. The investigation into the accident looked into the airline's corporate culture as a contributing factor to the crash; this was the first time an investigation took this approach to an air crash.\n\nThe crash of Flight 46 is currently the deadliest commercial air crash to have occurred in the state of Maine and second deadliest overall behind a military aircraft crash in 1944. At the time of the crash, the crew had descended the Twin Otter below the minimum descent altitude in order to see the runway in heavy fog."
     },
     {
       "id": "05-30-1972-94f277b1",
@@ -516,7 +554,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The Japanese Red Army (日本赤軍, Nihon Sekigun; abbr. JRA) was a far-left militant organization active from 1971 to 2001. The JRA was founded by Fusako Shigenobu and Tsuyoshi Okudaira in February 1971, and was most active in the 1970s and 1980s, operating mostly out of Lebanon with PFLP collaboration and funding from Muammar Gaddafi's Libya, as well as Ba'athist Syria and North Korea.\n\nAfter the Lod Airport massacre, it sometimes called itself the Arab-JRA. The group was also variously known as the Anti-Imperialist International Brigade (AIIB), the Holy War Brigade, and the Anti-War Democratic Front. The JRA's stated goals were to overthrow the Japanese government and the monarchy, as well as to start a world revolution. It was designated a terrorist organization by Japan and the United States."
     },
     {
       "id": "05-30-1972-954dad56",
@@ -532,7 +572,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "The Angry Brigade was a British terrorist group responsible for a series of armed actions against the establishment in England between 1970 and 1972. Using small bombs, they targeted banks, embassies, a BBC Outside Broadcast vehicle, and the homes of Conservative Members of Parliament (MPs). In total, police attributed 25 bombings to the Angry Brigade. The bombings mostly caused property damage; one person was slightly injured. Of the eight people who stood trial, known as the Stoke Newington Eight, four were acquitted. John Barker, along with Hilary Creek, Anna Mendelssohn and Jim Greenfield, were convicted on majority verdicts, and sentenced to ten years. In a 2014 interview, Barker described the trial as political, but acknowledged that \"they framed a guilty man\"."
     },
     {
       "id": "05-30-1971-da3a6bd5",
@@ -553,7 +595,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "The Mariner program was conducted by the American space agency NASA to explore other planets. Between 1962 and late 1973, NASA's Jet Propulsion Laboratory (JPL) designed and built 10 robotic interplanetary probes named Mariner to explore the inner Solar System – successfully returning data from the planets Venus, Mars and Mercury for the first time, and returning to Venus and Mars for additional close observations.\n\nThe program included a number of interplanetary firsts, including the first successful planetary flyby, the planetary orbiter, and the first gravity assist maneuver. Of the ten vehicles in the Mariner series, seven were successful, forming the starting point for many subsequent NASA/JPL space probe programs. The planned Mariner Jupiter–Saturn vehicles were adapted into the Voyager program, while the Viking program orbiters were enlarged versions of the Mariner 9 spacecraft. Later Mariner-based spacecraft include Galileo and Magellan, while the second-generation Mariner Mark II series evolved into the Cassini–Huygens probe.\n\nThe total cost of the Mariner program was approximately $554 million."
     },
     {
       "id": "05-30-1968-08132de3",
@@ -574,7 +618,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Charles André Joseph Marie de Gaulle (22 November 1890 – 9 November 1970) was a French general and statesman who led the Free French Forces against Nazi Germany and its puppet state of Vichy France in World War II and chaired the Provisional Government of the French Republic from 1944 to 1946 to restore democracy in France. Following the 1958 Algiers putsch, he came out of retirement at the request of President René Coty, who appointed him Prime Minister. He commissioned a new 1958 French constitution which was approved by voters in a swift majority, during a referendum, establishing the French Fifth Republic. He was subsequently elected the President of France later that year, a position he held until his resignation in 1969.\n\nBorn in Lille, he was a decorated officer of World War I, wounded several times and was taken prisoner of war by the German Empire. During the 1918–1939 interwar period, he advocated mobile armoured divisions. During the German invasion of May 1940, he led an armoured division that counterattacked the Nazi German invaders; he was then appointed Undersecretary for War. Refusing to accept his government's armistice with Germany, de Gaulle fled to Britain and exhorted the French to continue the fight in his Appeal of 18 June."
     },
     {
       "id": "05-30-1968-14537128",
@@ -595,7 +641,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Zacarias Moussaoui (Arabic: زكريا موسوي, Zakariyyā Mūsawī; born 30 May 1968) is a French terrorist who was a member of the al-Qaeda militant organization. He likely planned to participate in the September 11 attacks (9/11) in 2001, in which 19 members of al-Qaeda hijacked four American airliners in an attempt to crash them into U.S. landmarks.\n\nMany of the hijackers went to flight schools in the U.S. in the lead-up to the attacks. In August 2001, while Moussaoui attended one in Minnesota, he aroused suspicion and was arrested by the FBI for violating immigration laws. In December, he was indicted by a federal grand jury on six felony charges relating to the attacks.\n\nProsecutors alleged Moussaoui was going to be al-Qaeda's \"20th hijacker\", after Ramzi bin al-Shibh and Zakariya Essabar were denied visas to enter the US. Legal analysts viewed his trial as a barometer of America's ability to give a fair hearing to terrorism suspects after 9/11. Moussaoui argued he was not involved in the attacks, but instead had been planning a similar attack of his own. Some al-Qaeda members reportedly corroborated his defense, but prosecutors believed it had no merit."
     },
     {
       "id": "05-30-1967-c521725f",
@@ -616,7 +664,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Nigeria, officially the Federal Republic of Nigeria, is a country in West Africa between the Sahel to the north and the Gulf of Guinea in the Atlantic Ocean to the south. It covers an area of 923,769 square kilometres (356,669 mi2). With a population of more than 242 million, it is the most populous country in Africa, and the world's sixth-most populous country. Nigeria borders Niger in the north, Chad in the northeast, Cameroon in the east, and Benin in the west. Nigeria is a federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located. The largest city in Nigeria by population is Lagos, one of the largest metropolitan areas in the world and the second largest in Africa.\n\nNigeria is a multinational state inhabited by more than 250 ethnic groups speaking 500 distinct languages, all identifying with a wide variety of cultures. The three largest ethnic groups are the Hausa, Yoruba, and Igbo, together constituting over 60% of the total population. The official language is English. Nigeria's constitution ensures freedom of religion. The country is divided roughly in half between Muslims and Christians; indigenous religions, such as those native to the Igbo and Yoruba ethnicities, are in the minority.\n\nNigeria has been home to several indigenous material cultures, pre-colonial states and kingdoms since the second millennium BC."
     },
     {
       "id": "05-30-1966-a69071ec",
@@ -637,7 +687,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Democratic Republic of the Congo (DRC), also known as the DR Congo, Congo-Kinshasa, or simply the Congo, and formerly named Zaire, is a country in Central Africa. By land area, it is the second-largest country in Africa and the eleventh-largest in the world. With a population of about 116 million people, the Democratic Republic of the Congo is the fourth-most populous country in Africa and the most populous Francophone country in the world. French is the official and most widely spoken language. There are over 200 indigenous languages, of which Lingala is the most widely spoken. The capital, largest city, and economic center is Kinshasa. The DRC is bordered by the Republic of the Congo, the Cabinda exclave of Angola, and the South Atlantic Ocean to the west; the Central African Republic and South Sudan to the north; Uganda, Rwanda, Burundi, and Tanzania (across Lake Tanganyika) to the east; and Zambia and Angola to the south. Centered on the Congo Basin, most of the DRC's terrain is covered by dense rainforests and is crossed by many rivers. The east and southeast are mountainous.\n\nThe territory of the Congo was first inhabited by Central African foragers around 90,000 years ago and was settled in the Bantu expansion about 2,000 to 3,000 years ago. In the west, the Kingdom of Kongo ruled around the mouth of the Congo River from the 14th to the 19th century."
     },
     {
       "id": "05-30-1963-0b23463d",
@@ -658,7 +710,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "The Buddhist crisis (Vietnamese: Biến cố Phật giáo) was a period of political and religious tension in South Vietnam between May and November 1963, characterized by a series of repressive acts by the South Vietnamese government and a campaign of civil resistance, led mainly by Buddhist activists.\n\nThe crisis was precipitated by the shootings of nine unarmed civilians on May 8 in the central city of Huế who were protesting against a ban of the Buddhist flag. The crisis ended with a coup d'état by the Army of the Republic of Vietnam (ARVN) on November 1, 1963, and the arrest and assassination of President Ngô Đình Diệm the following day."
     },
     {
       "id": "05-30-1962-38f63e91",
@@ -679,7 +733,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Kevin Brooks Eastman (born May 30, 1962) is an American comic book writer and artist best known for co-creating the Teenage Mutant Ninja Turtles with Peter Laird. Eastman was also formerly the editor and publisher of the magazine Heavy Metal."
     },
     {
       "id": "05-30-1961-106af817",
@@ -700,7 +756,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Rafael Leónidas Trujillo Molina (troo-HEE-yoh; 24 October 1891 – 30 May 1961), nicknamed \"El Jefe\" (lit. 'The Boss'), was a Dominican military officer and dictator who ruled the Dominican Republic from August 1930 until his assassination in May 1961. He was the country's 36th and 39th president, from 1930 to 1938 and from 1942 to 1952 respectively. He was also the country's first generalissimo, its de facto most powerful position at the time, from 1930 until his assassination. In that position, Trujillo ruled the country under figurehead presidents.\n\nTrujillo's 31-year rule, known as the Age of Trujillo (Spanish: El Trujillato or La Era de Trujillo), was one of the longest for a non-royal leader in the world, and centered around a personality cult of the ruling family. It was also one of the most brutal; Trujillo's security forces, including the infamous SIM, were responsible for many murders. Estimates for the number of deaths in the Dominican Republic under Trujillo's regime range from 25,000 deaths and disappearances to over 50,000 deaths. In 1937, 17,000 to 35,000 Haitians were killed by the Dominican Army under Trujillo's orders in the infamous Parsley massacre, which continues to affect Dominican-Haitian relations."
     },
     {
       "id": "05-30-1961-b5f41d70",
@@ -721,7 +779,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Rafael Leónidas Trujillo Molina (troo-HEE-yoh; 24 October 1891 – 30 May 1961), nicknamed \"El Jefe\" (lit. 'The Boss'), was a Dominican military officer and dictator who ruled the Dominican Republic from August 1930 until his assassination in May 1961. He was the country's 36th and 39th president, from 1930 to 1938 and from 1942 to 1952 respectively. He was also the country's first generalissimo, its de facto most powerful position at the time, from 1930 until his assassination. In that position, Trujillo ruled the country under figurehead presidents.\n\nTrujillo's 31-year rule, known as the Age of Trujillo (Spanish: El Trujillato or La Era de Trujillo), was one of the longest for a non-royal leader in the world, and centered around a personality cult of the ruling family. It was also one of the most brutal; Trujillo's security forces, including the infamous SIM, were responsible for many murders. Estimates for the number of deaths in the Dominican Republic under Trujillo's regime range from 25,000 deaths and disappearances to over 50,000 deaths. In 1937, 17,000 to 35,000 Haitians were killed by the Dominican Army under Trujillo's orders in the infamous Parsley massacre, which continues to affect Dominican-Haitian relations."
     },
     {
       "id": "05-30-1960-017396b3",
@@ -742,7 +802,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Boris Leonidovich Pasternak (10 February [O.S. 29 January] 1890 – 30 May 1960) was a Russian and Soviet poet, novelist, and literary translator.\n\nComposed in 1917, Pasternak's first book of poems, My Sister, Life, was published in Berlin in 1922 and soon became an important collection in the Russian language. Pasternak's translations of plays by Goethe, Schiller, Calderón de la Barca and Shakespeare remain very popular within Russian theatre scholarship.\n\nPasternak is the author of Doctor Zhivago (1957), a novel that takes place between the Russian Revolution of 1905 and the Second World War. Doctor Zhivago was rejected for publication in the USSR, but the manuscript was smuggled to Italy and was first published there in 1957, as part of a CIA operation to undermine the Soviet Union in the eyes of its citizens."
     },
     {
       "id": "05-30-1959-eac9b2ab",
@@ -763,7 +825,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "The Auckland Harbour Bridge is an eight-lane motorway bridge over Waitematā Harbour in Auckland, New Zealand. It joins St Marys Bay on the Auckland city side with Northcote on the North Shore side. It is part of State Highway 1 and the Auckland Northern Motorway. The bridge is operated by the NZ Transport Agency Waka Kotahi (NZTA). It is the second-longest road bridge in New Zealand, and the longest in the North Island.\n\nThe original inner four lanes, opened in 1959, are of box truss construction. Two lanes were added to each side in 1968–1969 and are of orthotropic box structure construction extend as cantilevers from the original piers. The bridge is 1,020 m (3,348 ft) long, with a main span of 243.8 metres (800 feet) rising 43.27 metres (142 feet) above high water, allowing ships access to the deepwater wharf at the Chelsea Sugar Refinery, one of the few such wharves west of the bridge.\n\nWhile often considered an Auckland icon, many see the construction of the bridge without walking, cycling, or rail facilities as an oversight. In 2016, an add-on structure providing a walk-and-cycleway called SkyPath received Council funding approval and planning consent, but was not built. In 2021, a stand-alone walking and cycling bridge called the Northern Pathway was announced by the New Zealand Government, but also was not built."
     },
     {
       "id": "05-30-1958-f3bffca8",
@@ -784,7 +848,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Korean War (25 June 1950 – 27 July 1953) was an armed conflict fought on the Korean Peninsula between North Korea (Democratic People's Republic of Korea; DPRK) and South Korea (Republic of Korea; ROK) and their allies. North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command (UNC).\n\nAfter the end of World War II in 1945, Korea, which had been a Japanese colony for 35 years, was divided by the Soviet Union and the United States into two occupation zones at the 38th parallel, with plans for a future independent state. The zones formed their own governments in 1948 due to political disagreements. North Korea was led by Kim Il Sung in Pyongyang, and South Korea by Syngman Rhee in Seoul; both claimed to be the sole legitimate government of all of Korea.\n\nBoth sides engaged in extensive border clashes while Rhee's government suppressed communist uprisings at Jeju and Yeosu-Suncheon. On 25 June 1950, North Korea launched an invasion of South Korea. In the absence of the Soviet Union's representative, the UN Security Council denounced the invasion, calling on member states to help repel the invasion. UN forces under the unified command comprised 21 countries, with the US providing around 90% of military personnel."
     },
     {
       "id": "05-30-1956-53084f17",
@@ -800,7 +866,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Jonathan Keith \"Jack\" Idema (May 30, 1956 – January 21, 2012) was an American con artist, mercenary and former United States Army reserve non-commissioned officer, known for his vigilante activities during the War in Afghanistan.\n\nFormerly a soldier in the U.S. Army Special Forces, Idema never saw combat and left the military in 1984 to form several companies centered around counterterrorism and internal security. Idema made numerous unverified claims about his military service and supposed terrorist threats, and experienced several lawsuits over various feuds.\n\nIn September 2004, Idema was found guilty of running an unlawful and unsanctioned private prison in Afghanistan and torturing Afghan citizens. At the time, Idema had been falsely portraying himself as a U.S. government-sponsored special forces operative on a mission to apprehend terrorists. The U.S. government repeatedly denied most of his claims."
     },
     {
       "id": "05-30-1955-0bc4bf6a",
@@ -821,7 +889,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Jacqueline Myriam McGlade (born May 30, 1955) is a British-born Canadian marine biologist and environmental informatics professor. Her research concerns the spatial and nonlinear dynamics of ecosystems, climate change and scenario development. She is currently professor of resilience and sustainable development at the University College London Institute for Global Prosperity and Faculty of Engineering, UK, and professor at Strathmore University in the Institute for Public Policy and Governance, Kenya.\n\nShe was executive director of the European Environment Agency from 2003 to 2013, where she was on leave from her post as professor of environmental informatics at University College London.\n\nBetween 2014 and 2017 she was chief scientist and director of the Science Division of the United Nations Environment Programme based in Nairobi. From 2017 to 2019 she was professor and director of the Sekenani Research Centre of the Maasai Mara University, Kenya."
     },
     {
       "id": "05-30-1951-ab74f3f1",
@@ -842,7 +912,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Fernando Armindo Lugo Méndez (born 30 May 1951) is a Paraguayan politician and former Catholic bishop who was President of Paraguay from 2008 to 2012. Previously, he was a Roman Catholic priest and bishop, serving as Bishop of the Diocese of San Pedro from 1994 to 2005. He was elected as president in 2008, an election that ended 61 years of rule by the Colorado Party, and the Vatican permitted his reversion to lay status to serve as president.\n\nIn 2012, he was removed from office through a controversial impeachment process that neighboring countries deemed a coup d'état. He was elected to the Senate of Paraguay in the 2013 and 2018 general elections but failed to win reelection in the 2023 Paraguayan general election."
     },
     {
       "id": "05-30-1948-b8c65550",
@@ -858,7 +930,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "The 1948 Columbia River flood (or Vanport Flood) was a regional flood that occurred in the Pacific Northwest of the United States and Canada. Large portions of the Columbia River watershed were impacted, including the Portland area, Eastern Washington, northeastern Oregon, Idaho Panhandle, northwestern Montana, and southeastern British Columbia. A publication of the U.S. Geological Survey in 1949 stated property damage reached $102.7 million (1949 value), 250,000 acres of farmland were flooded, 20,000 acres of land were damaged or destroyed, and at least 16 died in the flood (the phrasing suggests these were deaths from the Vanport community); estimates for total deaths from the flood go as high as 102. Among the damage was the complete destruction of Vanport, in the Portland metropolitan area, which was the second largest city in Oregon at the time. The flood was largely caused by rapid melting of above-average snowpack by heavy precipitation and warm temperatures. It remains the second largest flood recorded on the river."
     },
     {
       "id": "05-30-1943-3ea23006",
@@ -879,7 +953,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs.\n\nThe Nazis developed their ideology based on racism and pursuit of \"living space\", and seized power in early 1933. Meant to force all German Jews to emigrate, regardless of means, the regime passed anti-Jewish laws, encouraged violence, and orchestrated a nationwide pogrom known as Kristallnacht in November 1938. After Germany's invasion of Poland in September 1939, occupation authorities began to establish ghettos to segregate Jews. Following the June 1941 invasion of the Soviet Union, 1.5 to 2 million Jews were murdered by German forces and local collaborators."
     },
     {
       "id": "05-30-1941-730797ce",
@@ -900,7 +976,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "05-30-1937-035f4073",
@@ -916,7 +994,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Christopher Robin Haskins, Baron Haskins (30 May 1937 – 26 March 2026) was an Irish-born businessman and life peer, who was a member of the British House of Lords from 1998 to 2020."
     },
     {
       "id": "05-30-1932-4b096cc4",
@@ -932,7 +1012,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Ivor Seward Richard, Baron Richard, (30 May 1932 – 18 March 2018) was a British Labour politician who served as a member of Parliament (MP) from 1964 until 1974. He was also a member of the European Commission and latterly sat as a life peer in the House of Lords."
     },
     {
       "id": "05-30-1928-3b8feed5",
@@ -953,7 +1035,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Agnès Varda (born Arlette Varda; 30 May 1928 – 29 March 2019) was a Belgian-born French filmmaker, artist, and photographer.\n\nVarda's work employed location shooting in an era when the limitations of sound technology made it easier and more common to film indoors, with constructed sets and painted backdrops of landscapes, rather than outdoors, on location. Her use of non-professional actors was also unconventional for 1950s French cinema. Varda's feature film debut was La Pointe Courte (1955), followed by Cléo from 5 to 7 (1962), one of her most notable narrative films, Vagabond (1985), and Kung Fu Master (1988). Varda was also known for her work as a documentarian, with such works as Black Panthers (1968), The Gleaners and I (2000), The Beaches of Agnès (2008), Faces Places (2017), and her final film, Varda by Agnès (2019).\n\nFilmmaker Martin Scorsese described Varda as \"one of the Gods of Cinema\". Among several other accolades, Varda received an Honorary Palme d'Or at the 2015 Cannes Film Festival, becoming the first female filmmaker to win the award, a Golden Lion for Vagabond at the 1985 Venice Film Festival, a nomination for the Academy Award for Best Documentary Feature for Faces Places. In 2001, she was honored with an Honorary César. In 2017, she became the first female director to win an Academy Honorary Award."
     },
     {
       "id": "05-30-1925-8a08e74a",
@@ -974,7 +1058,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "The May Thirtieth Movement (simplified Chinese: 五卅运动; traditional Chinese: 五卅運動; pinyin: Wǔsà Yùndòng) was a major labor and anti-imperialist movement during the middle-period of the Republic of China era. It began when the Shanghai Municipal Police opened fire on Chinese protesters in Shanghai's International Settlement on 30 May 1925. The shootings sparked international censure and nationwide anti-foreign demonstrations and riots such as the Hands Off China protests in the United Kingdom."
     },
     {
       "id": "05-30-1922-1e49b5ad",
@@ -995,7 +1081,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "The Lincoln Memorial is a U.S. national memorial honoring Abraham Lincoln, the 16th president of the United States, located on the western end of the National Mall of Washington, D.C. The memorial is built in a neoclassical style in the form of a classical temple. The memorial's architect was Henry Bacon. In 1920, Daniel Chester French designed the large interior Abraham Lincoln statue, which was carved in marble by the Piccirilli brothers. Jules Guérin painted the interior murals, and the epitaph above the statue was written by Royal Cortissoz. Dedicated on May 30, 1922, it is one of several memorials built to honor an American president. It has been a major tourist attraction since its opening, and over the years, has occasionally been used as a symbolic center focused on race relations and civil rights.\n\nDoric style columns line the temple exterior, and the inscriptions inside include two well-known speeches by Lincoln, the Gettysburg Address, and his second inaugural address. The memorial has been the site of many famous speeches, including Martin Luther King Jr.'s \"I Have a Dream\" speech delivered on August 28, 1963, during the rally at the end of the March on Washington for Jobs and Freedom."
     },
     {
       "id": "05-30-1920-d630187a",
@@ -1016,7 +1104,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Franklin James Schaffner (May 30, 1920 – July 2, 1989) was an American film, television, and stage director. He won the Academy Award for Best Director for Patton (1970), and is known for the films Planet of the Apes (1968), Nicholas and Alexandra (1971), Papillon (1973), and The Boys from Brazil (1978). He served as president of the Directors Guild of America between 1987 and 1989."
     },
     {
       "id": "05-30-1919-cd593889",
@@ -1037,7 +1127,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "René Emilio Barrientos Ortuño (30 May 1919 – 27 April 1969) was a Bolivian military officer and politician who served as the 47th president of Bolivia from 1964 to 1965 and 1966 to 1969. During his first term, he shared power with Alfredo Ovando as co-president of a military junta and was the 30th vice president of Bolivia in 1964.\n\nGeneral Barrientos came to power after the 1964 Bolivian coup d'état which overthrew the government of President Victor Paz Estenssoro. During his three-year rule, Barrientos and the army suppressed leftist opposition to his regime, including a guerrilla group led by Che Guevara in 1967.\n\nOn 27 April 1969, Barrientos was killed in a helicopter crash near Arque, Bolivia. He may have been assassinated, but that has not been conclusively proven."
     },
     {
       "id": "05-30-1914-d34e3a90",
@@ -1058,7 +1150,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "RMS Aquitania was a British ocean liner operated by the Cunard Line from 1914 to 1950. She was designed by Leonard Peskett and built by John Brown & Company in Clydebank, Scotland. She was launched on 21 April 1913 and sailed on her maiden voyage from Liverpool to New York on 30 May 1914. She was given the title of Royal Mail Ship (RMS) like many other Cunard ocean liners since she carried the royal mail on many of her voyages. Aquitania was the third in Cunard Line's grand trio of express liners, preceded by RMS Mauretania and RMS Lusitania, and was the last surviving four-funnelled ocean liner. In general, she was also the last four-funnelled ocean-going passenger vessel until the debut of the Disney Adventure 75 years after her retirement. Shortly after Aquitania entered service, the First World War broke out, during which she was first converted into an auxiliary cruiser before being used as a troop transport and a hospital ship, notably as part of the Dardanelles Campaign.\n\nReturned to transatlantic passenger service in 1920, she operated alongside Mauretania and the Berengaria. Considered during this period of time as one of the most attractive ships, Aquitania earned the nickname \"the Ship Beautiful\" from her passengers. She continued in service after the merger of Cunard Line with White Star Line in 1934."
     },
     {
       "id": "05-30-1913-ebcf02b7",
@@ -1079,7 +1173,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "The Treaty of London (1913) was signed on 30 May following the London Conference of 1912–1913. It dealt with the territorial adjustments arising out of the conclusion of the First Balkan War. The London Conference had ended on 23 January 1913, when the 1913 Ottoman coup d'état took place and Ottoman Grand Vizier Kâmil Pasha was forced to resign. Coup leader Enver Pasha withdrew the Ottoman Empire from the Conference, and the Treaty of London was signed without the presence of the Ottoman delegation.\n\nFurther border changes were ratified in the Treaty of Bucharest in August 1913, following the conclusion of the Second Balkan War."
     },
     {
       "id": "05-30-1912-39a587d3",
@@ -1100,7 +1196,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Julius Axelrod (May 30, 1912 – December 29, 2004) was an American biochemist. He won a share of the Nobel Prize in Physiology or Medicine in 1970 along with Bernard Katz and Ulf von Euler. The Nobel Committee honored him for his work on the release and reuptake of catecholamine neurotransmitters, a class of chemicals in the brain that include epinephrine, norepinephrine, and, as was later discovered, dopamine. Axelrod also made major contributions to the understanding of the pineal gland and how it is regulated during the sleep-wake cycle."
     },
     {
       "id": "05-30-1912-a70ed822",
@@ -1121,7 +1219,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Wright brothers, Orville Wright (August 19, 1871 – January 30, 1948) and Wilbur Wright (April 16, 1867 – May 30, 1912), were American aviation pioneers who researched, invented, built, and flew the world's first successful airplane. They made the first controlled, sustained flight of an engine-powered, heavier-than-air aircraft with the Wright Flyer on December 17, 1903, four miles (6 km) south of Kitty Hawk, North Carolina, at what is now known as Kill Devil Hills. In 1904 the Wright brothers developed the Wright Flyer II, which made longer-duration flights including the first circle, followed in 1905 by the first truly practical fixed-wing aircraft, the Wright Flyer III.\n\nThe brothers' breakthrough invention was their creation of a three-axis control system, which enabled the pilot to steer the aircraft effectively and to maintain its equilibrium. Their system of aircraft controls made fixed-wing powered flight possible and remains standard on airplanes of all kinds. Their first U.S. patent, written in March 1903, before their first flight at Kitty Hawk, did not claim invention of a flying machine, but rather a system of aerodynamic control that manipulated a flying machine's surfaces. From the beginning of their aeronautical work, Wilbur and Orville focused on developing a reliable method of pilot control as the key to solving \"the flying problem\"."
     },
     {
       "id": "05-30-1911-6ef68388",
@@ -1137,7 +1237,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "The Indianapolis Motor Speedway is a motor racing circuit located in Speedway, Indiana, United States, an enclave suburb of Indianapolis, Indiana. It is the home of the Indianapolis 500 and the Brickyard 400, and formerly the home of the United States Grand Prix and the Indianapolis motorcycle Grand Prix. It is located six miles (9.7 km) west of Downtown Indianapolis.\n\nConstructed in 1909, it is the second purpose-built, banked oval racing circuit after Brooklands and the first to be called a 'speedway'. It was the brainchild of entrepreneur Carl G. Fisher, who envisioned a proving ground for the budding automobile industry. It is the third-oldest permanent automobile race track in the world, behind Brooklands and the Milwaukee Mile. With a permanent seating capacity of 257,325, it is the highest-capacity sports venue in the world.\n\nThe track is a 2.500 mi (4.023 km) rectangular oval with dimensions that have remained essentially unchanged since its construction. It has two 0.625 mi (1.006 km) straightaways, four geometrically identical 0.250 mi (0.402 km) turns, connected by two 0.125 mi (0.201 km) short straightaways, termed \"short chutes\", between turns 1 and 2, and between turns 3 and 4. The turns have 9°12' banking, considered relatively flat by American standards."
     },
     {
       "id": "05-30-1911-7230ce30",
@@ -1158,7 +1260,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Milton Bradley (November 8, 1836 – May 30, 1911) was an American business magnate, game pioneer and publisher, credited by many with launching the board game industry, with his eponymous enterprise, which was purchased by Hasbro in 1984, and folded in 1998."
     },
     {
       "id": "05-30-1909-173c163a",
@@ -1179,7 +1283,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Benjamin David Goodman (May 30, 1909 – June 13, 1986) was an American jazz clarinetist and bandleader, known as the \"King of Swing\".\n\nFrom 1935 until the mid-1940s, Goodman led one of the most popular swing big bands in the United States. His concert at Carnegie Hall in New York City on January 16, 1938, is described by critic Bruce Eder as \"the single most important jazz or popular music concert in history: jazz's 'coming out' party to the world of 'respectable' music.\"\n\nGoodman's bands started the careers of many jazz musicians. During an era of racial segregation, he led one of the first integrated jazz groups, his trio and quartet. He continued performing until the end of his life while pursuing an interest in classical music."
     },
     {
       "id": "05-30-1908-49c9ccdb",
@@ -1200,7 +1306,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Hannes Olof Gösta Alfvén (30 May 1908 – 2 April 1995) was a Swedish electrical engineer, plasma physicist and winner of the 1970 Nobel Prize in Physics for his work on magnetohydrodynamics (MHD). He described the class of MHD waves now known as Alfvén waves. He was originally trained as an electrical power engineer and later moved to research and teaching in the fields of plasma physics and electrical engineering. Alfvén made many contributions to plasma physics, including theories describing the behavior of aurorae, the Van Allen radiation belts, the effect of magnetic storms on the Earth's magnetic field, the terrestrial magnetosphere, and the dynamics of plasmas in the Milky Way galaxy."
     },
     {
       "id": "05-30-1899-56989b73",
@@ -1221,7 +1329,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Pearl Hart (born Pearl Taylor; 1871 – December 30, 1955) was a Canadian-born outlaw of the American Old West. She committed one of the last recorded stagecoach robberies in the United States, and her crime gained notoriety primarily because of her gender. Many details of Hart's life are uncertain, with available reports being varied and often contradictory."
     },
     {
       "id": "05-30-1897-5b88ffcb",
@@ -1242,7 +1352,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Frank Joseph Scott Wise AO (30 May 1897 – 29 June 1986) was a Labor Party politician who was the 16th Premier of Western Australia. He took office on 31 July 1945 in the closing stages of the Second World War, following the resignation of his predecessor due to ill health. He lost the following election two years later to the Liberal Party after Labor had held office for fourteen years previously."
     },
     {
       "id": "05-30-1896-bade42a2",
@@ -1263,7 +1375,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Howard Winchester Hawks (May 30, 1896 – December 26, 1977) was an American film director, producer, and screenwriter of the classic Hollywood era. The critic Leonard Maltin called him \"the greatest American director who is not a household name.\" Roger Ebert called Hawks \"one of the greatest American directors of pure movies, and a hero of auteur critics because he found his own laconic values in so many different kinds of genre material.\" He was nominated for the Academy Award for Best Director for Sergeant York (1941) and earned the Honorary Academy Award in 1974.\n\nA versatile director, Hawks explored many genres such as comedies, dramas, gangster films, science fiction, film noir, war films and Westerns. His most popular films include Scarface (1932), Bringing Up Baby (1938), Only Angels Have Wings (1939), His Girl Friday (1940), To Have and Have Not (1944), The Big Sleep (1946), Red River (1948), The Thing from Another World (1951), Gentlemen Prefer Blondes (1953), and Rio Bravo (1959). His frequent portrayals of strong, tough-talking female characters came to define the \"Hawksian woman\".\n\nHis work has influenced such directors as Peter Bogdanovich, Martin Scorsese, Robert Altman, John Carpenter, Rainer Werner Fassbinder, Clint Eastwood, Quentin Tarantino, Greta Gerwig, and Michael Mann."
     },
     {
       "id": "05-30-1894-669d4cdf",
@@ -1284,7 +1398,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Hubertus Johannes \"Huib\" van Mook (30 May 1894 – 10 May 1965) was a Dutch administrator in the East Indies. During the Indonesian National Revolution, he served as the lieutenant governor-general of the Dutch East Indies from 1942 to 1948. Van Mook also had a son named Cornelius van Mook who studied marine engineering at the Massachusetts Institute of Technology. He also wrote about Java - and his work on Kota Gede is a good example of a colonial bureaucrat capable of examining and writing about local folklore."
     },
     {
       "id": "05-30-1892-4b753964",
@@ -1305,7 +1421,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "Mary Hannah Gray Clarke (née, Gray; pen name Nina Gray Clarke; March 28, 1835 - May 30 or 31, 1892) was an American author, correspondent, and poet from Rhode Island. She wrote extensively for magazines and for the public press, and was also the author of many dramas, lyric poems, operettas, stories for the young, and essays. In addition to the operettas, \"Just Like Cinderella\" and \"Jack Frost's Visit to the Fairies\", her works included \"Effle, Fairy Queen of Dolls,\" \"Prince Pussin-Boots,\" \"Golden Hair and her Knight of the Beanstalk in the Enchanted Forest,\" \"Obed Owler and the Prize Writers,\" \"How I Came to Leave Town and What Came of It,\" \"Edith Morton, the Sensible Young Lady;\" \"The Story that the Willow Basket Told to Faith Fairchild;\" \"English Lyrics;\" and \"Home;\" as well as a number of songs, such as \"Were it not for Dreams;\" \"Twittering Swallow;\" \"Robin, Robin, Bold and Free;\" \"Down by the River;\" \"Not to Blame;\" and \"Our-Leafed Clover.\""
     },
     {
       "id": "05-30-1890-74b6665c",
@@ -1326,7 +1444,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Roger Henri Charles Salengro (30 May 1890 – 18 November 1936) was a French politician. He achieved fame as Minister of the Interior during the Popular Front government in 1936. He committed suicide a few months after taking office, after being hounded by a calumny campaign orchestrated by extreme right-wing newspapers."
     },
     {
       "id": "05-30-1887-31e6c2e5",
@@ -1347,7 +1467,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Alexander Porfyrovych Archipenko (30 May [O.S. 18 May] 1887 – 25 February 1964) was a Ukrainian-American avant-garde artist, sculptor, and graphic artist, active in France and the United States. He was one of the first to apply the principles of Cubism to architecture, analyzing human figures into geometrical forms."
     },
     {
       "id": "05-30-1883-e0035873",
@@ -1368,7 +1490,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "The Brooklyn Bridge is a cable-stayed suspension bridge in New York City, spanning the East River between the boroughs of Manhattan and Brooklyn. Opened on May 24, 1883, the Brooklyn Bridge was the first fixed crossing of the East River. It was also the longest suspension bridge in the world when opened, with a main span of 1,595.5 feet (486.3 m) and a deck 127 ft (38.7 m) above mean high water. The span was originally called the New York and Brooklyn Bridge or the East River Bridge but was officially renamed the Brooklyn Bridge in 1915.\n\nProposals for a bridge connecting Manhattan and Brooklyn were first made in the early 19th century; these plans evolved into what is now the Brooklyn Bridge, designed by John A. Roebling. The project's chief engineer, his son Washington Roebling, contributed further design work, assisted by the latter's wife, the engineer Emily Warren Roebling. Construction started in 1870 and was overseen by the New York Bridge Company, which in turn was controlled by the Tammany Hall political machine. Numerous controversies and the novelty of the design prolonged the project over thirteen years. After opening, the Brooklyn Bridge underwent several reconfigurations, having carried horse-drawn vehicles and elevated railway lines until 1950. To alleviate increasing traffic flows, additional bridges and tunnels were built across the East River."
     },
     {
       "id": "05-30-1876-ca15488b",
@@ -1389,7 +1513,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "The Ems Ukaz or Ems Ukase (Russian: Эмсский указ, romanized: Emsskiy ukaz; Ukrainian: Емський указ, romanized: Ems'kyy ukaz), officially titled Resolutions of the Special Conference for Prevention of Ukrainophile Propaganda After Correction in Accordance with Remarks, Made by Alexander II on 18 May in Ems (Russian: Выводы Особого Совещания для пресечения украинофильской пропаганды после исправления в соответствии с замечаниями, сделанными Александром II 18 мая в г. Эмсе) was an internal decree (ukaz) of Emperor Alexander II of Russia issued on 30 May [O.S. 18 May] 1876 banning the use of the Ukrainian language in print except for reprinting old documents. The ukaz also forbade the import of Ukrainian publications and the staging of plays or lectures in Ukrainian. It was named after the city of Bad Ems, Germany, where it was promulgated. The decree limited the development of the Ukrainian language in the Russian Empire, however it was not fully effective and publishing and importation of Ukrainian-language media continued in a limited way."
     },
     {
       "id": "05-30-1868-b4358522",
@@ -1410,7 +1536,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Memorial Day is a federal holiday in the United States for mourning the U.S. military personnel who died while serving in the U.S. Armed Forces. It is observed on the last Monday of May.\n\nMemorial Day is a time for visiting cemeteries and memorials to mourn the military personnel who died in the line of duty. Volunteers will place American flags on the graves of those military personnel in national cemeteries.\n\nThe first national observance of what would become Memorial Day occurred on May 30, 1868. Then known as Decoration Day, the holiday was proclaimed by Commander-in-Chief John A. Logan of the Grand Army of the Republic – a fraternal organization of veterans – to honor Union soldiers who had died in the American Civil War. This national observance followed the example of many local observances which were begun between the end of the Civil War and Logan's declaration. Many cities and people have claimed to be the first to observe it, however, the National Cemetery Administration, a division of the Department of Veterans Affairs, credits Mary Ann Williams of the Ladies Memorial Association of Columbus, Georgia, with originating the idea of an annual date to decorate the graves of Civil War veterans with flowers."
     },
     {
       "id": "05-30-1867-97d729cb",
@@ -1431,7 +1559,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Ramón Castilla y Marquesado (31 August 1797 – 30 May 1867) was a Peruvian caudillo who served twice as President of Peru, first in 1845–1851, and then in 1855–1862. He also led a military junta in 1844, and was de facto interim president for a couple of days in April 1863. His earliest prominent appearance in Peruvian history began with his participation in a commanding role of the army of the Libertadores that helped Peru become an independent nation. Later, he led the country when the economy boomed due to the exploitation of guano deposits. Castilla's governments are remembered for having abolished slavery and modernized the state.\n\nHe began his military career in the royalist army, participating in the Battle of Chacabuco. Taken prisoner after the battle, he was taken to Buenos Aires where he obtained permission to leave the country and returned to Peru. Reinstated in the Royal Army of Peru, he joined the independence cause in early 1822. He organized and served in the cavalry of the Peruvian Legion, distinguishing himself at the Battle of Ayacucho. He continued his military and political career, holding high public offices such as sub-prefect of his native Tarapacá and prefect of Puno during the administrations of Agustín Gamarra and Luis José de Orbegoso."
     },
     {
       "id": "05-30-1866-9e5f1427",
@@ -1452,7 +1582,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Bedřich Smetana (2 March 1824 – 12 May 1884) was a Czech composer who pioneered the development of a musical style that became closely identified with his people's aspirations to a cultural and political \"revival\". He has been regarded in his homeland as the father of Czech music. Internationally he is best known for his 1866 opera The Bartered Bride and for the symphonic cycle Má vlast (\"My Fatherland\"), which portrays the history, legends and landscape of the composer's native Bohemia. It contains the famous symphonic poem \"Vltava\", also popularly known by its German name \"Die Moldau\" (in English, \"The Moldau\").\n\nSmetana was naturally gifted as a composer, and gave his first public performance at the age of six. After conventional schooling, he studied music under Josef Proksch in Prague. His first nationalistic music was written during the 1848 Prague uprising, in which he briefly participated. After failing to establish his career in Prague, he left for Sweden, where he set up as a teacher and choirmaster in Gothenburg, and began to write large-scale orchestral works.\n\nIn the early 1860s, a more liberal political climate in Bohemia encouraged Smetana to return permanently to Prague. He threw himself into the musical life of the city, primarily as a champion of the new genre of Czech opera."
     },
     {
       "id": "05-30-1862-295d62b8",
@@ -1473,7 +1605,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "05-30-1854-dd17670e",
@@ -1494,7 +1628,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "The Kansas–Nebraska Act of 1854 (10 Stat. 277) was a territorial organic act that created the territories of Kansas and Nebraska. It was drafted by Democratic senator Stephen A. Douglas, passed by the 33rd United States Congress, and signed into law by President Franklin Pierce. Douglas introduced the bill with the intention of opening up new lands to develop and facilitate the construction of a transcontinental railroad. However, the Kansas–Nebraska Act effectively repealed the Missouri Compromise of 1820, stoking national tensions over slavery and contributing to a series of armed conflicts known as \"Bleeding Kansas\".\n\nThe United States had acquired vast amounts of land in the 1803 Louisiana Purchase; and since the 1840s, Douglas had sought to establish a territorial government in a portion of the Louisiana Purchase that was still unorganized. Douglas's efforts were stymied by Senator David Rice Atchison of Missouri and other Southern leaders who refused to allow the creation of territories that banned slavery; slavery would have been banned because the Missouri Compromise outlawed slavery in the territory north of latitude 36° 30′ north (except for Missouri). Pierce and Douglas, in order to win the support of Southerners like Atchison, agreed to back the repeal of the Missouri Compromise, with the status of slavery to be determined instead by \"popular sovereignty\"."
     },
     {
       "id": "05-30-1842-1a504b25",
@@ -1515,7 +1651,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Victoria (Alexandrina Victoria; 24 May 1819 – 22 January 1901) was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901. Her reign of 63 years and 216 days, which was longer than those of any of her predecessors, constituted the Victorian era, a period of industrial, political, scientific, and military change within the United Kingdom marked by a great expansion of the British Empire. In 1876, the British Parliament voted to grant her the additional title of Empress of India.\n\nVictoria was the daughter of Prince Edward, Duke of Kent and Strathearn, who was the fourth son of King George III. After the deaths of her father and grandfather in 1820, she was raised under close supervision by her mother, Princess Victoria of Saxe-Coburg-Saalfeld, and her comptroller, John Conroy. She inherited the throne aged 18 after her father's three elder brothers died without surviving legitimate issue. Victoria attempted privately to influence government policy and ministerial appointments; publicly, she became a national icon who was identified with strict standards of personal morality.\n\nVictoria married her maternal first cousin, Prince Albert of Saxe-Coburg and Gotha, in 1840. Their nine children married into royal and noble families across the continent, earning Victoria the sobriquet \"grandmother of Europe\"."
     },
     {
       "id": "05-30-1834-5ab4de4e",
@@ -1536,7 +1674,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Joaquim António de Aguiar (Coimbra, 24 August 1792 – Lisbon, 26 May 1884) was a Portuguese freemason and politician. He held several relevant political posts during the Portuguese constitutional monarchy, namely as leader of the Cartists and later of the Partido Regenerador (English: Regenerator Party). He was three times prime minister of Portugal: between 1841 and 1842, in 1860 and finally from 1865 to 1868, when he entered a coalition with the Partido Progressista (English: Progressive Party), in what became known as the Governo de Fusão (English: Fusion Government).\n\nHe also served as minister of justice during the regency of Peter IV and in that capacity issued the 30 May 1834 law which extinguished \"all convents, monasteries, colleges, hospices and any other houses of the regular religious orders\". Their vast patrimony was taken over by the Portuguese State and incorporated into the Fazenda Nacional (the National Exchequer). This law and its anti-ecclesiastical spirit earned Joaquim António de Aguiar the nickname \"O Mata-Frades\" (English: \"The Friar-Killer\")."
     },
     {
       "id": "05-30-1820-a0ddf44f",
@@ -1557,7 +1697,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Pierre-Joseph-Olivier Chauveau (May 30, 1820 – April 4, 1890) was a Canadian lawyer and politician. Chauveau was the first premier of Quebec, following the establishment of Canada in 1867. Appointed to the office in 1867 as the leader of the Conservative Party, he won the provincial elections of 1867 and 1871. He resigned as premier and his seat in the provincial Legislative Assembly in 1873.\n\nChauveau was also active in federal politics, being member of the House of Commons from 1867 to 1873, and then a member of the Senate for a year. After only a year in the Senate he sought re-election to the Commons in the general election of 1874, but was defeated. He then retired from politics.\n\nChauveau had a life-long interest in literature and public affairs. He was the author of a novel and many short columns and letters on the political situation in Lower Canada. As a young man, he opposed the union of the Lower Canada and Upper Canada into the single Province of Canada, which he saw as primarily benefitting the financial sector, which was largely dominated by those of British stock. However, he gradually came to support Louis-Hippolyte LaFontaine, who argued that the union gave an opportunity for French-Canadians to acquire political power, through the establishment of responsible government."
     },
     {
       "id": "05-30-1815-77851918",
@@ -1578,7 +1720,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "East Indiamen were merchant ships that operated under charter or licence for European trading companies which traded with the East Indies between the 17th and 19th centuries. The term was commonly used to refer to vessels belonging to the British, Dutch, French, Danish, Swedish, Austrian or Portuguese East India companies.\n\nSeveral East Indiamen chartered by the British East India Company (EIC) were known as clippers. The EIC held a monopoly granted to it by Elizabeth I in 1600 for all English trade between the Cape of Good Hope and Cape Horn. This grant was progressively restricted during the late 18th and early 19th centuries, until the monopoly was lost in 1834. EIC East Indiamen usually ran between Britain, the Cape of Good Hope and India, where their primary destinations were the ports of Bombay, Madras and Calcutta.\n\nEIC East Indiamen often continued on to China before returning to England via the Cape of Good Hope and Saint Helena. When the EIC lost its monopoly, the ships of this design were sold off. A smaller, faster ship known as a Blackwall Frigate was built for the trade as the need to carry heavy armaments declined."
     },
     {
       "id": "05-30-1814-1d34cf0d",
@@ -1599,7 +1743,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Eugène Charles Catalan (30 May 1814 – 14 February 1894) was a French and Belgian mathematician who worked on continued fractions, descriptive geometry, number theory and combinatorics. His notable contributions included discovering a periodic minimal surface in the space ℝ3; stating the famous Catalan's conjecture, which was eventually proved in 2002; and introducing the Catalan numbers to solve a combinatorial problem."
     },
     {
       "id": "05-30-1806-a25d787a",
@@ -1620,7 +1766,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Andrew Jackson, later seventh president of the United States, was involved in altercations and quarrels throughout the course of his life. Jackson killed a man and was shot in a duel (in 1806); was shot in a tavern brawl (in 1813); and was charged, in separate incidents, with assault and battery (1806; convicted), and assault with intent to kill (1807; acquitted). In multiple incidents over several decades Jackson and his underlings reportedly brandished or deployed a wide array of weapons against their opponents, including horsewhips, knives secreted in canes, canes used as melee weapons, clubs, axes, pistols, and rifles. In the words of biographer Mark R. Cheathem, \"Jackson's propensity toward violence was a lifelong characteristic. Borne partly out of his cultural ancestry, partly out of his personality, and partly out of his childhood in the Waxhaws, the expectations of the southern gentry accentuated this tendency. Jackson used violence during these years to establish his reputation as an honorable gentleman. These affairs of honor ignited not from the flamboyant chest pounding of a wild frontiersman but from the deliberate calculation of an aspiring southern planter determined to force recognition of his place among the elite.\""
     },
     {
       "id": "05-30-1800-e59b6f43",
@@ -1641,7 +1789,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Henri-Marie-Gaston Boisnormand de Bonnechose (30 May 1800 – 28 October 1883) was a French Catholic and senator. He was the last surviving cardinal to have been born in the 18th century."
     },
     {
       "id": "05-30-1797-c048c969",
@@ -1662,7 +1812,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Georg Amadeus Carl Friedrich Naumann (30 May 1797 – 26 November 1873), also known as Karl Friedrich Naumann, was a German mineralogist and geologist. The crater Naumann on the Moon is named after him."
     },
     {
       "id": "05-30-1796-6987eff5",
@@ -1683,7 +1835,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The War of the First Coalition (French: Guerre de la première coalition) was a set of wars between a coalition of several European powers and France fought from 1792 to 1797. The coalition was only loosely allied and fought without much coordination; each power wanted to annex a different part of France should they defeat the French, something that never occurred.\n\nRelations between the French revolutionaries and neighbouring monarchies had deteriorated following the Declaration of Pillnitz in August 1791. Eight months later, following a vote by the revolutionary-led Legislative Assembly, France declared war on Austria on 20 April 1792; Prussia, having allied with Austria in February, declared war on France in June 1792. In July 1792, an army under the Duke of Brunswick and composed mostly of Prussians joined the Austrian side and invaded France. The capture of Verdun (2 September 1792) triggered the September massacres in Paris. France counterattacked with victory at Valmy (20 September) and two days later the National Convention, which had replaced the Legislative Assembly, proclaimed the French Republic.\n\nSubsequently, the coalition invaded France by land and sea, in association with Prussia and Austria attacking from the Austrian Netherlands and the Rhine, and Great Britain supporting revolts in provincial France and laying siege to Toulon in October 1793."
     },
     {
       "id": "05-30-1778-c3bc666b",
@@ -1704,7 +1858,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "José de la Borda (Joseph de Laborde in French; c. 1700 – May 30, 1778) was a Spaniard who migrated to New Spain in the 18th century, amassing a great fortune in mines in Taxco and Zacatecas in Mexico. At one point, he was the richest man in Mexico. He is best remembered today through several architectural works that he sponsored, the most monumental being the Santa Prisca Church in Taxco."
     },
     {
       "id": "05-30-1757-1c105421",
@@ -1725,7 +1881,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Henry Addington, 1st Viscount Sidmouth (30 May 1757 – 15 February 1844) was a British Tory statesman who served as prime minister of the United Kingdom from 1801 to 1804 and as Speaker of the House of Commons from 1789 to 1801.\n\nAddington is best known for obtaining the Treaty of Amiens in 1802, an unfavourable peace with Napoleonic France which marked the end of the Second Coalition during the French Revolutionary Wars. When that treaty broke down, Addington resumed the war without allies. He conducted relatively weak defensive hostilities, ahead of what would become the War of the Third Coalition. Alongside the Napoleonic wars, his administration also saw the first Kandyan war and subsequent defeat. He was forced from office in favour of William Pitt the Younger, who had preceded Addington as prime minister. Addington is also known for his reactionary crackdown on advocates of democratic reforms during a ten-year spell as Home Secretary from 1812 to 1822. He is the longest continuously serving holder of that office since it was created in 1782."
     },
     {
       "id": "05-30-1723-ca7030c4",
@@ -1746,7 +1904,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Johann Sebastian Bach (31 March [O.S. 21 March] 1685 – 28 July 1750) was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music.\n\nThe Bach family had already produced several composers when Johann Sebastian was born in Eisenach, the youngest child of the city musician Johann Ambrosius Bach. After being orphaned at age 10, he lived for five years with his eldest brother, Johann Christoph, then continued his musical education in Lüneburg. In 1703, he returned to Thuringia, working as a musician for Protestant churches in Arnstadt and Mühlhausen."
     },
     {
       "id": "05-30-1718-0a471508",
@@ -1767,7 +1927,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Wills Hill, 1st Marquess of Downshire, (30 May 1718 – 7 October 1793), known as the 2nd Viscount Hillsborough from 1742 to 1751 and as the 1st Earl of Hillsborough from 1751 to 1789, was a British politician of the Georgian era.\n\nBest known in North America as the Earl of Hillsborough, he served as Secretary of State for the Colonies from 1768 to 1772, a critical period leading toward the American War of Independence."
     },
     {
       "id": "05-30-1718-23d2878e",
@@ -1788,7 +1950,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Arnold Joost van Keppel, 1st Earl of Albemarle (January 1670 – 30 May 1718) was a Dutch States Army officer who fought for William III of England and became the first Earl of Albemarle. He had a very close relationship with William and proved a capable cavalry commander. In the latter stages of the War of the Spanish Succession he sometimes assumed Dutch supreme command in absence of Claude Frédéric t'Serclaes, Count of Tilly."
     },
     {
       "id": "05-30-1696-cf70e297",
@@ -1809,7 +1973,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Henry Capell, Baron Capell of Tewkesbury, KB, PC (1638 – 30 May 1696) was an English politician who sat in the House of Commons between 1660 and 1692. He was then created Baron Capell."
     },
     {
       "id": "05-30-1670-250c520f",
@@ -1830,7 +1996,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "John Davenport (April 9, 1597 – May 30, 1670) was an English Puritan clergyman and co-founder of the American colony of New Haven."
     },
     {
       "id": "05-30-1642-6b683051",
@@ -1851,7 +2019,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Charles I (19 November 1600 – 30 January 1649) was King of England, Scotland, and Ireland from 27 March 1625 until his execution in 1649.\n\nCharles was born into the House of Stuart as the second son of King James VI of Scotland. After his father inherited the English throne in 1603, he moved to England, where he spent much of the rest of his life. He became heir apparent to the kingdoms of England, Scotland, and Ireland in 1612 upon the death of his elder brother, Henry Frederick, Prince of Wales. An unsuccessful and unpopular attempt to marry him to Infanta Maria Anna of Spain culminated in an eight-month visit to Spain in 1623, which demonstrated the futility of the marriage negotiations. Two years later, shortly after his accession, he married Henrietta Maria of France.\n\nAfter his accession in 1625, Charles quarrelled with the English Parliament, which sought to curb his royal prerogative. He believed in the divine right of kings and was determined to govern according to his own conscience. Many of his subjects opposed his policies, in particular the levying of taxes without Parliamentary consent, and perceived his actions as those of a tyrannical absolute monarch."
     },
     {
       "id": "05-30-1623-0d28494a",
@@ -1872,7 +2042,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "John Egerton, 2nd Earl of Bridgewater, PC (30 May 1623 – 26 October 1686), was an English nobleman from the Egerton family."
     },
     {
       "id": "05-30-1539-907bc59d",
@@ -1893,7 +2065,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98
     },
     {
       "id": "05-30-1536-68c3bfa2",
@@ -1914,7 +2087,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Jane Seymour (c. 1508 or 1512/1513 – 24 October 1537) was Queen of England as the third wife of King Henry VIII from 30 May 1536 until her death the next year. She became queen following the execution of Henry's second wife, Anne Boleyn, who was accused by Henry of adultery after failing to produce a male heir. Jane, however, died of postnatal complications less than two weeks after the birth of her only child, the future King Edward VI. She was the only wife of Henry VIII to receive a queen's funeral, and Henry was later buried alongside her remains in St George's Chapel, Windsor Castle."
     },
     {
       "id": "05-30-1510-3a6b5096",
@@ -1935,7 +2110,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "The Zhengde Emperor (14 November 1491 – 20 April 1521), personal name Zhu Houzhao, was the 11th emperor of the Ming dynasty of China, reigning from 1505 to 1521. He succeeded his father, the Hongzhi Emperor.\n\nThe Zhengde Emperor was the eldest and only surviving son of the Hongzhi Emperor. As heir to the throne, he received a Confucian education and was known for his intelligence during his studies. However, upon taking power, it became evident that he had a strong aversion to the Confucian-oriented bureaucracy and rejected the rituals and duties associated with it. He frequently clashed with ministers and grand secretaries, instead relying on court eunuchs, particularly the \"Eight Tigers\", with whom he had grown up. From 1506 to 1510, the eunuch Liu Jin effectively controlled the government, appointing his allies and supporters to important positions. The Emperor even moved out of the Forbidden City to the newly built \"Leopard Quarter\" where he surrounded himself with eunuchs and officers. After Liu Jin's downfall, the actor Zang Xian and officers Qian Ning and Jiang Bin became the Emperor's favorites, while Grand Secretary Yang Tinghe managed the general administration.\n\nLiu Jin's administration was marked by high tax pressure and a decline in the government's authority, which ultimately led to multiple large-scale rebellions."
     },
     {
       "id": "05-30-1434-9f111fca",
@@ -1956,7 +2133,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The Hussite Wars, also called the Bohemian Wars or the Hussite Revolution, were a series of civil wars fought between the Hussites and the combined Catholic forces of Holy Roman Emperor Sigismund, the Papacy, and European monarchs loyal to the Roman Catholic Church, as well as various Hussite factions. At a late stage of the conflict, the Utraquists changed sides in 1432 to fight alongside Roman Catholics and opposed the Taborites and other Hussite factions. These wars lasted from 1419 to approximately 1434.\n\nThe unrest began after proto-Protestant Christian reformer Jan Hus was executed by the Catholic Church in 1415 for heresy. Because Sigismund had plans to be crowned the Holy Roman Emperor (requiring papal coronation), he suppressed the religion of the Hussites, yet it continued to spread. When King Wenceslaus IV of Bohemia, brother of Sigismund, died of natural causes a few years later, the tension stemming from the Hussites grew stronger. In Prague and various other parts of Bohemia, the Catholic Germans living there were forced out.\n\nWenceslaus's brother, Sigismund, who had inherited the throne, was outraged by the spread of Hussitism. He received permission from the pope to launch a crusade against the Hussites, and large numbers of crusaders came from all over Europe to fight; they made early advances, forcing the Hussites back and taking Prague."
     },
     {
       "id": "05-30-1431-4ed0116f",
@@ -1977,7 +2156,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Hundred Years' War (French: Guerre de Cent Ans; 1337–1453) was a series of conflicts between the kingdoms of England and France, and a civil war in France during the late Middle Ages. It emerged from feudal disputes over the Duchy of Aquitaine and was triggered by a claim to the French throne made by Edward III of England. The war grew into a broader military, economic, and political struggle involving various factions from across Western Europe, fueled by emerging nationalism on both sides. The periodization of the war typically charts it as taking place over 116 years. However, it was an intermittent conflict which was frequently interrupted by external factors, such as the Black Death, and several years of truces.\n\nThe Hundred Years' War was a significant conflict in the Middle Ages. During the war, five generations of kings from two rival dynasties fought for the throne of France, then the wealthiest and most populous kingdom in Western Europe. The war had a lasting effect on European history: both sides produced innovations in military technology and tactics, including professional standing armies and artillery, that permanently changed European warfare. Chivalry reached its height during the conflict and subsequently declined. Stronger national identities took root in both kingdoms, which became more centralized and gradually emerged as global powers."
     },
     {
       "id": "05-30-1416-d9db68ea",
@@ -1998,7 +2179,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Council of Constance (Latin: Concilium Constantiense; German: Konzil von Konstanz) was an ecumenical council of the Catholic Church that was held from 1414 to 1418 in the Bishopric of Constance (Konstanz) in present-day Germany. This was the first ecumenical council convened in the Holy Roman Empire. The council ended the Western Schism by deposing or accepting the resignation of the remaining papal claimants and by electing Pope Martin V. It was the last papal election to take place outside of the Italian peninsula.\n\nThe council condemned Jan Hus as a heretic and facilitated his execution, after having offered him a false promise of safe conduct. It also ruled on issues of national sovereignty and the rights of pagans and just war in response to a conflict between the Grand Duchy of Lithuania, the Kingdom of Poland and the Order of the Teutonic Knights.\n\nThe council is also important for its role in the debates over ecclesial conciliarism and papal supremacy. Constance issued two particularly significant decrees regarding the constitution of the Catholic Church: Haec sancta (1415), which asserted the superiority of ecumenical councils over popes in at least certain situations, and Frequens (1417), which provided for councils to be held automatically every ten years."
     },
     {
       "id": "05-30-0-b7b78652",
@@ -2013,7 +2196,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "Holidays in Anguilla are predominantly religious holidays, with a number of additional national holidays. The most important holiday in the Territory is Separation day, which celebrates the separation of the island from Saint Kitts and Nevis.\n\nWhere fixed date holidays (such as Christmas Day and Boxing Day) fall on a weekend, the holiday is taken in lieu on the next succeeding working day."
     },
     {
       "id": "05-30-0-0c74404c",
@@ -2033,7 +2218,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "The Day of the Canary Islands (Spanish: Día de Canarias) is celebrated annually on 30 May. It is a public holiday in the Spanish autonomous community of the Canary Islands.\n\nThe day was chosen as the anniversary of the first session of the Parliament of the Canary Islands, held on 30 May 1983.\n\nCelebrations generally include cultural activities and private gatherings celebrating all things Canarian, including traditional food, sport and music."
     },
     {
       "id": "05-30-0-c46014e3",
@@ -2053,7 +2240,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Basil the Elder (Greek: Βασιλείος ό Γέρος), father of Basil the Great, was raised in Caesarea Mazaca (in modern-day Turkey) in the Pontus. He died in the year 350, and his feast day is 30 May."
     },
     {
       "id": "05-30-0-8d87941d",
@@ -2068,7 +2257,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Indian Arrival Day is a public holiday that was first started in Trinidad and Tobago to celebrate the East Indian immigrants arrival to the nation during the indentureship period.\n\nIt is now celebrated on various days in the nations of the Caribbean, Fiji, South Africa and Mauritius, commemorating the arrival of people from India and the wider subcontinent to their respective nations as indentured laborers brought by European colonial authorities and their agents. In Guyana, Mauritius, Fiji and Trinidad and Tobago, where it started, it is an official public holiday."
     },
     {
       "id": "05-30-0-33dbf9b9",
@@ -2088,7 +2279,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Kaamatan (Kadazan Dusun: Tadau Kaamatan; Malay: Pesta Kaamatan) is a form of harvest festival celebrated on 30 and 31 May annually in the state of Sabah in Malaysia.\n\nIt is observed annually on the month of May by the Kadazan, Dusun, Murut, Rungus, Lundayeh, Paitan, and Sino-Native ethnic groups as a commemoration for the sacrifice of Huminodun towards her community where various cultural and crafts performances were exhibited throughout the celebrations at the Hongkod Koisaan KDCA Hall in Penampang District with symbolic decoration followed by family and other social gatherings. The festival is also celebrated by Kadazan-Dusuns diaspora all around Malaysia, and abroad.\n\nThe festival is celebrated with various symbolic decoration and family and other social gatherings activities such as beauty pageants of Unduk Ngadau (female) and Randawi Tavantang (male), dance performance of Sumazau, Sugandoi singing competition, and other arts and crafts performances together with the availability of food stalls throughout the festivals."
     },
     {
       "id": "05-30-0-4d5d9ff9",
@@ -2103,7 +2296,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Lod Airport massacre was an attack that was carried out by the Japanese Red Army on the Lod Airport (now Ben Gurion International Airport) near Tel Aviv on 30 May 1972. It resulted in the killing of 26 people and the wounding of 80 others. Two of the attackers (Tsuyoshi Okudaira and Yasuyuki Yasuda) were killed, while a third (Kōzō Okamoto) was captured after being wounded.\n\nThe dead comprised 17 Christian pilgrims from Puerto Rico, a Canadian citizen, and eight Israelis, including Aharon Katzir, an internationally renowned protein biophysicist. Katzir was head of the Israeli National Academy of Sciences, a popular scientific radio show host, and a likely frontrunner in the upcoming Israeli presidential election. His brother, Ephraim Katzir, was elected President of Israel the following year.\n\nBecause airport security was focused on the possibility of a Palestinian attack, the use of Japanese attackers took the guards by surprise. The attack has often been described as a suicide mission, but it has also been asserted that it was the outcome of an unpublicized larger operation that went awry. The three perpetrators had been trained in Baalbek, Lebanon; the actual planning was handled by Wadie Haddad (a.k.a. Abu Hani), head of PFLP External Operations, with some input from Okamoto."
     },
     {
       "id": "05-30-0-9f403f33",
@@ -2123,7 +2318,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Mother's Day is a celebration honoring the mother of the family or individual, as well as motherhood, maternal bonds, and the influence of mothers in society. It is celebrated on different days in many parts of the world, most commonly in March or May. It complements similar celebrations honoring family members, such as Father's Day, Siblings Day, and Grandparents' Day.\n\nCountries around the world have a multi-century history of a day to celebrate mothers.\n\nIn the United States, the modern version of the holiday began in the early 20th century at the initiative of Anna Jarvis. She organized the first Mother's Day service of worship and celebration at Andrews Methodist Episcopal Church in Grafton, West Virginia, which serves as the International Mother's Day Shrine today. It is not directly related to the many traditional celebrations of mothers and motherhood that have existed throughout the world over thousands of years, such as the Greek worshippers of Cybele, the mother deity Rhea, the Roman festival of Hilaria, or the other Christian ecclesiastical Mothering Sunday celebration (associated with the image of Mother Church). However, in some countries, Mother's Day is still synonymous with these older traditions."
     },
     {
       "id": "05-30-0-2ff36e73",
@@ -2143,7 +2340,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Statehood Day is an annual public holiday and national day commemorated since 1990 on 30 May in Croatia to celebrate the constitution and the first modern multi-party Croatian Parliament. It is a non-working day for all government employees and the majority of the Croatian labour force.\n\nThere are no strict or established protocols of celebration associated with the holiday. It is usually celebrated outdoors and marked by family reunions, picnics, barbecues, flag-raising and national anthem-playing ceremonies; civilian and military parades occur on quinquennial or decennial anniversaries."
     }
   ]
 }

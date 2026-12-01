@@ -1,7 +1,7 @@
 {
   "date": "10-02",
   "display_date": "October 2",
-  "last_updated": "2026-11-24T11:20:18Z",
+  "last_updated": "2026-12-01T12:49:10Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -136,7 +136,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "On 2 October 2025, during the Jewish holiday of Yom Kippur, a man drove a black Kia Picanto into pedestrians before stabbing worshippers at the Heaton Park Hebrew Congregation, a synagogue in Higher Crumpsall, a northern suburb of the city of Manchester in North West England.\n\nTwo people were killed in the incident, Adrian Daulby, aged 53 and Melvin Cravitz, aged 66. One worshipper was shot dead by police. Three other people were injured and treated in hospital; one was hit by the car, one had a stab wound and the third was wounded by police gunfire.\n\nThe attacker, Jihad al-Shamie, was a 35-year-old British citizen born in Syria who lived nearby in Prestwich. He was also shot dead by the police."
     },
     {
       "id": "10-02-2022-084f0b5b",
@@ -157,7 +159,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Maria Louise Cruz (November 14, 1946 – October 2, 2022), better known as Sacheen Littlefeather, was an American-born actress and activist for Native American civil rights. After her death, she was accused by family members and journalists of falsely claiming to have Native American ancestry.\n\nLittlefeather represented Marlon Brando at the 45th Academy Awards (the Oscars) in 1973, where she — on Brando's behalf — declined the Best Actor award that he won for his performance in The Godfather. The favorite to win the award, Brando boycotted the ceremony as a protest against Hollywood's portrayal of Native Americans and to draw attention to the standoff at Wounded Knee. During her speech, the audience's response to Brando's boycott was divided between booing and applause.\n\nAfter the Academy Awards speech, Littlefeather worked in hospice care. She continued her activism for Native American issues, especially including healthcare and unemployment. She also produced films about Native Americans. In June 2022, the Academy sent Littlefeather a statement of apology that was read in full at An Evening with Sacheen Littlefeather on September 17, two weeks before her death."
     },
     {
       "id": "10-02-2019-032480f1",
@@ -178,7 +182,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Boeing B-17 Flying Fortress is an American four-engined heavy bomber aircraft that was developed in the mid-1930s for the United States Army Air Corps (USAAC). A fast and high-flying bomber used primarily in the European Theater of Operations, the B-17 dropped more bombs than any other aircraft during World War II. It is the third-most produced bomber in history, behind the American four-engined Consolidated B-24 Liberator and the German multirole, twin-engined Junkers Ju 88. The B-17 was also employed in transport, anti-submarine warfare, and search and rescue roles.\n\nIn a USAAC competition, Boeing's prototype Model 299/XB-17 outperformed two other entries but crashed, losing the initial 200-bomber contract to the Douglas B-18 Bolo. Still, the Air Corps ordered 13 more B-17s for further evaluation, which were introduced into service in 1938. The B-17 evolved through numerous design advances but from its inception, the USAAC (from 1941 the United States Army Air Forces, USAAF) promoted the aircraft as a strategic weapon. It was a relatively fast, high-flying, long-range bomber with heavy defensive armament at the expense of bomb load. It also developed a reputation for toughness based upon stories and photos of badly damaged B-17s safely returning to air bases."
     },
     {
       "id": "10-02-2018-77a26961",
@@ -194,7 +200,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "The Washington Post is an American daily newspaper published in Washington, D.C. It is the most widely circulated newspaper outlet in the Washington metropolitan area and is considered a newspaper of record in the United States. In 2023, the Post had 130,000 print subscribers and 2.5 million digital subscribers, both ranking third among American newspapers after The New York Times and The Wall Street Journal. In 2025, the number of print subscribers sank below 100,000 for the first time in 55 years.\n\nLocally known as The Post and informally as WaPo or WP, the paper was founded in 1877. In its early years, it went through several owners and struggled financially and editorially. In 1933, financier Eugene Meyer purchased it out of bankruptcy and revived its health and reputation; his successors Katharine and Phil Graham, Meyer's daughter and son-in-law, bought out several rival publications and continued this work. The Post's 1971 printing of the Pentagon Papers helped spur opposition to the Vietnam War. Reporters Bob Woodward and Carl Bernstein led the investigation into the break-in at the Democratic National Committee, which developed into the Watergate scandal and the 1974 resignation of President Richard Nixon. In October 2013, the Graham family sold the newspaper to Nash Holdings, a holding company owned by Jeff Bezos, for US$250 million."
     },
     {
       "id": "10-02-2016-db44fc06",
@@ -215,7 +223,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "The 2014–2016 Oromo protests were a series of protests and resistance in Oromia which first sparked on 25 April 2014. The initial actions were taken in opposition to the Addis Ababa Master Plan, and resumed on 12 November 2015 by university students and farmers in the town of Ginchi, located 80 km southwest of Addis Ababa, encircled by Oromia. The plan was to expand the capital into the Oromia special zone, leading to fears that native Oromo farmers would lose their land and be displaced. The plan was later dropped but protests continued, highlighting issues such as marginalization and human rights. Mulatu Gemechu, deputy chairman of the opposition Oromo Federalist Congress, expressed to Reuters: \"so far, we have compiled a list of 33 protesters killed by armed security forces that included police and soldiers but I am very sure the list will grow\". Protesters demanded social and political reforms, including an end to human rights abuses like government killings of civilians, mass arrests, government land seizures, and political marginalization of opposition groups. The government responded by restricting access to the internet and attacking as well as arresting protesters."
     },
     {
       "id": "10-02-2007-1a64249a",
@@ -231,7 +241,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Roh Moo-hyun (1 September 1946 – 23 May 2009) was a South Korean politician and attorney who served as the ninth President of South Korea from 2003 to 2008.\n\nRoh's pre-presidential political career was focused on human rights advocacy for student activists in South Korea. His electoral career later expanded to a focus on overcoming regionalism in South Korean politics, culminating in his election to the presidency. He achieved a large following among younger internet users, which aided his success in the presidential election. Roh's election was notable for the arrival in power of a new generation of Korean politicians, the so-called 386 Generation (people in their thirties, when the term was coined, who had attended university in the 1980s and who were born in the 1960s). This generation had been veterans of student protests against authoritarian rule and advocated a conciliatory approach towards North Korea, even at the expense of good relations with the United States. Roh himself was the first South Korean president to be born after the end of Japanese rule in Korea.\n\nSouth Korea received the highest marks on the Reporters Without Borders Press Freedom Index under his administration. The value of the South Korean won against the US dollar was the strongest during his administration since 1997."
     },
     {
       "id": "10-02-2006-a0e11e10",
@@ -247,7 +259,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "On October 2, 2006, a mass shooting occurred at the West Nickel Mines School, an Amish one-room schoolhouse in the Old Order Amish community of Nickel Mines, a village in Bart Township, Pennsylvania. Thirty-two-year-old Charles Carl Roberts IV took hostages and shot ten girls (aged 6–13), killing six unsuspecting citizens (five in the initial incident, and a sixth who succumbed to her injuries in 2024), before dying by suicide in the schoolhouse.\n\nThe emphasis on forgiveness and reconciliation in the Amish community's response was widely discussed by the national media. The West Nickel Mines School was later demolished, and a new one-room schoolhouse, the New Hope School, was built at another location. It is the deadliest school shooting in Pennsylvania history."
     },
     {
       "id": "10-02-2005-91052ec2",
@@ -267,7 +281,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Typhoon Longwang, known in the Philippines as Typhoon Maring, was the deadliest tropical cyclone to impact China during the 2005 Pacific typhoon season. Longwang was first identified as a tropical depression on September 25 north of the Mariana Islands. Moving along a general westward track, the system quickly intensified and reached typhoon status on September 27. After reaching Category 4-equivalent intensity on the Saffir–Simpson hurricane scale, adverse atmospheric conditions along with internal structural changes resulted in temporary weakening. The structural change culminated in Longwang becoming an annular typhoon and prompted re-intensification. The storm attained peak strength with winds of 175 km/h (109 mph) and a pressure of 930 mbar (hPa; 27.46 inHg) on October 1 as it approached Taiwan. Interaction with the mountainous terrain of the island and further structural changes caused some weakening before the typhoon made landfall near Hualien City early on October 2. Crossing the island in six hours, Longwang emerged over the Taiwan Strait before moving onshore again later that day, this time in Fujian Province, China as a minimal typhoon. Once over mainland China, the storm quickly weakened and ultimately dissipated late on October 3."
     },
     {
       "id": "10-02-2004-6bcee60d",
@@ -288,7 +304,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Parkrun (styled parkrun) is a collection of 5-kilometre (3.1 mi) events for runners, walkers and volunteers that take place every Saturday morning at more than 2,000 locations in 23 countries across five continents.\n\nParkrun was founded by Paul Sinton-Hewitt on 2 October 2004 at Bushy Park, in London, England; it was originally called the Bushy Park Time Trial. It grew into a network of similar events called the UK Time Trials, before adopting the name Parkrun in 2008 and expanding into other countries. The first event outside the United Kingdom was launched in Zimbabwe in 2008 followed by Denmark in 2009, with Australia, Poland, and South Africa in 2011. The most recent country to start an event is Lithuania in 2024.\n\nSinton-Hewitt was appointed a CBE for his services to grassroots sport in 2014. By October 2018, over five million runners were registered worldwide; the total is now over ten million. The millionth Parkrun event took place on the weekend of 13/14 June 2026."
     },
     {
       "id": "10-02-2003-5e257fba",
@@ -309,7 +327,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "John Thomas Dunlop (July 5, 1914 – October 2, 2003) was an American administrator, labor economist, and educator. Dunlop was the United States Secretary of Labor between 1975 and 1976 under President Gerald Ford. He was Director of the United States Cost of Living Council from 1973 to 1974, Chairman of the United States Commission on the Future of Worker-Management Relations from 1993 to 1995, which produced the Dunlop Report in 1994. He was also arbitrator and impartial chairman of various United States labor-management committees, and a member of numerous government boards on industrial relations disputes and economic stabilization.\n\nDunlop taught at Harvard University from 1938 until his retirement as Thomas W. Lamont University Professor in 1984. While there, he was chair of the Economics Department from 1961 to 1966 and Dean of the Faculty of Arts and Sciences from 1969 to 1973.\n\nDunlop came to be recognized in the postwar United States as the most influential figure in the field of industrial relations. Though primarily a labor economist and later an academic dean at Harvard University, Dunlop carried out advisory roles in every U.S. Presidential Administration from Franklin D. Roosevelt to Bill Clinton. He mediated and arbitrated disputes in a wide variety of industries and over a range of issues in the formative post-World War II period."
     },
     {
       "id": "10-02-2002-0635023e",
@@ -330,7 +350,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "The D.C. sniper attacks (also known as the Beltway sniper attacks) were a series of coordinated shootings that occurred over three weeks in October 2002 throughout the Washington metropolitan area, consisting of the District of Columbia, Maryland, and Virginia. These were preceded by a series of murders and robberies in several states starting in February 2002. Five people were killed, and five others were injured in the preliminary shootings, and ten people were killed and three others were critically wounded in the October shootings.\n\nIn total, the snipers killed 16 people and wounded 8 others in a 10-month span. They shot 16 people in the D.C. metro area based on both events that took place that year. The perpetrators, John Allen Muhammad (41 years old at the time) and Lee Boyd Malvo (17), traveled in a blue 1990 Chevrolet Caprice sedan. In 2003, Muhammad was sentenced to death. He was executed by lethal injection in 2009. Malvo, a juvenile, received six life sentences in Maryland and three in Virginia."
     },
     {
       "id": "10-02-2002-323c3e22",
@@ -351,7 +373,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Heinz von Foerster (né von Förster; November 13, 1911 – October 2, 2002) was an Austrian-American scientist combining physics and philosophy, and widely attributed as the originator of second-order cybernetics. He was twice a Guggenheim fellow (1956–57 and 1963–64) and also was a fellow of the American Association for the Advancement of Science, 1980. He is well known for his 1960 Doomsday equation formula published in Science predicting future population growth.\n\nAs a polymath, he wrote nearly two hundred professional papers, gaining renown in fields ranging from computer science and artificial intelligence to epistemology, and researched high-speed electronics and electro-optics switching devices as a physicist, and in biophysics, the study of memory and knowledge. He worked on cognition based on neurophysiology, mathematics, and philosophy and was called \"one of the most consequential thinkers in the history of cybernetics\". He came to the United States, and stayed after meeting with Warren Sturgis McCulloch, where he received funding from The Pentagon to establish the Biological Computer Laboratory, which built the first parallel computer, the Numa-Rete."
     },
     {
       "id": "10-02-2000-13120b3f",
@@ -367,7 +391,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "David Oliver Tonkin (20 July 1929 – 2 October 2000) was an Australian politician who served as the 38th Premier of South Australia from 18 September 1979 to 10 November 1982. He was elected to the House of Assembly seat of Bragg at the 1970 election, serving until 1983. He became the leader of the South Australian Division of the Liberal Party of Australia in 1975, replacing Bruce Eastick. Initially leading the party to defeat at the 1977 election against the Don Dunstan Labor government, his party won the 1979 election against the Des Corcoran Labor government. Following the 1980 Norwood by-election the Tonkin government was reduced to a one-seat majority. His government's policy approach combined economic conservatism with social progressivism. The Tonkin Liberal government was defeated after one term at the 1982 election by Labor led by John Bannon."
     },
     {
       "id": "10-02-1996-83941bc7",
@@ -383,7 +409,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Aeroperú Flight 603 was a scheduled passenger flight from Miami International Airport in Miami, Florida, United States, to Arturo Merino Benítez International Airport in Santiago, Chile, with stopovers in Quito, Ecuador, and Lima, Peru. On October 2, 1996, the Boeing 757 aircraft flying the final leg of the flight crashed into the Pacific Ocean. All 70 people onboard were killed.\n\nFlying over water, at night, with no visual references, the pilots were unaware of their true altitude, and struggled to control and navigate the aircraft. The investigation determined that the air data computers were unable to show correct airspeed and altitude on cockpit displays because a maintenance worker had failed to remove tape covering the pitot–static system ports on the aircraft exterior prior to departure."
     },
     {
       "id": "10-02-1996-fe3fb4c9",
@@ -404,7 +432,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "The Freedom of Information Act, 5 U.S.C. § 552, is the United States federal freedom of information law that requires the full or partial disclosure of previously unreleased or uncirculated information and documents controlled by the United States federal government upon request. The act defines agency records subject to disclosure, outlines mandatory disclosure procedures, and includes nine exemptions that define categories of information not subject to disclosure. The act was intended to make U.S. government agencies' functions more transparent so that the American public could more easily identify problems in government functioning and put pressure on Congress, agency officials, and the president to address them. The FOIA has been changed by both the legislative and executive branches.\n\nThe FOIA is commonly known for being invoked by news organizations for reporting purposes, though such uses make up less than 10% of all requests—which are more frequently made by businesses, law firms, and individuals."
     },
     {
       "id": "10-02-1996-6f32e035",
@@ -425,7 +455,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Andrey Karlov Lukanov (26 September 1938 – 2 October 1996) was a Bulgarian politician. Between February and November 1990, Lukanov was the final Prime Minister of the People's Republic of Bulgaria. He was assassinated in 1996."
     },
     {
       "id": "10-02-1996-1a1e7c7b",
@@ -446,7 +478,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Robert Bourassa (July 14, 1933 – October 2, 1996) was a Canadian lawyer and politician who served as the 22nd premier of Quebec from 1970 to 1976 and from 1985 to 1994. A member of the Liberal Party of Quebec, he served a total of just under 15 years as premier. Bourassa's tenure was marked by major events affecting Quebec, including the October Crisis and the Meech Lake and Charlottetown Accords."
     },
     {
       "id": "10-02-1992-d494f7c7",
@@ -467,7 +501,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "The Carandiru massacre occurred on 2 October 1992, in Carandiru Penitentiary in São Paulo, Brazil, when São Paulo's military police stormed the penitentiary following a prison riot. The massacre, which left 111 prisoners dead, is considered by many people to be a major human rights violation."
     },
     {
       "id": "10-02-1990-db44e782",
@@ -483,7 +519,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "On 2 October 1990, a hijacked Boeing 737-200, operating Xiamen Airlines Flight 8301, collided with two other aircraft at the old Guangzhou Baiyun International Airport while attempting to land. The hijacked aircraft struck parked China Southwest Airlines Flight 4305 first, a Boeing 707, inflicting only minor damage, but then collided with CAAC Flight 3523, a Boeing 757 waiting to take off, flipping onto its back. A total of 128 people were killed, including seven of nine crew members and 75 of 93 passengers on Flight 8301 and 46 of 110 passengers on Flight 3523, making this incident the deadliest aircraft hijacking prior to the September 11, 2001 attacks."
     },
     {
       "id": "10-02-1988-614b3192",
@@ -504,7 +542,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Hamengkubuwono IX, 9th Sri Sultan of Yogyakarta (Hanacaraka: ꦯꦿꦶꦯꦸꦭ꧀ꦡꦟ꧀ꦲꦩꦼꦁꦑꦸꦨꦸꦮꦟ꧇꧙꧇; 12 April 1912 – 2 October 1988), often abbreviated as HB IX, was an Indonesian politician and Javanese royal who was the second vice president of Indonesia, the ninth sultan of Yogyakarta, and the first governor of the Special Region of Yogyakarta. Hamengkubuwono IX was also the chairman of the first National Scout Movement Quarter and was known as the Father of the Indonesian Scouts."
     },
     {
       "id": "10-02-1987-e287dbd9",
@@ -525,7 +565,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Sir Peter Brian Medawar (28 February 1915 – 2 October 1987) was a Brazilian-born biologist and writer of Lebanese-British descent who, from a succession of research and teaching posts (Oxford through the Royal Institution), and senior U.K. biomedical leadership positions (MRC and RPMC), contributed seminal discoveries in immunology, including one honoured by a Nobel Prize to him and Australian Mac Burnet in 1960. Medawar's works on the discovery of acquired immune tolerance, and on graft rejection, have been fundamental to the medical practice of tissue and organ transplants. For his scientific work, he has been termed the \"father of transplantation\". He is remembered, as well, for his wit, both in person and in his popular writings. Richard Dawkins referred to him as \"the wittiest of all scientific writers\"; Stephen Jay Gould as \"the cleverest man I have ever known\".\n\nMedawar was the youngest child of a Lebanese father and a British mother, and a Brazilian and British citizen by birth. He prepared for university admission at a public secondary school, Marlborough College, about which he had ill feelings generally, but was positive with regard to his biology teacher, Ashley Gordon Lowndes."
     },
     {
       "id": "10-02-1981-781f358b",
@@ -546,7 +588,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Hazel Dorothy Scott (June 11, 1920 – October 2, 1981) was an American jazz and classical pianist and singer. An outspoken critic of racial discrimination and segregation, she used her influence to improve the representation of Black Americans in film.\n\nBorn in Port of Spain, Trinidad, Scott moved to New York City with her mother at the age of four. Scott was a musical child prodigy, receiving scholarships to study at the Juilliard School when she was eight. In her teens, she performed at Café Society while still at school. She also performed on the radio.\n\nShe was active as a jazz singer throughout the 1930s and 1940s. In 1950, she became the first black American to host her own TV series, The Hazel Scott Show. Scott’s career in the United States faltered after she testified before the House Un-American Activities Committee in 1950 during the era of McCarthyism."
     },
     {
       "id": "10-02-1980-2b16c788",
@@ -567,7 +611,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Michael Joseph \"Ozzie\" Myers (born May 4, 1943) is an American politician who served in the United States House of Representatives from 1976 to 1980. A member of the Democratic Party, Myers became involved in the Abscam scandal during his tenure in Congress and was expelled from the House after being caught taking bribes in a sting operation by the Federal Bureau of Investigation. He spent three years in federal prison."
     },
     {
       "id": "10-02-1974-5cfb5f86",
@@ -588,7 +634,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Paul Michael Teutul (born October 2, 1974) is one of the stars of the American reality television series American Chopper, also starring his father (Paul John Teutul). Paul was the chief designer and fabricator. Prior to this, he was head of the rail shop at Orange County Ironworks. He is the founder of Paul Jr. Designs, which manufactures custom motorcycles and sells branded clothing.\n\nTeutul, along with his father and younger brother Michael, became celebrities when they became the focus of a reality television series American Chopper on Discovery Channel in 2002."
     },
     {
       "id": "10-02-1974-aa9a3457",
@@ -604,7 +652,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Vasily Makarovich Shukshin (Russian: Василий Макарович Шукшин; 25 July 1929 – 2 October 1974) was a Soviet and Russian writer, actor, screenwriter and film director from the Altai region who specialized in rural themes. A prominent member of the Village Prose movement, he began writing short stories in his early teenage years and later transitioned to acting by his late 20s."
     },
     {
       "id": "10-02-1971-b2433aa6",
@@ -625,7 +675,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "British European Airways Flight 706 (BE706/BEA706) was a scheduled international passenger flight from London, England to Salzburg, Austria. On 2 October 1971, whilst en route at 19,000 feet (5,791 m), the pressure bulkhead of the Vickers Vanguard at the rear of the cabin failed. The resulting depressurisation of the tail section caused the surfaces of the tailplanes to separate. The aircraft entered an uncontrollable dive and crashed near Aarsele, Belgium, killing all 63 passengers and crew on impact. A piece of debris from the aircraft struck a passing car, causing minor injuries to one of its occupants.\n\nThe British AAIB concluded that the failure of the rear pressure bulkhead had been caused by undetected corrosion located at the rear of the aircraft. The corrosion could not be noticed by crew due to the inspection technique that had been applied by BEA. Numerous pressurization cycles caused the crack to grow, weakening the rear pressure bulkhead until the structure was unable to withstand further repeated stress."
     },
     {
       "id": "10-02-1971-14dc00a2",
@@ -646,7 +698,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Nguyễn Văn Thiệu (5 April 1923 – 29 September 2001) was a South Vietnamese military officer and politician who was the president of South Vietnam from 1967 to 1975. He was a general in the Republic of Vietnam Armed Forces (RVNAF), became head of a military junta in 1965, and then president after winning a rigged election in 1967. He headed the government of South Vietnam until he resigned and left the nation and relocated to Taipei a few days before the fall of Saigon and the ultimate North Vietnamese victory.\n\nBorn in Phan Rang in the south central coast of Vietnam, Thiệu joined the communist-dominated Việt Minh of Hồ Chí Minh in 1945 but quit after a year and joined the Vietnamese National Army (VNA) of the French-backed State of Vietnam. He gradually rose up the ranks and, in 1954, led a battalion in expelling the communists from his native village. Following the withdrawal of France, the VNA became the ARVN and Thiệu was the head of the Vietnamese National Military Academy for four years before becoming a division commander and colonel. In November 1960, he helped put down a coup attempt against President Ngô Đình Diệm. During this time, he also converted to Catholicism and joined the regime's Cần Lao Party, which was accused of being a vehicle for political advancement."
     },
     {
       "id": "10-02-1971-cd8f937b",
@@ -667,7 +721,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Christopher Mason Savino (born October 2, 1971) is an American comic book artist, writer and former animator, best known for creating the animated series The Loud House for Nickelodeon. Prior, Savino worked as a storyboard artist or writer on animated shows such as The Ren & Stimpy Show, Rocko's Modern Life, Dexter's Laboratory, Cow and Chicken, I Am Weasel, The Powerpuff Girls, Samurai Jack, Foster's Home for Imaginary Friends, My Gym Partner's a Monkey, Kick Buttowski: Suburban Daredevil, My Little Pony: Friendship Is Magic, Mickey Mouse, and Johnny Test.\n\nSavino has been nominated for three Primetime Emmy Awards, two Annie Awards, and a Daytime Emmy Award. In May 2018, The Animation Guild, IATSE Local 839 gave him a one-year suspension due to sexual harassment allegations from Nickelodeon (from which he was fired in October 2017), leading to his animation career being put on halt. Since then, he has moved on to literature."
     },
     {
       "id": "10-02-1970-4c0487d2",
@@ -683,7 +739,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Wichita State University (WSU) is a public research university in Wichita, Kansas, United States, governed by the Kansas Board of Regents. WSU offers more than 60 undergraduate programs across nine colleges, with over 200 areas of study. As of fall 2026, the main campus enrolled 18,003 students, the second-highest in university history. The graduate school provides more than 50 master's degrees, a specialist degree in education, and 13 doctoral programs. WSU holds an R2 classification for high research activity doctoral universities."
     },
     {
       "id": "10-02-1968-4912eb68",
@@ -704,7 +762,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Gustavo Díaz Ordaz Bolaños (12 March 1911 – 15 July 1979) was a Mexican politician and member of the Institutional Revolutionary Party (PRI). He served as the President of Mexico from 1964 to 1970. Previously, he served as a member of the Chamber of Deputies for Puebla's 1st district, a senator of the Congress of the Union for Puebla, and Secretary of the Interior.\n\nDíaz Ordaz was born in San Andrés Chalchicomula, and obtained a law degree from the University of Puebla in 1937 where he later became its vice-rector. He represented Puebla's 1st district in the Chamber of Deputies from 1943 to 1946. Subsequently, he represented the same state in the Chamber of Senators from 1946 to 1952 becoming closely acquainted with then-senator Adolfo López Mateos. Díaz Ordaz was a CIA asset, known by the cryptonym, LITEMPO-2.\n\nDíaz Ordaz joined the campaign of Adolfo Ruiz Cortines for the 1952 election and subsequently worked for the Secretariat of the Interior under Ángel Carvajal Bernal. He became the secretary following López Mateos' victory in the 1958 election, and exercised de facto executive power during the absences of the president, particularly during the Cuban Missile Crisis. In 1963, the PRI announced him as the presidential candidate for the 1964 election, he received 88.81% of the popular vote."
     },
     {
       "id": "10-02-1967-ffbe09ff",
@@ -725,7 +785,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Thoroughgood \"Thurgood\" Marshall (July 2, 1908 – January 24, 1993) was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991. He was the Supreme Court's first African-American justice. Before his judicial service, he was an attorney who fought for civil rights, leading the NAACP Legal Defense and Educational Fund. Marshall was a prominent figure in the movement to end racial segregation in American public schools. He won 29 of the 32 civil rights cases he argued before the Supreme Court, culminating in the Court's landmark 1954 decision in Brown v. Board of Education, which rejected the separate but equal doctrine and held segregation in public education to be unconstitutional. President Lyndon B. Johnson appointed Marshall to the Supreme Court in 1967. A staunch liberal, he frequently dissented as the Court became increasingly conservative.\n\nBorn in Baltimore, Maryland, Marshall attended Lincoln University and the Howard University School of Law. At Howard, he was mentored by Charles Hamilton Houston, who taught his students to be \"social engineers\" willing to use the law to fight for civil rights. Marshall opened a law practice in Baltimore but soon joined Houston at the NAACP in New York. They worked together on the segregation case of Missouri ex rel."
     },
     {
       "id": "10-02-1958-b8f2e2b8",
@@ -746,7 +808,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Guinea, officially the Republic of Guinea, is a coastal country located in West Africa. It borders the Atlantic Ocean to the west, Guinea-Bissau to the northwest, Senegal to the north, Mali to the northeast, Ivory Coast to the southeast, and Sierra Leone and Liberia to the south. It is sometimes referred to as Guinea-Conakry, after its capital Conakry, to distinguish it from other territories in the eponymous region, such as Guinea-Bissau and Equatorial Guinea. At the census held on 1 July 2025, Guinea had a population of over 17.5 million and an area of 245,857 square kilometres (94,926 sq mi).\n\nFormerly French Guinea, it achieved independence in October 2, 1958. Guinea has a history of military coups d'état. After decades of authoritarian rule, it held its first democratic election in 2010. As it continued to hold multi-party elections, the country still faces ethnic conflicts, corruption, and abuses by the military and police. In 2011, the United States government claimed that torture by security forces and abuse of women and children (including female genital mutilation) were ongoing human rights issues. In 2021, a military faction overthrew president Alpha Condé and suspended the constitution.\n\nGuinea is a member of United Nations, ECOWAS, South Atlantic Peace and Cooperation Zone, Organisation of Islamic Cooperation, La Francophonie, and African Union."
     },
     {
       "id": "10-02-1955-a2928756",
@@ -767,7 +831,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Philip Oakey (born 2 October 1955) is an English singer-songwriter who is the frontman and co-founder of the synth-pop band the Human League. Aside from the Human League, he has enjoyed an extensive solo music career and has collaborated with numerous other artists and producers.\n\nOakey was among the most visually distinctive music artists of the early 1980s. At the height of their success, the Human League released the triple platinum-certified studio album Dare (1981) and Oakey co-wrote and sang the multimillion-selling single \"Don't You Want Me\", a #1 single in both the US and UK, where it remains the 28th-highest-selling single of all time. Oakey has been lead vocalist of the Human League for more than 40 years. With the band, he has sold more than 20 million records worldwide. He continues recording and performing internationally."
     },
     {
       "id": "10-02-1955-6b4b13ad",
@@ -783,7 +849,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "William Robert Orthwein (October 16, 1881 – October 2, 1955) was an American sportsman, attorney, business executive and political activist. He was an Olympic bronze medalist in both water polo and the 4x50 freestyle swimming relay at the 1904 St. Louis Olympics."
     },
     {
       "id": "10-02-1953-51392523",
@@ -804,7 +872,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Émilie Busquant (1901–1953) was a French feminist, anarcho-syndicalist and anti-colonial activist who was married to the Algerian nationalist leader Messali Hadj. She is notable for her involvement in the creation of the Algerian flag."
     },
     {
       "id": "10-02-1948-f7c85339",
@@ -825,7 +895,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Siim Kallas (2 October 1948 – 22 August 2026) was an Estonian politician who served as Prime Minister of Estonia from 2002 to 2003 and as a European Commissioner from 2004 to 2014. His daughter, Kaja Kallas, was the prime minister of Estonia from 2021 to 2024."
     },
     {
       "id": "10-02-1944-94c221db",
@@ -846,7 +918,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Warsaw Uprising (Polish: powstanie warszawskie; German: Warschauer Aufstand), sometimes referred to as the August Uprising (Polish: powstanie sierpniowe), or the Battle of Warsaw, was a major World War II operation by the Polish underground resistance to liberate Warsaw from German occupation. It occurred in the summer of 1944, and it was led by the Polish resistance Home Army (Polish: Armia Krajowa). The uprising was timed to coincide with the retreat of the German forces from Poland ahead of the Soviet advance. While approaching the eastern suburbs of the city, the Red Army halted combat operations, enabling the Germans to regroup and defeat the Polish resistance and to destroy the city in retaliation. The Uprising was fought for 63 days with little outside support. It was the single largest military effort taken by any European resistance movement during World War II. The defeat of the uprising and suppression of the Home Army enabled the pro-Soviet Polish administration, instead of the Polish government-in-exile based in London, to take control of Poland afterwards. Poland remained part of the Soviet-aligned Eastern Bloc throughout the Cold War until 1989.\n\nThe Uprising began on 1 August 1944 as part of a nationwide Operation Tempest, launched at the time of the Soviet Lublin–Brest Offensive."
     },
     {
       "id": "10-02-1943-6a6a1769",
@@ -867,7 +941,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Sir John William Evans, CMG (1 December 1855 – 2 October 1943) was an Australian politician, sea captain and businessman. He was premier of Tasmania from 1904 to 1909 and served in the Tasmanian House of Assembly from 1897 to 1937, including as speaker of the House on several occasions."
     },
     {
       "id": "10-02-1942-a9000195",
@@ -887,7 +963,9 @@
       "is_featured": true,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "10-02-1942-1291d89c",
@@ -908,7 +986,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "10-02-1942-572e0208",
@@ -924,7 +1004,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Stephen Douglas Sabol (October 2, 1942 – September 18, 2012) was an American filmmaker. He was the president and one of the founders of NFL Films, along with his father Ed. He was also a widely exhibited visual artist. He was inducted into the Pro Football Hall of Fame in 2020, due to his works with NFL Films."
     },
     {
       "id": "10-02-1938-34f296c0",
@@ -940,7 +1022,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Waheed Murad (Urdu: وحید مراد; 2 October 1938 – 23 November 1983), also known as Chocolate Hero, was a Pakistani film actor, producer and script writer. Famous for his charming expressions, attractive personality, tender voice and unusual talent for acting, Murad was considered one of the most famous and influential actors of Pakistan and South Asia.\n\nMurad was born in Sialkot, Pakistan. He graduated from the S. M. Arts College Karachi, and then earned a master's degree in English literature from University of Karachi. He started his film career in a cameo in 1959 in the film Saathi when he was 21 years old. The film, Armaan, which was produced by him, was the first Pakistani film to complete 75 weeks in cinemas. Murad is the only actor of film industry to secure the highest number of platinum, diamond, golden and silver jubilees. He mesmerized Pakistani nation during 1960s and 1970s more than anyone before or after and is considered to be evergreen chocolate hero of Pakistan's silver screen history. He acted in 125 feature films and earned 32 film awards.\n\nIn November 2010, 27 years after his death, the Pakistani President Asif Ali Zardari posthumously awarded him the Sitara-e-Imtiaz, the third highest honour and civilian award by the State of Pakistan, given in the fields of literature, arts, sports, medicine, or science."
     },
     {
       "id": "10-02-1938-33536727",
@@ -961,7 +1045,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Alexandru Averescu (9 March 1859 – 2 October 1938) was a Romanian marshal, diplomat and populist politician. A Romanian Armed Forces Commander during World War I, he served as Prime Minister of three separate cabinets (as well as being interim Foreign Minister in January–March 1918 and Minister without portfolio in 1938). He first rose to prominence during the peasants' revolt of 1907, which he helped repress with violence. Credited with engineering the defense of Moldavia in the 1916–1917 Campaign, he built on his popularity to found and lead the successful People's Party, which he brought to power in 1920–1921, with backing from King Ferdinand I and the National Liberal Party (PNL), and with the notable participation of Constantin Argetoianu and Take Ionescu.\n\nHis controversial first mandate, marked by a political crisis and oscillating support from the PNL's leader Ion I. C. Brătianu, played a part in legislating land reform and repressed communist activities, before being brought down by the rally of opposition forces. His second term of 1926–1927 brought a much-debated treaty with Fascist Italy, and fell after Averescu gave clandestine backing to the ousted Prince Carol. Faced with the People Party's decline, Averescu closed deals with various right-wing forces and was instrumental in bringing Carol back to the throne in 1930."
     },
     {
       "id": "10-02-1937-cb105ce1",
@@ -982,7 +1068,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Rafael Leónidas Trujillo Molina (troo-HEE-yoh; 24 October 1891 – 30 May 1961), nicknamed \"El Jefe\" (lit. 'The Boss'), was a Dominican military officer and dictator who ruled the Dominican Republic from August 1930 until his assassination in May 1961. He was the country's 36th and 39th president, from 1930 to 1938 and from 1942 to 1952 respectively. He was also the country's first generalissimo, its de facto most powerful position at the time, from 1930 until his assassination. In that position, Trujillo ruled the country under figurehead presidents.\n\nTrujillo's 31-year rule, known as the Age of Trujillo (Spanish: El Trujillato or La Era de Trujillo), was one of the longest for a non-royal leader in the world, and centered around a personality cult of the ruling family. It was also one of the most brutal; Trujillo's security forces, including the infamous SIM, were responsible for many murders. Estimates for the number of deaths in the Dominican Republic under Trujillo's regime range from 25,000 deaths and disappearances to over 50,000 deaths. In 1937, 17,000 to 35,000 Haitians were killed by the Dominican Army under Trujillo's orders in the infamous Parsley massacre, which continues to affect Dominican-Haitian relations."
     },
     {
       "id": "10-02-1933-f4c004a9",
@@ -1003,7 +1091,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Sir John Bertrand Gurdon (2 October 1933 – 7 October 2025) was a British developmental biologist, best known for his pioneering research in Cellular differentiation and nuclear transplantation and cloning.\n\nAwarded the Lasker Award in 2009, in 2012, he and Shinya Yamanaka were jointly awarded the Nobel Prize in Physiology or Medicine for the discovery that mature cells can be converted to stem cells."
     },
     {
       "id": "10-02-1930-35b1e8d2",
@@ -1024,7 +1114,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "David Barrett (October 2, 1930 – February 2, 2018) was a Canadian politician and social worker in British Columbia. A member of the British Columbia New Democratic Party (BCNDP), he was the 26th premier of British Columbia from 1972 to 1975. He was the first NDP premier in the province."
     },
     {
       "id": "10-02-1928-5697793d",
@@ -1045,7 +1137,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "Opus Dei (Latin for 'Work of God') is a personal prelature of the Catholic Church founded in Spain on 2 October 1928 by Josemaría Escrivá. The prelature states that it helps lay and clerical members pursue holiness through everyday occupations and social responsibilities. The Holy See granted final approval in 1950 under Pope Pius XII. In 1982 Pope John Paul II affirmed its status as a personal prelature through the apostolic constitution Ut sit. While the organization remains controversial, Catholic Church leaders have voiced support.\n\nLaypeople constitute most members of Opus Dei, and the rest are secular priests governed by a prelate elected by specific members and appointed by the Pope. Because Opus Dei is Latin for 'Work of God', members and supporters often refer to the prelature as \"the Work\". Beyond personal charity and social services, the prelature organizes training in Catholic spirituality applied to daily life. Opus Dei members are located in more than 90 countries. About 70% of members live in their own homes and maintain secular careers while taking part in prelature activities, while the remaining are celibate, of whom the majority live in Opus Dei centers."
     },
     {
       "id": "10-02-1928-574641db",
@@ -1066,7 +1160,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Wolfhart Pannenberg (2 October 1928 – 4 September 2014) was a German Lutheran theologian. He made a number of significant contributions to modern theology, including his concept of history as a form of revelation centered on the resurrection of Christ, which has been widely debated in both Protestant and Catholic theology, as well as by non-Christian thinkers."
     },
     {
       "id": "10-02-1927-17b2ffcb",
@@ -1087,7 +1183,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Svante August Arrhenius (19 February 1859 – 2 October 1927) was a Swedish scientist. Originally a physicist, but often referred to as a chemist, Arrhenius was one of the founders of the science of physical chemistry. In 1903, he received the Nobel Prize in Chemistry, becoming the first Swedish Nobel laureate. In 1905, he became the director of the Nobel Institute, where he remained until his death.\n\nArrhenius was the first to use the principles of physical chemistry to estimate the extent to which increases in the atmospheric carbon dioxide are responsible for the Earth's increasing surface temperature. His work played an important role in the emergence of modern climate science. In the 1960s, Charles David Keeling reliably measured the level of carbon dioxide present in the air showing it was increasing and that, according to the greenhouse hypothesis, it was sufficient to cause significant global warming.\n\nThe Arrhenius equation, Arrhenius acid, Arrhenius base, lunar crater Arrhenius, Martian crater Arrhenius, the mountain of Arrheniusfjellet, and the Arrhenius Labs at Stockholm University were so named to commemorate his contributions to science."
     },
     {
       "id": "10-02-1920-728e7813",
@@ -1108,7 +1206,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The Ukrainian War of Independence, also referred to as the Ukrainian–Soviet War in Ukraine, lasted from March 1917 to November 1921 and was part of the wider Russian Civil War. It saw the establishment and development of an independent Ukrainian republic, most of which was absorbed into the Ukrainian Soviet Socialist Republic between 1919 and 1920. The Ukrainian Soviet Socialist Republic was one of the constituent republics of the Soviet Union between 1922 and 1991.\n\nThe war was fought between different governmental, political and military forces. Belligerents included Ukrainian nationalists, Ukrainian anarchists, the forces of Germany and Austria-Hungary, the White Russian Volunteer Army, and Second Polish Republic forces. They struggled for control of Ukraine after the February Revolution of 1917.\n\nThe war ensued soon after the October Revolution, when the Bolshevik leader Vladimir Lenin dispatched the Antonov's expeditionary group to Ukraine and Southern Russia."
     },
     {
       "id": "10-02-1919-5236bbe3",
@@ -1129,7 +1229,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "A stroke, also referred to as a cerebrovascular accident, is a medical condition in which blood flow to a part of the brain is reduced or blocked, causing cell death. There are two main types of stroke: ischemic, due to lack of blood flow, and hemorrhagic, due to bleeding. Both cause parts of the brain to stop functioning properly.\n\nSigns and symptoms of a stroke may include facial drooping, inability to walk, move, or feel on one side of the body; problems understanding or speaking; dizziness; or loss of vision on one side. Signs and symptoms often appear soon after the stroke has occurred. If symptoms last less than 24 hours, the stroke is a transient ischemic attack (TIA), also called a mini-stroke. A hemorrhagic stroke may also be associated with a severe headache. The symptoms of a stroke can be permanent. Long-term complications may include pneumonia and loss of bladder control.\n\nThe biggest risk factor for a stroke is high blood pressure. Other risk factors include high cholesterol, smoking, obesity, diabetes, a previous TIA, atrial fibrillation, and air pollution. An ischemic stroke is typically caused by blockage of a blood vessel, though there are also less common causes. A hemorrhagic stroke is caused by either bleeding directly into the brain or into the space between the brain's membranes. Bleeding may occur due to a ruptured brain aneurysm."
     },
     {
       "id": "10-02-1917-2f5aafc0",
@@ -1150,7 +1252,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Christian René Marie Joseph, Viscount de Duve (2 October 1917 – 4 May 2013) was a Nobel Prize-winning Belgian cytologist and biochemist. He made serendipitous discoveries of two cell organelles, peroxisomes and lysosomes, for which he shared the Nobel Prize in Physiology or Medicine in 1974 with Albert Claude and George E. Palade (\"for their discoveries concerning the structural and functional organization of the cell\"). In addition to peroxisome and lysosome, he invented scientific names such as autophagy, endocytosis, and exocytosis on a single occasion.\n\nThe son of Belgian refugees during the First World War, de Duve was born in Thames Ditton, Surrey, England. His family returned to Belgium in 1920. He was educated by the Jesuits at Our Lady College, Antwerp, and studied medicine at the Catholic University of Louvain. Upon earning his MD in 1941, he joined research in chemistry, working on insulin and its role in diabetes mellitus. His thesis earned him the highest university degree agrégation de l'enseignement supérieur (equivalent to PhD) in 1945.\n\nWith his work on the purification of penicillin, he obtained an MSc degree in 1946. He went for further training under later Nobel Prize winners Hugo Theorell at the Karolinska Institutet in Stockholm, and Carl and Gerti Cori at the Washington University in St. Louis. He joined the faculty of medicine at Leuven in 1947."
     },
     {
       "id": "10-02-1913-ae1531fb",
@@ -1170,7 +1274,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "The Shubert Theatre is a Broadway theater at 225 West 44th Street in the Theater District of Midtown Manhattan in New York City, New York, U.S. Opened in 1913, the theater was designed by Henry Beaumont Herts in the Italian Renaissance style and was built for the Shubert brothers. Lee and J. J. Shubert had named the theater in memory of their brother Sam S. Shubert, who died in an accident several years before the theater's opening. It has 1,502 seats across three levels and is operated by The Shubert Organization. The facade and interior are New York City landmarks.\n\nThe Shubert's facade is made of brick and terracotta, with sgraffito decorations designed in stucco. Three arches face south onto 44th Street, and a curved corner faces east toward Broadway. To the east, the Shubert Alley facade includes doors to the lobby and the stage house. The auditorium contains an orchestra level, two balconies, and a flat ceiling. The space is decorated with mythological murals throughout. Near the front of the auditorium, flanking the elliptical proscenium arch, are box seats at balcony level. The upper levels contain offices formerly occupied by the Shubert brothers, and the stage house to the north is shared with the Booth Theatre.\n\nThe Shubert brothers developed the Booth and Shubert theaters as their first venues on the block."
     },
     {
       "id": "10-02-1909-f9f41710",
@@ -1186,7 +1292,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Alexander Gillespie Raymond Jr. (October 2, 1909 – September 6, 1956) was an American cartoonist and illustrator who was best known for creating the Flash Gordon comic strip for King Features Syndicate in 1934. The strip was subsequently adapted into many other media, from three Universal movie serials (1936's Flash Gordon, 1938's Flash Gordon's Trip to Mars, and 1940's Flash Gordon Conquers the Universe) to a 1950s television series and a 1980 feature film.\n\nRaymond's father loved drawing and encouraged his son to draw from an early age. In the early 1930s, this led Raymond to become an assistant illustrator on strips such as Tillie the Toiler and Tim Tyler's Luck. Towards the end of 1933, Raymond created the epic Flash Gordon science fiction comic strip to compete with the popular Buck Rogers comic strip. Before long, Flash was the more popular strip. Raymond also worked on the jungle adventure saga Jungle Jim and spy adventure Secret Agent X-9 concurrently with Flash, though his increasing workload caused him to leave Secret Agent X-9 to another artist by 1935. He left the strips in 1944 to join the Marines, saw combat in the Pacific Ocean theater in 1945, and was demobilized in 1946. Upon his return to civilian life, Raymond created and illustrated the much-heralded Rip Kirby, a private detective comic strip. In 1956, Raymond was killed in a car crash at the age of 46."
     },
     {
       "id": "10-02-1907-5215179d",
@@ -1207,7 +1315,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Alexander Robertus Todd, Baron Todd (2 October 1907 – 10 January 1997) was a British biochemist whose research on the structure and synthesis of nucleotides, nucleosides, and nucleotide coenzymes gained him the Nobel Prize for Chemistry in 1957."
     },
     {
       "id": "10-02-1907-0f6840d7",
@@ -1228,7 +1338,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Ángel Víctor Paz Estenssoro (2 October 1907 – 7 June 2001) was a Bolivian politician who served as the 45th president of Bolivia for three nonconsecutive and four total terms from 1952 to 1956, 1960 to 1964 and 1985 to 1989. He ran for president eight times (1947, 1951, 1960, 1964, 1978, 1979, 1980 and 1985) and was victorious in 1951, 1960, 1964 and 1985. His 1951 victory was annulled by a military junta led by Hugo Ballivián, and his 1964 victory was interrupted by the 1964 Bolivian coup d'état.\n\nPaz Estenssoro's nephew Jaime Paz Zamora and grand-nephew Rodrigo Paz would go on to be the 60th and 68th presidents of Bolivia, respectively."
     },
     {
       "id": "10-02-1906-64fcc890",
@@ -1249,7 +1361,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Thomas Tuke Hollway (2 October 1906 – 30 July 1971) was the 36th Premier of Victoria, and the first to be born in the 20th century. He held office from 1947 to 1950, and again for a short period in 1952. He was originally a member and the leader of the United Australia Party (UAP) in Victoria, and was the inaugural leader of the UAP's successor, the Victorian division of the Liberal Party, but split from the Liberals after a dispute over electoral reform issues."
     },
     {
       "id": "10-02-1904-9ca620dd",
@@ -1265,7 +1379,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Lal Bahadur Shastri (2 October 1904 – 11 January 1966) was an Indian politician and statesman who served as the prime minister of India from 1964 to 1966. He previously served as home minister from 1961 to 1963.\n\nShastri was born to Sharad Prasad Srivastava and Ramdulari Devi in Mughalsarai on 2 October 1904. He studied in East Central Railway Inter college and the Harish Chandra High School, which he left to join the non-cooperation movement. He worked for the betterment of the Harijans at Muzaffarpur and dropped his caste-derived surname of \"Srivastava\". Influenced by Mahatma Gandhi, he joined the Indian Independence movement in the 1920s. He served as the president of Servants of the People Society, founded by Lala Lajpat Rai and held prominent positions in the Indian National Congress (INC). Following Indian independence in 1947, Shastri led several union ministries under prime minister Jawaharlal Nehru.\n\nAs prime minister, Shastri promoted the White revolution, a national campaign to increase the production and supply of milk, by supporting the Amul milk co-operative and creating the National Dairy Development Board. Underlining the need to boost India's food production, Shastri also promoted the Green Revolution in India in 1965. This led to an increase in food grain production, especially in the states of Punjab, Haryana and Uttar Pradesh."
     },
     {
       "id": "10-02-1902-07051b10",
@@ -1286,7 +1402,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Leopold Figl (2 October 1902 – 9 May 1965) was an Austrian politician of the Austrian People's Party (ÖVP) and the first Chancellor after World War II. As foreign minister, he subsequently took part in the negotiations on the Austrian State Treaty, which he signed in 1955."
     },
     {
       "id": "10-02-1900-a88f7a3d",
@@ -1307,7 +1425,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Leela Roy (née Nag; 2 October 1900 – 11 June 1970) was a prominent Indian freedom fighter and reformer, and a close associate of Netaji Subhas Chandra Bose. She was born in Goalpara, Assam, to Girish Chandra Nag, who was a deputy magistrate, and her mother was Kunjalata Nag. She was the first female student of Dhaka University."
     },
     {
       "id": "10-02-1879-fbafa87c",
@@ -1327,7 +1447,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Qing dynasty (CHING), officially the Great Qing, also known as the Qing Empire or Qing China, was a Manchu-led imperial dynasty of China and an early modern empire in East Asia which existed from 1636/1644 to 1912. The last imperial dynasty in Chinese history, the Qing dynasty was preceded by the Ming dynasty and succeeded by the Republic of China. At the height of its power, the empire stretched from the Sea of Japan in the east to the Pamir Mountains in the west, and from the Mongolian Plateau in the north to the South China Sea in the south. Originally emerging from the Later Jin dynasty founded in 1616 and proclaimed in Shenyang in 1636, the dynasty seized control of the Ming capital Beijing and North China in 1644, traditionally considered the start of the dynasty's rule. The dynasty lasted until the Xinhai Revolution of October 1911 led to the abdication of the last emperor in February 1912. The multi-ethnic Qing dynasty assembled the territorial base for modern China. The Qing controlled the most territory of any dynasty in Chinese history, and in 1790 was the fourth-largest empire in world history to that point. It was also the most populous state at the time, with over 426 million citizens in 1907."
     },
     {
       "id": "10-02-1873-e763c19a",
@@ -1348,7 +1470,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Stephen Warfield Gambrill (October 2, 1873 – December 19, 1938) was an American politician."
     },
     {
       "id": "10-02-1871-7a98350d",
@@ -1369,7 +1493,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Cordell Hull (October 2, 1871 – July 23, 1955) was an American politician and diplomat who served as the United States secretary of state for nearly twelve years under President Franklin D. Roosevelt, from 1933 to 1944. A member of the Democratic Party, he is the longest-serving secretary of state in United States history. Hull previously represented Tennessee in both houses of the United States Congress for 24 years, first as a member of the U.S. House of Representatives from 1907 to 1921 and again from 1923 to 1931, and as a U.S. senator from 1931 to 1933. Hull also served as a member of the Tennessee House of Representatives from 1893 to 1897.\n\nBorn in a log cabin in what is now Pickett County, Tennessee, Hull's early career included service as a lawyer, military officer in the Spanish–American War, state legislator, and judge before his election to the House of Representatives in 1906. He served in Congress for over two decades, interrupted only briefly by a term as chairman of the Democratic National Committee. In 1933, Roosevelt appointed Hull as Secretary of State, a position in which he became a principal architect of the Good Neighbor policy toward Latin America and a key figure in shaping U.S. foreign policy during the lead-up to and early years of World War II."
     },
     {
       "id": "10-02-1870-82b26c49",
@@ -1390,7 +1516,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "A referendum, plebiscite, or ballot measure is a direct vote by the electorate (rather than their representatives) on a proposal, law, or political issue. A referendum may be either binding, resulting in the adoption of a new policy, or consultive (or advisory), functioning like a large opinion poll."
     },
     {
       "id": "10-02-1869-dbf70733",
@@ -1411,7 +1539,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Mohandas Karamchand Gandhi (2 October 1869 – 30 January 1948) was an Indian lawyer, anti-colonial nationalist, and political ethicist who employed nonviolent resistance to lead the successful campaign for India's independence from British rule, and whose legacy would later inspire movements for civil rights and freedom across the world. The honorific Mahātmā (Sanskrit: \"great-souled\", \"venerable\"), first applied to him in 1914 in South Africa, is now used throughout the world.\n\nBorn and raised in a Hindu family in coastal Gujarat, Gandhi was trained in the law at the Inner Temple in London and was called to the bar at the age of 22. After two uncertain years in India, where he was unable to start a successful law practice, Gandhi moved to South Africa in 1893 to represent an Indian merchant in a lawsuit. He went on to live in South Africa for the next 21 years. Here, Gandhi raised a family and first employed nonviolent resistance in a campaign for civil rights. In 1915, aged 45, he returned to India and soon set about organising peasants, farmers, and urban labourers to protest against discrimination and excessive land tax.\n\nAssuming leadership of the Indian National Congress in 1921, Gandhi led nationwide campaigns for easing poverty, expanding women's rights, building religious and ethnic amity, ending untouchability, and, above all, achieving swaraj or self-rule."
     },
     {
       "id": "10-02-1864-d6caa603",
@@ -1432,7 +1562,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "10-02-1854-b75ffa98",
@@ -1453,7 +1585,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Sir Patrick Geddes (2 October 1854 – 17 April 1932) was a Scottish biologist, sociologist, Comtean positivist, geographer, philanthropist and pioneering town planner. He is known for his innovative thinking in the fields of urban planning and sociology.\n\nFollowing the philosophies of Auguste Comte and Frederic Le Play, he introduced the concept of \"region\" to architecture and planning and coined the term \"conurbation\". Later, he elaborated \"neotechnics\" as the way of remaking a world apart from over-commercialization and money dominance.\n\nAn energetic Francophile, Geddes was the founder in 1924 of the Collège des Écossais (Scots College), an international teaching establishment in Montpellier, France, and in the 1920s he bought the Château d'Assas to set up a centre for urban studies."
     },
     {
       "id": "10-02-1853-dd121102",
@@ -1474,7 +1608,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Dominique François Jean Arago (Catalan: Domènec Francesc Joan Aragó), known simply as François Arago (26 February 1786 – 2 October 1853), was a French mathematician, physicist, astronomer, freemason, supporter of the Carbonari revolutionaries, and politician.\n\nIn physics, he is known for helping establishing the wave theory of light. The Arago spot, an important experiment in optics that demonstrated this phenomenon, is named after him."
     },
     {
       "id": "10-02-1852-db1304f9",
@@ -1495,7 +1631,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Sir William Ramsay (2 October 1852 – 23 July 1916) was a Scottish chemist who discovered the noble gases and received the Nobel Prize in Chemistry in 1904 \"in recognition of his services in the discovery of the inert gaseous elements in air\" along with his collaborator, John William Strutt, 3rd Baron Rayleigh, who received the Nobel Prize in Physics that same year for their discovery of argon. After the two men identified argon, Ramsay investigated other atmospheric gases. His work in isolating argon, helium, neon, krypton, and xenon led to the development of a new section of the periodic table."
     },
     {
       "id": "10-02-1847-3bb07a56",
@@ -1516,7 +1654,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Paul Ludwig Hans Anton von Beneckendorff und von Hindenburg (2 October 1847 – 2 August 1934) was a German military officer and statesman who led the Imperial German Army during World War I and later became President of Germany from 1925 until his death in 1934. Though ideologically opposed to Nazism, he played a key role in the Nazi seizure of power in 1933 through his appointment of Adolf Hitler as Chancellor of Germany.\n\nHindenburg was born to a family of minor Prussian nobility in the Grand Duchy of Posen. Upon completing his education as a cadet, he enlisted in the Third Regiment of Foot Guards. In this unit, Hindenburg saw combat during the Austro-Prussian and Franco-Prussian wars. In 1873, he was admitted to the Prussian War College in Berlin, where he studied before being appointed to the General Staff Corps. In 1885, he was promoted to major and became a member of the German General Staff. After teaching at the War Academy, Hindenburg rose to the rank of lieutenant general by 1900. In 1911, he retired from the military.\n\nAfter World War I broke out in July 1914, Hindenburg was recalled and achieved fame on the Eastern Front as the victor of the Battle of Tannenberg. On 1 November 1914, he was promoted to field marshal and named commander of all German forces in the East."
     },
     {
       "id": "10-02-1835-c3eda5c4",
@@ -1536,7 +1676,9 @@
       "is_featured": true,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Dragoons were originally a class of mounted infantry, who used horses for mobility, but dismounted to fight on foot. From the early 17th century onward, dragoons were increasingly also employed as conventional cavalry and trained for combat with swords and firearms from horseback. While their use goes back to the late 16th century, dragoon regiments were established in most European armies during the 17th and early 18th centuries; they provided greater mobility than regular infantry but were far less expensive than cavalry.\n\nThe name reputedly derives from a type of firearm, called a dragon, which was a handgun version of a blunderbuss, carried by dragoons of the French Army. The title has been retained in modern times by a number of armoured or ceremonial mounted regiments."
     },
     {
       "id": "10-02-1835-f9db710a",
@@ -1557,7 +1699,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "The Battle of Gonzales was the first military engagement of the Texas Revolution. It was fought near Gonzales, Texas, on October 2, 1835, between rebellious Texian settlers and a detachment of Mexican Army soldiers. In 1831, Green DeWitt asked the Mexican authorities to lend the Gonzales colonists a cannon to help protect them from frequent Comanche raids. One was supplied, on the condition that the cannon would be returned to the Mexicans on request. Over the next four years, the political situation in Mexico deteriorated, and in 1835 several states revolted. As the unrest spread, Colonel Domingo de Ugartechea, the commander of all Mexican troops in Texas, felt it unwise to leave the residents of Gonzales with a weapon and requested the return of the cannon.\n\nWhen the initial request was refused, Ugartechea sent 100 dragoons to retrieve the cannon. The soldiers neared Gonzales on September 29, but the colonists used a variety of excuses to keep them from the town, while secretly sending messengers to request assistance from nearby communities. Within two days, up to 140 Texians gathered in Gonzales, all determined not to give up the cannon. On October 1, settlers voted to initiate a fight. Mexican soldiers opened fire as Texians approached their camp in the early hours of October 2. After several hours of desultory firing, the Mexican soldiers withdrew."
     },
     {
       "id": "10-02-1828-daadb564",
@@ -1578,7 +1722,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Charles Thomas Floquet (2 October 1828 – 18 January 1896) was a French lawyer and statesman."
     },
     {
       "id": "10-02-1815-9f9e3cc2",
@@ -1599,7 +1745,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Sir James Willson Agnew (2 October 1815 – 8 November 1901) was an Irish-born Australian politician, who was Premier of Tasmania from 1886 to 1887."
     },
     {
       "id": "10-02-1803-973af57e",
@@ -1620,7 +1768,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Samuel Adams (September 27 [O.S. September 16], 1722 – October 2, 1803) was an American statesman, political philosopher, and a Founding Father of the United States. He was a politician in colonial Massachusetts, a leader of the movement that became the American Revolution, a signatory of the Declaration of Independence and other founding documents, and one of the architects of the principles of American republicanism that shaped the political culture of the United States. He was a second cousin to his fellow Founding Father, President John Adams. He founded the Sons of Liberty.\n\nAdams was born in Boston, brought up in a religious and politically active family. A graduate of Harvard College, he was an unsuccessful businessman and tax collector before concentrating on politics. He was an influential official of the Massachusetts House of Representatives and the Boston Town Meeting in the 1760s, and he became a part of a movement opposed to the British Parliament's efforts to tax the British American colonies without their consent. His 1768 Massachusetts Circular Letter calling for colonial non-cooperation prompted the occupation of Boston by British troops, eventually resulting in the Boston Massacre of 1770."
     },
     {
       "id": "10-02-1789-9e5099ff",
@@ -1641,7 +1791,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The United States Bill of Rights comprises the first ten amendments to the United States Constitution. It was proposed following the often bitter 1787–88 debate over the ratification of the Constitution and written to address the objections raised by Anti-Federalists. The amendments of the Bill of Rights add to the Constitution specific guarantees of personal freedoms, such as freedom of speech, the right to publish, practice religion, possess firearms, to assemble, and other natural and legal rights, along with substantially regulating criminal procedure. Its clear limitations on the government's power in judicial and other proceedings include explicit declarations that all powers not specifically granted to the federal government by the Constitution are reserved to the states or the people. The concepts codified in these amendments are built upon those in earlier documents, especially the Virginia Declaration of Rights (1776), as well as the Northwest Ordinance (1787), the English Bill of Rights (1689), and Magna Carta (1215).\n\nLargely because of the efforts of Representative James Madison, who studied the deficiencies of the Constitution pointed out by Anti-Federalists and then crafted a series of corrective proposals, Congress approved twelve articles of amendment on September 25, 1789, and submitted them to the states for ratification."
     },
     {
       "id": "10-02-1786-13d25578",
@@ -1662,7 +1814,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Admiral of the White Augustus Keppel, 1st Viscount Keppel, PC (25 April 1725 – 2 October 1786) was a Royal Navy officer and politician who sat in the House of Commons from 1755 to 1782. He saw action in command of various ships, including the fourth-rate Maidstone, during the War of the Austrian Succession. He went on to serve as Commodore on the North American Station and then Commander-in-Chief, Jamaica Station during the Seven Years' War. After that he served as Senior Naval Lord and then Commander-in-Chief of the Channel Fleet.\n\nDuring the American War of Independence Keppel came into a notorious dispute with Sir Hugh Palliser over Palliser's conduct as his second-in-command at the inconclusive Battle of Ushant in July 1778; the dispute led to Keppel and Palliser facing courts martial, which acquitted both of them. During the final years of the American War of Independence Keppel served as First Lord of the Admiralty."
     },
     {
       "id": "10-02-1780-f6926f35",
@@ -1683,7 +1837,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "10-02-1768-1bb1ab78",
@@ -1704,7 +1860,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "William Carr Beresford, 1st Viscount Beresford, (2 October 1768 – 8 January 1854) was a British army officer and politician. A general in the British Army and a Marshal in the Portuguese Army, he fought alongside the Duke of Wellington in the Peninsular War and held the office of Master-General of the Ordnance in 1828 in the First Wellington ministry. He led the 1806 failed British invasion of Buenos Aires."
     },
     {
       "id": "10-02-1766-c901c1e5",
@@ -1724,7 +1882,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "The 1766 food riots took place across England in response to rises in the prices of wheat and other cereals following a series of poor harvests. Riots were sparked by the first large-scale exports of grain in August and peaked in September - October. Around 131 riots were recorded, though many were relatively non-violent. In many cases traders and farmers were forced by the rioters to sell their wares at lower rates. In some instances, violence occurred with shops and warehouses looted and mills destroyed. There were riots in many towns and villages across the country but particularly in the South West and the Midlands, which included the Nottingham cheese riot.\n\nThe Whig government of the Marquess of Rockingham implemented tax cuts on imported grain and prohibited exports in an attempt to lower the price of food. Rockingham's successor William Pitt the Elder went further, prohibiting the use of grains in distilling and suspending more import duties. The public responded to the riots by raising subscriptions to provide charitable relief. These were used mainly to subsidise food for the poor but some subscriptions sought to build public mills and granaries. The Secretary at War, Viscount Barrington, had anticipated trouble and positioned troops at key points across the country."
     },
     {
       "id": "10-02-1766-42d65e69",
@@ -1745,7 +1905,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "The Nottingham cheese riot, also known as the Great Cheese Riot, started on 2 October 1766 at the city's annual Goose Fair. Coming at a time of food shortages and rising foodstuff prices in England, violence broke out when city residents attempted to prevent Lincolnshire merchants from taking away Nottinghamshire cheeses they had bought at the fair. A warehouse, shops and a cargo boat were looted and hundreds of cheese wheels were rolled through the streets by angry rioters. Government troops were deployed when the mayor of Nottingham, Robie Swann, was unable to restore control. One man was killed and several wounded as the soldiers opened fire on the rioters. Order was eventually restored after several days of unrest."
     },
     {
       "id": "10-02-1764-66212c76",
@@ -1766,7 +1928,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "William Cavendish, 4th Duke of Devonshire (8 May 1720 – 2 October 1764), styled Lord Cavendish before 1729, and Marquess of Hartington between 1729 and 1755, was a British Whig statesman and nobleman who was briefly nominal Prime Minister of Great Britain. He was the first son of William Cavendish, 3rd Duke of Devonshire and his wife, Catherine (née Hoskins). He is also a great-great-great-great-great-grandfather of King Charles III through the king's maternal great-grandmother, Cecilia Bowes-Lyon, Countess of Strathmore and Kinghorne.\n\nIn October 1762, George III suspected that Devonshire and Thomas Pelham-Holles, 1st Duke of Newcastle, were plotting against him. He had mistaken a visit by Devonshire as a tender of resignation, but George refused to see him in person. Four days later, George personally struck out Devonshire's name from the list of Privy Councillors.\n\nCavendish's health declined during the 1760s. He visited the town of Spa in the Austrian Netherlands for treatment in its mineral baths, but he died there in October 1764. Dying at the age of 44 years and 147 days, Devonshire remains the shortest-lived British prime minister. Devonshire was buried at Derby Cathedral."
     },
     {
       "id": "10-02-1674-717a8c80",
@@ -1787,7 +1951,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Prince George Frederick of Nassau-Siegen (23 February 1606 – 2 October 1674), German: Georg Friedrich Prinz von Nassau-Siegen, official titles: Prinz von Nassau, Graf zu Katzenelnbogen, Vianden und Diez, Herr zu Beilstein, was a count from the House of Nassau-Siegen, a cadet branch of the Ottonian Line of the House of Nassau. In 1664 he was elevated to the rank and title of prince. He served as an officer in the Dutch States Army, and was successively commander of Rheinberg and governor of Bergen op Zoom."
     },
     {
       "id": "10-02-1626-2fbe8d1f",
@@ -1808,7 +1974,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Diego Sarmiento de Acuña, 1st Count of Gondomar (November 1, 1567 – October 2, 1626), referred to simply as Count Gondomar, was a Spanish nobleman and diplomat. He twice served as Spain's ambassador to England and later held an informal but influential role as Spain's leading expert on English affairs, a position he maintained until his death.\n\nIn England, Gondomar was widely regarded as the leader of a Spanish faction at the English court, a confidant privy to the inner thoughts of King James I, and working to advance the Papist cause."
     },
     {
       "id": "10-02-1552-bac61d3e",
@@ -1829,7 +1997,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "The siege of Kazan or Fall of Kazan in 1552 was the final battle of the Russo-Kazan Wars and led to the fall of the Khanate of Kazan. Conflict continued after the fall of Kazan, however, as rebel governments formed in Çalım and Mişätamaq, and a new khan was invited from the Nogais. This guerrilla war lingered until 1556."
     },
     {
       "id": "10-02-1470-95f19a4c",
@@ -1850,7 +2020,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Edward IV (28 April 1442 – 9 April 1483) was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until he died in 1483. A member of the House of York, he was a central figure in the Wars of the Roses, a series of civil wars in England fought between the Yorkist and Lancastrian factions between 1455 and 1487.\n\nEdward inherited the Yorkist claim to the throne at the age of eighteen when his father, Richard, Duke of York, was killed at the Battle of Wakefield in December 1460. After defeating Lancastrian armies at Mortimer's Cross and Towton in early 1461, he deposed King Henry VI and took the throne. His marriage to Elizabeth Woodville in 1464 led to conflict with his chief advisor, Richard Neville, Earl of Warwick, known as the \"Kingmaker\". In 1470, a revolt led by Warwick and Edward's brother George, Duke of Clarence, briefly re-instated Henry VI. Edward fled to Flanders, where he gathered support and invaded England in March 1471; after victories at the battles of Barnet (where the Earl of Warwick was killed) and Tewkesbury (where Henry VI's son, Edward of Westminster, Prince of Wales, was killed), he resumed the throne. Shortly afterwards, Henry VI was found dead in the Tower of London, possibly killed on Edward's orders."
     },
     {
       "id": "10-02-1470-b27a72ee",
@@ -1871,7 +2043,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Isabella, Princess of Asturias (2 October 1470 – 23 August 1498), also known as Isabella of Aragon, was the eldest child and heiress presumptive of King Ferdinand II of Aragon and Queen Isabella I of Castile. She was Queen of Portugal as the wife of King Manuel I from 30 September 1497 until her death the following year."
     },
     {
       "id": "10-02-1263-2bddcc2e",
@@ -1892,7 +2066,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "The Battle of Largs (2 October 1263) was a battle between the kingdoms of Norway and Scotland, on the Firth of Clyde near Largs, Scotland. The conflict formed part of the Norwegian expedition against Scotland in 1263, in which Haakon Haakonsson, King of Norway attempted to reassert Norwegian sovereignty over the western seaboard of Scotland. Victory was achieved by the Scots with a crafty three-tiered strategy on the part of the young Scottish king, Alexander III: plodding diplomacy forced the campaign to bad weather months and a ferocious storm ravaged the Norwegian fleet, stripping it of many vessels and supplies and making the forces on the Scottish coast vulnerable to an attack that forced the Norwegians into a hasty retreat that was to end their 500-year history of invasion, and leaving Scotland to consolidate its resources into building the nation.\n\nSince the beginning of the 12th century, Largs in the north Ayrshire area of Scotland had lain at the periphery of the Norwegian realm, ruled by magnates who recognised the overlordship of the kings of Norway. In the mid-13th century, two Scottish kings, Alexander II and his son Alexander III, attempted to incorporate the region into their own realm."
     },
     {
       "id": "10-02-1187-04506736",
@@ -1912,7 +2088,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Salah ad-Din Yusuf ibn Ayyub (c. 1137 – 4 March 1193), commonly known as Saladin, was the founder of the Ayyubid dynasty and the first sultan of both Egypt and Syria. A Sunni Muslim ruler of Kurdish origin, Saladin was an important figure of the Third Crusade and spearheaded the Muslim military effort against the Crusader states in the Levant. At the height of his power, the Ayyubid realm spanned Egypt, Syria, Upper Mesopotamia, the Hejaz, Yemen, and Nubia.\n\nSaladin was sent to Fatimid Egypt in 1164, alongside his uncle Shirkuh, a Kurdish mercenary commander in service of the Zengid dynasty, on the orders of Nur al-Din Zengi. With their original purpose being to help restore Shawar as the vizier to the teenage Fatimid caliph al-Adid, a power struggle ensued between Shirkuh and Shawar after the latter was reinstated. Saladin, meanwhile, climbed the ranks of the Fatimid government by virtue of his military successes against Crusader assaults and his personal closeness to al-Adid. After Shawar was assassinated and Shirkuh died in 1169, al-Adid appointed Saladin as vizier. During his tenure, Saladin, a Sunni Muslim, began to undermine the Fatimid establishment; following al-Adid's death in 1171, he abolished the Cairo-based Fatimid Caliphate which was an Isma'ili (a branch within Shi'a Islam) dynasty, and realigned Egypt with the Baghdad-based Sunni Abbasid Caliphate."
     },
     {
       "id": "10-02-939-1b9b0c70",
@@ -1928,7 +2106,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "The Battle of Andernach, between the followers and the opponents of King Otto I of Germany, took place on 2 October 939 in Andernach on the Rhine river and ended with a decisive defeat of the rebels and the death of their leaders.\n\nDuke Eberhard of Franconia, a scion of the Conradine dynasty, had been a loyal supporter of the Liudolfing king Henry I of Germany (919–936). After the king's death however, he soon entered into conflict with his son and successor, Otto I, who did not see himself, as his father did, as primus inter pares. After Eberhard and other princes refused to pay homage to Otto in 937 his opponents joined Eberhard. In 938 he rebelled together with Otto’s elder half-brother Thankmar and the duke Eberhard of Bavaria. However, Thankmar was soon slain by Otto’s followers in the church of Eresburg (938), and Eberhard of Bavaria was replaced by his uncle Berthold. After a short reconciliation with Otto, Eberhard allied himself in 939 with Gilbert of Lorraine and Otto’s younger brother Henry of Bavaria to renew the rebellion. Gilbert, duke of Lorraine since 928 and husband to Otto's sister Gerberga since 929, had also been loyal during the rule of Henry I. Some sources say that Gerberga favored her brother Henry over her brother Otto for the East Francian throne, and that Gilbert rose against Otto at her request."
     },
     {
       "id": "10-02-829-c337c205",
@@ -1949,7 +2129,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Theophilos (c. 812 – 20 January 842) was Byzantine Emperor from 829 until his death in 842. He was the second emperor of the Amorian dynasty and the last emperor to support iconoclasm.\n\nTheophilos was well-educated in the imperial household. Upon his accession to the throne he faced the dual threat of the Abbasid Caliphate in Asia Minor and the Aghlabids in Sicily, and personally led armies against both foes from 831 onwards. He won fleeting victories but the retaliation of Caliph al-Mu'tasim (r. 833–842) was devastating, as was most humiliating in the Sack of Amorion in 838, the ancestral home of Theophilos's Amorian dynasty. Internal strife within the Caliphate allowed the Byzantines to recover. Theophilos engaged in many construction and renovation projects. One of his closest allies was the learned and cosmopolitan John the Grammarian, and they both improved relations with the Caliph and appreciated Arabic culture. He also secured nominal overlordship over the Principality of Serbia, uniting against their common enemy, the First Bulgarian Empire.\n\nThe military defeats to the Arabs inspired a more intensely iconoclastic policy than what Theophilos inherited from his father Michael II, and he persecuted many clerics for refusing to submit to the imperial will. After his death, his wife Theodora rescinded this policy but also defended his broader reputation."
     },
     {
       "id": "10-02-811-825f8b00",
@@ -1970,7 +2152,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Michael I Rangabe (also spelled Rhangabe; Greek: Μιχαὴλ Αʹ Ῥαγκαβές, romanized: Mikhaḗl 1 Rhangkabés; c. 770 – 11 January 844) was Byzantine emperor from 811 to 813. A courtier of Emperor Nikephoros I (r. 802–811), he survived the disastrous campaign against the Bulgars and was preferred as imperial successor over Staurakios (r. 811–811), who was severely injured. He was proclaimed emperor by Patriarch Nicephorus I of Constantinople on 2 October 811.\n\nMichael's policies were generally conciliatory, and he was overwhelmingly influenced by the iconodule clerics Nikephoros and Theodore the Stoudite. He improved relations with the Franks, even to the point of recognising Charlemagne as an emperor – although not \"of the Romans\" – and requesting papal arbitration in the Moechian controversy. His half-hearted leadership of the campaign against the Bulgars resulted in defeat in the Battle of Versinikia. The stratēgos of the Anatolic Theme, Leo the Armenian, a popular and successful general, abandoned Michael on the battlefield but was proclaimed emperor by the military, in what was the last military overthrow of an emperor in Byzantine history. Michael was pressured to abdicate, and he retired to a monastery. His sons were castrated to prevent the continuation of his dynasty."
     },
     {
       "id": "10-02--48-6e2a5216",
@@ -1991,7 +2175,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Gaius Julius Caesar (12 or 13 July 100 BC – 15 March 44 BC) was a Roman general, statesman, and author who was the dictator of the Roman Republic almost continuously from 49 BC until his assassination in 44 BC. A member of the First Triumvirate, he led the Roman armies through the Gallic Wars and defeated his political rival Pompey in Caesar's civil war. He consolidated power and was titled as dictator perpetuo in 44 BC, helping create the political conditions that led to the collapse of the Roman Republic and the emergence of the Roman Empire. For his role in these events, he is regarded as one of history's most influential figures.\n\nIn 60 BC, Caesar, Crassus, and Pompey formed the First Triumvirate, an informal political alliance that dominated Roman politics for several years. Their attempts to amass political power were opposed by many in the Senate, including Cato the Younger with the private support of Cicero. Caesar rose to become one of the most powerful politicians in the Roman Republic through a string of military victories in the Gallic Wars, completed by 51 BC, which greatly expanded Roman territory. During this time, he invaded Britain and built a bridge across the Rhine. These achievements, along with the loyalty of his veteran army, threatened to eclipse the standing of Pompey."
     },
     {
       "id": "10-02-0-04c1ba43",
@@ -2011,7 +2197,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "National Batik Day (Indonesian: Hari Batik Nasional) is an Indonesian cultural day for celebrating batik – the traditional cloth of Indonesia. It is celebrated on October 2 and marks the anniversary of when the UNESCO inscribed batik as a Masterpiece of Oral and Intangible Heritage of Humanity in 2009.\n\nAt the day, in Jakarta, the map of Indonesian batik diversity by Hokky Situngkir was opened for public for the first time by the Indonesian Ministry of Research and Technology. The Indonesian government strongly encourage Indonesian people (especially government officials, employees of state-owned enterprises, and students) to wear batik annually on the holiday and on Fridays to commemorate the day. Wearing batik every Friday has also been encouraged in private companies."
     },
     {
       "id": "10-02-0-2276e2bd",
@@ -2031,7 +2219,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "10-02-0-d7ab692c",
@@ -2046,7 +2236,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Denha I (Syriac: ܕܢܚܐ ܩܕܡܝܐ ܡܦܪܝܢܐ ܕܬܓܪܝܬ, Arabic: دنحا الاول مفريان المشرق) was the Syriac Orthodox Grand Metropolitan of the East from 649 until his death in 659. He is commemorated as a saint by the Syriac Orthodox Church in the Martyrology of Rabban Sliba, and his feast day is 2 October."
     },
     {
       "id": "10-02-0-51c21c71",
@@ -2066,7 +2258,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "The Memorial of the Holy Guardian Angels is a feast of the Catholic Church, observed on 2 October. In some places, the feast is observed on the first Sunday in September with the permission of the Congregation for Divine Worship. Catholics set up altars in honor of the guardian angels as early as the 4th Century, and local celebrations of a feast in honor of the guardian angels go back to the 11th Century. The feast is also observed by some Evangelical Catholic parishes within the Lutheran Churches, as well as by Anglo-Catholics within the Anglican Communion and most churches of the Continuing Anglican movement."
     },
     {
       "id": "10-02-0-3c04dc38",
@@ -2086,7 +2280,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Gandhi Jayanti is a national holiday in India, celebrated annually on October 2 to honour the birthday of Mahatma Gandhi, one of the key leaders of the Indian independence movement, and a pioneer of nonviolence."
     },
     {
       "id": "10-02-0-397cd3d3",
@@ -2106,7 +2302,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Guinea, officially the Republic of Guinea, is a coastal country located in West Africa. It borders the Atlantic Ocean to the west, Guinea-Bissau to the northwest, Senegal to the north, Mali to the northeast, Ivory Coast to the southeast, and Sierra Leone and Liberia to the south. It is sometimes referred to as Guinea-Conakry, after its capital Conakry, to distinguish it from other territories in the eponymous region, such as Guinea-Bissau and Equatorial Guinea. At the census held on 1 July 2025, Guinea had a population of over 17.5 million and an area of 245,857 square kilometres (94,926 sq mi).\n\nFormerly French Guinea, it achieved independence in October 2, 1958. Guinea has a history of military coups d'état. After decades of authoritarian rule, it held its first democratic election in 2010. As it continued to hold multi-party elections, the country still faces ethnic conflicts, corruption, and abuses by the military and police. In 2011, the United States government claimed that torture by security forces and abuse of women and children (including female genital mutilation) were ongoing human rights issues. In 2021, a military faction overthrew president Alpha Condé and suspended the constitution.\n\nGuinea is a member of United Nations, ECOWAS, South Atlantic Peace and Cooperation Zone, Organisation of Islamic Cooperation, La Francophonie, and African Union."
     },
     {
       "id": "10-02-0-5684aab5",
@@ -2121,7 +2319,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Grandparents' Day or National Grandparents' Day is a secular holiday celebrated in various countries; it is celebrated to show the bond between grandparents and grandchildren. It occurs on various days of the year, either as one holiday or sometimes as a separate Grandmother's Day and Grandfather's Day. It was celebrated for the first time in Poland in 1965."
     }
   ]
 }

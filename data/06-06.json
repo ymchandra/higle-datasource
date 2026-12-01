@@ -1,7 +1,7 @@
 {
   "date": "06-06",
   "display_date": "June 6",
-  "last_updated": "2026-11-24T11:20:17Z",
+  "last_updated": "2026-12-01T12:08:03Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -133,7 +133,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Starship flight test 4 was the fourth flight test of the SpaceX Starship launch vehicle. SpaceX performed the flight test on June 6, 2024. The prototype vehicles flown were the Starship Ship 29 upper-stage and Super Heavy Booster 11.\n\nThe main test objectives of this flight, both of which were accomplished, were for the Super Heavy booster to simulate a landing at a \"virtual tower\" just above the surface of the Gulf of Mexico, and for Starship to survive at least peak heating during atmospheric re-entry.\n\nThis marked the first integrated test flight where both Starship and Super Heavy successfully reentered and performed a powered vertical landing over the ocean surface."
     },
     {
       "id": "06-06-2023-2cc455c9",
@@ -154,7 +156,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Russo-Ukrainian war began in February 2014 and is ongoing. Following Ukraine's Revolution of Dignity, Russia occupied Crimea and annexed it from Ukraine. It then supported Russian separatist armed groups who started a war in the eastern Donbas region against Ukraine's military. In 2018, Ukraine declared the region to be occupied by Russia. The first eight years of conflict also involved naval incidents and cyberwarfare. In February 2022, Russia launched a full-scale invasion of Ukraine and began occupying more of the country, starting the current phase of the war, the largest conflict in Europe since World War II. The war has resulted in a refugee crisis and hundreds of thousands of deaths.\n\nIn early 2014, the Euromaidan protests led to the Revolution of Dignity and the flight of Ukraine's pro-Russian president Viktor Yanukovych. Immediately after, unmarked Russian troops occupied Crimea. In March 2014, Russia annexed Crimea after an illegitimate referendum. Meanwhile, pro-Russian protests began in parts of southeastern Ukraine. In April 2014, Russian-backed militants seized towns and cities in Ukraine's eastern Donbas region and proclaimed the Donetsk People's Republic (DPR) and the Luhansk People's Republic (LPR) as independent states, starting the Donbas war."
     },
     {
       "id": "06-06-2021-2888e4a0",
@@ -174,7 +178,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "On June 6, 2021, 20-year-old Nathaniel Veltman rammed a pickup truck into a family of Muslim Pakistani Canadian pedestrians at an intersection in London, Ontario, Canada. Four people were killed and a fifth was wounded. The attack was the deadliest mass killing in London's history. It was condemned by Canadian leaders, and described as terrorism by Prime Minister of Canada Justin Trudeau, Prime Minister of Pakistan Imran Khan and Premier of Ontario Doug Ford.\n\nIn Canada's first murder trial involving terrorism charges, a jury found Veltman guilty of four counts of first-degree murder and one count of attempted murder. In February 2024, a judge ruled that the attack amounted to terrorism under Canadian law and sentenced Veltman to five terms of life imprisonment."
     },
     {
       "id": "06-06-2017-d402257d",
@@ -195,7 +201,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Syrian civil war was an armed conflict that began with the Syrian revolution in March 2011, when popular discontent with the Ba'athist regime ruled by Bashar al-Assad triggered large-scale protests and pro-democracy rallies across Syria, as part of the wider Arab Spring. The Assad regime responded to the protests with lethal force, which led to a series of defections, the emergence of armed opposition groups, and the civilian uprising descending into a civil war. The war lasted almost 14 years and culminated in the fall of the Assad regime in December 2024. Many sources regard this as the end of the civil war even though clashes have continued into 2026.\n\nThe Syrian opposition to Bashar al-Assad began as an insurgency, forming groups such as the Free Syrian Army (FSA). Anti-Assad forces received arms and training from Qatar, Turkey, a United States-led program, and others. Pro-Assad forces received financial and military support from Iran, Russia, and Hezbollah: Iran launched a military intervention in support of the Syrian government in 2013, and Russia followed in 2015. By this time, rebels had established the Syrian Interim Government after capturing the regional capitals of Raqqa in 2013 and Idlib in 2015. Use of chemical weapons during the war, predominantly by Syrian government forces, was the deadliest since the Iran–Iraq War."
     },
     {
       "id": "06-06-2016-3dce1919",
@@ -216,7 +224,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Sir Peter Levin Shaffer (15 May 1926 – 6 June 2016) was an English playwright, screenwriter, and novelist. His best-known works are the plays Equus (1973) and Amadeus (1979), both of which earned him the Tony Award for Best Play. They were later adapted for the screen by Shaffer himself in 1977 and 1984, respectively. He was nominated for an Academy Award for both screenplays, winning for Amadeus, which also earned him a Golden Globe Award. Shaffer also earned nominations for two BAFTA Awards and a Laurence Olivier Award."
     },
     {
       "id": "06-06-2016-a6f434b5",
@@ -237,7 +247,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Viktor Lvovich Korchnoi (23 March 1931 – 6 June 2016) was a Soviet and later Swiss chess grandmaster and chess writer. He is considered one of the strongest players never to have become World Chess Champion.\n\nBorn in Leningrad, Korchnoi defected to the Netherlands in 1976, and resided in Switzerland from 1978, becoming a Swiss citizen in 1980.\n\nKorchnoi effectively played Anatoly Karpov three times for the World Championship. In 1974, he lost to Karpov in the Candidates Tournament final, and Karpov became World Champion after Bobby Fischer declined to defend the title. Then in the next two world championship cycles, 1978 and 1981, Korchnoi won the Candidates but lost the World Championship match to Karpov."
     },
     {
       "id": "06-06-2015-49d7efc3",
@@ -258,7 +270,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Ludvík Vaculík [ˈludviːk ˈvatsuˌliːk] (23 July 1926 – 6 June 2015) was a Czech writer and journalist. He was born in Brumov, Moravian Wallachia. A prominent samizdat writer, he was best known as the author of the \"Two Thousand Words\" manifesto of June 1968."
     },
     {
       "id": "06-06-2015-72c1af8e",
@@ -279,7 +293,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Vincent T. Bugliosi Jr. (August 18, 1934 – June 6, 2015) was an American prosecutor and author who served as Deputy District Attorney for the Los Angeles County District Attorney's Office between 1964 and 1972. He became best known for successfully prosecuting Charles Manson and other defendants accused of the August 1969 Tate–LaBianca murders.\n\nIn 1972, Bugliosi left the District Attorney's (DA) office and started a private practice, which included defense cases for criminal trials. He twice ran for the DA's office but was not elected. He also began his writing career, exploring notable criminal cases, including that of O. J. Simpson and the assassinations of President John F. Kennedy (JFK) and presidential candidate Robert F. Kennedy (RFK)."
     },
     {
       "id": "06-06-2014-0e1a4e53",
@@ -295,7 +311,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Lorna Gladys Wing (née Tolchard; 7 October 1928 – 6 June 2014) was a British psychiatrist who conducted research into autism. She coined the term Asperger's syndrome and helped found the National Autistic Society."
     },
     {
       "id": "06-06-2013-2a96e795",
@@ -316,7 +334,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Jerome Karle (born Jerome Karfunkle; June 18, 1918 – June 6, 2013) was an American physical chemist. Jointly with Herbert A. Hauptman, he was awarded the Nobel Prize in Chemistry in 1985, for the direct analysis of crystal structures using X-ray scattering techniques."
     },
     {
       "id": "06-06-2012-090295c6",
@@ -337,7 +357,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Vladimir Yevgenyevich Krutov (Russian: Владимир Евгеньевич Крутов; 1 June 1960 – 6 June 2012), nicknamed \"the Tank\", was a Russian professional ice hockey forward. Together with Igor Larionov and Sergei Makarov, he was part of the famed \"KLM Line\". He is considered one of the best ice hockey wingers of the 1980s.\n\nAn instrumental part of the Soviet Union national team in the 1980s, Krutov won the 1981 Canada Cup, two gold medals (1984, 1988) and one silver (1980) at the Olympics, and five golds (1981, 1982, 1983, 1986, 1989), one silver (1987) and one bronze (1985) in the World Championships. He was the scoring leader at the 1987 World Championships.\n\nOn the club level, Krutov played for CSKA Moscow from 1978 to 1989. He was one of the first Soviet players to make the jump to the National Hockey League (NHL), doing so with the Vancouver Canucks in 1989. However, Krutov did not have a successful season, battling homesickness and weight problems, which provoked the derisive nickname of \"Vlad the Inhaler\"."
     },
     {
       "id": "06-06-2009-f705e989",
@@ -358,7 +380,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Jean-Baptiste-Gabriel-Joachim Dausset (19 October 1916 – 6 June 2009) was a French immunologist born in Toulouse, France. Dausset received the Nobel Prize in Physiology or Medicine in 1980 along with Baruj Benacerraf and George Davis Snell for their discovery and characterisation of the genes making the major histocompatibility complex. Using the money from his Nobel Prize and a grant from the French Television, Dausset founded the Human Polymorphism Study Center (CEPH) in 1984, which was later renamed the Foundation Jean Dausset-CEPH in his honour. He married Rose Mayoral in 1963, with whom he had two children, Henri and Irène. Jean Dausset died on June 6, 2009, in Mallorca, Spain, at the age of 92."
     },
     {
       "id": "06-06-2005-561b435a",
@@ -379,7 +403,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Anne Bancroft (born Anna Maria Louisa Italiano; September 17, 1931 – June 6, 2005) was an American actress. Respected for her acting prowess and versatility, Bancroft received an Academy Award, three BAFTA Awards, two Golden Globe Awards, two Tony Awards, two Primetime Emmy Awards, and a Cannes Film Festival Award. She is one of 24 thespians to achieve the Triple Crown of Acting.\n\nAssociated with the method acting technique, having studied under Lee Strasberg at the Actors Studio, Bancroft made her film debut in the noir thriller Don't Bother to Knock in 1952, and appeared in 14 other films over the following five years. In 1958, she made her Broadway debut with the play Two for the Seesaw, winning the Tony Award for Best Featured Actress in a Play. The next year she portrayed Anne Sullivan in the original Broadway production of The Miracle Worker, winning the Tony Award for Best Actress in a Play. After her continued success on stage, Bancroft's film career was revived when she was cast in the acclaimed film adaptation of The Miracle Worker (1962) for which she won the Academy Award for Best Actress. Her film career progressed with Oscar nominated performances in The Pumpkin Eater (1964), The Graduate (1967), The Turning Point (1977), and Agnes of God (1985)."
     },
     {
       "id": "06-06-2002-06a80b32",
@@ -400,7 +426,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "The 2002 Eastern Mediterranean Event was a high-energy upper atmosphere explosion over the Mediterranean Sea, around 34°N 21°E (between Libya and Crete) on June 6, 2002. This explosion, similar in power to a small atomic bomb, has been related to a small asteroid undetected while approaching Earth. The object disintegrated as a meteor air burst over the sea, and no meteorite fragments were recovered.\n\nThe event occurred during the 2001–2002 India–Pakistan standoff, and there were concerns by General Simon Worden of the U.S. Air Force that if the upper atmosphere explosion had occurred closer to Pakistan or India, it could have sparked a nuclear war between the two countries."
     },
     {
       "id": "06-06-1994-c556bde3",
@@ -416,7 +444,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "China Northwest Airlines Flight 2303 was a domestic flight from Xi'an to Guangzhou, People's Republic of China. On June 6, 1994, the aircraft operating the flight, a Tupolev Tu-154M, broke up in-flight and crashed as a result of an autopilot malfunction which caused violent shaking and overstressed the airframe. All 160 people on board were killed. As of 2026, it remains the deadliest airplane crash ever in mainland China."
     },
     {
       "id": "06-06-1993-2b03585b",
@@ -437,7 +467,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Punsalmaagiin Ochirbat (Mongolian: Пунсалмаагийн Очирбат; 23 January 1942 – 17 January 2025) was a Mongolian politician and geologist who served as the first president of Mongolia from 1990 to 1997. A member of the Mongolian People's Revolutionary Party since 1965, he served multiple ministerial positions between 1972 and 1990. In the aftermath of the 1990 Democratic Revolution, he briefly served as Chairman of the Presidium of the People's Great Khural (head of state) from March to September 1990.\n\nFollowing the country's first multi-party elections, Ochirbat was elected by the People's Great Khural as President of the Mongolian People's Republic in September 1990. As inaugural officeholder, he went onto become the first Mongolian president to be elected by direct popular vote in 1993. During his presidential tenure, he oversaw the drafting of a new constitution, the country's democratization and free market transition."
     },
     {
       "id": "06-06-1992-276e7ceb",
@@ -458,7 +490,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Copa Airlines Flight 201 was a regularly scheduled passenger flight from Tocumen International Airport in Panama City, Panama, to Alfonso Bonilla Aragón International Airport in Cali, Colombia. On 6 June 1992, the Boeing 737-200 operating the route rolled, entered a steep dive, disintegrated in mid-air, and crashed into the jungle of the Darién Gap 29 minutes after takeoff, killing all 47 people on board. The in-flight breakup was caused by faulty instrument readings and several other contributing factors, including incomplete training.\n\nFlight 201 is the deadliest accident in Panamanian aviation history, and the only fatal crash in the history of Copa Airlines."
     },
     {
       "id": "06-06-1985-2742563c",
@@ -479,7 +513,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Embu das Artes, previously and commonly known simply as Embu, is a Brazilian municipality in the State of São Paulo. It is part of the Metropolitan Region of São Paulo. The population is 259,788 (2025 est.) in an area of 70.40 km2.\n\nIts history brought it a specialization as a city for artists. This has contributed to tourism in the city."
     },
     {
       "id": "06-06-1985-f9e4e16f",
@@ -499,7 +535,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Josef Mengele (16 March 1911 – 7 February 1979), often dubbed the \"Angel of Death\" (German: Todesengel), was a German military officer and physician during World War II at the Eastern Front and then at Auschwitz during the Holocaust. He conducted research and experiments on prisoners at the Auschwitz II-Birkenau concentration camp, where he was a member of the team of doctors who selected victims to be murdered in the gas chambers.\n\nBefore the war, Mengele received doctorates in anthropology and medicine, and he began a career as a researcher. He joined the Nazi Party in 1937 and the SS in 1938. He was assigned as a battalion medical officer at the start of World War II, then transferred to the Nazi concentration camps service in early 1943. He was assigned to Auschwitz, where he saw the opportunity to conduct genetic research on human subjects. With Red Army troops sweeping through German-occupied Poland, Mengele was transferred 280 kilometres (170 miles) away from Auschwitz to the Gross-Rosen concentration camp on 17 January 1945, ten days before the arrival of the Soviet forces at Auschwitz.\n\nAfter the war, Mengele fled to Argentina in July 1949, assisted by a network of former SS members."
     },
     {
       "id": "06-06-1985-aeb4eb8c",
@@ -520,7 +558,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Rebecca Elizabeth Sauerbrunn (born June 6, 1985) is an American former professional soccer player who played as a center back. She co-captained the United States national team with Carli Lloyd from 2016 to 2018 and was the captain of the team from 2021 to 2023.\n\nSauerbrunn played college soccer for the Virginia Cavaliers before starting her professional career with the Washington Freedom in Women's Professional Soccer in 2010. After the National Women's Soccer League (NWSL) formed in 2013, Sauerbrunn led FC Kansas City to two of the league's first three championships. She was named NWSL Defender of the Year three times with Kansas City and once with Utah Royals FC. She won her third championship with Portland Thorns FC, with which she retired in 2024.\n\nSauerbrunn won gold with the national team at the 2012 London Summer Olympics, 2015 FIFA Women's World Cup, and 2019 FIFA Women's World Cup, and she played for the team at the 2011 FIFA Women's World Cup where they finished in second place. She played every minute for the United States at the 2015 FIFA Women's World Cup."
     },
     {
       "id": "06-06-1983-0a03fa13",
@@ -541,7 +581,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Hans Leip (22 September 1893 – 6 June 1983) was a German soldier, novelist, poet and playwright, best remembered as the lyricist of Lili Marleen.\n\nLeip was the son of a former sailor and harbour-worker at the port of Hamburg. He was educated there, and in 1914 became a teacher in the Hamburg suburb of Rothenburgsort. In 1915 he was called up by the German Army and after training in Berlin served on the Eastern Front and in the Carpathians. After being wounded in 1917 he was discharged on medical grounds.\n\nHe first had ambitions as an artist, but then turned to writing, although he illustrated his books himself. In the 1920s, he travelled extensively, to Paris, London, Algiers and New York City, among other places. His breakthrough as a novelist was with the success of Godekes Knecht, which was awarded the prize of the Kölnische Zeitung newspaper. His novels sold well in the years leading up to the outbreak of World War II, while he also wrote plays, short stories, poems, dramas and was also a painter and sculptor."
     },
     {
       "id": "06-06-1982-5def16ad",
@@ -562,7 +604,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The 1982 Lebanon War, also called the Second Israeli invasion of Lebanon, began on 6 June 1982, when Israel invaded southern Lebanon. The invasion followed a series of attacks and counter-attacks between the Palestine Liberation Organization (PLO) operating in southern Lebanon and the Israel Defense Forces (IDF), which had caused civilian casualties on both sides of the border. The Israeli military operation, codenamed Operation Peace for Galilee, was launched after gunmen from the Abu Nidal Organization attempted to assassinate Shlomo Argov, Israel's ambassador to the United Kingdom. Israeli prime minister Menachem Begin blamed the PLO, using the incident as a casus belli. It was the second invasion of Lebanon by Israel, following the 1978 South Lebanon conflict.\n\nThe Israelis sought to end Palestinian attacks from Lebanon, destroy the Palestine Liberation Organization (PLO) in the country, and install a pro-Israel Maronite Christian government. Israeli forces attacked and overran PLO positions in southern Lebanon and briefly clashed with the Syrian Army, who occupied most of the country's northeast. The Israeli military, together with the South Lebanon Army, seized control of the southern half of Lebanon and laid siege to the capital Beirut."
     },
     {
       "id": "06-06-1982-7ac1ce68",
@@ -577,7 +621,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Falklands War (Spanish: Guerra de las Malvinas) was a ten-week war in the South Atlantic in 1982 between Argentina and the United Kingdom over possession of the Falkland Islands (Spanish: Islas Malvinas) and its dependencies of South Georgia and the South Sandwich Islands. The conflict began on 2 April 1982 when Argentina invaded the Falkland Islands, followed by the invasion of South Georgia the next day. On 5 April, the British government dispatched a naval task force to regain possession of the islands. The conflict lasted 74 days and ended with an Argentine surrender on 14 June, which formally returned possession to Britain. In total, 649 Argentine military personnel, 255 British military personnel, and 3 Falkland Islanders were killed during the hostilities.\n\nThe conflict was a major episode in the protracted dispute over the territories' sovereignty. Argentina claimed and maintains that the islands are Argentine territory, and the Argentine government thus described its military action as the reclamation of its own territory. The British government, however, regarded the action as an invasion of a territory that had been a Crown colony since 1841. Falkland Islanders, who have inhabited the islands since the early 19th century, are predominantly descendants of British settlers, and strongly favour British sovereignty."
     },
     {
       "id": "06-06-1980-7b81f275",
@@ -598,7 +644,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Peter Brian Hegseth (born June 6, 1980) is an American politician, U.S. Army veteran, and former television personality who has been serving as the 29th United States secretary of defense since 2025.\n\nHegseth studied politics at Princeton University, where he was the publisher of The Princeton Tory, a conservative student newspaper. In 2003, he was commissioned as an infantry officer in the Minnesota Army National Guard, serving at Guantanamo Bay Naval Base and deployed to Iraq and Afghanistan. Hegseth worked for several organizations after leaving Iraq, including as an executive director at Vets For Freedom and Concerned Veterans for America. He became a contributor to Fox News in 2014. Hegseth served as an advisor to President Donald Trump after supporting his campaign in 2016. From 2017 to 2024, Hegseth co-hosted Fox & Friends Weekend. He has written several books, including American Crusade (2020) and The War on Warriors (2024).\n\nIn November 2024, then-president-elect Trump named Hegseth as his nominee for secretary of defense. In a Senate Committee on Armed Services hearing days before Trump's second inauguration, Hegseth faced allegations of sexual assault, adultery, financial mismanagement, and excessive drinking."
     },
     {
       "id": "06-06-1976-99bd8ac7",
@@ -614,7 +662,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "The Double Six Tragedy (Malay: Tragedi Double Six, referring to 6 June, the date of the accident) was an air crash involving a GAF N-22B Nomad of Sabah Air, which took place on 6 June 1976 at Kota Kinabalu, Malaysia, killing several local political leaders, including two top leaders—Tun Fuad Stephens and Datuk Peter Mojuntin."
     },
     {
       "id": "06-06-1975-eff108da",
@@ -635,7 +685,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "A referendum, plebiscite, or ballot measure is a direct vote by the electorate (rather than their representatives) on a proposal, law, or political issue. A referendum may be either binding, resulting in the adoption of a new policy, or consultive (or advisory), functioning like a large opinion poll."
     },
     {
       "id": "06-06-1971-04d49f8c",
@@ -656,7 +708,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Hughes Airwest Flight 706 was a regularly scheduled flight operated by American domestic airline Hughes Airwest from Los Angeles, California, to Seattle, Washington, with several intermediate stops. On Sunday, June 6, 1971, the McDonnell Douglas DC-9 serving as Flight 706 departed Los Angeles just after 6 p.m. en route to Seattle as a McDonnell Douglas F-4 Phantom II of the United States Marine Corps was approaching Marine Corps Air Station El Toro near Irvine at the end of a flight from Naval Air Station Fallon in Nevada. The two aircraft collided in midair over the San Gabriel Mountains near Duarte, killing all 49 aboard the DC-9 and the F-4 pilot; the F-4 radar intercept officer ejected and survived.\n\nThe crash of Flight 706 prompted the United States Armed Forces to agree to reduce the number of military aircraft operating under visual flight rules in civilian air corridors and to require military aircraft to contact civilian air traffic controllers."
     },
     {
       "id": "06-06-1971-48d74a03",
@@ -677,7 +731,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Soyuz 11 (Russian: Союз 11, lit. 'Union 11') was the only crewed mission to board the world's first space station, Salyut 1. The crew – Georgy Dobrovolsky, Vladislav Volkov, and Viktor Patsayev – arrived at the space station on 7 June 1971, and departed on 29 June 1971. The mission ended in disaster when the crew capsule depressurised during preparations for re-entry, killing the three-person crew. The crew members of Soyuz 11 are the only humans to have died in space (i.e. above the Kármán line)."
     },
     {
       "id": "06-06-1968-f588596f",
@@ -698,7 +754,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Robert Francis Kennedy (November 20, 1925 – June 6, 1968), also known by his initials RFK, was an American politician and lawyer. A member of the Democratic Party, Kennedy served as the 64th United States attorney general from 1961 to 1964, and as a U.S. senator from New York from 1965 until his assassination in 1968. Like his brothers John F. Kennedy and Ted Kennedy, he is considered an icon of American liberalism in the 20th century.\n\nBorn into the prominent Kennedy family in Brookline, Massachusetts, Kennedy attended Harvard University, and later received his law degree from the University of Virginia. He began his career as a correspondent for The Boston Post and as a lawyer at the Justice Department, but later resigned to manage his brother John's successful campaign for the U.S. Senate in 1952. The following year, Kennedy worked as an assistant counsel to the Senate committee chaired by Senator Joseph McCarthy. He gained national attention as the chief counsel of the Senate Labor Rackets Committee from 1957 to 1959, where he publicly challenged Teamsters president Jimmy Hoffa over the union's corrupt practices. Kennedy resigned from the committee to conduct his brother's successful campaign in the 1960 presidential election. He was appointed United States attorney general at the age of 35, one of the youngest cabinet members in American history."
     },
     {
       "id": "06-06-1966-d13d757e",
@@ -719,7 +777,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "The March Against Fear was a major 1966 demonstration in the Civil Rights Movement in the South. Activist James Meredith launched the event on June 5, 1966, intending to make a solitary walk from Memphis, Tennessee, to Jackson, Mississippi via the Mississippi Delta, starting at Memphis's Peabody Hotel and proceeding to the Mississippi state line, then continuing through, respectively, the Mississippi cities of Hernando, Grenada, Greenwood, Indianola, Belzoni, Yazoo City, and Canton before arriving at Jackson's City Hall. The total distance marched was approximately 270 miles over a period of 21 days. The goal was to counter the continuing racism in the Mississippi Delta after passage of federal civil rights legislation in the previous two years and to encourage African Americans in the state to register to vote. He invited only individual black men to join him and did not want it to be a large media event dominated by major civil rights organizations.\n\nOn the second day of his walk, June 6, 1966, Meredith was shot and wounded by Aubrey James Norvell, a white sniper, and was hospitalized for treatment. Davi Johnson Thornton suggests that Meredith was a target for such rituals of attack because he had made highly publicized challenges to Mississippi's racial order, and had framed his walk as a confident repudiation of custom."
     },
     {
       "id": "06-06-1956-a7891d64",
@@ -740,7 +800,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Björn Rune Borg (born 6 June 1956) is a Swedish former professional tennis player. He was ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for 109 weeks. Borg won 66 singles titles during his career, including eleven majors: six at the French Open and five consecutively at Wimbledon. Borg was ATP Player of the Year from 1976 to 1980, the year-end No. 1 in the ATP rankings in 1979 and 1980, and the ITF World Champion from 1978 to 1980.\n\nA teenage sensation at the start of his career, Borg experienced unprecedented stardom and consistent success that helped propel the rising popularity of tennis during the 1970s. Between 1974 and 1981, Borg claimed 11 major singles titles, the most by any man in the Open Era up to that point. His rivalries with Jimmy Connors and John McEnroe became cultural touchstones beyond the world of tennis, with the latter rivalry peaking at the 1980 Wimbledon final, considered one of the greatest matches ever played. Following defeats to McEnroe in the 1981 Wimbledon and US Open finals, Borg unexpectedly retired from tennis at the age of 25. He made a brief and unsuccessful comeback in 1991.\n\nBorg won four consecutive French Open titles (1978–81) and was undefeated in six French Open finals. He is the only man to achieve the Channel Slam three times."
     },
     {
       "id": "06-06-1955-ca573ab3",
@@ -761,7 +823,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Samuel Michael Simon (June 6, 1955 – March 8, 2015) was an American television writer, producer and animal rights activist who co-developed the animated sitcom The Simpsons.\n\nWhile at Stanford University, Simon worked as a newspaper cartoonist and after graduating became a storyboard artist at Filmation Studios. Simon submitted a spec script for the sitcom Taxi, which was produced, and he later became the series' showrunner. Over the next few years, Simon wrote and produced for Cheers, It's Garry Shandling's Show and other programs, as well as writing the 1991 film The Super.\n\nSimon turned to fields outside television in his later years. He regularly appeared on Howard Stern's radio shows, managed boxer Lamon Brewster and helped guide him to the World Boxing Organization Heavyweight Championship in 2004, and was a regular poker player and six-time in the money finisher at the World Series of Poker. Simon founded the Sam Simon Foundation, which consists of a mobile veterinary clinic that goes into low-income neighborhoods offering free surgeries for cats and dogs several days per week, as well as a program that rescues and trains shelter dogs. He also funded the Sea Shepherd Conservation Society vessel MY Sam Simon. Simon was engaged at the time of his death, having been previously twice married, including to the actress Jennifer Tilly."
     },
     {
       "id": "06-06-1954-46ddb3f6",
@@ -782,7 +846,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Władysław Antoni Żmuda (born 6 June 1954) is a Polish former professional footballer who played as a defender for Śląsk Wrocław, Widzew Łódź, Hellas Verona, New York Cosmos and US Cremonese. He earned 91 caps for the Poland national team and is a four-time FIFA World Cup participant. At the 1974 FIFA World Cup, where Poland claimed third place, he received the FIFA Young Player Award."
     },
     {
       "id": "06-06-1947-63c1cb29",
@@ -803,7 +869,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Aagje (\"Ada\") Kok (born 6 June 1947, in Amsterdam, North Holland) is a Dutch former swimmer who ranked among the world's best in the butterfly stroke category during the 1960s.\n\nHer international career started in 1962 when, at the age of fifteen, she took the European title in the 100 m butterfly in Leipzig. She was also part of the silver 4×100 m medley relay team. At the Tokyo Olympics two years later she finished second in both events. She was also good at freestyle swimming, which showed when she took second place in the 400 metres at the 1966 European Championships in Utrecht. In the same tournament she also won the 100 m butterfly and the 4×100 m relay. She achieved nine world records between 1963 and 1967 in the 100 m and 200 m (not introduced until later).\n\nKok reached her peak at the 1968 Summer Olympics in Mexico City. She won the gold medal in the 200 meter butterfly race in a time of 2:24.7, beating the East German Helga Lindner by 0.1 seconds. The 100 meter butterfly race in that Olympic Games ended in disappointment for her, when she did not feel well beforehand, and finished in fourth place.."
     },
     {
       "id": "06-06-1946-c110af9c",
@@ -824,7 +892,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Gerhart Johann Robert Hauptmann (15 November 1862 – 6 June 1946) was a German dramatist and novelist. He is counted among the most important promoters of literary naturalism, though he integrated other styles into his work as well. He received the Nobel Prize in Literature in 1912."
     },
     {
       "id": "06-06-1944-9f0f4c52",
@@ -845,7 +915,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "The capture of the Caen Canal and Orne River bridges (wrongly known as Operation Deadstick [which in fact was a specialized glider exercise], and in official documents as Operation Coup de Main) was an operation by airborne forces of the British Army that took place in the early hours of 6 June 1944 as part of the Normandy landings of the Second World War. The objective was to capture intact two road bridges in Normandy across the River Orne and the Caen Canal, providing the only exit eastwards for British forces from their landing on Sword Beach. Intelligence reports said both bridges were heavily defended by the Germans and wired for demolition. Once captured, the bridges had to be held against any counter-attack, until the assault force was relieved by commandos and other infantry advancing from the landing beach.\n\nThe mission was vital to the success of Operation Tonga, the overall British airborne landings in Normandy. Failure to capture the bridges intact, or to prevent their demolition by the Germans, would leave the British 6th Airborne Division cut off from the rest of the Allied armies with their backs to the two waterways. If the Germans retained control over the bridges, they could be used by their armoured divisions to attack the landing beaches of Normandy."
     },
     {
       "id": "06-06-1944-c2fa50a7",
@@ -866,7 +938,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "06-06-1944-015272ed",
@@ -887,7 +961,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Phillip Allen Sharp (born June 6, 1944) is an American geneticist and molecular biologist who co-discovered RNA splicing. He shared the 1993 Nobel Prize in Physiology or Medicine with Richard J. Roberts for \"the discovery that genes in eukaryotes are not contiguous strings but contain introns, and that the splicing of messenger RNA to delete those introns can occur in different ways, yielding different proteins from the same DNA sequence\". He was awarded the 2015 Othmer Gold Medal.\n\nSharp's current research focuses on small RNAs and other types of non-coding RNAs. His laboratory works to identify the target mRNAs of microRNAs (miRNAs), and has discovered a class of miRNAs that are produced from sequences adjacent to transcription start sites. His laboratory also studies how miRNA gene regulation functions in angiogenesis and cellular stress."
     },
     {
       "id": "06-06-1944-8b9c22f3",
@@ -908,7 +984,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Tommie C. Smith (born June 6, 1944) is an American former track and field athlete and wide receiver in the American Football League. At the 1968 Summer Olympics, Smith, aged 24, won the 200-meter sprint finals and gold medal in 19.83 seconds – the first time the 20-second barrier was broken officially. His Black Power salute with John Carlos atop the medal podium caused controversy, as it was seen as politicizing the Olympic Games. It remains a symbolic moment in the history of the Black Power movement."
     },
     {
       "id": "06-06-1943-9d65d247",
@@ -929,7 +1007,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Richard Errett Smalley (June 6, 1943 – October 28, 2005) was an American chemist who was the Gene and Norman Hackerman Professor of Chemistry, Physics, and Astronomy at Rice University. In 1996, along with Robert Curl, also a professor of chemistry at Rice, and Harold Kroto, a professor at the University of Sussex, he was awarded the Nobel Prize in Chemistry for the discovery of a new form of carbon, buckminsterfullerene, also known as buckyballs. He was an advocate of nanotechnology and its applications."
     },
     {
       "id": "06-06-1942-f35e225a",
@@ -950,7 +1030,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "06-06-1941-50694e95",
@@ -971,7 +1053,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Louis-Joseph Chevrolet (December 25, 1878 – June 6, 1941) was a Swiss-born American racing driver, mechanic, and entrepreneur who co-founded the Chevrolet Motor Car Company in 1911."
     },
     {
       "id": "06-06-1936-b3dca005",
@@ -992,7 +1076,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Daggubati Ramanaidu (6 June 1936 – 18 February 2015) was an Indian film producer known for his work in Telugu cinema. He founded Suresh Productions in 1964 which became of one of the largest film production companies in India. He was one of the most influential movie moguls in Indian cinema. He was placed in the Guinness Book of World Records for the most films produced by an individual, with more than 150 films in all official Indian languages. He also served as a Member of Parliament for the Bapatla constituency in Andhra Pradesh in the 13th Lok Sabha from 1999 to 2004.\n\nIn 2012, Ramanaidu was conferred with the third-highest civilian award of India, the Padma Bhushan, in recognition for his contribution to Indian cinema. In 2009, he was conferred with the Dada Saheb Phalke Award, the highest award for films in Indian cinema. He has also received the Raghupathi Venkaiah Award, and the Filmfare Lifetime Achievement Award – South for his work in Telugu cinema. Ramanaidu contributed a substantial part of his earnings to numerous philanthropic purposes under the \"Ramanaidu Charitable Trust\" that was founded in 1991."
     },
     {
       "id": "06-06-1935-c043f595",
@@ -1013,7 +1099,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "John Malcolm Henricks (6 June 1935 – 21 November 2026) was an Australian Olympic swimmer who won two gold medals at the 1956 Summer Olympics in Melbourne. He set world records in two freestyle events."
     },
     {
       "id": "06-06-1935-868e3dbe",
@@ -1034,7 +1122,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Field Marshal Julian Hedworth George Byng, 1st Viscount Byng of Vimy (11 September 1862 – 6 June 1935), was a British Army officer who served as Governor General of Canada, the 12th since the Canadian Confederation.\n\nKnown to friends as \"Bungo\", Byng was born to a noble family at Wrotham Park in Hertfordshire, England and educated at Eton College, along with his brothers. Upon graduation, he received a commission as a militia officer and saw service in Egypt and Sudan before enrolling in the Staff College, Camberley. There, he befriended individuals who would be his contemporaries when he attained senior rank in France. Following distinguished service during the First World War—specifically, with the British Expeditionary Force in France, in the Battle of Gallipoli, as commander of the Canadian Corps at Vimy Ridge, and as commander of the British Third Army—Byng was elevated to the peerage in 1919.\n\nIn 1921, King George V, on the recommendation of Prime Minister David Lloyd George, appointed him to replace Victor Cavendish, 9th Duke of Devonshire as Canada's governor general, a post he occupied until Freeman Freeman-Thomas, 1st Viscount Willingdon succeeded him in 1926."
     },
     {
       "id": "06-06-1934-431a5c5e",
@@ -1055,7 +1145,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The New Deal was a series of economic, social, and political reforms in response to the Great Depression in the United States under the first and second administrations of President Franklin D. Roosevelt. Following a demand-side economic theory, Roosevelt sought to utilize the authority of the federal government to increase spending and introduce programs to spur growth and combat issues specific to the depression, such as unemployment, labor relations, financial reform, and social welfare.\n\nRoosevelt introduced the phrase when accepting the Democratic Party presidential nomination in the 1932 United States presidential election. He won this election in a landslide over incumbent Herbert Hoover, whose administration was widely viewed as ineffective. Roosevelt attributed the Depression to inherent market instability and inadequate aggregate demand (based on the Keynesian economic model), and argued that stabilizing and rationalizing the economy required massive government intervention.\n\nDuring Roosevelt's first hundred days in office in 1933 until 1935, Roosevelt introduced what historians refer to as the \"First New Deal\", which focused on the \"3 R's\": relief for the unemployed and for the poor, recovery of the economy back to normal levels, and reforms of the financial system to prevent a repeat depression."
     },
     {
       "id": "06-06-1933-f147b50d",
@@ -1076,7 +1168,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "A drive-in theater/theatre or drive-in cinema is a form of cinema structure consisting of a large outdoor movie screen, a projection booth, a concession stand, and a large parking area for automobiles. Within this enclosed area, customers can view movies from the privacy and comfort of their cars. Some drive-ins have small playgrounds for children and a few picnic tables or benches.\n\nThe screen can be as simple as a painted white wall, or it can be a steel truss structure with a complex finish. Originally, the movie's sound was provided by speakers on the screen and later by individual speakers hung from the window of each car, which was attached to a small pole by a wire. These speaker systems were superseded by the more practical method of microbroadcasting the soundtrack to car radios. This also has two advantages: 1. the film soundtrack to be heard in stereo on car stereo systems, which are typically of much higher quality and fidelity than the basic small mono speakers used in the old systems. 2. Drivers would frequently forget the speaker was attached to their window and would drive off, breaking the cable connecting the speaker to the sound system, the driver's side window, or even pulling the entire pole connected to the speaker out of the ground."
     },
     {
       "id": "06-06-1932-c53e1c8c",
@@ -1097,7 +1191,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "David Randolph Scott (born June 6, 1932) is an American retired test pilot and NASA astronaut who was the seventh person to walk on the Moon. Selected as part of the third group of astronauts in 1963, Scott flew to space three times and commanded Apollo 15, the fourth lunar landing; he is one of four surviving Moon walkers and the only living commander of a spacecraft that landed on the Moon.\n\nBefore becoming an astronaut, Scott graduated from the United States Military Academy at West Point and joined the Air Force. After serving as a fighter pilot in Europe, he graduated from the Air Force Experimental Flight Test Pilot School (Class 62C) and the Aerospace Research Pilot School (Class IV). Scott retired from the Air Force in 1975 with the rank of colonel, and more than 5,600 hours of logged flying time.\n\nAs an astronaut, Scott made his first flight into space as a pilot of the Gemini 8 mission, along with Neil Armstrong, in March 1966, spending just under eleven hours in low Earth orbit. He would have been the second American astronaut to walk in space had Gemini 8 not made an emergency abort. Scott then spent ten days in orbit in March 1969 as Command Module Pilot of Apollo 9, a mission that extensively tested the Apollo spacecraft, along with Commander James McDivitt and Lunar Module Pilot Rusty Schweickart."
     },
     {
       "id": "06-06-1925-ab2d1ec1",
@@ -1118,7 +1214,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "FCA US, LLC, doing business as Stellantis North America and known historically as the Chrysler Corporation, is one of the \"Big Three\" automobile manufacturers in the United States, headquartered in Auburn Hills, Michigan. It is the American subsidiary of the multinational automotive company Stellantis. Stellantis North America sells vehicles worldwide under the Chrysler, Dodge, Jeep, and Ram Trucks nameplates. It also includes Mopar, its automotive parts and accessories division, and SRT, its performance automobile division. The division also distributes Alfa Romeo, Fiat, and Maserati vehicles in North America.\n\nThe original Chrysler Corporation was founded in 1925 by Walter Chrysler from the remains of the Maxwell Motor Company. In 1998, it merged with Daimler-Benz, which renamed itself DaimlerChrysler but in 2007 sold off its Chrysler stake. The company operated as Chrysler LLC through 2009, then as Chrysler Group LLC. In 2014, it was acquired by Fiat S.p.A.; it subsequently operated as a subsidiary of the new Fiat Chrysler Automobiles (FCA), then as a subsidiary of Stellantis, the company formed from the 2021 merger of FCA and PSA Group (Peugeot Société Anonyme).\n\nAfter founding the company, Walter Chrysler used General Motors (GM)'s brand diversification and hierarchy strategy that he knew of when he worked at its Buick division."
     },
     {
       "id": "06-06-1925-19b9ca99",
@@ -1139,7 +1237,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Frank Chee Willeto (June 6, 1925 – June 23, 2012) was an American politician and Navajo code talker during World War II. Willeto served as the vice president of the Navajo Nation under President Milton Bluehouse, Sr. from his appointment in August 1998 until January 1999, when the Begaye administration took office."
     },
     {
       "id": "06-06-1919-26ae725a",
@@ -1160,7 +1260,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Peter Alexander Rupert Carington, 6th Baron Carrington, Baron Carington of Upton (6 June 1919 – 9 July 2018) was a British Conservative Party politician and hereditary peer who served as Defence Secretary from 1970 to 1974, Foreign Secretary from 1979 to 1982, chairman of the General Electric Company from 1983 to 1984, and Secretary General of NATO from 1984 to 1988. In Margaret Thatcher's first government, he played a major role in negotiating the Lancaster House Agreement that ended the conflict in Rhodesia and enabled the creation of Zimbabwe. Carington later served as the Chairman of the Steering Committee for the Bilderberg Group's meetings from 1990 to 1998.\n\nCarington was Foreign Secretary in 1982 when Argentina invaded the Falkland Islands. He took full responsibility for the failure to foresee this and resigned. As NATO secretary general, he helped prevent a war between Greece and Turkey during the 1987 Aegean Crisis.\n\nFollowing the House of Lords Act 1999, which removed the automatic right of hereditary peers to sit in the House of Lords, Carington was created a life peer as Baron Carington of Upton."
     },
     {
       "id": "06-06-1918-41e945ec",
@@ -1181,7 +1283,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "06-06-1918-0307b120",
@@ -1197,7 +1301,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Edwin Gerhard Krebs (June 6, 1918 – December 21, 2009) was an American biochemist. He received the Albert Lasker Award for Basic Medical Research and the Louisa Gross Horwitz Prize of Columbia University in 1989 together with Alfred Gilman and, together with his collaborator Edmond H. Fischer, was awarded the Nobel Prize in Physiology or Medicine in 1992 for describing how reversible phosphorylation works as a switch to activate proteins and regulate various cellular processes."
     },
     {
       "id": "06-06-1917-a99d0e98",
@@ -1218,7 +1324,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Benigno Asunción Ferreira (January 13, 1846 – June 14, 1920) was President of Paraguay from 1906 to his overthrow in a 1908 military coup. He was a member of the Liberal Party.\n\nThe general and doctor in law Benigno Ferrerira was one of the main protagonists in the postwar period of' ‘70 and one of the most respected political leaders of his era."
     },
     {
       "id": "06-06-1917-abe731ed",
@@ -1234,7 +1342,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Kerkor \"Kirk\" Kerkorian (Armenian: Քըրք Քըրքորեան; June 6, 1917 – June 15, 2015) was an American businessman, investor, and philanthropist. He was the president and CEO of Tracinda Corporation, his private holding company based in Beverly Hills, California. Kerkorian was one of the important figures in the shaping of Las Vegas and, with architect Martin Stern Jr., is described as the \"father of the mega-resort\". He built the world's largest hotel in Las Vegas three times: the International Hotel (opened in 1969), the original MGM Grand Hotel (1973) and the current MGM Grand (1993). He purchased the Metro-Goldwyn-Mayer movie studio in 1969.\n\nKerkorian, who was born to Armenian immigrants, provided over $1 billion for charity in Armenia through his Lincy Foundation, which was established in 1989 and particularly focused on helping to rebuild northern Armenia after the 1988 earthquake. Kerkorian also provided money to ensure that a film based on the history of the Armenian genocide would be made. The resulting film, called The Promise, premiered in April 2017 in the United States. In 2000 Time magazine named him the 10th largest donor in the US. Kerkorian was declared an honorary citizen of Armenia. He was bestowed the title of National Hero of Armenia, the highest state award."
     },
     {
       "id": "06-06-1916-ea965843",
@@ -1255,7 +1365,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Yuan Shikai (traditional Chinese: 袁世凱; simplified Chinese: 袁世凯; pinyin: Yuán Shìkǎi; Wade–Giles: Yüan² Shih⁴-k'ai³; 16 September 1859 – 6 June 1916) was a Chinese general and statesman. As leader of the Beiyang Army, he played a decisive role in securing the abdication of the Qing court. He served as the second provisional president and the first formal president of the Republic of China, with his administration known as the Beiyang government. He declared himself Emperor of the Chinese Empire in December 1915 but was forced to abdicate in March 1916.\n\nBorn to an affluent Han family in Xiangcheng county, Yuan failed the imperial examinations in his early years and instead joined the Huai Army, with which he was stationed in Joseon (Korea) in 1882. He was appointed imperial resident and supreme adviser to the Korean government after thwarting the Kapsin Coup in 1885. He was recalled to China in 1894 and tasked with training of the New Army the next year, which laid the foundation for his Beiyang Army. Yuan joined a reformist society and played an active role in both the Self-Strengthening Movement and the late Qing reforms, including the abolition of the imperial examination system in favour of modern education. However, the Hundred Days' Reformists accused him of betrayal for tipping Ronglu off to their coup plan, which brought Yuan into Empress Dowager Cixi's favour."
     },
     {
       "id": "06-06-1912-7dadf437",
@@ -1276,7 +1388,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Novarupta is a volcano located on the Alaska Peninsula on a slope of Trident Volcano in Katmai National Park and Preserve, about 290 miles (470 km) southwest of Anchorage. Novarupta was formed in 1912, during the largest volcanic eruption of the 20th century, in which it released 30 times the volume of magma of the 1980 eruption of Mount St. Helens."
     },
     {
       "id": "06-06-1907-d1fd4f56",
@@ -1297,7 +1411,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "William Malcolm Dickey (June 6, 1907 – November 12, 1993) was an American professional baseball catcher and manager. He played in Major League Baseball with the New York Yankees for 17 seasons. Dickey managed the Yankees as a player-manager in 1946 in his last season as a player.\n\nDickey played with the Yankees from 1928 through 1943. After serving in the United States Navy during World War II, Dickey returned to the Yankees in 1946 as a player and manager. He retired after the 1946 season, but returned in 1949 as a coach, in which capacity he taught Yogi Berra the finer points of catching.\n\nDuring Dickey's playing career, the Yankees went to the World Series nine times, winning eight championships. He was named to 11 All-Star Games. He went on to briefly manage the Yankees as a player-manager, then contribute to another six Yankee World Series titles as a coach. Dickey was elected to the Baseball Hall of Fame in 1954."
     },
     {
       "id": "06-06-1906-75c1df36",
@@ -1318,7 +1434,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Max August Zorn (June 6, 1906 – March 9, 1993) was a German mathematician. He was an algebraist, group theorist, and numerical analyst. He is best known for Zorn's lemma, a method used in set theory that is applicable to a wide range of mathematical constructs such as vector spaces, and ordered sets amongst others. Zorn's lemma was first postulated by Kazimierz Kuratowski in 1922, and then independently by Zorn in 1935."
     },
     {
       "id": "06-06-1901-226baba2",
@@ -1339,7 +1457,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Sukarno (born Koesno Sosrodihardjo; 6 June 1901 – 21 June 1970) was an Indonesian politician, activist, and revolutionary who served as the first president of Indonesia from 1945 to 1967.\n\nBorn in Surabaya, Sukarno was a major figure of the Indonesian struggle for independence from the Dutch colonialists. He was a prominent leader of Indonesia's nationalist movement during the colonial period and spent over a decade under Dutch detention until released by the invading Japanese forces in World War II. Sukarno and his fellow nationalists collaborated to garner support for the Japanese war effort from the population, so Japan would help spread nationalist ideas. Upon Japanese surrender, Sukarno and Mohammad Hatta declared Indonesian independence on 17 August 1945, and Sukarno was appointed president. He led the Indonesian resistance to Dutch re-colonisation efforts via diplomatic and military means until the Dutch recognition of Indonesian independence in 1949. As a result, he was given the title \"Father of Proclamation\" (Indonesian: Bapak Proklamator).\n\nAfter a tumultuous period of parliamentary democracy, Sukarno introduced an authoritarian system known as \"Guided Democracy\" in 1959 to restore stability and suppress regional rebellions. By the early 1960s, Sukarno pursued an aggressive foreign policy and positioned Indonesia as a leading voice in the Non-Aligned Movement (NAM)."
     },
     {
       "id": "06-06-1898-e5c74e30",
@@ -1360,7 +1480,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Jacobus Johannes Fouché (6 June 1898 – 23 September 1980), also known as J. J. Fouché, was a South African politician who served as the second state president of South Africa from 1968 to 1975."
     },
     {
       "id": "06-06-1896-0b0b61c2",
@@ -1381,7 +1503,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Italo Balbo (6 June 1896 – 28 June 1940) was an Italian fascist politician and Blackshirts' leader who served as Italy's Marshal of the Air Force, Governor-General of Italian Libya and Commander-in-Chief of Italian North Africa. Due to his young age, he was sometimes seen as a possible successor to dictator Benito Mussolini.\n\nAfter serving in World War I, Balbo became the leading Fascist party organizer in his home region of Ferrara. He was one of the Quadrumvirs, the four principal architects (Quadrumviri del Fascismo) of the March on Rome that brought Mussolini and the Fascists to power in 1922, along with Michele Bianchi, Emilio De Bono and Cesare Maria De Vecchi. In 1926, he began the task of building the Italian Royal Air Force and took a leading role in popularizing aviation in Italy, and promoting Italian aviation to the world. In 1933, perhaps to relieve tensions surrounding him in Italy, he was given the task of governing Italian Libya, where he resided for the remainder of his life. Balbo, hostile to antisemitism, was among a minority of leading Fascists to oppose Mussolini's alliance with Nazi Germany. Early in World War II, he was killed by friendly fire when his plane was shot down over Tobruk by Italian anti-aircraft guns who misidentified it."
     },
     {
       "id": "06-06-1894-1c73c0e4",
@@ -1402,7 +1526,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Davis Hanson Waite (April 9, 1825 – November 27, 1901) was an American politician. He was a member of the Populist Party, and he served as the eighth governor of Colorado from 1893 to 1895."
     },
     {
       "id": "06-06-1892-0d519d25",
@@ -1423,7 +1549,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "The Chicago \"L\" (short for \"elevated\") is a rapid transit system serving the city of Chicago and some of its surrounding suburbs in the U.S. state of Illinois. The system is operated by the Chicago Transit Authority (CTA), one of the three service boards of the Northern Illinois Transit Authority (NITA). It is the fourth-largest rapid transit system in the United States in terms of total route length, at 102.8 miles (165.4 km), as of 2014, and the third-busiest rapid transit system in the United States after the New York City Subway and the Washington Metro. As of January 2024, the \"L\" had 1,480 rail cars operating across eight different routes on 224.1 miles of track. CTA trains make about 1,888 trips each day servicing 146 train stations. In 2025, the system had 135,202,800 rides, or about 479,100 per weekday in the third quarter of 2026.\n\nThe \"L\" provides 24-hour service on the Red and Blue Lines, making Chicago, New York City, London and Copenhagen the only four cities in the world to offer 24-hour train service on some of their lines throughout their respective city limits. The Orange Line has planned 24-hour service beginning in 2026. The oldest sections of the Chicago \"L\" started operations in 1892, making it the second-oldest rapid transit system in the Americas, after New York City's elevated lines."
     },
     {
       "id": "06-06-1891-ac4bd3a4",
@@ -1444,7 +1572,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Sir John Alexander Macdonald (10 or 11 January 1815 – 6 June 1891) was the first prime minister of Canada, serving from 1867 to 1873 and from 1878 until his death in 1891. He was the dominant figure of Canadian Confederation, and had a political career that spanned almost half a century.\n\nMacdonald was born in Scotland; when he was a boy his family immigrated to Kingston in the Province of Upper Canada (today in eastern Ontario). As a lawyer, he was involved in several high-profile cases and quickly became prominent in Kingston, which elected him in 1844 to the legislature of the Province of Canada. By 1856, he had become joint premier under the province's unstable political system. In 1864, when no party proved capable of governing for long, he and his colleague, George-Étienne Cartier agreed to a proposal from his political rival, George Brown, that the parties unite in a Great Coalition to seek federation and political reform. He was a leading figure in the subsequent discussions and conferences which resulted in the British North America Act and the establishment of Canada as a nation on 1 July 1867.\n\nMacdonald was the first prime minister of the new nation, and served 19 years; only William Lyon Mackenzie King has served longer."
     },
     {
       "id": "06-06-1889-103f4878",
@@ -1465,7 +1595,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "The Great Seattle Fire was a fire that destroyed the entire central business district of Seattle, Washington, on June 6, 1889. The conflagration lasted for less than a day, burning through the afternoon and into the night, during the same summer as the Great Spokane Fire and the Great Ellensburg Fire. Seattle quickly rebuilt using brick buildings that sat 20 feet (6.1 m) above the original street level. Its population swelled during reconstruction, becoming the largest city in the newly admitted state of Washington."
     },
     {
       "id": "06-06-1882-d1670d5b",
@@ -1486,7 +1618,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Shewa (Amharic: ሸዋ; Oromo: Shawaa; Arabic: شيوا, Italian: Scioà), formerly romanized as Shua, Shoa, Showa, Shuwa, is a historical region of Ethiopia which was formerly an autonomous kingdom within the Ethiopian Empire. The modern Ethiopian capital Addis Ababa is located at its center."
     },
     {
       "id": "06-06-1878-e6d1ca24",
@@ -1507,7 +1641,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Robert Stirling (25 October 1790 – 6 June 1878) was a Scottish clergyman and engineer. He invented the Stirling engine and was inducted into the Scottish Engineering Hall of Fame in 2014."
     },
     {
       "id": "06-06-1867-caeb14a6",
@@ -1528,7 +1664,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "David Thomas Abercrombie (June 6, 1867 – August 29, 1931) was the founder of the American brand Abercrombie & Fitch. A topographer and expert in the outdoors, Abercrombie opened the company as New York's outfitter for the elite and later partnered up with co-founder Ezra Fitch – both men managed the Company through years of success.\n\nToday, his company, Abercrombie & Fitch Co. remains as a prominent American clothing brand. A brand in his name was released by the company in 1998 – abercrombie."
     },
     {
       "id": "06-06-1862-5f8e938d",
@@ -1549,7 +1687,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "06-06-1861-3beded94",
@@ -1570,7 +1710,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Camillo Paolo Filippo Giulio Benso, Count of Cavour, Isolabella and Leri (10 August 1810 – 6 June 1861), generally known as the Count of Cavour or simply Cavour, was an Italian politician, statesman, businessman, economist, and noble, and a leading figure in the movement towards Italian unification. He was one of the leaders of the Historical Right and Prime Minister of the Kingdom of Sardinia from 1852, a position he maintained (except for a six-month resignation) until his death, throughout the Second Italian War of Independence and Giuseppe Garibaldi's campaigns to unite Italy. After the declaration of a united Kingdom of Italy, Cavour took office as the first Prime Minister of Italy; he died after only three months in office and did not live to see the Roman Question solved through the complete unification of the country after the Capture of Rome in 1870.\n\nCavour put forth several economic reforms in his native region of Piedmont, at that time part of the Kingdom of Sardinia, in his earlier years and founded the political newspaper Il Risorgimento. After being elected to the Chamber of Deputies, he quickly rose in rank through the Piedmontese government, coming to dominate the Chamber of Deputies through a union of centre-left and centre-right politicians. After a large rail system expansion program, Cavour became prime minister in 1852."
     },
     {
       "id": "06-06-1859-b9f35482",
@@ -1591,7 +1733,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Queensland (locally KWEENZ-land, commonly abbreviated as QLD or Qld) is a state in northeastern Australia, the second-largest and third-most-populous state in Australia. It is bordered by the Northern Territory, South Australia and New South Wales to the west, south-west and south, respectively. To the east, Queensland is bounded by the Coral Sea and the Pacific Ocean; to the state's north is the Torres Strait, separating the Australian mainland from Papua New Guinea, and the Gulf of Carpentaria to the north-west. With an area of 1,723,030 square kilometres (665,270 sq mi), Queensland is the world's sixth-largest subdivision of any country on earth; it is larger than all but 16 countries. Due to its size, Queensland's geographical features and climates are diverse, and include tropical rainforests, rivers, coral reefs, mountain ranges and white sandy beaches in its tropical and sub-tropical coastal regions, as well as deserts and savanna in the semi-arid and desert climatic regions of its interior.\n\nQueensland has a population of over 5.7 million, concentrated in South East Queensland, where nearly three in four reside. The capital and largest city in the state is Brisbane, Australia's third-largest city and comprising fully half of the state's population."
     },
     {
       "id": "06-06-1850-3175e3eb",
@@ -1612,7 +1756,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Karl Ferdinand Braun (6 June 1850 – 20 April 1918) was a German applied physicist who shared the 1909 Nobel Prize in Physics with Guglielmo Marconi for their contributions to the development of radio. With his two circuit system, long range radio transmissions and modern telecommunications were made possible. His invention of the phased array antenna in 1905 led to the development of radar, smart antennas, and MIMO. Braun built the first cathode-ray tube in 1897, which led to the development of television, and the first semiconductor diode in 1874, which co-started the development of electronics and electronics engineering.\n\nBraun was a co-founder of Telefunken, one of the pioneering communications and television companies. He has been called the \"father of television\" (shared with inventors like Paul Nipkow), the \"great-grandfather of every semiconductor ever manufactured,\" and a co-father of radiotelegraphy, together with Marconi, laying the foundation for all modern wireless systems."
     },
     {
       "id": "06-06-1844-53383b35",
@@ -1633,7 +1779,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "YMCA is a worldwide youth organization based in Vernier, Canton of Geneva, Switzerland, with more than 64 million beneficiaries in 120 countries. It has nearly 90,000 staff, some 920,000 volunteers and 12,000 branches worldwide. It was founded in London on 6 June 1844 by George Williams as the Young Men's Christian Association. The organization's stated aim is to put Christian values into practice by developing a healthy body, mind, and spirit.\n\nFrom its inception, YMCA grew rapidly, ultimately becoming a worldwide movement founded on the principles of muscular Christianity. Local YMCAs deliver projects and services focused on youth development through a wide variety of youth activities, including providing athletic facilities, holding classes for a wide variety of skills, promoting Christianity, and humanitarian work.\n\nYMCA is a non-governmental federation, with each independent local YMCA affiliated with its national organization. The national organizations, in turn, are part of both a geographically regional area alliance and the World Alliance of YMCA. YMCA programs vary between nations and regions, but are all based on the principles espoused in the Paris Basis."
     },
     {
       "id": "06-06-1832-daf511d3",
@@ -1654,7 +1802,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "The June Rebellion, also called the Paris Uprising of 1832 (French: Insurrection républicaine à Paris en juin 1832), was an anti-monarchist insurrection of Parisian republicans on 5 and 6 June 1832.\n\nThe rebellion originated in an attempt by republicans to reverse the establishment in 1830 of the July Monarchy of Louis Philippe, shortly after the deaths from cholera of Prime Minister Casimir Pierre Périer and General Jean Maximilien Lamarque, a former Army commander who became a member of the French parliament and was critical of the monarchy. The riots that followed Lamarque's funeral sparked the rebellion. This was the last outbreak of violence linked with the July Revolution of 1830.\n\nThe French author Victor Hugo memorialised the rebellion in his 1862 novel Les Misérables, and it features prominently in the stage musical and films that are based on the book."
     },
     {
       "id": "06-06-1822-c8f115d1",
@@ -1670,7 +1820,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Alexis Bidagan dit St-Martin (April 8, 1802 – June 24, 1880) was a Canadian voyageur who is known for his part in experiments on digestion in humans, conducted on him by the American Army physician William Beaumont between 1822 and 1833. St-Martin was shot in a near-fatal accident in 1822. His wound did not heal fully, leaving an opening into his stomach. Studies of St-Martin's stomach led to greater understanding of digestive physiology, particularly in the role of gastric juices."
     },
     {
       "id": "06-06-1813-466e05ad",
@@ -1691,7 +1843,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The United States declared war on Britain on 18 June 1812. Although peace terms were agreed upon in the December 1814 Treaty of Ghent, the war did not officially end until the peace treaty was ratified by the United States Senate on 17 February 1815.\n\nThe United States objected to British restrictions on American trade with Napoleonic France and to the Royal Navy's impressment of seamen from American vessels, including men the United States considered American citizens. Opinion in the US was split on how to respond, and although majorities in both the House and Senate voted for war in June 1812, they were divided along strict party lines, with the Democratic-Republican Party in favour and the Federalist Party against. News of British concessions made in an attempt to avoid war did not reach the US until late July, by which time the conflict was already underway. Britain, engaged in a series of conflicts against France, defended its maritime system as necessary to the defeat of Napoleon and treated many impressed sailors as British subjects. Tensions were also intensified by British relations with Indigenous confederacies resisting American expansion in the Old Northwest."
     },
     {
       "id": "06-06-1813-130062b1",
@@ -1711,7 +1865,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The United States declared war on Britain on 18 June 1812. Although peace terms were agreed upon in the December 1814 Treaty of Ghent, the war did not officially end until the peace treaty was ratified by the United States Senate on 17 February 1815.\n\nThe United States objected to British restrictions on American trade with Napoleonic France and to the Royal Navy's impressment of seamen from American vessels, including men the United States considered American citizens. Opinion in the US was split on how to respond, and although majorities in both the House and Senate voted for war in June 1812, they were divided along strict party lines, with the Democratic-Republican Party in favour and the Federalist Party against. News of British concessions made in an attempt to avoid war did not reach the US until late July, by which time the conflict was already underway. Britain, engaged in a series of conflicts against France, defended its maritime system as necessary to the defeat of Napoleon and treated many impressed sailors as British subjects. Tensions were also intensified by British relations with Indigenous confederacies resisting American expansion in the Old Northwest."
     },
     {
       "id": "06-06-1799-4c311d9c",
@@ -1732,7 +1888,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "06-06-1762-d5f6da9b",
@@ -1753,7 +1910,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Seven Years' War, 1756 to 1763, was a global conflict fought by numerous great powers, primarily in Europe, with significant subsidiary campaigns in North America and the Indian subcontinent. The primary warring states were Great Britain and Prussia fighting against France and Austria, with other countries joining these coalitions: Portugal, Spain, Sweden, and Russia, plus Saxony and many other minor states of the Holy Roman Empire. Related conflicts include the Third Silesian War, French and Indian War, Third Carnatic War, Anglo-Spanish War (1762–1763), and Spanish–Portuguese War.\n\nAlthough the War of the Austrian Succession ended with the Treaty of Aix-la-Chapelle (1748), none of the signatories were happy with the terms, and it was generally viewed as a temporary armistice. It led to a strategic realignment known as the Diplomatic Revolution that ended the long-running rivalry between Austria and France. The two declared war on Britain after signing the Treaty of Versailles in 1756, with a second agreement in 1757 bringing Prussia into the war on the side of Britain.\n\nSpain became a French ally in 1762, unsuccessfully invading Portugal, and losing Havana and Manila to Britain. Although these were returned under the Treaty of Paris in 1763, France lost its possessions in North America, while Britain established its commercial dominance in India."
     },
     {
       "id": "06-06-1714-a98b2e2a",
@@ -1774,7 +1933,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Dom Joseph I (Portuguese: José Francisco António Inácio Norberto Agostinho; 6 June 1714 – 24 February 1777), known as the Reformer (Portuguese: o Reformador), was King of Portugal from 31 July 1750 until his death in 1777. Among other activities, he was devoted to hunting and the opera. His government was controlled by Sebastião José de Carvalho e Melo, 1st Marquis of Pombal, who implemented new laws, modernized the economy and Portuguese society, marking Joseph's reign as a time of modernization of Portugal.\n\nThe third child and second son of King John V, Joseph became his father's heir as an infant when his older brother, Pedro, Prince of Brazil, died. In 1729, he married Infanta Mariana Victoria, the eldest daughter of Philip V of Spain. They had four daughters: Maria, Mariana, Doroteia, and Benedita.\n\nWith the death of his father in 1750, Joseph became king of Portugal. When he ascended the throne, Joseph I had at his disposal the same means of government action as his predecessors in the 17th century, despite the economic progress made in the country in the first half of the 18th century."
     },
     {
       "id": "06-06-1674-b34748be",
@@ -1795,7 +1956,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Shivaji I (Shivaji Shahaji Bhonsale, Marathi pronunciation: [ʃiˈʋaːdʑiː ˈbʱosle]; c. 19 February 1630 – 3 April 1680) was an Indian ruler and a member of the Bhonsle dynasty. Shivaji inherited a fiefdom (Marathi: Jagir) from his father who served as a retainer for the Sultanate of Bijapur, which later formed the genesis of the Maratha Kingdom. In 1674, he was formally crowned the Chhatrapati of his realm at Raigad Fort.\n\nShivaji offered passage and his service to the Mughal emperor Aurangzeb to invade the declining Sultanate of Bijapur. After Aurangzeb's departure for the north due to a war of succession, Shivaji conquered territories ceded by Bijapur in the name of the Mughals. Following his defeat at the hands of Jai Singh I in the Battle of Purandar, Shivaji entered into vassalage with the Mughal empire, assuming the role of a Mughal chief. During this time Shivaji also wrote a series of letters apologising to Mughal emperor Aurangzeb for his actions and requested additional honors for his services. He was later conferred with the title of Raja by the emperor. He undertook military expeditions on behalf of the Mughal Empire for a brief duration.\n\nIn 1674, Shivaji was crowned as the king despite opposition from local Brahmins. Shivaji employed people of all castes and religions, including Muslims and Europeans, in his administration and armed forces."
     },
     {
       "id": "06-06-1654-51d9efef",
@@ -1816,7 +1979,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Christina (Swedish: Kristina; 18 December [O.S. 8 December] 1626 – 19 April 1689), a member of the House of Vasa, was Queen of Sweden from 1632 until her abdication in 1654. Her conversion to Catholicism and refusal to marry led her to relinquish her throne and move to Rome.\n\nChristina is remembered as one of the most erudite women of the 17th century, wanting Stockholm to become the \"Athens of the North\" and was given the special right to establish a university at will by the Peace of Westphalia. She is also remembered for her unconventional lifestyle and occasional adoption of masculine attire, which have been depicted frequently in media; gender and cultural identity are pivotal themes in many of her biographies.\n\nAt the age of five, Christina succeeded her father Gustavus Adolphus upon his death at the Battle of Lützen, though she only began ruling the Swedish Empire when she reached the age of eighteen. During the Torstenson War in 1644, she initiated the issuance of copper in lumps to be used as currency. Her lavish spending habits pushed the state towards bankruptcy, sparking public unrest. Christina argued for peace to end the Thirty Years' War and received indemnity. Following scandals over her converting to Catholicism, and not marrying, she relinquished the throne to her cousin Charles X Gustav and settled in Rome."
     },
     {
       "id": "06-06-1548-f55c5fc6",
@@ -1837,7 +2002,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Dom João de Castro (27 February 1500 – 6 June 1548) was a Portuguese nobleman, scientist, writer and colonial administrator, who served as the fourth Portuguese Viceroy of India from 1545 to 1548. He was called Strong Castro (Portuguese: Castro Forte) by the poet Luís de Camões. De Castro was the second son of Álvaro de Castro, the civil governor of Lisbon. His wife was Leonor Coutinho."
     },
     {
       "id": "06-06-1523-8140025d",
@@ -1858,7 +2025,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Gustav Eriksson Vasa (12 May 1496 – 29 September 1560), also known as Gustav I, was King of Sweden from 1523 until his death in 1560. He was previously self-recognised Protector of the Realm (Riksföreståndare) from 1521, during the Swedish War of Liberation against King Christian II of Denmark, Norway and Sweden. Gustav rose to lead this war following the Stockholm Bloodbath, where his father was executed. Gustav's election as king on 6 June 1523 (the future National Day of Sweden) and his triumphant entry into Stockholm eleven days later marked Sweden's final secession from the Kalmar Union.\n\nDuring his reign, Gustav initiated the Protestant Swedish reformation, transformed the country from an elective to a hereditary monarchy and established a standing army and navy."
     },
     {
       "id": "06-06-1513-2ac0cd17",
@@ -1879,7 +2048,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The War of the League of Cambrai, also known by its second stage as the War of the Holy League, was fought from December 1508 to December 1516, as part of the wider Italian Wars of 1494–1559. The main participants of the war, who fought for its entire duration, were France, the Holy Roman Empire, the Papal States, and the Republic of Venice; they were joined at various times by nearly every significant power in Western Europe, including Spain, England, the Duchy of Milan, the Republic of Florence, the Duchy of Ferrara, and the Swiss.\n\nThe war was preceded by the Italienzug of Maximilian I, King of the Romans, who crossed into Venetian territory in February 1508 with the imperial army on the way to be crowned Holy Roman Emperor by the pope in Rome. Meanwhile, Pope Julius II, intending to curb Venetian influence in northern Italy, brought together the League of Cambrai, an anti-Venetian alliance consisting of him, Maximilian I, Louis XII of France, and Ferdinand II of Aragon, which was formally concluded in December 1508. Although the League was initially successful, later frictions between Julius and Louis culminated in the pope abandoning the League in 1510 and allying himself with Venice against France.\n\nThe Veneto–Papal alliance eventually expanded into the Holy League in 1511, that was also joined by Spain. The League drove the French from Italy in 1512."
     },
     {
       "id": "06-06-1513-3b6a8087",
@@ -1899,7 +2070,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The War of the League of Cambrai, also known by its second stage as the War of the Holy League, was fought from December 1508 to December 1516, as part of the wider Italian Wars of 1494–1559. The main participants of the war, who fought for its entire duration, were France, the Holy Roman Empire, the Papal States, and the Republic of Venice; they were joined at various times by nearly every significant power in Western Europe, including Spain, England, the Duchy of Milan, the Republic of Florence, the Duchy of Ferrara, and the Swiss.\n\nThe war was preceded by the Italienzug of Maximilian I, King of the Romans, who crossed into Venetian territory in February 1508 with the imperial army on the way to be crowned Holy Roman Emperor by the pope in Rome. Meanwhile, Pope Julius II, intending to curb Venetian influence in northern Italy, brought together the League of Cambrai, an anti-Venetian alliance consisting of him, Maximilian I, Louis XII of France, and Ferdinand II of Aragon, which was formally concluded in December 1508. Although the League was initially successful, later frictions between Julius and Louis culminated in the pope abandoning the League in 1510 and allying himself with Venice against France.\n\nThe Veneto–Papal alliance eventually expanded into the Holy League in 1511, that was also joined by Spain. The League drove the French from Italy in 1512."
     },
     {
       "id": "06-06-1505-ac116f60",
@@ -1915,7 +2088,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "The 1505 Lo Mustang earthquake (Nepali: सन् १५०५ को मुस्ताङ भूकम्प) occurred on 6 June 1505 and had an estimated magnitude between 8.2 and 8.8, making it one of the largest earthquakes in Nepalese history. The earthquake killed an estimated 30 percent of the Nepalese population at the time. The epicenter was in northern Nepal, and the earthquake also affected southern Tibet (present-day China) and northern India."
     },
     {
       "id": "06-06-1436-bb3e6d8d",
@@ -1936,7 +2111,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Johannes Müller von Königsberg (6 June 1436 – 6 July 1476), better known as Regiomontanus, was a mathematician, astrologer and astronomer of the German Renaissance, active in Vienna, Buda and Nuremberg. His contributions were instrumental in the development of Copernican heliocentrism in the decades following his death.\n\nRegiomontanus wrote under the Latinized name of Ioannes de Monteregio (or Monte Regio; Regio Monte); the toponym Regiomontanus was first used by Philipp Melanchthon in 1534. He is named after Königsberg in Lower Franconia, not the larger Königsberg (modern Kaliningrad) in Prussia."
     },
     {
       "id": "06-06-913-ce99964b",
@@ -1957,7 +2134,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Constantine VII Porphyrogenitus (Medieval Greek: Κωνσταντῖνος Πορφυρογέννητος, romanized: Kōnstantīnos Porphyrogénnētos; 17 May 905 – 9 November 959) was the fourth Byzantine emperor of the Macedonian dynasty, reigning from 6 June 913 to 9 November 959. He was the son of Emperor Leo VI and his fourth wife, Zoe Karbonopsina, and the nephew of his predecessor Alexander.\n\nMost of his reign was dominated by co-regents: from 913 until 919 he was under the regency of his mother, while from 920 until 945 he shared the throne with Romanos Lekapenos, whose daughter Helena he married, and his sons. Constantine VII is best known for the Geoponika (τά γεωπονικά), an important agronomic treatise compiled during his reign, and three, perhaps four, books; De Administrando Imperio (bearing in Greek the heading Πρὸς τὸν ἴδιον υἱὸν Ῥωμανόν), De Ceremoniis (Περὶ τῆς Βασιλείου Τάξεως), De Thematibus, and Vita Basilii (Βίος Βασιλείου), though his authorship of the Vita Basilii is not certain.\n\nThe epithet porphyrogenitus alludes to the Purple chamber of the imperial palace, decorated with porphyry, where legitimate children of reigning emperors were normally born. Constantine was also born in this room, although his mother Zoe had not been married to Leo at that time."
     },
     {
       "id": "06-06-0-611c2540",
@@ -1977,7 +2156,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Bessarion of Egypt, also known as Bessarion of Scetis or Bessarion the Great (4th century – 5th century) was an Egyptian Christian monk who lived around the 4th to 5th century in Egypt, wandering in the Nitrian Desert.\n\nAs a Desert Father, he is venerated as a saint by the Eastern Orthodox Church, Oriental Orthodox Church, and Roman Catholic Church, the former two commemorate him on 6 June while the latter commemorates him on 17 June."
     },
     {
       "id": "06-06-0-49224726",
@@ -1997,7 +2178,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "06-06-0-b21e32ea",
@@ -2012,7 +2195,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Ini Kopuria (died June 1945) was a Solomon Islands police officer from Maravovo, Guadalcanal, who founded the Melanesian Brotherhood in 1925. He and the Bishop of Melanesia, John Manwaring Steward, formed a brotherhood (known in the Mota language as Ira Reta Tasiu) to spread Christianity to non-Christian areas of Melanesia.\n\nAfter being educated at the Anglican church schools of Pamua and later in Norfolk Island, he joined the police force. In 1924, while recovering in a hospital from a leg injury, Kopuria reported experiencing a vision in which Jesus conveyed to him that he was not fulfilling his assigned divine mission. With the support of Bishop Steward, Kopuria decided to establish a community of Solomon Islands men to act as missionaries. Having previously visited remote villages as a policeman, he intended to return to them as a missionary.\n\nOn 28 October 1925 (which falls on the feast days of Saints Simon and Jude), he took vows renouncing possessions, marriage and freedom of action. He gave away all his property, including an area of his family's land at Tabalia, to the Brotherhood. The following year, the first six brothers joined him."
     },
     {
       "id": "06-06-0-68a3b040",
@@ -2032,7 +2217,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Marcellin Joseph Benedict Champagnat, FMS (20 May 1789 – 6 June 1840) was a French Catholic priest who founded the Marist Brothers, a religious congregation of brothers devoted to Mary and dedicated to education. He was canonized in 1999 and his feast day is 6 June, his death anniversary.\n\nChampagnat was born in the year of the storming of the Bastille, the start of the French Revolution. The religious, political, economic, and social unrest of the times he lived influenced his priorities and life path. Champagnat was ordained as a priest on 22 July 1816 and was part of a group led by Jean-Claude Colin, who founded the Society of Mary, a separate religious congregation."
     },
     {
       "id": "06-06-0-e621a082",
@@ -2052,7 +2239,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Rafael Guízar y Valencia (16 April 1878 – 6 June 1938) was a Mexican bishop of the Roman Catholic Church who was persecuted during the Mexican Revolution. Named Bishop of Xalapa in 1919, he was driven out of his diocese and forced to live the remainder of his life in hiding in Mexico City. Pope Benedict XVI canonized Guízar on 15 October 2006."
     },
     {
       "id": "06-06-0-7e006429",
@@ -2072,7 +2261,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Normandy landings were the landing operations and associated airborne operations on 6 June 1944 of the Allied invasion of Normandy in Operation Overlord during the Second World War. Codenamed Operation Neptune and often referred to as D-Day (after the military term), it is the largest seaborne invasion in history. The operation began the liberation of France and the rest of Western Europe, and laid the foundations for the Allied victory on the Western Front.\n\nPlanning for the operation began in 1943. In the months leading up to the invasion, the Allies conducted a substantial military deception, codenamed Operation Bodyguard, to mislead the Germans as to the date and location of the main Allied landings. The weather on the day selected for D-Day was not ideal, and the operation had to be delayed 24 hours; a further postponement would have meant a delay of at least two weeks, as the planners had requirements for the phase of the moon, the tides, and time of day that meant only a few days each month were deemed suitable. German leader Adolf Hitler placed Field Marshal Erwin Rommel in command of German forces and developing fortifications along the Atlantic Wall in anticipation of an invasion. US president Franklin D. Roosevelt placed Major General Dwight D. Eisenhower in command of Allied forces."
     },
     {
       "id": "06-06-0-db40130b",
@@ -2092,7 +2283,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Memorial Day or Hyeonchungil (Korean: 현충일) is a South Korean public holiday on the sixth day of June by article 2, subparagraph 8. of 'Regulations On Holidays Of Government Offices' that commemorates all the Koreans who have contributed or died while serving the Republic of Korea."
     },
     {
       "id": "06-06-0-10e8ebc8",
@@ -2112,7 +2305,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "The National Day of Sweden is observed annually as a public holiday on 6 June. Prior to 1983, the day was celebrated only as the Swedish Flag Day (Swedish: Svenska flaggans dag). It was officially named the Swedish National Day by the Swedish parliament in 1983, and became a public holiday in 2005. The day is celebrated in honor of the election of Gustav Vasa as King of Sweden in 1523 and of the adoption of the constitutions of 1809 and 1974."
     },
     {
       "id": "06-06-0-971b8117",
@@ -2132,7 +2327,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Huntington's or Huntington disease (HD), also known as Huntington's chorea, is a fatal neurodegenerative disease that is usually inherited. It typically presents as a triad of progressive psychiatric, cognitive, and motor symptoms. The earliest symptoms are often subtle problems with mood or mental/psychiatric abilities, which precede the motor symptoms for many people. The definitive physical symptoms, including a general lack of coordination and an unsteady gait, eventually follow. Over time, the basal ganglia region of the brain gradually becomes damaged.\n\nThe disease is primarily characterized by a distinctive hyperkinetic movement disorder known as chorea. Chorea classically presents as uncoordinated, involuntary, \"dance-like\" body movements that become more apparent as the disease advances. Physical abilities gradually worsen until coordinated movement becomes difficult and the person is unable to talk. Mental abilities generally decline into dementia, depression, apathy, and impulsivity at times. The specific symptoms vary somewhat among cases. Symptoms can start at any age, but are usually first seen around the age of 40. The disease may develop earlier in each successive generation."
     },
     {
       "id": "06-06-0-4ff44990",
@@ -2152,7 +2349,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "UN Russian Language Day (Russian: День русского языка Организации Объединённых Наций) is observed annually on 6 June. The event was established by the United Nations Educational, Scientific and Cultural Organization (UNESCO) in 2010. UN Russian Language Day coincides with the birthday of Alexander Pushkin, a Russian poet who is considered the father of the modern Russian language.\n\nThe initiative of the UN Language Days was launched in February 2010 in order to celebrate multilingualism and cultural diversity and to promote the equal use of all six of the UN's official working languages throughout the organisation.\n\nIn the Russian Federation, the holiday was established in 2011 as a Russian state holiday."
     }
   ]
 }

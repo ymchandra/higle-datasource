@@ -1,7 +1,7 @@
 {
   "date": "08-15",
   "display_date": "August 15",
-  "last_updated": "2026-11-24T11:20:17Z",
+  "last_updated": "2026-12-01T12:36:18Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -138,7 +138,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\n\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics. He became the president of his family's real estate business in 1971, renamed it the Trump Organization, and began acquiring and building skyscrapers, hotels, casinos, and golf courses. He launched side ventures, many licensing the Trump name, and filed for six business bankruptcies in the 1990s and 2000s. From 2004 to 2015, he hosted the reality television show The Apprentice, bolstering his reputation as a wealthy tycoon. Presenting himself as a political outsider, Trump won the 2016 presidential election against Democratic Party nominee Hillary Clinton.\n\nDuring his first presidency, Trump imposed a travel ban on seven Muslim-majority countries, expanded the Mexico–United States border wall, and enforced a family separation policy on the border. He rolled back environmental and business regulations, signed the Tax Cuts and Jobs Act, and appointed three Supreme Court justices. He withdrew the U.S. from agreements on climate and trade and started a trade war with China."
     },
     {
       "id": "08-15-2024-aa625606",
@@ -159,7 +161,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Ralph Pierre LaCock (March 30, 1926 – August 15, 2024), better known by his stage name Peter Marshall, was an American game show host, television and radio personality, singer, and actor. He was the original host of The Hollywood Squares from 1966 to 1981 and had almost fifty television, movie, and Broadway credits.\n\nMarshall was given his stage name by John Robert Powers. Powers had chosen the last name Marshall for Peter's sister (who later chose to use Joanne Dru instead), and Peter adopted it early in his career and paired it with an anglicized version of his middle name."
     },
     {
       "id": "08-15-2021-3ea56a18",
@@ -180,7 +184,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Kabul is the capital and largest city of Afghanistan. It is within the jurisdiction of Kabul District and has an estimated population of 5,333,284 people. Located in the eastern half of the country, forming part of the Kabul Province, Kabul is administratively divided into five zones and 22 municipal districts. The current mayor of the city is Mawlawi Abdul Rashid.\n\nThe population of Kabul primarily speaks Dari (Persian) and Pashto. Kabul has long been Afghanistan's political, cultural and economic center. Rapid urbanization has made it the country's primate city. It is located high in a narrow valley in the Hindu Kush mountain range, and is bounded by the Kabul River. At an altitude of 1,791 m (5,876 ft) above sea level, it is one of the highest capital cities in the world. The center of the city contains its oldest neighborhoods, including the areas of Bala Hisar, Deh Afghanan and Murad Khane.\n\nKabul is believed to be over 3,500 years old. It was mentioned at the time of the Achaemenid Persian Empire. Located at a crossroads in Asia—roughly halfway between Istanbul, in the west and Hanoi, in the east—the city is situated in a strategic location along the trade routes of Central Asia and South Asia. As a key destination on the ancient Silk Road, it is traditionally seen as the meeting point between Tartary, Hindustan and Persia."
     },
     {
       "id": "08-15-2020-3b17b794",
@@ -196,7 +202,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Robert Stewart Trump (August 26, 1948 – August 15, 2020) was an American businessman and investor. He was the younger brother of Donald Trump and a loyal supporter of his political career. Donald was elected the 45th and 47th president of the United States.\n\nTrump served on the board of directors for ZeniMax Media, parent company to Bethesda Softworks, from 1999 until his death in 2020. In addition to being a board member at ZeniMax, he was also an investor in the company.\n\nIn the years before his death, Robert Trump was the president of the Trump Organization, a business owned by the Trump siblings. He also worked as a real estate developer."
     },
     {
       "id": "08-15-2015-618a6cde",
@@ -217,7 +225,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "North Korea, officially the Democratic People's Republic of Korea (DPRK), is a country in East Asia. It constitutes the northern half of the Korean Peninsula and borders China and Russia to the north at the Yalu (Amnok) and Tumen rivers, and South Korea (officially the Republic of Korea) to the south at the Korean Demilitarized Zone (DMZ). The country's western border is formed by the Yellow Sea, while its eastern border is defined by the Sea of Japan. Pyongyang is the capital and largest city.\n\nThe Korean Peninsula was first inhabited as early as the Lower Paleolithic period. Its first kingdom was noted in Chinese records in the early 7th century BCE. Following the unification of the Three Kingdoms of Korea into Silla and Balhae in the late 7th century, Korea was ruled by the Goryeo dynasty (918–1392) and the Joseon dynasty (1392–1897). The succeeding Korean Empire (1897–1910) was annexed in 1910 into Japan. In 1945, after the Japanese surrender at the end of World War II, Korea was divided into two zones along the 38th parallel, with the north occupied by the Soviet Union and the south occupied by the United States.\n\nIn 1948, two separate governments were formed in Korea: the Soviet-aligned Democratic People's Republic of Korea in the north, and the Western-aligned Republic of Korea in the south. The North Korean invasion of South Korea in 1950 started the Korean War."
     },
     {
       "id": "08-15-2015-cd4d5b82",
@@ -238,7 +248,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Horace Julian Bond (January 14, 1940 – August 15, 2015) was an American social activist, leader of the civil rights movement, politician, professor, and writer.\n\nAs a student at Morehouse College in Atlanta, Georgia, during the early 1960s, he helped establish the Student Nonviolent Coordinating Committee (SNCC). In 1971, he co-founded the Southern Poverty Law Center in Montgomery, Alabama, and served as its first president for nearly a decade.\n\nBond was elected to four terms in the Georgia House of Representatives and later to six terms in the Georgia State Senate, serving a total of twenty years in both legislative chambers."
     },
     {
       "id": "08-15-2013-4035da55",
@@ -259,7 +271,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Smithsonian Institution (or simply the Smithsonian) is a group of museums, education and research centers, created by the United States federal government \"for the increase and diffusion of knowledge\". Founded on August 10, 1846, it operates as a trust instrumentality and is not formally a part of any of the three branches of the federal government. The institution is named after its founding donor, British scientist James Smithson. It was originally organized as the United States National Museum, but that name ceased to exist administratively in 1967.\n\nThe Smithsonian Institution has historical holdings of over 157 million items, 21 museums, 21 libraries, 14 education and research centers, a zoo, and historical and architectural landmarks, mostly located in Washington, D.C. Additional facilities are located in Maryland, New York, and Virginia. More than 200 institutions and museums in 47 states, Puerto Rico, and Panama are Smithsonian Affiliates. Institution publications include Smithsonian and Air & Space magazines.\n\nAlmost all of the institution's 30 million annual visitors are admitted without charge, the exception being visitors to Cooper Hewitt, Smithsonian Design Museum in New York City, which charges an admissions fee. The Smithsonian's annual budget is around $1.25 billion, with two-thirds coming from annual federal appropriations."
     },
     {
       "id": "08-15-2013-10c57166",
@@ -280,7 +294,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Marich Man Singh Shrestha (Nepali: मरिचमान सिंह श्रेष्ठ; 1 January 1942 – 15 August 2013) was a Nepali politician and former Prime Minister of Nepal. He was born in 1942 in Khalanga Bazar, Salyan, Nepal. He served as the Prime Minister of Nepal from 15 June 1986 to 6 April 1990, and is remembered as the last Prime Minister of the Panchayat period and the Prime Minister during the 1989 Indian economic blockade on Nepal. Prior to that, he was the speaker of the Rastriya Panchayat from 1981 to 1985. He is one of the only two non-Khas Prime Ministers of Nepal, both the exceptions having been Newar Shresthas. He is the first Newar to have assumed the full title of the Prime Minister of Nepal, second if Gehendra Bahadur Rajbhandari, who was acknowledged as an Acting Prime Minister, is counted."
     },
     {
       "id": "08-15-2013-119b3779",
@@ -296,7 +312,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Rosalía Mera Goyenechea (28 January 1944 – 15 August 2013) was a Spanish businesswoman and fashion designer. At the time of her death, she was the richest woman in Spain and the world's richest self-made woman according to Forbes. She was ranked #66 among the world's most powerful women by Forbes in 2013. In 1975, she co-founded the Zara retail chain with her then-husband Amancio Ortega Gaona. The company grew to become the world's largest fashion retailer."
     },
     {
       "id": "08-15-2007-da69a811",
@@ -317,7 +335,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "The 2007 Peru earthquake, which measured 8.0 on the moment magnitude scale, hit the central coast of Peru on August 15 at 23:40:57 UTC (18:40:57 local time) and lasted two minutes. The epicenter was located 150 km (93 mi) south-southeast of Lima at a depth of 39 km (24 mi). At least 595 people died and over 2,290 people were injured."
     },
     {
       "id": "08-15-2005-71688143",
@@ -338,7 +358,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "In 2005, following the Second Intifada (2000–05), Israel withdrew its forces from the Gaza Strip and dismantled and evacuated the 21 settlements it built there during its occupation of the territory (1967–2005). Israel withdrew its ground forces from inside Gaza but retained control over its airspace and territorial waters and continued to restrict the movement of people and goods through its blockade and control of most crossings. Due to these continuing controls, the Gaza Strip has continued to be regarded by the United Nations, many international humanitarian and legal organizations, and most academic commentators as being under Israeli occupation, as affirmed by the 2024 International Court of Justice advisory opinion. Israel disputes this interpretation, arguing that its 2005 withdrawal ended the occupation. Historically, according to Article 42 of the Hague Regulations and precedent in international law, it has been generally understood that a territory remains effectively occupied so long as a belligerent's authority is established and exercised over it, even if said belligerent does not have ground forces deployed in the area.\n\nProposed by Israeli prime minister Ariel Sharon in 2003 and adopted by the Cabinet in 2004, the strategy was officially approved by the Knesset as the Disengagement Plan Implementation Law in June 2004."
     },
     {
       "id": "08-15-2005-90f2119b",
@@ -359,7 +381,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "The Free Aceh Movement (Indonesian: Gerakan Aceh Merdeka, GAM; Acehnese: Acèh Meurdèka, Husaini: Atjèh Meurdèka), known internationally as the Acheh-Sumatra National Liberation Front (ASNLF), was a separatist group seeking independence for the province of Aceh of Sumatra, Indonesia. GAM fought against Indonesian government forces in the Aceh insurgency from 1976 to 2005. Estimates of the death toll total over 15,000 people killed.\n\nThe organisation surrendered its separatist intentions and dissolved its armed wing following the 2005 peace agreement with the Indonesian government, and subsequently changed its name into Aceh Transition Committee (Indonesian: Komite Peralihan Aceh, KPA). The Indonesian government called the group the Aceh Security Disturbance Movement."
     },
     {
       "id": "08-15-2004-19d87d56",
@@ -375,7 +399,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Amarsinh Bhilabhai Chaudhary (31 July 1941 – 15 August 2004) was an Indian politician. He became the first adivasi to serve as the Chief Minister of Gujarat when he took office in 1985."
     },
     {
       "id": "08-15-2004-c5bf9808",
@@ -396,7 +422,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Karl Sune Detlof Bergström (10 January 1916 – 15 August 2004) was a Swedish biochemist. In 1975, he was appointed to the Nobel Foundation Board of Directors in Sweden, and was awarded the Louisa Gross Horwitz Prize from Columbia University, together with Bengt I. Samuelsson.\n\nHe shared the Nobel Prize in Physiology or Medicine with Bengt I. Samuelsson and John R. Vane in 1982, for discoveries concerning prostaglandins and related substances.\n\nBergström was elected a member of the Royal Swedish Academy of Sciences in 1965, and its president in 1983. In 1965, he was also elected a member of the Royal Swedish Academy of Engineering Sciences. He was elected a Foreign Honorary Member of the American Academy of Arts and Sciences in 1966. He was also a member of both the United States National Academy of Sciences and the American Philosophical Society. Bergström was awarded the Cameron Prize for Therapeutics of the University of Edinburgh in 1977. In 1985, he was appointed member of the Pontifical Academy of Sciences. He was awarded the Illis quorum in 1985."
     },
     {
       "id": "08-15-2001-a1ee1567",
@@ -417,7 +445,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Kateryna Lohvynivna Yushchenko (Ukrainian: Катерина Логвинівна Ющенко; Russian: Екатерина Логвиновна Ющенко, romanized: Yekaterina Logvinovna Yushchenko; 8 December 1919 – 15 August 2001) was a Ukrainian computer and information research scientist, corresponding member of USSR Academy of Sciences (1976), and member of The International Academy of Computer Science. She developed one of the world's first high-level languages with indirect address in programming (Pointers are analogous to this addressing), called the Address programming language. Over the period of her academic career, Yushchenko supervised 47 Ph.D. students. Further professional achievements include Yushchenko being awarded two USSR State Prizes, The USSR Council of Ministers Prize, The Academician Glushkov Prize, and The Order of Princess Olga. Yushchenko was the first woman in the USSR to become a Doctor of Physical and Mathematical Sciences in programming."
     },
     {
       "id": "08-15-2000-a9b97700",
@@ -438,7 +468,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Lancelot Lionel Ware OBE (5 June 1915 – 15 August 2000) was an English barrister and biochemist. He co-founded Mensa, the international society for intellectually gifted people, with the Australian barrister Roland Berrill in 1946. It was originally called the \"High IQ Club\"."
     },
     {
       "id": "08-15-1999-98d26fef",
@@ -459,7 +491,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Béni Ounif is a town and commune in Béchar Province, Algeria, coextensive with the district of Béni Ounif. It has a population of 10,732 as of the 2008 census, up from 8,199 in 1998, and had an annual growth rate of 2.8%, the second highest in the province. The commune covers an area of 16,600 square kilometres (6,400 sq mi)."
     },
     {
       "id": "08-15-1998-0be41b25",
@@ -480,7 +514,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Northern Ireland is a part of the United Kingdom in the north-east of the island of Ireland. It has been variously described as a country, province or region. Northern Ireland shares an open border to the south and west with the Republic of Ireland. At the 2021 census, its population was 1,903,175, making up around 3% of the UK's population and 27% of the population on the island of Ireland. The Northern Ireland Assembly, established by the Northern Ireland Act 1998, holds responsibility for a range of devolved policy matters, while other areas are reserved for the UK Government. The government of Northern Ireland cooperates with the government of Ireland in several areas under the terms of the Good Friday Agreement. The Republic of Ireland also has a consultative role on non-devolved governmental matters through the British–Irish Intergovernmental Conference.\n\nNorthern Ireland was created in 1921, when Ireland was partitioned by the Government of Ireland Act 1920, creating a devolved government for the six northeastern counties. As was intended by unionists and their supporters in Westminster, Northern Ireland had a unionist majority, who wanted to remain in the United Kingdom; they were generally the Protestant descendants of colonists from Britain."
     },
     {
       "id": "08-15-1995-e7d4b420",
@@ -501,7 +537,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "South Carolina is a state in the Southeastern, South Atlantic and Deep South regions of the United States. It borders North Carolina to the north and northeast, the Atlantic Ocean to the southeast, and Georgia to the west and south across the Savannah River. Along with North Carolina, it makes up the Carolinas region of the East Coast. South Carolina is the 11th-smallest and 23rd-most populous U.S. state, with an estimated population of 5.5 million as of 2025, South Carolina is composed of 46 counties. Its capital is Columbia, while its most populous city is Charleston. Other urban areas include the Upstate, the state's largest metropolitan area which includes Greenville and Spartanburg, as well as Myrtle Beach.\n\nSouth Carolina was named in honor of King Charles I of England, who first formed the English colony, with Carolus being Latin for \"Charles\". In 1712 the Province of South Carolina was formed. One of the original Thirteen Colonies, South Carolina became a royal colony in 1719. During the American Revolutionary War, South Carolina was the site of major activity among the American colonies, with more than 200 battles and skirmishes fought within the state. South Carolina became the eighth state to ratify the U.S. Constitution on May 23, 1788."
     },
     {
       "id": "08-15-1995-fa537498",
@@ -522,7 +560,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Tomiichi Murayama (村山 富市, Murayama Tomiichi; 3 March 1924 – 17 October 2025) was a Japanese politician who served as Prime Minister of Japan from 1994 to 1996. He was the country's only socialist premier since Tetsu Katayama in 1948, and is best remembered for the Murayama Statement on the 50th anniversary of the end of World War II, in which he officially apologized for Japan's past colonial wars and aggression.\n\nBorn in Ōita Prefecture, Murayama graduated from Meiji University in 1946, and became a labor union official in his home prefecture. He was elected to the Ōita City Council in 1955 as a member of the Japan Socialist Party; he was then elected to the Ōita Prefectural Assembly in 1963 and to the National Diet in 1972.\n\nAfter the JSP joined the government following the 1993 election, he became its leader, then became prime minister in 1994 as the head of a new coalition of the JSP, Liberal Democratic Party, and New Party Sakigake. During his time as prime minister, Murayama was noted for his Murayama Statement in which he apologised for the country's actions during World War II, oversaw a crumbling relationship between Japan and the United States, and his government was criticized for its responses to the Great Hanshin earthquake and Tokyo subway sarin attack in 1995. He resigned as prime minister in 1996, and reorganized the JSP as the Social Democratic Party."
     },
     {
       "id": "08-15-1989-da4ce327",
@@ -538,7 +578,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "On 15 August 1989, China Eastern Airlines Flight 5510, an Antonov An-24 operating a domestic passenger flight from Shanghai Hongqiao Airport, Shanghai, to Nanchang Xiangtang Airport, Nanchang, China, crashed into the Zhoujiabang River after overruning the runway following an engine failure on takeoff. Of 32 passengers and 8 crew members, 28 passengers and 6 crew members were killed.\n\nOn takeoff, the right engine lost power and the aircraft tilted to the right. Despite the crew's attempt to recover the aircraft, the aircraft touched down and subsequently exited the runway, striking a ditch, before plunging into the river. Eight people initially survived, but two succumbed to their injuries whilst being transported to the hospital. The rescue operation was criticized for its shortcomings regarding the treatment of the injured, their transportation to the hospital and its lack of coordination with hospital staff."
     },
     {
       "id": "08-15-1985-ee45e500",
@@ -559,7 +601,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "The Assam Accord was a Memorandum of Settlement (MoS) signed between representatives of the Government of India and the leaders of the Assam Movement. It was signed in the presence of the then-Prime Minister Rajiv Gandhi in New Delhi on 15 August 1985. The Citizenship Act was amended for the first time the following year, in 1986. It followed a six-year agitation that started in 1979. Led by the All Assam Students’ Union (AASU), the protestors demanded the identification and deportation of all illegal foreigners – predominantly Bangladeshi immigrants. They feared that past and continuing large scale migration was overwhelming the native population, impacting their political rights, culture, language and land rights. The Assam Movement caused the estimated death of over 855 people. The movement ended with the signing of the Assam Accord.\n\nThe leaders of the Assam Movement agreed to accept all migrants who had entered into Assam prior to 1 January 1966. The Government of India acknowledged the political, social, cultural and economic concerns of the Assamese people and agreed to revise the electoral database based on that date. Further, the government agreed to identify and deport all refugees and migrants after March 25 1971."
     },
     {
       "id": "08-15-1984-7f8f44a6",
@@ -580,7 +624,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Kurdistan Workers' Party (PKK) is a Kurdish militant political organization and armed guerrilla group primarily based in the mountainous Kurdish-majority regions of southeastern Turkey, northern Iraq and north-eastern Syria. It was founded in Ziyaret, Lice, on 27 November 1978 and was involved in asymmetric warfare in the Kurdistan Workers' Party insurgency (with several ceasefires between 1993 and 2013–2015). Although the PKK initially sought an independent Kurdish state, in the 1990s, its official platform changed to seeking autonomy and increased political and cultural rights for Kurds within Turkey.\n\nThe PKK is designated as a terrorist organization by Turkey, the United States, the European Union, Australia, and Japan. Some analysts and organizations disagree with this designation, believing that the PKK no longer engages in organized terrorist activities or systemically targets civilians. Turkey has often characterized the demand for education in Kurdish as supporting terrorist activities by the PKK. Finland and Sweden's alleged support for the PKK is one of the points which caused Turkey to oppose Finland and Sweden's NATO accession bids.\n\nThe PKK's ideology was originally a fusion of revolutionary socialism and Marxism–Leninism with Kurdish nationalism, seeking the foundation of an independent Kurdistan."
     },
     {
       "id": "08-15-1982-d11bdb71",
@@ -601,7 +647,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Axel Hugo Theodor Theorell (6 July 1903 – 15 August 1982) was a Swedish scientist and Nobel Prize laureate in medicine."
     },
     {
       "id": "08-15-1977-8144568b",
@@ -622,7 +670,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "The Ohio State University Radio Observatory was a Kraus-type radio telescope located on the grounds of the Perkins Observatory at Ohio Wesleyan University in Delaware, Ohio from 1963 to 1998. Known as Big Ear, the observatory was part of Ohio State University's Search for Extraterrestrial Intelligence (SETI) project. The telescope was designed by John D. Kraus. Construction of the Big Ear began in 1956 and was completed in 1961, and it was finally turned on for the first time in 1963.\n\nThe main reflector of Big Ear—The Flat Reflector—measured approximately 103 meters by 33 meters, giving it the sensitivity equivalent to a circular dish measuring nearly 53 meters in diameter.\n\nThe observatory completed the Ohio Sky Survey in 1971, and from 1973–1995, Big Ear was used to search for extraterrestrial radio signals, making it the longest running SETI project in history. In 1977, the Big Ear received the Wow! signal. The observatory was disassembled in 1998 when developers purchased the site from the university and used the land to expand a nearby golf course."
     },
     {
       "id": "08-15-1976-4595445e",
@@ -638,7 +688,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "SAETA Flight 011 was a scheduled passenger flight operated by SAETA Air Ecuador between Quito and Cuenca, using a Vickers Viscount 785D aircraft. On 15 August 1976, the flight was reported missing near the Chimborazo stratovolcano while carrying 55 passengers and four crew members. Searches for the plane would be carried out for 26 years, until the wreckage of the aircraft was officially located in February 2003.\n\nThe pilot's last contact with the control tower took place over the city of Ambato. As a result of the remote location of the accident site, the wreckage was hidden below the glacier of Chimborazo, making location of the plane prohibitively difficult. The place of impact was declared a graveyard, and the remains were not recovered. This led to intense speculation over the cause of the disappearance, including rumors of a potential hijacking, as well as some controversy when the wreckage was located.\n\nThe plane was eventually found at 5,310 meters (17,420 feet) by two members of the Nuevos Horizontes mountaineering club, Pablo Chiquiza and Flavio Armas, while exploring a new hiking route to the summit of Chimborazo. However, they did not report it immediately. The discovery wasn't confirmed until February 2003, when a team hired by the television network Teleamazonas went up the volcano to record a video of the wreckage."
     },
     {
       "id": "08-15-1975-ae3d725e",
@@ -659,7 +711,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Takeo Miki (三木 武夫, Miki Takeo; 17 March 1907 – 14 November 1988) was a Japanese politician who served as Prime Minister of Japan from 1974 to 1976.\n\nA native of Tokushima Prefecture, Miki was educated at Meiji University and the University of Southern California. He was first elected to the National Diet in 1937, and after the war was leader of the National Cooperative Party, serving as communications minister from 1947 to 1948 under Tetsu Katayama. Miki later joined the Liberal Democratic Party and served as transportation minister under Ichirō Hatoyama, held posts in the cabinets of Nobusuke Kishi and Hayato Ikeda, and served as international trade and industry minister in 1965–1966 and foreign minister in 1966–1968 under Eisaku Satō. Miki became prime minister in 1974 upon the resignation of Kakuei Tanaka, who had faced allegations of corruption, but his attempts to pass anti-monopoly legislation and political funding laws failed amid opposition from within his party. Miki announced a \"1 percent of GDP\" guideline for defense spending, thus setting a precedent for the next two decades. The LDP was damaged by the Lockheed scandal in 1976, and lost its majority in the that year's election. Miki was embarrassed by this result, resigned as premier, and was succeeded by Takeo Fukuda."
     },
     {
       "id": "08-15-1975-5862ed93",
@@ -680,7 +734,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Sheikh Mujibur Rahman (17 March 1920 – 15 August 1975) was a Bangladeshi politician, revolutionary, statesman, activist, and diarist who was the founding president of Bangladesh. As the leader of Bangladesh, he led the country as its 1st and 3rd president, and 2nd prime minister, from 1971 until his assassination in a coup d'état in 1975.\n\nBorn in an aristocratic Bengali Muslim family in Tungipara, Mujib emerged as a student activist in the province of Bengal during the final years of the British Raj. He was a member of the All-India Muslim League, supported Muslim nationalism, and advocated for the establishment of Pakistan in his early political career. In 1949, he became part of a liberal, secular and left-wing faction which later became the Awami League. In the 1950s, he was elected to Pakistan's parliament where he defended the rights of East Bengal. Mujib served 13 years in prison during the British Raj and Pakistani rule. By the 1960s, Mujib adopted Bengali nationalism and soon became the undisputed leader of East Pakistan. He became popular for opposing West Pakistan's political, ethnic and institutional discrimination against the Bengalis of East Pakistan; leading the six-point autonomy movement, he challenged the rule of Pakistani president Ayub Khan.\n\nIn 1970, Mujib led the Awami League to win Pakistan's first general election."
     },
     {
       "id": "08-15-1971-8d8699b0",
@@ -701,7 +757,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Richard Milhous Nixon (January 9, 1913 – April 22, 1994) was the 37th president of the United States, serving from 1969 until his resignation in 1974. A member of the Republican Party, he represented California in both houses of the United States Congress before serving as the 36th vice president under President Dwight D. Eisenhower from 1953 to 1961. His presidency saw the reduction of U.S. involvement in the Vietnam War, détente with the Soviet Union and China, the Apollo 11 Moon landing, and the establishment of the Environmental Protection Agency and Occupational Safety and Health Administration. Nixon's second term ended early when he became the only U.S. president to resign from office, as a part of the Watergate scandal.\n\nNixon was born into a poor family of Quakers in Yorba Linda, Southern California. He graduated from Whittier College with a Bachelor of Arts in 1934 and from Duke University School of Law with a Bachelor of Laws degree in 1937, practiced law in California, and then moved with his wife Pat to Washington, D.C. in 1942, to work for the federal government. After serving in the Naval Reserve during World War II, he was elected to the House of Representatives in 1946. His work on the Alger Hiss case established his reputation as a leading anti-communist. In 1950, he was elected to the Senate."
     },
     {
       "id": "08-15-1970-cfc48021",
@@ -722,7 +780,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Benjamin Noah Silverman is an American media executive. He is the co-CEO and chairman of the entertainment production company Propagate.\n\nFrom 2007–2009, Silverman served as co-chairman of NBC Entertainment and Universal Media Studios. He is also an Emmy, Golden Globe, Peabody, and NAACP-winning executive producer of such shows as The Office, Jane The Virgin, Ugly Betty, Marco Polo, The Tudors,The Biggest Loser, Stick, and Best Medicine.Silverman is a New York Times Best Seller author of Welcome to Dunder Mifflin: The Ultimate Oral History of the Office—The Definitive History of the Landmark TV Show, and The Night Before Christmas at Dunder Mifflin. Silverman also produced CW's praised No Tomorrow and Apple's first television show Planet of the Apps. On July 10, 2014, The Banff World Media Festival presented Silverman with the Award of Excellence in Digital Innovation. As of the fourth quarter 2016, Silverman's most recently released feature film Hands of Stone starring Edgar Ramirez, Robert De Niro and Usher, and was released theatrically in North America on August 26, 2016 through The Weinstein Company. Silverman Executive Produced a number of documentaries including the Hillary for Hulu in 2020; Untold sports documentary series for Netflix; I’m Chevy Chase and You’re Not for CNN; The Last First: Winter K2 for Apple; LFG for HBO Max; and Jerry West: The Logo for Prime Video."
     },
     {
       "id": "08-15-1965-359c38d2",
@@ -743,7 +803,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Beatles were an English rock band formed in Liverpool in 1960. The band comprised John Lennon, Paul McCartney, George Harrison and Ringo Starr. They are regarded as the most influential band in popular music and were integral to the development of 1960s counterculture and the recognition of popular music as an art form. Rooted in skiffle, beat and 1950s rock 'n' roll, their sound incorporated elements of classical music and traditional pop in innovative ways. They also explored styles ranging from folk and Indian music to psychedelia and hard rock. As pioneers in recording, songwriting and artistic presentation, the Beatles revolutionised many aspects of the music industry and were often portrayed as leaders of the era's youth and sociocultural movements.\n\nLed by primary songwriters Lennon and McCartney, the Beatles evolved from Lennon's previous group, the Quarrymen, and built their reputation by playing clubs in Liverpool and Hamburg, West Germany, starting in 1960. Lennon, McCartney and Harrison, together since 1958, went through a succession of drummers before Starr officially joined in 1962. Manager Brian Epstein moulded them into a professional act, and producer George Martin developed their recordings, greatly expanding their domestic success after they signed with EMI and achieved their first hit, \"Love Me Do\", in late 1962."
     },
     {
       "id": "08-15-1964-0c3fe106",
@@ -759,7 +821,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Melinda Ann French Gates (née French; born August 15, 1964) is an American philanthropist. Born and raised in Dallas, Texas, she attended Duke University, where she earned a bachelor's degree in computer science and economics and an MBA. She joined Microsoft in 1987 as a multimedia product developer. In the same year, she began dating the company's co-founder and then-chief executive Bill Gates, whom she married in 1994 and divorced in 2021. They have three children together.\n\nFrom 2000 to 2024, she and Gates co-chaired the Bill & Melinda Gates Foundation, the world's largest private charitable organization. For their philanthropic endeavors, which focused on global health, development, and education, they received numerous awards and honors, including the U.S. Presidential Medal of Freedom and the French Legion of Honour. After French Gates resigned as co-chair in 2024, Gates became sole chair of the renamed Gates Foundation.\n\nAs part of her divorce settlement, French Gates received $12.5 billion for independent philanthropy, which she has stated will focus on women and families. She has become a prominent megadonor to the Democratic Party, with a focus on abortion rights, and endorsed Kamala Harris in the 2024 US presidential election. In 2025, she published a memoir, The Next Day: Transition, Change and Moving Forward."
     },
     {
       "id": "08-15-1963-6b904260",
@@ -780,7 +844,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Fulbert Youlou (19 July 1917 – 6 May 1972) was a Congolese nationalist leader and former Catholic priest who became the first President of the Republic of the Congo upon its independence in 1960.\n\nIn August 1960, Youlou led his country into independence. In December 1960, he organised an intercontinental conference in Brazzaville, wherein he praised the advantages of economic liberalism and condemned communism. Youlou disappointed many when he imposed a single-party system and imprisoned union leaders in August 1963; this led to the revolution of the Trois Glorieuses (English: \"Three Glorious Days\"). Charles de Gaulle despised Youlou and France refused to assist him. Youlou resigned thereafter in the face of overwhelming opposition to his governance."
     },
     {
       "id": "08-15-1959-2e25132d",
@@ -801,7 +867,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "American Airlines Flight 514 was a training flight from Idlewild International Airport in Queens, New York, to the Grumman Aircraft Corporation airfield in Calverton, New York. On the afternoon of August 15, 1959, the Boeing 707 operating the flight crashed near Calverton airport, killing all five crew members aboard. This was the first accident to involve a Boeing 707, which had only gone into service in October of the previous year, and the first of three accidents involving American's 707s in the New York area within three years, followed by Flight 1502 and Flight 1."
     },
     {
       "id": "08-15-1947-24161983",
@@ -817,7 +885,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "India, officially the Republic of India, is a country in South Asia. It is the world's seventh-largest country by area and its most populous. Bounded by the Indian Ocean on the south, the Arabian Sea on the southwest, and the Bay of Bengal on the southeast, it shares land borders with Pakistan to the west, China, Nepal, and Bhutan to the north, and Bangladesh and Myanmar to the east. In the Indian Ocean, India is near Sri Lanka and the Maldives.\n\nModern humans arrived on the Indian subcontinent from Africa by 55,000 years ago. Settled life emerged in the western margins of the Indus river basin 9,000 years ago, evolving into the Indus Valley Civilisation of the third millennium BCE. By 1200 BCE, an archaic form of Sanskrit, an Indo-European language, diffused into India from the northwest, its earliest hymns containing elements of what would become Hinduism. The pre-existing Dravidian and other languages were gradually superseded in India's northern plains. Across the central stretch of these plains, rapid urbanisation took place, and after 500 BCE a caste-based, hereditary form of social stratification began to solidify as Hinduism took fuller shape. During this period, Buddhism and Jainism arose, proclaiming social orders unlinked to heredity. The subsequent emergence of the loose-knit Maurya and Gupta Empires gave rise to wide-ranging cultural and scientific creativity."
     },
     {
       "id": "08-15-1945-616a0720",
@@ -838,7 +908,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Hirohito (29 April 1901 – 7 January 1989), also known by his posthumous name Emperor Shōwa, was Emperor of Japan from 25 December 1926 until his death in 1989. He is the longest-reigning non-legendary emperor in Japanese history and one of the longest-reigning monarchs in the world. The Shōwa era that corresponded to his reign was initially characterized by heightened Japanese nationalism and militarism, developments which culminated in Japan's entry into World War II as an Axis power. After Japan's defeat in the war and under pressure from the victorious Allied powers, he renounced his divinity as Emperor via the Humanity Declaration and sanctioned a new Constitution for Japan based on parliamentary government and pacifism.\n\nHirohito was born during the reign of his paternal grandfather, Emperor Meiji, as the first child of Crown Prince Yoshihito and Crown Princess Sadako (later Emperor Taishō and Empress Teimei). When Emperor Meiji died in 1912, Hirohito's father ascended the Chrysanthemum Throne, and Hirohito was proclaimed Crown Prince of Japan in 1916, making him the heir apparent. In 1921, he made an official visit to six European countries, marking the first time a Japanese crown prince had traveled abroad. Due to his father's ill health, Hirohito became Sesshō of Japan (regent) that same year."
     },
     {
       "id": "08-15-1945-d75193dc",
@@ -859,7 +931,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Begum Khaleda Zia (born Khaleda Khanam; 15 August 1946 – 30 December 2025) was a Bangladeshi politician who twice served as prime minister of Bangladesh, from 1991 to 1996 and again from 2001 to 2006. She was the first female prime minister of Bangladesh and the second female prime minister in the Muslim world. She was the wife of the former president of Bangladesh and army chief, Ziaur Rahman and was first lady from 1977 to 1981. She was the longest serving chairperson of the Bangladesh Nationalist Party (BNP) from 1984 until her death in 2025. Her son Tarique Rahman is the current Prime Minister of Bangladesh.\n\nZia was born into a Bengali Muslim family in 1946 in Jalpaiguri and moved to East Bengal, present-day Bangladesh, in 1950. During the Liberation War of Bangladesh, after her husband joined the Mukti Bahini, she, along with her sons, was detained by the Pakistani Forces. She was the First Lady of Bangladesh from 1977 until her husband's assassination in 1981. Afterwards, Zia became active in politics and became the leader of the BNP in 1984. She and her party played a leading role in the pro-democracy movement against Hussain Muhammad Ershad. They boycotted the 1986 and 1988 general elections, thus securing for her the reputation of an \"uncompromising leader\". She, along with Sheikh Hasina of the Awami League, helped lead the 1990 mass uprising."
     },
     {
       "id": "08-15-1945-88e0175b",
@@ -880,7 +954,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Korechika Anami (阿南 惟幾, Anami Korechika; 21 February 1887 – 15 August 1945) was a general in the Imperial Japanese Army during World War II who was War Minister during the surrender of Japan."
     },
     {
       "id": "08-15-1944-0a7d6f30",
@@ -901,7 +977,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Dimitris Sioufas (Greek: Δημήτρης Σιούφας; 15 August 1944 – 11 January 2019) was a Greek lawyer and New Democracy politician."
     },
     {
       "id": "08-15-1943-d569b621",
@@ -922,7 +1000,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Eileen Bell CBE (born 15 August 1943) is a retired Alliance Party politician from Dromara, Northern Ireland. She was a member of the Northern Ireland Assembly (MLA) for North Down from 1998 to 2007, and is a former deputy leader of the Alliance Party."
     },
     {
       "id": "08-15-1942-c12f467e",
@@ -943,7 +1023,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "08-15-1941-08cdcde7",
@@ -959,7 +1041,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Josef Jakobs (30 June 1898 – 15 August 1941) was a German spy and the last person to be executed at the Tower of London. He was captured shortly after parachuting into the United Kingdom during the Second World War. Convicted of espionage under the Treachery Act 1940, Jakobs was sentenced to death and shot by a military firing squad. He was not hanged since he was captured as an enemy combatant."
     },
     {
       "id": "08-15-1940-f420ae7f",
@@ -980,7 +1064,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The Kingdom of Italy was a unitary state that existed from 17 March 1861, when Victor Emmanuel II, King of Sardinia, was proclaimed King of Italy, until 18 June 1946, when the monarchy was abolished, following civil discontent that led to an institutional referendum on 2 June, resulting in the establishment of the modern Italian Republic. The kingdom was established through the unification of several states over a decades-long process, called the Risorgimento. That process was influenced by House of Savoy-ruled Sardinia, which was one of Italy's legal predecessor states.\n\nIn 1866, the Third Italian War of Independence broke out; it was part of the Italo-Prussian Alliance against the Austrian Empire. Upon victory, Italy received Veneto. Italian troops captured Rome in 1870, ending the more than one thousand years of Papal temporal power.\n\nIn the last two decades of the 19th century, Italy developed into a colonial power, resulting to the establishment of the Italian Empire in 1882; that year, it entered into the 'Triple Alliance' with the German Empire and the Austro-Hungarian Empire, following strong disagreements with the French Third Republic about their respective colonial expansions. Although relations with Berlin became very friendly, the alliance with Vienna remained purely formal, due in part to Italy's desire to acquire Trentino and Trieste from Austria-Hungary."
     },
     {
       "id": "08-15-1940-e3e86942",
@@ -1001,7 +1087,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Gudrun Ensslin (15 August 1940 – 18 October 1977) was a German far-left terrorist and founder of the West German far-left militant group Red Army Faction (Rote Armee Fraktion, or RAF, also known as the Baader-Meinhof Gang).\n\nAfter becoming involved with co-founder Andreas Baader, Ensslin was influential in the development of his political beliefs. Ensslin was perhaps the intellectual head of the RAF. She was involved in five bomb attacks, with four deaths, was arrested in 1972 and died on 18 October 1977 in what has been called Stammheim Prison's \"Death Night\"."
     },
     {
       "id": "08-15-1939-8e5a578d",
@@ -1022,7 +1110,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The Junkers Ju 87, popularly known as the \"Stuka\", is a German dive bomber and ground-attack aircraft. Designed by Hermann Pohlmann, it first flew in 1935. The Ju 87 made its combat debut in 1937 with the Luftwaffe's Condor Legion during the Spanish Civil War of 1936–1939 and served the Axis for all of World War II (1939–1945).\n\nThe aircraft is easily recognisable by its inverted gull wings and fixed spatted undercarriage. Upon the leading edges of its faired main gear legs were mounted ram-air sirens, officially called \"Lärmgerät\" (noise device), which became a propaganda symbol of German air power and of the Blitzkrieg victories of 1939–1942, as well as providing Stuka pilots with audible feedback as to speed. The Stuka's design included several innovations, including automatic pull-up dive brakes under both wings to ensure that the aircraft recovered from its attack dive even if the pilot blacked out from the high g-forces, or suffered from target fixation.\n\nThe Ju 87 operated with considerable success in close air support and anti-shipping roles at the outbreak of World War II. It led air assaults during the Invasion of Poland in September 1939. Stukas proved critical to the rapid conquest of Norway, the Netherlands, Belgium, and France in 1940."
     },
     {
       "id": "08-15-1939-0122f741",
@@ -1043,7 +1133,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Norma Christine Waterson (15 August 1939 – 30 January 2022) was an English singer and songwriter, best known as one of the original members of The Watersons, a celebrated English traditional folk group. Other members of the group included her brother Mike Waterson and sister Lal Waterson, a cousin John Harrison and, in later incarnations of the group, her husband Martin Carthy.\n\nWaterson was known as the \"matriarch of the royal family of British folk music\"."
     },
     {
       "id": "08-15-1938-5b6ecee6",
@@ -1064,7 +1156,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Stephen Gerald Breyer (born August 15, 1938) is an American lawyer and jurist who served as an associate justice of the U.S. Supreme Court from 1994 until his retirement in 2022. He was nominated by President Bill Clinton, and replaced retiring justice Harry Blackmun. Breyer was generally associated with the liberal wing of the Court. Since his retirement, he has been the Byrne Professor of Administrative Law and Process at Harvard Law School.\n\nBorn in San Francisco, Breyer attended Stanford University and the University of Oxford, and graduated from Harvard Law School in 1964. After a clerkship with Associate Justice Arthur Goldberg in 1964–65, Breyer was a law professor and lecturer at Harvard Law School from 1967 until 1980. He specialized in administrative law, writing textbooks that remain in use today. He held other prominent positions before being nominated to the Supreme Court, including special assistant to the United States assistant attorney general for antitrust and assistant special prosecutor on the Watergate Special Prosecution Force in 1973. Breyer became a federal judge in 1980, when he was appointed to the U.S. Court of Appeals for the First Circuit."
     },
     {
       "id": "08-15-1936-f4749622",
@@ -1085,7 +1179,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Grazia Maria Cosima Damiana Deledda (Italian: [ˈɡrattsja deˈlɛdda]; Sardinian: Gràssia or Gràtzia Deledda [ˈɡɾa (t)si.a ðɛˈlɛɖːa]; 27 September 1871 – 15 August 1936) was an Italian writer who received the Nobel Prize for Literature in 1926 \"for her idealistically inspired writings which with plastic clarity picture the life on her native island [i.e. Sardinia] and with depth and sympathy deal with human problems in general\". She was the first Italian woman to receive the prize, and only the second woman in general after Selma Lagerlöf was awarded hers in 1909."
     },
     {
       "id": "08-15-1931-d926f132",
@@ -1106,7 +1202,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Richard Frederick Heck (August 15, 1931 – October 9, 2015) was an American chemist noted for the discovery and development of the Heck reaction, which uses palladium to catalyze organic chemical reactions that couple aryl halides with alkenes. The analgesic naproxen is an example of a compound that is prepared industrially using the Heck reaction.\n\nFor his work in palladium-catalyzed coupling reactions and organic synthesis, Heck was awarded the 2010 Nobel Prize in Chemistry, shared with the Japanese chemists Ei-ichi Negishi and Akira Suzuki."
     },
     {
       "id": "08-15-1929-b2b0b4bd",
@@ -1127,7 +1225,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Eugene Braunwald (August 15, 1929 – April 22, 2026) was an Austrian-born American cardiologist. He was a “groundbreaking cardiologist whose research helped transform heart disease from a near-certain killer into a condition often manageable with medications, procedures and careful monitoring”. His career was described as one of “contributions [that] were conceptual and practical.”\n\nEugene Braunwald was editor of the cardiology textbook Braunwald's Heart Disease, which is now in its 13th edition and was first published in 1980, a standard text for cardiologists. His long career included research reports in the last year of his life. He published extensively, 1,600 publications beginning with his first in 1954, and shared knowledge readily including as a teacher.\n\nThe American Heart Association has called him the father of cardiology. He responded by saying: \"I was in the right place at the right time, with the right collaborators, the right mentors and mentees.\""
     },
     {
       "id": "08-15-1928-741b5f91",
@@ -1148,7 +1248,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Anatole von Hügel (29 September 1854, in Florence – 15 August 1928, in Cambridge) was a son of an Austrian nobleman who lived in England and was curator of the Cambridge University Museum of Archaeology, 1883 – 1921."
     },
     {
       "id": "08-15-1926-3035f5e0",
@@ -1169,7 +1271,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Konstantinos \"Kostis\" Stephanopoulos (Greek: Κωνσταντίνος (Κωστής) Στεφανόπουλος, 15 August 1926 – 20 November 2016) was a Greek conservative politician who served two consecutive terms as the president of Greece from 1995 to 2005."
     },
     {
       "id": "08-15-1924-06390662",
@@ -1190,7 +1294,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Phyllis Stewart Schlafly (born Phyllis McAlpin Stewart; August 15, 1924 – September 5, 2016) was an American attorney and activist who was nationally prominent in conservatism. She opposed feminism, gay rights, and abortion, and campaigned against the ratification of the Equal Rights Amendment to the U.S. Constitution.\n\nMore than three million copies of her self-published book A Choice Not an Echo (1964), a polemic in support of Republican candidate Barry Goldwater and condemning more liberal East Coast Republicans personified by Nelson Rockefeller, were sold or distributed for free. Schlafly co-authored books on national defense, and was critical of arms control agreements with the Soviet Union.\n\nIn 1972, Schlafly founded the Eagle Forum, a conservative political interest group, and remained its chair and CEO until her death in 2016, while staying active in conservative causes."
     },
     {
       "id": "08-15-1917-254dfef7",
@@ -1211,7 +1317,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "John Mary Lynch (15 August 1917 – 20 October 1999) was an Irish Fianna Fáil politician who served as Taoiseach from 1966 to 1973 and 1977 to 1979. He was Leader of Fianna Fáil from 1966 to 1979, Leader of the Opposition from 1973 to 1977, Minister for Finance from 1965 to 1966, Minister for Industry and Commerce from 1959 to 1965, Minister for Education 1957 to 1959, Minister for the Gaeltacht from March 1957 to June 1957, Parliamentary Secretary to the Minister for Lands and Parliamentary Secretary to the Government from 1951 to 1954. He served as a Teachta Dála (TD) from 1948 to 1981.\n\nLynch was the third leader of Fianna Fáil from 1966 until 1979, succeeding Seán Lemass. He was the last party leader to secure (in 1977) an overall majority in the Dáil for his party. Historian and journalist T. Ryle Dwyer called him \"the most popular Irish politician since Daniel O'Connell\".\n\nBefore his political career Lynch had a successful sporting career as a dual player of Gaelic games. He played hurling with his local club Glen Rovers and with the Cork senior inter-county team from 1936 until 1950. Lynch also played Gaelic football with his local club St Nicholas' and with the Cork senior inter-county team from 1936 until 1946."
     },
     {
       "id": "08-15-1917-831c9321",
@@ -1232,7 +1340,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Thomas J. Higgins (June 8, 1831 – August 15, 1917) was a Union Army soldier during the American Civil War who was a recipient of America's highest military decoration, the Medal of Honor, for his actions at the Battle of Vicksburg.\n\nHiggins joined the 99th Illinois Infantry in August 1862, and was mustered out in July 1865."
     },
     {
       "id": "08-15-1915-bce05b92",
@@ -1253,7 +1363,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "The Great Phenol Plot was a clandestine effort by the German government during the early years of World War I to divert American-produced phenol from the manufacture of high explosives that supported the British war effort. Phenol was used by the German-owned Bayer company, which could no longer import the compound from Britain, to produce aspirin."
     },
     {
       "id": "08-15-1914-c659cb92",
@@ -1274,7 +1386,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "An architect is a person who plans, designs, and oversees the construction of buildings. To practice architecture means to provide services in connection with the design of buildings and the space within the site surrounding the buildings that have human occupancy or use as their principal purpose. Etymologically, the term architect derives from the Latin architectus, which derives from the Greek (arkhi-, chief + tekton, builder), i.e., chief builder.\n\nThe professional requirements for architects vary from location to location. An architect's decisions affect public safety, and thus the architect must undergo specialised training consisting of advanced education and a practicum (or internship) for practical experience to earn a license to practice architecture. Practical, technical, and academic requirements for becoming an architect vary by jurisdiction though the formal study of architecture in academic institutions has played a pivotal role in the development of the profession."
     },
     {
       "id": "08-15-1907-23290a11",
@@ -1295,7 +1409,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Robert Josias \"Raphael\" Morgan (c. 1866 - July 29, 1922) was a Jamaican-American who is believed to be the first Black Eastern Orthodox priest in the United States. After being active in other denominations, including the AME Church, Church of England, and the Episcopal Church, Morgan converted to Orthodoxy. He was ordained as an Eastern Orthodox priest of the Ecumenical Patriarchate. He was designated as \"Missionary (Greek: Ιεραποστολος) to America and the West Indies.\" He claimed to have founded the \"Order of Golgotha\", but the Orthodox Church is not organized into orders.\n\nAs a young man he had traveled in the Caribbean and to the United States, where he became a minister in the AME Church, the first independent black denomination in the US. He next traveled to England, and joined the Church of England and began religious studies. He returned to the US, where he was ordained in 1895 after a period as a deacon in the Episcopal Church. He continued studies and worked in several parishes in the US.\n\nMorgan never became fluent in Greek, the traditional language of the Eastern Orthodox Church; he conducted his services mostly in English. Since his life was rediscovered in the late 20th century, he has been the subject of study. But much of his life is not well documented and remains a mystery."
     },
     {
       "id": "08-15-1907-8cd30cb7",
@@ -1316,7 +1432,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Joseph Joachim (28 June 1831 – 15 August 1907) was a Hungarian violinist, conductor, composer and teacher who made an international career, based in Hanover and Berlin. A close collaborator of Johannes Brahms, he is widely regarded as one of the most distinguished violinists of the 19th century.\n\nJoachim studied violin early, beginning in Buda at age five, then in Vienna and Leipzig. He made his debut in London in 1844, playing Ludwig van Beethoven's Violin Concerto, with Felix Mendelssohn conducting. He returned to London many times throughout life. After years of teaching at the Leipzig Conservatory and playing as principal violinist of the Gewandhausorchester, he moved to Weimar in 1848, where Franz Liszt established cultural life. From 1852, Joachim served at the court of Hanover, playing principal violin in the opera and conducting concerts, with months of free time in summer for concert tours. In 1853, he was invited by Robert Schumann to the Lower Rhine Music Festival, where he met Clara Schumann and Brahms, with whom he performed for years to come. In 1879, he premiered Brahms' Violin Concerto with Brahms as conductor. He married Amalie, an opera singer, in 1863, who gave up her career; the couple had six children."
     },
     {
       "id": "08-15-1904-dc39a31f",
@@ -1337,7 +1455,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "George Johann Klein, (August 15, 1904 – November 4, 1992) was a Canadian inventor who is widely regarded as the most productive inventor in Canada in the 20th century. Although he struggled as a high school student, he eventually graduated from the University of Toronto in Mechanical Engineering. His inventions include key contributions to the first electric wheelchairs for quadriplegics, a novel microsurgical suturing device, the ZEEP nuclear reactor which was the precursor to the CANDU reactor, the international system for classifying ground-cover snow, aircraft skis, the Weasel all-terrain vehicle, the STEM antenna for the space program, and the Canadarm.\n\nKlein worked for forty years as a mechanical engineer at the National Research Council of Canada laboratories in Ottawa (1929–1969).\n\nIn 1968, he was made an Officer of the Order of Canada. In 1995, he was inducted to the Canadian Science and Engineering Hall of Fame."
     },
     {
       "id": "08-15-1901-983103fb",
@@ -1358,7 +1478,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Arnulfo Arias Madrid (15 August 1901 – 10 August 1988) was a Panamanian politician, medical doctor, and writer who served as the President of Panama from 1940 to 1941, again from 1949 to 1951, and finally for 11 days in October 1968.\n\nThroughout his adult life, he warned about the increasing influence of the military in Panamanian politics and vowed to reduce that. In turn, he was denied his presidential electoral success in 1948 by the military. Arias's tenure as president was characterized by corruption, nepotism and autocratic practices. In 1951, Arias sought to restore the 1941 constitution and threatened to disband the Panama legislature, which prompted protests. The legislature impeached Arias, who was succeeded by Alcibiades Arosemena.\n\nHe was removed from the presidency thrice by the military."
     },
     {
       "id": "08-15-1896-f8a26a58",
@@ -1374,7 +1496,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Catherine de Hueck Doherty (née Ekaterina Fyodorovna Kolyschkina; August 15, 1896 – December 14, 1985) was a Russian-born Catholic activist who founded the Madonna House Apostolate in 1947. She was a pioneer in the struggle for interracial justice, spiritual writer, lecturer, and spiritual mother to priests and laity.\n\nShe was born in Russia to wealthy parents and came to Canada after escaping the Russian Revolution. During the Great Depression, she founded Friendship House, which served the poor in Toronto. After its closure, she opened Friendship House in Harlem, New York, in 1938, serving the needs of the black community there.\n\nIn 1947, Catherine and her second husband, Irish American journalist Eddie Doherty, moved to the village of Combermere, Ontario, where the Madonna House Apostolate, a Catholic community of laymen, laywomen, and priests, developed and flourished."
     },
     {
       "id": "08-15-1896-d0f555d4",
@@ -1395,7 +1519,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Gerty Theresa Cori (née Radnitz; August 15, 1896 – October 26, 1957) was a Czech and American biochemist who in 1947 was the third woman to win a Nobel Prize in science, and the first woman to be awarded the Nobel Prize in Physiology or Medicine, for her role in the \"discovery of the course of the catalytic conversion of glycogen\".\n\nCori was born in Prague, the capital of Bohemia within the Austro-Hungarian Empire. Growing up at a time when women were marginalized and allowed few educational opportunities, she gained admittance to medical school, where she met her future husband Carl Ferdinand Cori in an anatomy class. Upon their graduation in 1920, they married. Because of deteriorating conditions in Europe, the couple emigrated to the United States in 1922. Gerty Cori continued her early interest in medical research, collaborating in the laboratory with Carl. She published research coauthored with her husband, as well as publishing singly. Unlike her husband, she had difficulty securing research positions, and the ones she obtained provided meager pay. Her husband insisted on continuing their collaboration, though he was discouraged from doing so by the institutions that employed him."
     },
     {
       "id": "08-15-1893-f3c967cf",
@@ -1416,7 +1542,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Ibadan (UK:, US:; Yoruba: Ìbàdàn [ì.bà.dã̀]) is the capital and most populous city of Oyo State in Nigeria. It is one of the largest cities by population in Nigeria with a population of 4.3 million within its metropolitan area. At 3,080 square kilometres (1,190 mi2) it is the country's largest city by land area. At the time of Nigeria's independence in 1960, Ibadan was the largest and most populous city in the country, and the second-most populous in Africa behind Cairo. Ibadan is ranked one of the fastest-growing cities in sub-Saharan Africa, according to the UN Human Settlements Program (2022). It is also ranked third in Nigeria and fifth in West Africa in the tech startups index. Ibadan joined the UNESCO Global Network of Learning Cities in 2016. During the 19th century, Ibadan was the capital of the Ibadan Republic, one of the most powerful states of contemporary Yorubaland.\n\nIbadan is located in southwestern Nigeria, 120 kilometres (75 mi) inland northeast of Lagos and 440 kilometres (270 mi) southwest of Abuja, the federal capital. It is a prominent transit point between the coastal region and areas in the hinterland of the country as well as one of Nigeria's most important commercial and research centres."
     },
     {
       "id": "08-15-1892-829229b8",
@@ -1437,7 +1565,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 1,
+      "extract": "Abraham (Abie) Wachner (15 August 1892 – 23 August 1950) was the 35th Mayor of Invercargill from 1942 to 1950. He was awarded the OBE in 1946."
     },
     {
       "id": "08-15-1892-8eaefcdd",
@@ -1458,7 +1588,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Louis Victor Pierre Raymond, 7th Duc de Broglie (15 August 1892 – 19 March 1987) was a French theoretical physicist and aristocrat known for his contributions to quantum theory. In his 1924 doctoral thesis, he postulated the wave nature of electrons and suggested that all matter has wave properties. This concept is known as the de Broglie hypothesis, an example of wave–particle duality, and forms a central part of the theory of quantum mechanics. In 1929, de Broglie won the Nobel Prize in Physics, after the wave-like behaviour of matter was experimentally confirmed in 1927. This confirmation earned George Paget Thomson and Clinton Davisson the Nobel Prize in Physics in 1937.\n\nThe wave-like behaviour of particles theorized by de Broglie was used by Erwin Schrödinger in his formulation of wave mechanics.\n\nDe Broglie presented an alternative interpretation of these mechanics called the pilot-wave concept at the 1927 Solvay Conferences, but then abandoned it. In 1952, David Bohm developed a new form of the concept which became known as the de Broglie–Bohm theory. De Broglie revisited the idea in 1956, creating another version that incorporated ideas from Bohm and Jean-Pierre Vigier."
     },
     {
       "id": "08-15-1885-a17fbdcd",
@@ -1479,7 +1611,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Edna Ferber (August 15, 1885 – April 16, 1968) was an American novelist, short story writer and playwright. Her novels include the Pulitzer Prize-winning So Big (1924), Show Boat (1926; made into the celebrated 1927 musical), Cimarron (1930; adapted into the 1931 film which won the Academy Award for Best Picture), Giant (1952; made into the 1956 film of the same name) and Ice Palace (1958), which also received a film adaptation in 1960. She helped adapt her short story \"Old Man Minick\", published in 1922, into a play (Minick) and it was thrice adapted to film, in 1925 as the silent film Welcome Home, in 1932 as The Expert, and in 1939 as No Place to Go."
     },
     {
       "id": "08-15-1876-61466416",
@@ -1500,7 +1634,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Stylianos Gonatas (Greek: Στυλιανός Γονατάς; 15 August 1876 – 29 March 1966) was an officer of the Hellenic Army, Venizelist politician, and Prime Minister of Greece from 1922 to 1924."
     },
     {
       "id": "08-15-1875-3ac84709",
@@ -1521,7 +1657,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Samuel Coleridge-Taylor (15 August 1875 – 1 September 1912) was a British composer and conductor. He was particularly known for his three cantatas on the epic 1855 poem The Song of Hiawatha by American Henry Wadsworth Longfellow. Coleridge-Taylor premiered the first section in 1898, when he was 23. Of mixed-race descent, Coleridge-Taylor achieved such success that he was referred to by white musicians in New York City as the \"African Mahler\" when he had three tours of the United States in the early 1900s. He married an Englishwoman, Jessie Walmisley, and both their children had musical careers. Their son, Hiawatha, adapted his father's music for a variety of performances. Their daughter, Avril Coleridge-Taylor, became a composer and conductor."
     },
     {
       "id": "08-15-1863-f744d77f",
@@ -1542,7 +1680,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "The Bombardment of Kagoshima, also known as the Anglo-Satsuma War (薩英戦争, Satsu-Ei Sensō), was a military engagement fought between Britain and the Satsuma Domain in Kagoshima from 15 to 17 August 1863. The British were attempting to extract compensation and legal justice from daimyo Shimazu Tadayoshi for the 1862 Namamugi incident.\n\nThe engagement began when a Royal Navy fleet commanded by Sir Augustus Kuper was fired on from Satsuma coastal batteries near Kagoshima. The British retaliated by bombarding the city, but were unable to gain a conclusive victory and retreated two days later. The Satsuma declared victory and, after negotiations, fulfilled some British demands regarding the Namamugi incident."
     },
     {
       "id": "08-15-1860-0c182d4a",
@@ -1563,7 +1703,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Florence Mabel Harding (née Kling; August 15, 1860 – November 21, 1924) was First Lady of the United States from 1921 until the death of her second husband, President Warren G. Harding, in 1923. She had initially studied to be a concert pianist before eloping with her first husband Henry DeWolfe in 1880, and having a son with him named Marshall Eugene DeWolfe. The couple divorced in 1886, and Florence remarried to Warren G. Harding in 1891, and began working with him in running The Marion Star. They remained married until his death in 1923, despite his frequent infidelity leading Florence to consider divorce more than once.\n\nHarding was very supportive of her second husband's political career, and helped advise him on his political options. As First Lady, she was the most visible to hold the role in decades. Harding was outspoken in her views on women's rights, animal rights, and prohibition. She also worked to protect her and her husband's images. Harding suffered from severe kidney ailments for most of her adult life. She died of kidney failure in 1924."
     },
     {
       "id": "08-15-1844-4db66986",
@@ -1584,7 +1726,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "Thomas-Alfred Bernier (August 15, 1844 – December 30, 1908) was a Canadian journalist, lawyer, and politician."
     },
     {
       "id": "08-15-1843-361821be",
@@ -1605,7 +1749,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "The Cathedral Basilica of Our Lady of Peace is the mother church and cathedral of the Diocese of Honolulu."
     },
     {
       "id": "08-15-1824-ab1c3526",
@@ -1626,7 +1772,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Marie-Joseph Paul Yves Roch Gilbert du Motier, Marquis de La Fayette (French: [ʒilbɛʁ dy mɔtje maʁki d la fajɛt]; September 6, 1757 – May 20, 1834), known in the United States as Lafayette, was a French military officer and politician who volunteered to join the Continental Army, led by General George Washington, in the American Revolutionary War. Lafayette commanded Continental Army troops in the decisive siege of Yorktown in 1781, the Revolutionary War's final major battle, which secured American independence. After returning to France, Lafayette became a key figure in the French Revolution of 1789 and the July Revolution of 1830 and continues to be celebrated as a hero in both France and the United States.\n\nLafayette was born into a wealthy land-owning family in Chavaniac in the province of Auvergne in south-central France. He followed the family's martial tradition and was commissioned an officer at age 13. He became convinced that the American revolutionary cause was noble, and he traveled to the Americas seeking glory in it. He was made a major general at age 19 but was initially not given American troops to command. He fought with the Continental Army at the Battle of Brandywine near Chadds Ford, Pennsylvania, where he was wounded but organized an orderly retreat, and he served with distinction in the Battle of Rhode Island."
     },
     {
       "id": "08-15-1814-15ad665b",
@@ -1647,7 +1795,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The United States declared war on Britain on 18 June 1812. Although peace terms were agreed upon in the December 1814 Treaty of Ghent, the war did not officially end until the peace treaty was ratified by the United States Senate on 17 February 1815.\n\nThe United States objected to British restrictions on American trade with Napoleonic France and to the Royal Navy's impressment of seamen from American vessels, including men the United States considered American citizens. Opinion in the US was split on how to respond, and although majorities in both the House and Senate voted for war in June 1812, they were divided along strict party lines, with the Democratic-Republican Party in favour and the Federalist Party against. News of British concessions made in an attempt to avoid war did not reach the US until late July, by which time the conflict was already underway. Britain, engaged in a series of conflicts against France, defended its maritime system as necessary to the defeat of Napoleon and treated many impressed sailors as British subjects. Tensions were also intensified by British relations with Indigenous confederacies resisting American expansion in the Old Northwest."
     },
     {
       "id": "08-15-1807-13e5c2fb",
@@ -1668,7 +1818,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "François Judith Paul Grévy (15 August 1807 – 9 September 1891), known as Jules Grévy, was a French lawyer and politician who served as President of France from 1879 to 1887. He was a leader of the Moderate Republicans, and given that his predecessors were monarchists who tried without success to restore the French monarchy, Grévy is considered the first real republican president of France. During Grévy's presidency from 1879 to 1887, according to David Bell, there was a disunity among his cabinets. Only one survived more than a year. Grévy paid attention chiefly to defense, internal order, and foreign relations. Critics argue that Grévy's confusing approach to appointments set a bad precedent for handling crises.\n\nBorn in a small town in the Jura department, Grévy moved to Paris where he initially followed a career in law before becoming a republican activist. He began his political career after the French Revolution of 1848, as a member of the National Assembly of the French Second Republic, where he became known for his opposition to Louis-Napoléon Bonaparte and as a supporter of lesser authority for the executive branch. During the 1851 coup d'état by Louis-Napoléon he was briefly imprisoned, and afterwards retired from political life."
     },
     {
       "id": "08-15-1758-460d6b93",
@@ -1689,7 +1841,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Pierre Bouguer (16 February 1698, Le Croisic, Province of Brittany – 15 August 1758, Paris) was a French mathematician, geophysicist, geodesist, and astronomer. He is also known as \"the father of naval architecture\". In optics, he is known for making the first numerical photometric measurement."
     },
     {
       "id": "08-15-1666-9670bc2c",
@@ -1710,7 +1864,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Johann Adam Schall von Bell (1 May 1591 – 15 August 1666) was a German Jesuit, astronomer and instrument-maker. He spent most of his life as a missionary in China (where he is remembered as \"Tang Ruowang\") and became an adviser to the Shunzhi Emperor of the Qing dynasty."
     },
     {
       "id": "08-15-1599-914c4989",
@@ -1731,7 +1887,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "The Nine Years' War (May 1593 – 30 March 1603) was a conflict in Ireland between a confederacy of Irish lords (with Spanish support) and the English-led government. The war was primarily a response to the English Crown's advances into territory traditionally owned by the Gaelic nobility. It was also part of the broader Anglo-Spanish War and the European wars of religion.\n\nThe Kingdom of Ireland was established as an English client state in 1542, with various clans accepting English sovereignty under \"surrender and regrant\". By the early 1590s, widespread resentment against English rule developed amongst the Gaelic nobility, due to the execution of Gaelic lords, the pillaging of settlements by appointed sheriffs and Catholic persecution.\n\nThe war is generally considered to have started in May 1593, when Irish lord Hugh Maguire revolted against the appointment of Humphrey Willis as sheriff of Fermanagh. Subsequently an Irish confederacy, led by lords Hugh O'Neill, Earl of Tyrone, and Hugh Roe O'Donnell, was formed to resist English incursions into their territory. Across 1593 and 1594, the confederacy utilised guerrilla warfare against royal forces in Ulster and northern Connacht. The confederacy won numerous victories against the royal army, such as the Battle of Clontibret (1595) and the Battle of the Yellow Ford (1598)."
     },
     {
       "id": "08-15-1592-ffac6a3c",
@@ -1752,7 +1910,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "The Imjin War (Korean: 임진왜란; Hanja: 壬辰倭亂) was a series of two Japanese invasions of Korea: an initial invasion in 1592 also individually called the \"Imjin War\", a brief truce in 1596 between the conflicts, followed by a second invasion in 1597 called the Chŏngyu War (정유재란; 丁酉再亂). The conflict ended in 1598 with the withdrawal of Japanese forces from the Korean Peninsula after a military stalemate in Korea's southern provinces.\n\nThe invasions were launched by Toyotomi Hideyoshi to conquer Korea, and Japan quickly occupied large portions of the country. However, reinforcements from Ming China and disruption of Japanese supply fleets by the Joseon Navy forced the Japanese forces to withdraw from the northern provinces. Thereafter, Joseon civilian militias engaged in guerrilla warfare against the occupying Japanese forces, and supply difficulties hampered both sides. At that point, the conflict ground to a stalemate. The first phase of the conflict ended in 1596.\n\nJapan invaded Korea again in 1597, and gained initial successes on land; similar to the previous campaign, the invading forces were later halted and withdrew to the peninsula's southern coastal regions. Ming and Joseon forces were unable to dislodge the Japanese from these positions. Both sides again became locked in a ten-month-long military stalemate."
     },
     {
       "id": "08-15-1461-564de09d",
@@ -1773,7 +1933,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "The Empire of Trebizond or the Trapezuntine Empire was one of the three Byzantine rump states of the Byzantine Empire that existed between the 13th and 15th centuries. The empire consisted of the Pontus, or far northeastern corner of Anatolia, and portions of southern Crimea. It was formed with the help of Georgia's interventions in Trebizond.\n\nAfter the Fourth Crusade overthrew Alexios V Doukas and established the Latin Empire, the Empire of Trebizond became one of three Byzantine successor states to claim the imperial throne alongside the Empire of Nicaea under the House of Laskaris and the Despotate of Epirus under a branch of the House of Angelos. The Trapezuntine Empire was formed in 1204 with the help of Queen Tamar of Georgia after the Georgian expedition in Chaldia and Paphlagonia, which was commanded by Alexios Komnenos a few weeks before the Sack of Constantinople. Alexios later declared himself emperor and established himself in Trebizond (now Trabzon in Turkey). Alexios and David Komnenos, grandsons and last male descendants of the deposed emperor Andronikos I Komnenos, pressed their claims as Roman emperors against Alexios V Doukas."
     },
     {
       "id": "08-15-1388-8e43a52b",
@@ -1794,7 +1956,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Adalbertus Ranconis de Ericinio (Czech: Vojtěch Raňkův z Ježova) (c. 1320, Malý Ježov – 15 August 1388, Prague) was a Czech theologian and philosopher. In 1355 he was appointed a rector of the University of Paris. He wrote the Tractatus de communione, a treatise on confession and the offering of the eucharist by laymen. He is also known for introducing the ideas of John Wycliff to Bohemia.\n\nIn 1378, at the funeral of Charles IV, Holy Roman Emperor, Albertus Ranconis declared the emperor pater patriae of the Kingdom of Bohemia."
     },
     {
       "id": "08-15-1310-e61a2edf",
@@ -1815,7 +1979,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Rhodes is the principal city and a former municipality on the island of Rhodes in the Dodecanese, Greece. Since the 2011 local government reform, it is part of the municipality Rhodes, of which it is the seat and a municipal unit. It has a population of approximately 56,000 with nearly 90,000 in its metropolitan area. Rhodes has been famous since antiquity as the site of Colossus of Rhodes, one of the Seven Wonders of the Ancient World. The citadel of Rhodes, built by the Hospitallers, is one of the best-preserved medieval towns in Europe. The Medieval city is designated as a UNESCO World Heritage Site.\n\nToday, the city of Rhodes is an important Greek urban center and popular international tourist destination."
     },
     {
       "id": "08-15-1281-657d0e93",
@@ -1836,7 +2002,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Major military efforts were taken by Kublai Khan of the Yuan dynasty in 1274 and 1281 to conquer the Japanese archipelago after the submission of the Korean kingdom of Goryeo to vassaldom. Ultimately a failure, the invasion attempts are of macro-historical importance because they set a limit on Mongol expansion and rank as nation-defining events in the history of Japan. The invasions are referred to in many works of fiction and gave rise to the belief of kamikaze (神風 \"divine wind\"), first used to describe the typhoons that destroyed the Mongol invasion fleets in the 13th century. The term was later adopted in the 20th century to describe Japanese pilots who deliberately crashed their aircraft into enemy warships during the last years of World War II.\n\nThe invasions were one of the earliest cases of gunpowder warfare outside of China. One of the most notable technological innovations during the war was the use of explosive, hand-thrown bombs."
     },
     {
       "id": "08-15-1274-22508d00",
@@ -1857,7 +2025,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Robert de Sorbon (9 October 1201 – 15 August 1274) was a French theologian, the chaplain of Louis IX of France, and founder of the Sorbonne college in Paris."
     },
     {
       "id": "08-15-1261-995cd7aa",
@@ -1878,7 +2048,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Michael VIII Palaiologos or Palaeologus (Greek: Μιχαὴλ Δούκας Ἄνγελος Κομνηνὸς Παλαιολόγος, romanized: Mikhaḗl Doúkās Ángelos Komnēnós Palaiológos; 1224 – 11 December 1282) reigned as Byzantine emperor from 1261 until his death in 1282, and previously as the co-emperor of the Empire of Nicaea from 1259 to 1261. Michael VIII was the founder of the Palaiologan dynasty that would rule the Byzantine Empire until the Fall of Constantinople in 1453. He recovered Constantinople from the Latin Empire in 1261 and transformed the Empire of Nicaea into a restored Byzantine Empire. His reign saw considerable recovery of Byzantine power, including the enlargement of the Byzantine army and navy. It also included the reconstruction of the city of Constantinople, and the increase of its population. His re-establishment of the University of Constantinople contributed to the Palaeologan Renaissance, a cultural flowering between the 13th and 15th centuries.\n\nIt was also at this time that the focus of the Byzantine military shifted to the Balkans, against the Bulgarians, leaving the Anatolian frontier neglected. His successors could not compensate for this change of focus, and both the Arsenite schism and two civil wars which occurred from 1321–1328 and 1341–1347 undermined further efforts toward territorial consolidation and recovery, draining the empire's strength, economy, and resources."
     },
     {
       "id": "08-15-1248-55a627db",
@@ -1899,7 +2071,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "A cornerstone (or foundation stone or setting stone) is the first stone set in the construction of a masonry foundation. All other stones will be set in reference to this stone, thus determining the position of the entire structure.\n\nOver time a cornerstone became a ceremonial masonry stone, or replica, set in a prominent location on the outside of a building, with an inscription on the stone indicating the construction dates of the building and the names of architect, builder, and other significant individuals. The rite of laying a cornerstone is an important cultural component of eastern architecture and metaphorically in sacred architecture generally.\n\nSome cornerstones include time capsules from, or engravings commemorating, the time a particular building was built."
     },
     {
       "id": "08-15-1237-c0ae7ccf",
@@ -1920,7 +2094,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The Reconquista (Spanish and Portuguese for 'reconquest') or the fall of al-Andalus was a series of military campaigns by northern Iberian Christian polities against Muslim-ruled al-Andalus, which had been part of the Visigothic Kingdom before the Muslim Conquest of 711. The Reconquista concluded in 1492 with the capture of Granada by the Catholic Monarchs of Spain, thereby ending the presence of any Muslim rule on the Iberian Peninsula.\n\nThe beginning of the Reconquista is traditionally dated to the Battle of Covadonga (c. 718 or 722), approximately a decade after the Muslim conquest of the Iberian Peninsula began, in which the army of the Kingdom of Asturias achieved the first Christian victory over the forces of the Umayyad Caliphate since the beginning of the military invasion. By the early 11th century, the Umayyad state of Córdoba fell apart under the sustained military pressure into a series of petty successor states known as taifas. The northern kingdoms advanced further against these fiefdoms and often made them pay parias – tribute to ensure protection.\n\nFollowing an Almohad resurgence in the 12th century, the Christian kingdoms of León, Castile, Aragón, Navarre, and Portugal made further territorial gains over the ensuing decades."
     },
     {
       "id": "08-15-1224-4571bea7",
@@ -1941,7 +2117,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The order of Livonian Brothers of the Sword or Sword Brethren (German: Schwertbrüderorden), formally known as the Militia of Christ of Livonia, was a Catholic military order of German crusading knights established in 1202 in Livonia by Albert, the third bishop of Riga. Pope Innocent III sanctioned the establishment in 1204 for the second time.\n\nThe membership of the crusading order comprised warrior monks mostly from northern Germany, who fought Baltic and Finnic pagans in the area of modern-day Estonia, Latvia and Lithuania.\n\nFollowing their defeat by the Samogitians and Semigallians in the Battle of Saule in 1236, the remnants of the order were disbanded by the Pope in 1237 when some of the surviving sword brethren were allowed to return to Germany and those who opted to stay in \"Terra Mariana\" (Livonia) were accepted into the local branch of the Teutonic Order."
     },
     {
       "id": "08-15-718-811df2c0",
@@ -1962,7 +2140,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "In 717–718, Constantinople, the capital of the Byzantine Empire, was besieged by the Muslim Arabs of the Umayyad Caliphate. The campaign marked the culmination of twenty years of attacks and progressive Arab occupation of the Byzantine borderlands, while Byzantine strength was sapped by prolonged internal turmoil. In 716, after years of preparations, the Arabs, led by Maslama ibn Abd al-Malik, invaded Byzantine Asia Minor. The Arabs initially hoped to exploit Byzantine civil strife and made common cause with the general Leo III the Isaurian, who had risen up against Emperor Theodosius III. Leo, however, deceived them and secured the Byzantine throne for himself.\n\nAfter wintering in the western coastlands of Asia Minor, the Arab army crossed into Thrace in the early summer of 717 and built siege lines to blockade the city, which was protected by the massive Theodosian Walls. The Arab fleet, which accompanied the land army and was meant to complete the city's blockade by sea, was partly neutralized soon after its arrival by the Byzantine navy through the use of Greek fire. This allowed Constantinople to be resupplied by sea, while the Arab army was crippled by famine and disease during the unusually hard winter that followed."
     },
     {
       "id": "08-15-0-14abad5d",
@@ -1982,7 +2162,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Armed Forces Day (Polish: Święto Wojska Polskiego), is a national holiday celebrated annually on 15 August in Poland, commemorating the anniversary of the 1920 victory over Soviet Russia at the Battle of Warsaw during the Polish–Soviet War. Armed Forces Day is held in conjunction with the Day of the Assumption of the Virgin Mary, itself a separate public holiday. The event is marked by military parades, equipment reviews, showcases and remembrances by all branches of the Polish Armed Forces across the country. One of the most prominent events of the day is in the capital Warsaw, which hosts a large military parade through the city's center. Originally celebrated during the Second Republic, the holiday was barred by authorities during the communist era beginning in 1947, only to be revived again in 1992."
     },
     {
       "id": "08-15-0-ab235f53",
@@ -2002,7 +2184,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Saint Altfrid (or Altfrid of Hildesheim) (died 15 August 874) was a leading figure in Germany in the ninth century. A Benedictine monk, he became Bishop of Hildesheim, and founded Essen Abbey. He was also a close adviser to the East Frankish King Louis the German."
     },
     {
       "id": "08-15-0-2db6e587",
@@ -2017,7 +2201,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Independence Day is celebrated annually on 15 August as a public holiday in India commemorating the nation's independence from the United Kingdom on 15 August 1947. On this day the Indian Independence Act 1947 came into effect, transferring legislative sovereignty to the Indian Constituent Assembly. India attained independence following the independence movement noted for largely non-violent resistance and civil disobedience led by the Indian National Congress under the leadership of Mahatma Gandhi.\n\nIndependence coincided with the partition of India, in which British India was divided into the Dominions of India and Pakistan; the partition was accompanied by violent riots and mass casualties. On 15 August 1947, the first Prime Minister of India, Jawaharlal Nehru raised the Indian national flag above the Lahori Gate of the Red Fort in Delhi. On each subsequent Independence Day, the incumbent Prime Minister customarily raises the flag and gives an address to the nation. The entire event is broadcast by Doordarshan, India's national broadcaster. Independence Day is observed throughout India with flag-hoisting ceremonies, parades and cultural events. It is a national holiday in the country."
     },
     {
       "id": "08-15-0-50b7806a",
@@ -2037,7 +2223,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The National Liberation Day of Korea is a public holiday celebrated annually on 15 August in both North Korea and South Korea. It commemorates the day when the Korean Peninsula was liberated by the Allies in 1945 from 35 years of Japanese colonial rule. The day also coincides with the anniversary of the establishment of the South Korean government in 1948. Liberation Day is the only political holiday that is celebrated in both Koreas."
     },
     {
       "id": "08-15-0-0dc3879a",
@@ -2052,7 +2240,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "This is a list of public holidays in the Republic of Congo."
     },
     {
       "id": "08-15-0-ce134c5c",
@@ -2072,7 +2262,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "National Mourning Day was a commemorative day in Bangladesh which began in 1976. It was once a public holiday."
     },
     {
       "id": "08-15-0-a2118673",
@@ -2092,7 +2284,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "The flooding of the Nile (commonly referred to as the Inundation) and its silt deposition was a natural cycle found in Ancient Egypt. It was very important in the history and culture of Ancient Egypt. In modern Egypt, governments began building flood management infrastructure during the 19th century. These efforts continued throughout the 20th century. In 1970, the annual flooding of the Nile ceased with the completion of the Aswan High Dam.\n\nThe river's predictability and annual deposits in the Nile Valley and Delta made for extraordinarily rich soil—classified today as alluvium on a bed of entisol— enabling the Egyptians to build an empire on the basis of its enormous agricultural wealth and surpluses of cereals which could be stored or traded. Egyptians were one of the first groups of people to practice agriculture on a large scale. This was only possible with their innovation of surface irrigation, also called \"basin irrigation\", which finally gave rise to the form of Ancient Egyptian agriculture that continued into the 20th century. Their farming practices allowed them to grow surpluses of both cereals—especially the staple crops wheat and barley—and industrial crops—such as flax for weaving into linen and Nile grass for manufacture into papyrus. By the time of Roman rule, Egypt was one of the most significant sources of wheat in the entire Roman Empire."
     },
     {
       "id": "08-15-0-45f0ec8c",
@@ -2112,7 +2306,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "The Awa Dance Festival (阿波踊り, Awa Odori) is held from 12 to 15 August as part of the Obon festival in Tokushima Prefecture on Shikoku in Japan. Awa Odori is the largest dance festival in Japan, attracting over 540 thousand tourists every year.\n\nGroups of choreographed dancers and musicians known as ren (連) dance through the streets, typically accompanied by the shamisen lute, taiko drums, shinobue flute and the kane bell. Performers wear traditional obon dance costumes, and chant and sing as they parade through the streets.\n\nAwa is the old feudal administration name for Tokushima Prefecture, and odori means \"dance\"."
     },
     {
       "id": "08-15-0-243aa354",
@@ -2132,7 +2328,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Victory Day (Pashto: د بريا ورځ), which the Afghan Taliban call \"The Proud Day of August 15\", is a national holiday in Afghanistan that celebrates the 2021 capture of Kabul by the Taliban during the 2021 Taliban offensive. In 2022, the Taliban declared 15 August to be a national holiday. The holiday occurs half a month before the similar Departure Day on 31 August that celebrates the withdrawal of American troops from Afghanistan."
     },
     {
       "id": "08-15-0-574c34c0",
@@ -2152,7 +2350,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "The Memorial Ceremony for the War Dead (全国戦没者追悼式, Zenkoku Senbotsusha Tsuitōshiki') is an official, secular ceremony conducted annually on August 15, the day officially viewed as the end of the war in Japan, by the Japanese government at the Nippon Budokan in Tokyo, Japan. The ceremony is held to commemorate the victims of World War II. The first memorial ceremony was held on May 2, 1952."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "date": "11-10",
   "display_date": "November 10",
-  "last_updated": "2026-11-24T11:20:18Z",
+  "last_updated": "2026-12-01T12:58:09Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -139,7 +139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Kevin Conroy (November 30, 1955 – November 10, 2022) was an American actor. He appeared in a variety of stage performances, television series, and television films. Conroy earned fame for voicing the character Batman in various animated works, beginning with Batman: The Animated Series in 1992. Conroy went on to voice the character for dozens of animated television series, feature films, and video games over the next three decades."
     },
     {
       "id": "11-10-2021-f3bb3c98",
@@ -160,7 +162,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Miroslav \"Miro\" Žbirka (21 October 1952 – 10 November 2021) was a Slovak pop and rock singer and songwriter, widely popular in 1980s Czechoslovakia. Born in Bratislava to a Slovak father and an English mother, he sang in Slovak, English, and Czech. He sometimes recorded in London, but lived in Slovakia and since early 1990s in Prague, Czech Republic, where he died.\n\nIn the late 1970s, Žbirka co-founded two Czechoslovak pop music bands, Modus and Limit. In 1982, he rose to fame by winning the annual Zlatý slavík award for the best male singer in Czechoslovakia. After the 1992 division of Czechoslovakia, he repeated this achievement in the Slovak annual Slávik Awards, coming number one in the annual end of year charts in 2002, 2004 and 2005.\n\nŽbirka had some performances with Jon Anderson in 2012. Asteroid 5895 Žbirka, discovered by Czech astronomer Zdeňka Vávrová in 1982, was named in his honor (the official naming citation was published by the Minor Planet Center on 27 August 2019 (MPC 115893)). He died from pneumonia in Prague on 10 November 2021, leaving behind recorded vocals for his 15th studio album, Posledné veci (Last Things), which was completed by his son David Žbirka in Konk Studios by May 2022."
     },
     {
       "id": "11-10-2020-84011b98",
@@ -181,7 +185,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Armenia, officially the Republic of Armenia, is a landlocked country in the Armenian highlands of West Asia. It is a part of the Caucasus region and is bordered by Turkey to the west, Georgia to the north, Azerbaijan to the east, and Iran and the Azerbaijani exclave of Nakhchivan to the south. Yerevan is the capital, largest city and financial center.\n\nThe Armenian highlands have been home to the Hayasa-Azzi, Shupria, and Nairi peoples. By at least 600 BC, an archaic form of Proto-Armenian, an Indo-European language, had diffused into the Armenian highlands. The first Armenian state of Urartu was established in 860 BC, and by the 6th century BC it was replaced by the Satrapy of Armenia. The Kingdom of Armenia reached its height under Tigranes the Great in the 1st century BC and in AD 301 became the first state in the world to adopt Christianity as its official religion. Armenia still recognises the Armenian Apostolic Church, the world's oldest national church, as the country's primary religious establishment. The ancient Armenian kingdom was split between the Byzantine and Sasanian Empires around the early 5th century. Under the Bagratuni dynasty, the Bagratid Kingdom of Armenia was restored in the 9th century before falling in 1045."
     },
     {
       "id": "11-10-2019-5828abbe",
@@ -202,7 +208,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Juan Evo Morales Ayma (born 26 October 1959) is a Bolivian politician, trade union organizer, and former cocalero activist who served as the 65th President of Bolivia from 2006 to 2019. Widely regarded as the country's first president to come from its indigenous population, his administration focused on the implementation of leftist policies and combating the influence of the United States and multinational corporations. Ideologically a socialist, he led the Movement Toward Socialism (MAS) party from 1998 to 2024 and now runs the EVO Pueblo party.\n\nBorn to an Aymara family of subsistence farmers in Isallawi, Orinoca Canton, Morales undertook a basic education and mandatory military service before moving to the Chapare Province in 1978. Growing coca and becoming a trade unionist, he rose to prominence in the campesino (\"rural laborers\") union. In that capacity, he campaigned against joint U.S.-Bolivian attempts to eradicate coca as part of the War on Drugs, denouncing these as an imperialist violation of indigenous Andean culture. His involvement in anti-government direct action protests resulted in multiple arrests. Morales entered electoral politics in 1995, was elected to Congress in 1997, and became leader of MAS in 1998."
     },
     {
       "id": "11-10-2015-b269de42",
@@ -223,7 +231,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Allen Richard Toussaint (January 14, 1938 – November 10, 2015) was an American musician, songwriter, arranger, and record producer. He was an influential figure in New Orleans rhythm and blues from the 1950s to the end of the century, described as \"one of popular music's great backroom figures.\" Many musicians recorded Toussaint's compositions. He was a producer for hundreds of recordings: the best known are \"Right Place, Wrong Time\", by longtime friend Dr. John, and \"Lady Marmalade\" by Labelle."
     },
     {
       "id": "11-10-2015-441a5648",
@@ -244,7 +254,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Gene Myron Amdahl (November 16, 1922 – November 10, 2015) was an American computer architect and high-tech entrepreneur, known for his work on mainframe computers at IBM and later his own companies, especially Amdahl Corporation. He formulated Amdahl's law, which states a fundamental limitation of parallel computing."
     },
     {
       "id": "11-10-2015-0fa9f505",
@@ -265,7 +277,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Helmut Heinrich Waldemar Schmidt (23 December 1918 – 10 November 2015) was a German politician and member of the Social Democratic Party of Germany (SPD), who served as Chancellor of West Germany from 1974 to 1982. He was the longest lived chancellor in German history and had the longest post-chancellorship, at over 33 years. He was also the only chancellor to serve in the Wehrmacht during World War II.\n\nBefore becoming chancellor, Helmut Schmidt served as defence minister (1969–1972) and finance minister (1972–1974) in the government of Willy Brandt. In this capacity, his financial policies were met with substantial approval. As chancellor, Schmidt focused on international affairs, seeking \"political unification of Europe in partnership with the United States\". During his leadership, he also prioritized European co-operation and international economic co-ordination. Despite being re-elected chancellor in 1976 and 1980, his coalition fell apart in 1982 with the switch by his coalition allies, the Free Democratic Party.\n\nIn 1986, Schmidt retired from Parliament after clashing with the left wing of the SPD, which opposed him on defence and economic issues. He later became a leading proponent of the European monetary union and a European Central Bank."
     },
     {
       "id": "11-10-2014-dbbd8801",
@@ -286,7 +300,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Wayne Keith Goss (26 February 1951 – 10 November 2014) was Premier of Queensland from 7 December 1989 until 19 February 1996, becoming the first Labor Premier of the state in over 32 years. Prior to entering politics, Goss was a solicitor, and after leaving politics he served as chairman of the Queensland Art Gallery and chairman of Deloitte Australia."
     },
     {
       "id": "11-10-2012-e5762642",
@@ -307,7 +323,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 1,
+      "extract": "Petrus Hendrikus \"Piet\" van Zeil (3 August 1927 – 10 November 2012) was a Dutch politician of the Catholic People's Party (KVP) and later the Christian Democratic Appeal (CDA) party and trade union leader.\n\nVan Zeil worked as an office clerk for Van Gend & Loos from April 1944 until May 1951 and as a trade union leader for the Dutch Confederation of Trade Unions (NVV) from May 1951 until February 1972, serving as General-Secretary from August 1968 until February 1972. Van Zeil served on the municipal council of Hillegom from April 1966 until May 1974.\n\nVan Zeil became a member of the House of Representatives after Gerard Veringa was appointed as a member of the Council of State, taking office on 1 February 1972 serving as a frontbencher chairing the parliamentary committee for Kingdom Relations and spokesperson for transport, aviation, Kingdom relations and deputy spokesperson for social affairs. Van Zeil also served as Chairman of the Catholic People's Party from 5 April 1975 until 27 September 1980. After the 1981 general election, Van Zeil was appointed State Secretary of Economic Affairs in the Van Agt II cabinet, taking office on 11 September 1981."
     },
     {
       "id": "11-10-2010-543e9d84",
@@ -328,7 +346,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Agostino \"Dino\" De Laurentiis (8 August 1919 – 10 November 2010) was an Italian-American film producer and businessman. Following a brief acting career in the late 1930s and early 1940s, he moved into film production; alongside Carlo Ponti, he brought Italian cinema to the international scene in the post-World War II period.\n\nDe Laurentiis produced or co-produced over 500 films, with 38 of his Hollywood films receiving Academy Award nominations. He was also the creator and operator of DDL Foodshow, a chain of Italian specialty foods stores."
     },
     {
       "id": "11-10-2009-1c31c90a",
@@ -349,7 +369,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "The Daecheong incident, also known as the Battle of Daecheong, was a skirmish between the South Korean and North Korean navies near the Northern Limit Line (NLL) on 10 November 2009 off Daecheong Island."
     },
     {
       "id": "11-10-2008-d02e6d3a",
@@ -370,7 +392,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Mars is the fourth planet from the Sun. It is also known as the \"Red Planet\", for its orange-red appearance. Mars is a desert-like rocky planet with a tenuous atmosphere that is primarily carbon dioxide (CO2). At the average surface level the atmospheric pressure is approximately 6⁄1000 of Earth's average, atmospheric temperature ranges from −153 to 20 °C (−243 to 68 °F), and cosmic radiation is high. Mars retains some water, in the ground as well as thinly in the atmosphere, forming cirrus clouds, fog, frost, larger polar regions of permafrost and ice caps (with seasonal CO2 snow), but no bodies of liquid surface water. Its surface gravity is roughly a third of Earth's or double that of the Moon. Its mean diameter, 6,779 km (4,212 mi), is about half the Earth's, or twice the Moon's, and its surface area is around the size of all the dry land of Earth.\n\nFine dust is prevalent across the surface and the atmosphere, being picked up and spread at the low Martian gravity even by the weak wind of the tenuous atmosphere.\n\nThe terrain of Mars roughly follows a north–south divide, the Martian dichotomy, with the northern hemisphere mainly consisting of relatively flat, low lying plains, and the southern hemisphere of cratered highlands."
     },
     {
       "id": "11-10-2006-ac10ddfb",
@@ -391,7 +415,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Sri Lankan Tamils (Tamil: இலங்கை தமிழர், ilankai tamiḻar or ஈழத் தமிழர், īḻat tamiḻar), also known as Ceylon Tamils or Eelam Tamils, are Tamils native to the South Asian island state of Sri Lanka. Today, they constitute a majority in the Northern Province, form the plurality in the Eastern Province and are in the minority throughout the rest of the country. 70% of Sri Lankan Tamils in Sri Lanka live in the Northern and Eastern provinces.\n\nModern Sri Lankan Tamils descend from residents of the Jaffna kingdom, a former kingdom in the north of Sri Lanka and Vanni chieftaincies from the east. According to the anthropological and archaeological evidence, Sri Lankan Tamils have a very long history in Sri Lanka and have lived on the island since at least around the 2nd century BCE.\n\nThe Sri Lankan Tamils are mostly Hindus with a significant Christian population. Sri Lankan Tamil literature on topics including religion and the sciences flourished during the medieval period in the court of the Jaffna Kingdom. Since the beginning of the Sri Lankan Civil War in the 1980s, it is distinguished by an emphasis on themes relating to the conflict. Sri Lankan Tamil dialects are noted for their archaism and retention of a vocabulary not in use in Southern India."
     },
     {
       "id": "11-10-2006-10a3c551",
@@ -412,7 +438,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "The National Museum of the Marine Corps is the historical museum of the United States Marine Corps. Located in Triangle, Virginia near Marine Corps Base Quantico, the museum opened on November 10, 2006, and is now one of the top tourist attractions in the state, drawing over 500,000 people annually.\n\nIn July 2013, the museum announced plans for a major expansion, to include sections on more modern Marine Corps history, such as the 1983 Beirut barracks bombing, a combat art gallery, and a Global War on Terrorism gallery."
     },
     {
       "id": "11-10-2006-2676ed51",
@@ -428,7 +456,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Gerald Edward Levert (July 13, 1966 – November 10, 2006) was an American singer-songwriter and producer. The son of singer Eddie Levert, he formed the R&B vocal group LeVert alongside his brother, Sean Levert, and friend Marc Gordon. He was also a member of the supergroup LSG, along with Keith Sweat and Johnny Gill. Levert is often credited with the discovery of R&B groups The Rude Boys, Men at Large, and 1 of the Girls. He released nine solo albums, and posthumously won a Grammy Award. In 2013, he was a part of the inaugural National Rhythm & Blues Hall of Fame inductees."
     },
     {
       "id": "11-10-2006-608c42f6",
@@ -444,7 +474,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "John Stewart Williamson (April 29, 1908 – November 10, 2006) was an American science fiction writer, one of several called the \"Dean of Science Fiction\". He is also credited with one of the first uses of the term genetic engineering. Early in his career he sometimes used the pseudonyms Will Stewart and Nils O. Sonderlund."
     },
     {
       "id": "11-10-2003-3e0e0154",
@@ -465,7 +497,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Canaan Sodindo Banana (5 March 1936 – 10 November 2003) was a Zimbabwean Methodist minister, theologian, and politician who served as the first President of Zimbabwe from 1980 to 1987. He was Zimbabwe's first head of state, a ceremonial president, after the Lancaster House Agreement that led to the country's independence. In 1987, he stepped down as president and was succeeded by Prime Minister Robert Mugabe, who became the country's executive president. In 1997, Banana was accused of being a homosexual, and after a highly publicised trial, was convicted of 11 counts of sodomy and \"unnatural acts\", serving six months in prison.\n\nBanana was born in Essexvale (today Esigodini), a village in Matabeleland, Southern Rhodesia, to an Ndebele mother and a Mosotho father. He was educated at a mission school before studying at Epworth Theological College in Salisbury (now Harare). Ordained in 1962, he worked as a Methodist minister and a school administrator between 1963 and 1966. He was elected Chairman of the Bulawayo Council of Churches in 1969, holding that position until 1971. From 1971 to 1973, he worked for the All Africa Conference of Churches and was also a member of the Advisory Committee of the World Council of Churches."
     },
     {
       "id": "11-10-2002-81d80502",
@@ -486,7 +520,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "The 2002 Veterans Day weekend tornado outbreak was an unusually severe and expansive severe weather event across portions of the Central and Eastern United States from the evening hours of November 9 into the early morning hours of Veterans Day, November 11, 2002. A series of troughs tracked eastward across the United States, providing strong wind shear, while anomalously warm and unstable air surged northward into the Ohio River Valley. As a result, multiple tornadoes occurred across Arkansas, Tennessee, and Missouri on November 9. A far more widespread and severe event occurred the following day, with three distinct tornado outbreaks focused across areas from Illinois to Pennsylvania; Tennessee and Kentucky; and areas from Mississippi to South Carolina. The most intense tornado of the outbreak was a violent F4 tornado that occurred near Van Wert, Ohio. A total of 76 tornadoes occurred during the 3-day period, collectively resulting in 36 deaths and 303 injuries. As of 2022, the event ranks as the third-largest tornado outbreak on record in November."
     },
     {
       "id": "11-10-2001-14dc6a72",
@@ -507,7 +543,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Taliban is a Sunni Islamist political and militant organization which has governed Afghanistan since 2021. Having previously ruled the country from 1996 to 2001, the group was overthrown following the United States invasion of Afghanistan and fought a twenty-year war which ended in their return to power.\n\nEmerging in 1994 as a faction in the Afghan Civil War (1992–1996), the Taliban largely consisted of warlords from the Pashtun areas of eastern and southern Afghanistan. Under the leadership of Mullah Omar, it took control of most of the country and, after seizing the capital Kabul in 1996, established a government which enforced a strict interpretation of Sharia. They were internationally condemned and isolated for their human rights practices. The Northern Alliance continued a civil war against the group and maintained international recognition as a continuation of the previous government.\n\nAfter the September 11 attacks in 2001, the United States demanded the Taliban surrender al-Qaeda leader Osama bin Laden, who was residing in the country. Upon refusing to do so, Afghanistan was invaded by a US-led coalition and the Taliban government was overthrown, most of the group fleeing to neighboring Pakistan. Following the invasion, the Taliban regrouped and mounted an insurgency against the US-backed Islamic Republic of Afghanistan and coalition forces."
     },
     {
       "id": "11-10-2000-8bb505be",
@@ -528,7 +566,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Adamantios Androutsopoulos (Greek: Αδαμάντιος Ανδρουτσόπουλος; 20 August 1919 – 10 November 2000) was a lawyer and professor. He held various ministerial posts under the Greek military junta of 1967–1974 and was finally appointed interim Prime Minister of Greece from 1973 to 1974 by junta strongman Dimitrios Ioannides. He was the last Prime Minister appointed under the junta before the 1974 general election that marked a return to civilian rule.\n\nHe was born in Psari, Messenia, Greece in 1919. He studied at the University of Athens and at the University of Chicago. He never graduated from Chicago but graduated from John Marshall Law School. He was Finance Minister (21 April 1967 – 26 August 1971) and Minister for the Interior (26 August 1971 – 10 May 1973) during the Papadopoulos military régime. When Papadopoulos was overthrown in 1973 by Ioannides, Androutsopoulos was appointed Head of Government (25 November 1973 – 23 July 1974), and also Finance Minister (25 November 1973 – 26 July 1974), until the return of democratic government in 1974 during the Metapolitefsi."
     },
     {
       "id": "11-10-2000-cc03033d",
@@ -549,7 +589,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Jacques Chaban-Delmas (7 March 1915 – 10 November 2000) was a French Gaullist politician. He served as Prime Minister under Georges Pompidou from 1969 to 1972. He was the Mayor of Bordeaux from 1947 to 1995 and a deputy for the Gironde département between 1946 and 1997."
     },
     {
       "id": "11-10-1997-5b316eb8",
@@ -570,7 +612,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "WorldCom, Inc. (formerly MCI WorldCom and lastly named MCI, Inc) was a telecommunications company based in the United States. For a time, it was the second-largest long-distance telephone company in the United States, after AT&T. Founded in 1983, WorldCom grew largely by acquiring other telecommunications companies, including MCI Communications in 1998, before filing for bankruptcy in July 2002 after an accounting scandal, in which several executives were convicted of a scheme to inflate the company's assets. These included co-founder Bernard Ebbers, who was CEO of the company from 1985 until December 16, 2002, when he retired. WorldCom then emerged from bankruptcy as MCI, Inc. under Michael Capellas, who served as its last chairman and CEO until January 2006, when the company was acquired by Verizon Communications and integrated into Verizon Business.\n\nWorldCom was originally headquartered in Clinton, Mississippi, before moving to Ashburn, Virginia, after its bankruptcy."
     },
     {
       "id": "11-10-1995-703d5c3c",
@@ -586,7 +630,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Kenule Beeson Saro-Wiwa (10 October 1941 – 10 November 1995) was a Nigerian writer, teacher, television producer, and social rights activist. He was a member of the Ogoni people, an ethnic minority in the Niger Delta whose homeland, Ogoniland, has been targeted for crude oil extraction since the 1950s and has suffered extreme environmental damage from decades of indiscriminate petroleum waste dumping.\n\nInitially as a spokesperson, and then as the president, of the Movement for the Survival of the Ogoni People (MOSOP), Saro-Wiwa led a nonviolent campaign against environmental degradation of the land and waters of Ogoniland by multiple international oil companies, especially the Royal Dutch Shell company. He criticized the Nigerian government for its reluctance to enforce environmental regulations on the foreign petroleum companies operating in the area.\n\nAt the peak of his non-violent campaign, he was tried by a special military tribunal for allegedly masterminding the murder of Ogoni chiefs at a pro-government meeting, and was hanged in 1995 by the military dictatorship of General Sani Abacha. His execution triggered international outrage and led to Nigeria's suspension from the Commonwealth of Nations for more than three years."
     },
     {
       "id": "11-10-1989-46e65966",
@@ -607,7 +653,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "The People's Republic of Bulgaria (PRB; Bulgarian: Народна република България, НРБ, romanized: Narodna republika Bŭlgariya, NRB) was the Bulgarian state that existed from 1946 to 1990, ruled by the Bulgarian Communist Party (BCP; Bulgarian: Българска комунистическа партия (БКП)) together with its coalition partner, the Bulgarian Agrarian People's Union. Bulgaria was a close ally and one of the most loyal satellite states of the Soviet Union during the Cold War, sometimes being called the 16th Soviet Republic rather than an independent country. Bulgaria was also part of Comecon as well as a member of the Warsaw Pact. The Bulgarian resistance movement during World War II deposed the Tsardom of Bulgaria administration in the Bulgarian coup d'état of 1944 which ended the country's alliance with the Axis powers and led to the People's Republic in 1946.\n\nThe people's Republic of Bulgaria lasted from 1946-1990. The Bulgarian communist party collapsed during the communist regimes ending in eastern Europe in the early 1990s which caused economic collapse and porverty within Bulgaria and most communist eastern European communist regimes.\n\nThe BCP modeled its policies after those of the Soviet Union, transforming the country over the course of a decade from an agrarian peasant society into an industrialized socialist society."
     },
     {
       "id": "11-10-1985-0280f7d4",
@@ -623,7 +671,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "The Dassault Falcon 50 is a French super-midsize, long-range business jet, featuring a trijet layout with an S-duct air intake for the central engine. It has the same fuselage cross-section and similar capacity as the earlier twin-engined Falcon 20, but was a new design that is area ruled and includes a more advanced wing design."
     },
     {
       "id": "11-10-1982-2dca5e31",
@@ -644,7 +694,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Leonid Ilyich Brezhnev (19 December 1906 – 10 November 1982) was a Soviet politician who served as General Secretary of the Communist Party of the Soviet Union from 1964 until his death in 1982. He also held office as Chairman of the Presidium of the Supreme Soviet (head of state) from 1960 to 1964 and later from 1977 to 1982. His tenure as General Secretary was second only to Joseph Stalin's in duration.\n\nBrezhnev was born to a working-class family in Kamenskoye within the Yekaterinoslav Governorate of the Russian Empire. After the October Revolution created the Soviet Union, he joined the ruling Communist party's youth league in 1923 before becoming an official party member in 1929. When Nazi Germany invaded the Soviet Union in June 1941, he joined the Red Army as a commissar and rose rapidly through the ranks to become a major general during World War II. After the war ended, Brezhnev was promoted to the party's Central Committee in 1952 and became a full member of the Politburo by 1957. In 1964, he took part in the removal of Nikita Khrushchev as leader of the Soviet Union and replaced him as First Secretary of the CPSU. When Khrushchev was ousted, Brezhnev formed a triumvirate alongside Premier Alexei Kosygin and CC Secretary Nikolai Podgorny that initially led the country in Khrushchev's place."
     },
     {
       "id": "11-10-1979-e0347ced",
@@ -665,7 +717,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "The Canadian Pacific Railway (French: Chemin de fer Canadien Pacifique) (reporting marks CP, CPAA, MILW, SOO), also known simply as CPR or Canadian Pacific and formerly as CP Rail (1968–1996), is a Canadian Class I railway incorporated in 1881. The railway is owned by Canadian Pacific Kansas City Limited, known until 2023 as Canadian Pacific Railway Limited, which began operations as legal owner in a corporate restructuring in 2001.\n\nThe railway is headquartered in Calgary, Alberta. In 2023, the railway owned approximately 20,100 kilometres (12,500 mi) of track in seven provinces of Canada and into the United States, stretching from Montreal to Vancouver, and as far north as Edmonton. Its rail network also served Minneapolis–St. Paul, Milwaukee, Detroit, Chicago, and Albany, New York, in the United States.\n\nThe railway was first built between eastern Canada and British Columbia between 1875 and 1885 (connecting with Ottawa Valley and Georgian Bay area lines built earlier), fulfilling a commitment extended to British Columbia when it entered Confederation in 1871; the CPR was Canada's first transcontinental railway. Primarily a freight railway, the CPR was for decades the only practical means of long-distance passenger transport in most regions of Canada and was instrumental in the colonization and development of Western Canada."
     },
     {
       "id": "11-10-1975-c4db4092",
@@ -686,7 +740,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Israelis and the Palestinians are engaged in an ongoing military and political conflict about land and self-determination within the former territory of Mandatory Palestine. Key aspects of the conflict have included Palestinian refugees, the Israeli occupation of the West Bank and Gaza Strip, the status of Jerusalem, Israeli settlements, borders, security, water rights, the permit regime in the West Bank and in the Gaza Strip, Palestinian freedom of movement, and the Palestinian right of return.\n\nThe conflict has its origins in the rise of Zionism in the late 19th century in Europe, a movement which aimed to establish a Jewish state through colonization in the region of Palestine. The Zionist movement garnered the support of an imperial power in the 1917 Balfour Declaration issued by Britain, which promised to support the creation of a \"Jewish homeland\" in Palestine. Following British occupation of the formerly Ottoman region during World War I, Mandatory Palestine was established as a British mandate. Increasing Jewish immigration led to the rapid growth of the Yishuv, or Jewish population in Palestine, heightening tensions and conflict between Jews and Arabs over land and economic issues."
     },
     {
       "id": "11-10-1975-d0dfb0f3",
@@ -707,7 +763,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "SS Edmund Fitzgerald was an American Great Lakes freighter that sank in Lake Superior during a storm on November 10, 1975, with the loss of the entire crew of 29 men. When launched on June 7, 1958, she was the largest ship on North America's Great Lakes and remains the largest to have sunk there. Her wreck was located in deep water on November 14, 1975, by a U.S. Navy aircraft detecting magnetic anomalies, and soon afterwards found to be in two large pieces.\n\nFor 17 years, Edmund Fitzgerald carried taconite (a variety of iron ore) from mines along the Minnesota Iron Range near Duluth, Minnesota, to iron works in Detroit, Michigan; Toledo, Ohio; and other Great Lakes ports. As a workhorse, she set seasonal haul records six times, often breaking her own record. Captain Peter Pulcer was known for playing music day or night over the ship's intercom while passing through the St. Clair and Detroit rivers (between Lake Huron and Lake Erie), and entertaining spectators at the Soo Locks (between Lakes Superior and Huron) with a running commentary about the ship. Her size, record-breaking performance, and \"DJ captain\" endeared Edmund Fitzgerald to boat watchers.\n\nOn the afternoon of November 9, 1975, she embarked on her final voyage from Superior, Wisconsin, near Duluth, carrying a full cargo of taconite ore pellets with Master Captain Ernest M. McSorley in command."
     },
     {
       "id": "11-10-1972-f66eff5f",
@@ -728,7 +786,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Southern Airways was a local service carrier, a scheduled airline in the United States that operated from 1949 until 1979, when it merged with North Central Airlines to become Republic Airlines. Southern's corporate headquarters were in Atlanta, with operations headquartered at Hartsfield–Jackson Atlanta International Airport, near Atlanta.\n\nFollowing a merger with North Central Airlines in 1979, Southern became Republic Airlines, which in turn was merged into Northwest Airlines in 1986. Northwest Airlines was then merged into Delta Air Lines in 2008."
     },
     {
       "id": "11-10-1971-0c5fbedf",
@@ -749,7 +809,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "PT Merpati Nusantara Airlines, operated as Merpati, was an airline in Indonesia based in Central Jakarta, Jakarta. It operated scheduled domestic services to more than 25 destinations in Indonesia, as well as scheduled international services to East Timor and Malaysia. The word merpati is Indonesian for \"dove\", and Nusantara is a Javanese word found in the Pararaton (\"the Book of Kings\", probably written in the 16th century) meaning \"the outer islands\", referring to the Indonesian archipelago. The airline was based at Soekarno-Hatta International Airport, Jakarta. It also maintained both a maintenance and simulator facility at Juanda International Airport, Surabaya. The Merpati Training Centre at Surabaya housed Fokker F-27, AVIC MA60 and CN-235 full motion simulators.\n\nAll services were suspended in 2014 due to financial and regulatory issues. After 8 years of failing to negotiate the airline's relaunch and obtain funding, all operating licenses and certificates were permanently revoked and the airline was dissolved on 20 February 2023."
     },
     {
       "id": "11-10-1971-cfac74fd",
@@ -770,7 +832,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Cambodia, officially the Kingdom of Cambodia, is a country in Mainland Southeast Asia. It is bordered by Thailand to the northwest, Laos to the north, and Vietnam to the east, and has a coastline along the Gulf of Thailand in the southwest. Cambodia spans an area of about 181,035 km2 (69,898 sq mi), dominated by a low-lying plain and the confluence of the Mekong river and Tonlé Sap, Southeast Asia's largest lake. It is dominated by a tropical climate. Cambodia has a population of about 17 million people, the majority of whom are ethnically Khmer. A majority of its population adhere to Buddhism, with Islam and Christianity having a minor presence. Its capital and most populous city is Phnom Penh, followed by Siem Reap and Battambang.\n\nCambodia has been inhabited for over 5000 years, with its earliest recorded mandala known as Funan. In 802 AD, Jayavarman II declared himself king, uniting the warring Khmer princes of Chenla under the name \"Kambuja\". Cambodia with this became the centre of power of the Khmer Empire. Over 600 years, the Khmer Empire facilitated the spread of first Hinduism and then Buddhism across Southeast Asia and undertook infrastructural projects throughout the region. In the 15th century, Cambodia saw a decline in power and territorial losses to its neighbours. In 1863, it became a French protectorate and later a part of French Indochina."
     },
     {
       "id": "11-10-1970-303c7021",
@@ -791,7 +855,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Luna 17 (Ye-8 series) was an uncrewed space mission of the Luna program, also called Lunik 17. It deployed the first robotic rover onto the surface of the Moon."
     },
     {
       "id": "11-10-1970-e674a24e",
@@ -812,7 +878,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "11-10-1969-2958fd3a",
@@ -833,7 +901,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "National Educational Television (NET) was an American educational broadcast television network owned by the Ford Foundation and later co-owned by the Corporation for Public Broadcasting. It operated from May 16, 1954, to October 4, 1970, and was succeeded by the Public Broadcasting Service (PBS), which has memberships with several television stations that were formerly part of NET.\n\nThe Council on Library and Information Resources (CLIR) provided funds for cataloging the NET collection, and as part of an on-going preservation effort with the Library of Congress, over 10,000 digitized television programs from the non-commercial TV stations, and producers spanning about 20 years from 1952 to 1972 have been contributed to the American Archive of Public Broadcasting."
     },
     {
       "id": "11-10-1967-57311c0a",
@@ -854,7 +924,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "The Nauru Independence Act 1967 is an act of the Parliament of Australia which resulted in the independence of Nauru and the end of its status as a UN trust territory administered by Australia.\n\nThe act authorised the Australian government to proclaim a date for Nauruan independence – subsequently set as 31 January 1968 – upon which Australia would relinquish all authority over Nauru and all existing Australian legislation relating to Nauru would be repealed. It also authorised the Nauru Legislative Council to convene a constitutional convention and enact a national constitution."
     },
     {
       "id": "11-10-1963-e23f2d25",
@@ -870,7 +942,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Klára Dán von Neumann (née Dán; 18 August 1911 – 10 November 1963) was a Hungarian-American mathematician, self-taught engineer and computer scientist, noted as one of the first computer programmers. She was the first woman to execute modern-style code on a computer. Dán made significant contributions to the world of programming, including work on the Monte Carlo method, ENIAC, and MANIAC I."
     },
     {
       "id": "11-10-1958-c82902d5",
@@ -891,7 +965,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The Hope Diamond is a 45.52-carat (9.104 g; 0.3211 oz) blue diamond that has been famed for its great size and blue-violet color since the 17th century. It was extracted in the 17th century from the Kollur Mine in Andhra Pradesh, India. The gemstone's exceptional size has revealed new information about the formation of diamonds.\n\nThe Hope Diamond's recorded history begins in 1666, when the French gem merchant Jean-Baptiste Tavernier purchased the raw Golconda stone in India. After cutting the gem and renaming it \"the French Blue\" (French: le Bleu de France), Tavernier sold it to King Louis XIV of France in 1668. It was stolen in 1792, re-cut by persons unknown, and recovered after a lapse of years, appearing under the Hope name in an 1839 gem catalogue from the Hope banking family.\n\nThe Hope Diamond's last private owner was the American jeweler Harry Winston, who bought it in 1949 from the estate of the mining heiress and socialite Evalyn Walsh McLean. After exhibiting the diamond on tour for several years, Winston set it in a necklace and donated it in 1958 to the Smithsonian Institution's National Museum of Natural History in Washington, D.C., where it remains on permanent exhibition."
     },
     {
       "id": "11-10-1954-81f1818e",
@@ -912,7 +988,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Dwight David Eisenhower (October 14, 1890 – March 28, 1969) was the 34th president of the United States, serving from 1953 to 1961, and a U.S. Army general who commanded the Allied Expeditionary Force in the invasions of Normandy and Nazi Germany in World War II.\n\nEisenhower graduated from West Point in 1915. During World War I, he was denied a request to serve in Europe and instead commanded a unit that trained tank crews. Between the wars he served in staff positions in the US and the Philippines, reaching the rank of brigadier general shortly before the entry of the US into World War II in 1941. After further promotion Eisenhower oversaw the Allied invasions of North Africa and Sicily before supervising the invasions of France and Germany. After the war ended in Europe, he served as military governor of the American-occupied zone of Germany (1945), as Army Chief of Staff (1945–1948), president of Columbia University (1948–1953), and as the first supreme commander of NATO (1951–1952).\n\nIn 1952, Eisenhower entered the presidential race as a Republican, in part to block the presidential prospects of Senator Robert A. Taft, who opposed NATO and sought to undo the New Deal. Eisenhower won that year's election and the 1956 election in landslides, both times defeating Adlai Stevenson II."
     },
     {
       "id": "11-10-1951-25a05958",
@@ -933,7 +1011,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "The North American Numbering Plan (NANP) is an integrated telephone numbering plan for twenty-five regions in twenty countries, primarily in North America and the Caribbean. This group is historically known as World Numbering Zone 1 and has the country code 1. Some North American countries, most notably Mexico, do not participate in the NANP.\n\nThe concepts of the NANP were devised in the 1940s in Operator Toll Dialing on the basis of the General Toll Switching Plan by the American Telephone and Telegraph Company (AT&T) for the Bell System and the independent telephone companies in North America. The first task was to unify the diverse local telephone numbering plans that had been established during the preceding decades, with the goal to speed call completion times and decrease the costs for long-distance calling, by reducing manual labor by switchboard operators. Eventually, it prepared the continent for direct-dialing of long-distance calls by customers, first possible in 1951, which expanded across the nation during the decades following. AT&T continued to administer the continental numbering plan and the technical infrastructure until the end of the Bell System, when operation was delegated to the North American Numbering Plan Administration (NANPA), a service that has been procured from the private sector by the Federal Communications Commission (FCC) in the United States."
     },
     {
       "id": "11-10-1948-3a7b8f36",
@@ -954,7 +1034,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Shigesato Itoi (糸井 重里, Itoi Shigesato; born November 10, 1948) is a Japanese copywriter, essayist, lyricist, game designer, and actor. Itoi is the editor-in-chief of his website and company Hobo Nikkan Itoi Shinbun (\"Almost Daily Itoi Newspaper\") where he is currently the chairman and CEO.\n\nHe is best known outside Japan for his work on Nintendo's Mother series of games, a series in which he co-owns with the game company, as well as his self-titled bass fishing video game."
     },
     {
       "id": "11-10-1945-6c8233fc",
@@ -975,7 +1057,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "The Battle of Surabaya (Javanese: ꦦꦺꦂꦠꦺꦩ꧀ꦥꦸꦫꦤ꧀ ꦯꦸꦫꦧꦪ; Indonesian: Pertempuran Surabaya) was a major battle in the Indonesian National Revolution fought between regular infantry and militia of the Indonesian nationalist movement and British and British Indian troops against the re-imposition of Dutch colonial rule. The peak of the battle was in November 1945, and was the largest single battle of the revolution and became a national symbol of Indonesian resistance. Considered a heroic effort by Indonesians, the battle helped galvanise Indonesian and international support for Indonesian independence. 10 November is celebrated annually as Heroes' Day (Hari Pahlawan).\n\nBy the time British forces arrived at the end of October 1945, the Pemuda (\"youth\") foothold in Surabaya was described as \"a strong unified fortress\". Fighting broke out on 30 October after the British commander, Brigadier A. W. S. Mallaby was killed in a skirmish. The British retaliated with a coordinated sweep that began on 10 November, under the cover of air attacks. Although the colonial forces largely captured the city in three days, the poorly armed Republicans fought for three weeks, and thousands died as the population fled to the countryside."
     },
     {
       "id": "11-10-1944-039346b4",
@@ -996,7 +1080,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "USS Mount Hood (AE-11) was the lead ship of her class of ammunition ships for the United States Navy in World War II. She was the first ship named after Mount Hood, a volcano in the Cascade Range in the US state of Oregon. On 10 November 1944, shortly after 18 men had departed for shore leave, the rest of the crew were killed when the ship exploded in Seeadler Harbor at Manus Island in Papua New Guinea. The ship was obliterated while also sinking or severely damaging 22 smaller craft nearby."
     },
     {
       "id": "11-10-1944-8ead8107",
@@ -1012,7 +1098,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Askar Akayevich Akayev (born 10 November 1944) is a Kyrgyz former politician who served as President of Kyrgyzstan from 1990 until being overthrown in the March 2005 Tulip Revolution.\n\nAkayev became president of Kyrgyzstan in 1990, a year before the Fall of the Soviet Union, and he remained in his post after Kyrgyzstan became independent. Initially a communist, Akayev promoted privatization in Kyrgyzstan during his presidency.\n\nWhile Kyrgyzstan under his rule was less authoritarian than the other Central Asian states, Akayev still ruled an authoritarian regime. He was re-elected twice in elections widely considered rigged, and faced numerous protests against his rule during the early 2000s."
     },
     {
       "id": "11-10-1942-8a783247",
@@ -1033,7 +1121,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Nazi Germany, officially the German Reich and later the Greater German Reich, was the German state between 1933 and 1945, when Adolf Hitler and the Nazi Party controlled the country, transforming it into a totalitarian dictatorship. The Third Reich, meaning \"Third Empire\", was the Nazi claim that Nazi Germany was the successor to the Holy Roman Empire (800–1806) and the German Empire (1871–1918); the Nazis called it the Thousand-Year Reich, but it ended just 12 years later in May 1945, when the Allies defeated Germany and entered Berlin, ending World War II in Europe.\n\nAfter Hitler was appointed Chancellor of Germany in 1933, the Nazi Party began to eliminate political opposition and consolidate power. A 1934 referendum confirmed Hitler as sole Führer (leader). Power was centralised in Hitler's person, and his word became the highest law. The government was not a coordinated, cooperating body, but rather a collection of factions struggling to amass power. To address the Great Depression, the Nazis used heavy military spending, extensive public works projects, including the Autobahnen (motorways), and a massive secret rearmament programme, forming the Wehrmacht (armed forces), all financed by deficit spending. The return to economic stability and end of mass unemployment boosted the regime's popularity."
     },
     {
       "id": "11-10-1942-fdaed658",
@@ -1049,7 +1139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Hans-Rudolf Merz (born 10 November 1942) is a Swiss politician who served as President of Switzerland in 2009. He concurrently served as a member of the Federal Council from 2004 to 2010 for the Free Democratic Party (since 2009 The Liberals).\n\nBorn in Herisau, Switzerland, into an industrial family, Merz graduated from the University of St. Gallen with a Doctorate in economics in 1971. Upon graduation he worked for various banks as well as consultant in emerging countries before entering politics.\n\nDuring his tenure in the Swiss government he was mostly associated with the Swiss Banking Secrecy and the tax dispute with the U.S. (UBS affair) as well as the Libya-Switzerland relations, after the crisis stemmed from the arrest of Hannibal Gaddafi, son of Muammar Gaddafi."
     },
     {
       "id": "11-10-1940-34042f8b",
@@ -1070,7 +1162,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "David Edward Sutch (10 November 1940 – 16 June 1999), known as Screaming Lord Sutch, was an English rock and roll musician and perennial parliamentary candidate.\n\nHe was the founder of the Official Monster Raving Loony Party and served as its leader from 1983 to 1999, during which time he stood in numerous parliamentary elections. He holds the record for contesting the most Parliamentary elections: 39 between 1963 and 1997. As a singer, he variously worked with Keith Moon, Jeff Beck, Jimmy Page, Ritchie Blackmore, Charlie Watts, John Bonham, Noel Redding, Mitch Mitchell and Nicky Hopkins, and is known for his recordings with Joe Meek, including \"Jack the Ripper\" (1963)."
     },
     {
       "id": "11-10-1939-6ff488bf",
@@ -1091,7 +1185,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Frans Eemil Sillanpää (16 September 1888 – 3 June 1964) was a Finnish writer. In 1939, he became the first Finnish writer to be awarded the Nobel Prize for Literature \"for his deep understanding of his country's peasantry and the exquisite art with which he has portrayed their way of life and their relationship with Nature\"."
     },
     {
       "id": "11-10-1938-4dd3de6e",
@@ -1112,7 +1208,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Mustafa Kemal Atatürk (c. 1881 – 10 November 1938) was a Turkish field marshal and revolutionary statesman who was the founder of the Republic of Turkey and served as its first president from 1923 until his death in 1938. He led sweeping reforms, turning Turkey into an industrialising nation. Ideologically a republican, secularist, and nationalist, his policies and socio-political theories became known as Kemalism. Atatürk's personality cult and the Kemalist historiography developed around it have had significant and ongoing influences on Turkey's political culture and historical narrative.\n\nBorn in Salonica in the Ottoman Empire, Atatürk was early on persecuted for agitating against Sultan Abdul Hamid II's autocracy, joining opposition movements like the Committee of Union and Progress and the Young Turks. He participated in the Young Turk Revolution and the 31 March Incident. His early military career saw him involved in the Italo-Turkish and Balkan Wars. He rose to prominence with his role in the Defence of Gallipoli during World War I. Following his country's defeat after the war, in the Turkish War of Independence he directed the Turkish National Movement in a nationalist resistance against Turkey's partition among the victorious Allied powers."
     },
     {
       "id": "11-10-1935-8232117e",
@@ -1133,7 +1231,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Igor Dmitriyevich Novikov (Russian: И́горь Дми́триевич Но́виков; born November 10, 1935) is a Russian theoretical astrophysicist and cosmologist. Novikov put forward the idea of white holes in 1964. He also formulated the Novikov self-consistency principle in the mid-1980s, a contribution to the theory of time travel.\n\nNovikov moved to Copenhagen, Denmark, where he worked and taught at the Niels Bohr Institute. He returned to Russia in 2001."
     },
     {
       "id": "11-10-1928-31bdfc02",
@@ -1154,7 +1254,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Ennio Morricone (10 November 1928 – 6 July 2020) was an Italian composer, orchestrator, conductor, trumpeter, and pianist who wrote music in a wide range of styles. With more than 400 scores for cinema and television, as well as more than 100 classical works, Morricone is widely considered one of the greatest and most prolific film composers of all time. He received numerous accolades throughout his career, including two Academy Awards, three Grammy Awards, three Golden Globes, six BAFTAs, ten David di Donatello, eleven Nastro d'Argento, two European Film Awards, the Golden Lion Honorary Award, and the Polar Music Prize.\n\nHis filmography includes more than 70 award-winning films, all of Sergio Leone's films from A Fistful of Dollars on, all of Giuseppe Tornatore's films since Cinema Paradiso, Dario Argento's Animal Trilogy, as well as The Battle of Algiers (1966), 1900 (1976), La Cage aux Folles (1978), Le Professionnel (1981), The Thing (1982), The Key (1983) by Tinto Brass and Tie Me Up! Tie Me Down! (1989). He received the Academy Award for Best Original Score nominations for Days of Heaven (1978), The Mission (1986), The Untouchables (1987), Bugsy (1991), Malèna (2000) and The Hateful Eight (2015), winning for the last. He won the Academy Honorary Award in 2007."
     },
     {
       "id": "11-10-1927-e7bca538",
@@ -1175,7 +1277,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Sohei Miyashita (宮下 創平, Miyashita Sohei; 10 November 1927 – 7 October 2013) was a Japanese politician who served as Minister of Health and Welfare from 1998 to 1999, Director-General of the Environmental Agency from 1994 to 1995 and Director-General of the Defense Agency from 1991 to 1992.\n\nA member of the Liberal Democratic Party, Miyashita served in the House of Representatives from 1979 to 2003."
     },
     {
       "id": "11-10-1919-fcaaff71",
@@ -1196,7 +1300,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Michael Strank (born Mykhal Strenk; November 10, 1919 – March 1, 1945) was a United States Marine Corps sergeant who was killed in action during the Battle of Iwo Jima in World War II. He was one of the Marines who raised the second U.S. flag on Mount Suribachi on February 23, 1945, as shown in the iconic photograph Raising the Flag on Iwo Jima by photographer Joe Rosenthal. Of the six Marines depicted in the photo, Strank and Ira Hayes were the only ones to be correctly identified from the beginning; the others were either assigned the wrong locations (Franklin Sousley), or were given the names of Marines who were not in the photo.\n\nThe first flag raised over Mount Suribachi at the south end of Iwo Jima was deemed too small. Later that day, Strank, a rifle company squad leader in the 5th Marine Division, was ordered up the mountain with three Marines to raise a larger flag. The photograph of the second flag-raising became famous and was widely reproduced. The second flag raising was also filmed in color. Before Iwo Jima, Strank served with the Marine Raiders in the Battle of Bougainville.\n\nThe Marine Corps War Memorial in Arlington, Virginia, was modeled after Rosenthal's photograph of six Marines raising the second flag on Iwo Jima."
     },
     {
       "id": "11-10-1919-98ad388c",
@@ -1217,7 +1323,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Mikhail Timofeyevich Kalashnikov (10 November 1919 – 23 December 2013) was a Soviet and Russian lieutenant general, inventor, military engineer, writer, and small arms designer. He is most famous for developing the AK-47 assault rifle and its improvements, the AKM and AK-74, as well as the RPK light machine gun and PK machine gun.\n\nKalashnikov was, according to himself, a self-taught tinkerer who combined innate mechanical skills with the study of weaponry to design arms that achieved battlefield ubiquity. Even though Kalashnikov felt sorrow at the weapons' uncontrolled distribution, he took pride in his inventions and in their reputation for reliability, emphasizing that his rifle is \"a weapon of defense\" and \"not a weapon for offense\"."
     },
     {
       "id": "11-10-1919-3964c8ea",
@@ -1238,7 +1346,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Moïse Kapenda Tshombe (sometimes written Tshombé; 10 November 1919 – 29 June 1969) was a Congolese businessman and politician. He served as the president of the secessionist State of Katanga from 1960 to 1963 and as prime minister of the Democratic Republic of the Congo from 1964 to 1965.\n\nTshombe was born to an aristocratic Lunda family and ran several businesses in Katanga Province before becoming involved in politics, cofounding the pro-Western, anti-communist CONAKAT party in 1958 and advocating for autonomy for Katanga province. Following the country's accession to independence in June 1960, Tshombe became president of the autonomous province, and soon came into conflict with the central government's leftist prime minister, Patrice Lumumba. Accusing Lumumba of communist sympathies, Tshombe declared Katanga's independence as the breakaway State of Katanga, becoming a major actor of the Congo Crisis. Following Lumumba's overthrow and execution by Tshombe's supporters in 1961, the Katanga rebellion was suppressed in 1963, forcing Tshombe into exile.\n\nThe following year, he was made prime minister of the country as part of a new coalition government against the Simba rebellion by Lumumba's supporters. In 1965, he founded the CONACO alliance, which comfortably won the March and April general elections."
     },
     {
       "id": "11-10-1918-3c812acd",
@@ -1259,7 +1369,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "North Sydney is a former town and current community in Nova Scotia's Cape Breton Regional Municipality.\n\nLocated on the north side of Sydney Harbour, along the eastern coast of Cape Breton Island, North Sydney is an important port in Atlantic Canada, serving as the western terminus of the Marine Atlantic ferry service. It acts as the marine link for the Trans-Canada Highway to Newfoundland and is often termed \"The Gateway To Newfoundland\" for that reason.\n\nMarine Atlantic ferries currently operate from North Sydney's terminal to the ports of Channel-Port aux Basques and Argentia. The Crown Corporation is one of the largest employers in the area."
     },
     {
       "id": "11-10-1918-20a0fe88",
@@ -1280,7 +1392,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Ernst Otto Fischer (10 November 1918 – 23 July 2007) was a German chemist who won the Nobel Prize for pioneering work in the area of organometallic chemistry."
     },
     {
       "id": "11-10-1909-df1dc2ef",
@@ -1296,7 +1410,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Paweł Jasienica was the pen name of Leon Lech Beynar (10 November 1909 – 19 August 1970), a Polish historian, journalist, essayist and soldier.\n\nDuring World War II, Jasienica (then, Leon Beynar) fought in the Polish Army, and later, the Home Army resistance. Near the end of the war, he was also working with the anti-Soviet resistance, which later led to him taking up a new name, Paweł Jasienica, to hide from the communist government of the People's Republic of Poland. He was associated with the Tygodnik Powszechny weekly and several other newspapers and magazines. He is best known for his 1960s books on Polish history—on the Kingdom of Poland under the Piast dynasty, the Jagiellon dynasty, and the elected kings of the Polish–Lithuanian Commonwealth. Those books, still popular, played an important role in popularizing Polish history among several generations of readers.\n\nJasienica became an outspoken critic of the censorship in the People's Republic of Poland, and as a notable dissident, he was persecuted by the government. He was subject to significant invigilation (oversight) by the security services, and his second wife was in fact an agent of the communist secret police. For a brief period marking the end of his life, his books were prohibited from being distributed or printed."
     },
     {
       "id": "11-10-1908-54553f8f",
@@ -1317,7 +1433,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Charles Cecil Ingersoll Merritt VC, ED (10 November 1908 – 12 July 2000) was a Canadian recipient of the Victoria Cross for his actions during the Dieppe Raid in 1942. Later he served as Member of Parliament."
     },
     {
       "id": "11-10-1895-107a337c",
@@ -1338,7 +1456,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "John Knudsen Northrop (November 10, 1895 – February 18, 1981) was an American aircraft industrialist and designer who founded the Northrop Corporation in 1939.\n\nHis career began in 1916 as a draftsman for Loughead Aircraft Manufacturing Company (founded 1912). He joined the Douglas Aircraft Company in 1923 and worked on the Douglas World Cruiser, where in time he became a project engineer. In 1927 he joined the Lockheed Corporation, where he was a chief engineer on the Lockheed Vega transport. He left in 1929 to found Avion Corporation, which he sold in 1930. Two years later, he founded the Northrop Corporation. This firm became a subsidiary of Douglas Aircraft in 1939, so he co-founded a second company named Northrop."
     },
     {
       "id": "11-10-1888-7d7ca5ea",
@@ -1359,7 +1479,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Andrei Nikolayevich Tupolev (Russian: Андрей Николаевич Туполев; 10 November [O.S. 29 October] 1888 – 23 December 1972) was a Russian and later Soviet aeronautical engineer known for his pioneering aircraft designs as the director of the Tupolev Design Bureau.\n\nTupolev was an early pioneer of aeronautics in Russia and served as a protégé of Nikolay Zhukovsky. Tupolev designed or oversaw the design of more than 100 types of civilian and military aircraft in the Soviet Union over 50 years, some of which set 78 world records. Tupolev produced many notable designs such as the Tu-2, Tu-16, Tu-95, and Tu-104, and the reverse engineered Tu-4.\n\nTupolev was highly honoured in the Soviet Union and awarded various titles and honours including the Hero of Socialist Labor three times, Order of Lenin eight times, Order of the Red Banner of Labour two times, made an academician of the Russian Academy of Sciences in 1953, and a Colonel-General of the Soviet Air Force in 1968. Tupolev was also honoured outside the Soviet Union as an honorary member of the British Royal Aeronautical Society and the American Institute of Aeronautics and Astronautics in recognition of his work. In 2018, Vnukovo International Airport was formally renamed to Vnukovo Andrei Tupolev International Airport in his honour."
     },
     {
       "id": "11-10-1879-0d5ab53b",
@@ -1380,7 +1502,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Patrick Henry Pearse (also known as Pádraig or Pádraic Pearse; Irish: Pádraig Anraí Mac Piarais; 10 November 1879 – 3 May 1916) was an Irish teacher, barrister, poet, writer, nationalist, republican political activist and revolutionary who was one of the leaders of the Easter Rising in 1916. Following his execution along with 15 others, Pearse came to be seen by many as the embodiment of the rebellion."
     },
     {
       "id": "11-10-1873-79212105",
@@ -1401,7 +1525,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Maria Jane Williams (1795 – 10 November 1873) was a 19th-century Welsh musician and folklorist born at Aberpergwm House, Glynneath in the historic county of Glamorganshire, South Wales. She was the second daughter of Rees Williams of Aberpergwm in the Vale of Neath and Ann Jenkins of Fforest, Ystradfellte and the sister of William Williams, her eldest briother, who was the first to suggest the formation of a Welsh Manuscripts Society. From an early age Williams displayed she displayed an extraordinary talent for music. She won several Eisteddfodic prizes. However, perhaps she is most highly regarded for her book The Ancient National Airs of Gwent and Morgannwg which rescued many Welsh songs from obscurity, including Y Deryn Pur (The Gentle Bird) and Y Ferch o'r Sger (The Maid of Sker)."
     },
     {
       "id": "11-10-1871-e9086ff4",
@@ -1422,7 +1548,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Sir Henry Morton Stanley (born John Rowlands; 28 January 1841 – 10 May 1904) was a Welsh-American explorer, journalist, soldier, colonial administrator, author, and politician famous for his exploration of Central Africa and search for missionary and explorer David Livingstone. Besides his discovery of Livingstone, he is mainly known for his search for the sources of the Nile and Congo rivers, the work he undertook as an agent of King Leopold II of the Belgians that enabled the occupation of the Congo Basin region, and his command of the Emin Pasha Relief Expedition. He was knighted in 1897, and served in Parliament as a Liberal Unionist member for Lambeth North from 1895 to 1900.\n\nMore than a century after his death, Stanley's legacy remains the subject of enduring controversy. Although he personally had high regard for many of the native African people who accompanied him on his expeditions, the exaggerated accounts of corporal punishment and brutality in his books fostered a public reputation as a hard-driving, cruel leader, in contrast to the supposedly more humanitarian Livingstone. His contemporary image in Britain suffered from the perception that he was American. In the 20th century, his reputation was also seriously damaged by his role in establishing the Congo Free State for King Leopold II."
     },
     {
       "id": "11-10-1868-32866ce7",
@@ -1443,7 +1571,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Gichin Funakoshi (船越 義珍, Funakoshi Gichin; November 10, 1868 – April 26, 1957) was the founder of Shotokan karate. He is known as a \"father of modern karate\". Following the teachings of Anko Itosu and Anko Asato, he was one of the Okinawan karate masters who introduced karate to the Japanese mainland in 1922, following its earlier introduction by his teacher Itosu. He taught karate at various Japanese universities and became honorary head of the Japan Karate Association upon its establishment in 1949. In addition to being a karate master, Funakoshi was an avid poet and philosopher. His son, Gigō Funakoshi, is widely credited with developing the foundation of the modern karate Shotokan style."
     },
     {
       "id": "11-10-1865-330b904d",
@@ -1464,7 +1594,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Henry Wirz (born Hartmann Heinrich Wirz; November 25, 1823 – November 10, 1865) was a Confederate States Army officer and convicted war criminal best known for commanding Andersonville Prison during the American Civil War. Born in Zurich, Switzerland, Wirz immigrated to the United States in 1849 after being exiled from the canton of Zurich following a conviction of embezzlement and fraud. He worked in a Massachusetts factory for five years before moving south to Kentucky to begin a career in medicine; specializing in homeopathy, Wirz divided his time between the two states. In 1854, he moved to Louisiana with his new wife and her two daughters, working as an overseer on a slave plantation.\n\nWhen the Civil War broke out in 1861, Wirz enlisted in the Confederate army. In 1862, he was promoted to captain and placed in charge of managing Confederate prisoner-of-war camps. Two years later, he was made commandant of the newly-built Camp Sumter, where approximately 45,000 Union prisoners of war were kept and nearly 13,000 Union prisoners died during the camp's 14-month existence. Following the Confederate defeat in 1865, Wirz was arrested and tried by the U.S. government on charges of mistreating and murdering Union POWs in the camp. Found guilty of conspiracy and murder, he was executed by hanging in the Old Capitol Prison."
     },
     {
       "id": "11-10-1865-c5ce629c",
@@ -1485,7 +1617,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Henry Wirz (born Hartmann Heinrich Wirz; November 25, 1823 – November 10, 1865) was a Confederate States Army officer and convicted war criminal best known for commanding Andersonville Prison during the American Civil War. Born in Zurich, Switzerland, Wirz immigrated to the United States in 1849 after being exiled from the canton of Zurich following a conviction of embezzlement and fraud. He worked in a Massachusetts factory for five years before moving south to Kentucky to begin a career in medicine; specializing in homeopathy, Wirz divided his time between the two states. In 1854, he moved to Louisiana with his new wife and her two daughters, working as an overseer on a slave plantation.\n\nWhen the Civil War broke out in 1861, Wirz enlisted in the Confederate army. In 1862, he was promoted to captain and placed in charge of managing Confederate prisoner-of-war camps. Two years later, he was made commandant of the newly-built Camp Sumter, where approximately 45,000 Union prisoners of war were kept and nearly 13,000 Union prisoners died during the camp's 14-month existence. Following the Confederate defeat in 1865, Wirz was arrested and tried by the U.S. government on charges of mistreating and murdering Union POWs in the camp. Found guilty of conspiracy and murder, he was executed by hanging in the Old Capitol Prison."
     },
     {
       "id": "11-10-1861-05bdb176",
@@ -1506,7 +1640,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Robert Thorburn Ayton Innes FRSE FRAS (10 November 1861 – 13 March 1933) was a British-born South African astronomer best known for discovering Proxima Centauri in 1915, and numerous binary stars. He was also the first astronomer to have seen the Great January Comet of 1910, on 12 January. He was the founding director of a meteorological observatory in Johannesburg, which was later converted to an astronomical observatory and renamed to Union Observatory. He was the first Union Astronomer. Innes House, designed by Herbert Baker, built as his residence at the observatory, today houses the South African Institute of Electrical Engineers."
     },
     {
       "id": "11-10-1845-a4ce1557",
@@ -1527,7 +1663,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Sir John Sparrow David Thompson (November 10, 1845 – December 12, 1894) was the fourth prime minister of Canada, serving from 1892 until his death in 1894. He had previously been fifth premier of Nova Scotia for a brief period in 1882. He is the only post-Confederation provincial premier to become prime minister, as of 2026.\n\nThompson was born in Halifax, Nova Scotia. He trained as a lawyer and was called to the bar in 1865. Thompson was elected to the Nova Scotia House of Assembly in 1877 as a representative of the Conservative Party. He became the provincial attorney general the following year, in Simon Holmes's government, and replaced Holmes as premier in 1882. However, he served for only two months before losing the 1882 general election to the Liberal Party. After losing the premiership, he accepted an appointment to the Nova Scotia Supreme Court.\n\nIn 1885, Thompson entered federal politics at the personal request of Prime Minister John A. Macdonald, becoming Minister of Justice. In that role he was the driving force behind the enactment of the Criminal Code. Thompson became prime minister in 1892, following the retirement of John Abbott. He was the first Roman Catholic to hold the position. On a trip to England in 1894, Thompson unexpectedly suffered a heart attack and died, aged 49."
     },
     {
       "id": "11-10-1810-1d4b1671",
@@ -1548,7 +1686,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "George Jennings (10 November 1810 – 17 April 1882) was an English sanitary engineer and plumber who invented the first public flush toilets. These were first showcased at the Great Exhibition in 1851, and such was the popularity of his invention the first public toilets opened in 1852 and were known as ‘Public Waiting Rooms'.\n\nJosiah George Jennings was born on 10 November 1810 in Eling, at the edge of the New Forest in Hampshire. He was the eldest of seven children of Jonas Joseph Jennings and Mary Dimmock. He was educated at the local school run by his uncle-in-law Joshua Withers. At 14, after his father's death he was apprenticed to his grandfather's glass and lead merchandising business, before moving to his uncle John Jennings's plumbing business at Southwick, Southampton. In 1831 he became a plumber with Messrs. Lancelot Burton of Newcastle Street, London where his father had been a foreman before him.\n\nHe married twice, having four children by his first wife, Mary Ann Gill, who died in 1844, aged 31. He remarried Sophia Budd (aged 16) some 14 years later, and had 11 children with her. One of these was Mabel Jennings, who married the English organist and composer Basil Harwood. In 1838, Jennings set up his own business in Paris Street, Lambeth (later moving to Great Charlotte Street, Blackfriars), when he received an inheritance from his grandmother, Anne Jennings."
     },
     {
       "id": "11-10-1808-a4032f6a",
@@ -1569,7 +1709,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "General Guy Carleton, 1st Baron Dorchester, (3 September 1724 – 10 November 1808), known between 1776 and 1786 as Sir Guy Carleton, was a British Army officer and colonial administrator. He twice served as governor of the Province of Quebec, from 1768 to 1778, concurrently serving as Governor General of the Canadas in that time, and again from 1785 to 1795. The title Baron Dorchester was created on 21 August 1786.\n\nHe commanded British troops in the American Revolutionary War, first leading the defence of Quebec during the 1775 rebel invasion, and the 1776 counteroffensive that drove the rebels from the province. In 1782 and 1783, he led as the commander-in-chief of all British forces in North America. In this capacity he was notable for carrying out the Crown's promise of freedom to slaves who joined the British, and he oversaw the evacuation of British forces, Loyalists, and more than 3,000 freedmen from New York City in 1783 to transport them to a British colony. Toward this end, Carleton assigned Samuel Birch to create the Book of Negroes.\n\nThe military and political career of his younger brother, Thomas Carleton, was interwoven with his own, and Thomas served under him in the Canadas."
     },
     {
       "id": "11-10-1793-fc98a530",
@@ -1590,7 +1732,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "The Cult of Reason (French: Culte de la Raison) was France's first established state-sponsored atheistic religion, intended as a replacement for Christianity during the French Revolution. After holding sway for barely a year, in 1794 it was officially replaced by the rival deistic Cult of the Supreme Being, promoted by Robespierre. Both cults were officially banned in 1802 by Napoleon Bonaparte with his Law on Cults of 18 Germinal, Year X."
     },
     {
       "id": "11-10-1779-113dc3a6",
@@ -1611,7 +1755,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Anne-Marie Javouhey, SJC (November 10, 1779 – July 15, 1851) was a French nun who founded the Sisters of Saint Joseph of Cluny. She is venerated in the Roman Catholic Church. She is known as the Liberator of the Slaves in the New World, and as the mother of the town of Mana, French Guiana."
     },
     {
       "id": "11-10-1775-ac1f5e27",
@@ -1632,7 +1778,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The United States Marine Corps (USMC), also referred to as the United States Marines or simply the Marines, is the naval infantry service branch of the United States Armed Forces. The service is responsible for conducting expeditionary and amphibious warfare through combined arms, implementing its own infantry, artillery, aerial, and special operations forces. The U.S. Marine Corps is a part of the United States Department of Defense and is one of the six armed forces of the United States and one of the eight uniformed services of the United States.\n\nThe Marine Corps has legally been part of the United States Department of the Navy since 30 June 1834, along with its sister service, the United States Navy, though it has been under the de facto direction of the Navy Department since its establishment. The USMC operates installations on land and aboard sea-going amphibious warfare ships around the world. Several of the Marines' tactical aviation squadrons, primarily Marine Fighter Attack squadrons, are embedded in Navy carrier air wings and operate from aircraft carriers. These comprise the bulk of the US military's V/STOL aircraft, with 313 V-22 Ospreys, 183 F-35B Lightning IIs, and 78 AV-8B Harrier IIs as of 2025."
     },
     {
       "id": "11-10-1766-561de4c0",
@@ -1653,7 +1801,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "New Jersey is a state located in both the Mid-Atlantic and Northeastern regions of the United States. Located at the geographic hub of the heavily urbanized Northeast megalopolis, it is bordered to the northwest, north, and northeast by New York State; on its east, southeast, and south by the Atlantic Ocean; on its west by the Delaware River and Pennsylvania; and on its southwest by Delaware Bay and Delaware. At 7,354 square miles (19,050 km2), New Jersey is the fifth-smallest U.S. state by land area. According to a 2025 U.S. Census Bureau estimate, it is the 11th-most populous state, with over 9.5 million residents, its highest estimated count ever. The state capital is Trenton, and the state's most populous city is Newark. New Jersey is the most densely populated U.S. state, and is the only U.S. state in which every county is deemed urban by the U.S. Census Bureau.\n\nNew Jersey was first inhabited by Paleo-Indians as early as 13,000 BC. The Lenape were the dominant Indigenous group when Europeans arrived in the early 17th century, and they were subdivided into dialectal groups such as the Munsee, in the north, and the Unami and the Unalachtigo, elsewhere. Dutch and Swedish colonists founded the first European settlements in the state, with the British later seizing control of the region and establishing the Province of New Jersey, named after the Channel Island of Jersey."
     },
     {
       "id": "11-10-1764-3e7b5b99",
@@ -1674,7 +1824,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Andrés Manuel del Río y Fernández (10 November 1764 – 23 March 1849) was a Spanish scientist, naturalist and engineer who discovered compounds of vanadium in 1801. He proposed that the element be given the name panchromium, or later, erythronium, but his discovery was not credited at the time, and his names were not used."
     },
     {
       "id": "11-10-1735-1c23afd5",
@@ -1695,7 +1847,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Granville Sharp (10 November 1735 – 6 July 1813) was an English scholar, philanthropist and one of the first campaigners for the abolition of the slave trade in Britain. Born in Durham, he initially worked as a civil servant in the Board of Ordnance. His involvement in abolitionism began in 1767 when he defended a severely injured enslaved person from Barbados in a legal case against his master. Increasingly devoted to the cause, he continually sought test cases against the legal justifications for slavery, and in 1769 he published the first tract in England that explicitly attacked the concept of slavery.\n\nGranville Sharp's efforts culminated in 1772 when he was instrumental in securing Lord Mansfield's ruling in Somerset v Stewart, which held that slavery had no basis in English law. In 1787, Sharp and Thomas Clarkson founded the Society for Effecting the Abolition of the Slave Trade. The continuing campaigns of Sharp, Clarkson and William Wilberforce led to the abolition of slave trade through the Slave Trade Act 1807. Sharp died in 1813, two decades before the Slavery Abolition Act 1833, which abolished slavery in most of the British Empire.\n\nIn addition to his abolitionist cause, Sharp also championed the creation of a free colony in Sierra Leone, which encouraged black people in Britain to settle in west Africa."
     },
     {
       "id": "11-10-1702-f19ca7a8",
@@ -1716,7 +1870,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "James Moore Sr. (c. 1640 – c. 1706) was a military officer and colonial administrator who served as the governor of Carolina from 1700 to 1703. He is best known for leading several invasions of Spanish Florida during Queen Anne's War, including attacks in 1704 and 1706 which wiped out most of the Spanish missions in Florida. He captured and brought back to Carolina as slaves thousands of Apalachee."
     },
     {
       "id": "11-10-1674-ed8a6bdc",
@@ -1737,7 +1893,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "The Third Anglo-Dutch War, began on 27 March 1672, and concluded on 19 February 1674. A naval conflict between the Dutch Republic and England, in alliance with France, it is considered a related conflict of the wider 1672 to 1678 Franco-Dutch War.\n\nIn the 1670 Secret Treaty of Dover, Charles II of England agreed to support an attack by Louis XIV of France on the Dutch Republic. By doing so, Louis hoped to gain control of the Spanish Netherlands, while Charles sought to restore the damage to his prestige caused by the 1667 Raid on the Medway. Under the treaty, Charles also received secret payments which he hoped would make him financially independent of Parliament.\n\nThe French offensive in May and June 1672 quickly overran most of the Republic, with the exception of the core province of Holland, where they were halted by water defences. In early June, the Anglo-French fleet was badly damaged by the Dutch under Michiel de Ruyter at the Battle of Solebay. Shortly thereafter, Johan de Witt resigned as Grand Pensionary, and Charles' nephew William III of Orange was appointed Stadtholder. William rebuffed attempts by Charles to make peace, knowing the French alliance was unpopular in England, while French success brought him support from Emperor Leopold and Spain."
     },
     {
       "id": "11-10-1659-60bca84c",
@@ -1758,7 +1916,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Shivaji I (Shivaji Shahaji Bhonsale, Marathi pronunciation: [ʃiˈʋaːdʑiː ˈbʱosle]; c. 19 February 1630 – 3 April 1680) was an Indian ruler and a member of the Bhonsle dynasty. Shivaji inherited a fiefdom (Marathi: Jagir) from his father who served as a retainer for the Sultanate of Bijapur, which later formed the genesis of the Maratha Kingdom. In 1674, he was formally crowned the Chhatrapati of his realm at Raigad Fort.\n\nShivaji offered passage and his service to the Mughal emperor Aurangzeb to invade the declining Sultanate of Bijapur. After Aurangzeb's departure for the north due to a war of succession, Shivaji conquered territories ceded by Bijapur in the name of the Mughals. Following his defeat at the hands of Jai Singh I in the Battle of Purandar, Shivaji entered into vassalage with the Mughal empire, assuming the role of a Mughal chief. During this time Shivaji also wrote a series of letters apologising to Mughal emperor Aurangzeb for his actions and requested additional honors for his services. He was later conferred with the title of Raja by the emperor. He undertook military expeditions on behalf of the Mughal Empire for a brief duration.\n\nIn 1674, Shivaji was crowned as the king despite opposition from local Brahmins. Shivaji employed people of all castes and religions, including Muslims and Europeans, in his administration and armed forces."
     },
     {
       "id": "11-10-1624-46cd9a38",
@@ -1779,7 +1939,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Henry Wriothesley, 3rd Earl of Southampton, (pronunciation uncertain: \"Rezley\", \"Rizely\" (archaic), (present-day) and have been suggested; 6 October 1573 – 10 November 1624), was the only son of Henry Wriothesley, 2nd Earl of Southampton, and Mary Browne, daughter of the 1st Viscount Montagu. William Shakespeare's two narrative poems, Venus and Adonis and The Rape of Lucrece, were dedicated to Southampton, who is frequently identified as the Fair Youth of Shakespeare's Sonnets."
     },
     {
       "id": "11-10-1599-464620bd",
@@ -1800,7 +1962,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "The Åbo Bloodbath (Swedish: Åbo blodbad; Finnish: Turun verilöyly) of 10 November 1599 was a public execution in the town of Turku (Åbo), Finland, then part of the Kingdom of Sweden, in the context of the war against Sigismund. Sweden was by then in the final phase of a civil war, with one faction supporting King Sigismund III Vasa, who also was King and Grand Duke of Poland–Lithuania, and another faction supporting Duke Charles of Södermanland, the later Charles IX, Sigismund's paternal uncle. After winning the upper hand in the dispute, Charles crushed the last resistance to his rule, particularly in Finland, while Sigismund had already retreated to Poland.\n\nThe forces opposing Charles in Finland were led by Arvid Stålarm and Axel Kurck (Kurk), who both became Charles's prisoners after the surrender of Åbo castle and further strongholds. Together with other prisoners, including two sons of Finland's previous commander, Clas (Klaus) Fleming, they were tried by a jury speedily assembled from Charles' followers, and sentenced to death. Fleming's sons and twelve others were then beheaded in Åbo's Town Hall Square, while Stålarm and Kurck were sent to Linköping where they were tried and condemned again along with other captured opposition leaders. However, Stålarm and Kurck also survived the subsequent Linköping Bloodbath."
     },
     {
       "id": "11-10-1565-7f17dbc9",
@@ -1821,7 +1985,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Robert Devereux, 2nd Earl of Essex (10 November 1565 – 25 February 1601) was an English nobleman, courtier and army officer who was a favourite of Queen Elizabeth I. A prominent figure in late Elizabethan politics, he participated in military campaigns against Spain and Ireland.\n\nA charismatic and ambitious youth, Robert Devereux grew up in a family of courtiers with strong ties to the Queen, who was his first-cousin-twice-removed. Following his father's death in 1576, he succeeded as 2nd Earl of Essex and became a royal ward. He entered court in 1585 as a member of his stepfather Robert Dudley, 1st Earl of Leicester's entourage. Essex rose quickly at court and developed a close personal relationship with the Queen. He played a prominent role in England's military campaigns during the Anglo-Spanish War and Eighty Years' War, including expeditions to Portugal and the Azores, particularly a victory at Cádiz, which gave him celebrity status among the London elite.\n\nTowards the end of the 1590s, Essex's position at court was threatened by Robert Cecil. Essex was appointed Lord Lieutenant of Ireland during the Nine Years' War. Despite considerable resources, his 1599 campaign against the Irish confederacy was a military disaster, ruining his reputation and straining his relationship with the Queen."
     },
     {
       "id": "11-10-1520-2c5889fc",
@@ -1842,7 +2008,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Dorothea of Denmark and Norway (10 November 1520 – 31 May 1580) was a Danish, Norwegian and Swedish princess and an electress of the Palatinate as the wife of Elector Frederick II of the Palatinate. She was a claimant to the Danish, Norwegian and Swedish thrones and titular monarch in 1559–1561."
     },
     {
       "id": "11-10-1483-a5641143",
@@ -1863,7 +2031,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Martin Luther (10 November 1483 – 18 February 1546) was a German priest, theologian, author, hymnwriter, professor, and former Augustinian friar. Luther was the seminal figure of the Protestant Reformation, and his theological beliefs form the basis of Lutheranism. He is considered one of the most influential figures in Western and Christian history.\n\nBorn in Eisleben, Luther was ordained to the priesthood in 1507. He came to reject various teachings and practices of the Roman Catholic Church, in particular the view on indulgences and papal authority. Luther initiated an international debate on these in works like his Ninety-five Theses, which he authored in 1517. In 1520 Pope Leo X demanded that Luther renounce all of his writings, and when Luther refused to do so, excommunicated him in January 1521. Later that year the Holy Roman Emperor, Charles V, condemned Luther as an outlaw at the Diet of Worms. At the time of Luther's death in 1546, his excommunication was still in effect.\n\nLuther taught that justification is not earned by any human acts or intents or merit. He preached it instead is received only as the free gift of God's grace through the believer's faith in Jesus. Luther held that good works were a necessary fruit of living faith, part of the process of sanctification."
     },
     {
       "id": "11-10-1444-08b8052f",
@@ -1884,7 +2054,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "The Battle of Varna took place on 10 November 1444 near Varna in what is today eastern Bulgaria. The Ottoman army under former sultan Murad II (who had abdicated earlier that year) defeated the Crusaders commanded by King Władysław III of Poland and Hungary, John Hunyadi (acting as commander of the combined Christian forces) and Mircea II of Wallachia. It was the final battle of the unsuccessful Crusade of Varna, a last-ditch effort to prevent further Ottoman expansion into the Balkans."
     },
     {
       "id": "11-10-1293-d33c13cc",
@@ -1905,7 +2077,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Raden Wijaya (Rāden Wijaya, also spelt Vijaya) alias Nararya Sangramawijaya (Regnal name Kertarajasa Jayawardhana) was a Javanese prince and the founder of the Majapahit Empire, which ruled Java and much of the Nusantara spanning both Asia and Oceania until the 16th century. His rule was marked by the victory against the army and the Mongol navy of Kublai Khan's Yuan dynasty.\n\nHis reign lasted from 1292 to his death in 1309. The history of his founding of Majapahit was written in several records, including Pararaton and Negarakertagama."
     },
     {
       "id": "11-10-1202-f25d286f",
@@ -1926,7 +2100,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Fourth Crusade (1202–1204) was a Latin Christian armed expedition called by Pope Innocent III. The stated intent of the expedition was to recapture the Muslim-controlled city of Jerusalem, by first defeating the powerful Egyptian Ayyubid Sultanate. However, a sequence of economic and political events culminated in the Crusader army's 1202 siege of Zara and the 1204 sack of Constantinople, rather than the conquest of Egypt as originally planned. This led to the partition of the Byzantine Empire by the Crusaders and their Venetian allies, leading to a period known as the Frankokratia (\"Rule of the Franks\" in Greek).\n\nIn 1201, the Republic of Venice contracted with the Crusader leaders to build a dedicated fleet to transport their invasion force. However, the leaders greatly overestimated the number of soldiers who would embark from Venice, since many sailed from other ports, and the army that appeared could not pay the contracted price. In lieu of payment, the Venetian Doge Enrico Dandolo proposed that the Crusaders back him in attacking the rebellious city of Zara (Zadar) on the eastern Adriatic coast. This led in November 1202 to the sack of Zara, the first attack against a Catholic city by a Catholic Crusader army, despite Pope Innocent III's calls for the Crusaders not to attack fellow Christians. The city was then brought under Venetian control."
     },
     {
       "id": "11-10-1160-60bf5393",
@@ -1947,7 +2123,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Maio of Bari (Italian: Maione da Bari) (died 10 November 1160) was the third of the great admirals of Sicily and the most important man in the Norman kingdom of Sicily during the reign of William I (1154–66). Lord Norwich calls him \"one of the most influential statesmen in Europe.\""
     },
     {
       "id": "11-10-937-b41e09e9",
@@ -1968,7 +2146,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "The Five Dynasties and Ten Kingdoms Period (Chinese: 五代十國) was an era of political upheaval and division in Imperial China from 907 to 979 AD. Five dynastic states quickly succeeded one another in the Central Plain, and more than a dozen concurrent dynastic states, of which the most powerful and influential ten were known as the ten kingdoms, were established elsewhere, mainly in South China. It was a prolonged period of multiple political divisions in Chinese imperial history.\n\nTraditionally, the era is seen as beginning with the fall of the Tang dynasty in 907 and reaching its climax with the founding of the Song dynasty in 960. In the following 19 years, Song gradually subdued the remaining states in South China, but the Liao dynasty still remained in China's north (eventually succeeded by the Jin dynasty), and the Western Xia was eventually established in China's northwest.\n\nMany states had been de facto independent long before 907 as the late Tang dynasty's control over its numerous fanzhen officials waned, but the key event was their recognition as sovereign by foreign powers. After the Tang collapsed, several warlords of the Central Plain crowned themselves emperor. During the 70-year period, there was near-constant warfare between the emerging kingdoms and the alliances they formed."
     },
     {
       "id": "11-10-474-959bf6e2",
@@ -1989,7 +2169,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Leo II (Latin: Leo; Ancient Greek: Λέων, Leōn; c. 467 – November 474), called the Younger, briefly reigned as a child emperor of the Eastern Roman Empire from 473 to 474. He was the son of Zeno, the Isaurian general and future emperor, and Ariadne, a daughter of the emperor Leo I (r. 457–474). Leo II was made co-emperor with his grandfather Leo I on 17 November 473, and became sole emperor on 18 January 474 after Leo I died of dysentery. His father Zeno was made co-emperor by the Byzantine Senate on 29 January, and they co-ruled for a short time before Leo II died in late 474. He is sometimes surnamed with the epithet \"the Small\" (Latin: Minor; Ancient Greek: ὁ Μικρός, romanized: o Mikrós), probably to distinguish him from his grandfather and augustus Leo I (Ancient Greek: ὁ Μέγας, romanized: ō Mégas, lit. 'the Great')."
     },
     {
       "id": "11-10-0-afa44ff5",
@@ -2009,7 +2191,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Adalhelm (died c. 910) was the bishop of Séez for twenty-six years starting around 884. He was a Benedictine monk and abbot at the abbey of Anisole.\n\nAdalhelm wrote a life and miracles of Saint Opportuna of Montreuil, Vita et miracula Sanctae Opportunae. It includes an autobiographical account of how he was captured by Vikings in the year of his consecration and sold into slavery. It is the only first-hand account of a Viking slave. He escaped or was redeemed and returned to Séez, where he fulfilled a vow had made by writing the life of Opportuna. The Vita survives only in a 14th-century manuscript and an early modern edition."
     },
     {
       "id": "11-10-0-bf662392",
@@ -2024,7 +2208,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 25
     },
     {
       "id": "11-10-0-e123ff40",
@@ -2044,7 +2229,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Mustafa Kemal Atatürk (c. 1881 – 10 November 1938) was a Turkish field marshal and revolutionary statesman who was the founder of the Republic of Turkey and served as its first president from 1923 until his death in 1938. He led sweeping reforms, turning Turkey into an industrialising nation. Ideologically a republican, secularist, and nationalist, his policies and socio-political theories became known as Kemalism. Atatürk's personality cult and the Kemalist historiography developed around it have had significant and ongoing influences on Turkey's political culture and historical narrative.\n\nBorn in Salonica in the Ottoman Empire, Atatürk was early on persecuted for agitating against Sultan Abdul Hamid II's autocracy, joining opposition movements like the Committee of Union and Progress and the Young Turks. He participated in the Young Turk Revolution and the 31 March Incident. His early military career saw him involved in the Italo-Turkish and Balkan Wars. He rose to prominence with his role in the Defence of Gallipoli during World War I. Following his country's defeat after the war, in the Turkish War of Independence he directed the Turkish National Movement in a nationalist resistance against Turkey's partition among the victorious Allied powers."
     },
     {
       "id": "11-10-0-070b6341",
@@ -2064,7 +2251,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "The militsiya (Russian: Милиция) was the national police service of Russia from the 1990s until 2011, when it was replaced by the Police of Russia."
     },
     {
       "id": "11-10-0-d03f310c",
@@ -2079,7 +2268,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 33
     },
     {
       "id": "11-10-0-b55c24d5",
@@ -2094,7 +2284,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Martinisingen (literally \"Martin singing\" i.e. \"St. Martin Song\") is an old Protestant custom which is found especially in East Friesland, but also on the Lüneburg Heath and in other parts of Northern and Eastern Germany. It also goes under the names of Martini or Martinssingen and the Low German names of Sünnematten or Mattenherrn (today often erroneously corrupted to Matten Matten Mähren). Martinisingen takes place on 10 November (similar to the Catholic Martinssingen on 11 November) with groups of people carrying their lanterns from house to house and singing traditional songs."
     },
     {
       "id": "11-10-0-d87923b6",
@@ -2114,7 +2306,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The United States Marine Corps birthday is an American holiday celebrated every year on November 10 with a traditional ball and cake-cutting ceremony. On that day in 1775, the Continental Marines were established."
     },
     {
       "id": "11-10-0-44f1a235",
@@ -2129,7 +2323,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "World Keratoconus Day is an observance dedicated to keratoconus. It falls on November 10."
     },
     {
       "id": "11-10-0-3e59c8c3",
@@ -2149,7 +2345,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The United Nations Educational, Scientific and Cultural Organization (UNESCO) is a specialized agency of the United Nations (UN) with the aim of promoting world peace and security through international cooperation in education, arts, sciences and culture. It has 194 member states and 11 associate members, as well as partners in the non-governmental, intergovernmental and private sector. Headquartered in Paris, France, UNESCO has 53 regional field offices and 199 national commissions.\n\nUNESCO was founded in 1945 as the successor to the League of Nations' International Committee on Intellectual Cooperation. UNESCO's founding mission, which was shaped by the events of World War II, is to advance peace, sustainable development and human rights by facilitating collaboration and dialogue among nations. It pursues this objective through five major programme areas: education, natural sciences, social/human sciences, culture, and communication/information. UNESCO sponsors projects that improve literacy, provide technical training and education, advance science, protect independent media and press freedom, preserve regional and cultural history, and promote cultural diversity. The organization prominently helps establish and secure World Heritage Sites of cultural and natural importance."
     }
   ]
 }

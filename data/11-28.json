@@ -1,7 +1,7 @@
 {
   "date": "11-28",
   "display_date": "November 28",
-  "last_updated": "2026-11-28T06:06:20Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs",
@@ -12,7 +12,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -39,7 +39,7 @@
       "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -125,7 +125,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86
     },
     {
       "id": "11-28-2020-8e49dc3d",
@@ -146,7 +147,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73
     },
     {
       "id": "11-28-2020-9d6eff44",
@@ -167,7 +169,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80
     },
     {
       "id": "11-28-2016-bae19d4e",
@@ -188,7 +191,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75
     },
     {
       "id": "11-28-2015-1e90a965",
@@ -209,7 +213,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Olene Walker (née Smith; November 15, 1930 – November 28, 2015) was an American politician who served as the 15th governor of Utah from 2003 to 2005, succeeding the governorship after Mike Leavitt's resignation.\n\nA member of the Republican Party, Walker was Utah's first female lieutenant governor of Utah as well the first and currently only female governor.\n\nShe is also the shortest serving Governor of Utah, serving for only a year and two months."
     },
     {
       "id": "11-28-2014-52de3271",
@@ -230,7 +236,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13
     },
     {
       "id": "11-28-2013-5eca15d0",
@@ -251,7 +258,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Mitja Ribičič (19 May 1919 – 28 November 2013) was a Slovenian and Yugoslav communist politician. He was the Prime Minister of Yugoslavia—the only Slovenian to hold the office—from 1969 to 1971."
     },
     {
       "id": "11-28-2005-fcd20619",
@@ -272,7 +281,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Marc Lawrence (born Max Goldsmith; February 17, 1909 – November 28, 2005) was an American actor and director, known for his character roles as gangsters and other underworld types. He appeared in over 200 film, television, and stage productions between 1932 and 2002."
     },
     {
       "id": "11-28-2001-ab6a769d",
@@ -293,7 +304,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25
     },
     {
       "id": "11-28-1993-0db8815b",
@@ -314,7 +326,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54
     },
     {
       "id": "11-28-1990-ad0806b3",
@@ -335,7 +348,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The prime minister of the United Kingdom is the head of government of the United Kingdom. The prime minister advises the sovereign on the exercise of much of the royal prerogative, chairs the Cabinet, and selects its ministers. Modern prime ministers hold office by virtue of their ability to command the confidence of the House of Commons, so they are invariably members of Parliament.\n\nThe office of prime minister is not established by any statute or constitutional document, but exists only by long-established convention, whereby the monarch appoints as prime minister the person most likely to command the confidence of the House of Commons. In practice, this is the leader of the political party that holds the largest number of seats in the Commons. The prime minister is ex officio also First Lord of the Treasury (an office often associated with the premiership between 1721 and 1895, after 1902 always united to it, and, after 1905, an official title of the position), Minister for the Civil Service, the minister responsible for national security, and Minister for the Union. The prime minister's official residence and office is 10 Downing Street in London.\n\nThe power of the prime minister depends on the support of their respective party and on the support of the country at large."
     },
     {
       "id": "11-28-1989-330a0588",
@@ -356,7 +371,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "11-28-1987-e4b44aa9",
@@ -377,7 +394,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72
     },
     {
       "id": "11-28-1983-3da8c064",
@@ -398,7 +416,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Space Shuttle Columbia (OV-102) was a Space Shuttle orbiter manufactured by Rockwell International and operated by NASA. Named after the first American ship to circumnavigate the globe, and the female personification of the United States, Columbia was the first of five Space Shuttle orbiters to fly in space, debuting the Space Shuttle launch vehicle on its maiden flight on April 12, 1981 and becoming the first spacecraft to be re-used after its first flight when it launched on STS-2 on November 12, 1981. As only the second full-scale orbiter to be manufactured after the Approach and Landing Test vehicle Enterprise, Columbia retained unique external and internal features compared with later orbiters, such as test instrumentation and distinctive black chines. In addition to a heavier aft fuselage and the retention of an internal airlock throughout its lifetime, these made Columbia the heaviest of the five spacefaring orbiters: around 1,000 kilograms (2,200 pounds) heavier than Challenger and 3,600 kilograms (7,900 pounds) heavier than Endeavour when originally constructed. Columbia also carried ejection seats based on those from the SR-71 during its first six flights until 1983, and from 1986 onwards carried an imaging pod on its vertical stabilizer."
     },
     {
       "id": "11-28-1980-b72aa723",
@@ -414,7 +434,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The Iran–Iraq War, also called the First Imposed War, Eight-Year War, or Sacred Defense by Iran, began with the Iraqi invasion of Iran in September 1980. After eight years of conflict, both countries accepted a ceasefire deal brokered by the United Nations, which became effective in August 1988. The war caused around 500,000 deaths (excluding numbers from the related Anfal campaign), making it the deadliest conventional war ever fought between regular armies of developing countries.\n\nIn starting the war, the Iraqi government—led by President Saddam Hussein—primarily wanted to prevent Ruhollah Khomeini, Iran's leader following the 1979 Iranian Revolution, from exporting Iran's new state ideology to Iraq. Iraq also feared that Iran, being a theocratic state mostly composed of Shia Muslims, would rally Iraq's Shia majority against the Sunni Muslim-controlled Baʽathist government. Iraq also wished to replace Iran as the main national power in the Persian Gulf. The war followed a long-running history of border disputes between the two states, as a result of which Iraq planned to retake the eastern bank of the Shatt al-Arab river that it had ceded to Iran in the 1975 Algiers Agreement.\n\nThe conflict involved large-scale trench warfare, and deliberate attacks on civilians, including Iraqi chemical attacks."
     },
     {
       "id": "11-28-1979-6b9c0614",
@@ -435,7 +457,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79
     },
     {
       "id": "11-28-1975-a867d210",
@@ -456,7 +479,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49
     },
     {
       "id": "11-28-1975-c3777d54",
@@ -477,7 +501,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Peder Furubotn (29 August 1890 – 28 November 1975) was a Norwegian cabinetmaker, politician for the Communist Party and resistance member during World War II."
     },
     {
       "id": "11-28-1971-3ecec641",
@@ -498,7 +524,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29
     },
     {
       "id": "11-28-1971-b4606c35",
@@ -519,7 +546,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46
     },
     {
       "id": "11-28-1971-5f85c95c",
@@ -540,7 +568,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46
     },
     {
       "id": "11-28-1967-accf5e8a",
@@ -561,7 +590,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90
     },
     {
       "id": "11-28-1967-fa5a7bbd",
@@ -582,7 +612,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "11-28-1966-d4a40dfb",
@@ -603,7 +634,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Michel Micombero (26 August 1940 – 16 July 1983) was a Burundian military officer and politician who ruled the country as de facto military dictator for the decade between 1966 and 1976. He was the last Prime Minister of the Kingdom of Burundi from July to November 1966, and the first President of the country from November 1966 until his overthrow in 1976.\n\nMicombero was an ethnic Tutsi who began his career as an officer in the Burundian military at the time of Burundi's independence in 1962. He studied abroad and was given a ministerial portfolio on his return. He rose to prominence for his role in helping to crush an attempted coup d'état in October 1965 by ethnic Hutu soldiers against the Tutsi-dominated monarchy. In its aftermath, in 1966, Micombero himself instigated two further coups against the monarchy which he perceived as too moderate. The first coup in July installed a new king on the throne, propelling Micombero to the role of prime minister. The second coup in November abolished the monarchy itself, bringing Micombero to power as the first president of the new Republic of Burundi.\n\nMicombero led a one-party state which centralised the country's institutions and adopted a neutral stance in the Cold War."
     },
     {
       "id": "11-28-1965-ca7699ec",
@@ -624,7 +657,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Vietnam, officially the Socialist Republic of Viet Nam (SRV), is a country at the eastern edge of Mainland Southeast Asia. With an area of about 331,000 square kilometres and a population of over 102 million, it is the world's 16th-most populous country. One of two communist states in Southeast Asia, Vietnam is bordered by China to the north, and Laos and Cambodia to the west; it lies along the Gulf of Thailand to the southwest and the South China Sea to the east, where it has shared and disputed maritime borders with other countries. Its capital is Hanoi, while its largest city is Ho Chi Minh City.\n\nVietnam was inhabited by the Paleolithic age, with states established in the first millennium BC on the Red River Delta in modern-day northern Vietnam. The Han dynasty annexed northern and central Vietnam, which were subsequently under Chinese rule from 111 BC until the first dynasty emerged in 939. Successive monarchical dynasties absorbed Chinese influences through Confucianism and Buddhism, and expanded southward to the Mekong Delta, conquering Champa. During most of the 17th and 18th centuries, Vietnam was effectively divided into two domains, Đàng Trong and Đàng Ngoài. The Nguyễn—the last imperial dynasty—surrendered to France in 1883. In 1887, its territory was integrated into French Indochina as three separate regions."
     },
     {
       "id": "11-28-1964-870332bc",
@@ -645,7 +680,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "11-28-1960-2aa72ca7",
@@ -666,7 +703,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43
     },
     {
       "id": "11-28-1960-aba6f70f",
@@ -687,7 +725,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Richard Nathaniel Wright (September 4, 1908 – November 28, 1960) was an American author of novels, short stories, poems, and non-fiction. Much of his literature concerns racial themes, especially related to the plight of African Americans during the late 19th to mid 20th centuries suffering discrimination and violence. His best known works include the novella collection Uncle Tom's Children (1938), the novel Native Son (1940), and the memoir Black Boy (1945). Literary critics believe his work helped change race relations in the United States in the mid-20th century."
     },
     {
       "id": "11-28-1958-6f66edd5",
@@ -708,7 +748,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Chad, officially the Republic of Chad, is a landlocked country in Central Africa. It is bordered by Libya to the north, Sudan to the east, the Central African Republic to the south, Cameroon to the southwest, Nigeria to the southwest (at Lake Chad), and Niger to the west. Chad has a population of 20 million, of which 1.6 million live in the capital and largest city of N'Djamena. With a total area of around 1,300,000 km2 (500,000 sq mi), Chad is the fifth-largest country in Africa and the twentieth largest nation by area.\n\nWith over 200 ethnic and linguistic groups, the official languages are French and Arabic, with French being the lingua franca and language of government and education. Islam (55.1%) and Christianity (41.1%) are the main practiced religions.\n\nBeginning in the 7th millennium BC, humans moved into the Chadian basin in great numbers. By the end of the 1st millennium AD, a series of states and empires had risen and fallen in Chad's Sahelian strip, each focused on controlling the trans-Saharan trade routes that passed through the region. France conquered the territory by 1920 and incorporated it as part of French Equatorial Africa. In 1960, Chad obtained independence under the leadership of François Tombalbaye. Resentment towards his policies in the Muslim north culminated in the eruption of a long-lasting civil war in 1965."
     },
     {
       "id": "11-28-1954-6d7955dd",
@@ -729,7 +771,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Enrico Fermi (29 September 1901 – 28 November 1954) was an Italian and naturalized-American physicist, renowned for being the creator of the world's first artificial nuclear reactor, Chicago Pile-1, and a member of the Manhattan Project. He won the 1938 Nobel Prize in Physics \"for his demonstrations of the existence of new radioactive elements produced by neutron irradiation, and for his related discovery of nuclear reactions brought about by slow neutrons\". He has been called the \"architect of the nuclear age\" and the \"architect of the atomic bomb\". He was one of very few physicists to excel in both theoretical and experimental physics. With his colleagues, Fermi filed several patents related to the use of nuclear power, all of which were taken over by the US government. He made significant contributions to the development of statistical mechanics, quantum theory, and nuclear and particle physics.\n\nFermi's first major contribution involved the field of statistical mechanics. After Wolfgang Pauli formulated his exclusion principle in 1925, Fermi followed with a paper in which he applied the principle to an ideal gas, employing a statistical formulation now known as Fermi–Dirac statistics. Today, particles that obey the exclusion principle are called \"fermions\"."
     },
     {
       "id": "11-28-1953-34d47ac8",
@@ -745,7 +789,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66
     },
     {
       "id": "11-28-1950-2e0884f1",
@@ -766,7 +811,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40
     },
     {
       "id": "11-28-1949-2b095a3c",
@@ -787,7 +833,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76
     },
     {
       "id": "11-28-1948-4960e9b8",
@@ -808,7 +855,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69
     },
     {
       "id": "11-28-1945-1284a37a",
@@ -829,7 +877,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42
     },
     {
       "id": "11-28-1945-92dd0c75",
@@ -850,7 +899,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Dwight Filley Davis Sr. (July 5, 1879 – November 28, 1945) was an American tennis player and politician. He is best remembered as the founder of the Davis Cup international tennis competition. He was the Assistant Secretary of War from 1923 to 1925 and Secretary of War from 1925 to 1929."
     },
     {
       "id": "11-28-1943-474ce90a",
@@ -871,7 +922,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "11-28-1943-4fae386e",
@@ -892,7 +945,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Aleksander Hellat (20 August [O.S. 8 August] 1881, in Tartu – 28 November 1943, in Kemerovo Oblast) was an Estonian politician and a Minister of Foreign Affairs of Estonia. He was a member of the Estonian Social Democratic Workers' Party. After Estonia had been annexed by the Soviet Union, Hellat was arrested in 1940 by the NKVD and deported to a prison camp in Siberia, where he died three years later."
     },
     {
       "id": "11-28-1939-4d9a1c03",
@@ -913,7 +968,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "James Naismith (NAY-smith; November 6, 1861 – November 28, 1939) was a Canadian-American physical educator, physician, Christian chaplain, and sports coach, best known as the inventor of the game of basketball. First developing the game in Canada, he wrote the original basketball rule book after moving to the United States and founded the University of Kansas basketball program in 1898.\n\nNaismith studied and taught physical education at McGill University in Montreal until 1890, before moving later that year to Springfield, Massachusetts, where in 1891 he designed basketball while teaching at the International YMCA Training School. Seven years after inventing basketball, Naismith received his medical degree in Denver in 1898. He then arrived at the University of Kansas, later becoming the Kansas Jayhawks' athletic director and coach. While a coach at Kansas, Naismith coached Phog Allen, who later became the coach at Kansas for 39 seasons, beginning a lengthy coaching tree. Allen went on to coach players including Adolph Rupp and Dean Smith, who themselves coached many notable players and future coaches.\n\nNaismith lived to see basketball adopted as an Olympic demonstration sport in 1904 and as an official event at the 1936 Summer Olympics in Berlin, and to see the birth of the National Invitation Tournament (1938) and the NCAA Tournament (1939)."
     },
     {
       "id": "11-28-1936-007e9ed2",
@@ -934,7 +991,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75
     },
     {
       "id": "11-28-1925-b96bfbf8",
@@ -955,7 +1013,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "11-28-1924-be8b5d3f",
@@ -976,7 +1035,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32
     },
     {
       "id": "11-28-1924-4def1f74",
@@ -997,7 +1057,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21
     },
     {
       "id": "11-28-1920-2277219b",
@@ -1018,7 +1079,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Irish War of Independence (Irish: Cogadh na Saoirse), also known as the Anglo-Irish War or the Tan War, was a guerrilla war fought in Ireland from 1919 to 1921 between the Irish Republican Army (IRA, the army of the Irish Republic) and British forces: the British Army, along with the quasi-military Royal Irish Constabulary (RIC) and its paramilitary forces the Auxiliaries and Ulster Special Constabulary (USC). It was part of the Irish revolutionary period.\n\nIn April 1916, Irish republicans launched the Easter Rising against British rule and proclaimed an Irish Republic. Although it was defeated after a week of fighting, the Rising and the British response led to greater popular support for Irish independence. In the 1918 general election, republican party Sinn Féin won a landslide victory in Ireland. On 21 January 1919 they formed a breakaway government (Dáil Éireann) and declared Irish independence. That day, two RIC officers were killed in the Soloheadbeg ambush by IRA volunteers acting on their own initiative. The conflict developed gradually. For most of 1919, IRA activity involved capturing weaponry and freeing republican prisoners, while the Dáil set about building a state. In September, the British government outlawed the Dáil throughout Ireland, Sinn Féin was proclaimed (outlawed) in County Cork and the conflict intensified."
     },
     {
       "id": "11-28-1919-ace7d8a8",
@@ -1039,7 +1102,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Nancy Witcher Langhorne Astor, Viscountess Astor (19 May 1879 – 2 May 1964) was an American-born British politician who was the first woman seated as a Member of Parliament (MP), serving from 1919 to 1945. Astor was born in Danville, Virginia, and raised in Greenwood, Virginia. Her first marriage, to socialite Robert Gould Shaw II, was unhappy and ended in divorce. She then moved to England and married American-born Englishman Waldorf Astor in 1906.\n\nAfter her second husband succeeded to his father's peerage and entered the House of Lords, she entered politics as a member of the Unionist Party (now the Conservative Party) and, at the by-election caused by his elevation, won his former seat of Plymouth Sutton in 1919, becoming the first woman to sit as an MP in the House of Commons. During her time in Parliament, Astor was an advocate for temperance, welfare, education reform and women's rights. She was also an ardent anti-Catholic and anti-communist, and received criticism for her antisemitism and sympathetic view of Nazism.\n\nAstor served in Parliament until 1945 when she was persuaded to step down, as her outspokenness had made her a political liability in the final years of the Second World War. She retired from politics and largely withdrew from public life following the death of her husband."
     },
     {
       "id": "11-28-1918-478b3861",
@@ -1060,7 +1125,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44
     },
     {
       "id": "11-28-1916-77ba154f",
@@ -1081,7 +1147,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Ramón José Velásquez Mujica (28 November 1916 – 24 June 2014) was a Venezuelan politician, historian, journalist, and lawyer. He served as the president of Venezuela between 1993 and 1994."
     },
     {
       "id": "11-28-1914-ab9f4b81",
@@ -1102,7 +1170,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "11-28-1912-f1ee6817",
@@ -1123,7 +1193,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "11-28-1908-e19e53e8",
@@ -1144,7 +1215,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26
     },
     {
       "id": "11-28-1908-e50c0359",
@@ -1165,7 +1237,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Claude Lévi-Strauss (klawd LAY-vee STROWSS; French: [klod levi stʁos]; 28 November 1908 – 30 October 2009) was a French anthropologist and ethnologist whose work was key in the development of the theories of structuralism and structural anthropology. He held the chair of Social Anthropology at the Collège de France between 1959 and 1982, was elected a member of the Académie française in 1973 and was a member of the School for Advanced Studies in the Social Sciences in Paris. He received numerous honors from universities and institutions throughout the world.\n\nLévi-Strauss argued that the \"savage\" mind had the same structures as the \"civilized\" mind and that human characteristics are the same everywhere. These observations culminated in his famous book Tristes Tropiques (1955) which established his position as one of the central figures in the structuralist school of thought. As well as sociology, his ideas reached into many fields in the humanities, including philosophy. Structuralism has been defined as \"the search for the underlying patterns of thought in all forms of human activity.\" He won the 1986 International Nonino Prize in Italy."
     },
     {
       "id": "11-28-1908-4c4a4caf",
@@ -1186,7 +1260,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Michael Adekunle Ajasin (28 November 1908 – 3 October 1997) was a Nigerian politician who served as governor of Ondo State from 1979 to 1983 on the Unity Party of Nigeria (UPN) platform during the Nigerian Second Republic."
     },
     {
       "id": "11-28-1905-1c990b3d",
@@ -1207,7 +1283,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Arthur Joseph Griffith (Irish: Art Seosamh Ó Gríobhtha or Art Ó Gríofa; 31 March 1871 – 12 August 1922) was an Irish writer, newspaper editor and politician who founded the political party Sinn Féin. He led the Irish delegation at the negotiations that produced the 1921 Anglo-Irish Treaty, and served as the president of Dáil Éireann from January 1922 until his death that August.\n\nAfter a short spell in South Africa, Griffith founded and edited the Irish nationalist newspaper The United Irishman in 1899. In 1904, he wrote The Resurrection of Hungary, which advocated the withdrawal of Irish members from the Parliament of the United Kingdom and the setting up of the institutions of government at home in Ireland, a policy that became known as Sinn Féin (ourselves). On 28 November 1905, he presented \"The Sinn Féin Policy\" at the first annual convention of his organisation, the National Council; the occasion is marked as the founding date of the Sinn Féin party. Griffith took over as president of Sinn Féin in 1911, but at that time the organisation was still small.\n\nGriffith was arrested following the Easter Rising of 1916, despite not having taken any part in it. On his release, he worked to build up Sinn Féin, which won a string of by-election victories."
     },
     {
       "id": "11-28-1901-a1ffc934",
@@ -1228,7 +1306,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "11-28-1899-5eab206f",
@@ -1249,7 +1328,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The Second Boer War was a conflict fought between 1899 and 1902 between the British Empire and the Boer republics (the South African Republic and Orange Free State), triggered by the discovery of gold in the Transvaal, specifically the Witwatersrand gold fields, and the ensuing political dispute over the voting rights of British expatriates (Uitlanders).\n\nIn 1877, the British annexed the bankrupt Transvaal, and the British military neutralized the regional threat of the Zulu Kingdom in 1879 in the Anglo-Zulu War. With their borders secure, the Boers subsequently revolted and regained their independence after defeating the British in the First Boer War (1880–1881).\n\nThe Witwatersrand Gold Rush caused an influx of \"foreigners\" (Uitlanders), most of them are British from the Cape Colony, to the South African Republic (SAR), an independent Boer Republic. As they were permitted to vote only after 14 years' residence, they protested to the British authorities in the Cape. Negotiations failed at the botched Bloemfontein Conference in June 1899. The conflict broke out in October after the British government decided to send 10,000 troops."
     },
     {
       "id": "11-28-1895-733e04a2",
@@ -1265,7 +1346,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "11-28-1893-99ef1d99",
@@ -1286,7 +1368,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Women's suffrage was an important political issue in late nineteenth-century New Zealand. In early colonial New Zealand, as in other European societies, women were excluded from any involvement in politics. Public opinion began to change in the latter half of the nineteenth century and after years of effort by women's suffrage campaigners, led by Kate Sheppard, New Zealand became the first nation in the world in which all women had the right to vote in parliamentary elections.\n\nThe electoral bill granting women the franchise was given royal assent by Governor Lord Glasgow on 19 September 1893. Women voted for the first time in the election held on 28 November 1893 (elections for the Māori electorates were held on 20 December). Also in 1893, Elizabeth Yates became mayor of Onehunga, the first time such a post had been held by a woman anywhere in the British Empire.\n\nIn the 21st century, there are more eligible female voters than male, and women also vote at a higher rate than men. However, a higher percentage of female than male non-voters perceive a barrier that prevents them from voting."
     },
     {
       "id": "11-28-1891-52c34541",
@@ -1307,7 +1391,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Gregorio Milián Perfecto (November 28, 1891 – August 17, 1949) was a Filipino journalist, politician and jurist who served as an Associate Justice of the Supreme Court of the Philippines from 1945 to 1949. A controversial figure who was described as an \"apostle of liberal causes\", Perfecto was notable for his libertarian views, his colorful writing style, and the frequency of his dissenting opinions while on the Supreme Court."
     },
     {
       "id": "11-28-1885-38dcfb67",
@@ -1328,7 +1414,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "The Serbo-Bulgarian War or the Serbian–Bulgarian War (Bulgarian: Сръбско-българска война, Srăbsko-bălgarska voyna, Serbian: Српско-бугарски рат, Srpsko-bugarski rat), a war between the Kingdom of Serbia and the Principality of Bulgaria, erupted on 14 November [O.S. 2 November] 1885 and lasted until 28 November [O.S. 16 November] 1885. Despite Bulgaria's status as a vassal of the Ottoman Empire, the Ottomans did not intervene in the war. Serbia initiated the fighting but suffered a decisive defeat. Austria-Hungary demanded that Bulgaria stop its invasion, and a truce resulted.\n\nThe final peace was signed on 3 March [O.S. 19 February] 1886 in Bucharest. The existing boundaries did not change. As a result of the war, European powers acknowledged the act of Unification of Bulgaria which had happened on 18 September [O.S. 6 September] 1885."
     },
     {
       "id": "11-28-1878-c659ea4f",
@@ -1349,7 +1437,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Orson Hyde (January 8, 1805 – November 28, 1878) was a leader in the early Latter Day Saint movement and a member of the first Quorum of the Twelve Apostles. He was the president of the Quorum of the Twelve Apostles of the Church of Jesus Christ of Latter-day Saints (LDS Church) from 1847 to 1875 and was a missionary of the LDS Church in the United States, Europe, and the Ottoman Empire."
     },
     {
       "id": "11-28-1866-83f5af8a",
@@ -1370,7 +1460,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38
     },
     {
       "id": "11-28-1864-faea03ab",
@@ -1391,7 +1482,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "11-28-1862-7bd63396",
@@ -1412,7 +1504,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "11-28-1862-f13a2fdd",
@@ -1428,7 +1522,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85
     },
     {
       "id": "11-28-1861-1b074f9b",
@@ -1449,7 +1544,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "11-28-1861-1279a7f2",
@@ -1470,7 +1567,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16
     },
     {
       "id": "11-28-1859-c16b32d6",
@@ -1491,7 +1589,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Washington Irving (April 3, 1783 – November 28, 1859) was an American writer, essayist, biographer, historian, and diplomat of the early 19th century. He wrote the short stories \"Rip Van Winkle\" (1819) and \"The Legend of Sleepy Hollow\" (1820), both of which appear in his collection The Sketch Book of Geoffrey Crayon, Gent. His historical works include biographies of the writer Oliver Goldsmith, Islamic prophet Muhammad, and president George Washington, as well as several histories of 15th-century Spain that deal with topics such as the Alhambra palace, the arrival of Europeans in the Americas and Christopher Columbus, and the Reconquista. Irving served as the American ambassador to Spain in the 1840s.\n\nIrving was born and raised in Manhattan to a merchant family. He made his literary debut in 1802 with a series of observational letters to the Morning Chronicle, written under the pseudonym Jonathan Oldstyle. He temporarily moved to England for the family business in 1815, where he achieved fame with the publication of The Sketch Book of Geoffrey Crayon, Gent. which was serialized from 1819 to 1820. He continued to publish regularly throughout his life, and he completed a five-volume biography of George Washington just eight months before his death at age 76 in Tarrytown, New York."
     },
     {
       "id": "11-28-1843-8fd2b55b",
@@ -1512,7 +1612,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "The Hawaiian Kingdom, also known as the Kingdom of Hawaiʻi, was an archipelagic country from 1795 to 1893, which eventually encompassed all of the inhabited Hawaiian Islands. It was established in 1795 when Kamehameha I, then Aliʻi nui of Hawaii, conquered the islands of Oʻahu, Maui, Molokaʻi, and Lānaʻi, and unified them under one government. In 1810, the Hawaiian Islands were fully unified when the islands of Kauaʻi and Niʻihau voluntarily joined the Hawaiian Kingdom. Two major dynastic families ruled the kingdom, the House of Kamehameha and the House of Kalākaua.\n\nThe kingdom subsequently gained diplomatic recognition from European powers and the United States. An influx of European and American explorers, traders, and whalers soon began arriving to the kingdom, introducing diseases such as syphilis, tuberculosis, smallpox, and measles, leading to the rapid decline of the Native Hawaiian population. In 1887, King Kalākaua was forced to accept a new constitution after a coup d'état by the Honolulu Rifles, a volunteer military unit recruited from American settlers. Queen Liliʻuokalani, who succeeded Kalākaua in 1891, tried to abrogate the new constitution. She was subsequently overthrown in a 1893 coup engineered by the Committee of Safety, a group of Hawaiian subjects who were mostly of American descent, and supported by the U.S. military."
     },
     {
       "id": "11-28-1829-5514878f",
@@ -1533,7 +1635,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66
     },
     {
       "id": "11-28-1820-ec26a8ee",
@@ -1554,7 +1657,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "11-28-1814-9fdd9497",
@@ -1570,7 +1674,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90
     },
     {
       "id": "11-28-1811-6b837a40",
@@ -1591,7 +1696,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Ludwig van Beethoven (baptised 17 December 1770 – 26 March 1827) was a German composer and pianist. A seminal figure in the history of music, his personal style was a key driver of the transition from Classical to Romantic music. He expanded instrumental forms such as the symphony, the piano sonata, and the string quartet. Beethoven is widely revered as one of the greatest composers of all time, and his compositions are among the most performed in the world.\n\nBorn in Bonn, Beethoven was a musical prodigy. He was initially taught intensively by his father, Johann van Beethoven, and later by Christian Gottlob Neefe. He found relief from a dysfunctional home life with the family of Helene von Breuning, whose children he loved, befriended, and taught piano. At age 21, he moved to Vienna, which became his base, and studied composition with Joseph Haydn. Beethoven gained a reputation as a virtuoso pianist, and was soon patronized by Karl Alois, Prince Lichnowsky for compositions, which resulted in his three Piano Trios, Op. 1, the earliest works to which he accorded an opus number, in 1795. His Pathétique Sonata was composed in 1798. Around this time, Beethoven began experiencing symptoms of hearing loss.\n\nHis career is divided into three periods. In the first, he composed in the classical style of Haydn and Wolfgang Amadeus Mozart."
     },
     {
       "id": "11-28-1804-495df751",
@@ -1612,7 +1719,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 1,
+      "extract": "William Pritchard Weston (28 November 1804 – 21 February 1888) was the third Premier of Tasmania."
     },
     {
       "id": "11-28-1798-79d43aca",
@@ -1633,7 +1742,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5
     },
     {
       "id": "11-28-1793-4dd2710c",
@@ -1654,7 +1764,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32
     },
     {
       "id": "11-28-1785-e558e625",
@@ -1675,7 +1786,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "11-28-1785-b7229d37",
@@ -1696,7 +1808,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44
     },
     {
       "id": "11-28-1698-c7f7c336",
@@ -1717,7 +1830,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Louis de Buade, Comte de Frontenac et de Palluau (22 May 1622 – 28 November 1698) was a French soldier, courtier, and Governor General of New France in North America from 1672 to 1682, and again from 1689 to his death in 1698. He established a number of Forts on the Great Lakes and engaged in a series of battles against the English and the Haudenosaunee (Iroquois).\n\nIn his first term, he supported the expansion of the fur trade, establishing Fort Frontenac (in what is now Kingston, Ontario) and came into conflict with the other members of the Sovereign Council over its expansion and over the corvée that were required to build the new forts. In particular, despite the opposition of Bishop François de Laval, he supported selling brandy to the aboriginal tribes, which Laval considered a mortal sin. The conflict with the Sovereign Council led to his recall in 1682.\n\nHis second term was characterised by the defence of Quebec from an English invasion during King William's War, a successful campaign against Haudenosaunee and English settlements that resulted in the elimination of the Haudenosaunee threat against New France and a large expansion of the fur trade using Canadian coureurs des bois. He died before his second recall to France."
     },
     {
       "id": "11-28-1675-4e15e37a",
@@ -1738,7 +1853,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "11-28-1666-b34dd290",
@@ -1759,7 +1875,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23
     },
     {
       "id": "11-28-1661-ec65810d",
@@ -1780,7 +1897,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Edward Hyde, 3rd Earl of Clarendon (28 November 1661 – 31 March 1723), styled Viscount Cornbury between 1674 and 1709, was an English Army officer, politician and colonial administrator. He was propelled into the forefront of English politics when he and part of his army defected from the Catholic King James II to support the newly arrived Protestant contender, William III of Orange. These actions were part of the beginning of the Glorious Revolution of 1688. Cornbury's choice to support his cousin Anne instead of William after the rebellion cost him his military commission. However, Cornbury's support of King William's reign eventually earned him the governorship of the provinces of New York and New Jersey; he served between 1701 and 1708.\n\nAs a High Tory governor, his primary mission was to protect the colonies during the War of the Spanish Succession (known in the Americas as Queen Anne's War, or the 2nd French and Indian War; 1701–1714). His administration successfully prevented French incursions into the middle colonies. However, he became mired in the region's many factional conflicts and accrued powerful political enemies such as Lewis Morris, who would go on to become Governor of New Jersey in 1738.\n\nBy 1708, war-weariness led to a shift in the political tide in Great Britain."
     },
     {
       "id": "11-28-1660-31e55e03",
@@ -1801,7 +1920,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "11-28-1627-7284b95a",
@@ -1822,7 +1942,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18
     },
     {
       "id": "11-28-1582-e6875571",
@@ -1843,7 +1964,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87
     },
     {
       "id": "11-28-1570-0f4b3067",
@@ -1864,7 +1986,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Sir James Whitelocke SL (28 November 1570 – 22 June 1632) was an English judge and politician who sat in the House of Commons between 1610 and 1622."
     },
     {
       "id": "11-28-1520-3939baed",
@@ -1885,7 +2009,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Ferdinand Magellan (c. 1480 – 27 April 1521) was a Portuguese explorer best known for planning and leading the 1519–1522 Spanish expedition to the East Indies. During this expedition, he became the first European to encounter the Strait of Magellan, performed the first European crossing of the Pacific Ocean, and made the first known European contact with the Philippines. Magellan was killed in battle in the Philippines in 1521, but his crew, commanded by Spanish navigator Juan Sebastián Elcano, completed the return trip to Spain in 1522, achieving the first circumnavigation of Earth in history.\n\nBorn around 1480 into a family of minor Portuguese nobility, Magellan became a skilled sailor and naval officer in the service of the Portuguese Crown in Asia. However, King Manuel I refused to support Magellan's plan to reach the Moluccas, or Spice Islands, by sailing westwards around the American continent. Magellan then proposed the same plan to King Charles I of Spain, who approved it. In Seville, he married, fathered two children, and organized the expedition. In 1518, for his allegiance to the Hispanic monarchy, Magellan was appointed an admiral of the Spanish fleet and given command of the expedition—the five-ship \"Armada of Molucca\". He also was made a Commander of the Order of Santiago, one of the highest military ranks of the Spanish Empire."
     },
     {
       "id": "11-28-1489-b0bced3d",
@@ -1906,7 +2032,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90
     },
     {
       "id": "11-28-1470-3f043293",
@@ -1927,7 +2054,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66
     },
     {
       "id": "11-28-1443-27368a9f",
@@ -1948,7 +2076,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Gjergj Kastrioti (also known as Skanderbeg; c. 1405 – 17 January 1468) was an Albanian nobleman and military leader who led the League of Lezhë in the Ottoman-Albanian Wars until his death. Skanderbeg is considered to be a major figure of medieval Albanian history and today is the national hero of Albania.\n\nA member of the noble Kastrioti family, Skanderbeg was sent as a hostage to the Ottoman court. He graduated from the Enderun School and entered the service of the Ottoman sultan Murad II (r. 1421–1451) for the next twenty years. His rise through the ranks culminated in his appointment as sanjakbey of the Sanjak of Dibra in 1440. During the Battle of Nish in 1443, he deserted the Ottomans and became the ruler of Krujë and nearby areas extending from Petrelë to Modrič. In March 1444, he established the League of Lezhë, with support from local noblemen, and unified the Albanian principalities.\n\nIn 1451, through the Treaty of Gaeta, Skanderbeg recognized de jure the sovereignty of the Kingdom of Naples over Albania, ensuring a protective alliance, although he remained a de facto independent ruler. In 1460–61, he supported Ferdinand I of Naples (r. 1458–1494) in his wars and led an Italian expedition against John II of Anjou (r. 1453–1470)."
     },
     {
       "id": "11-28-936-506b1a69",
@@ -1969,7 +2099,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36
     },
     {
       "id": "11-28-0-825b768c",
@@ -1984,7 +2115,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 9
     },
     {
       "id": "11-28-0-80aafde2",
@@ -2004,7 +2136,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 65
     },
     {
       "id": "11-28-0-2795a3cd",
@@ -2019,7 +2152,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 2
     },
     {
       "id": "11-28-0-99c80bcf",
@@ -2039,7 +2173,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Herman of Alaska (Russian: Герман Аляскинский, romanized: German Alaskinsky; c. 1756 – 27 November [O.S. 15 November] 1837) was a Russian Orthodox monk and missionary to Alaska, which was then part of Russian America. He was the first saint of North America to be canonized by the Orthodox Church."
     },
     {
       "id": "11-28-0-80519f3a",
@@ -2059,7 +2195,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 27
     },
     {
       "id": "11-28-0-9b573403",
@@ -2079,7 +2216,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 65
     },
     {
       "id": "11-28-0-4e120ec5",
@@ -2099,7 +2237,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Hōonkō (報恩講) is a holiday in the Jodo Shinshu tradition of Buddhism which commemorates the death of its founder, Shinran Shonin. Depending on whether the old Japanese lunar calendar is used, or the western Gregorian calendar, typically this holiday is observed either in around 28 November (as in the Higashi Honganji) or early January from the 9th to the 16th (as in the Nishi Honganji) respectively. This holiday is among the most important observed in the Jodo Shinshu tradition. The observance began after Shinran's youngest daughter, Kakushinni (覚信尼; 1224-1283), assumed administration of Shinran's mausoleum, a duty later inherited by her descendants, who ultimately became the Monshu of Jodo Shinshu. In the word hōonkō; 'hōon' means \"return of gratitude\" and 'ko' means \"to clarify the meaning of\" or \"gathering\"'.\n\nA typical service for Hoonko will consist of reciting Shinran's hymn, the Shoshinge, and a reading from the life of Shinran. Followers will sometimes observe a strict diet that day, preferring to eat shōjin ryōri or \"Buddhist cuisine\", though this is entirely optional. Temple services will often serve Buddhist cuisine after service, including vegetarian ozōni, adzuki, and mochi."
     },
     {
       "id": "11-28-0-04c8632e",
@@ -2119,7 +2259,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3
     },
     {
       "id": "11-28-0-dab798dd",
@@ -2139,7 +2280,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29
     },
     {
       "id": "11-28-0-b62cea53",
@@ -2159,7 +2301,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 11
     }
   ]
 }

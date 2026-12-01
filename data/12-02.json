@@ -1,7 +1,7 @@
 {
   "date": "12-02",
   "display_date": "December 2",
-  "last_updated": "2026-12-01T00:56:31Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs",
@@ -12,7 +12,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -39,7 +39,7 @@
       "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -131,7 +131,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96
     },
     {
       "id": "12-02-2016-f5cc4899",
@@ -152,7 +153,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56
     },
     {
       "id": "12-02-2015-dbf7a7b2",
@@ -173,7 +175,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Samuel Richard \"Sandy\" Berger (October 28, 1945 – December 2, 2015) was a Democratic attorney who served as the 18th US National Security Advisor for U.S. President Bill Clinton from 1997 to 2001 after he had served as the Deputy National Security Advisor for the Clinton administration from 1993 to 1997.\n\nIn 2005, he was fined and sentenced to two years of probation, plus community service, for the unauthorized removal of classified material from the National Archives. When disbarment proceedings were initiated on account of his theft of documents, Berger gave up his license to practice law by conceding the truth of the material allegations of misconduct and consenting to his disbarment."
     },
     {
       "id": "12-02-2014-e3b09a4e",
@@ -189,7 +193,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Abdul Rahman Antulay (9 February 1929 – 2 December 2014) was an Indian politician. Antulay was a union minister for Minority Affairs and a Member of Parliament in the 14th Lok Sabha of India. Earlier he had been the Chief Minister of the state of Maharashtra, but was forced to resign after being convicted by the Bombay High Court on charges that he had extorted money for a trust fund he managed. Later, the Supreme Court of India cleared him of the allegations in that case.\n\nAntulay belonged to the Indian National Congress. In the 2009 Indian general elections, he lost to Anant Geete from the Raigad Lok Sabha constituency of Maharashtra. He is the first Muslim chief minister of Maharashtra."
     },
     {
       "id": "12-02-2013-184249c8",
@@ -210,7 +216,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "William A. Allain (February 14, 1928 – December 2, 2013) was an American politician and lawyer who held office as the 59th governor of Mississippi as a Democrat from 1984 to 1988. Born in Adams County, Mississippi, he attended the University of Notre Dame and received a law degree from the University of Mississippi School of Law in 1948.\n\nHe served in the U.S. Army during the Korean War and practiced law in Natchez until he was appointed Assistant Attorney General of Mississippi in 1962. In 1979 he was elected Attorney General of Mississippi. In that capacity he fought utility rate increases and sued to have members of the Mississippi State Legislature removed from executive boards in state government.\n\nAllain ran for gubernatorial office in 1983. During the general election allegations emerged that Allain had engaged in sexual activity with transvestites. The veracity of the allegations were disputed and Allain won the election, but his credibility with the public was damaged and made it difficult for him to secure public support for his ideas as governor."
     },
     {
       "id": "12-02-2012-1b326612",
@@ -231,7 +239,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2
     },
     {
       "id": "12-02-2007-2a601939",
@@ -247,7 +256,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Elizabeth Bruce Hardwick (July 27, 1916 – December 2, 2007) was an American literary critic, novelist, and short story writer."
     },
     {
       "id": "12-02-1999-3f7df178",
@@ -268,7 +279,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Northern Ireland is a part of the United Kingdom in the north-east of the island of Ireland. It has been variously described as a country, province or region. Northern Ireland shares an open border to the south and west with the Republic of Ireland. At the 2021 census, its population was 1,903,175, making up around 3% of the UK's population and 27% of the population on the island of Ireland. The Northern Ireland Assembly, established by the Northern Ireland Act 1998, holds responsibility for a range of devolved policy matters, while other areas are reserved for the UK Government. The government of Northern Ireland cooperates with the government of Ireland in several areas under the terms of the Good Friday Agreement. The Republic of Ireland also has a consultative role on non-devolved governmental matters through the British–Irish Intergovernmental Conference.\n\nNorthern Ireland was created in 1921, when Ireland was partitioned by the Government of Ireland Act 1920, creating a devolved government for the six northeastern counties. As was intended by unionists and their supporters in Westminster, Northern Ireland had a unionist majority, who wanted to remain in the United Kingdom; they were generally the Protestant descendants of colonists from Britain."
     },
     {
       "id": "12-02-1993-aa9d8e40",
@@ -289,7 +302,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Colombia, officially the Republic of Colombia, is a country located in South America, with insular regions in North America. Colombia's mainland is bordered by the Caribbean Sea to the north, Venezuela to the east, Brazil to the southeast, Peru and Ecuador to the south and southwest, the Pacific Ocean to the west, and Panama to the northwest. Colombia is divided into 32 departments. The Capital District of Bogotá is the country's largest city hosting the main financial and cultural hub. Other urban areas include Medellín, Cali, Barranquilla, Cartagena, Bucaramanga, Pereira, Santa Marta, Cúcuta, Ibagué, Villavicencio and Manizales. It covers an area of 1,141,748 square kilometers (440,831 sq mi) and has a population of around 52 million. Its rich cultural heritage—including language, religion, cuisine, and art—reflects its history as a colony, fusing cultural elements brought by immigration from Europe and the Middle East, with those brought by the African diaspora, as well as with those of Indigenous civilizations that predate colonization. Spanish is the official language, although Creole, English and 64 other languages are recognized regionally.\n\nColombia has been home to many Indigenous peoples and cultures since at least 12,000 BCE."
     },
     {
       "id": "12-02-1993-c8dafabf",
@@ -310,7 +325,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Space Shuttle program was the fourth human spaceflight program carried out by the U.S. National Aeronautics and Space Administration (NASA), which accomplished routine transportation for Earth-to-orbit crew and cargo from 1981 to 2011. Its official program name was carried over from the 1969 plan for the Space Transportation System (STS) of reusable spacecraft. Only the shuttle and supporting rockets were funded for development; a proposed nuclear lunar shuttle in the plan was canceled in 1972. It flew 135 missions and carried 355 astronauts from 16 countries, many on multiple trips.\n\nThe Space Shuttle, composed of an orbiter launched with two reusable solid rocket boosters and a disposable external fuel tank, carried up to eight astronauts and up to 50,000 lb (23,000 kg) of payload into low Earth orbit (LEO). When its mission was complete, the orbiter would reenter the Earth's atmosphere and land like a glider at either the Kennedy Space Center or Edwards Air Force Base.\n\nThe Shuttle is the only winged crewed spacecraft to have achieved orbit and landing, and the first reusable crewed space vehicle that made multiple flights into orbit. Its missions involved carrying large payloads to various orbits including the International Space Station (ISS), providing crew rotation for the space station, and performing service missions on the Hubble Space Telescope."
     },
     {
       "id": "12-02-1992-4099dfc0",
@@ -331,7 +348,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Space Shuttle Discovery (Orbiter Vehicle Designation: OV-103) is a retired American Space Shuttle orbiter. The spaceplane was one of the orbiters from NASA's Space Shuttle program and the third of five fully operational orbiters to be built. Its first mission, STS-41-D, flew from August 30 to September 5, 1984. Over 27 years of service it launched and landed 39 times, aggregating more spaceflights than any other spacecraft as of December 2024. The Space Shuttle launch vehicle had three main components: the Space Shuttle orbiter, a single-use central fuel tank, and two reusable solid rocket boosters. Nearly 25,000 heat-resistant tiles cover the orbiter to protect it from high temperatures on re-entry.\n\nDiscovery became the third operational orbiter to enter service, preceded by Columbia and Challenger. After the Challenger and Columbia accidents, Discovery became the oldest surviving orbiter. It embarked on its final mission, STS-133, on February 24, 2011, and touched down for the last time at Kennedy Space Center on March 9, having spent a cumulative total of nearly a full year in space. Discovery performed both research and International Space Station (ISS) assembly missions, and also carried the Hubble Space Telescope into orbit among other satellites.\n\nDiscovery was the first operational shuttle to be retired, followed by Endeavour and then Atlantis."
     },
     {
       "id": "12-02-1991-22c1b8c2",
@@ -352,7 +371,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99
     },
     {
       "id": "12-02-1990-19f2b47f",
@@ -373,7 +393,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Space Shuttle Columbia (OV-102) was a Space Shuttle orbiter manufactured by Rockwell International and operated by NASA. Named after the first American ship to circumnavigate the globe, and the female personification of the United States, Columbia was the first of five Space Shuttle orbiters to fly in space, debuting the Space Shuttle launch vehicle on its maiden flight on April 12, 1981 and becoming the first spacecraft to be re-used after its first flight when it launched on STS-2 on November 12, 1981. As only the second full-scale orbiter to be manufactured after the Approach and Landing Test vehicle Enterprise, Columbia retained unique external and internal features compared with later orbiters, such as test instrumentation and distinctive black chines. In addition to a heavier aft fuselage and the retention of an internal airlock throughout its lifetime, these made Columbia the heaviest of the five spacefaring orbiters: around 1,000 kilograms (2,200 pounds) heavier than Challenger and 3,600 kilograms (7,900 pounds) heavier than Endeavour when originally constructed. Columbia also carried ejection seats based on those from the SR-71 during its first six flights until 1983, and from 1986 onwards carried an imaging pod on its vertical stabilizer."
     },
     {
       "id": "12-02-1988-f55532e2",
@@ -394,7 +416,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95
     },
     {
       "id": "12-02-1988-62434ce3",
@@ -415,7 +438,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Space Shuttle Atlantis (Orbiter Vehicle designation: OV‑104) is a retired Space Shuttle orbiter vehicle which belongs to NASA, the spaceflight and space exploration agency of the United States. Atlantis was manufactured by the Rockwell International company in Southern California and was delivered to the Kennedy Space Center in Eastern Florida in April 1985. Atlantis is the fourth operational and the second-to-last Space Shuttle built. Its maiden flight was STS-51-J made from October 3 to 7, 1985. It was, along with Challenger, one of only two orbiters equipped to carry the Shuttle-Centaur booster.\n\nAtlantis embarked on its 33rd and final mission, and the final mission of the Space Shuttle program, STS-135, on July 8, 2011. STS-134 by Endeavour was expected to be the final flight before STS-135 was authorized in October 2010. STS-135 took advantage of the processing for the STS-335 Launch on Need mission that would have been necessary if STS-134's crew became stranded in orbit. Atlantis landed for the final time at the Kennedy Space Center on July 21, 2011.\n\nBy the end of its final mission, Atlantis had orbited the Earth a total of 4,848 times, traveling nearly 126,000,000 mi (203,000,000 km), which is more than 525 times the distance from the Earth to the Moon."
     },
     {
       "id": "12-02-1987-49c4b3f8",
@@ -436,7 +461,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Luis Federico Leloir (6 September 1906 – 2 December 1987) was an Argentine physician and biochemist who received the 1970 Nobel Prize in Chemistry for his discovery of the metabolic pathways by which carbohydrates are synthesized and converted into energy in the body. Although born in France, Leloir received the majority of his education at the University of Buenos Aires and was director of the private research group Fundación Instituto Campomar until his death in 1987. His research into sugar nucleotides, carbohydrate metabolism, and renal hypertension garnered international attention and led to significant progress in understanding, diagnosing and treating the congenital disease galactosemia. Leloir is buried in La Recoleta Cemetery, Buenos Aires."
     },
     {
       "id": "12-02-1987-932a8d85",
@@ -457,7 +484,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Yakov Borisovich Zeldovich (Russian: Я́ков Бори́сович Зельдо́вич, Belarusian: Я́каў Бары́савіч Зяльдо́віч; 8 March 1914 – 2 December 1987), also known as YaB, was a leading Soviet physicist of Belarusian origin, who is known for his prolific contributions in physical cosmology, physics of thermonuclear reactions, combustion, and hydrodynamical phenomena.\n\nFrom 1943, Zeldovich, a self-taught physicist, started his career by playing a crucial role in the development of the former Soviet program of nuclear weapons. In 1963, he returned to academia to embark on pioneering contributions on the fundamental understanding of the thermodynamics of black holes and expanding the scope of physical cosmology."
     },
     {
       "id": "12-02-1986-c7cc15c9",
@@ -478,7 +507,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87
     },
     {
       "id": "12-02-1982-d34a9d5b",
@@ -494,7 +524,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79
     },
     {
       "id": "12-02-1981-57588e8f",
@@ -510,7 +541,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37
     },
     {
       "id": "12-02-1980-5972bba9",
@@ -531,7 +563,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "The Salvadoran Civil War (Spanish: guerra civil de El Salvador) was a twelve-year civil war in El Salvador between the US-backed Salvadoran government and the Farabundo Martí National Liberation Front (FMLN), a coalition of left-wing guerrilla groups supported by Cuba under Fidel Castro, Daniel Ortega's Nicaragua and the Soviet Union. The 15 October 1979 coup d’état, followed by government killings of anti-coup demonstrators, is widely regarded as the war's starting point. The conflict formally ended with the signing of the Chapultepec Peace Accords in Mexico City on 16 January 1992, following the collapse of the Soviet Union.\n\nThe United Nations (UN) reported that the war killed more than 75,000 people between 1979 and 1992, with approximately 8,000 others disappeared. Human rights violations were widespread, particularly the kidnapping, torture and murder of suspected FMLN sympathizers by state security forces and paramilitary death squads.\n\nThe Salvadoran government was considered an ally of the United States in the context of the Cold War. Under the Carter and Reagan administrations, the US provided economic aid, as well as substantial military training and equipment. By May 1983, reports indicated that US military officers were working within the Salvadoran High Command and helping to make strategic and tactical decisions."
     },
     {
       "id": "12-02-1980-8c0c548e",
@@ -552,7 +586,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45
     },
     {
       "id": "12-02-1980-6d3a8d4b",
@@ -568,7 +603,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75
     },
     {
       "id": "12-02-1976-2d2efa16",
@@ -589,7 +625,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Fidel Alejandro Castro Ruz (13 August 1926 – 25 November 2016) was a Cuban revolutionary and politician who was the leader of Cuba from 1959 to 2011. He served as prime minister from 1959 to 1976, president from 1976 to 2008, and first secretary of the Communist Party of Cuba from 1965 until 2011. Ideologically a Marxist–Leninist and Cuban nationalist, under his administration, Cuba became a one-party communist state; industry and business were nationalized, and socialist reforms were implemented throughout society.\n\nBorn in Birán, as the son of a wealthy Spanish farmer, Castro adopted leftist and anti-imperialist ideas while studying law at the University of Havana. After participating in rebellions against right-wing governments in the Dominican Republic and Colombia, he planned the overthrow of Cuban president Fulgencio Batista, launching a failed attack on the Moncada Barracks in 1953. After a year's imprisonment, Castro travelled to Mexico where he formed a revolutionary group, the 26th of July Movement, with his brother, Raúl Castro, and Ernesto \"Che\" Guevara. Returning to Cuba, Castro took a key role in the Cuban Revolution by leading the movement in a guerrilla war against Batista's forces from the Sierra Maestra. After Batista's overthrow in 1959, Castro assumed military and political power as Cuba's prime minister."
     },
     {
       "id": "12-02-1975-1e9d4df7",
@@ -610,7 +648,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The Laotian Civil War was waged between the Communist Pathet Lao and the Royal Lao Government from 23 May 1959 to 2 December 1975. The Kingdom of Laos was a covert theater during the Vietnam War with both sides receiving heavy external support in a proxy war between the global Cold War superpowers. The fighting also involved the North Vietnamese, South Vietnamese, American and Thai armies, both directly and through irregular proxies. The war is known as the \"Secret War\" among the American CIA Special Activities Center, and Hmong and Mien veterans of the conflict.\n\nThe Franco–Lao Treaty of Amity and Association (signed 23 October 1953) transferred remaining French powers to the Royal Lao Government (except control of military affairs), establishing Laos as an independent member of the French Union. However, this government did not include representatives from the left wing of the Lao Issara anti-colonial armed movement. The following years were marked by a rivalry between the neutralists under Prince Souvanna Phouma, the right wing under Prince Boun Oum of Champassak, and the left-wing Lao Patriotic Front under Prince Souphanouvong and half-Vietnamese future Prime Minister Kaysone Phomvihane. Several attempts were made to establish coalition governments, and a \"tri-coalition\" government was finally seated in Vientiane."
     },
     {
       "id": "12-02-1974-a0a53a8b",
@@ -631,7 +671,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Sylvi Kekkonen (née Uino; 12 March 1900 – 2 December 1974) was a Finnish writer and the longest-serving First Lady of Finland."
     },
     {
       "id": "12-02-1972-dc8aab67",
@@ -652,7 +694,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Edward Gough Whitlam (11 July 1916 – 21 October 2014) was the 21st prime minister of Australia, serving from December 1972 to November 1975. To date the longest-serving federal leader of the Australian Labor Party (ALP), he was notable for being the head of a reformist and socially progressive government that ended with his controversial dismissal by the then governor-general of Australia, Sir John Kerr, at the climax of the 1975 constitutional crisis. Whitlam remains the only Australian prime minister to have been removed from office by a governor-general.\n\nWhitlam was an air navigator in the Royal Australian Air Force for four years during World War II, and worked as a barrister following the war. He was first elected to the Australian House of Representatives in 1952, becoming a member of parliament (MP) for the division of Werriwa. Whitlam became deputy leader of the Labor Party in 1960, and in 1967, after the retirement of Arthur Calwell, was elected leader of the party and became the Leader of the Opposition. After narrowly losing the 1969 federal election to John Gorton, Whitlam led Labor to victory at the 1972 election, after 23 years of Coalition government."
     },
     {
       "id": "12-02-1971-02acfcab",
@@ -673,7 +717,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85
     },
     {
       "id": "12-02-1969-4324fc22",
@@ -694,7 +739,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56
     },
     {
       "id": "12-02-1969-9777c94a",
@@ -715,7 +761,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Kliment Yefremovich \"Klim\" Voroshilov (Russian: Климент Ефремович Ворошилов) (4 February 1881 – 2 December 1969), was a prominent Soviet military officer and politician during the Stalin era (1924–1953). He was one of the original five Marshals of the Soviet Union, the second highest military rank of the Soviet Union (junior to the Generalissimo of the Soviet Union, which was a post only held by Joseph Stalin), and served as Chairman of the Presidium of the Supreme Soviet, the official Soviet head of state, from 1953 to 1960.\n\nBorn to a Russian worker's family in Ukraine, Voroshilov took part in the Russian Revolution of 1917 as an early member of the Bolsheviks. He served with distinction at the Battle of Tsaritsyn, during which he became a close friend of Stalin. Voroshilov was elected to the Central Committee of the Communist Party in 1921, and in 1925 Stalin appointed him People's Commissar for Military and Navy Affairs (later People's Commissar for Defence). In 1926, he became a full member of the Politburo. In 1935, Voroshilov was named a Marshal of the Soviet Union.\n\nAt the outbreak of World War II, Voroshilov was held responsible for Soviet failures in Finland during the Winter War and was replaced as Defense Commissar by Semyon Timoshenko. Following the German invasion in June 1941, he was recalled and appointed to the State Defense Committee."
     },
     {
       "id": "12-02-1968-6a315250",
@@ -736,7 +784,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12
     },
     {
       "id": "12-02-1967-16e6d1b1",
@@ -757,7 +806,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36
     },
     {
       "id": "12-02-1966-2bcc02a9",
@@ -778,7 +828,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41
     },
     {
       "id": "12-02-1962-ff0387a2",
@@ -799,7 +850,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Michael Joseph Mansfield (March 16, 1903 – October 5, 2001) was an American Democratic Party politician and diplomat who represented Montana in the United States House of Representatives from 1943 to 1953 and United States Senate from 1953 to 1977. As the leader of the Senate Democratic Caucus from 1961 to 1977, Mansfield shepherded Great Society programs through the Senate; his tenure of exactly sixteen years was the longest of any party leader in Senate history, until the record was broken by Mitch McConnell in 2023.\n\nBorn in Brooklyn, New York, Mansfield grew up in Great Falls, Montana. He lied about his age to serve in the United States Navy during World War I. After the war, he became a professor of history and political science at the University of Montana. He won election to the House of Representatives and served on the House Committee on Foreign Affairs during World War II.\n\nIn 1952, he defeated incumbent Republican Senator Zales Ecton to take a seat in the Senate. Mansfield served as Senate Majority Whip from 1957 to 1961. Mansfield ascended to Senate Majority Leader after Lyndon B. Johnson resigned from the Senate to become vice president. In the later years of the Vietnam War, he opposed escalation of American involvement and supported President Richard Nixon's plans for Vietnamization."
     },
     {
       "id": "12-02-1961-d650104b",
@@ -820,7 +873,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Cuba, officially the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays. Situated at the convergence of the Caribbean Sea, Gulf of Mexico, and Atlantic Ocean, Cuba is located east of the Yucatán Peninsula, south of both Florida and the Bahamas, west of Hispaniola, and north of Jamaica and the Cayman Islands. Cuba is the largest country in the Caribbean by area and the third-largest by population, after Haiti and the Dominican Republic. Culturally, Cuba is considered to be part of Latin America. Its capital and largest city is Havana.\n\nCuba was inhabited as early as the 4th millennium BC, with the Guanahatabey and Taíno peoples present at the time of Spanish colonization in the 15th century. Cuba's population descends primarily from three groups: pre-Columbian indigenous peoples, chiefly the Taíno and Ciboney, Spanish settlers and immigrants (mainly from Andalusia, the Canary Islands, Galicia, and Asturias), and sub-Saharan Africans brought through the transatlantic slave trade. The territory remained part of the Spanish Empire until the Spanish–American War of 1898, after which it was occupied by the United States and gained independence in 1902."
     },
     {
       "id": "12-02-1960-6aabea2d",
@@ -841,7 +896,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "12-02-1957-22488ac0",
@@ -862,7 +918,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13
     },
     {
       "id": "12-02-1957-bb984c57",
@@ -883,7 +940,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21
     },
     {
       "id": "12-02-1957-55e3c2a1",
@@ -899,7 +957,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "12-02-1956-5f8b538f",
@@ -920,7 +979,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Cuban Revolution (Spanish: Revolución cubana) was the military and political movement that overthrew the dictatorship of Fulgencio Batista, who had ruled Cuba from 1952 to 1959. The revolution began after the 1952 Cuban coup d'état, in which Batista overthrew the emerging Cuban democracy and consolidated power. Among those who opposed the coup was Fidel Castro, then a young lawyer, who initially tried to challenge the takeover through legal means in the Cuban courts. When these efforts failed, Fidel Castro and his brother Raúl led an armed assault on the Moncada Barracks, a Cuban military post, on 26 July 1953.\n\nFollowing the attack's failure, Fidel Castro and his co-conspirators were arrested and formed the 26th of July Movement (M-26-7) in detention. At his trial, Fidel Castro launched into a two-hour speech that won him national fame as he laid out his grievances against the Batista dictatorship. In an attempt to win public approval, Batista granted amnesty to the surviving Moncada Barracks attackers and the Castros fled into exile. During their exile, the Castros consolidated their strategy in Mexico and subsequently reentered Cuba in 1956, accompanied by Argentinian revolutionary Ernesto \"Che\" Guevara, whom they had encountered during their time in Mexico."
     },
     {
       "id": "12-02-1954-ca01b4b9",
@@ -941,7 +1002,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "McCarthyism is a political practice defined by the accusation and investigation of left-wing individuals of communist and Soviet influence on American institutions and of Soviet espionage in the United States during the late 1940s through the 1950s, heavily associated with the McCarthy era. After the mid-1950s, U.S. senator Joseph McCarthy, who had spearheaded the campaign, gradually lost his public popularity after several of his accusations were found to be false. The U.S. Supreme Court under Chief Justice Earl Warren made a series of rulings on civil and political rights that overturned several key laws and legislative directives, and helped bring an end to the Second Red Scare.\n\nHistorians have suggested since the 1980s that as McCarthy's involvement was less central than that of others, a different and more accurate term should be used instead that more accurately conveys the breadth of the phenomenon, and that the term McCarthyism is, in the modern day, outdated. Ellen Schrecker has suggested that Hooverism, after Federal Bureau of Investigation (FBI) head J. Edgar Hoover, is more appropriate. Following the end of the Cold War, documents revealed substantial Soviet spy activity in the United States, although many of the agents were never properly identified by McCarthy."
     },
     {
       "id": "12-02-1954-64ac30d9",
@@ -962,7 +1025,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34
     },
     {
       "id": "12-02-1953-270cbc03",
@@ -983,7 +1047,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Trần Trọng Kim (Vietnamese: [t͡ɕən˨˩ t͡ɕawŋ͡m˧˨ʔ kim˧˧]; chữ Hán: 陳仲金, Kanji pronunciation: Chin Jūkin; Japanese: チャン・チョン・キム, romanized: Chan Chon Kimu; 1883 – December 2, 1953; courtesy name Lệ Thần was a Vietnamese scholar and politician who served as the Prime Minister of the short-lived Empire of Vietnam, a state established with the support of Imperial Japan in 1945 after Japan had seized direct control of Vietnam from Vichy France toward the end of World War II. He was an uncle of Bùi Diễm."
     },
     {
       "id": "12-02-1950-56106e7e",
@@ -1004,7 +1070,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Korean War (25 June 1950 – 27 July 1953) was an armed conflict fought on the Korean Peninsula between North Korea (Democratic People's Republic of Korea; DPRK) and South Korea (Republic of Korea; ROK) and their allies. North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command (UNC).\n\nAfter the end of World War II in 1945, Korea, which had been a Japanese colony for 35 years, was divided by the Soviet Union and the United States into two occupation zones at the 38th parallel, with plans for a future independent state. The zones formed their own governments in 1948 due to political disagreements. North Korea was led by Kim Il Sung in Pyongyang, and South Korea by Syngman Rhee in Seoul; both claimed to be the sole legitimate government of all of Korea.\n\nBoth sides engaged in extensive border clashes while Rhee's government suppressed communist uprisings at Jeju and Yeosu-Suncheon. On 25 June 1950, North Korea launched an invasion of South Korea. In the absence of the Soviet Union's representative, the UN Security Council denounced the invasion, calling on member states to help repel the invasion. UN forces under the unified command comprised 21 countries, with the US providing around 90% of military personnel."
     },
     {
       "id": "12-02-1950-571343f7",
@@ -1025,7 +1093,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71
     },
     {
       "id": "12-02-1949-c37c6bb7",
@@ -1046,7 +1115,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-02-1948-27243e3d",
@@ -1062,7 +1132,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39
     },
     {
       "id": "12-02-1947-db60de27",
@@ -1083,7 +1154,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "12-02-1946-1536ba33",
@@ -1104,7 +1176,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30
     },
     {
       "id": "12-02-1944-aaca4f7b",
@@ -1125,7 +1198,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Ibrahim Rugova (Albanian: [ibɾahim ɾugova]; 2 December 1944 – 21 January 2006) was a Kosovo-Albanian politician, scholar, and writer, who served as the President of the partially recognised Republic of Kosova, serving from 1992 to 2000 and as President of Kosovo from 2002 until his death in 2006. He oversaw a popular struggle for independence, advocating a peaceful resistance to Yugoslav rule and lobbying for U.S. and European support, especially during the Kosovo War.\n\nHe founded the political party Democratic League of Kosovo (LDK) in 1989. The LDK advocated for Kosovo's independence by peaceful means. The party established a shadow government that provided basic government and social services to the Kosovo Albanian population, including education and health care, in effect creating a parallel state. In May 1992, Rugova was elected President of this parallel state. In March 2002, with a United Nations mission administering Kosovo, he was elected President of Kosovo. He held this position until his death in January 2006, and was posthumously declared a Hero of Kosovo. He is sometimes referred to as Ati themeltar (\"Founding Father\") or as Ati i Kombit (\"Father of the Nation\") in Kosovo. He is also referred to as the Gandhi of the Balkans due to his strategy of non-violent resistance."
     },
     {
       "id": "12-02-1943-a2f34f0c",
@@ -1146,7 +1221,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50
     },
     {
       "id": "12-02-1942-4b66d69a",
@@ -1167,7 +1243,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The Manhattan Project was a research and development program undertaken during World War II to produce the first nuclear weapons. It was led by the United States in collaboration with the United Kingdom and Canada. The Manhattan Project employed nearly 130,000 people at its peak and cost nearly US$2 billion (equivalent to about $28 billion in 2025).\n\nFrom 1942 to 1946, the project was directed by Major General Leslie Groves of the U.S. Army Corps of Engineers. Nuclear physicist J. Robert Oppenheimer was the director of the Los Alamos Laboratory that designed the bombs. The Army program was designated the Manhattan District, as its first headquarters were in Manhattan; the name superseded the initial codename, Development of Substitute Materials, for the entire project. The project absorbed its earlier British counterpart, Tube Alloys.\n\nOver 80 percent of project cost was for building and operating the fissile material production plants. The project proposed both highly enriched uranium and plutonium as fuel for nuclear weapons. Enriched uranium was produced at the Clinton Engineer Works in Tennessee. Plutonium was produced in the world's first industrial-scale nuclear reactors at the Hanford Engineer Works in Washington. These sites were supported by dozens of other facilities across Canada, the US and the UK."
     },
     {
       "id": "12-02-1939-5c54f42b",
@@ -1188,7 +1266,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "12-02-1937-589a5497",
@@ -1209,7 +1288,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76
     },
     {
       "id": "12-02-1936-a20e80a4",
@@ -1230,7 +1310,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "John Nicholas Ringling (May 31, 1866 – December 2, 1936) was an American entrepreneur who is the best known of the seven Ringling brothers, five of whom merged the Barnum & Bailey Circus with their own Ringling Bros. World's Greatest Shows to create a virtual monopoly of traveling circuses and helped shape the modern circus. In addition to owning and managing many of the largest circuses in the United States, he was also a rancher, a real estate developer and art collector. He was inducted into the Florida Artists Hall of Fame in 1987."
     },
     {
       "id": "12-02-1930-1b663ef7",
@@ -1251,7 +1333,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Great Depression was a severe global economic downturn from 1929 to 1939. The period was marked by high rates of unemployment and poverty, drastic reductions in industrial production and international trade, and widespread bank and business failures around the world. The economic contagion began in 1929 in the United States, the largest economy in the world, with the devastating Wall Street crash of 1929 often considered the beginning of the Depression. Among the countries with the most unemployed were the U.S., the United Kingdom, and Germany.\n\nThe Depression was preceded by a period of industrial growth and social development known as the \"Roaring Twenties\". Much of the profit generated by the boom was invested in speculation, such as in the stock market, contributing to growing wealth inequality. Banks were subject to minimal regulation, resulting in loose lending and widespread debt. By 1929, declining spending had led to reductions in manufacturing output and rising unemployment. Share values continued to rise until the October 1929 crash, after which the slide continued until July 1932, accompanied by a loss of confidence in the financial system. By 1933, the U.S. unemployment rate had risen to 25%, about one-third of farmers had lost their land, and 9,000 of its 25,000 banks had gone out of business."
     },
     {
       "id": "12-02-1930-391f935b",
@@ -1272,7 +1356,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Gary Stanley Becker (December 2, 1930 – May 3, 2014) was an American economist, professor of economics and sociology at the University of Chicago, and a leader of the third generation of the Chicago school of economics.\n\nBecker was awarded the Nobel Memorial Prize in Economic Sciences in 1992 and received the United States Presidential Medal of Freedom in 2007. A 2011 survey of economics professors named Becker their favorite living economist over the age of 60, followed by Kenneth Arrow and Robert Solow. Economist Justin Wolfers called him \"the most important social scientist in the past 50 years.\"\n\nBecker was one of the first economists to analyze topics that had been researched in sociology, including racial discrimination, crime, family organization, and rational addiction. He argued that many different types of human behavior can be seen as rational and utility-maximizing, including those that are often regarded as self-destructive or irrational. His approach also extended to altruistic aspects of human behavior, which he showed to sometimes have self-serving ends (when individuals' utility is properly defined and measured, that is). He was also among the foremost exponents of the study of human capital. According to Milton Friedman, he was \"the greatest social scientist who has lived and worked\" in the second part of the twentieth century."
     },
     {
       "id": "12-02-1927-04b9c741",
@@ -1293,7 +1379,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Ford Model T is an automobile that was produced by the Ford Motor Company from October 1, 1908, to May 26, 1927. It is generally regarded as the first mass-affordable automobile, which made car travel available to middle-class Americans. The relatively low price was partly the result of Ford's efficient fabrication, including assembly line production instead of individual handcrafting. The savings from mass production allowed the price to decline from $780 in 1910 (equivalent to $26,952 in 2025) to $290 in 1924 ($5,448 in 2025 dollars). It was mainly designed by three engineers, Joseph A. Galamb (the main engineer), Eugene Farkas, and Childe Harold Wills. The Model T was colloquially known as the \"Tin Lizzie\".\n\nThe Ford Model T was named the most influential car of the 20th century in the 1999 Car of the Century competition, ahead of the BMC Mini, Citroën DS, and Volkswagen Beetle. Ford's Model T was successful not only because it provided inexpensive transportation on a massive scale, but also because the car signified innovation for the rising middle class and became a powerful symbol of the United States' age of modernization. With over 15 million sold, it was the most sold car in history before being surpassed by the Volkswagen Beetle in 1972."
     },
     {
       "id": "12-02-1927-39840c77",
@@ -1314,7 +1402,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13
     },
     {
       "id": "12-02-1924-e58031d7",
@@ -1335,7 +1424,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Alexander Meigs Haig Jr. (2 December 1924 – 20 February 2010) was an American politician, diplomat, and military officer who served as the 59th United States secretary of state under President Ronald Reagan and previously as the 5th White House chief of staff under Presidents Richard Nixon and Gerald Ford, as well as United States Deputy National Security Advisor under President Nixon. A member of the Republican Party, he was a general in the U.S. Army prior to and in between these cabinet-level positions, serving first as the vice chief of staff of the Army and then as Supreme Allied Commander Europe. In 1973, Haig became the youngest four-star general in the U.S. Army's history.\n\nHaig was born and raised in Pennsylvania. He graduated from the U.S. Military Academy and served in the Korean War, during which he served as an aide to Lt. General Alonzo Patrick Fox and Lt. General Edward Almond. Afterward, he served as an aide to defense secretary Robert McNamara. During the Vietnam War, Haig commanded a battalion and later a brigade of the 1st Infantry Division. For his service, Haig received the Distinguished Service Cross, the Silver Star with oak leaf cluster, and the Purple Heart.\n\nIn 1969, Haig became an assistant to national security advisor Henry Kissinger and served as United States Deputy National Security Advisor from 1970 to 1973."
     },
     {
       "id": "12-02-1924-fa62d797",
@@ -1356,7 +1447,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37
     },
     {
       "id": "12-02-1919-62da26d6",
@@ -1372,7 +1464,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6
     },
     {
       "id": "12-02-1917-92f6ee7e",
@@ -1393,7 +1486,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "12-02-1899-1303e295",
@@ -1414,7 +1509,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Philippine–American War, known alternatively as the Philippine Insurrection, Filipino–American War, or Tagalog Insurgency, was a conflict from 1898 to 1902 between the United States and the Philippine Republic after the Spanish–American War. The United States ultimately prevailed, and maintained control of the Philippines until independence in 1946, other than a period of Japanese occupation between 1941 and 1945.\n\nIn 1898, the United States annexed the Philippines from Spain after the Spanish American War, under the terms of the December 1898 Treaty of Paris. The Spanish Empire had controlled the Philippine Islands since 1565 as the Captaincy General of the Philippines. After the defeat of the Spanish Empire, Filipino nationalists had proclaimed independence in June 1898 and constituted the First Philippine Republic in January 1899. The United States did not recognize either event as legitimate, and tensions escalated until fighting commenced on February 4, 1899, in the Battle of Manila.\n\nShortly after being denied a request for an armistice, the Philippine government issued a proclamation on June 2, 1899, urging the people to continue the war. Philippine forces initially attempted to engage U.S. forces conventionally but transitioned to guerrilla tactics by November 1899."
     },
     {
       "id": "12-02-1899-a195fb0b",
@@ -1435,7 +1532,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58
     },
     {
       "id": "12-02-1898-43e721cb",
@@ -1456,7 +1554,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Indra Lal Roy (Bengali: ইন্দ্রলাল রায়; 2 December 1898 – 22 July 1918) was the sole Indian World War I flying ace. While serving in the Royal Flying Corps and its successor, the Royal Air Force, he claimed ten aerial victories; five aircraft destroyed (one shared), and five 'down out of control' (one shared) in just over 170 hours flying time, making him the first Indian flying ace."
     },
     {
       "id": "12-02-1885-b6536079",
@@ -1477,7 +1577,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "George Richards Minot (MY-not; December 2, 1885 – February 25, 1950) was an American medical researcher who shared the 1934 Nobel Prize in Physiology or Medicine with George Hoyt Whipple and William P. Murphy for their pioneering work on pernicious anemia."
     },
     {
       "id": "12-02-1885-1de2dc32",
@@ -1498,7 +1600,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "12-02-1884-857492bc",
@@ -1519,7 +1622,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5
     },
     {
       "id": "12-02-1877-3766397f",
@@ -1535,7 +1639,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Charles Everard Healy (2 December 1877 – 8 February 1970) was an Irish politician. He was a leader of northern nationalists and a self-educated man who made major contributions to Ireland's political, cultural and literary heritage."
     },
     {
       "id": "12-02-1867-ffdea829",
@@ -1556,7 +1662,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12
     },
     {
       "id": "12-02-1865-2d25dbf8",
@@ -1577,7 +1684,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Alabama is a state in the Southeastern and Deep Southern regions of the United States. It borders Tennessee to the north, Georgia to the east, Florida and the Gulf of Mexico to the south, and Mississippi to the west. Alabama is the 30th largest by area, and the 24th-most populous of the 50 U.S. states.\n\nAlabama is nicknamed the Yellowhammer State, after the state bird. Alabama is also known as the \"Heart of Dixie\" and the \"Cotton State\". The state has diverse geography, with the north dominated by the mountainous Tennessee Valley and the south by Mobile Bay. Alabama's capital is Montgomery, and its largest city by population and area is Huntsville. Its oldest city is Mobile, founded by French colonists (Alabama Creoles) in 1702 as the capital of French Louisiana. Greater Birmingham is Alabama's largest metropolitan area and its economic center. Politically, as part of the Deep South, or \"Bible Belt\", Alabama is a predominantly conservative state and is known for its Southern culture. American football, particularly at the college level, is part of the state's culture.\n\nBefore European colonization, the area of Alabama was home to many native tribes such as the Cherokee, an Iroquoian language people; and the Muskogean-speaking Alabama (Alibamu), Chickasaw, Choctaw, Creek, and Koasati."
     },
     {
       "id": "12-02-1863-f9d19d72",
@@ -1598,7 +1707,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "12-02-1859-6050d766",
@@ -1619,7 +1729,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "The origins of the American Civil War were rooted in the desire of the Southern states to preserve and expand the institution of slavery. Historians in the 21st century overwhelmingly agree on the centrality of slavery in the conflict, but they disagree on the North's reasons for refusing to allow the Southern states to secede. The negationist Lost Cause ideology denies that slavery was the principal cause of the secession, a view disproven by historical evidence, including the seceding states' own secession documents. After leaving the Union, Mississippi issued a declaration stating, \"Our position is thoroughly identified with the institution of slavery—the greatest material interest of the world.\"\n\nBackground factors in the run up to the Civil War were partisan politics, abolitionism, nullification versus secession, Southern and Northern nationalism, expansionism, economics, and modernization in the antebellum period. As a panel of historians emphasized in 2011, \"while slavery and its various and multifaceted discontents were the primary cause of disunion, it was disunion itself that sparked the war.\"\n\nAbraham Lincoln won the 1860 presidential election as an opponent of the extension of slavery into the U.S. territories."
     },
     {
       "id": "12-02-1859-dcabe048",
@@ -1640,7 +1752,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3
     },
     {
       "id": "12-02-1852-326ed636",
@@ -1661,7 +1774,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Napoleon III (born Charles-Louis Napoléon Bonaparte; 20 April 1808 – 9 January 1873) was the first president of France from 1848 to 1852 and then Emperor of the French from 1852 until his deposition in 1870. He was the first elected president, second emperor, and the last monarch of France. He established the Second French Empire in 1852, which began a period of rapid industrialization and expansion of infrastructure in France and saw the rise of French influence in geopolitics after several decades of instability. As head of state of France for 22 years, he was the longest-reigning French head of state since the end of the Ancien régime.\n\nNapoleon III was born at the height of the First French Empire in the Tuileries Palace in Paris, the son of Louis Bonaparte, King of Holland (r. 1806–1810), and Hortense de Beauharnais. He was the paternal nephew of the reigning Emperor Napoleon I. As a young man, he led two failed coups against the July Monarchy, for which he was imprisoned in 1840. In 1848, after the overthrow of the July Monarchy in the February Revolution, he was elected president of the French Second Republic. He seized power by force in 1851 when he could not constitutionally be re-elected."
     },
     {
       "id": "12-02-1851-0fda74f8",
@@ -1682,7 +1797,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Napoleon III (born Charles-Louis Napoléon Bonaparte; 20 April 1808 – 9 January 1873) was the first president of France from 1848 to 1852 and then Emperor of the French from 1852 until his deposition in 1870. He was the first elected president, second emperor, and the last monarch of France. He established the Second French Empire in 1852, which began a period of rapid industrialization and expansion of infrastructure in France and saw the rise of French influence in geopolitics after several decades of instability. As head of state of France for 22 years, he was the longest-reigning French head of state since the end of the Ancien régime.\n\nNapoleon III was born at the height of the First French Empire in the Tuileries Palace in Paris, the son of Louis Bonaparte, King of Holland (r. 1806–1810), and Hortense de Beauharnais. He was the paternal nephew of the reigning Emperor Napoleon I. As a young man, he led two failed coups against the July Monarchy, for which he was imprisoned in 1840. In 1848, after the overthrow of the July Monarchy in the February Revolution, he was elected president of the French Second Republic. He seized power by force in 1851 when he could not constitutionally be re-elected."
     },
     {
       "id": "12-02-1849-48de8c20",
@@ -1703,7 +1820,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79
     },
     {
       "id": "12-02-1846-69b50d08",
@@ -1724,7 +1842,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Pierre Marie René Ernest Waldeck-Rousseau (2 December 1846 – 10 August 1904) was a French Republican politician who served as the Prime Minister of France from 1899 to 1902. He served as Minister of the Interior at the same time, having previously occupied the latter office in 1881-1882 and 1883-1885."
     },
     {
       "id": "12-02-1845-f45bd9fa",
@@ -1745,7 +1865,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86
     },
     {
       "id": "12-02-1823-15fb5eda",
@@ -1766,7 +1887,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "James Monroe (April 28, 1758 – July 4, 1831) was a Founding Father and the fifth president of the United States, serving from 1817 to 1825. He was the last Founding Father to serve as president. A member of the Democratic-Republican Party, his presidency coincided with the Era of Good Feelings, in which the First Party System of American politics ended with the collapse of the Federalist Party. He also issued the Monroe Doctrine, which deemed any form of foreign interference in the Western Hemisphere as a hostile act against the United States, and his doctrine continues to be denounced, reinstated, and reinterpreted into the 21st century.\n\nDuring the American Revolutionary War, he served in the Continental Army. From 1780 to 1783, Monroe studied law under Thomas Jefferson and subsequently served as a delegate to both the Continental Congress and the Virginia Ratifying Convention. He opposed the ratification of the United States Constitution. In 1790, Monroe won election to the Senate where he became a leader of the Democratic-Republican Party. He left the Senate in 1794 to serve as President George Washington's ambassador to France but was recalled by Washington in 1796. Monroe won the election as Governor of Virginia in 1799 and strongly supported Jefferson's candidacy in the 1800 presidential election."
     },
     {
       "id": "12-02-1811-c81c154a",
@@ -1787,7 +1910,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Jean-Charles Chapais, (December 2, 1811 – July 17, 1885) was a Canadian Conservative politician, and considered a Father of Canadian Confederation for his participation in the Quebec Conference to determine the form of Canada's government.\n\nChapais was born in Rivière-Ouelle, a small town in Kamouraska, Quebec, and was educated in Nicolet.\n\nFollowing his success as a farmer and merchant, in 1845 he became the first mayor of Saint-Denis-de-la-Bouteillerie, the town he had lived in from 1833. The following year, he married Georgina Dionne; they had six children together."
     },
     {
       "id": "12-02-1810-c58b10a1",
@@ -1808,7 +1933,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19
     },
     {
       "id": "12-02-1805-1d630819",
@@ -1829,7 +1955,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "12-02-1804-83f04705",
@@ -1850,7 +1977,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "12-02-1798-80c75703",
@@ -1871,7 +1999,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "D. António Luís de Seabra e Sousa, 1st Viscount of Seabra (2 December 1798 – 19 January 1895) was a Portuguese politician, jurist, and magistrate. A notable figure of the Constitutional Monarchy period, he was a government minister, a rector of the University of Coimbra, a judge in the Oporto appellate court, a member of Parliament, a Peer of the Realm, and a judge of the Supreme Court of Justice.\n\nThe Viscount of Seabra is best known as the author of the first Portuguese Civil Code, in 1867, which remained in force for a full century; the original Code is still generally referred to as \"the Seabra Code\"."
     },
     {
       "id": "12-02-1766-7025a08d",
@@ -1892,7 +2022,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "12-02-1763-e9ce5f8e",
@@ -1913,7 +2044,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40
     },
     {
       "id": "12-02-1760-ae600113",
@@ -1934,7 +2066,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41
     },
     {
       "id": "12-02-1759-691cc7a4",
@@ -1955,7 +2088,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33
     },
     {
       "id": "12-02-1754-124a118b",
@@ -1976,7 +2110,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16
     },
     {
       "id": "12-02-1748-2f629ee8",
@@ -1997,7 +2132,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Charles Seymour, 6th Duke of Somerset, KG, PC, (13 August 1662 – 2 December 1748), known by the epithet \"The Proud Duke\", was an English aristocrat and courtier. He rebuilt Petworth House in Sussex, the ancient Percy seat inherited from his wife, in the palatial form which survives today. According to the Encyclopædia Britannica Eleventh Edition, he was a remarkably handsome man, and inordinately fond of taking a conspicuous part in court ceremonial. His vanity, which earned him the sobriquet of \"the proud duke\", was a byword among his contemporaries and was the subject of numerous anecdotes; Macaulay described him as \"a man in whom the pride of birth and rank amounted almost to a disease\"."
     },
     {
       "id": "12-02-1697-1978df66",
@@ -2018,7 +2155,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92
     },
     {
       "id": "12-02-1694-8fa74d22",
@@ -2039,7 +2177,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31
     },
     {
       "id": "12-02-1594-f9cc17be",
@@ -2060,7 +2199,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Gerardus Mercator (5 March 1512 – 2 December 1594) was a Flemish geographer, cosmographer and cartographer. He is most renowned for creating the 1569 world map based on a new projection which represented sailing courses of constant bearing (rhumb lines) as straight lines—an innovation that is still employed in nautical charts.\n\nMercator was a notable maker of globes and scientific instruments. In addition, he had interests in theology, philosophy, history, mathematics, and geomagnetism. He was also an accomplished engraver and calligrapher. Unlike other great scholars of the age, he travelled little and his knowledge of geography came from his library of over a thousand books and maps, from his visitors and from his vast correspondence (in six languages) with other scholars, statesmen, travellers, merchants and seamen. Mercator's early maps were in large formats suitable for wall mounting but in the second half of his life, he produced over 100 new regional maps in a smaller format suitable for binding into his Atlas of 1595. This was the first appearance of the word \"atlas\" in connection with maps, but Mercator did not intend the word to mean a collection of maps; it was a neologism for a treatise (Cosmologia) on the creation, history and description of the universe."
     },
     {
       "id": "12-02-0-2317fb84",
@@ -2080,7 +2221,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "An Armed Forces Day, alongside its branch-specific variants often referred to as Army or Soldier's Day, Navy or Sailor's Day, and Air Force or Aviator's Day, is a holiday dedicated to honoring the armed forces, or one of their branches, of a sovereign state, including their personnel, history, achievements, and sacrifices. It's often patriotic or nationalistic in nature, carrying information value outside of the conventional boundaries of a military's subculture and into the wider civilian society. Many nations around the world observe this day. It is usually distinct from a Veterans or Memorial Day, as the former is dedicated to those who previously served and the latter is dedicated to those who perished in the fulfillment of their duties."
     },
     {
       "id": "12-02-0-c6c1c445",
@@ -2100,7 +2243,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 12
     },
     {
       "id": "12-02-0-59102a7f",
@@ -2120,7 +2264,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 5
     },
     {
       "id": "12-02-0-9e2ef489",
@@ -2135,7 +2280,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 23
     },
     {
       "id": "12-02-0-04a2304c",
@@ -2155,7 +2301,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 5
     }
   ]
 }

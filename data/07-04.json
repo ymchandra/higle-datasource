@@ -1,7 +1,7 @@
 {
   "date": "07-04",
   "display_date": "July 4",
-  "last_updated": "2026-11-24T11:20:17Z",
+  "last_updated": "2026-12-01T12:21:06Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -127,7 +127,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Peter Russell-Clarke (19 September 1935 – 4 July 2025) was an Australian chef, restaurateur, cookbook author and illustrator, artist, cartoonist, television presenter and media personality.\n\nRussell-Clarke was known for his television program Come and Get It and his rogue down-to-earth \"Aussie larrikin\" charm and his trademark catchphrases including \"G'day\", \"Rippers\"."
     },
     {
       "id": "07-04-2024-e6187fc0",
@@ -143,7 +145,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Sir Keir Rodney Starmer (born 2 September 1962) is a British politician and lawyer who served as Prime Minister of the United Kingdom from 2024 to 2026. He was Leader of the Labour Party from 2020 to 2026 and Leader of the Opposition from 2020 to 2024. He was the member of Parliament (MP) for Holborn and St Pancras from 2015 to 2026. Before entering politics, he was a barrister and served as Director of Public Prosecutions from 2008 to 2013.\n\nBorn in Southwark, London, and raised in Surrey, Starmer was politically active for the Labour Party Young Socialists as a teenager. He graduated as a Bachelor of Laws from the University of Leeds in 1985 and received a Bachelor of Civil Law degree as a member of St Edmund Hall, Oxford, in 1986. After being called to the bar, Starmer worked predominantly in criminal defence, specialising in human rights. He was a human rights adviser to the Northern Ireland Policing Board and became a Queen's Counsel in 2002. During his tenure as Director of Public Prosecutions, the cases he handled included the Stephen Lawrence murder. In the 2014 New Year Honours, he was appointed a Knight Commander of the Order of the Bath (KCB) for services to law and criminal justice.\n\nStarmer was elected to the House of Commons at the 2015 general election."
     },
     {
       "id": "07-04-2021-51fbef9c",
@@ -164,7 +168,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Harmoko (7 February 1939 – 4 July 2021), colloquially referred to as Bung Harmoko, was an Indonesian politician and journalist who was active during the New Order era. He served as the Speaker of the People's Representative Council from 1997 until 1999, and was a factor in president Suharto's resignation during the widespread student demonstrations which occurred at the end of the New Order.\n\nBorn from humble origins in East Java, on 7 February 1939, Harmoko graduated from journalistic school, and became a journalist. He was active during the Guided Democracy and New Order regimes, working in a number of different newspapers, including Merdeka, Merdiko, and Harian Mimbar Kita. In 1970, he founded his own newspaper, the Pos Kota in Jakarta. In 1970, he was elected as the General Chairperson of the Indonesian Journalists Association (PWI) branch in Jakarta, and two years later, he was elected as the General Chairperson of the entire PWI.\n\nIn 1977, Harmoko was elected a member of the People's Representative Council, as a member of the ruling Golkar organization. In 1983, he was appointed Minister of Information, likely due to his background in journalism. His skill at maintaining the New Order's image and Suharto's appearance led to him being dubbed the 'influencer-in-chief'. In 1993, Harmoko was elected as the Chairman of Golkar, becoming the first civilian to hold the post."
     },
     {
       "id": "07-04-2016-129218c8",
@@ -185,7 +191,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Abbas Kiarostami (22 June 1940 – 4 July 2016) was an Iranian film director, screenwriter, poet, photographer, and film producer. An active filmmaker from 1970, Kiarostami had been involved in the production of over forty films, including multiple shorts and documentaries. Kiarostami attained critical acclaim for directing the Koker trilogy (1987–1994), Close-Up (1990), The Wind Will Carry Us (1999), and Taste of Cherry (1997), which was awarded the Palme d'Or at the Cannes Film Festival that year. His films Where Is the Friend's House? (1987), Close-Up, and The Wind Will Carry Us were ranked among the 100 best foreign films in a 2018 critics' poll by BBC Culture. Close-Up was also ranked one of the 50 greatest movies of all time in the famous decennial Sight & Sound poll conducted in 2012. He is widely regarded as one of the greatest and most influential filmmakers of all time.\n\nKiarostami worked extensively as a screenwriter, film editor, art director, and producer. He was also a poet, photographer, painter, illustrator, and graphic designer. He was part of a generation of filmmakers in the Iranian New Wave, a Persian cinema movement that started in the late 1960s and emphasized the use of poetic dialogue and allegorical storytelling dealing with political and philosophical issues."
     },
     {
       "id": "07-04-2015-b908398d",
@@ -206,7 +214,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "William Conrad Gibbons (September 26, 1926 – July 4, 2015) was an American historian and foreign policy expert."
     },
     {
       "id": "07-04-2009-eaad08be",
@@ -227,7 +237,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Statue of Liberty (Liberty Enlightening the World, French: La Liberté éclairant le monde) is a colossal neoclassical sculpture of a robed and crowned woman located on Liberty Island, part of New York City, in New York Harbor. The copper-clad statue, a gift to the United States from the people of France, was designed by French sculptor Frédéric Auguste Bartholdi, and its metal framework built by Gustave Eiffel. The statue was dedicated on October 28, 1886.\n\nSometimes nicknamed Lady Liberty, the statue is a figure of a classically draped woman, inspired by the Roman goddess of liberty, Libertas. She holds a torch above her head with her right hand, and in her left hand carries a tabula ansata inscribed JULY IV MDCCLXXVI (July 4, 1776, in Roman numerals), the date of the U.S. Declaration of Independence. With her left foot she steps on a broken chain and shackle, commemorating the national abolition of slavery following the American Civil War.\n\nIn 1865, the French historian and abolitionist Édouard de Laboulaye proposed a monument to commemorate the upcoming centennial of U.S. independence (1876), the perseverance of American democracy and the liberation of the nation's slaves. The Franco-Prussian War delayed progress until 1875, when Laboulaye proposed that the people of France finance the statue and the United States provide the site and build the pedestal."
     },
     {
       "id": "07-04-2009-efa599cf",
@@ -248,7 +260,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Allen Klein (December 18, 1931 – July 4, 2009) was an American businessman who was the manager of the Rolling Stones and later the Beatles, along with many other artists. This made him one of the most powerful individuals in the music industry during his era.\n\nKlein acquired a reputation as a tough negotiator who could bring money to his clients. Klein set up what he called \"buy/sell agreements\" through which a company that Klein owned became an intermediary between his client and the record label, owning the rights to the music, financing the recording and production of the music, and selling them to record labels to manufacture and distribute the music. Klein would subsequently pay royalties and cash advances to his client. Although Klein greatly increased his clients' incomes, he also enriched himself, sometimes without his clients' knowledge. The Rolling Stones' $1.25 million advance from the Decca Records label in 1965, for example, was deposited into a company that Klein had established, and the fine print of the contract did not require Klein to release it for 20 years (it was paid in 1971 after the Stones sued Klein). Klein's involvement with both the Beatles and the Rolling Stones would lead to years of litigation."
     },
     {
       "id": "07-04-2006-29539d5b",
@@ -269,7 +283,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Space Shuttle program was the fourth human spaceflight program carried out by the U.S. National Aeronautics and Space Administration (NASA), which accomplished routine transportation for Earth-to-orbit crew and cargo from 1981 to 2011. Its official program name was carried over from the 1969 plan for the Space Transportation System (STS) of reusable spacecraft. Only the shuttle and supporting rockets were funded for development; a proposed nuclear lunar shuttle in the plan was canceled in 1972. It flew 135 missions and carried 355 astronauts from 16 countries, many on multiple trips.\n\nThe Space Shuttle, composed of an orbiter launched with two reusable solid rocket boosters and a disposable external fuel tank, carried up to eight astronauts and up to 50,000 lb (23,000 kg) of payload into low Earth orbit (LEO). When its mission was complete, the orbiter would reenter the Earth's atmosphere and land like a glider at either the Kennedy Space Center or Edwards Air Force Base.\n\nThe Shuttle is the only winged crewed spacecraft to have achieved orbit and landing, and the first reusable crewed space vehicle that made multiple flights into orbit. Its missions involved carrying large payloads to various orbits including the International Space Station (ISS), providing crew rotation for the space station, and performing service missions on the Hubble Space Telescope."
     },
     {
       "id": "07-04-2004-832b32a6",
@@ -290,7 +306,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The Greece national football team represents Greece in men's international football matches, and is controlled by the Hellenic Football Federation, the governing body for football in Greece. Greece is one of only ten national teams to have been crowned UEFA European Champions.\n\nGreece's first appearance in a major tournaments was at UEFA Euro 1980 and the 1994 FIFA World Cup. The UEFA Euro 2004 marked the highest point in Greece's football history when they won the tournament in only their second participation. Dismissed as rank outsiders before the tournament, Greece defeated some of the favourites in the competition including defending European champions France, and hosts Portugal twice (the opening game of the tournament and again in the final). In the decade after the 2004 victory, Greece qualified for the finals tournament of all but one major competition entered, reaching also during that period, an all-time high of eighth in the FIFA World Rankings."
     },
     {
       "id": "07-04-2003-d7722c91",
@@ -311,7 +329,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "Barry Eugene White (né Carter; September 12, 1944 – July 4, 2003) was an American R&B, soul and disco singer, songwriter, actor, and record producer. A two-time Grammy Award winner known for his bass voice and romantic image, his greatest success came in the 1970s as a solo singer and with the Love Unlimited Orchestra, who made the #1 hit \"Love's Theme\" written by White. His music contains elements of multiple genres, such as R&B, soul, and disco; this is evident in his two biggest hits: \"Can't Get Enough of Your Love, Babe\" and \"You're the First, the Last, My Everything\".\n\nWhite recorded 20 studio albums during the course of his career, while multiple versions and compilations were released worldwide that were certified gold, 41 of which also attained platinum status. White had 20 gold and 10 platinum singles, with worldwide record sales in excess of 100 million records, and is one of the best-selling music artists of all time."
     },
     {
       "id": "07-04-2002-979aaacd",
@@ -327,7 +347,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "The Boeing 707 is an early American long-range narrow-body airliner, the first jetliner developed and produced by Boeing Commercial Airplanes.\n\nDeveloped from the Boeing 367-80 prototype, the initial 707-120 first flew on December 20, 1957. Pan Am, the launch customer, began regular service with the 707 on October 26, 1958.\n\nWith versions produced until 1979, the 707 is a swept wing quadjet with podded engines. Its larger fuselage cross-section allowed six-abreast economy seating, retained in the later 720, 727, and 737 models."
     },
     {
       "id": "07-04-1994-4347fccf",
@@ -348,7 +370,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Rwandan genocide, also known as the genocide against Tutsi, occurred from 7 April to 19 July 1994 during the Rwandan Civil War. Over a span of approximately 100 days, members of the Tutsi ethnic group, as well as some moderate Hutu and Twa, were systematically killed by Hutu militias. While the Rwandan Constitution states that over 1 million people were killed, most scholarly estimates suggest between 500,000 and 662,000 Tutsi died. The genocide was marked by extreme violence, with victims often murdered by neighbours, and widespread sexual violence, with between 250,000 and 500,000 cases of rape.\n\nThe genocide was rooted in long-standing ethnic tensions, most recently from the Rwandan Hutu Revolution from 1959 to 1962, which resulted in Rwandan Tutsi fleeing to Uganda due to the ethnic violence that had occurred. Hostilities were then exacerbated further due to the Rwandan Civil War, which began in 1990 when the Rwandan Patriotic Front (RPF), a predominantly Tutsi rebel group, invaded Rwanda from Uganda. The war reached a tentative peace with the Arusha Accords in 1993. However, the assassination of President Juvénal Habyarimana on 6 April 1994 ignited the genocide, as Hutu extremists used the power vacuum to target Tutsi and moderate Hutu leaders.\n\nDespite the scale of the atrocities, the international community failed to intervene to stop the killings."
     },
     {
       "id": "07-04-1993-7c17cb3b",
@@ -369,7 +393,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Bona Arsenault, (October 4, 1903 – July 4, 1993) was a Canadian historian, genealogist and a federal and provincial politician."
     },
     {
       "id": "07-04-1986-12257a91",
@@ -385,7 +411,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Oscar Zariski (April 24, 1899 – July 4, 1986) was an American mathematician. The Russian-born scientist was one of the most influential algebraic geometers of the 20th century."
     },
     {
       "id": "07-04-1986-d2a519da",
@@ -406,7 +434,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Paul-Gilbert Langevin (Boulogne-Billancourt, 5 July 1933 – Paris, 4 July 1986) was a French musicologist, who was a specialist on Anton Bruckner, Franz Schubert and 19th-century classical music."
     },
     {
       "id": "07-04-1982-72fe5280",
@@ -427,7 +457,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Space Shuttle program was the fourth human spaceflight program carried out by the U.S. National Aeronautics and Space Administration (NASA), which accomplished routine transportation for Earth-to-orbit crew and cargo from 1981 to 2011. Its official program name was carried over from the 1969 plan for the Space Transportation System (STS) of reusable spacecraft. Only the shuttle and supporting rockets were funded for development; a proposed nuclear lunar shuttle in the plan was canceled in 1972. It flew 135 missions and carried 355 astronauts from 16 countries, many on multiple trips.\n\nThe Space Shuttle, composed of an orbiter launched with two reusable solid rocket boosters and a disposable external fuel tank, carried up to eight astronauts and up to 50,000 lb (23,000 kg) of payload into low Earth orbit (LEO). When its mission was complete, the orbiter would reenter the Earth's atmosphere and land like a glider at either the Kennedy Space Center or Edwards Air Force Base.\n\nThe Shuttle is the only winged crewed spacecraft to have achieved orbit and landing, and the first reusable crewed space vehicle that made multiple flights into orbit. Its missions involved carrying large payloads to various orbits including the International Space Station (ISS), providing crew rotation for the space station, and performing service missions on the Hubble Space Telescope."
     },
     {
       "id": "07-04-1982-f023640a",
@@ -448,7 +480,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Michael Paul Sorrentino (born July 4, 1981), also known by his nickname The Situation, is an American reality television personality. He appeared on all six seasons of the MTV reality show Jersey Shore from 2009 through 2012, and has since returned to the franchise with Jersey Shore: Family Vacation."
     },
     {
       "id": "07-04-1977-386e0649",
@@ -469,7 +503,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "The George Jackson Brigade, or GJB, was a militant group founded in the mid-1970s, based in Seattle, Washington, and named after George Jackson, a dissident prisoner and Black Panther member shot and killed during an escape attempt at San Quentin Prison in 1971. The group combined veterans of the women's liberation movement, LGBTQ activists, and Black prisoners.\n\nThe organization was ideologically diverse, consisting of both communists and anarchists. It engaged in a number of bombings and other revolutionary attacks on governmental and business sites, as well as bank robberies over the years from 1975 through 1977. The group broke up with the death or imprisonment of many of its members by 1978."
     },
     {
       "id": "07-04-1976-f26fa8bc",
@@ -490,7 +526,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Israel Defense Forces (IDF; Hebrew: צְבָא הֲגָנָה לְיִשְׂרָאֵל, romanized:, lit. 'Army for the Defense of Israel'), alternatively referred to by the Hebrew-language acronym Tzahal (צה״ל), is the national military of the State of Israel. It consists of three service branches: the Israeli Ground Forces, the Israeli Air Force, and the Israeli Navy. It is the sole military wing of the Israeli security apparatus. The IDF is headed by the chief of the general staff, who is subordinate to the defense minister.\n\nOn the orders of first prime minister David Ben-Gurion, the IDF was formed on 26 May 1948 and began to operate as a conscript military, drawing its initial recruits from the already existing paramilitaries of the Yishuv—namely Haganah, the Irgun, and Lehi. It was formed shortly after the Israeli Declaration of Independence and has participated in every armed conflict involving Israel. In the wake of the 1979 Egypt–Israel peace treaty and the 1994 Israel–Jordan peace treaty, the IDF underwent a significant strategic realignment. Previously spread across various fronts—Lebanon and Syria in the north, Jordan and Iraq in the east, and Egypt in the south—the IDF redirected its focus toward southern Lebanon and the Palestinian territories. In 2000, the IDF withdrew from Southern Lebanon and in 2005 from Gaza."
     },
     {
       "id": "07-04-1973-d871fd8e",
@@ -511,7 +549,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Barbados is an island country in the Atlantic Ocean. It is part of the Lesser Antilles of the West Indies and is the southernmost and easternmost island of the Caribbean region. It lies on the boundary of the South American and Caribbean tectonic plates. Its capital and largest city is Bridgetown.\n\nInhabited by Kalinago people since the 13th century, and prior to that by other Indigenous peoples, the island was originally named Ichirouganaim. It was claimed for the Crown of Castile by Spanish navigators in the late 15th century, who named it Barbudos, and it first appeared on a Spanish map in 1511. The Portuguese Empire claimed the island between 1532 and 1536, but abandoned it in 1620; their only traces were the introduction of wild boars intended as a supply of meat whenever the island was visited. The indigenous population had mostly been sold into slavery, killed, or died of disease by that time.\n\nAn English ship, the Olive Blossom, arrived in Barbados on 14 May 1625; its men took possession of the island in the name of King James I. In 1627, the first permanent settlers arrived from England, and Barbados became an English and later British colony. During this period, the colony operated on a plantation economy, relying initially on the labour of Irish indentured servants and subsequently African slaves, who worked on the island's plantations."
     },
     {
       "id": "07-04-1966-6c0a7580",
@@ -532,7 +572,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Lyndon Baines Johnson (August 27, 1908 – January 22, 1973), also known as LBJ, was the 36th president of the United States, serving from 1963 to 1969. The 37th vice president, he assumed the presidency following the assassination of John F. Kennedy. Johnson was a Southern Democrat who represented Texas in both houses of the U.S. Congress and earned a reputation as a talented and persuasive legislator. His presidency was marked by the passage of landmark civil rights legislation, the creation of Great Society programs such as Medicare and Medicaid, and a significant escalation in U.S. involvement in the Vietnam War.\n\nBorn in Stonewall, Texas, Johnson worked as a teacher and a congressional aide before winning election to the U.S. House of Representatives in 1937. In 1948, he was controversially declared the winner in the Democratic primary for the U.S. Senate election in Texas before winning the general election. He became Senate majority whip in 1951, Senate Democratic leader in 1953 and majority leader in 1954. Senator Kennedy bested Johnson and his other rivals for the 1960 Democratic presidential nomination before surprising many by offering to make Johnson his vice presidential running mate in order to balance the ticket and appeal to Southern voters. The Kennedy–Johnson ticket won the general election. Johnson assumed the presidency in 1963, after Kennedy was assassinated."
     },
     {
       "id": "07-04-1963-2a05466b",
@@ -553,7 +595,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Michael Harrison Sweet (born July 4, 1963) is an American musician, the co-founder, principal songwriter, guitarist, and lead singer of the heavy metal band Stryper. Spin has described him as \"Stryper's vocalist and principal songwriter.\" He has also had a successful solo career, recorded with the supergroups Sweet & Lynch and Sunbomb, and served as singer and guitarist for Boston from 2007 to 2011.\n\nSweet sings in a tenor voice incorporating techniques such as vibrato; his vocal style was characterised as sounding like \"Dennis DeYoung fronting a Christian glam metal band\" by Ultimate Classic Rock, in their ranking of the Top 15 Hair Metal Singers from the hard rock bands that dominated the airwaves in the '80s."
     },
     {
       "id": "07-04-1963-875f379a",
@@ -574,7 +618,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Lieutenant-General Bernard Cyril Freyberg, 1st Baron Freyberg, (21 March 1889 – 4 July 1963) was a British-born New Zealand soldier and Victoria Cross recipient, who served as the 7th governor-general of New Zealand from 1946 to 1952 - the first to have been raised and educated in New Zealand.\n\nFreyberg served as an officer in the British Army during the First World War. He took part in the beach landings during the Gallipoli campaign and was the youngest general in the British Army during the First World War, later serving on the Western Front, where he was decorated with the Victoria Cross and appointed a Companion of the Distinguished Service Order with three bars, making him one of the most highly decorated British Empire soldiers of the First World War. He liked to be in the thick of the action: Winston Churchill called him \"the Salamander\" due to his ability to pass through fire unharmed.\n\nDuring the Second World War, he commanded the New Zealand Expeditionary Force in the Battle of Crete, the North African campaign and the Italian campaign. Freyberg was involved in the Allied defeat in the Battle of Greece, defeated again as the Allied commander in the Battle of Crete and performed successfully in the fighting in North Africa, commanding the 2nd New Zealand Division, including during the Second Battle of El Alamein and in the subsequent Tunisian campaign."
     },
     {
       "id": "07-04-1961-2d5419b9",
@@ -595,7 +641,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "K-19 was the first submarine of the Project 658 (Russian: проект-658, lit. Projekt-658) class (NATO reporting name Hotel-class submarine), the first generation of Soviet nuclear submarines equipped with nuclear ballistic missiles, specifically the R-13 SLBM. The boat was hastily built by the Soviets in response to United States' developments in nuclear submarines as part of the arms race. Before it was launched, 10 civilian workers and a sailor died due to accidents and fires. After K-19 was commissioned, the boat had multiple breakdowns and accidents, several of which threatened to sink the submarine.\n\nOn its initial voyage on 4 July 1961, K-19 suffered a complete loss of coolant to one of its two reactors. A backup system included in the design was not installed, so the captain ordered members of the engineering crew to find a solution to avoid a nuclear meltdown. Sacrificing their own lives, the engineering crew jury-rigged a secondary coolant system and kept the reactor from a meltdown. Twenty-two crew members died during the following two years. The submarine experienced several other accidents, including two fires and a collision. The series of accidents inspired crew members to nickname the submarine \"Hiroshima.\""
     },
     {
       "id": "07-04-1961-dba7089f",
@@ -616,7 +664,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Richard Allen Garriott de Cayeux (né Garriott; born 4 July 1961) is a British-born American video game developer, entrepreneur and space tourist.\n\nGarriott, who is the son of NASA astronaut Owen Garriott, was originally a game designer and programmer, and is now involved in a number of aspects of computer-game development. On October 12, 2008, Garriott flew aboard the Soyuz TMA-13 mission to the International Space Station as a private astronaut, returning 12 days later aboard Soyuz TMA-12. He became the second space traveler, and first from the United States, to have a parent who was also a space traveler. During his ISS flight, he filmed a science fiction movie Apogee of Fear.\n\nThe creator of the Ultima game series, Garriott was involved in all games in the series, and directly supervised all eleven main installments, starting with 1979's Akalabeth: World of Doom and concluding with 1999's Ultima IX: Ascension. Within the context of Ultima, Garriott presented himself as the fictional persona of Lord British. The series is considered influential, notably helping with establishing the computer role-playing game genre. He founded the video game development company Portalarium in 2009."
     },
     {
       "id": "07-04-1960-b4797f80",
@@ -637,7 +687,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The national flag of the United States of America, often referred to as the American flag or the U.S. flag, consists of thirteen horizontal stripes, alternating red and white starting with red, with a blue rectangle in the canton bearing fifty small, white, five-pointed stars arranged in nine offset horizontal rows, where rows of six stars alternate with rows of five stars. The 50 stars on the flag form a constellation, representing the 50 U.S. states united, while the 13 stripes represent the thirteen British colonies that won independence in the American Revolutionary War.\n\nThe flag was created as an item of military equipment to identify U.S. ships and forts. It evolved gradually during early American history, and was not designed by any one person. The flag exploded in popularity in 1861 as a symbol of opposition to the Confederate attack on Fort Sumter. It came to symbolize the Union in the American Civil War; Union victory solidified its status as a national flag. Because of the country's emergence as a superpower in the 20th century, the flag is now among the most widely recognized symbols in the world.\n\nWell-known nicknames for the flag include \"the Stars and Stripes\", \"Old Glory\", \"the Star-Spangled Banner\", and \"the Red, White and Blue\". The Pledge of Allegiance and the holiday Flag Day are dedicated to it."
     },
     {
       "id": "07-04-1957-b45b3a10",
@@ -658,7 +710,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Rein Lang (born 4 July 1957) is an Estonian politician, a member of the Estonian Reform Party since 1995, and a diplomat. He was the Minister of Culture in Andrus Ansip's third cabinet until his resignation."
     },
     {
       "id": "07-04-1954-8eead3db",
@@ -679,7 +733,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Rationing was introduced temporarily by the British government several times during the 20th century, during and immediately after a war.\n\nAt the start of World War II in 1939, the United Kingdom was importing 20 million long tons of food per year, including about 70% of its cheese and sugar, almost 80% of fruit and about 70% of cereals and fats. The UK also imported more than half of its meat and relied on imported feed to support its domestic meat production. The civilian population of the country was about 50 million. It was one of the principal strategies of the Germans in the Battle of the Atlantic to attack shipping bound for Britain, restricting British industry and potentially starving the nation into submission.\n\nTo deal with sometimes extreme shortages, the Ministry of Food instituted a system of rationing. To buy most rationed items, each person had to register at chosen shops and was provided with a ration book containing coupons. The shopkeeper was provided with enough food for registered customers. Purchasers had to present ration books when shopping so that the coupon or coupons could be cancelled as these pertained to rationed items."
     },
     {
       "id": "07-04-1953-335ad71b",
@@ -700,7 +756,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Francis Anthony Aylmer Maude, Baron Maude of Horsham, (born 4 July 1953) is a British Conservative Party politician who served as Minister for the Cabinet Office and Paymaster General from 2010 to 2015. He also served in several posts while the Conservatives were in opposition, notably as Shadow Chancellor of the Exchequer, Shadow Foreign Secretary and Chairman of the Conservative Party. Maude was Member of Parliament (MP) for North Warwickshire from 1983 to 1992 and then for Horsham from 1997 to 2015.\n\nAfter the 2015 general election, he was appointed a life peer and served as Minister of State for Trade and Investment until the following year. In recent years, he has held a number of business roles along with co-founding Francis Maude Associates (FMA)."
     },
     {
       "id": "07-04-1952-380a65ed",
@@ -721,7 +779,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Álvaro Uribe Vélez (born 4 July 1952) is a Colombian politician who served as the 32nd President of Colombia from 7 August 2002 to 7 August 2010. He is a member and leader of the right-wing political party Democratic Center.\n\nUribe began his political career in his home department of Antioquia. He held offices in the Public Enterprises of Medellín and in the Ministry of Labor, and directed the Special Administrative Unit of Civil Aeronautics (1980–1982). He became the Mayor of Medellín in October 1982. He served as a senator between 1986 and 1994, and as the Governor of Antioquia between 1995 and 1997, before being elected President of Colombia in 2002.\n\nFollowing his 2002 election, Uribe led an all-out military offensive against terrorist groups such as the FARC and the ELN with funding and backing from the Clinton and Bush administrations in the form of a US$2.8 billion direct foreign aid package called \"Plan Colombia\". He also led an effort to demobilize the right-wing paramilitary group known as the AUC. His defense minister Juan Manuel Santos played a significant role in his administration and oversaw large-scale alleged executions, by which thousands of civilians were killed by the Colombian army, as part of the \"false positives\" scandal, with almost total impunity. Their deaths are being investigated by the United Nations."
     },
     {
       "id": "07-04-1951-150d34da",
@@ -742,7 +802,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "The Czechoslovak Socialist Republic (known from 1948 to 1960 as the Czechoslovak Republic), Fourth Czechoslovak Republic, or simply Czechoslovakia, was the Czechoslovak state from 1948 until 1989, when the country was under communist rule, and was regarded as a satellite state in the Soviet sphere of interest.\n\nFollowing the coup d'état of February 1948, when the Communist Party of Czechoslovakia seized power with the support of the Soviet Union, the country was declared a \"people's democratic state\" when the Ninth-of-May Constitution became effective. The traditional name Československá republika (Czechoslovak Republic), along with several other state symbols, were changed on 11 July 1960 following the implementation of the 1960 Constitution of Czechoslovakia as a symbol of the \"final victory of socialism\" in the country.\n\nIn April 1990, shortly after the Velvet Revolution, the Czechoslovak Socialist Republic was renamed to the Czech and Slovak Federative Republic. On 10 December 1989, the National Government of Understanding was established with Marián Čalfa as Prime Minister, replacing a Ladislav Adamec led communist government, with a cabinet in which the Communist Party of Czechoslovakia held 10 of 21 seats, compared with the 15 of 20 seats they had held in the previous cabinet."
     },
     {
       "id": "07-04-1951-b09feaba",
@@ -763,7 +825,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "William Bradford Shockley (February 13, 1910 – August 12, 1989) was an American physicist and white supremacist. He was the manager of a research group at Bell Labs that included John Bardeen and Walter Brattain. The three scientists were jointly awarded the 1956 Nobel Prize in Physics \"for their researches on semiconductors and their discovery of the transistor effect.\"\n\nPartly as a result of Shockley's attempts to commercialize a new transistor design in the 1950s and 1960s, California's Silicon Valley became a hotbed of electronics innovation. He recruited brilliant employees, but quickly alienated them with his autocratic and erratic management; they left and founded major companies in the industry.\n\nIn his later life, while he was a professor of electrical engineering at Stanford University and afterward, Shockley became known for his outspoken promotion of racism and eugenics."
     },
     {
       "id": "07-04-1951-4a704786",
@@ -784,7 +848,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Kathleen Hartington Kennedy Townsend (born July 4, 1951) is an American politician and attorney who served as the sixth lieutenant governor of Maryland from 1995 to 2003. She was the first woman to serve in that role. A member of the Democratic Party, she ran unsuccessfully for governor of Maryland in 2002.\n\nIn 2010, Townsend became the chair of the non-profit American Bridge, an organization whose focus is to raise funds for Democratic candidates and causes. In 2021, she was appointed in the United States Department of Labor as an advisor on retirement. She is the oldest living member of the prominent political Kennedy family, and is the oldest grandchild of Joseph P. Kennedy Sr. and Rose Fitzgerald Kennedy."
     },
     {
       "id": "07-04-1947-e5f0e9c0",
@@ -805,7 +871,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The House of Commons is the lower house of the Parliament of the United Kingdom. Like the upper house, the House of Lords, it meets in the Palace of Westminster in London, England. The House of Commons is an elected body consisting of 650 members known as members of Parliament (MPs), who are elected to represent constituencies by the first-past-the-post system and hold their seats until Parliament is dissolved.\n\nThe House of Commons of England began to evolve in the 13th and 14th centuries. In 1707 it became the House of Commons of Great Britain after the political union with Scotland, and from 1801 it also became the House of Commons for Ireland after the political union of Great Britain and Ireland. In 1922, the body became the House of Commons of the United Kingdom of Great Britain and Northern Ireland after the independence of the Irish Free State. Under the Parliament Acts 1911 and 1949, the Lords' power to reject legislation was reduced to a delaying power. The government is solely responsible to the House of Commons and the prime minister stays in office only as long as they retain the confidence of a majority of the Commons."
     },
     {
       "id": "07-04-1946-9888f14a",
@@ -826,7 +894,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Philippines, officially the Republic of the Philippines, is an archipelagic country in Southeast Asia. Located in the western Pacific Ocean, it consists of about 7,641 islands, with a total area of about 300,000 square kilometers. The islands are broadly categorized into three main geographical divisions: from north to south, Luzon, Visayas, and Mindanao. With a population of over 114 million, it is the world's thirteenth-most-populous country.\n\nThe Philippines is bounded by the South China Sea to the west, the Philippine Sea to the east, and the Celebes Sea to the south. It shares maritime borders with Taiwan to the north, Japan to the northeast, Palau to southeast, Indonesia to the south, Malaysia to the southwest, Vietnam to the west, and China to the northwest. It has diverse ethnicities and a rich culture. Manila is the country's capital, and its most populated city is Quezon City. Both are within Metro Manila.\n\nNegritos, the archipelago's earliest inhabitants, were followed by waves of Austronesian peoples. The adoption of animism, Hinduism with Buddhist influence, and Islam established island-kingdoms. Extensive overseas trade with neighbors such as the late Tang or Song empire brought Chinese people to the archipelago as well, who would also gradually settle in and intermix over the centuries."
     },
     {
       "id": "07-04-1943-226d7f94",
@@ -847,7 +917,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Gibraltar is a British Overseas Territory and city located near the southern tip of the Iberian Peninsula, on the Bay of Gibraltar, near the exit of the Mediterranean Sea into the Atlantic Ocean (Strait of Gibraltar). It has an area of 6.8 km2 (2.6 sq mi) and is bordered to the north by Spain (Campo de Gibraltar). The landscape is dominated by the Rock of Gibraltar, at the foot of which is a densely populated town area. Gibraltar is home to around 38,000 people, primarily Gibraltarians.\n\nGibraltar was founded as a permanent watchtower by the Almohads in 1160. It switched control between the Nasrids, Castilians and Marinids in the Late Middle Ages, acquiring larger strategic clout upon the destruction of nearby Algeciras c. 1375. It became again part of the Crown of Castile in 1462. In 1704, Anglo-Dutch forces captured Gibraltar from Spain during the War of the Spanish Succession, and it was ceded to Great Britain in perpetuity under the Treaty of Utrecht in 1713. It became an important base for the Royal Navy, particularly during the Napoleonic Wars and World War II, as it controlled the narrow entrance and exit to the Mediterranean Sea, the Strait of Gibraltar, with half the world's seaborne trade passing through it.\n\nThe sovereignty of Gibraltar is a point of contention in Anglo-Spanish relations as Spain asserts a claim to the territory."
     },
     {
       "id": "07-04-1943-59be655b",
@@ -868,7 +940,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Battle of Kursk, also called the Battle of the Kursk Salient, was a major World War II Eastern Front battle between the forces of Nazi Germany and the Soviet Union near Kursk in southwestern Russia during the summer of 1943, resulting in a Soviet victory. The Battle of Kursk is the single largest battle in the history of warfare. It ranks only behind the Battle of Stalingrad several months earlier as the most often-cited turning point in the European theatre of the war. It was one of the costliest battles of the Second World War, the single deadliest armoured battle in history. The opening day of the battle, 5 July, was the single costliest day in the history of aerial warfare in terms of aircraft shot down. The battle was further marked by fierce house-to-house fighting and hand-to-hand combat.\n\nThe battle began with the launch of the German offensive Operation Citadel (German: Unternehmen Zitadelle), on 5 July, which had the objective of pinching off the Kursk salient with attacks on the base of the salient from north and south simultaneously. After the German offensive stalled on the northern side of the salient, on 12 July, the Soviets commenced their Kursk Strategic Offensive Operation with the launch of Operation Kutuzov (Russian: Кутузов) against the rear of the German forces on the same side."
     },
     {
       "id": "07-04-1943-f5dca977",
@@ -889,7 +963,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Władysław Eugeniusz Sikorski (20 May 1881 – 4 July 1943) was a Polish military and political leader. Before World War I, Sikorski established and participated in several underground organizations that promoted the cause of Polish independence. He fought with distinction in the Polish Legions during World War I, and later in the newly created Polish Army during the Polish–Soviet War of 1919–1921. In the latter war, he played a prominent role in the decisive 1920 Battle of Warsaw.\n\nIn the early years of the Second Polish Republic, Sikorski held government posts including prime minister (1922–1923) and minister of military affairs (1923–1924). Following Józef Piłsudski's May 1926 Coup and the installation of the Sanation government, he fell out of favor with the new régime.\n\nDuring World War II, Sikorski became prime minister of the Polish government-in-exile, Commander-in-Chief of the Polish Armed Forces, and a vigorous advocate of the Polish cause in the diplomatic sphere. He supported the reestablishment of diplomatic relations between Poland and the Soviet Union, which had been severed after the September 1939 Soviet invasion of Poland. Subsequently, in April 1943, Soviet leader Joseph Stalin broke off Soviet-Polish diplomatic relations after Sikorski asked the International Red Cross to investigate the Katyn massacres."
     },
     {
       "id": "07-04-1942-ee9ac680",
@@ -905,7 +981,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Stefan Meller [ˈstɛfan ˈmɛllɛr] (4 July 1942 in Lyon, France – 4 February 2008 in Warsaw, Poland) was a Polish diplomat and academician. He served as foreign minister of Poland from 31 October 2005, to 9 May 2006, in the cabinet of Kazimierz Marcinkiewicz.\n\nHe was born to a Jewish family. Meller was a graduate from the faculty of history of the University of Warsaw. He was a Humanities professor until he was employed by the Polish Institute of International Affairs. He was also an editor-in-chief of a Polish monthly magazine \"Mówią Wieki\". From 1974 to 1992 he worked at the University of Warsaw and State Higher School of Drama and School of Social Sciences in Warsaw. He was previously the ambassador to France and Russia.\n\nHe resigned from the position of a minister after Law and Justice made coalition with Samoobrona, and Samoobrona's leader, Andrzej Lepper. Meller said \"I am not going to be the clown at Andrzej I's court\". One of his sons, Marcin Meller, was the editor-in-chief of the Polish edition of Playboy magazine."
     },
     {
       "id": "07-04-1941-1e0b6336",
@@ -926,7 +1004,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Crimes against the Polish nation committed by Nazi Germany and Axis collaborationist forces during the invasion of Poland, along with auxiliary battalions during the subsequent occupation of Poland in World War II, included the genocide of millions of Polish people, especially the systematic extermination of Jewish Poles. These mass killings were enacted by the Nazis with further plans that were justified by their racial theories, which regarded Poles and other Slavs, and especially Jews, as racially inferior Untermenschen.\n\nBy 1942, the Nazis were implementing their plan to murder every Jew in German-occupied Europe, and had also developed plans to reduce the Polish people through mass murder, ethnic cleansing, enslavement and extermination through labor, and assimilation into German identity of a small minority of Poles deemed \"racially valuable\". During World War II, the Germans not only murdered millions of Poles, but ethnically cleansed millions more through forced deportation to make room for German settlers (see Generalplan Ost and Lebensraum). These actions claimed the lives of 2.7 to 3 million Polish Jews and 1.8 to 2.77 million ethnic Poles, according to Poland's Institute of National Remembrance."
     },
     {
       "id": "07-04-1941-1ea5579a",
@@ -947,7 +1027,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "07-04-1939-5ee41342",
@@ -968,7 +1050,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Henry Louis Gehrig (GAIR-ig; born Heinrich Ludwig Gehrig; June 19, 1903 – June 2, 1941) was an American professional baseball first baseman who played 17 seasons in Major League Baseball (MLB) for the New York Yankees. Gehrig was renowned for his prowess as a hitter and for his durability, which earned him the nickname \"the Iron Horse\", and he is regarded as one of the greatest baseball players of all time. Gehrig was an All-Star seven consecutive times, a Triple Crown winner once, an American League (AL) Most Valuable Player twice and a member of six World Series champion teams. He had a career .340 batting average, .632 slugging average, and a .447 on-base average. He hit 493 home runs and had 1,995 runs batted in (RBIs). He is also one of 21 players to hit four home runs in a single game. In 1939, Gehrig was elected to the Baseball Hall of Fame and was the first MLB player to have his uniform number retired by a team when his number 4 was retired by the Yankees.\n\nA native of New York City and a student at Columbia University, Gehrig signed with the Yankees on April 29, 1923. He set several major-league records during his career, including the most career grand slams (23; since broken by Alex Rodriguez) and most consecutive games played (2,130), a record that stood for 56 years and was considered unbreakable until Cal Ripken Jr. surpassed it in 1995."
     },
     {
       "id": "07-04-1938-6742119b",
@@ -989,7 +1073,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Otto Bauer (5 September 1881 – 4 July 1938) was an Austrian politician who was one of the founders and leading thinkers of the Austromarxists who sought a middle ground between social democracy and revolutionary socialism. He was a member of the Austrian Parliament from 1907 to 1934, deputy party leader of the Social Democratic Workers' Party (SDAP) from 1918 to 1934, and Foreign Minister of the Republic of German-Austria in 1918 and 1919. In the latter position, he worked unsuccessfully to bring about the unification of Austria and the Weimar Republic. His opposition to the SDAP joining coalition governments after it lost its leading position in Parliament in 1920 and his practice of advising the party to wait for the proper historical circumstances before taking action were criticized by some for facilitating Austria's move from democracy to fascism in the 1930s. When the SDAP was outlawed by Chancellor Kurt Schuschnigg in 1934, Bauer went into exile, where he continued to work for Austrian socialism until his death."
     },
     {
       "id": "07-04-1935-5b7e83f1",
@@ -1010,7 +1096,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Sir Paul Godwin Scoon (4 July 1935 – 2 September 2013) was a Grenadian politician who served as governor-general of Grenada from 1978 to 1992. His tenure is notable for the hectic events related to the rise and fall of the People's Revolutionary Government, as well as his personal involvement in and support of the invasion of Grenada."
     },
     {
       "id": "07-04-1934-ac78648b",
@@ -1031,7 +1119,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Maria Salomea Skłodowska Curie (née Skłodowska; 7 November 1867 – 4 July 1934), better known as Marie Curie, was a Polish and naturalised-French physicist and chemist. She shared the 1903 Nobel Prize in Physics with her husband, Pierre Curie, \"for their joint researches on the radioactivity phenomena discovered by Professor Henri Becquerel\". She won the 1911 Nobel Prize in Chemistry \"[for] the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\".\n\nCurie was the first woman to win a Nobel Prize, the first person to win a Nobel Prize twice and the only person to win a Nobel Prize in two different scientific fields. She and Pierre were the first married couple to win the Nobel Prize, launching the Curie family legacy of five Nobel Prizes. She was, in 1906, the first woman to become a professor at the University of Paris.\n\nCurie was born in Warsaw, Russian Empire, where she studied at the clandestine Flying University and began her practical scientific training. In 1891, Curie followed her elder sister Bronisława to study in Paris, where she earned her higher degrees and conducted her subsequent scientific work. In 1895, Curie married Pierre, with whom she conducted pioneering research on radioactivity—a term she coined. Pierre died in 1906 in a Paris street accident."
     },
     {
       "id": "07-04-1928-ccdb036e",
@@ -1052,7 +1142,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Teofisto \"Tito\" Tayko Guingona Jr. (born July 4, 1928) is a Filipino statesman, lawyer and diplomat who served as the 11th vice president of the Philippines from 2001 to 2004, during the first term of President Gloria Macapagal Arroyo. Born in San Juan (now a part of Metro Manila), he is a graduate of Ateneo de Manila University, where he was a working student.\n\nGuingona was an active opposition figure during the martial law period under President Ferdinand Marcos, being jailed multiple times. After the assassination of Ninoy Aquino in 1983, Guingona joined his brother Butz Aquino in attending rallies and forming the organization BANDILA in 1985.\n\nAfter the People Power Revolution, Guingona was appointed as chairman of the Commission on Audit by then newly installed President Corazon Aquino in 1986 until 1987, when he was elected as a senator of the Philippines under the coalition of Lakas ng Bayan, led by Aquino. While a senator, he also served as the director and chairman of the Mindanao Development Authority and the Mindanao Labor Management Advisory Council. He won in the reelections in 1992 and became the majority leader a year after, but his term ended prematurely when newly elected President Fidel V. Ramos appointed him as executive secretary from 1993 until 1995 and as justice secretary from 1995 until 1998."
     },
     {
       "id": "07-04-1925-b2f0705b",
@@ -1073,7 +1165,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Ciril Zlobec (4 July 1925 – 24 August 2018) was a Slovene poet, writer, translator, journalist and former politician. He is best remembered for his poems, publishing several volumes of poetry in his lifetime. In 1990 he became a member of the Presidency of Slovenia at a critical time for Slovene independence."
     },
     {
       "id": "07-04-1924-c0cf50d7",
@@ -1094,7 +1188,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Harry Thaddeus Stewart Jr. (July 4, 1924 – February 2, 2025) was an American fighter pilot. He was an officer in the United States Army Air Forces, and a Distinguished Flying Cross recipient who served in the 332nd Fighter Group, best known as the all–African American Tuskegee Airmen.\n\nStewart shot down three German aircraft in one day during World War II. He is one of only four Tuskegee Airmen, along with Joseph Elsberry, Clarence D. Lester and Lee Archer, to have earned three victories in a single day of aerial combat.\n\nStewart was also a member of the all-African American 332nd Fighter Group Weapons pilot team that won the United States Air Force's inaugural \"Top Gun\" team competition in 1949. Stewart, along with George Hardy and fellow 1949 Top Gun winner James H. Harvey, was among the last surviving members of the Tuskegee Airmen. The Tuskegee Airmen were awarded the Congressional Gold Medal in 2006. In 2019, Stewart co-wrote Soaring to Glory: A Tuskegee Airman's Firsthand Account of World War II, co-written by Philip Handleman."
     },
     {
       "id": "07-04-1921-d88794e2",
@@ -1115,7 +1211,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Gérard Debreu (4 July 1921 – 31 December 2004) was a French-born economist and mathematician. Best known as a professor of economics at the University of California, Berkeley, where he began work in 1962, he won the 1983 Nobel Memorial Prize in Economic Sciences."
     },
     {
       "id": "07-04-1918-18df237a",
@@ -1136,7 +1234,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "07-04-1918-096a6035",
@@ -1157,7 +1257,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Esther Pauline \"Eppie\" Lederer (née Friedman; July 4, 1918 – June 22, 2002), better known by the pen name Ann Landers, was an American advice columnist and eventually a nationwide media celebrity. She began writing the \"Ask Ann Landers\" column in 1955 and continued for 47 years, by which time its readership was 90 million people. A 1978 World Almanac survey named her the most influential woman in the United States. She was the identical twin sister of Pauline Phillips, who wrote the similarly popular \"Dear Abby\" advice column as Abigail Van Buren.\n\nLederer was a profile-raiser for several medical charities, and in 1977 President Jimmy Carter appointed her to a six-year term on a cancer advisory board."
     },
     {
       "id": "07-04-1918-6f6544c2",
@@ -1178,7 +1280,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Pauline Esther Phillips (née Friedman; July 4, 1918 – January 16, 2013), also known as Abigail Van Buren, was an American advice columnist and radio show host who began the well-known Dear Abby newspaper column in 1956. It became the most widely syndicated newspaper column in the world, syndicated in 1,400 newspapers with 110 million readers.\n\nFrom 1963 to 1975, Phillips also hosted a daily Dear Abby program on CBS Radio. TV anchorwoman Diane Sawyer calls her the \"pioneering queen of salty advice\". She was also the paternal stepgrandmother of U.S. Congressman Dean Phillips."
     },
     {
       "id": "07-04-1916-75e0d60c",
@@ -1199,7 +1303,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Iva Ikuko Toguri D'Aquino (Japanese: 戸栗郁子 アイバ; July 4, 1916 – September 26, 2006) was an American citizen visiting Japan when World War II began. Unable to return to the United States, she risked her life smuggling food to American service men held in prisoner of war camps.\n\nThe Japanese authorities forced Toguri to work as a disc jockey and radio personality on English-language radio broadcasts transmitted by Radio Tokyo to Allied troops in the South Pacific during World War II on the Zero Hour radio show. Toguri refused to broadcast anti-American propaganda, and tried to make a farce of the broadcasts. Toguri called herself \"Orphan Annie\", but she quickly became inaccurately identified with the name \"Tokyo Rose\", coined by Allied soldiers and which predated her broadcasts.\n\nAfter the surrender of Japan, Toguri was detained for one year by the United States military for possible wrongdoing against the U.S. but was released for lack of evidence and U.S. Department of Justice officials agreed that her broadcasts were \"innocuous\"."
     },
     {
       "id": "07-04-1914-040ff109",
@@ -1220,7 +1326,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Archduke Franz Ferdinand Carl Ludwig Joseph Maria of Austria (Francis Ferdinand, 18 December 1863 – 28 June 1914) was the heir presumptive to the throne of Austria-Hungary. His assassination in Sarajevo was the most immediate cause of World War I.\n\nFranz Ferdinand was the eldest son of Archduke Karl Ludwig of Austria, the younger brother of Emperor Franz Joseph I of Austria. Following the death of Crown Prince Rudolf in 1889 and the death of Karl Ludwig in 1896, Franz Ferdinand became the heir presumptive to the Austro-Hungarian throne. His courtship of Sophie Chotek, a lady-in-waiting, caused conflict within the imperial household, and their morganatic marriage in 1900 was only allowed after he renounced his descendants' rights to the throne. Franz Ferdinand held significant influence over the military, and in 1913, he was appointed inspector general of the Austro-Hungarian Armed Forces.\n\nOn 28 June 1914, Franz Ferdinand and his wife were assassinated in Sarajevo by the 19-year-old Gavrilo Princip, a member of Young Bosnia. Franz Ferdinand's assassination led to the July Crisis and precipitated Austria-Hungary's declaration of war against Serbia, which in turn triggered a series of events that eventually led – four weeks after his death – to Austria-Hungary's allies and Serbia's allies declaring war on each other, starting World War I."
     },
     {
       "id": "07-04-1911-d9cad40d",
@@ -1241,7 +1349,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "The 1911 Eastern North America heat wave was an 11-day severe heat wave that killed at least 380 people, though estimates have put the death toll as high as 2,000 people. The heat wave began on July 4 and did not cease until July 15. In Nashua, New Hampshire, the temperature peaked at 106 °F (41 °C). In New York City, 158 people and 600 horses died."
     },
     {
       "id": "07-04-1910-69f624df",
@@ -1262,7 +1372,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "The Johnson–Jeffries riots were a series of race riots that occurred throughout the United States after African-American boxer Jack Johnson defeated white boxer James J. Jeffries in a boxing match termed the \"Fight of the Century\". Johnson became the first black World Heavyweight champion in 1908. This success made him unpopular with the predominantly white American boxing audiences. Jeffries, a former heavyweight champion, came out of retirement to fight Johnson and was nicknamed the \"Great White Hope\". After Johnson defeated Jeffries on July 4, 1910, many white people became enraged and began attacking black people who were celebrating Johnson's victory."
     },
     {
       "id": "07-04-1910-5370844f",
@@ -1283,7 +1395,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "William Thomas \"Champion Jack\" Dupree (July 23, 1909 or July 4, 1910 – January 21, 1992) was an American blues and boogie-woogie pianist and singer. His nickname was derived from his early career as a boxer."
     },
     {
       "id": "07-04-1910-9138fd8c",
@@ -1304,7 +1418,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Melville Weston Fuller (February 11, 1833 – July 4, 1910) was an American politician, attorney, and jurist who served as the eighth chief justice of the United States from 1888 until his death in 1910. Staunch conservatism marked his tenure on the Supreme Court, exhibited by his tendency to support unfettered free enterprise and to oppose broad federal power. He wrote major opinions on the federal income tax, the Commerce Clause, and citizenship law, and he took part in important decisions about racial segregation and the liberty of contract. The rulings faced criticism during and after Fuller's tenure, and many were later overruled or abrogated. The legal academy has generally viewed Fuller negatively, although a revisionist minority has taken a more favorable view of his jurisprudence.\n\nBorn in Augusta, Maine, Fuller established a legal practice in Chicago after graduating from Bowdoin College. A Democrat, he became involved in politics and campaigned for Stephen A. Douglas in the 1860 presidential election. During the Civil War, he served a single term in the Illinois House of Representatives, where he opposed the policies of President Abraham Lincoln. Fuller became a prominent attorney in Chicago and was a delegate to several Democratic National Conventions."
     },
     {
       "id": "07-04-1905-6b62aaa7",
@@ -1325,7 +1441,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Lionel Mordecai Trilling (July 4, 1905 – November 5, 1975) was an American literary critic, short story writer, essayist, and teacher. One of the leading U.S. critics of the 20th century, he analyzed the contemporary cultural, social, and political implications of literature. He and his wife, Diana Trilling (née Rubin), were members of the New York Intellectuals and contributors to the Partisan Review."
     },
     {
       "id": "07-04-1905-0069da0d",
@@ -1341,7 +1459,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Robert Maurice Alers Hankey, 2nd Baron Hankey, (4 July 1905 – 28 October 1996) was a British diplomat and public servant."
     },
     {
       "id": "07-04-1898-a6d11720",
@@ -1362,7 +1482,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Le Havre is a major port city in the Seine-Maritime department in the Normandy region of northern France. It is situated on the right bank of the estuary of the river Seine on the English Channel southwest of the Pays de Caux, very close to the Prime Meridian. Le Havre is the busiest port on the northern French Coast and largest container port in France. it is the second largest city in the Normandy region of France with total population of the greater Le Havre conurbation being smaller than that of Rouen. It is also the second largest subprefecture in France, after only Reims. The name Le Havre means 'the harbour' or 'the port'. Its inhabitants are known as Havrais (masculine) or Havraises (feminine).\n\nThe city and port were founded by King Francis I in 1517. Economic development in the early modern period was hampered by religious wars, conflicts with the English, epidemics, and storms. It was from the end of the 18th century that Le Havre started growing and the port took off first with the slave trade then other international trade. After the 1944 bombings the firm of Auguste Perret began to rebuild the city in concrete."
     },
     {
       "id": "07-04-1892-357e3c1b",
@@ -1383,7 +1505,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Samoa, officially the Independent State of Samoa, is an island country in Polynesia, a part of Oceania, which is in the South Pacific Ocean. It consists of two main islands (Savai'i and Upolu), two smaller, inhabited islands (Manono and Apolima), and several smaller, uninhabited islands, including the Aleipata Islands (Nuʻutele, Nuʻulua, Fanuatapu and Namua). Samoa is located 64 km (40 mi; 35 nmi) west of American Samoa, 889 km (552 mi; 480 nmi) northeast of Tonga, 1,152 km (716 mi; 622 nmi) northeast of Fiji, 483 km (300 mi; 261 nmi) east of Wallis and Futuna, 1,151 km (715 mi; 621 nmi) southeast of Tuvalu, 519 km (322 mi; 280 nmi) south of Tokelau, 4,190 km (2,600 mi; 2,260 nmi) southwest of Hawaii, and 610 km (380 mi; 330 nmi) northwest of Niue. The capital and largest city is Apia.\n\nThe Lapita people discovered and settled the Samoan Islands around 3,500 years ago. They developed a Samoan language and Samoan cultural identity. Because of the Samoans' seafaring skills, pre-20th-century European explorers referred to the entire island group, including American Samoa, as the \"Navigator Islands\". The country became a colony of the German Empire in 1899 after the Tripartite Convention, and was known as German Samoa."
     },
     {
       "id": "07-04-1891-30253e58",
@@ -1404,7 +1528,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Hannibal Hamlin (August 27, 1809 – July 4, 1891) was an American politician and diplomat who was the 15th vice president of the United States, serving from 1861 to 1865, during President Abraham Lincoln's first term. He was the first Republican vice president.\n\nAs an attorney from Maine, Hamlin began his political career as a Democrat in the Maine House of Representatives before being elected twice to the United States House of Representatives, and then to the United States Senate. With his strong abolitionist views, he left the Democratic Party for the newly formed Republican Party in 1856. In the 1860 general election, Hamlin balanced the successful Republican ticket as a New Englander partnered with the Midwesterner Lincoln. Although not a close friend of the president, he lent loyal support to his key projects such as the Emancipation Proclamation during the American Civil War.\n\nIn the 1864 election, Hamlin was replaced as vice-presidential nominee by Andrew Johnson, a Southern Democrat from Tennessee who remained loyal to the union, and chosen for his appeal to Southern Unionists. After being appointed Collector of the Port of Boston, Hamlin was elected to two more terms in the Senate, and finally served as U.S. Minister to Spain before retiring in 1882."
     },
     {
       "id": "07-04-1886-d4f7601e",
@@ -1425,7 +1551,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "The Canadian Pacific Railway (French: Chemin de fer Canadien Pacifique) (reporting marks CP, CPAA, MILW, SOO), also known simply as CPR or Canadian Pacific and formerly as CP Rail (1968–1996), is a Canadian Class I railway incorporated in 1881. The railway is owned by Canadian Pacific Kansas City Limited, known until 2023 as Canadian Pacific Railway Limited, which began operations as legal owner in a corporate restructuring in 2001.\n\nThe railway is headquartered in Calgary, Alberta. In 2023, the railway owned approximately 20,100 kilometres (12,500 mi) of track in seven provinces of Canada and into the United States, stretching from Montreal to Vancouver, and as far north as Edmonton. Its rail network also served Minneapolis–St. Paul, Milwaukee, Detroit, Chicago, and Albany, New York, in the United States.\n\nThe railway was first built between eastern Canada and British Columbia between 1875 and 1885 (connecting with Ottawa Valley and Georgian Bay area lines built earlier), fulfilling a commitment extended to British Columbia when it entered Confederation in 1871; the CPR was Canada's first transcontinental railway. Primarily a freight railway, the CPR was for decades the only practical means of long-distance passenger transport in most regions of Canada and was instrumental in the colonization and development of Western Canada."
     },
     {
       "id": "07-04-1879-31dd7641",
@@ -1446,7 +1574,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "The Anglo-Zulu War, or simply the Zulu War, was fought in present-day South Africa from January to early July 1879 between forces of the British Empire and the Zulu Kingdom. Two famous battles of the war were the Zulu victory at Isandlwana and the British defence at Rorke's Drift.\n\nFollowing the passing of the British North America Act 1867 forming a federation in Canada, Lord Carnarvon thought that a similar political effort, coupled with military campaigns, might lead to a ruling white minority over a black majority in South Africa. This would yield a large pool of cheap labour for the British sugar plantations and mines, and was intended to bring the African Kingdoms, tribal areas, and Boer republics into South Africa.\n\nIn 1877, Sir Bartle Frere was appointed as British High Commissioner for Southern Africa to effect such plans. Among the obstacles were the armed independent states of the South African Republic and the Zulu Kingdom."
     },
     {
       "id": "07-04-1874-ff5bbca7",
@@ -1467,7 +1597,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Sir John Cameron McPhee, KCMG (4 July 1878 – 14 September 1952) was an Australian politician and member of the Tasmanian House of Assembly. He was Premier of Tasmania from 15 June 1928 to 15 March 1934."
     },
     {
       "id": "07-04-1872-a32b9f3c",
@@ -1488,7 +1620,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Calvin Coolidge (born John Calvin Coolidge Jr.; KOOL-ij; July 4, 1872 – January 5, 1933) was the 30th president of the United States, serving from 1923 to 1929. A Republican lawyer from Massachusetts, he served from 1921 to 1923 as the 29th vice president, under President Warren G. Harding, and from 1919 to 1921 as the 48th governor of Massachusetts. Coolidge gained a reputation as a small-government conservative, with a taciturn personality and dry sense of humor that earned him the nickname \"Silent Cal\".\n\nCoolidge began his career as a member of the Massachusetts State House. He rose up the ranks of Massachusetts politics and was elected governor in 1918. As governor, Coolidge ran on the record of fiscal conservatism, strong support for women's suffrage, and vague opposition to Prohibition. Despite his tardy response, Coolidge's involvement in the Boston police strike in 1919 thrust him into the national spotlight as a man of decisive action. The following year, the Republican Party nominated Coolidge as the running mate to Senator Warren G. Harding in the 1920 presidential election, which they won in a landslide. Coolidge served as vice president until Harding's death in 1923, after which he assumed the presidency.\n\nDuring his presidency, Coolidge restored public confidence in the White House after the Harding administration's many scandals."
     },
     {
       "id": "07-04-1863-2ef9d67f",
@@ -1509,7 +1643,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "07-04-1863-5e7bc89f",
@@ -1525,7 +1661,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "The Confederate Army of Northern Virginia began its Retreat from Gettysburg on July 4, 1863. Following General Robert E. Lee's failure to defeat the Union Army at the Battle of Gettysburg (July 1–3, 1863), he ordered a retreat through Maryland and over the Potomac River to relative safety in Virginia.\n\nThe Union Army of the Potomac, commanded by Maj. Gen. George G. Meade, was unable to maneuver quickly enough to launch a significant attack on the Confederates, who crossed the river on the night of July 13 into South Mountain through Cashtown in a wagon train that extended for 15–20 miles, enduring harsh weather, treacherous roads, and enemy cavalry raids. The bulk of Lee's infantry departed through Fairfield in Pennsylvania and through the Monterey Pass toward Hagerstown, Maryland. Reaching the Potomac River, they found that rising waters and destroyed pontoon bridges prevented their immediate crossing. Erecting substantial defensive works, they awaited the arrival of the Union army, which had been pursuing over longer roads more to the south of Lee's route. Before Meade could perform adequate reconnaissance and attack the Confederate fortifications, Lee's army escaped across fords and a hastily rebuilt bridge."
     },
     {
       "id": "07-04-1863-ad291add",
@@ -1546,7 +1684,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "07-04-1862-53072058",
@@ -1567,7 +1707,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "The River Thames, or simply the Thames (TEMZ), known alternatively in parts as The Isis, is a river that flows through southern England including London. At 215 miles (346 km), it is the longest river entirely in England and the second-longest in the United Kingdom, after the River Severn.\n\nThe river rises at Thames Head in Gloucestershire and flows into the North Sea near Tilbury, Essex and Gravesend, Kent, via the Thames Estuary. From the west, it flows through Oxford (where it is sometimes called the Isis), Reading, Henley-on-Thames and Windsor. The Thames also drains the whole of Greater London.\n\nThe lower reaches of the river are called the Tideway, derived from its long tidal reach up to Teddington Lock. Its tidal section includes most of its London stretch and has a rise and fall of 23 ft (7 m). From Oxford to the estuary, the Thames drops by 55 metres (180 ft). Running through some of the drier parts of mainland Britain and heavily abstracted for drinking water, the Thames' discharge is low considering its length and breadth: the Severn has a discharge almost twice as large on average despite having a smaller drainage basin. In Scotland, the Tay achieves more than double the Thames' average discharge from a drainage basin that is 60% smaller."
     },
     {
       "id": "07-04-1857-35e002d1",
@@ -1588,7 +1730,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "William Learned Marcy (December 12, 1786 – July 4, 1857) was an American lawyer and politician from New York. He served as a Justice of the New York Supreme Court, Comptroller of New York, Governor of New York, U.S. Senator, U.S. Secretary of War, and U.S. Secretary of State. In the latter office, he negotiated the Gadsden Purchase, the last major acquisition of land in the contiguous United States.\n\nBorn in Southbridge, Massachusetts, Marcy established a legal practice in Troy, New York, after graduating from Brown University. He fought in the War of 1812, as an ensign, first lieutenant and captain in the 155th New York Infantry Regiment. Politically, he aligned with the Bucktail faction of the Democratic-Republican Party and became a leading member of the Albany Regency. As the Democratic-Republicans fractured in the 1820s, he became a member of the Democratic Party. Between 1821 and 1831, he successively served as Adjutant General of New York, New York State Comptroller, and as an associate justice of the New York Supreme Court. In 1831, the New York legislature elected Marcy to the U.S. Senate, and he held that position until 1833, when he became the Governor of New York. He served three terms as governor until his defeat in 1838 by the Whig nominee, William Seward.\n\nHe served as Secretary of War under James K. Polk from 1845 to 1849, overseeing the Mexican–American War."
     },
     {
       "id": "07-04-1848-979b0f5e",
@@ -1609,7 +1753,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "François-René, vicomte de Chateaubriand (4 September 1768 – 4 July 1848) was a French writer, politician, diplomat and historian who influenced French literature of the 19th century. Descended from an old aristocratic family from Brittany, Chateaubriand was a royalist. He served as Minister of Foreign Affairs from 1822 to 1824 and as the French ambassador to Sweden, Prussia, the United Kingdom, and the Papal States.\n\nIn an age when large numbers of intellectuals turned against the Church, Chateaubriand authored Génie du christianisme (The Genius of Christianity) in defense of the Catholic faith. His works include the autobiography Mémoires d'Outre-Tombe (Memoirs from Beyond the Grave), published posthumously in 1849–1850, now widely regarded as one of the most important works in French literature. In 1811 he was made a member of the Académie Française. Historian Peter Gay said that Chateaubriand saw himself as the greatest lover, the greatest writer, and the greatest philosopher of his age. Gay states that Chateaubriand \"dominated the literary scene in France in the first half of the nineteenth century\"."
     },
     {
       "id": "07-04-1847-ea7d4f64",
@@ -1630,7 +1776,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "James Anthony Bailey (July 4, 1847 – April 11, 1906) (né McGinnis) was an American owner and manager of several 19th-century circuses, including the Ringling Bros. and Barnum & Bailey Circus (also billed as \"The Greatest Show on Earth\")."
     },
     {
       "id": "07-04-1845-c7af5fc3",
@@ -1651,7 +1799,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Henry David Thoreau (born David Henry Thoreau; July 12, 1817 – May 6, 1862) was an American naturalist essayist, poet, and philosopher. A leading transcendentalist, he is best known for his book Walden, a reflection upon simple living in natural surroundings, and his essay \"Civil Disobedience\" (originally published as \"Resistance to Civil Government\"), an argument in favor of citizen disobedience against an unjust state.\n\nThoreau's books, journals, and poetry amount to more than 20 volumes. Among his lasting contributions are his writings on natural history and philosophy, in which he anticipated the methods and findings of ecology and environmental history, two sources of modern-day environmentalism. His literary style interweaves close observation of nature, personal experience, pointed rhetoric, symbolic meanings, and historical lore, while displaying a poetic sensibility, philosophical austerity, and attention to practical detail. He was also deeply interested in the idea of survival in the face of hostile elements, historical change, and natural decay; at the same time he advocated abandoning waste and illusion to discover life's true essential needs.\n\nThoreau was a lifelong abolitionist, delivering lectures that attacked the fugitive slave law while praising the writings of Wendell Phillips and defending the abolitionist John Brown."
     },
     {
       "id": "07-04-1837-9c593845",
@@ -1672,7 +1822,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "The Grand Junction Railway (GJR) was an early railway company in the United Kingdom, which existed between 1833 and 1846. The line built by the company, which opened in 1837, linked the Liverpool and Manchester Railway to Birmingham via Warrington, Crewe, Stafford and Wolverhampton. This was the first trunk railway to be completed in England, and arguably the world's first long-distance railway with steam traction. It terminated at Curzon Street Station in Birmingham, which it shared with the London and Birmingham Railway (L&BR), whose adjacent platforms gave an interchange with full connectivity (with through carriages) between Liverpool, Manchester and London.\n\nThe company merged with its business partners in 1846 to form the London and North Western Railway (LNWR). The lines which comprised the GJR now form the central section of the West Coast Main Line."
     },
     {
       "id": "07-04-1832-28fc70c4",
@@ -1693,7 +1845,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The University of Durham, which operates under the trading name of Durham University, is a collegiate public research university in Durham, England, founded by an Act of Parliament in 1832 and incorporated by royal charter in 1837. It was the first recognised university to open in England for more than 600 years, after Oxford and Cambridge, and is thus identified by historians as the third-oldest university in England. As a collegiate university, its main functions are divided between the academic departments of the university and its 17 colleges. In general, the departments perform research and provide teaching to students, while the colleges are responsible for their domestic arrangements and welfare.\n\nThe university is a member of the Russell Group of British research universities and is also affiliated with the regional N8 Research Partnership and international university groups including the Matariki Network of Universities and the Coimbra Group. The university estate includes 83 listed buildings, ranging from the 11th-century Durham Castle to the 1960s brutalist students' union. The university also owns and manages the Durham World Heritage Site in partnership with Durham Cathedral. The university's ownership of the world heritage site includes Durham Castle, Palace Green and the surrounding buildings including the historic Cosin's Library."
     },
     {
       "id": "07-04-1831-5c66053a",
@@ -1714,7 +1868,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "James Monroe (April 28, 1758 – July 4, 1831) was a Founding Father and the fifth president of the United States, serving from 1817 to 1825. He was the last Founding Father to serve as president. A member of the Democratic-Republican Party, his presidency coincided with the Era of Good Feelings, in which the First Party System of American politics ended with the collapse of the Federalist Party. He also issued the Monroe Doctrine, which deemed any form of foreign interference in the Western Hemisphere as a hostile act against the United States, and his doctrine continues to be denounced, reinstated, and reinterpreted into the 21st century.\n\nDuring the American Revolutionary War, he served in the Continental Army. From 1780 to 1783, Monroe studied law under Thomas Jefferson and subsequently served as a delegate to both the Continental Congress and the Virginia Ratifying Convention. He opposed the ratification of the United States Constitution. In 1790, Monroe won election to the Senate where he became a leader of the Democratic-Republican Party. He left the Senate in 1794 to serve as President George Washington's ambassador to France but was recalled by Washington in 1796. Monroe won the election as Governor of Virginia in 1799 and strongly supported Jefferson's candidacy in the 1800 presidential election."
     },
     {
       "id": "07-04-1826-7561601f",
@@ -1735,7 +1891,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "John Adams (October 30, 1735 – July 4, 1826) was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from Great Britain. During the latter part of the Revolutionary War and in the early years of the new nation, he served the Continental Congress of the United States as a senior diplomat in Europe. Adams was the first vice president of the United States, serving from 1789 to 1797. He was a dedicated diarist and regularly corresponded with contemporaries, including his wife and advisor Abigail Adams and his friend and rival Thomas Jefferson.\n\nA lawyer and political activist prior to the Revolution, Adams was devoted to the right to counsel and presumption of innocence. He defied anti-British sentiment and successfully defended British soldiers against murder charges arising from the Boston Massacre. Adams was a Massachusetts delegate to the Continental Congress and became a leader of the revolution. He seconded the Lee Resolution, which formally separated the United Colonies from Great Britain, and as a member of the Committee of Five assisted Jefferson in drafting the Declaration of Independence and was its primary advocate in Congress."
     },
     {
       "id": "07-04-1816-6af4c200",
@@ -1751,7 +1909,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Hiram Walker (July 4, 1816 – January 12, 1899) was an American entrepreneur and founder of the Hiram Walker and Sons Ltd. distillery in Windsor, Ontario, Canada. He was born in East Douglas, Massachusetts, and moved to Detroit in 1838. He purchased land across the Detroit River, just east of what is Windsor, Ontario, and established a distillery in 1858 in what would become Walkerville, Ontario. He began selling his whisky as Hiram Walker's Club Whisky, in containers that were \"clearly marked\". He used a process to make his whisky that was vastly different from all other distillers.\n\nIt became very popular, angering American distillers, who forced the US government to pass a law requiring that all foreign whiskeys state their country of origin on the label. From this point forward, Hiram Walker's Canadian Club whisky was Canada's top export whisky. He established and maintained the company town that grew around his distillery, exercising planning and control over every facet of the town, from public works to religious services to police and fire control.\n\nThe Hiram Walker & Sons Distillery remained in the Walker family until 1926 when they sold it to Harry C. Hatch for $15,000,000, equivalent to $272,791,353 in 2025."
     },
     {
       "id": "07-04-1803-3d5f2710",
@@ -1772,7 +1932,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "John Adams II (July 4, 1803 – October 23, 1834) was an American government functionary and businessman. The second son of President John Quincy Adams and Louisa Adams, he is usually called John Adams II to distinguish him from President John Adams, his grandfather."
     },
     {
       "id": "07-04-1776-52a5bef0",
@@ -1793,7 +1955,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The American Revolution (1765–1789) was a political movement in the Thirteen Colonies of Great Britain. It began as a colonial rebellion and evolved into a revolution, the result of which was the creation of the United States following the colonies' victory in the American Revolutionary War (1775–1783) and British recognition of their sovereign independence in the Treaty of Paris. The Second Continental Congress, as the provisional government, established the Continental Army and appointed George Washington as its commander-in-chief in 1775. In May 1776, Congress voted to suppress all forms of Crown authority, to be replaced by locally created authority, and each state created a constitution. The Congress passed the Lee Resolution for independence on July 2 and unanimously adopted the Declaration of Independence on July 4 arguing for the separation based on \"inalienable rights\". The individual member states together created a shared sovereignty under the Articles of Confederation to facilitate international affairs and the promulgation of the war."
     },
     {
       "id": "07-04-1753-49f74041",
@@ -1814,7 +1978,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Jean-Pierre [François] Blanchard (4 July 1753 – 7 March 1809) was a French inventor, best known as a pioneer of gas balloon flight, who distinguished himself in the conquest of the air in a balloon, in particular the first aerial crossing of the English Channel, on 7 January 1785."
     },
     {
       "id": "07-04-1744-c1f08dad",
@@ -1835,7 +2001,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "The Six Nations land cessions were a series of land cessions by the Haudenosaunee and Lenape to Europeans during the late 17th and 18th centuries. They ceded large amounts of land, including both recently conquered territories acquired from other indigenous peoples in the Beaver Wars, and their own ancestral lands to the Thirteen Colonies and the United States. The land ceded covered, partially or in the entire, the U.S. states of New York, Pennsylvania, Maryland, Virginia, West Virginia, Kentucky, Ohio, Tennessee and North Carolina.\n\nThey were bordered to the west by other Algonquian peoples' lands in the Ohio Country, Cherokee lands to the south, and Muscogee and Choctaw lands to the southeast.\n\nThe land cessions were accomplished through a series of purchases and treaties negotiated between the Haudenosaunee and the Province of New York (and after the American Revolution, the United States government) between 1682 and 1797. In the Nanfan Treaty of 1701, the Haudenosaunee ceded their lands north and west of the Ohio River to the Thirteen Colonies; they had obtained this territory in part during the Beaver Wars with other tribes in the late 17th century."
     },
     {
       "id": "07-04-1648-b24140e7",
@@ -1856,7 +2024,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Antoine Daniel (27 May 1601 – 4 July 1648) was a French Jesuit missionary in North America, at Sainte-Marie among the Hurons, and one of the eight Canadian Martyrs."
     },
     {
       "id": "07-04-1610-4b5f5299",
@@ -1877,7 +2047,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "The Battle of Klushino, or the Battle of Kłuszyn, was fought on 4 July 1610, between forces of the Polish–Lithuanian Commonwealth and the Tsardom of Russia during the Polish–Russian War, part of Russia's Time of Troubles. The battle occurred near the village of Klushino (Polish: Kłuszyn) near Smolensk (Polish: Smoleńsk). In the battle the outnumbered Polish-Lithuanian force secured a decisive victory over Russia, due to the tactical competence of hetman Stanisław Żółkiewski and the military prowess of Polish hussars, the elite of the army of the Crown of the Kingdom of Poland. The battle is remembered as one of the greatest triumphs of the Polish cavalry and an example of excellence and supremacy of the Polish military at the time."
     },
     {
       "id": "07-04-1333-a6dcade2",
@@ -1898,7 +2070,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "The Genkō War (元弘の乱, Genkō no Ran), also known as the Genkō Incident (元弘の變, Genkō no Hen), was a civil war fought in Japan between the Emperor Go-Daigo and the Kamakura Shogunate from 1331 to 1333. The Genkō War was named after Genkō, the Japanese era corresponding to the period of 1331 to 1334 when the war occurred."
     },
     {
       "id": "07-04-1054-9979ba44",
@@ -1919,7 +2093,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66
     },
     {
       "id": "07-04-638-f57327a0",
@@ -1940,7 +2115,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Heraclius (Latin: Heraclius, Ancient Greek: Ἡράκλειος, romanized: Hērákleios; 626 – 642), known by the diminutive Heraclonas or Heracleonas (Greek: Ἡρακλ[ε]ωνᾶς, romanized: Hērákl[ei]onas), and sometimes enumerated as Heraclius II, was briefly Byzantine emperor in 641.\n\nHeraclonas was the son of Heraclius and his niece Martina, whose blood relation made their marriage unpopular. Upon his death in February 641 Heraclius was succeeded jointly by Constantine III, his son from a previous marriage, and by Heraclonas, with Martina receiving the title Μήτηρ καὶ Βασίλισσα or Mater et Augusta (\"Mother and Empress\"). Factions had already begun to form around the co-emperors when Constantine died of tuberculosis in May and Heraclonas became sole ruler, under the regency of his mother due to his young age. The ongoing Arab conquest of Egypt, Martina's support for monothelitism, and suspicions that Constantine had been poisoned combined to arouse hostility against the government. In October or November 641 the general Valentinus overthrew Heraclonas and replaced him with Constans II, the son of Constantine III. Heraclonas's nose was cut off and he was exiled to Rhodes, where he is believed to have died in the following year."
     },
     {
       "id": "07-04-414-29a2ac43",
@@ -1961,7 +2138,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Theodosius II (10 April 401 – 28 July 450), called \"the Calligrapher\", was Roman emperor from 402 to 450. He was proclaimed Augustus as an infant and ruled as the Eastern Empire's sole emperor after the death of his father Arcadius in 408. His reign was marked by the promulgation of the Theodosian law code, the construction of the Theodosian walls of Constantinople, and the founding of the oldest university in the world, University of Constantinople (in 425). He also presided over the outbreak of two great Christological controversies, Nestorianism and Eutychianism."
     },
     {
       "id": "07-04-0-84d9aa2d",
@@ -1981,7 +2160,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Antoine Daniel (27 May 1601 – 4 July 1648) was a French Jesuit missionary in North America, at Sainte-Marie among the Hurons, and one of the eight Canadian Martyrs."
     },
     {
       "id": "07-04-0-c132b1a3",
@@ -2001,7 +2182,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Catherine Jarrige (4 October 1754 – 4 July 1836) – known as Catinon Menette in her local dialect – was a French Roman Catholic and Dominican tertiary who was beatified in 1996.\n\nJarrige spent her childhood on her farm in Cantal until the death of her mother prompted her to begin lacemaking in Mauriac. She became a Dominican tertiary in Mauriac and began tending to the needs of the poor. The French Revolution did not hinder her charitable works. Alongside her care for the poor and needy, she protected the priests who refused to pledge their allegiance to the new regime."
     },
     {
       "id": "07-04-0-197c59ec",
@@ -2021,7 +2204,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Isabel of Aragon, TOSF (Elisabet in Catalan, the language of Aragon, where she was born; Isabel in Portuguese and Spanish; and commonly translated as Elizabeth; 4 January 1271 – 4 July 1336), also known as Elizabeth of Aragon, was Queen of Portugal from 1282 to 1325 as the wife of King Denis. She is venerated as a saint in the Catholic Church, under the name Saint Isabel of Portugal or Queen Saint Isabel (Portuguese: Rainha Santa Isabel). She was a member of the Third Order of Saint Francis."
     },
     {
       "id": "07-04-0-01945d3d",
@@ -2041,7 +2226,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "July 4 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective July 4 are broadly the same, no matter which calendar is used."
     },
     {
       "id": "07-04-0-e3daba1d",
@@ -2061,7 +2248,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Pier Giorgio Frassati (6 April 1901 – 4 July 1925) was an Italian Catholic activist and a member of the Third Order of Saint Dominic. He was dedicated to social justice issues and joined several charitable organizations, including Catholic Action and the Society of Saint Vincent de Paul, to better aid the poor and less fortunate living in his hometown of Turin.\n\nFrassati's cause for canonization opened in 1932 after the Turin poor made several pleas for such a cause to open. Pope Pius XII suspended the cause in 1941 due to a range of allegations later proven to be false, which allowed for the cause to resume. Pope John Paul II beatified Frassati in May 1990 and dubbed him the \"Man of the Eight Beatitudes\". On 7 September 2025, Frassati was canonized along with Carlo Acutis by Pope Leo XIV.\n\nFrassati was known for his motto, \"verso l'alto.\""
     },
     {
       "id": "07-04-0-06e464af",
@@ -2081,7 +2270,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Ulrich of Augsburg (890 – 4 July 973), sometimes spelled Uodalric or Odalrici, was Prince-Bishop of Augsburg in the Holy Roman Empire. He was the first saint to be canonised not by a local authority but by a pope."
     },
     {
       "id": "07-04-0-c02d12dc",
@@ -2101,7 +2292,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Independence Day, known colloquially as the Fourth of July, is a federal holiday in the United States which commemorates the adoption of the Declaration of Independence on July 4, 1776, establishing the United States of America.\n\nBy doing this, the delegates to the Second Continental Congress declared that the Thirteen Colonies were no longer subject (and subordinate) to the monarch of Britain, King George III, and were now united, free, and independent states. The Congress voted to approve independence by passing the Lee Resolution on July 2 and adopted the Declaration of Independence two days later, on July 4.\n\nIndependence Day is commonly associated with fireworks, parades, barbecues, carnivals, fairs, picnics, concerts, baseball games, family reunions, political speeches, and ceremonies, in addition to various other public and private events celebrating the history, government, and traditions of the United States. Independence Day is the national day of the United States."
     },
     {
       "id": "07-04-0-8c24d1c9",
@@ -2121,7 +2314,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Liberation Day is a day, often a public holiday, that marks the liberation of a place, similar to an independence day, but differing from it because it does not involve the original creation of statehood. It commemorates the end of an occupation (as in the Falkland Islands) or the fall of a regime (as in Portugal) or the liberation from both a foreign occupation and a collaborationist regime (as in France and Italy)."
     },
     {
       "id": "07-04-0-cea5807d",
@@ -2141,7 +2336,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Philippine Republic Day (Tagalog: Araw ng Republikang Pilipino), also known as Philippine–American Friendship Day, is a commemoration in the Philippines held annually on July 4. It was formerly an official holiday designated as Independence Day, celebrating the signing of the Treaty of Manila, which granted Philippine independence from the United States of America in 1946. In 1962, President Diosdado Macapagal proclaimed June 12 as the country's Independence Day to commemorate the 1898 declaration of independence, and in 1964 the July 4 observance was renamed Republic Day."
     },
     {
       "id": "07-04-0-1b07ebc2",
@@ -2156,7 +2353,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "The Apatanis who inhabit a tranquil pine clad valley called Ziro at the core of Lower Subansiri District of Arunachal Pradesh, are famous for their unique practice of wet rice cultivation. They are also known for their sustainable agricultural practices and the agricultural cycles govern their everyday lives. The agricultural festival of Dree is the highlight in this cycle."
     }
   ]
 }

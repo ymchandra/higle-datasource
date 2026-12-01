@@ -1,7 +1,7 @@
 {
   "date": "09-08",
   "display_date": "September 8",
-  "last_updated": "2026-11-24T11:20:17Z",
+  "last_updated": "2026-12-01T12:44:03Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -139,7 +139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Tung Chee-hwa (Chinese: 董建華; 7 July 1937 – 8 September 2026) was a Hong Kong businessman and politician who served as the first Chief Executive of Hong Kong between 1997 and 2005, upon the transfer of sovereignty on 1 July. He served as a vice-chairman of the Chinese People's Political Consultative Conference (CPPCC) between 2005 and 2023.\n\nBorn as the eldest son of Chinese shipping magnate Tung Chao Yung, who founded Orient Overseas Container Line (OOCL), Tung took over the family business after his father's death in 1981. Four years later, OOCL teetered on the edge of bankruptcy, and the business was saved by the People's Republic of China government through Henry Fok in 1986.\n\nTung was appointed as an unofficial member of the Executive Council of Hong Kong by last British Governor Chris Patten in 1992 and was tipped as Beijing's favourite as the first Chief Executive of the Hong Kong SAR. In 1996, he was elected the Chief Executive by a 400-member Selection Committee. His government was embroiled in a series of crises, including the bird flu and the 1997 Asian financial crisis. In 2002, he was re-elected without competition. In 2003, more than 500,000 protesters demanded Tung step down in the light of the proposed legislation of the Hong Kong Basic Law Article 23 and the SARS outbreak. Tung resigned in the middle of his second term on 10 March 2005."
     },
     {
       "id": "09-08-2025-b6a236a4",
@@ -160,7 +162,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "The Turkey–Islamic State conflict are a series of attacks and clashes between the state of Turkey and the Islamic State. Turkey joined the War against the Islamic State in 2016, after the Islamic State attacks in Turkey. The Turkish Armed Forces' Operation Euphrates Shield was aimed against both the Islamic State and the SDF. Part of Turkish-occupied northern Syria, around Jarabulus and al-Bab, was taken after Turkey drove the Islamic State out of it."
     },
     {
       "id": "09-08-2023-25945ae8",
@@ -181,7 +185,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "On 8 September 2023 at 23:11 DST (22:11 UTC), an earthquake with a moment magnitude of 6.9 and maximum Mercalli intensity of IX (Violent) struck Morocco's Al Haouz Province. The earthquake's epicenter was 73.4 km (45.6 mi) southwest of Marrakesh, near the town of Ighil and the Oukaïmeden ski resort in the Atlas Mountains. It occurred as a result of shallow oblique-thrust faulting beneath the mountain range. At least 2,960 deaths were reported, with most occurring outside Marrakesh. Damage was widespread, and historic landmarks in Marrakesh were destroyed. The earthquake was also felt in Spain, Portugal, and Algeria.\n\nIt is the strongest instrumentally recorded earthquake in Morocco, the deadliest in the country since the 1960 Agadir earthquake, and the second-deadliest earthquake of 2023 after the Turkey–Syria earthquakes. Its magnitude also makes it the largest earthquake on the African continent since the 2006 Mw 7.0 Mozambique earthquake and the largest in North Africa since the 1980 Mw 7.1 El Asnam earthquake. Over 2.8 million people from Marrakesh and areas surrounding the Atlas Mountains were affected, including 100,000 children. Following the earthquake, many countries offered humanitarian assistance, and Morocco announced a three-day period of national mourning."
     },
     {
       "id": "09-08-2023-c93ad48c",
@@ -197,7 +203,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "The 2023 Rugby World Cup (French: Coupe du monde de rugby 2023) was the tenth men's Rugby World Cup, the quadrennial world championship for national rugby union teams. It took place in France from 8 September to 28 October 2023 in nine venues across the country. The opening game and the final took place at the Stade de France, north of Paris. The tournament was held in the bicentenary year of the purported invention of the sport by William Webb Ellis.\n\nThe tournament was scheduled to last six weeks, but in February 2021 World Rugby added a week to provide additional rest days for player welfare. This meant that teams had a minimum of five days' rest for all matches. It was the fourth time France has hosted the Rugby World Cup, having previously done so in 2007 and co-hosted the 1991 Rugby World Cup and 1999 Rugby World Cup with England, Ireland, Scotland and Wales. This was the last tournament to feature 20 teams taking part, as the tournament will be expanded to include 24 teams in 2027.\n\nThe Rugby World Cup adopted a sound identity, used during key moments of the tournament, including the arrival of spectators, the players' entrance and after tries."
     },
     {
       "id": "09-08-2022-1d0bcd0f",
@@ -218,7 +226,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Elizabeth II (Elizabeth Alexandra Mary; 21 April 1926 – 8 September 2022) was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022. She was queen regnant of 32 sovereign states during her lifetime and was the monarch of 15 realms at her death. Her reign of 70 years and 214 days is the longest of any British monarch, the second-longest of any sovereign state, and the longest of any queen regnant in history.\n\nElizabeth was born in Mayfair, London, during the reign of her paternal grandfather, King George V. She was the first child of the Duke and Duchess of York (later King George VI and Queen Elizabeth the Queen Mother). Her father acceded to the throne in 1936 upon the abdication of his brother Edward VIII, making the ten-year-old Princess Elizabeth the heir presumptive. She was educated privately at home and began to undertake public duties during the Second World War, serving in the Auxiliary Territorial Service. In November 1947, she married a former prince of Greece and Denmark, Philip Mountbatten. They had four children: Charles, Anne, Andrew, and Edward.\n\nWhen her father died in February 1952, Elizabeth, then 25 years old, became queen of seven independent Commonwealth countries and head of the Commonwealth."
     },
     {
       "id": "09-08-2022-cc62a462",
@@ -239,7 +249,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Elizabeth II (Elizabeth Alexandra Mary; 21 April 1926 – 8 September 2022) was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022. She was queen regnant of 32 sovereign states during her lifetime and was the monarch of 15 realms at her death. Her reign of 70 years and 214 days is the longest of any British monarch, the second-longest of any sovereign state, and the longest of any queen regnant in history.\n\nElizabeth was born in Mayfair, London, during the reign of her paternal grandfather, King George V. She was the first child of the Duke and Duchess of York (later King George VI and Queen Elizabeth the Queen Mother). Her father acceded to the throne in 1936 upon the abdication of his brother Edward VIII, making the ten-year-old Princess Elizabeth the heir presumptive. She was educated privately at home and began to undertake public duties during the Second World War, serving in the Auxiliary Territorial Service. In November 1947, she married a former prince of Greece and Denmark, Philip Mountbatten. They had four children: Charles, Anne, Andrew, and Edward.\n\nWhen her father died in February 1952, Elizabeth, then 25 years old, became queen of seven independent Commonwealth countries and head of the Commonwealth."
     },
     {
       "id": "09-08-2021-30d0e88f",
@@ -260,7 +272,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Luis Robredo Villafuerte Sr. (August 29, 1935 – September 8, 2021), often referred to by his initials LRV, was a Filipino politician, lawyer and businessman who served as Governor of Camarines Sur for 15 years and as a member of the House of Representatives from 2004 to 2013. He represented Camarines Sur's 2nd district from 2004 to 2010, and the 3rd district from 2010 to 2013.\n\nIn the late 1970s, Villafuerte assisted publisher Eugenia Apostol in establishing the magazine Mr. & Ms., with him providing funds and becoming chairman of the Mr. & Ms. Publishing Company."
     },
     {
       "id": "09-08-2017-d13465a1",
@@ -281,7 +295,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Syrian civil war was an armed conflict that began with the Syrian revolution in March 2011, when popular discontent with the Ba'athist regime ruled by Bashar al-Assad triggered large-scale protests and pro-democracy rallies across Syria, as part of the wider Arab Spring. The Assad regime responded to the protests with lethal force, which led to a series of defections, the emergence of armed opposition groups, and the civilian uprising descending into a civil war. The war lasted almost 14 years and culminated in the fall of the Assad regime in December 2024. Many sources regard this as the end of the civil war even though clashes have continued into 2026.\n\nThe Syrian opposition to Bashar al-Assad began as an insurgency, forming groups such as the Free Syrian Army (FSA). Anti-Assad forces received arms and training from Qatar, Turkey, a United States-led program, and others. Pro-Assad forces received financial and military support from Iran, Russia, and Hezbollah: Iran launched a military intervention in support of the Syrian government in 2013, and Russia followed in 2015. By this time, rebels had established the Syrian Interim Government after capturing the regional capitals of Raqqa in 2013 and Idlib in 2015. Use of chemical weapons during the war, predominantly by Syrian government forces, was the deadliest since the Iran–Iraq War."
     },
     {
       "id": "09-08-2016-080d3a1c",
@@ -302,7 +318,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "OSIRIS-REx was a NASA asteroid-study and sample-return mission that visited and collected samples from 101955 Bennu, a carbonaceous near-Earth asteroid. The material, returned in September 2023, is expected to enable scientists to learn more about the formation and evolution of the Solar System, its initial stages of planet formation, and the source of organic compounds that led to the formation of life on Earth. Following the completion of the primary OSIRIS-REx (Regolith Explorer) mission, the spacecraft, renamed as OSIRIS-APEX (Apophis Explorer), began a follow-up mission to asteroid 99942 Apophis.\n\nOSIRIS-REx was launched on September 8, 2016, flew past Earth on 22 September 2017 and rendezvoused with Bennu on 3 December 2018. It spent the next two years analyzing the surface to find a suitable site from which to extract a sample. On 20 October 2020, OSIRIS-REx touched down on Bennu and successfully collected a sample. OSIRIS-REx left Bennu on 10 May 2021 and returned its sample to Earth on 24 September 2023, subsequently starting its extended mission to study 99942 Apophis, where it will arrive in April 2029.\n\nBennu was chosen as the target of study because it is a \"time capsule\" from the birth of the Solar System. Bennu has a very dark surface and is classified as a B-type asteroid, a sub-type of the carbonaceous C-type asteroids."
     },
     {
       "id": "09-08-2016-40f87cb2",
@@ -318,7 +336,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Dragiša Pešić (Serbian Cyrillic: Драгиша Пешић; 8 August 1954 – 8 September 2016) was a Montenegrin politician. He was the penultimate Prime Minister of the Federal Republic of Yugoslavia."
     },
     {
       "id": "09-08-2014-08321fbc",
@@ -339,7 +359,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Sean Christopher Haire (February 25, 1971 – September 8, 2014) was an American professional wrestler, mixed martial artist and kickboxer, better known by his ring name Sean O'Haire.\n\nHaire was best known for his appearances with the professional wrestling promotions World Championship Wrestling, the World Wrestling Federation/World Wrestling Entertainment on its SmackDown brand and New Japan Pro-Wrestling in the early to mid-2000s. A three time WCW World Tag Team Champion, O'Haire was named \"Rookie of the Year\" by the Wrestling Observer in 2000.\n\nUpon retiring from professional wrestling in 2006, Haire competed in mixed martial arts and kickboxing before becoming a hair stylist."
     },
     {
       "id": "09-08-2013-fd96f7e1",
@@ -360,7 +382,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "Jean Véronis (3 June 1955 – 8 September 2013) was a French linguist, computer scientist and blogger, and a research professor at Aix-Marseille University. His research interests included natural language processing, text mining and standardisation. He was a founder of the field that is now called digital humanities.\n\nIn 2006, his blog was listed among the 15 most influential by Le Monde."
     },
     {
       "id": "09-08-2009-8f5e7353",
@@ -381,7 +405,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Aage Niels Bohr (19 June 1922 – 8 September 2009) was a Danish nuclear physicist who shared the Nobel Prize in Physics in 1975 with Ben Roy Mottelson and James Rainwater \"for the discovery of the connection between collective motion and particle motion in atomic nuclei and the development of the theory of the structure of the atomic nucleus based on this connection\". His father was Niels Bohr.\n\nStarting from Rainwater's concept of an irregular-shaped liquid drop model of the nucleus, Bohr and Mottelson developed a detailed theory that was in close agreement with experiments.\n\nSince his father, Niels Bohr, had won the prize in 1922, he and his father are one of the several pairs of fathers and sons who have both won the Nobel Prize."
     },
     {
       "id": "09-08-2007-62548c74",
@@ -397,7 +423,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Vincent Noel Serventy AM (6 January 1916 – 8 September 2007) was an Australian author, ornithologist and conservationist."
     },
     {
       "id": "09-08-2005-9dc92b1e",
@@ -418,7 +446,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Ilyushin Il-76 (Russian: Илью́шин Ил-76; NATO reporting name: Candid) is a multi-purpose, fixed-wing, four-engine turbofan strategic airlifter designed by the Soviet Union's Ilyushin design bureau as a commercial freighter in 1967, to replace the Antonov An-12. It was developed to deliver heavy machinery to remote and poorly served areas. Military versions of the Il-76 have been widely used in Europe, Asia and Africa, including use as an aerial refueling tanker and command center.\n\nThe Il-76 has seen extensive service as a commercial freighter for ramp-delivered cargo, especially for outsized or heavy items that cannot be carried by other means. It has also been used as an emergency response transport for civilian evacuations as well as for humanitarian aid and disaster relief around the world. Due to its ability to operate from unpaved runways, it has been useful in undeveloped areas. Specialized models have also been produced for aerial firefighting and reduced-gravity training."
     },
     {
       "id": "09-08-2004-4b9f7fa1",
@@ -439,7 +469,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Franklin Rosborough Thomas (September 5, 1912 – September 8, 2004) was an American animator and pianist. He was one of Walt Disney's leading team of animators known as the Nine Old Men."
     },
     {
       "id": "09-08-2003-d2a0e327",
@@ -460,7 +492,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Helene Bertha Amalie \"Leni\" Riefenstahl (22 August 1902 – 8 September 2003) was a German filmmaker, photographer, and actress. She is considered one of the most controversial personalities in film history. Regarded by many critics as an \"innovative filmmaker and creative aesthete\", she is also criticized for her works in the service of propaganda during the Nazi era.\n\nA talented swimmer and an artist, Riefenstahl became interested in dancing during her childhood, taking lessons and performing across all Europe. After seeing a promotional poster for the 1924 film Mountain of Destiny, she was inspired to move into acting and between 1925 and 1929 starred in five successful motion pictures. Riefenstahl became one of the few women in Germany to direct a film during the Weimar era when, in 1932, she decided to try directing with her own film, The Blue Light.\n\nIn the 1930s, she directed the Nazi propaganda films Triumph of the Will (1935) and Olympia (1938), resulting in worldwide attention and acclaim. The films are widely considered two of the most effective and technically innovative propaganda films ever made. Her involvement in Triumph of the Will, however, significantly damaged her career and reputation after World War II. Adolf Hitler closely collaborated with Riefenstahl during the production of at least three important Nazi films, and they formed a friendly relationship."
     },
     {
       "id": "09-08-1994-7c393805",
@@ -481,7 +515,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "USAir Flight 427 was a scheduled flight from Chicago's O'Hare International Airport to Palm Beach International Airport, Florida, with a stopover at Pittsburgh International Airport. On Thursday, September 8, 1994, the Boeing 737-300 flying this route crashed in Hopewell Township, Beaver County, Pennsylvania while approaching Runway 28R at Pittsburgh, which was USAir's largest hub at the time.\n\nThis accident led to the second longest air crash investigation in history. The investigation into USAir 427 helped to also solve the 1991 crash, with no survivors, of United Airlines Flight 585. The National Transportation Safety Board (NTSB) determined that the probable cause was that the aircraft's rudder malfunctioned and went hard over in a direction opposite to that commanded by the pilots, causing the plane to enter an aerodynamic stall from which Captain Peter Germano and First Officer Charles B. Emmet III were unable to recover. All 132 people on board died, making the accident the deadliest air disaster in Pennsylvania's history. The reports indicated that hot hydraulic fluid entering the rudder's dual servo valve froze, causing the rudder to work in the opposite direction."
     },
     {
       "id": "09-08-1989-957a9767",
@@ -502,7 +538,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Partnair Flight 394 was a chartered flight that crashed on 8 September 1989 off the coast of Denmark, 18 kilometres (10 nautical miles) north of Hirtshals. All 55 people on board the aircraft died, making this the second-deadliest aircraft accident in Denmark after the 1945 crash of a Royal Air Force De Havilland DH.98 Mosquito in Copenhagen, which killed 125, and the deadliest accident involving a Convair CV-240 series. The accident was caused by improper maintenance and use of counterfeit aircraft parts."
     },
     {
       "id": "09-08-1986-f559e6b8",
@@ -523,7 +561,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Nicholas S. Daniloff (December 30, 1934 – October 17, 2024) was an American journalist known for his reporting on the Soviet Union. In 1986, he was briefly detained by Soviet security services on espionage charges, sparking a diplomatic crisis."
     },
     {
       "id": "09-08-1985-1221b8f5",
@@ -539,7 +579,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "John Franklin Enders (February 10, 1897 – September 8, 1985) was an American biomedical scientist and Nobel Laureate. Enders has been called \"The Father of Modern Vaccines.\""
     },
     {
       "id": "09-08-1983-862ec764",
@@ -560,7 +602,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Elena Semikina (born September 8, 1983) is a Moldovan Canadian actress, model, producer and beauty pageant titleholder. Semikina was crowned Miss Universe Canada 2010 in Toronto, Ontario, on June 14, 2010. She represented Canada at the Miss Universe 2010 beauty pageant held in Las Vegas, Nevada, U.S. on August 23, 2010. Semikina conceived and executive-produced the feature documentary film Our Man in Tehran about the Iran Hostage Crisis. It premiered at the 2013 Toronto International Film Festival a year after Ben Affleck's feature film, Argo, a scripted drama about the same events, premiered at the same festival.\n\nIn January 2020 Canadian authorities charged Semikina with criminally harassing her ex-boyfriend Drew Taylor and his wife Jennifer over a period of five years. Semikina allegedly threatened both of them with bodily harm, threatened to raise false allegations against Taylor unless he advanced her film career, and also threatened to kill him. The case is on-going.\n\nOn March 24, 2025, Semikina was again arrested and charged with one count of criminal harassment and two counts of threatening death and bodily harm towards Drew Taylor and his wife, Jennifer. The case is on-going. Neither allegations nor those of her accuser have been heard in court."
     },
     {
       "id": "09-08-1981-a88f75e9",
@@ -581,7 +625,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Hideki Yukawa (湯川 秀樹, Yukawa Hideki; né Ogawa; 23 January 1907 – 8 September 1981) was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\""
     },
     {
       "id": "09-08-1980-e0002728",
@@ -602,7 +648,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Willard Frank Libby (December 17, 1908 – September 8, 1980) was an American physical chemist noted for his role in the 1949 development of radiocarbon dating, a process which revolutionized archaeology and palaeontology. For his contributions to the team that developed this process, Libby was awarded the Nobel Prize in Chemistry in 1960.\n\nA 1931 chemistry graduate of the University of California, Berkeley, from which he received his doctorate in 1933, he studied radioactive elements and developed sensitive Geiger counters to measure weak natural and artificial radioactivity. During World War II he worked in the Manhattan Project's Substitute Alloy Materials (SAM) Laboratories at Columbia University, developing the gaseous diffusion process for uranium enrichment.\n\nAfter the war, Libby accepted a professorship at the University of Chicago's Institute for Nuclear Studies, where he developed the technique for dating organic compounds using carbon-14. He also discovered that tritium similarly could be used for dating water, and therefore wine. In 1950, he became a member of the General Advisory Committee (GAC) of the Atomic Energy Commission (AEC). He was appointed a commissioner in 1954, becoming its sole scientist."
     },
     {
       "id": "09-08-1978-553602ed",
@@ -623,7 +671,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Black Friday (Persian: جمعه سیاه, romanized: Jom'e-ye Siyāh) was a mass shooting on 8 September 1978 (17 Shahrivar 1357 in the Solar Hijri calendar) in Pahlavi Iran, during which the Imperial Army of Iran killed 64 civilians and injured 205 in Jaleh Square (Persian: میدان ژاله, romanized: Meydān-e Zhāleh), Tehran. According to Spencer C. Tucker, 30 government security forces were also killed. The deaths were a pivotal event in the Iranian Revolution that ended any \"hope for compromise\" between the protest movement and the regime of Shah Mohammad Reza Pahlavi."
     },
     {
       "id": "09-08-1974-37aea982",
@@ -644,7 +694,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Watergate scandal, also simply called Watergate, was a political scandal in the United States involving the administration of President Richard Nixon. On June 17, 1972, operatives associated with Nixon's 1972 re-election campaign were caught burglarizing and planting listening devices in the Democratic National Committee headquarters at Washington, D.C.'s Watergate complex. Nixon's efforts to conceal his administration's involvement led to an impeachment process and ultimately to his resignation in August 1974.\n\nEmerging from the White House's efforts to stop leaks, the break-in was an implementation of Operation Gemstone, enacted by mostly Cuban burglars led by former intelligence agents E. Howard Hunt and G. Gordon Liddy. After the arrests, investigators and reporters like The Washington Post's Bob Woodward and Carl Bernstein—guided by the source \"Deep Throat\"—exposed a White House political espionage program illegally funded by donor contributions. Nixon denied involvement but his administration destroyed evidence, obstructed investigators, and bribed the burglars. This cover-up initially worked, helping Nixon win a landslide re-election, until revelations from the burglars' 1973 trial led to a Senate investigation.\n\nMounting pressure led Attorney General Elliot Richardson to appoint Archibald Cox as Watergate special prosecutor."
     },
     {
       "id": "09-08-1971-75da31e7",
@@ -665,7 +717,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The John F. Kennedy Center for the Performing Arts, commonly known as the Kennedy Center, is a cultural center located on the eastern bank of the Potomac River in Washington, D.C. It is considered the national cultural center of the United States, serving as a \"living memorial\" to John F. Kennedy. The center opened on September 8, 1971, and hosts many genres of performance art, spanning theater, ballet, modern dance, classical music, jazz, pop, psychedelic, and folk music. The Kennedy Center is the residence of the National Symphony Orchestra.\n\nAuthorized by the National Cultural Center Act of 1958, which requires that its programming be sustained through private funds, the center represents a public–private partnership. Its activities include educational and outreach initiatives, almost entirely funded through ticket sales and gifts from individuals, corporations, and private foundations. The center receives annual federal funding to cover building maintenance and operations.\n\nThe original building, designed by Edward Durell Stone, is administered as a bureau of the Smithsonian Institution. An extension designed by Steven Holl opened in 2019. In 1968, George London became the Kennedy Center's first executive director. In 1991, Lawrence Wilker became its first president. In 2014, Deborah Rutter became its third president and the first woman to hold the post."
     },
     {
       "id": "09-08-1970-346b2c5d",
@@ -686,7 +740,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Trans International Airlines Flight 863 was a ferry flight from John F. Kennedy International Airport in New York City to Washington Dulles International Airport. On September 8, 1970, the Douglas DC-8 (registration N4863T) crashed during take-off from JFK's runway 13R. None of the 11 occupants, who were all crew members, survived.\n\nThe probable cause of the accident was an asphalt-covered object lodged in between the right elevator and the right horizontal stabilizer, that jammed the elevator and caused the loss of pitch control."
     },
     {
       "id": "09-08-1965-69628ec0",
@@ -707,7 +763,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Hermann Staudinger (23 March 1881 – 8 September 1965) was a German organic chemist who demonstrated the existence of macromolecules, which he characterized as polymers. For this work he received the 1953 Nobel Prize in Chemistry.\n\nHe is also known for his discovery of ketenes and of the Staudinger reaction. Staudinger, together with Leopold Ružička, also elucidated the molecular structures of pyrethrin I and II in the 1920s, enabling the development of pyrethroid insecticides in the 1960s and 1970s."
     },
     {
       "id": "09-08-1962-093002dc",
@@ -728,7 +786,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "The Pines Express was a named passenger train that ran daily between Manchester and Bournemouth in England between 1910 and 1967.\n\nIt ran for the first time under the name Pines Express on 26 September 1927; and is believed to have been named after the pine trees growing in the Chines in the Bournemouth area. When the service first ran, unnamed, on 1 October 1910, it was run jointly by the Midland Railway and LNWR; and was introduced in response to a LSWR/GWR service between Birkenhead and Bournemouth.\n\nInterCity (British Rail) revived the Pines Express name for several years as part of the CrossCountry network."
     },
     {
       "id": "09-08-1960-ddbf0b6f",
@@ -749,7 +809,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Huntsville is the most populous city in the U.S. state of Alabama. The population was 215,006 at the 2020 census, making it the 100th-most populous city in the U.S., while the Huntsville metropolitan area has an estimated 542,000 residents and is the second-most populous metropolitan area in the state. As of July 1, 2025, the city's population was estimated to be 233,627 – an 8.7% increase since the 2020 Census. This makes it among the top 20 fastest growing cities in the US. Huntsville is the county seat of Madison County, with portions extending into Limestone County, Marshall County, and Morgan County.\n\nHuntsville is located in the Appalachian region of northern Alabama, south of the state of Tennessee. It was founded within the Mississippi Territory in 1805 and became an incorporated town in 1811. When Alabama was admitted as a state in 1819, Huntsville was designated for a year as the first capital, before the state capitol was moved to more central settlements. The city developed across nearby hills north of the Tennessee River, adding textile mills in the late nineteenth century.\n\nMajor growth in Huntsville took place in the decades following World War II. During the war, the U.S. Army established Redstone Arsenal in the vicinity, with a chemical weapons plant and related facilities."
     },
     {
       "id": "09-08-1954-b76ef3a6",
@@ -770,7 +832,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Collective security is arrangement between states in which the institution accepts that an attack on one state is the concern of all and merits a collective response to threats by all. Collective security was a key principle underpinning the League of Nations and the United Nations. Collective security is more ambitious than systems of alliance security or collective defense in that it seeks to encompass the totality of states within a region or indeed globally.\n\nThe premise of a collective security arrangement is that it serves as a deterrent to aggression by committing an international coalition against any aggressor. While collective security is an idea with a long history, its implementation in practice has proved problematic.\n\nCollective security is also referred to by the phrase \"an attack on one is an attack on all\". However, usage of this phrase also frequently refers to Article 5 of the North Atlantic Treaty, the collective security provision in NATO's charter."
     },
     {
       "id": "09-08-1954-d4b13b10",
@@ -791,7 +855,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Michael Brant Shermer (born September 8, 1954) is an American science writer, historian of science, executive director of The Skeptics Society, and founding publisher of Skeptic magazine, a publication focused on investigating pseudoscientific and supernatural claims. The author of over a dozen books, Shermer is known for engaging in debates on pseudoscience and religion in which he emphasizes scientific skepticism.\n\nShermer was the co-producer and co-host of Exploring the Unknown, a 13-hour Fox Family television series broadcast in 1999. From April 2001 to January 2019, he contributed a monthly Skeptic column to Scientific American magazine.\n\nShermer was raised in a non-religious household, before converting to Christian fundamentalism as a teenager. He stopped believing in God during graduate school, influenced by a traumatic accident that left his then-girlfriend paralyzed. He identifies as an agnostic and an atheist, but prefers \"skeptic\". He also advocates for humanism. Shermer became an Internet-ordained clergyman in the Universal Life Church and has performed weddings."
     },
     {
       "id": "09-08-1953-bf017520",
@@ -812,7 +878,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Esther Sans Takeuchi (born Esther Sans, Latvian: Estere Sāns) is a materials scientist and chemical engineer, working on energy storage systems and power sources for biomedical devices. She is also a distinguished professor at Stony Brook University and a chief scientist at Brookhaven National Laboratory. She holds more than 150 U.S. patents. “The battery was invented once and reinvented over 100 times. I don’t own the patent. The company does. It was called Greatbatch. Now it’s called Integer Corp. When you join a company, you sign over your patent rights to the company.”"
     },
     {
       "id": "09-08-1952-1ae48763",
@@ -833,7 +901,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Canadian Broadcasting Corporation (French: Société Radio-Canada), branded as CBC/Radio-Canada, is the Canadian public broadcaster for both radio and television. It is a Crown corporation that serves as the national public broadcaster, with its English-language and French-language service units known as CBC and Radio-Canada, respectively.\n\nAlthough some local stations in Canada predate its founding, the CBC is the oldest continually-existing broadcasting network in Canada. The CBC was established on November 2, 1936. The CBC operates four terrestrial radio networks: The English-language CBC Radio One and CBC Music, and the French-language Ici Radio-Canada Première and Ici Musique (international radio service Radio Canada International historically transmitted via shortwave radio, but since 2012 its content is only available as podcasts on its website). The CBC also operates two terrestrial television networks, the English-language CBC Television and the French-language Ici Radio-Canada Télé, along with the satellite/cable networks CBC News Network, Ici RDI, Ici Explora, Documentary Channel (partial ownership), and Ici ARTV. The CBC operates services for the Canadian Arctic under the names CBC North, and Radio-Canada Nord. The CBC also operates digital services including CBC.ca/Ici.Radio-Canada.ca, CBC Radio 3, CBC Music/ICI.mu, and Ici.TOU.TV."
     },
     {
       "id": "09-08-1950-eda63d71",
@@ -854,7 +924,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "James Norman Mattis (born September 8, 1950) is an American military officer who served as the 26th United States secretary of defense from 2017 to 2019. A retired Marine Corps four-star general, he commanded forces in the Gulf War, the war in Afghanistan, and the Iraq War.\n\nMattis was commissioned in the Marine Corps through the Naval Reserve Officers' Training Corps after graduating from Central Washington University. A career Marine, he gained a reputation among his peers for intellectualism and eventually advanced to the rank of general. From 2007 to 2010, he commanded the United States Joint Forces Command and concurrently served as NATO's Supreme Allied Commander Transformation. He was commander of United States Central Command from 2010 to 2013, with Admiral Bob Harward serving as his deputy commander. After retiring from the military, Mattis held several private sector roles, including serving on the board of directors at Theranos.\n\nMattis was nominated as secretary of defense by President-elect Donald Trump, and confirmed by the Senate on January 20, 2017. As the secretary of defense, Mattis affirmed the United States' commitment to defending longtime ally South Korea in the wake of the 2017 North Korea crisis. An opponent of proposed collaboration with China and Russia, Mattis stressed what he saw as their \"threat to the American-led world order\"."
     },
     {
       "id": "09-08-1950-3e0785af",
@@ -875,7 +947,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Ralph Zachary Richard (born September 8, 1950) is an American singer-songwriter and poet. His music is a combination of Cajun and Zydeco musical styles."
     },
     {
       "id": "09-08-1948-a5337484",
@@ -896,7 +970,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "The national flag of the Democratic People's Republic of Korea (North Korea) consists of a wide horizontal red stripe bordered above and below by a thin white stripe and a broad blue stripe. The red stripe is charged near the hoist with a five-pointed red star inside a white disc. The design of the flag is defined in the North Korean constitution and regulations regarding the use and manufacture of the flag are outlined in the country's national flag law.\n\nThe flag was officially adopted on 8 September 1948, with the passing of North Korea's first constitution by the 1st Supreme People's Assembly. The North Korean government credits Kim Il Sung, the country's founder and first leader, with designing the flag; however, North Korean artist Kim Chu-gyong was previously recognised as its designer. Pak Il, a Soviet-Korean interpreter, claimed that it was designed by the government of the Soviet Union, and his account was corroborated by another Soviet-Korean, Chŏng Sangjin.\n\nThe display of the North Korean flag is banned in South Korea by the National Security Act, but exceptions have been made for film and television productions, as well as sports competitions."
     },
     {
       "id": "09-08-1947-15a177fa",
@@ -917,7 +993,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Halldór Ásgrímsson (8 September 1947 – 18 May 2015) was an Icelandic politician, who served as prime minister of Iceland from 15 September 2004 to 15 June 2006 and was the leader of the Progressive Party from 1994 to 2006."
     },
     {
       "id": "09-08-1946-955e6a37",
@@ -938,7 +1016,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Wong Kan Seng (born 8 September 1946; Chinese: 黄根成; Jyutping: Wong4 Gan1 Sing4; pinyin: Huáng Gēnchéng) is a Singaporean former politician who served from 2005 to 2011 as the fifth Deputy Prime Minister of Singapore. He has been the chairman of UOB Bank (UOB) since 2017 and of CapitaLand Group since 2021.\n\nAs a Member of Parliament, Wong represented Kuo Chuan Single Member Constituency between 1984 and 1988, the Bishan East division of Thomson Group Representation Constituency between 1991 and 1997, and Bishan-Toa Payoh Group Representation Constituency between 1997 and 2015.\n\nAs a member of Singapore's governing People's Action Party (PAP), Wong served in the Singapore Cabinet as Minister for Community Development between 1987 and 1991, Leader of the House between 1987 and 2007, Minister for Foreign Affairs between 1988 and 1994, Minister for Home Affairs between 1994 and 2010, Deputy Prime Minister between 2005 and 2011, and Coordinating Minister for National Security between 2010 and 2011. He served as a Member of Parliament on the backbenches from 2011 until 2015."
     },
     {
       "id": "09-08-1945-48f493b4",
@@ -959,7 +1039,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "The division of Korea or the partition of Korea began at the end of World War II on 2 September 1945, with the establishment of a Soviet occupation zone in the north and a US occupation zone in the south. These zones developed into separate governments, named the Democratic People's Republic of Korea (North Korea) and the Republic of Korea (South Korea), which fought a war from 1950 to 1953. Since then the division has continued.\n\nBy the early 18th century, both countries were one single nation: the Korean Empire, only to be annexed by the Empire of Japan in 1910. During World War II, the Allied leaders had already been considering the question of Korea's future following Japan's eventual surrender in the war. The leaders reached an understanding that Korea would be removed from Japanese colonial control but would be placed under an international trusteeship until the Koreans would be deemed ready for self-rule. In the last days of the war, the United States proposed dividing the Korean peninsula into two occupation zones (a U.S. and Soviet one) with the 38th parallel as the dividing line. The Soviets accepted their proposal and agreed to divide Korea, which led to the declaration of General Order No. 1.\n\nIt was understood that this division was only a temporary arrangement until the trusteeship could be implemented."
     },
     {
       "id": "09-08-1943-6728f841",
@@ -980,7 +1062,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "The Armistice of Cassibile (Italian: Armistizio di Cassibile) was signed on 3 September 1943 by Italy and the Allies, marking the end of hostilities between them during World War II. The armistice was approved by both Victor Emmanuel III and Marshal Pietro Badoglio, who was serving as Prime Minister of Italy at the time. The signing of the armistice was kept secret on that day, and was announced to the media on 8 September.\n\nIt was signed by Major-General Walter Bedell Smith for the Allies and Brigade-General Giuseppe Castellano for Italy, at a summit in an Allied military camp at Cassibile, Sicily, which had recently been occupied by the Allies. Nazi Germany, having anticipated the armistice, responded by attacking Italian forces in Italy, southern France, Greece, Yugoslavia, the Dodecanese, and freeing Benito Mussolini on 12 September. The Italian armed forces were forcefully disbanded in the north and center of the country, with most of Italy being occupied by the Germans, who established a puppet state, the Italian Social Republic led by Mussolini. The king, the Italian government and most of the Navy fled to southern Italy under the protection of the Allies. An Italian resistance movement emerged in German-occupied Italy."
     },
     {
       "id": "09-08-1942-eefece92",
@@ -1001,7 +1085,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "David Botstein (September 8, 1942 – February 27, 2026) was an American biologist. He was the director of the Lewis-Sigler Institute for Integrative Genomics at Princeton University from 2003 to 2013 and was the Anthony B. Evnin Professor of Genomics. From 2013 to 2023, he was the founding Chief Science Officer of Calico, a biotechnology company with a focus on the biology of aging to devise interventions to enable people to lead longer and healthier lives."
     },
     {
       "id": "09-08-1933-261fbe21",
@@ -1022,7 +1108,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Asha Bhosle (née Mangeshkar; 8 September 1933 – 12 April 2026) was an Indian playback singer and actress who predominantly worked in Indian cinema. Known for her versatility, she was described in the media as one of the greatest and most influential singers in Hindi cinema. In a career spanning over eight decades, she recorded songs for films and albums in various Indian languages and won several accolades including two National Film Awards, four BFJA Awards, eighteen Maharashtra State Film Awards, nine Filmfare Awards including a Lifetime Achievement Award and a record seven Filmfare Awards for Best Female Playback Singer, in addition to two Grammy nominations. In 2000, she was honoured with the Dadasaheb Phalke Award, India's highest award in the field of cinema. In 2008, she was honoured by the Government of India with the Padma Vibhushan, the second-highest civilian honour of the country. The Guinness Book of World Records acknowledged her in 2011 as the most recorded artist in music history.\n\nBhosle was the younger sister of playback singer Lata Mangeshkar and belonged to the prominent Mangeshkar family. Renowned for her soprano voice range and often credited with her versatility, her work included film music, pop, ghazals, bhajans, traditional Indian classical music, folk songs, qawwalis, and Rabindra Sangeet."
     },
     {
       "id": "09-08-1930-5ed81e1e",
@@ -1043,7 +1131,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Nguyễn Cao Kỳ (8 September 1930 – 23 July 2011) was a South Vietnamese military officer and politician who served as the chief of the Republic of Vietnam Air Force (RVNAF) in the 1960s, before leading the nation as the prime minister of South Vietnam in a military junta from 1965 to 1967. Then, until his retirement from politics in 1971, he served as vice president to bitter rival General Nguyễn Văn Thiệu, in a nominally civilian administration.\n\nBorn in Northern Vietnam, Kỳ joined the Vietnamese National Army of the French-backed State of Vietnam and started as an infantry officer before the French sent him off for pilot training. After the French withdrew from Vietnam and the nation was partitioned, Kỳ moved up the ranks of the Republic of Vietnam Air Force to become its leader. In November 1963, Kỳ participated in the coup that deposed president Ngô Đình Diệm and resulted in Diệm's assassination.\n\nIn 1964, Kỳ became prominent in junta politics, and was part of a group of young, aggressive officers dubbed the \"Young Turks\". Over the next two years, there were numerous successful and failed coup attempts. In September 1964, he helped put down a coup attempt by Generals Lâm Văn Phát and Dương Văn Đức against Nguyễn Khánh, and the following February he thwarted another attempt by Phát and Phạm Ngọc Thảo."
     },
     {
       "id": "09-08-1925-9d5a9f15",
@@ -1064,7 +1154,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "The Rif War was an anti-colonial war fought from 1921 to 1926 between the indigenous Berber tribes of the mountainous Rif region of northern Morocco and Spain (joined by France in 1924).\n\nLed by Abd el-Krim, the Riffians attacked workers at the Minas del Rif iron ore mine and at first inflicted several defeats on the Spanish forces by using guerrilla tactics with the help of captured European weapons. After an unprecedented large landing of Spanish troops at Al Hoceima, considered the first amphibious landing in history to involve the use of tanks and aircraft, as well as France joining the conflict, Abd el-Krim surrendered and was put into exile.\n\nIn July 1909, some Riffians attacked Spanish workers constructing a rail-bridge to provide access to iron mines near Melilla. This incident led to the summoning of reinforcements from Spain itself. A series of skirmishes over the following weeks cost the Spanish over a thousand casualties. By September, the Spanish Army had 40,000 troops in northern Morocco and had occupied the mountainous tribal regions to the south and southeast of Melilla. The military operations in Jebala, in the Moroccan west, began in 1911 with the Larache landing. Spain worked to pacify a large part of the most violent areas until 1914, a slow process of consolidation of frontiers that lasted until 1919."
     },
     {
       "id": "09-08-1924-f290482e",
@@ -1085,7 +1177,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Marie-Claire Kirkland-Casgrain, (September 8, 1924 – March 24, 2016) was a Quebec lawyer, judge and politician. She was the first woman elected to the Legislative Assembly of Quebec, the first woman appointed a Cabinet minister in Quebec, the first woman appointed acting premier, and the first woman judge to serve in the Quebec Provincial Court."
     },
     {
       "id": "09-08-1923-658badd0",
@@ -1106,7 +1200,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "The Honda Point disaster was the largest peacetime loss of U.S. Navy ships in history. On the foggy and moonless night of September 8, 1923, seven destroyers traveling at 20 knots (37 km/h) ran aground and wrecked at California's Honda Point (also known as Point Pedernales, with offshore outcroppings known as Devil's Jaw). The location was several miles north of the Santa Barbara Channel, the ships' intended route. Two other destroyers grounded, but were able to maneuver free off the rocks. Twenty-three sailors died; 745 were rescued.\n\nNavigational errors, compounded by unusual ocean currents attributed to Japan's Great Kantō earthquake, were the likely cause. A court-martial board convicted the squadron's commander Edward H. Watson and the acting navigator Donald T. Hunter, and stripped them of seniority for any future promotions."
     },
     {
       "id": "09-08-1922-949526fa",
@@ -1127,7 +1223,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Lyndon Hermyle LaRouche Jr. (September 8, 1922 – February 12, 2019) was an American political activist who founded the LaRouche movement and its main organization, the National Caucus of Labor Committees (NCLC). He was a prominent conspiracy theorist and perennial presidential candidate. He began in far-left politics in the 1940s and later supported the civil rights movement; however, in the 1970s, he moved to the far-right. His movement is sometimes described as, or likened to, a cult. Convicted of fraud, he served five years in prison from 1989 to 1994.\n\nBorn in Rochester, New Hampshire, LaRouche was drawn to socialist and Marxist movements in his twenties during World War II. In the 1950s, while a Trotskyist, he was also a management consultant in New York City. By the 1960s, he became engaged in increasingly smaller and more radical splinter groups. During the 1970s, he created the foundation of the LaRouche movement and became more engaged in conspiratorial beliefs and violent and illegal activities. Instead of the radical left, he embraced radical right politics and antisemitism. At various times, he alleged that he had been targeted for assassination by Queen Elizabeth II, Zionist mobsters, his own associates (whom he said had been drugged and brainwashed by CIA and British spies), in addition to others."
     },
     {
       "id": "09-08-1921-5da10bdd",
@@ -1148,7 +1246,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "Atlantic City (sometimes referred to by its initials A.C.) is a seaside resort city in Atlantic County, in the U.S. state of New Jersey.\n\nAtlantic City comprises the second half of the Atlantic City–Hammonton metropolitan statistical area, which encompasses those cities and all of Atlantic County for statistical purposes. Both Atlantic City and Hammonton, as well as the surrounding Atlantic County, have cultural ties to Philadelphia and constitute part of the larger Philadelphia combined statistical area, along with other smaller South Jersey metros such as Vineland–Bridgeton (Cumberland County) and Ocean City (Cape May County).\n\nLocated in South Jersey on Absecon Island and known for its casinos, nightlife, boardwalk, and Atlantic Ocean beaches and coastline, the city is prominently known as the \"Las Vegas of the East Coast\" and inspired the U.S. version of the board game Monopoly, which uses various Atlantic City street names and destinations in the game. New Jersey voters legalized casino gambling in Atlantic City in 1976, and the first casino opened two years later. From 1921 to 2004, Atlantic City hosted the Miss America pageant, which later returned to the city from 2013 to 2018."
     },
     {
       "id": "09-08-1918-81e0319c",
@@ -1169,7 +1269,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Sir Derek Harold Richard Barton (8 September 1918 – 16 March 1998) was an English organic chemist and Nobel Prize laureate for 1969."
     },
     {
       "id": "09-08-1916-ae9f4098",
@@ -1190,7 +1292,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Augusta Van Buren and Adeline Van Buren, sisters, rode 5,500 miles in 60 days to cross the continental United States, each on their own motorcycle, completing on 8 September 1916. In so doing, they became the first women to ever ride solo motorcycles across the entire US continent, and the second and third women to drive motorcycles across the continent, following Effie Hotchkiss, who had completed a Brooklyn-to-San Francisco route the year before with her mother, Avis, who took part as a sidecar passenger."
     },
     {
       "id": "09-08-1914-4a95a78a",
@@ -1211,7 +1315,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "09-08-1907-c1c8f39d",
@@ -1232,7 +1338,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "William Charles Wentworth (8 September 1907 – 15 June 2003), usually known as Bill Wentworth and sometimes referred to as William Charles Wentworth IV, was an Australian politician. He was a member of the Liberal Party for most of his career and held ministerial office in the governments of John Gorton and William McMahon, serving as Minister for Social Services (1968–1972) and Minister in charge of Aboriginal Affairs (1968–1971). Wentworth served in the House of Representatives from 1949 to 1977, representing the New South Wales seat of Mackellar. He frequently crossed the floor and served his final months in parliament as an independent."
     },
     {
       "id": "09-08-1905-ea8e2495",
@@ -1253,7 +1361,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Striking southern Italy on 8 September, the 1905 Calabria earthquake had a moment magnitude of 7.2 and a maximum Mercalli intensity of XI (Extreme). The first major earthquake of the 20th century, it severely damaged parts of Lipari, Messina Province and a large area between Cosenza and Nicotera and killed between 557 and 2,500 people."
     },
     {
       "id": "09-08-1901-a3b1a4e5",
@@ -1274,7 +1384,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Hendrik Frensch Verwoerd (8 September 1901 – 6 September 1966), also known as H. F. Verwoerd, was a Dutch-born South African politician, academic, and newspaper editor who served as Prime Minister of South Africa from 1958 until his assassination in 1966.\n\nHe is commonly regarded as the architect of apartheid and nicknamed the \"father of apartheid\". Verwoerd played a significant role in socially engineering apartheid—the country's system of institutionalized racial segregation and white supremacy—and implementing its policies as Minister of Native Affairs (1950–1958) and later as prime minister (1958–1966). Verwoerd was instrumental in helping the National Party come to power in 1948, serving as its political strategist and propagandist, and he became party leader when he was elected prime minister. He was the Union of South Africa's last prime minister; in 1961 he proclaimed the founding of the Republic of South Africa and remained its prime minister until his assassination.\n\nVerwoerd was an authoritarian, socially conservative leader and an Afrikaner nationalist. He was a member of the Afrikaner Broederbond (Afrikaans: Afrikaner Brotherhood), a secret white supremacist and Calvinist organization dedicated to advancing Afrikaner interests. During World War II, he protested against South Africa's declaration of war on Nazi Germany."
     },
     {
       "id": "09-08-1900-a8dfa6fd",
@@ -1295,7 +1407,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The 1900 Galveston hurricane (otherwise known as the Great Galveston hurricane and the Galveston Flood and known regionally as the Great Storm of 1900 or the 1900 Storm) was a catastrophic tropical cyclone that became the deadliest natural disaster in the history of the United States. The strongest storm of the 1900 Atlantic hurricane season, it left between 6,000 and 12,000 fatalities; the number most cited in official reports is 8,000. Most of these deaths occurred in and near Galveston, Texas, after the storm surge inundated the coastline city with 8 to 12 ft (2.4 to 3.7 m) of water. As of 2026, it remains the fourth deadliest Atlantic hurricane on record. In addition to the number killed, the storm destroyed about 7,000 buildings in Galveston, which included 3,636 demolished homes; every dwelling in the city suffered some degree of damage. The hurricane left approximately 10,000 people in the city homeless, out of a total population of fewer than 38,000. The disaster ended the Golden Era of Galveston; the hurricane alarmed potential investors, who turned to Houston instead. In response to the storm, three engineers designed and oversaw plans to raise the Gulf of Mexico shoreline of Galveston Island by 17 ft (5.2 m) and erect a 10 mi (16 km) seawall.\n\nOn August 27, 1900, a ship east of the Windward Islands detected a tropical cyclone, the first observed that year."
     },
     {
       "id": "09-08-1887-1926f428",
@@ -1316,7 +1430,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Swami Sivananda Saraswati (IAST: Svāmī Śivānanda Sarasvatī; 8 September 1887 – 14 July 1963), also called Swami Sivananda, was a yoga guru, a Hindu spiritual teacher, and a proponent of Vedanta. Sivananda was born in Pattamadai, in the Tirunelveli district of modern Tamil Nadu, and was named Kuppuswami. He studied medicine and served in British Malaya as a physician for several years before taking up monasticism.\n\nHe was the founder of the Divine Life Society (DLS) in 1936, Yoga-Vedanta Forest Academy (1948), and the author of over 200 books on yoga, Vedanta, and a variety of subjects. He established Sivananda Ashram, the headquarters of the DLS, on the bank of the Ganges at Muni Ki Reti, 3 kilometres (1.9 miles) from Rishikesh, and lived most of his life there.\n\nSivananda Yoga, the yoga form propagated by his disciple Vishnudevananda, is now spread in many parts of the world through Sivananda Yoga Vedanta Centres. These centres are not affiliated with Sivananda's ashrams, which are run by the Divine Life Society."
     },
     {
       "id": "09-08-1883-712b034f",
@@ -1332,7 +1448,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "The Northern Pacific Railway (reporting mark NP) was an important American transcontinental railroad that operated across the northern tier of the Western United States, from Minnesota to the Pacific Northwest between 1864 and 1970. It was approved and chartered by the 38th Congress of the United States in the national / federal capital of Washington, D.C., during the last years of the American Civil War (1861–1865), and received nearly 40 million acres (62,000 sq mi; 160,000 km2) of adjacent land grants, which it used to raise additional money in Europe (especially in Northern Pacific president Henry Villard's home country of the new German Empire), for construction funding.\n\nConstruction began in 1870, and the main line had opened all the way from the Great Lakes to the Pacific Ocean, just south of the Canada–United States border, when Ulysses S. Grant drove in the final \"golden spike\" completing the line in western Montana Territory, on September 8, 1883. The railroad had about 6,800 miles (10,900 km) of track and served a large area, including extensive trackage in the western Federal territories and later states of Idaho, Minnesota, Montana, North Dakota, Oregon, Washington, and Wisconsin."
     },
     {
       "id": "09-08-1881-e14adb5d",
@@ -1353,7 +1471,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "İbrahim Refik Saydam (8 September 1881 – 8 July 1942) was a Turkish physician, politician and the fourth Prime Minister of Turkey, serving from 25 January 1939 until his death on 8 July 1942."
     },
     {
       "id": "09-08-1873-637918de",
@@ -1374,7 +1494,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "David Oman McKay (September 8, 1873 – January 18, 1970) was an American religious leader and educator who served as the ninth president of the Church of Jesus Christ of Latter-day Saints (LDS Church) from 1951 until his death in 1970. Ordained an apostle and member of the Quorum of the Twelve Apostles in 1906, McKay was an active general authority for nearly 64 years, longer than anyone else in LDS Church history. (Eldred G. Smith was a general authority for 66 years, but only served actively for 32 years, prior to being designated as emeritus.)"
     },
     {
       "id": "09-08-1873-2673668c",
@@ -1395,7 +1517,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Johan Gabriel Ståhlberg was a Finnish priest, who worked as a chaplain in Alavieska and as a deputy pastor in Haapajärvi. He is best known as the father of K. J. Ståhlberg, the first president of the Republic of Finland."
     },
     {
       "id": "09-08-1871-400ab070",
@@ -1416,7 +1540,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Colonel Robert Samuel McLaughlin, (September 8, 1871 – January 6, 1972) was a Canadian businessman and philanthropist. He started the McLaughlin Motor Car Company in 1907, one of the first major automobile manufacturers in Canada, which evolved into General Motors of Canada. McLaughlin lived to the age of 100."
     },
     {
       "id": "09-08-1869-88ad6fb0",
@@ -1437,7 +1563,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "José María Pino Suárez (8 September 1869 – 22 February 1913) was a Mexican lawyer, statesman, politician, and journalist who served as the 7th and last Vice President of Mexico from 1911 until his assassination during the Ten Tragic Days coup in 1913. A close ally of President Francisco I. Madero and a prominent figure of the Mexican Revolution, he is considered a national hero for championing democratic reforms and advocating social justice. Between 1910 and 1913, he also served as President of the Senate, Secretary of Education, Governor of Yucatán, and Secretary of Justice in Madero's provisional government. He was the great-grandson of Pedro Sáinz de Baranda y Borreyro, the naval commander who founded the Mexican Navy and expelled the last Spanish forces from national territory during the Mexican War of Independence.\n\nBorn in Tenosique, Tabasco, into a distinguished political family from Yucatán, he was educated by the Jesuits in Mérida before earning his law degree in 1894. Later, he established a law firm in Mexico City in partnership with Joaquín Casasús and became involved in various businesses alongside his father-in-law, Raymundo Cámara.\n\nIn 1904, he founded El Peninsular, a newspaper that gave voice to a new generation of liberal intellectuals opposed to Olegario Molina, a powerful Porfirian cacique."
     },
     {
       "id": "09-08-1863-9032d357",
@@ -1458,7 +1586,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "09-08-1860-83bdc158",
@@ -1479,7 +1609,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "A paddle steamer is a steamship or steamboat powered by a steam engine driving paddle wheels to propel the craft through the water. Earlier ships that are driven by a paddle wheel under manual power are known as paddle wheelers.\n\nIn the early 19th century, paddle wheels were the predominant way of propulsion for steam-powered boats. In the late 19th century, paddle propulsion was largely superseded by the screw propeller and other marine propulsion systems that have a higher efficiency, especially in rough or open water.\n\nPaddle wheels continue to be used by some ships that operate as excursion boats, floating restaurants, and casinos; these include replica vessels, and are often diesel powered."
     },
     {
       "id": "09-08-1857-f93c7383",
@@ -1500,7 +1632,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Georg Michaelis (8 September 1857 – 24 July 1936) was the imperial chancellor of the German Empire for a few months in 1917 during the First World War. He was the first (and, in the German Empire, the only) commoner to hold the post, though the Supreme Army Command under Paul von Hindenburg had de facto control over the country.\n\nAfter graduating from law school, Michaelis moved to Tokyo where he taught at the German Studies Society School. Upon his return to Germany, he joined the Prussian civil service. He was appointed undersecretary of state in the Prussian Finance Ministry in 1909, and from 1915 on he headed he headed the Imperial Grain Office and was responsible for food procurement in Prussia during the First World War.\n\nWhen Theobald von Bethmann Hollweg was forced to resign as chancellor by the Reichstag and the Supreme Army Command, Michaelis was chosen as his successor. His government was wholly dependent on the support of the Supreme Army Command. Shortly after his appointment the Reichstag passed Matthias Erzberger's Peace Resolution for a \"a peace without annexations or indemnities\", which he refused to fully endorse. Following the summer 1917 naval mutinies at Wilhelmshaven, Michaelis sought to place the blame on the socialists in the Reichstag. The Reichstag in turn forced his resignation as chancellor in favor of Georg von Hertling."
     },
     {
       "id": "09-08-1853-2f989024",
@@ -1521,7 +1655,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Antoine-Frédéric Ozanam (23 April 1813 – 8 September 1853) was a French Catholic literary scholar, lawyer, journalist and equal rights advocate. He founded with fellow students the Conference of Charity, later known as the Society of Saint Vincent de Paul. He was beatified by Pope John Paul II in the Cathedral of Notre-Dame de Paris in 1997. His feast day is 9 September."
     },
     {
       "id": "09-08-1852-5798fcfc",
@@ -1542,7 +1678,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Gojong (Korean: 고종; Hanja: 高宗; 8 September 1852 – 21 January 1919), personal name Yi Jaehwang, later changed to Yi Hui, also known as the Gwangmu Emperor, was the penultimate Korean monarch. He ruled Korea for 43 years, from 1864 until his forced abdication in 1907, initially as the 26th king of Joseon, and then as the first emperor of the Korean Empire. His wife, Queen Min (commonly known as Empress Myeongseong), played an active role in politics until her assassination carried out by the Japanese.\n\nGojong oversaw the bulk of the Korean monarchy's final years. He was born into a distant branch of the ruling House of Yi (a descendant of Grand Prince Inpyeong, the third son of King Injo), and acceded to the throne at the age of 11, upon the death of his nominal uncle, the heirless King Cheoljong. His biological father, Grand Internal Prince Heungseon (widely known as Heungseon Daewongun), acted as regent until he reached the age of majority, although he continued holding power until 1874. At this time, Korea was under policies of strict isolationism. By contrast, Japan had been rapidly modernizing under the Meiji Restoration. In 1876, Japan forcefully opened up Korea and began a decades-long process of moving the peninsula into its own sphere of influence. For the following few decades, Korea was highly unstable, and subjected to a number of foreign encroachments."
     },
     {
       "id": "09-08-1851-63167d56",
@@ -1563,7 +1701,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "John Greeley Jenkins (8 September 1851 – 22 February 1923) was an American-Australian politician. He was Premier of South Australia from 1901 to 1905. He had previously served as Minister for Education and the Northern Territory and Commissioner for Public Works under Thomas Playford II, Commissioner of Public Works under Charles Kingston and Chief Secretary under Frederick Holder. He was subsequently Agent-General for South Australia from 1905 to 1908. He also played a major role in an agreement between the States about the River Murray, and in continuing attempts to develop the Northern Territory."
     },
     {
       "id": "09-08-1831-abe0071f",
@@ -1584,7 +1724,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "William IV (William Henry; 21 August 1765 – 20 June 1837) was King of the United Kingdom of Great Britain and Ireland and King of Hanover from 26 June 1830 until his death in 1837. The third son of George III, William succeeded his elder brother George IV, becoming the last king and penultimate monarch of the United Kingdom's House of Hanover.\n\nWilliam served in the Royal Navy in his youth, spending time in British North America and the Caribbean, and was later nicknamed the \"Sailor King\". In 1789, he was created Duke of Clarence and St Andrews. Between 1791 and 1811, he cohabited with the actress Dorothea Jordan, with whom he had ten children. In 1818, he married Princess Adelaide of Saxe-Meiningen. He was appointed Britain's Lord High Admiral in 1827, the first since 1709.\n\nAs his two elder brothers died without leaving legitimate issue, William inherited the throne when he was 64 years old. His reign saw several reforms: the Poor Law was updated, child labour restricted, slavery abolished in nearly all of the British Empire, and the electoral system refashioned by the Reform Act 1832. Although William did not engage in politics as much as his brother or his father, he was the last British monarch to appoint a prime minister contrary to the will of Parliament. He granted his German kingdom a short-lived liberal constitution."
     },
     {
       "id": "09-08-1828-c765dc81",
@@ -1605,7 +1747,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Joshua Lawrence Chamberlain (born Lawrence Joshua Chamberlain, September 8, 1828 – February 24, 1914) was an American college professor and politician from Maine who volunteered during the American Civil War to join the Union Army. He became a highly respected and decorated Union officer, reaching the rank of brigadier general (and brevet major general). He is best known for his gallantry at the Battle of Gettysburg, leading a bayonet charge, for which he was awarded the Medal of Honor.\n\nChamberlain was commissioned a lieutenant colonel in the 20th Maine Volunteer Infantry Regiment in 1862, and fought at the Battle of Fredericksburg. He became commander of the regiment in June 1863 when losses at the Battle of Chancellorsville elevated the original commander, Colonel Adelbert Ames, to brigade command. During the second day's fighting at Gettysburg on July 2, Chamberlain's regiment occupied the extreme left of the Union lines at Little Round Top. Chamberlain's men withstood repeated assaults from the 15th Alabama Infantry Regiment and finally drove the Confederates away with a downhill bayonet charge. Chamberlain was severely wounded while commanding a brigade during the Second Battle of Petersburg in June 1864, and was given what was intended to be a deathbed promotion to brigadier general."
     },
     {
       "id": "09-08-1819-e3310ea1",
@@ -1626,7 +1770,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "The Philadelphia Balloon Riot occurred at Vauxhall Garden in Philadelphia, Pennsylvania on the evening of September 8, 1819. After guards beat a boy unconscious for attempting to climb a fence separating the paying guests from those who couldn't afford the expensive entry fee, crowds broke down the fence and ripped the hot air balloon to pieces."
     },
     {
       "id": "09-08-1814-a5b8002d",
@@ -1647,7 +1793,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Abbé Charles-Étienne Brasseur de Bourbourg (8 September 1814 – 8 January 1874) was a noted French writer, ethnographer, historian, archaeologist, and Catholic priest. He became a specialist in Mesoamerican studies, travelling extensively in the region.\n\nHis writings, publications, and recovery of historical documents contributed much to knowledge of the region's languages, writing, history and culture, particularly those of the Maya and Aztec civilizations. However, his speculations concerning relationships between the ancient Maya and the lost continent of Atlantis inspired Ignatius L. Donnelly and encouraged the pseudo-science of Mayanism."
     },
     {
       "id": "09-08-1813-9e86900b",
@@ -1668,7 +1816,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Peninsular War (1808–1814) was fought in the Iberian Peninsula by the Iberian nations Spain and Portugal, along with the United Kingdom, against the invading and occupying forces of the First French Empire during the Napoleonic Wars. In Spain, it is considered to overlap with the Spanish War of Independence. It overlapped with the War of the Fifth Coalition (1809) and the War of the Sixth Coalition (1812–1814).\n\nThe war can be said to have started when the French and Spanish armies invaded and occupied Portugal in 1807 by transiting through Spain, but it escalated in 1808 after Napoleonic France occupied Spain, which had been its ally. Napoleon Bonaparte forced the abdications of Ferdinand VII and his father Charles IV and then installed his brother Joseph Bonaparte on the Spanish throne and promulgated the Bayonne Constitution. Most Spaniards rejected French rule and fought a bloody war to oust them. The war on the peninsula lasted until the Sixth Coalition defeated Napoleon in 1814, and is regarded as one of the first wars of national liberation. It is also significant for the emergence of large-scale guerrilla warfare.\n\nIn 1808, the Spanish army in Andalusia defeated the French at the Battle of Bailén, considered the first open-field defeat of the Napoleonic army on a European battlefield."
     },
     {
       "id": "09-08-1810-97d0b7d2",
@@ -1689,7 +1839,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Tonquin was a 290-ton American merchant ship initially operated by Fanning & Coles and later by the Pacific Fur Company (PFC), a subsidiary of the American Fur Company (AFC). Its first commander was Edmund Fanning, who sailed to the Qing Empire for valuable Chinese trade goods in 1807. The vessel was outfitted for another journey to China and then was sold to German-American entrepreneur John Jacob Astor. Included within his intricate plans to assume control over portions of the lucrative North American fur trade, the ship was intended to establish and supply trading outposts on the Pacific Northwest coast. Valuable animal furs purchased and trapped in the region would then be shipped to China, where consumer demand was high for particular pelts.\n\nTonquin began its journey to the Columbia River in late 1810, departing New York City and heading south through the Atlantic Ocean. In December, it reached the Falkland Islands, where Captain Jonathan Thorn briefly marooned eight PFC employees. After passing Cape Horn into the Pacific Ocean, Tonquin visited the Kingdom of Hawaii in February 1811, where the ship restocked and hired 24 Native Hawaiian Kanakas after negotiations with Kamehameha I and Kalanimoku. Tonquin finally reached the Columbia River on 22 March 1811. Eight crewmen died before the ship found a safe route over the Columbia Bar."
     },
     {
       "id": "09-08-1796-dcf59160",
@@ -1710,7 +1862,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The French Revolutionary Wars (French: Guerres de la Révolution française) were a series of sweeping military conflicts resulting from the French Revolution that lasted from 1792 until 1802. They pitted France against Great Britain, Austria, Prussia, Russia, and several other countries. The wars are divided into two periods: the War of the First Coalition (1792–1797) and the War of the Second Coalition (1798–1802). Initially confined to Europe, the fighting gradually assumed a global dimension. After a decade of constant warfare and aggressive diplomacy, France had conquered territories in the Italian peninsula, the Low Countries, and the Rhineland with its very large and powerful military which had been totally mobilized for war against most of Europe with mass conscription of the vast French population. French success in these conflicts ensured military occupation and the spread of revolutionary principles over much of Europe.\n\nAs early as 1791, the other monarchies of Europe looked with outrage at the revolution and its upheavals; and they considered whether they should intervene, either in support of King Louis XVI to prevent the spread of revolution, or to take advantage of the chaos in France."
     },
     {
       "id": "09-08-1781-9c771e87",
@@ -1731,7 +1885,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "09-08-1760-b8cdeb1f",
@@ -1752,7 +1908,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "The Montreal campaign, also known as the fall of Montreal, was a British three-pronged offensive against Montreal which took place from July 2 to 8 September 1760 during the French and Indian War as part of the global Seven Years' War. The campaign, pitted against an outnumbered and outsupplied French army, led to the capitulation and occupation of Montreal, the largest remaining city in French Canada.\n\nUnder the overall direction of Jeffery Amherst, British forces numbering around 18,000 men converged on Montreal starting in July from three separate directions. One under Amherst moved in from Lake Ontario, the other under James Murray moved from Québec and the third under William Haviland moved from Fort Crown Point. After capturing French positions and outposts along the way all three forces met up and surrounded Montreal. Many Canadiens deserted or surrendered their arms to British forces while the native allies of the French began to negotiate peace treaties and alliances with the British.\n\nThe French military commander in the region, François Gaston de Lévis, was resolved to make a last stand in the city despite the overwhelming numerical inferiority of his troops. He was however overruled by Pierre de Rigaud, the civilian Governor of French Canada who persuaded him to surrender."
     },
     {
       "id": "09-08-1755-46e328fc",
@@ -1773,7 +1931,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The French and Indian War (1754–1763) was a conflict in North America between Great Britain and France, along with their respective Indigenous allies. Historians generally consider it part of the global Seven Years' War, which lasted from 1756 to 1763, although in the United States it is often viewed as a distinct conflict unassociated with any larger European war.\n\nBritain and France had been officially at peace following the Treaty of Aix-la-Chapelle in 1748, but tensions over trade continued in North America. These tensions culminated in a dispute over the Forks of the Ohio, and the related French Fort Duquesne which controlled them. In May 1754, this led to the Battle of Jumonville Glen, when Virginia militia led by George Washington ambushed a French patrol.\n\nIn 1755, Edward Braddock, the new Commander-in-Chief, North America, planned a four-way attack on the French. None succeeded, while the Braddock Expedition ended in disaster at the Battle of the Monongahela on July 9, with Braddock himself dying of his wounds a few days later. From 1755 to 1757, further British operations in Pennsylvania and New York failed, but were offset by the British capture of Fort Beauséjour on the border between British Nova Scotia and French Acadia. Over the next nine years, French settlers were expelled from Acadia and replaced by those from New England."
     },
     {
       "id": "09-08-1727-61e111b2",
@@ -1794,7 +1954,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Burwell is a village and civil parish in Cambridgeshire, England, some 10 miles (16 km) north-east of Cambridge. It lies on the south-east edge of the Fens. Westward drainage is improved by Cambridgeshire lodes (waterways), including Burwell Lode, a growth factor in the village. A population of 6,309 in the 2011 census was put at 6,417 in 2019."
     },
     {
       "id": "09-08-1726-c46e620f",
@@ -1815,7 +1977,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Johann Sebastian Bach (31 March [O.S. 21 March] 1685 – 28 July 1750) was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music.\n\nThe Bach family had already produced several composers when Johann Sebastian was born in Eisenach, the youngest child of the city musician Johann Ambrosius Bach. After being orphaned at age 10, he lived for five years with his eldest brother, Johann Christoph, then continued his musical education in Lüneburg. In 1703, he returned to Thuringia, working as a musician for Protestant churches in Arnstadt and Mühlhausen."
     },
     {
       "id": "09-08-1682-f2a8c906",
@@ -1836,7 +2000,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Juan Caramuel y Lobkowitz (Juan Caramuel de Lobkowitz, 23 May 1606 in Madrid — 7 or 8 September 1682 in Vigevano) was a Spanish Catholic scholastic philosopher, ecclesiastic, mathematician, polyglot, and writer. He is believed to be a great-grandson of Jan Popel y Lobkowicz."
     },
     {
       "id": "09-08-1655-35291c82",
@@ -1857,7 +2023,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Warsaw, officially the Capital City of Warsaw, is the capital and most populous city of Poland. The metropolis stands on the river Vistula in east-central Poland. Its population is officially estimated at 1.87 million residents within a greater metropolitan area of around 3.5 million residents, which makes Warsaw the 7th most populous city in the European Union. The city area measures 517 square kilometres (200 square miles) and comprises 18 districts, while the metropolitan area covers 6,100 square kilometres (2,355 square miles). Warsaw is classified as an alpha global city, a major political, economic and cultural hub, and the country's seat of government. It is also the capital of the Masovian Voivodeship.\n\nWarsaw traces its origins to a small fishing town which became the seat of the Duchy of Masovia in 1413. The city rose to prominence after 1596, when Sigismund III decided to move the Polish capital and his royal court from Kraków. Warsaw surpassed Gdańsk as Poland's most populous city by the 18th century. It served as the capital of the Polish–Lithuanian Commonwealth until 1795, and subsequently as the seat of Napoleon's Duchy of Warsaw. The 19th century and its Industrial Revolution brought a demographic boom, which made it one of the largest and most densely populated cities in Europe."
     },
     {
       "id": "09-08-1637-3347787b",
@@ -1878,7 +2046,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Robert Fludd, also known as Robertus de Fluctibus (17 January 1574 – 8 September 1637), was a prominent English Paracelsian physician with both scientific and occult interests. He is remembered as an astrologer, mathematician, cosmologist, Qabalist, and Rosicrucian.\n\nFludd is best known for his compilations in occult philosophy. He had a celebrated exchange of views with Johannes Kepler concerning the scientific and hermetic approaches to knowledge."
     },
     {
       "id": "09-08-1565-6a887f94",
@@ -1899,7 +2069,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "St. Augustine or Saint Augustine is a city in and the county seat of St. Johns County, Florida, United States. Located 40 miles (64 km) south of downtown Jacksonville, the city is on the Atlantic coast of northeastern Florida. Founded in 1565 by Spanish settlers, it is the oldest continuously inhabited European-established settlement in what is now the contiguous United States.\n\nSt. Augustine was founded on September 8, 1565, by Spanish admiral Pedro Menéndez de Avilés, Florida's first governor. He named the settlement San Agustín, because his ships bearing settlers, troops, and supplies from Spain had first sighted land in Florida eleven days earlier on August 28, the feast day of St. Augustine. The city served as the capital of Spanish Florida for over 200 years. It became the capital of British East Florida in 1763 and continued as the capital after the 1783 Treaty of Versailles in the Second Spanish Period.\n\nSpain ceded Florida to the United States in 1819, and St. Augustine was designated one of the two alternating capitals of the Florida Territory, the other being Pensacola, upon ratification of the Adams–Onís Treaty in 1821. The Florida National Guard made the city its headquarters that same year. The territorial government moved and made Tallahassee the permanent capital of Florida in 1824."
     },
     {
       "id": "09-08-1397-b0fa8ae6",
@@ -1920,7 +2092,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Thomas of Woodstock, Duke of Gloucester (7 January 1355 – 8 or 9 September 1397) was the fifth surviving son and youngest child of King Edward III of England and Philippa of Hainault. He led the rebellion of the Lords Appellant against his nephew, King Richard II, in 1388. In 1397, he was accused of treason and imprisoned; while awaiting trial, he was assassinated, presumably on Richard's orders."
     },
     {
       "id": "09-08-1334-7c6b581f",
@@ -1941,7 +2115,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "The Battle of Adramyttion occurred in autumn 1334 between the fleets of a Christian naval league, headed by the Republic of Venice and the Knights Hospitaller, and of the Turkish beylik of Karasi. The battle was a Christian victory."
     },
     {
       "id": "09-08-1306-4fe91328",
@@ -1962,7 +2138,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Sir Simon Fraser of Oliver and Neidpath was a Scottish knight who fought in the Wars of Scottish Independence, for which he was hanged, drawn, and quartered in 1306."
     },
     {
       "id": "09-08-1276-4ff01452",
@@ -1983,7 +2161,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "The September 1276 papal election is the only papal election to be the third election held in the same year; after Pope Gregory X died, two successors died that year, requiring yet another election. The election was also the first non-conclave since the establishment of the papal conclave after the 1268–1271 papal election."
     },
     {
       "id": "09-08-1264-3040f99d",
@@ -2004,7 +2184,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The General Charter of Jewish rights known as the Statute of Kalisz, and the Kalisz Privilege, granted Jews in the Middle Ages some protection against discrimination in Poland compared to other places in Europe. These rights included exclusive jurisdiction over Jewish matters to Jewish courts, and established rules of evidence for criminal matters involving Christians and Jews.\n\nThe statute was issued by the Duke of Greater Poland Bolesław the Pious on September 8, 1264 in Kalisz. After the unification of Poland, the statute was then ratified by some subsequent Polish Kings: Casimir the Great in 1334, Casimir IV in 1453, and Sigismund I in 1539. This was in contrast to other rulers in Western and Southern Europe at the time who forced Jews to emigrate: England in 1290, France in 1306, Spain in 1492.\n\nPolish Jews appreciated the opportunities Poland provided them and significantly contributed to its development. Their loyalty was also important to the ruler. After the establishment of the Polish–Lithuanian Commonwealth, the role of Jews as bankers and lenders was important. The weak tax system often could not provide sufficient funds for the functioning of the state (the nobility paid almost no taxes)."
     },
     {
       "id": "09-08-617-2cbf3b12",
@@ -2025,7 +2207,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Emperor Gaozu of Tang (Chinese: 唐高祖; pinyin: Táng Gāozǔ; Wade–Giles: T'ang Kao-tsu; 7 April 566 – 25 June 635), personal name Li Yuan, courtesy name Shude, Xianbei name Daye Yuan, was the founding emperor of the Tang dynasty of China from 618 to 626 CE. Under the Sui dynasty, Li Yuan was the governor in the area of modern-day Shanxi, and was based in Taiyuan.\n\nIn 615, Li Yuan was assigned to garrison Longxi. He gained much experience by dealing with the Göktürks of the north and was able to pacify them. Li Yuan was also able to gather support from these successes and, with the disintegration of the Sui dynasty in July 617, Li Yuan – urged on by his second son Li Shimin (李世民, the eventual Emperor Taizong) – rose in rebellion. Using the title of \"Great Chancellor\" (大丞相), Li Yuan installed a puppet child emperor, Yang You, but eventually removed him altogether and established the Tang dynasty in 618 with himself as emperor. His son and successor Li Shimin honoured him as Gaozu (\"high founder\") after his death.\n\nEmperor Gaozu's reign was concentrated on uniting the empire under the Tang. Aided by Li Shimin, whom he created the Prince of Qin, he defeated all the other contenders, including Li Gui, Dou Jiande, Wang Shichong, Xue Rengao and Liu Wuzhou. By 628, the Tang dynasty had succeeded in uniting all of China."
     },
     {
       "id": "09-08-0-6a327470",
@@ -2040,7 +2224,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "An accession day is usually the anniversary of the date on which a monarch or executive takes office. The earliest records of accession celebrations date from the reign of Emperor Kanmu of Japan (r. 781–806), and the custom is now observed in many nations."
     },
     {
       "id": "09-08-0-a3e7db8f",
@@ -2060,7 +2246,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Adrian of Nicomedia (also known as Hadrian) or Saint Adrian (Greek: Ἁδριανὸς Νικομηδείας, romanized: Adrianos Nikomēdeias, died 4 March 306) was a Herculian Guard of the Roman Emperor Galerius. After becoming a convert to Christianity with his wife Natalia (Ναταλία), Adrian was martyred at Nicomedia in Asia-Minor (Turkey). Adrian was the chief military saint of Northern Europe for many ages, second only to Saint George, and is much revered in Flanders, Germany and the north of France."
     },
     {
       "id": "09-08-0-2b5bff28",
@@ -2075,7 +2263,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Independence Day (Macedonian: Ден на независноста, romanized: Den na nezavisnosta) in North Macedonia is celebrated on 8 September. It has been a national holiday since 1991, when, following a referendum for Independence, Republic of Macedonia gained its independence from Yugoslavia, where it was a federal state, and became a sovereign parliamentary democracy."
     },
     {
       "id": "09-08-0-1691775f",
@@ -2090,7 +2280,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "International Literacy Day is an international observance celebrated each year on 8 September. It was declared by UNESCO on 26 October 1966 at the 14th session of UNESCO's General Conference and celebrated for the first time in 1967. The day's aim is to highlight the importance of literacy to individuals, communities, and societies. Celebrations take place in several countries."
     },
     {
       "id": "09-08-0-64e0346c",
@@ -2105,7 +2297,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Martyrs' Day is a statutory holiday established by the Islamic Republic of Afghanistan.\n\nIn May 2012, the National Assembly of Afghanistan accepted September 9 (or September 8, variable per Solar Hijri calendar) as \"a new national holiday to honour national hero Ahmad Shah Massoud and those who died fighting for the country.\" The date was set as a Shahrivar 18. After the Taliban victory in 2021, its status is unclear."
     },
     {
       "id": "09-08-0-ae20a28f",
@@ -2125,7 +2319,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Victory Day is a commonly used name for public holidays in various countries, where it commemorates a nation's triumph over a hostile force in a war or the liberation of a country from hostile occupation. In many cases, multiple countries may observe the same holiday, with the most prominent united celebrations occurring in states that comprised the Allies of World War II, celebrating the defeat of Nazi Germany."
     },
     {
       "id": "09-08-0-ee24295f",
@@ -2145,7 +2341,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Victory Day (Maltese: Jum il-Vitorja) is a public holiday celebrated in Malta on 8 September and recalls the end of three historical sieges made on the Maltese archipelago – the Great Siege of Malta by the Ottoman Empire ending in 1565; the Siege of Malta by the French blockade ending in 1800; and the Siege of Malta during the Second World War by the Axis forces ending in 1943.\n\nThe day also coincides with the commemoration of the birth of the Virgin Mary, better known as the Nativity of Mary, which is celebrated in the villages of Senglea, Naxxar and Mellieħa on the island of Malta, and Xagħra in Gozo; and the death of Queen Elizabeth II, the last colonial-era Maltese head of state. It is locally known as il-Vitorja (the Victory), il-Bambina (the Baby), and Otto Settembre (Italian for \"8 September\"). The traditional regatta featuring boat races in the Grand Harbour is held on Victory Day."
     },
     {
       "id": "09-08-0-91c5d059",
@@ -2160,7 +2358,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "World PT Day is observed to generate awareness about the crucial contribution physiotherapists make to society, enabling people to be mobile, well, and independent. This is observed on 8 September. Designated in 1996, World PT Day is promoted by World Physiotherapy."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "date": "02-02",
   "display_date": "February 2",
-  "last_updated": "2026-11-24T11:20:15Z",
+  "last_updated": "2026-12-01T11:25:02Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -139,7 +139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Slovenia, officially the Republic of Slovenia, is a country in Central Europe. It borders Italy to its west, Austria to its north, Hungary to its northeast, and Croatia to its south and southeast; its southwestern boundary consists of a 46.6-kilometre (29.0 mi) coastline on the Adriatic Sea. The country is mostly mountainous and forested, covering 20,271 square kilometres (7,827 sq mi). Its population is approximately 2.1 million people. Slovene is the official language. Slovenia has a predominantly temperate continental climate, with the exception of the Slovene Littoral and the Julian Alps. Ljubljana, the capital and largest city, is geographically situated near the centre of the country. Other urban centers include Maribor, Ptuj, Kranj, Celje, Koper, Novo Mesto, Velenje, Nova Gorica, Sežana, Murska Sobota, and Jesenice.\n\nThe region has a long history of settlement. Proto-Illyrian tribes settled the area during the Early Bronze Age, stretching from present-day Albania to the city of Trieste, while the Slavic tribes (the ancestors of modern Slovenes) arrived in the 5th century AD."
     },
     {
       "id": "02-02-2021-17982cdf",
@@ -160,7 +162,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Tatmadaw, officially the Defence Services, is the combined military of Myanmar, comprising the three main branches of Army, Navy and Air Force. The 2008 Constitution requires all the armed forces of Myanmar to be under the command of the Defence Services. Auxiliary services include the Myanmar Police Force, the Border Guard Forces, the Myanmar Coast Guard, and the People's Militia Units. From 1960s to 1990s, the full official name was the Pyithu Tatmadaw or People's Defence Services. The neutral term for military without the royal connotation is Sit-Tat, and the general term for armed forces is Letnetkai-Tat.\n\nSince independence in 1948, the Tatmadaw has faced significant ethnic insurgencies, especially in Chin, Kachin, Kayin, Kayah, and Shan states. General Ne Win took control of the country in a 1962 coup d'état, attempting to build an autarkic society called the Burmese Way to Socialism. Following the violent repression of nationwide protests in 1988, the military agreed to free elections in 1990, but ignored the resulting victory of the National League for Democracy and imprisoned its leader Aung San Suu Kyi. The 1990s also saw the escalation of the conflict involving Buddhists and Rohingya Muslims in Rakhine State due to RSO attacks on the Tatmadaw forces, which saw the Rohingya minority facing oppression and, starting in 2017, genocide."
     },
     {
       "id": "02-02-2021-847c35e9",
@@ -176,7 +180,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Captain Sir Thomas Moore (30 April 1920 – 2 February 2021), more popularly known as Captain Tom, was a British Army officer and fundraiser. He made international headlines in April 2020 when he raised money for charity in the run-up to his 100th birthday during the COVID-19 pandemic. He served in India and the Burma campaign during the Second World War, and later became an instructor in armoured warfare. After the war, he worked as managing director of a concrete company and was an avid motorcycle racer.\n\nOn 6 April 2020, at the age of 99 during the first COVID-19 national lockdown, Moore began to walk 100 lengths of his garden in aid of NHS Charities Together, with the goal of raising £1,000 by his 100th birthday on 30 April. In the 24-day course of his fundraising, he made many media appearances and became a household name in the UK, earning a number of accolades and attracting over 1.5 million individual donations.\n\nIn recognition of his efforts, he received the BBC Sports Personality of the Year Helen Rollason Award at the 2020 ceremony. He performed in a cover version of the song \"You'll Never Walk Alone\" sung by Michael Ball, with proceeds going to the same charity. The single topped the UK singles chart, making him the oldest person to achieve a UK number one."
     },
     {
       "id": "02-02-2020-5332b0c7",
@@ -197,7 +203,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Bernard John Ebbers (August 27, 1941 – February 2, 2020) was a Canadian-American businessman and the co-founder and chief executive officer (CEO) of WorldCom. Under his management, WorldCom grew rapidly but collapsed in 2002 amid revelations of accounting irregularities, making it at the time one of the largest accounting scandals in the United States. Ebbers blamed his subordinates but was convicted of fraud and conspiracy. In December 2019, Ebbers was released from the Fort Worth Federal Medical Center due to declining health, having served 13 years of his 25-year sentence, and he died just over a month later.\n\nIn 2009, Condé Nast Portfolio and Time named Ebbers among the worst CEOs in business history.\n\nDubbed the \"Telecom Cowboy,\" Ebbers often wore boots and blue jeans instead of the typical corporate uniform of a suit and tie. He also lived on a farm and loved to drive a tractor."
     },
     {
       "id": "02-02-2020-2ec9eeb4",
@@ -218,7 +226,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Thomas Michael \"Mad Mike\" Hoare (17 March 1919 – 2 February 2020) was a British-Irish military officer and mercenary who fought during the Simba rebellion and was involved in carrying out the 1981 Seychelles coup d'état attempt."
     },
     {
       "id": "02-02-2014-2f5bb7f8",
@@ -234,7 +244,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Eduardo de Oliveira Coutinho (May 11, 1933 – February 2, 2014) was a Brazilian documentary filmmaker, director, screenwriter, film producer and former reporter, known as one of the most important documentarists in Brazil.\n\nHe directed and wrote the script to the 1967 popular Brazilian film ABC do amor near the beginning of his career. The film was entered into the 17th Berlin International Film Festival.\n\nHe died on February 2, 2014, in a suspected murder in Rio de Janeiro by his son, who has schizophrenia."
     },
     {
       "id": "02-02-2014-a4ab0881",
@@ -255,7 +267,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Philip Seymour Hoffman (July 23, 1967 – February 2, 2014) was an American actor. He was known for his distinctive supporting character roles and his memorable leading roles in many films and theatrical productions from the early 1990s until his death in 2014. He was voted the greatest film actor of the 21st century in a 2024 ranking by The Independent.\n\nHoffman studied acting at New York University Tisch School of the Arts. He gained recognition for his supporting work, notably in Scent of a Woman (1992), Boogie Nights (1997), Happiness (1998), The Big Lebowski (1998), Magnolia (1999), and The Talented Mr. Ripley (1999). Hoffman began to occasionally play leading roles, and he won the Academy Award for Best Actor for his portrayal of Truman Capote in Capote (2005). He was also nominated for Academy Award for Best Supporting Actor for his performances in Charlie Wilson's War (2007), Doubt (2008), and The Master (2012). While he mainly worked in independent films, Hoffman also appeared in Hollywood blockbusters such as Twister (1996) and Mission: Impossible III (2006). In one of his final roles before his death, he played Plutarch Heavensbee in the Hunger Games series (2013–2015). The feature film Jack Goes Boating (2010) marked Hoffman's debut as a filmmaker.\n\nHoffman was also an accomplished theater actor and director."
     },
     {
       "id": "02-02-2012-091e7c2c",
@@ -276,7 +290,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "MV Rabaul Queen was a passenger ferry owned by the Papua New Guinea company Rabaul Shipping. The ship, built in Japan in 1983, operated on short runs in that country, before being brought to Papua New Guinea in 1998 and plying a regular weekly route between Kimbe, the capital of West New Britain, and Lae, the capital of the mainland province of Morobe.\n\nIn the early hours of 2 February 2012, the ferry capsized and later sank in rough conditions. The final death toll is unknown because the exact number of passengers is unknown; estimates range from 88 to 223, with the official Commission of Inquiry estimating the dead at 146 to 165."
     },
     {
       "id": "02-02-2007-c5ec2903",
@@ -292,7 +308,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "On 2 February 2007, football violence occurred between football supporters and the police in Catania, Sicily, Italy. The clashes occurred during and after the Serie A match between the Catania and Palermo football clubs, also known as the Sicilian derby. Police officer Filippo Raciti was killed; in response Italian football was suspended for about a week."
     },
     {
       "id": "02-02-2004-634ed2d3",
@@ -313,7 +331,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Roger Federer (born 8 August 1981) is a Swiss former professional tennis player. He was ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for 310 weeks (second-most of all time), including a record 237 consecutive weeks, and finished as the year-end No. 1 five times. Federer won 103 singles titles on the ATP Tour, the second most since the start of the Open Era in 1968, including 20 major men's singles titles (among which a record eight men's singles Wimbledon titles, and an Open Era joint-record five men's singles US Open titles), 28 Masters and six year-end championships.\n\nFor nearly two decades, Federer was a leading figure in men's tennis alongside Rafael Nadal and Novak Djokovic, collectively known as the Big Three, and including Andy Murray, the Big Four, creating what has been described as the Golden Era of men's tennis. A Wimbledon junior champion in 1998 and former ball boy, Federer won his first major singles title at the 2003 Wimbledon Championships at age 21. For the next several years Federer was the dominant player in men's tennis, playing in 20 out of 24 major singles finals between 2004 and 2009. He won three of the four majors and the Tour Finals in 2004, 2006, and 2007, as well as five consecutive titles at both Wimbledon and the US Open."
     },
     {
       "id": "02-02-2000-9ea27d45",
@@ -334,7 +354,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Digital cinema is the digital technology used within the film industry to distribute or project motion pictures as opposed to the historical use of reels of motion picture film, such as 35 mm film. Whereas film reels have to be shipped to movie theaters, a digital movie can be distributed to cinemas in a number of ways: over the Internet or dedicated satellite links, or by sending hard drives or optical discs such as Blu-ray discs, then projected using a digital video projector instead of a film projector.\n\nTypically, digital movies are shot using digital movie cameras or in animation transferred from a file and are edited using a non-linear editing system (NLE). The NLE is often a video editing application installed in one or more computers that may be networked to access the original footage from a remote server, share or gain access to computing resources for rendering the final video, and allow several editors to work on the same timeline or project.\n\nAlternatively a digital movie could be a film reel that has been digitized using a motion picture film scanner and then restored, or, a digital movie could be recorded using a film recorder onto film stock for projection using a traditional film projector."
     },
     {
       "id": "02-02-1998-0d3050ec",
@@ -350,7 +372,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Cebu Pacific Flight 387 was a domestic flight from Ninoy Aquino International Airport in Metro Manila to Lumbia Airfield (formerly Lumbia Airport) in Cagayan de Oro. On February 2, 1998, the 30-year-old McDonnell Douglas DC-9-32 crashed on the slopes of Mount Sumagaya in Claveria. All 104 people on board died in the crash. It is the second deadliest air disaster in the Philippines after Air Philippines Flight 541, which occurred two years later.\n\nThe crash site is now a memorial, inaugurated on February 2, 2021, for the victims of the flight. The memorial is now part of a tourism complex in Misamis Oriental. The structure is 20 metres (66 ft) tall."
     },
     {
       "id": "02-02-1998-c655c07e",
@@ -371,7 +395,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Haroun Tazieff (11 May 1914 – 2 February 1998) was a Franco-Belgian volcanologist and geologist. He was a famous cinematographer of volcanic eruptions and lava flows, and the author of several books on volcanoes. He was also a government adviser and French cabinet minister. He also served in the Belgian resistance during World War II."
     },
     {
       "id": "02-02-1992-5630cc98",
@@ -392,7 +418,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Bert Parks (born Bertram Jacobson; December 30, 1914 – February 2, 1992) was an American actor, singer, and radio and television announcer, best known for hosting the annual Miss America telecast from 1955 to 1979."
     },
     {
       "id": "02-02-1989-ba6dd7c5",
@@ -413,7 +441,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Soviet–Afghan War took place in Afghanistan from December 1979 to February 1989. Marking the beginning of the ongoing Afghan conflict, it saw the Soviet Union and the Afghan Armed Forces fight against the rebelling Afghan mujahideen. While backed by various countries and organizations, the majority of the mujahideen's external support came from Pakistan, the United States (as part of Operation Cyclone), the United Kingdom, China, Iran, and the Arab states of the Persian Gulf, in addition to a large influx of foreign fighters who came to be known as the Afghan Arabs. American and British involvement in support of the mujahideen re-escalated the Cold War by bringing an end to the brief détente period.\n\nCombat primarily occurred in the Afghan countryside as most of the large cities remained under Soviet military control for the duration of the war, which resulted in the deaths of between one and three million Afghans, while millions more fled from the country as refugees; most externally displaced Afghans sought refuge in Pakistan and in Iran. Between 6.5 and 11.5% of Afghanistan's population of 13.5 million people (per the 1979 census) is estimated to have been killed over the course of the decade."
     },
     {
       "id": "02-02-1989-2763f320",
@@ -434,7 +464,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Sir Arnold Henry Nordmeyer (born Heinrich Arnold Nordmeyer, 7 February 1901 – 2 February 1989) was a New Zealand politician and Presbyterian minister. As a member of Parliament (MP) he played a crucial role in the Labour Party, serving from 1935 to 1969. He served as minister of finance (1957–1960) and later as leader of the Labour Party and leader of the Opposition (1963–1965). Although he was a prominent statesman, Nordmeyer never ascended to the role of prime minister.\n\nDespite facing backlash for the 1958 \"Black Budget\" as finance minister, his political legacy primarily revolves around his economic policies, especially his introduction of New Zealand's comprehensive national health service as minister of health (1941–1947)."
     },
     {
       "id": "02-02-1987-d0580a5e",
@@ -450,7 +482,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The People Power Revolution, also known as the EDSA Revolution, the Bloodless Revolution, or the February Revolution, was a series of popular demonstrations in the Philippines, mostly in Metro Manila, from February 22 to 25, 1986. There was a sustained campaign of civil resistance against regime violence and electoral fraud. The nonviolent revolution led to the departure of Ferdinand Marcos, the end of his 20-year dictatorship, and restoration of democracy in the Philippines.\n\nIt is also referred to as the Yellow Revolution due to the presence of yellow ribbons during demonstrations (in reference to the Tony Orlando and Dawn song \"Tie a Yellow Ribbon Round the Ole Oak Tree\") as a symbol of protest following the assassination of Filipino senator Benigno \"Ninoy\" Aquino Jr. in August 1983 upon his return to the Philippines from exile. It was widely seen as a victory of the people against two decades of presidential rule by President Marcos, and made news headlines as \"the revolution that surprised the world\".\n\nThe majority of the demonstrations took place on a long stretch of highway known as the EDSA (Epifanio de los Santos Avenue) in Metro Manila from February 22 to 25, 1986."
     },
     {
       "id": "02-02-1982-c1d76398",
@@ -471,7 +505,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "The Hama massacre (Arabic: مجزرة حماة) occurred in February 1982 when the Syrian Arab Army and the Defense Companies paramilitary force, under the orders of President Hafez al-Assad, besieged the town of Hama for 27 days in order to quell an uprising by the Fighting Vanguard of the Muslim Brotherhood against the Ba'athist government. The campaign that had begun in 1976 by Sunni Islamist groups, including the Muslim Brotherhood, was brutally crushed in an anti-Sunni massacre at Hama, carried out by the Syrian Arab Army and Alawite militias under the command of Major General Rifaat al-Assad.\n\nPrior to the start of operations, Hafez al-Assad issued orders to seal off Hama from the outside world; effectively imposing a media blackout, total shut down of communications, electricity and food supplies to the city for months. Initial diplomatic dispatches released in Western media outlets assessed that 1,000 people were killed. Subsequent estimates vary, with the lower ones reporting that at least 10,000 people were killed and more than 20,000 civilians were forcibly disappeared, while other estimates put the number of deaths at 40,000. The massacre remains the \"single deadliest act\" of violence perpetrated by an Arab state upon its own population in the modern history of the Middle East. Some suspect the Hafez al-Assad regime of using chemical weapons in the city."
     },
     {
       "id": "02-02-1981-a557d834",
@@ -487,7 +523,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Salem Muhammed Salem al-Hazmi (Arabic: سالم محمد سالم الحازمي, romanized: Sālam al-Ḥāzmī; February 2, 1981 – September 11, 2001) was a Saudi terrorist who was one of the five hijackers who assisted in the hijacking of American Airlines Flight 77 as part of the September 11 attacks.\n\nAl-Hazmi had a relatively long history with al-Qaeda before being selected for the attacks. He obtained a tourist visa through the Visa Express program and arrived in the United States in June 2001 where he would settle in New Jersey with other American 77 hijackers up until the attacks.\n\nOn September 11, 2001, al-Hazmi boarded Flight 77, alongside four accomplices, including his older brother Nawaf al-Hazmi. He and his team of hijackers helped subdue the passengers and crew, allowing the team's suicide pilot, Hani Hanjour, to take control of the plane and deliberately crash it into the Pentagon, near Washington, D.C., killing everyone aboard the flight, including al-Hazmi. Al-Hazmi had turned 20 that same year, making him the youngest of the nineteen terrorists to perpetrate the attacks."
     },
     {
       "id": "02-02-1980-43953fc0",
@@ -508,7 +546,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Federal Bureau of Investigation (FBI) is the domestic intelligence and security service of the United States and its principal federal law enforcement agency. An agency of the United States Department of Justice, the FBI is a member of the U.S. Intelligence Community and reports to both the attorney general and the director of national intelligence. A leading American counterterrorism, counterintelligence, and criminal investigative organization, the FBI has jurisdiction over violations of more than 200 categories of federal crimes. The FBI maintains a list of its top 10 most wanted fugitives.\n\nAlthough many of the FBI's functions are unique, its activities in support of national security are comparable to those of the British MI5 and NCA and the Russian FSB. Unlike the Central Intelligence Agency (CIA), which has no law enforcement authority and is focused on intelligence collection abroad, the FBI is primarily a domestic agency, maintaining 56 field offices in major cities throughout the United States, and more than 400 resident agencies in smaller cities and areas across the nation. At an FBI field office, a senior-level FBI officer concurrently serves as the representative of the director of national intelligence."
     },
     {
       "id": "02-02-1980-234d10c9",
@@ -524,7 +564,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "William Howard Stein (June 25, 1911 – February 2, 1980) was an American biochemist who collaborated in the determination of the ribonuclease sequence, as well as how its structure relates to catalytic activity, earning a Nobel Prize in Chemistry in 1972 for his work. Stein was also involved in the invention of the automatic amino acid analyzer, an advancement in chromatography that opened the door to modern methods of chromatography, such as liquid chromatography and gas chromatography."
     },
     {
       "id": "02-02-1974-d3339804",
@@ -540,7 +582,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Imre Lakatos (UK:, US:; 9 November 1922 – 2 February 1974) was a Hungarian-born philosopher of mathematics and science, known for his thesis of the fallibility of mathematics and its \"methodology of proofs and refutations\" in its pre-axiomatic stages of development, and also for introducing the concept of the \"research programme\" in his methodology of scientific research programmes."
     },
     {
       "id": "02-02-1973-39a90d9b",
@@ -561,7 +605,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Hendrik Jozef Elias (12 June 1902 – 2 February 1973) was a Belgian politician and Flemish nationalist, notable as the leader of the Vlaams Nationaal Verbond between 1942 and 1944."
     },
     {
       "id": "02-02-1972-34a4cecd",
@@ -582,7 +628,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Natalie Clifford Barney (October 31, 1876 – February 2, 1972) was an American writer who hosted a literary salon at her home in Paris that brought together French and international writers. She influenced other authors through her salon and also with her poetry, plays, and epigrams, often thematically tied to her lesbianism and feminism.\n\nBarney was born into a wealthy family. She was partly educated in France, and expressed a desire from a young age to live openly as a lesbian. She moved to France with her first romantic partner, Eva Palmer. Inspired by the work of Sappho, Barney began publishing love poems to women under her own name as early as 1900. Writing in both French and English, she supported feminism and pacifism. She opposed monogamy and had many overlapping long and short-term relationships, including on-and-off romances with poet Renée Vivien and courtesan Liane de Pougy and longer relationships with writer Élisabeth de Gramont and painter Romaine Brooks.\n\nBarney hosted a salon at her home at 20-22 rue Jacob in the 6th arrondissement of Paris for more than 60 years, bringing together writers and artists from around the world, including many leading figures in French, American, and British literature. Attendees of various sexualities mingled comfortably at the weekly gatherings."
     },
     {
       "id": "02-02-1971-d9517ff3",
@@ -603,7 +651,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Awon'go Idi Amin Dada Oumee (30 May 1928 – 16 August 2003) was a Ugandan military officer and dictator who served as the third president of Uganda from 1971 until his overthrow in 1979. He gained power after the 1971 Ugandan coup d'état and subsequently ruled the country under a regime characterized by rampant human rights abuses, economic mismanagement and corruption. International observers and human rights groups estimate that between 100,000 and 500,000 people were killed under his regime.\n\nAmin was born to a Kakwa father and a Lugbara mother. In 1946, he joined the King's African Rifles, part of the British Colonial Army, as a cook. He rose to the rank of lieutenant, taking part in British actions against Somali rebels and then the Mau Mau Uprising in Kenya. Uganda gained independence from the United Kingdom in 1962, and Amin remained in the army, rising to the position of deputy army commander in 1964 and being appointed commander two years later. He became aware that Ugandan president Milton Obote was planning to arrest him for misappropriating army funds, so he overthrew Obote in 1971 and declared himself president.\n\nDuring his years in power, Amin shifted from being a pro-Western ruler enjoying considerable support from Israel to being backed by Libya's Muammar Gaddafi, Zaire's Mobutu Sese Seko, the Soviet Union, and East Germany."
     },
     {
       "id": "02-02-1971-a0d4f6e2",
@@ -624,7 +674,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "The Ramsar Convention on Wetlands of International Importance Especially as Waterfowl Habitat is an international treaty for the conservation and sustainable use of Ramsar sites (wetlands). It is also known as the Convention on Wetlands. It is named after the city of Ramsar in Iran, where the convention was signed in 1971.\n\nEvery three years, representatives of the contracting parties meet as the Conference of the Contracting Parties (COP), the policy-making organ of the convention which adopts decisions (site designations, resolutions and recommendations) to administer the work of the convention and improve the way in which the parties are able to implement its objectives. In 2022, COP15 was held in Montreal, Canada."
     },
     {
       "id": "02-02-1970-fd26fb6f",
@@ -645,7 +697,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Bertrand Arthur William Russell, 3rd Earl Russell (18 May 1872 – 2 February 1970), was an English mathematician, philosopher, and social critic.\n\nA grandson of John Russell, 1st Earl Russell, a former prime minister of the United Kingdom, Russell was orphaned at the age of four and raised primarily by his grandmother Frances. He won a scholarship to Trinity College, Cambridge, where he studied mathematics and graduated with a first-class degree in 1893. Russell was initially an adherent of British idealism, the dominant philosophy of the time. His friendship with G. E. Moore, a professor of philosophy at Cambridge, led him to analytic philosophy. In Moore and Russell's \"revolt against idealism\", he rejected dialectic, monism, and idealism and championed logical analysis and pluralism.\n\nRussell was one of the early 20th century's prominent logicians and a founder of analytic philosophy, along with his predecessor Gottlob Frege, his friend and colleague G. E. Moore, and his student and protégé Ludwig Wittgenstein. Russell with Moore led the British \"revolt against idealism\". Together with his former teacher Alfred North Whitehead, Russell wrote Principia Mathematica, a milestone in the development of classical logic and a major attempt to reduce the whole of mathematics to logic (see logicism). Russell's article \"On Denoting\" has been considered a \"paradigm of philosophy\"."
     },
     {
       "id": "02-02-1966-8552fdca",
@@ -666,7 +720,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Kashmir (KASH-meer or kash-MEER) is the northernmost geographical region of the Indian subcontinent. Until the mid-19th century, the term Kashmir denoted only the Kashmir Valley between the Great Himalayas and the Pir Panjal Range. The term has since also come to encompass a larger area that formerly comprised the princely state of Jammu and Kashmir, and includes the Indian-administered territories of Jammu and Kashmir and Ladakh, the Pakistani-administered territories of Azad Kashmir and Gilgit-Baltistan, and the Chinese-administered territories of Aksai Chin and the Trans-Karakoram Tract.\n\nIn the first millennium, the Kashmir region became an important centre of Buddhism, and saw a period of cultural flowering under Hindu dynasties—most notably the Karkota and Lohara dynasties. Hindu rule in Kashmir ended in 1339 with the rise of the Shah Mir dynasty, followed by the rule of the native Chak dynasty beginning in 1561 and lasting until 1586, when the region was conquered by the expanding Mughal Empire. Kashmir was annexed by the Afghan Durranis in 1752, who ruled until 1820, when the Sikhs annexed Kashmir. In 1846, after Sikh defeat in the First Anglo-Sikh War, and upon the purchase of the region from the British under the Treaty of Amritsar, the Dogra princely state of Jammu and Kashmir was established."
     },
     {
       "id": "02-02-1966-4c796b5c",
@@ -687,7 +743,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Michael Eugene Misick (born 2 February 1966) is a Turks and Caicos Islander politician who was the 7th Chief Minister of the Turks and Caicos Islands from 15 August 2003 to 9 August 2006 and was the 1st Premier of the Turks and Caicos Islands from 9 August 2006 to 23 March 2009. Misick is a member of the Progressive National Party (PNP) and became chief minister when his party, after eight years as the opposition party, gained two parliamentary seats in by-elections. In addition to being premier, he was also the minister for Civil Aviation, Commerce and Development, Planning, District Administration, Broadcasting Commission, Tourist Board, Turks and Caicos Investment Agency, and Tourism. Several other members of Misick's family have been politicians in the Turks and Caicos Islands, and important leaders in the PNP. Washington Misick, his brother, is the current Premier, former Chief Minister and former Minister of Finance."
     },
     {
       "id": "02-02-1963-0f60d410",
@@ -708,7 +766,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Andrej Kiska (born 2 February 1963) is a Slovak politician, entrepreneur, writer and philanthropist who served as the fourth president of Slovakia from 2014 to 2019. He ran as an independent candidate in the 2014 presidential election in which he was elected to the presidency in the second round of voting over Prime Minister Robert Fico. Kiska declined to run for a second term in 2019. He has written two books about happiness, success, and his life."
     },
     {
       "id": "02-02-1959-d7b3deca",
@@ -729,7 +789,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Ural Mountains, or simply the Urals, are a mountain range in Eurasia that runs north–south mostly through Russia, from the coast of the Arctic Ocean to the river Ural and northwestern Kazakhstan near the Caspian Sea. The mountain range forms part of the conventional boundary between the continents of Europe and Asia, marking the separation between European Russia and Siberia. Vaygach Island and the islands of Novaya Zemlya form continuations of the chain to the north into the Arctic Ocean. The average altitudes of the Urals are around 1,000–1,300 metres (3,300–4,300 ft), the highest point being Mount Narodnaya, which reaches a height of 1,895 metres (6,217 ft).\n\nThe mountains lie within the Ural geographical region and significantly overlap with the Ural Federal District and the Ural economic region. Their resources include metal ores, coal, precious and semi-precious stones. Since the 18th century, the mountains have contributed significantly to the mineral sector of the Russian economy. The region is one of the largest centers of metallurgy and heavy industry production in Russia."
     },
     {
       "id": "02-02-1954-6b53b9b8",
@@ -745,7 +807,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The Detroit Red Wings (colloquially referred to as the Wings) are a professional ice hockey team based in Detroit. The Red Wings compete in the National Hockey League (NHL) as a member of the Atlantic Division in the Eastern Conference. The franchise is one of the \"Original Six\" teams. Founded in 1926, the team was known as the Detroit Cougars until 1930. For the next two seasons, the team was named the Detroit Falcons, before changing their name to the Red Wings in 1932.\n\nThe Red Wings have won the most Stanley Cup championships of any NHL franchise based in the United States (11), and are third overall amongst active teams in total Stanley Cup championships, behind the Montreal Canadiens (24) and Toronto Maple Leafs (13). The Wings played their home games at Joe Louis Arena from 1979 until 2017, after playing for 52 years at Olympia Stadium. They moved into Little Caesars Arena beginning with the 2017–18 season. The Red Wings are one of the most popular and successful franchises in the NHL; fans and sports commentators refer to the Detroit area as \"Hockeytown\", which has been a registered trademark owned by the franchise since 1996.\n\nBetween the 1931–32 and 1965–66 seasons, the Red Wings missed the playoffs only four times. They struggled between the 1966–67 and 1982–83 seasons, only making the playoffs twice in that stretch."
     },
     {
       "id": "02-02-1952-74fb1099",
@@ -766,7 +830,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "John Cornyn III (KOR-nin; born February 2, 1952) is an American politician and former judge serving as the senior United States senator from Texas, a seat he has held since 2002. He is a member of the Republican Party.\n\nBorn in Houston, Cornyn is a graduate of Trinity University, St. Mary's University School of Law, and the University of Virginia School of Law. He was a judge on Texas's 37th District Court from 1985 to 1991, an associate justice of the Texas Supreme Court from 1991 to 1997, and Attorney General of Texas from 1999 to 2002. He was first elected to the U.S. Senate in 2002. During his tenure, Cornyn chaired the National Republican Senatorial Committee from 2009 to 2013 and served as the Senate Republican whip from 2013 to 2019.\n\nCornyn has been described as an establishment Republican. Although considered conservative by voting record, he has a reputation for bipartisan negotiation on gun legislation and immigration reform. In 2022, he helped negotiate passage of the Bipartisan Safer Communities Act, for which he was rebuked by the Republican Party of Texas. In 2026, Cornyn lost renomination to Texas Attorney General Ken Paxton in a landslide, garnering just 37% of the vote in a runoff. Cornyn is the first incumbent Texas senator to lose renomination since Ralph Yarborough in 1970."
     },
     {
       "id": "02-02-1947-d7f29f42",
@@ -782,7 +848,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Greg Antonacci (February 2, 1947 – September 20, 2017) was an American actor. He portrayed Johnny Torrio in Boardwalk Empire in every season, from 2010 to 2014, and Phil Leotardo's right-hand man Butch DeConcini in The Sopranos from 2006 to the series finale in 2007."
     },
     {
       "id": "02-02-1946-d010912f",
@@ -803,7 +871,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Constantine Papadakis (February 2, 1946 – April 5, 2009) was a Greek-American businessman and the president of Drexel University."
     },
     {
       "id": "02-02-1943-3ad18ec7",
@@ -824,7 +894,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "02-02-1942-783d4183",
@@ -840,7 +912,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "The Norwegian resistance (Norwegian: Motstandsbevegelsen) to the occupation of Norway by Nazi Germany began after Operation Weserübung in 1940 and ended in 1945."
     },
     {
       "id": "02-02-1942-947652cc",
@@ -861,7 +935,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Ado Birk (also known as Aadu Birk, Aado Birk or Avdei Birk; 14 November [O.S. 2 November] 1883 – 2 February 1942), was an Estonian politician who was the Estonian Prime Minister for the shortest time."
     },
     {
       "id": "02-02-1939-56df523f",
@@ -882,7 +958,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Dale Thomas Mortensen (February 2, 1939 – January 9, 2014) was an American economist, a professor at Northwestern University, and a winner of the Nobel Memorial Prize in Economic Sciences."
     },
     {
       "id": "02-02-1939-3394d716",
@@ -903,7 +981,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Mary-Dell Chilton (February 2, 1939 – June 24, 2026) was an American biochemist, inventor and writer who was one of the founders of modern plant biotechnology. She performed research at Washington University in St. Louis and was a Distinguished Science Fellow at Syngenta Biotechnology, Inc. Chilton was notable for her discovery of the presence of Agrobacterium Ti plasmid DNA fragments in the nuclear DNA of crown gall tissue in 1977.\n\nDuring her career, she was awarded the World Food Prize (2013) and the National Medal of Technology and Innovation by President Joe Biden in 2023. She was also inducted into the National Inventors Hall of Fame."
     },
     {
       "id": "02-02-1938-62967f61",
@@ -924,7 +1004,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Peter Norman Fowler, Baron Fowler (born 2 February 1938) is a British politician who served as a member of both Margaret Thatcher and John Major's ministries during the 1980s and 1990s. He held the office of Lord Speaker from 1 September 2016 to 30 April 2021.\n\nAfter serving as Shadow Minister of Transport, Fowler was appointed Minister of Transport in 1979, being responsible for making seat belts compulsory. Later, as Secretary of State for Social Services, he drew public attention to the dangers of AIDS. He resigned from the cabinet as Employment Secretary, and was knighted in 1990.\n\nFowler was Chairman of the Conservative Party from 1992 to 1994, Shadow Secretary of State for Environment, Transport and the Regions from 1997 to 1998, and Shadow Home Secretary from 1998 to 1999. In 2001, he left the House of Commons and later that year was created a Conservative life peer. As is customary for presiding officers, he renounced his party political allegiance upon taking office as Lord Speaker. On 25 February 2021, he announced that in April he would step down as Lord Speaker to focus on campaigning work, particularly in relation to AIDS. He continues to sit in the House of Lords."
     },
     {
       "id": "02-02-1937-cec9b452",
@@ -945,7 +1027,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Eric Arturo Delvalle Cohen-Henríquez (2 February 1937 – 2 October 2015) was a Panamanian politician. He served as Vice President under Nicolás Ardito Barletta. Following the disputed 1984 election, and after Barletta's forced resignation, Delvalle served as President of Panama from 28 September 1985 until 26 February 1988.\n\nIn 1988, he attempted to remove Manuel Noriega as head of the armed forces but was himself deposed by the Legislative Assembly, going into hiding and eventually exile."
     },
     {
       "id": "02-02-1935-538f882f",
@@ -966,7 +1050,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Leonarde Keeler (October 30, 1903 – September 20, 1949) was an American inventor best known for co-inventing the polygraph. He was named after the polymath Leonardo da Vinci, and preferred to be called Nard. He was a Berkeley high school student and amateur magician. He was captivated by John Augustus Larson's machine, a \"cardio-pneumo psychogram\", with the goal of detecting deception, and worked on it to produce the modern polygraph."
     },
     {
       "id": "02-02-1934-905581f8",
@@ -987,7 +1073,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "The Export–Import Bank of the United States (EXIM) is the official export credit agency (ECA) of the United States federal government. Operating as a wholly owned federal government corporation, the bank \"assists in financing and facilitating U.S. exports of goods and services\", particularly when private sector lenders are unable or unwilling to provide financing. Its current chairman and president, John Jovanovic took office as chair and president on September 19, 2025.\n\nThe Export–Import Bank was established in 1934 as the Export-Import Bank of Washington by an executive order of President Franklin D. Roosevelt. Its stated goal was \"to aid in financing and to facilitate exports and imports and the exchange of commodities between the United States and other Nations or the agencies or nationals thereof.\" The bank's first transaction was a $3.8 million loan to Cuba in 1935 for the purchase of U.S. silver ingots. In 1945, it was made an independent agency within the executive branch by the United States Congress.\n\nUnder federal law, the EXIM must be reauthorized by Congress every four to five years. Following a brief lapse in Congressional authorization on July 1, 2015, which prevented the bank from engaging in new business, it was reauthorized through September 2019 via the Fixing America's Surface Transportation Act of December 2015."
     },
     {
       "id": "02-02-1931-8d060030",
@@ -1008,7 +1096,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Andreas Antonius Maria \"Dries\" van Agt (2 February 1931 – 5 February 2024) was a Dutch politician, jurist and diplomat who served as Prime Minister of the Netherlands from 19 December 1977 until 4 November 1982. He was a prominent leader of the Catholic People's Party (KVP) and later of its successor party, the Christian Democratic Appeal (CDA).\n\nVan Agt was known for his abilities as a skilled debater and negotiator. During his premiership, his cabinets were responsible for several major public sector and civil service reforms and further reducing the deficit following the recession in the 1980s. Van Agt continued to comment on political affairs as a statesman until he suffered a major stroke in May 2019 that forced him to undergo rehabilitation. He held the distinction as the eldest living and earliest-serving former prime minister following the death of Piet de Jong in July 2016, until his death by assisted suicide in February 2024."
     },
     {
       "id": "02-02-1926-2c48f6ff",
@@ -1029,7 +1119,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Valéry René Marie Georges Giscard d'Estaing (UK:, US:; 2 February 1926 – 2 December 2020), also known as simply Giscard or VGE, was President of France from 1974 to 1981.\n\nAfter serving as Minister of Finance under prime ministers Jacques Chaban-Delmas and Pierre Messmer, Giscard d'Estaing won the presidential election of 1974 with 50.8% of the vote against François Mitterrand of the Socialist Party. His tenure was marked by a more liberal attitude on social issues—such as divorce, contraception and abortion—and by attempts to modernise the country and the office of the presidency, notably overseeing such far-reaching infrastructure projects as the TGV and the turn towards reliance on nuclear power as France's main energy source. Giscard d'Estaing launched the Grande Arche, Musée d'Orsay, Arab World Institute and Cité des Sciences et de l'Industrie projects in the Paris region, later included in the Grands Projets of François Mitterrand. He promoted liberalisation of trade; however, his popularity suffered from the economic downturn that followed the 1973 energy crisis, marking the end of the Trente Glorieuses (the \"Thirty Glorious Years\" of prosperity after 1945). He imposed austerity budgets, and allowed unemployment to rise in order to avoid deficits."
     },
     {
       "id": "02-02-1925-5bc1b565",
@@ -1050,7 +1142,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "The 1925 serum run to Nome, also known as the Great Race of Mercy and The Serum Run, was a transport of diphtheria antitoxin by dog sled relay across the US territory of Alaska by 20 mushers and about 150 sled dogs across 674 miles (1,085 km) in 5+1⁄2 days, saving the small town of Nome and the surrounding communities from a developing epidemic of diphtheria.\n\nBoth the mushers and their dogs were portrayed as heroes in the newly popular medium of radio and received headline coverage in newspapers across the United States. Balto, the lead sled dog on the final stretch into Nome, became the most famous canine celebrity of the era after Rin Tin Tin, and his statue is a popular tourist attraction in both New York City's Central Park and downtown Anchorage, Alaska. Togo's team covered much of the most dangerous parts of the route and ran the farthest: Togo's team covered 261 miles (420 km) while Balto's team ran 55 miles (89 km)."
     },
     {
       "id": "02-02-1924-e0b0fe4f",
@@ -1071,7 +1165,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Elfriede \"Elfi\" von Dassanowsky (February 2, 1924 – October 2, 2007) was an Austrian-born American singer, pianist, and film producer."
     },
     {
       "id": "02-02-1922-725846f7",
@@ -1092,7 +1188,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Ulysses is a modernist novel by the Irish writer James Joyce. Partially serialised in the American journal The Little Review from March 1918 to December 1920, the entire work was published in Paris by Sylvia Beach on 2 February 1922, Joyce's fortieth birthday. It is considered one of the most important works of modernist literature and a classic of the genre, having been called \"a demonstration and summation of the entire movement\".\n\nUlysses chronicles the experiences of three Dubliners over the course of a single day, 16 June 1904 (which its fans now celebrate annually as Bloomsday). Joyce chose this date because it was the day of his first outing with Nora Barnacle, who became his wife. Ulysses is the Latinised name of Odysseus, the hero of Homer's epic poem the Odyssey, and the novel establishes a series of parallels between Leopold Bloom and Odysseus, Molly Bloom and Penelope, and Stephen Dedalus and Telemachus. There are also correspondences with William Shakespeare's play Hamlet and with other literary, religious, and mythological figures, including Jesus, Elijah, Moses, Dante Alighieri and Don Juan. Such themes as antisemitism, human sexuality, British rule in Ireland, Catholicism and Irish nationalism are treated in the context of early-20th-century Dublin. Ulysses is highly allusive and written in a variety of styles."
     },
     {
       "id": "02-02-1922-0d973f83",
@@ -1113,7 +1211,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "James Leroy Usry (February 2, 1922 – January 25, 2002) was the first African-American mayor of Atlantic City, New Jersey. He was also a professional basketball player."
     },
     {
       "id": "02-02-1920-07f0b6c7",
@@ -1134,7 +1234,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "The Treaty of Tartu (Estonian: Tartu rahuleping, lit. 'Tartu peace', Russian: Юрьевский (Тартуский) договор) is a peace treaty that was signed in Tartu on 2 February 1920 between the Republic of Estonia and Soviet Russia, ending the 1918–1920 Estonian War of Independence. In the treaty, Bolshevik Russia recognized the independence of the newly established state of Estonia.\n\nThe terms of the treaty stated: \"In consequence of the right of all peoples to self-determination, to the point of seceding completely from the State of which they form part, a right proclaimed by the Socialist and Federal Russian Republic of the Soviets, Russia unreservedly recognizes the independence and sovereignty of the State of Estonia, and renounces voluntarily and forever all sovereign rights possessed by Russia over the Estonian people and territory whether these rights be based on the juridical position that formerly existed in public law, or in the international treaties which, in the sense here indicated, lose their validity in future.\" Ratifications of the treaty were exchanged in Moscow on 30 March 1920. It was registered in League of Nations Treaty Series on 12 July 1922."
     },
     {
       "id": "02-02-1915-fbeb79bb",
@@ -1155,7 +1257,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Abba Solomon Meir Eban ( ; Hebrew: אבא שלמה אבן [ˈ (ʔ)aba ˈ (ʔ)even]; born Aubrey Solomon Meir Eban; 2 February 1915 – 17 November 2002) was a South African-born Israeli diplomat and politician, and a scholar of the Arabic and Hebrew languages.\n\nDuring his career, he served as Foreign Affairs Minister, Education Minister, and Deputy Prime Minister of Israel. He was the second ambassador to the United States and the first Permanent Representative of Israel to the United Nations. He was also vice president of the United Nations General Assembly and president of the Weizmann Institute of Science. Eban famously remarked of the Palestinians, \"The Arabs never miss an opportunity to miss an opportunity.\""
     },
     {
       "id": "02-02-1914-07e968e2",
@@ -1176,7 +1280,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Eric William Kierans (2 February 1914 – 10 May 2004) was a Canadian economist and politician."
     },
     {
       "id": "02-02-1913-47af00f6",
@@ -1197,7 +1303,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Grand Central Terminal (GCT; also referred to as Grand Central Station or simply as Grand Central) is a commuter rail terminal at 42nd Street and Park Avenue in Midtown Manhattan, New York City. Grand Central is the southern terminus of the Metro-North Railroad's Harlem, Hudson and New Haven Lines, serving the northern parts of the New York metropolitan area. It also serves the Long Island Rail Road through Grand Central Madison, a 16-acre (6.5 ha) addition to the station located underneath the Metro-North tracks, built from 2007 to 2023. The terminal also connects to the New York City Subway at the Grand Central–42nd Street station. The terminal is the third-busiest train station in North America, after New York Penn Station and Toronto Union Station.\n\nThe distinctive architecture and interior design of Grand Central Terminal's station house have earned it several landmark designations, including as a National Historic Landmark. Its Beaux-Arts design incorporates numerous works of art. Grand Central Terminal is one of the world's ten most-visited tourist attractions, with 21.6 million visitors in 2018, excluding train and subway passengers. The terminal's Main Concourse is often used as a meeting place and is especially featured in films and television."
     },
     {
       "id": "02-02-1905-3a843e0f",
@@ -1218,7 +1326,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Henri Germain (February 19, 1824 – February 2, 1905) was a French banker and politician who founded Crédit Lyonnais."
     },
     {
       "id": "02-02-1904-a449a053",
@@ -1239,7 +1349,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "William Collins Whitney (July 5, 1841 – February 2, 1904) was an American political leader and financier and a prominent member of the Whitney family. He served as Secretary of the Navy in the first administration of President Grover Cleveland from 1885 through 1889. A conservative reformer, he was considered a Bourbon Democrat."
     },
     {
       "id": "02-02-1902-2d7b4ff8",
@@ -1260,7 +1372,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "John Trezise Tonkin (2 February 1902 – 20 October 1995) was an Australian politician who was the premier of Western Australia from 3 March 1971 to 8 April 1974. A member of the Labor Party, Tonkin was a minister in the Willcock, Wise and Hawke state governments. He was a member of the Western Australian Legislative Assembly from 1933 to 1977, making him the longest-serving member of the Parliament of Western Australia as of 2021.\n\nTonkin was born in the Goldfields town of Boulder, Western Australia, the eldest of three children. His family moved several times before returning to Boulder, where he attended Boulder City Central School and Eastern Goldfields High School. After several successive jobs, he graduated from Claremont Teachers College and became a teacher, mainly working in small schools in rural areas. After several unsuccessful attempts to enter state parliament, Tonkin was elected as the member for North-East Fremantle in the 1933 state election.\n\nTonkin first served as a minister from 1943 to 1947. He held several portfolios during this time, the most important being education. Labor lost the 1947 state election which resulted in Tonkin losing his portfolios. He transferred to the electoral district of Melville when North-East Fremantle was abolished in 1950. After the resignation of Wise as Labor leader in 1951, Hawke became leader and Tonkin became deputy leader."
     },
     {
       "id": "02-02-1899-334fbd2e",
@@ -1281,7 +1395,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Melbourne (Boonwurrung/Woiwurrung: Narrm or Naarm) is the capital and most populous city of the Australian state of Victoria and the second-most populous city in Australia. The city's name generally refers to a 9,993-square-kilometre (3,858 sq mi) area, comprising an urban agglomeration of 30 local government areas. The name is also used specifically to refer to the local government area, also named the City of Melbourne, whose administrative area is centred on the Melbourne central business district and some immediate surrounds.\n\nAs of June 2025, the population of the city was 5.435 million, or 19% of the population of Australia. The city occupies much of the northern and eastern coastlines of Port Phillip Bay, it is claimed to be the southernmost city in the world with a population exceeding one million. Its inhabitants are known as \"Melburnians\".\n\nThe area of Melbourne has been home to Aboriginal Victorians for over 40,000 years. Of the five peoples of the Kulin nation, the traditional custodians of the land encompassing Melbourne are the Boonwurrung, Woiwurrung and the Wurundjeri peoples. In 1803, a short-lived British penal settlement was established at Port Phillip, then part of the Colony of New South Wales. Melbourne was founded in 1835 with the arrival of free settlers from Van Diemen's Land (modern-day Tasmania)."
     },
     {
       "id": "02-02-1897-87487d77",
@@ -1302,7 +1418,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Howard Deering Johnson (February 2, 1897 – June 20, 1972) was an American entrepreneur, businessman, and the founder of an American chain of restaurants and motels under one company of the same name, Howard Johnson's."
     },
     {
       "id": "02-02-1887-244c1fb8",
@@ -1323,7 +1441,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64
     },
     {
       "id": "02-02-1885-f4265b10",
@@ -1344,7 +1463,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Mikhail Vasilyevich Frunze (Russian: Михаил Васильевич Фрунзе; Romanian: Mihail Frunză; 2 February 1885 – 31 October 1925) was a Soviet revolutionary, politician, army officer and military theorist.\n\nBorn to a Romanian father and a Russian mother in Russian Turkestan, Frunze attended the Saint Petersburg Polytechnical University and became an active member of the Russian Social Democratic Labour Party (RSDLP). Following the RSDLP ideological split, he sided with Vladimir Lenin's Bolshevik faction. He led the textile workers strike in Ivanovo during the 1905 Russian Revolution, for which he was later sentenced to death before being commuted to life-long hard labour in Siberia. He escaped ten years later and took active part in the 1917 February Revolution in Minsk and the October Revolution in Moscow. Frunze distinguished himself as one of the most successful Red Army commanders during the Russian Civil War, achieving major victories over the White Army of Pyotr Wrangel in Crimea and Nestor Makhno's anarchist movement in Ukraine. In 1921, Frunze was elected to the Central Committee of the Communist Party. In 1925, he was named chairman of the Revolutionary Military Council.\n\nFrunze died in 1925 from chloroform poisoning during surgery for a chronic ulcer. It has been alleged that Frunze was assassinated by Joseph Stalin, who arranged the surgery."
     },
     {
       "id": "02-02-1883-9e2851ec",
@@ -1360,7 +1481,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "John William Johnston McCulley (February 2, 1883 – November 23, 1958) was an American writer of hundreds of stories, fifty novels and numerous screenplays for film and television, and the creator of the character Zorro."
     },
     {
       "id": "02-02-1881-ffe903a7",
@@ -1381,7 +1504,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Sir Henry Watson Parker, (1 June 1808 – 2 February 1881) was Premier of New South Wales. He fitted into colonial society and politics in the era before responsible government, but his style was not suited to the democratic politics that began to develop in 1856."
     },
     {
       "id": "02-02-1876-1853be73",
@@ -1397,7 +1522,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The National League of Professional Baseball Clubs, known simply as the National League (NL), is the older of two leagues constituting Major League Baseball (MLB) in the United States and Canada, and the world's oldest extant professional team sports league. Founded on February 2, 1876, to replace the National Association of Professional Base Ball Players (NAPBBP) of 1871–1875 (often called simply the \"National Association\"), the NL is sometimes called the Senior Circuit, in contrast to MLB's other league, the American League, which was founded 25 years later and is called the \"Junior Circuit\". Each league has 15 teams.\n\nThe National League survived competition from various other professional baseball leagues during the late 19th century. Most did not last for more than a few seasons, with a handful of teams joining the NL once their leagues folded. The American League declared itself a second major league in 1901, and the AL and NL engaged in a \"baseball war\" during 1901 and 1902 before agreeing to a \"peace pact\" that recognized each other as legitimate \"major leagues\". As part of this agreement, the leagues agreed to respect player contracts, establish rules about relationships with minor league clubs, and allow their champions to meet in a \"World Series\" to decide the overall professional baseball championship."
     },
     {
       "id": "02-02-1873-f0330499",
@@ -1418,7 +1545,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Konstantin Hermann Karl Freiherr von Neurath (2 February 1873 – 14 August 1956) was a German politician, diplomat and convicted Nazi war criminal who served as Foreign Minister of Germany between 1932 and 1938.\n\nBorn to a Swabian noble family, Neurath began his diplomatic career in 1901. He fought in World War I and was awarded the Iron Cross for his service. After the war, Neurath served as minister to Denmark, ambassador to Italy and ambassador to Britain. In 1932, he was appointed Foreign Minister by Chancellor Franz von Papen, and he continued to hold the post under Adolf Hitler.\n\nIn the early years of the Nazi regime, Neurath was regarded as playing a key role in Hitler's foreign policy pursuits in undermining the Treaty of Versailles and in territorial expansion in the prelude to World War II. However, he was often averse to Hitler's aims for tactical, not necessarily ideological, reasons. That aversion eventually induced Hitler to replace Neurath in 1938 with the more compliant Joachim von Ribbentrop, a fervent Nazi. Neurath served as Reich Protector of Bohemia and Moravia between 1939 and 1943, but his authority was only nominal after September 1941."
     },
     {
       "id": "02-02-1870-91f01620",
@@ -1439,7 +1568,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Seitsemän veljestä (literally translated The Seven Brothers, or The Brothers Seven in Douglas Robinson's 2017 translation) is the first and only novel by Aleksis Kivi, the national author of Finland. It is widely regarded as the first significant novel written in Finnish and by a Finnish-speaking author, and is considered a real pioneer of Finnish realistic folklore. Some people still regard it as the greatest Finnish novel ever written, and in time it has even gained the status of a \"national novel of Finland\". The deep significance of the work for Finnish culture has even been quoted internationally, and in a BBC article by Lizzie Enfield, for example, which describes Kivi's Seitsemän veljestä as \"the book that shaped a Nordic identity.\"\n\nKivi began writing the work in the early 1860s and wrote it at least three times, but no manuscript has survived. The work was largely created while Kivi lived in Siuntio's Fanjunkars with Charlotta Lönnqvist. It was first published in 1870 in four volumes, but the publication of a one-volume novel did not happen until 1873, a year after the author's death."
     },
     {
       "id": "02-02-1869-a3642f7c",
@@ -1460,7 +1591,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Alexander Movsesi Atabekian (Armenian: Ալեքսանդր Մովսեսի Աթաբեկյան; 2 February 1869 – 5 December 1933) was an Armenian physician, publisher and anarchist communist.\n\nBorn in the region of Nagorno-Karabakh, he moved abroad to study medicine, enrolling in the University of Geneva in Switzerland. There he began working as a typesetter and became experienced in publishing while working on the journal Hunchak, the organ of the Social Democrat Hunchakian Party (SDHP). In 1890, he became a disciple of the Russian anarchist Peter Kropotkin and joined the anarchist movement. In Geneva, Atabekian established the Anarchist Library, which published several seminal anarchist texts in the Armenian and Russian languages, with the intention of smuggling them into the Russian Empire. He also made links with the nascent Armenian Revolutionary Federation (ARF), helping to set up publication of its newspaper Droshak in Geneva.\n\nHe pursued his medical studies to Paris, where he began publishing the journal Hamaink, the first anarchist periodical in the Armenian language. He wrote extensively about the oppression of Armenians by the Ottoman Empire and European countries and elaborated his vision for a social revolution in Armenia. He ceased publication after hearing news of the Hamidian massacres, after which he re-established connections with other anarchists within the ARF."
     },
     {
       "id": "02-02-1868-8ed8e8ac",
@@ -1481,7 +1614,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "The fall of Osaka Castle occurred between Imperial and Tokugawa shogunate forces during the Boshin War in Japan, where soon after the Battle of Toba–Fushimi, the Tokugawa-held Osaka Castle was captured by pro-Imperial \"Kangun\" forces on February 2, 1868."
     },
     {
       "id": "02-02-1861-d80fd351",
@@ -1502,7 +1637,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Solomon Robert Guggenheim (February 2, 1861 – November 3, 1949) was an American businessman in needlework, gold, silver, copper, and lead and an art collector. He is best known for establishing the Solomon R. Guggenheim Foundation and the Solomon R. Guggenheim Museum in New York City.\n\nGuggenheim was born into the wealthy Guggenheim family, and founded the Yukon Gold Company in Alaska, among other business interests. He began collecting art in the 1890s, and he retired from his business after World War I to pursue art collecting. He eventually focused on modern art under the guidance of artist Baroness Hilla von Rebay, creating an important collection by the 1930s and opened his first museum in 1939."
     },
     {
       "id": "02-02-1860-1145d675",
@@ -1523,7 +1660,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Curtis Guild Jr. (February 2, 1860 – April 6, 1915) was an American journalist, soldier, diplomat and politician from Massachusetts. He was the 43rd governor of Massachusetts, serving from 1906 to 1909. Prior to his election as governor, Guild served in the Massachusetts Volunteer Militia, seeing active duty in Cuba during the Spanish–American War. He was publisher of the Boston Commercial Bulletin, a trade publication started by his father.\n\nEducated at Harvard, where he became a close friend of Theodore Roosevelt, Guild was like Roosevelt, a progressive Republican, active in the party organization from 1881. During his tenure as governor, a number of social, labor, and government reforms were enacted. After leaving that office, he was considered a potential candidate for Vice President of the United States in 1908, and served for two years as United States Ambassador to Russia."
     },
     {
       "id": "02-02-1850-b5e94af1",
@@ -1544,7 +1683,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Brigham Young (June 1, 1801 – August 29, 1877) was an American religious leader and politician. He was the second president of the Church of Jesus Christ of Latter-day Saints (LDS Church) from 1847 until his death in 1877. He also served as the first governor of the Utah Territory from 1851 until his resignation in 1858.\n\nYoung was born in 1801 in Whitingham, Vermont, and raised in Upstate New York. After working as a painter and carpenter, he became a full-time LDS Church leader in 1835. Following a short period of service as a missionary, he moved to Missouri in 1838. Later that year, Missouri governor Lilburn Boggs signed the Mormon Extermination Order, and Young organized the migration of the Latter Day Saints from Missouri to Illinois, where he became an inaugural member of the Council of Fifty. In 1844, while he was traveling to gain support for Joseph Smith's presidential campaign, Smith was killed by a mob, igniting the Illinois Mormon War and triggering a succession crisis in the Latter Day Saint movement. After negotiating a ceasefire, Young was unanimously elected as the church's second president in 1847. During the Mormon exodus, Young led his followers west from Nauvoo, Illinois, via the Mormon Trail to the Salt Lake Valley. Once settled in Utah, he ordered the construction of numerous temples, including the Salt Lake Temple."
     },
     {
       "id": "02-02-1848-d50f17d9",
@@ -1565,7 +1706,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The Mexican–American War, also known in the United States as the Mexican War and in Mexico as the United States intervention in Mexico, (April 25, 1846 – February 2, 1848) was an invasion of Mexico by the United States. It followed the 1845 American annexation of Texas, which Mexico still considered its territory because it refused to recognize the Treaties of Velasco, signed by President Antonio López de Santa Anna after he was captured by the Texian Army during the 1836 Texas Revolution. The Republic of Texas was de facto an independent country, but most of its Anglo-American citizens who had moved from the United States to Texas after 1822 wanted to be annexed by the United States.\n\nSectional politics over slavery in the United States had previously prevented annexation because Texas would have been admitted as a slave state, upsetting the balance of power between Northern free states and Southern slave states. In the 1844 United States presidential election, Democrat James K. Polk was elected on a platform of expanding U.S. territory to Oregon, California (also Mexican territory), and Texas by any means, with the 1845 annexation of Texas furthering that goal. However, the boundary between Texas and Mexico was disputed, with the Republic of Texas and the U.S. asserting it to be the Rio Grande and Mexico claiming it to be the more northerly Nueces River."
     },
     {
       "id": "02-02-1814-26508d3f",
@@ -1586,7 +1729,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "The River Thames frost fairs were held on the tideway of the River Thames in London, England in some winters, starting at least as early as the late 7th century until the early 19th century. Most were held between the early 17th and early 19th centuries during the period known as the Little Ice Age, when the river froze over most often, though still infrequently. During that time the British winter was more severe than it is now, and the river was wider and slower, further impeded by the 19 piers of the medieval Old London Bridge which were removed in 1831.\n\nEven at its peak, in the mid-17th century, the Thames in London froze less often than modern legend sometimes suggests, never exceeding about one year in ten except for four winters between 1649 and 1666. From 1400 until the removal of the medieval London Bridge in 1831, there were 24 winters in which the Thames was recorded to have frozen over at London. The Thames freezes over more often upstream, beyond the reach of the tide, especially above the weirs, of which Teddington Lock is the lowest. The last great freeze of the higher Thames was in 1962–63.\n\nFrost fairs were a rare event even in the coldest parts of the Little Ice Age. Some of the recorded frost fairs were in 695, 1608, 1683–84, 1716, 1739–40, 1789, and 1814."
     },
     {
       "id": "02-02-1804-f52462b1",
@@ -1607,7 +1752,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "George Walton (c. 1749 – February 2, 1804) was a Founding Father of the United States who signed the United States Declaration of Independence while representing Georgia in the Continental Congress. Walton also served briefly as the second chief executive of Georgia in 1779 and was again named governor in 1789–1790. In 1795, he was appointed to the U.S. Senate, to complete the unexpired term of a senator who had resigned."
     },
     {
       "id": "02-02-1802-6514a9ff",
@@ -1628,7 +1775,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Welbore Ellis, 1st Baron Mendip, PC, FRS (15 December 1713 – 2 February 1802) was a British politician who represented Cricklade, Weymouth and Melcombe Regis, Aylesbury and Petersfield in the House of Commons of Great Britain from 1741 to 1794 when he was raised to the peerage as Baron Mendip. He held a number of political offices, including briefly serving as Secretary for the Colonies in 1782 during the American War of Independence."
     },
     {
       "id": "02-02-1797-1b6af3f5",
@@ -1649,7 +1798,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "The siege of Mantua lasted from 4 June 1796 to 2 February 1797 with a short break where French forces under the overall command of Napoleon Bonaparte besieged and blockaded a large Austrian garrison at Mantua for many months until it surrendered. The siege was the focal point of the Italian Campaign of 1796-1797, lasting the vast majority of the campaign and being the hinge point that would determine which side would control Northern Italy. The eventual surrender, together with the heavy losses incurred during four unsuccessful relief attempts, led to Napoleon invading Austria and convincing the Austrians to sue for peace in 1797. The siege occurred during the War of the First Coalition, which is part of the French Revolutionary Wars. Mantua, a city in the Lombardy region of Italy, lies on the Mincio River.\n\nAfter driving the Austrian army out of northwest and north-central Italy, the French invested the fortress of Mantua starting in early June 1796. In late July, a new Austrian commander, Dagobert Sigmund von Wurmser, led an army to the relief of Joseph Canto d'Irles's garrison from the north. Mantua was reached and the French were forced to abandon the siege. However, the Austrians were subsequently beaten in the battles of Lonato and Castiglione. Forced to retreat, Wurmser resupplied and reinforced the fortress with food and able-bodied troops."
     },
     {
       "id": "02-02-1786-ec2e964e",
@@ -1670,7 +1821,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Jacques Philippe Marie Binet (2 February 1786 – 12 May 1856) was a French mathematician, physicist and astronomer born in Rennes; he died in Paris, France, in 1856. He made significant contributions to number theory, and the mathematical foundations of matrix algebra which would later lead to important contributions by Cayley and others. In his memoir on the theory of the conjugate axis and of the moment of inertia of bodies he enumerated the principle now known as Binet's theorem. He is also recognized as the first to describe the rule for multiplying matrices in 1812, and Binet's formula expressing Fibonacci numbers in closed form is named in his honour, although the same result was known to Abraham de Moivre a century earlier."
     },
     {
       "id": "02-02-1782-04d464eb",
@@ -1691,7 +1844,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Marie Henri Daniel Gauthier, comte de Rigny (2 February 1782 – 6 November 1835) was the commander of the French squadron at the Battle of Navarino in the Greek War of Independence."
     },
     {
       "id": "02-02-1754-53c5d281",
@@ -1712,7 +1867,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Charles-Maurice de Talleyrand-Périgord (; French: [ʃaʁl mɔʁis də talʁɑ̃ peʁiɡɔʁ, moʁ-]; 2 February 1754 – 17 May 1838), 1st Prince of Benevento, then Prince of Talleyrand, was a French secularized clergyman, statesman, and leading diplomat. After studying theology, he became Agent-General of the Clergy in 1780. In 1789, just before the French Revolution, he became Bishop of Autun. He worked at the highest levels of successive French governments, most commonly as foreign minister or in some other diplomatic capacity. He served as the French representative to the Congress of Vienna. His career spanned the regimes of Louis XVI, the years of the French Revolution, Napoleon, Louis XVIII, Charles X, and Louis Philippe I. Those Talleyrand served often distrusted him but found him extremely useful. The name \"Talleyrand\" has become a byword for crafty and cynical diplomacy.\n\nTalleyrand was Napoleon's chief diplomat during the years when French military victories brought one European state after another under French hegemony. Most of the time, he worked for peace so as to consolidate France's gains. He succeeded in obtaining peace with Austria through the 1801 Treaty of Lunéville and with Britain in the 1802 Treaty of Amiens. He could not prevent the renewal of war in 1803 but by 1805 he opposed his emperor's renewed wars against Austria, Prussia, and Russia."
     },
     {
       "id": "02-02-1725-aff3c498",
@@ -1733,7 +1890,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Johann Sebastian Bach (31 March [O.S. 21 March] 1685 – 28 July 1750) was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music.\n\nThe Bach family had already produced several composers when Johann Sebastian was born in Eisenach, the youngest child of the city musician Johann Ambrosius Bach. After being orphaned at age 10, he lived for five years with his eldest brother, Johann Christoph, then continued his musical education in Lüneburg. In 1703, he returned to Thuringia, working as a musician for Protestant churches in Arnstadt and Mühlhausen."
     },
     {
       "id": "02-02-1709-f269e0cb",
@@ -1754,7 +1913,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Alexander Selkirk (1676 – 13 December 1721) was a Scottish privateer and Royal Navy officer who spent four years and four months as a castaway (1704–1709) after being marooned by his captain, initially at his request, on an uninhabited island in the South Pacific Ocean.\n\nSelkirk was an unruly youth and joined buccaneering voyages to the South Pacific during the War of the Spanish Succession. One such expedition was on Cinque Ports, captained by Thomas Stradling, under the overall command of William Dampier. Stradling's ship stopped to resupply at the uninhabited Juan Fernández Islands, west of South America, and Selkirk judged correctly that the craft was unseaworthy and asked to be left there. Selkirk's suspicions were soon justified, as Cinque Ports foundered near Malpelo Island 400 km (250 mi) from the coast of what is now Colombia.\n\nBy the time he was eventually rescued by the privateer Woodes Rogers, who was accompanied by Dampier, Selkirk had become adept at hunting and making use of the resources that he found on the island. His story of survival was widely publicized after his return and became one of the reputed sources of inspiration for the fictional character Robinson Crusoe of the English writer Daniel Defoe."
     },
     {
       "id": "02-02-1653-a1a44ba2",
@@ -1775,7 +1936,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "New Amsterdam was a 17th-century Dutch settlement established at the southern tip of Manhattan Island that served as the seat of the colonial government in New Netherland. The initial trading factory gave rise to the settlement around Fort Amsterdam. The fort was situated on the strategic southern tip of the island of Manhattan and was meant to defend the fur trade operations of the Dutch West India Company in the North River (Hudson River). In 1624, it became a provincial extension of the Dutch Republic and was designated as the capital of the province in 1625. New Amsterdam became a city when it received municipal rights on February 2, 1653.\n\nBy 1655, the population of New Netherland had grown to over 2,000 people, with a 1,500 majority residing in the city of New Amsterdam. By 1664, the population of New Netherland had risen to almost 9,000 people, 2,500 of whom lived in New Amsterdam, 1,000 lived near Fort Orange, and the remainder in other towns and villages.\n\nIn 1664, the English military seized control over New Amsterdam and renamed it New York after the Duke of York (later James II & VII). After the Second Anglo-Dutch War of 1665–67, England and the United Provinces of the Netherlands agreed to the status quo in the Treaty of Breda."
     },
     {
       "id": "02-02-1651-c9d5d4a6",
@@ -1796,7 +1959,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Major-General Sir William Phips (or Phipps; February 2, 1651 – February 18, 1695) was a treasure hunter, military officer, and colonial administrator from the New England Colonies. He was the first royally appointed governor of the Province of Massachusetts Bay, and the first native-born New Englander to be knighted. Phips was famous in his lifetime for recovering a large treasure from a sunken Spanish galleon but is perhaps best remembered today for establishing the court associated with the infamous Salem witch trials, which he grew unhappy with and was forced to prematurely disband after five months."
     },
     {
       "id": "02-02-1650-8b1d2f16",
@@ -1817,7 +1982,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Eleanor Gwyn (also spelled Gwynn, Gwynne, Gwin; 2 February 1650 – 14 November 1687) was an English stage actress and celebrity figure of the Restoration period. Praised by Samuel Pepys for her comic performances as one of the first actresses on the English stage, she became best known for being a longtime mistress of King Charles II of England.\n\nCalled \"pretty, witty Nell\" by Pepys, she has been regarded as a living embodiment of the spirit of Restoration England, and has come to be considered a folk heroine, with a story echoing the rags-to-royalty tale of Cinderella. Gwyn had two sons by King Charles: Charles Beauclerk (1670–1726) and James Beauclerk (1671–1680). Charles Beauclerk was created Earl of Burford and Duke of St Albans; Murray Beauclerk, 14th Duke of St Albans was her descendant."
     },
     {
       "id": "02-02-1645-cb156554",
@@ -1838,7 +2005,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "The Wars of the Three Kingdoms is the collective term for a series of conflicts fought between 1639 and 1653 in England, Scotland, and Ireland, then separate entities in a personal union under Charles I. They include the 1639 to 1640 Bishops' Wars, the First and Second English Civil Wars, the Irish Confederate Wars, the Cromwellian conquest of Ireland, and the Anglo-Scottish War of 1650–1652. They resulted in the execution of Charles I, the abolition of monarchy, and founding of the Commonwealth of England, a unitary state which controlled the British Isles until the Stuart Restoration in 1660.\n\nPolitical and religious conflict between Charles I and his opponents dated to the early years of his reign. While the vast majority supported the institution of monarchy, they disagreed on who held ultimate authority. Royalists generally argued political and religious bodies were subordinate to the king, while most of their Parliamentarian opponents backed a limited form of constitutional monarchy. This was worsened by differences over religion and religious freedom. Reformed Protestants such as the English Puritans and Scottish Covenanters opposed the changes Charles tried to impose on the Protestant state churches of England and Scotland."
     },
     {
       "id": "02-02-1594-3173cd52",
@@ -1859,7 +2028,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Giovanni Pierluigi da Palestrina (between 3 February 1525 and 2 February 1526 – 2 February 1594) was an Italian composer of late Renaissance music. The central representative of the Roman School, with Orlande de Lassus and Tomás Luis de Victoria, Palestrina is considered the leading composer of late 16th-century Europe. Palestrina was one of the few Renaissance composers never entirely forgotten, but it was the so-called \"Palestrinian style\" of counterpoint—especially as codified by Johann Joseph Fux—rather than his individual compositions that exerted the greatest influence.\n\nBorn in the town of Palestrina in the Papal States, Palestrina moved to Rome as a child and underwent musical studies there. In 1551, Pope Julius III appointed him maestro di cappella of the Cappella Giulia at St. Peter's Basilica. He left the post four years later, unable to continue as a layman under the papacy of Paul IV, and held similar positions at St. John Lateran and Santa Maria Maggiore in the following decade. Palestrina returned to the Cappella Giulia in 1571 and remained at St Peter's until his death in 1594.\n\nPrimarily known for his masses and motets, which number over 105 and 250 respectively, Palestrina had a long-lasting influence on the development of church and secular music in Europe, especially on the development of counterpoint."
     },
     {
       "id": "02-02-1536-87800e2a",
@@ -1880,7 +2051,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Pedro de Mendoza (c. 1487 – 23 June 1537) was a Spanish conquistador, soldier and explorer, the first adelantado of New Andalusia, and the founder of Buenos Aires."
     },
     {
       "id": "02-02-1517-24ada496",
@@ -1901,7 +2074,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Gotthard Kettler, Duke of Courland (also Godert or Ketteler; German: Gotthard Kettler, Herzog von Kurland; Latvian: Gothards Ketlers; Latin: Gothardus, etc.; 2 February 1517 – 17 May 1587) was the last Master of the Livonian Order from 1559 to 1561 and the first Duke of Courland and Semigallia from 1561 to 1587."
     },
     {
       "id": "02-02-1461-b6a0f1d5",
@@ -1922,7 +2097,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "The Battle of Mortimer's Cross was fought on 2 February, 1461 near Kingsland, Herefordshire (between Leominster and Leintwardine, by the River Lugg), not far from the Welsh border. It was a major battle of the Wars of the Roses. The opposing forces consisted of, on one side, an army led by Jasper Tudor and his father, Owen Tudor, as well as nobles loyal to King Henry VI of the House of Lancaster, his wife, Margaret of Anjou, and their seven-year-old son, Edward, Prince of Wales. On the other side, was the army of Edward, Earl of March. Some sources say it was fought on 3 February, and the exact location has been the subject of some speculation."
     },
     {
       "id": "02-02-1347-6816a3b3",
@@ -1943,7 +2120,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Anna of Savoy, born Giovanna (1306–1365), was a Byzantine Empress consort, as the second spouse of Andronikos III Palaiologos. She served as regent, with the titles augusta and autokratorissa, during the minority of her son John V Palaiologos from 1341 until 1347, and later ruled Thessalonica autonomously from 1351. In Byzantium, she was known as Anna Palaiologina, owing to her marriage to Andronikos."
     },
     {
       "id": "02-02-1207-15acaf1d",
@@ -1964,7 +2143,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Terra Mariana (Medieval Latin for 'Land of Mary') was the formal name for Medieval Livonia or Old Livonia. It was formed in the aftermath of the Livonian Crusade, and its territories were composed of present-day Estonia and Latvia. It was established on 2 February 1207, as a principality of the Holy Roman Empire, and lost this status in 1215 when Pope Innocent III proclaimed it as directly subject to the Holy See.\n\nThe papal legate William of Modena divided Terra Mariana into feudal principalities: the Duchy of Estonia (dominum directum to the king of Denmark); the Archbishopric of Riga; the Bishopric of Courland; the Bishopric of Dorpat; the Bishopric of Ösel–Wiek; and territories under the military administration of the Livonian Brothers of the Sword. After the 1236 Battle of Saule, the surviving members of the Brothers merged in 1237 with the Teutonic Order of Prussia and became known as the Livonian Order. In 1346 the Livonian Order bought the Duchy of Estonia from Denmark.\n\nThroughout the existence of medieval Livonia there was a constant struggle over supremacy, between the lands ruled by the Church, the Order, the secular German nobility, and the citizens of the Hanseatic towns of Riga and Reval."
     },
     {
       "id": "02-02-1141-bb30d851",
@@ -1985,7 +2166,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "The Battle of Lincoln, or the First Battle of Lincoln, occurred on 2 February 1141 in Lincoln, England between King Stephen of England and forces loyal to Empress Matilda. Stephen was captured during the battle, imprisoned, and effectively deposed while Matilda ruled for a short time."
     },
     {
       "id": "02-02-1032-4b9b4c26",
@@ -2006,7 +2189,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Conrad II (German: Konrad II, c. 990 – 4 June 1039), also known as Conrad the Elder and Conrad the Salic, was the emperor of the Holy Roman Empire from 1027 until his death in 1039. The first of a succession of four Salian emperors, who reigned for one century until 1125, Conrad ruled the kingdoms of Germany (from 1024), Italy (from 1026) and Burgundy (from 1033).\n\nThe son of Franconian count Henry of Speyer (also Henry of Worms) and Adelaide of Metz of the Matfriding dynasty, that had ruled the Duchy of Lorraine from 959 until 972, Conrad inherited the titles of count of Speyer and Worms during childhood after his father had died around the year 990, two major towns near each other on the Rhine. He extended his influence beyond his inherited lands, as he came into favour of the princes of the kingdom. When the imperial dynastic line was left without a successor after Emperor Henry II's death in 1024, on 4 September an assembly of the imperial princes appointed the 34-year-old Conrad king (Rex romanorum). He was the great-great grandson of Otto the Great.\n\nConrad II adopted many aspects of his Ottonian predecessor Henry II regarding the role and organisation of the Church as well as general rulership practices, which in turn had been associated with Charlemagne."
     },
     {
       "id": "02-02-880-5f7a08ee",
@@ -2027,7 +2212,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "The Battle of Lüneburg Heath (also called the Battle of Ebstorf) was a conflict between the army of King Louis the Younger and the Norse Great Heathen Army fought on 2 February 880 CE, at Lüneburg Heath in today's Lower Saxony.\n\nFollowing defeat by Alfred the Great at the Battle of Edington, the Norse Great Heathen Army moved from England to pillage the Duchy of Saxony. The army of Louis met the Norsemen at Lüneburg Heath. The Saxons were routed in a snowstorm, with the army being destroyed or captured.\n\nKnown combatants include Marquard of Hildesheim, Theodoric of Minden, Lothar I, Count of Stade, an unidentified count named \"Bardonum\" and Bruno, Duke of East Saxony who, according to the chronicles Annales Fuldenses and the Gesta Francorum, drowned in a river during the Saxon retreat. Those killed were recognized by the Catholic Church as the Martyrs of Ebsdorf, whose feast day is 2 February."
     },
     {
       "id": "02-02-506-4ff7b046",
@@ -2048,7 +2235,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Alaric II (reconstructed Gothic: *𐌰𐌻𐌰𐍂𐌴𐌹𐌺𐍃, romanized: *Alarīks, lit. 'ruler of all'; Latin: Alaricus; c. 458/466 – August 507) was the King of the Visigoths from 484 until his death. He succeeded his father Euric as King of the Visigoths in Toulouse on 28 December 484; he was the great-grandson of the more famous Alaric I, who sacked Rome in 410. He established his capital at Aire-sur-l'Adour (Vicus Julii) in Aquitaine. His dominions included not only the majority of Hispania but also Gallia Aquitania and the greater part of Gallia Narbonensis."
     },
     {
       "id": "02-02-0-67403654",
@@ -2063,7 +2252,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "All official holidays in Estonia are established by acts of Parliament."
     },
     {
       "id": "02-02-0-81fe0059",
@@ -2083,7 +2274,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Adalbert I of Ostrevent (died 652) was a 7th-century Frankish nobleman of the court of King Clovis II of France. He is recognized as a saint, and is commemorated on both 2 February (his martyrdom) and 2 May (translation of his relics to Douai in 1221)."
     },
     {
       "id": "02-02-0-7612065c",
@@ -2103,7 +2296,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Groundhog Day (Pennsylvania German: Grund'sau dåk, Grundsaudaag, Grundsow Dawg, Murmeltiertag; Canadian French: Journée de la marmotte; Lunenburg, Nova Scotia: Daks Day) is a tradition observed regionally in the United States and Canada on February 2 of every year. It derives from the Pennsylvania Dutch superstition that if a groundhog emerges from its burrow on this day and sees its shadow, it will retreat to its den and winter will go on for six more weeks; if it does not see its shadow, spring will arrive early. In 2026, the shadow was seen by Punxsutawney Phil, auguring six more weeks of winter.\n\nWhile the tradition remains popular in the 21st century, studies have found no consistent association between a groundhog seeing its shadow and the subsequent arrival time of spring-like weather. The weather lore was brought from German-speaking areas where the badger (German: Dachs) is the forecasting animal, while in Hungary for example the bear serves the same purpose, and badgers were only watched when bears were not around. It is related to the lore that clear weather on the Christian festival of Candlemas predicts a prolonged winter.\n\nThe Groundhog Day ceremony held at Punxsutawney in western Pennsylvania, centering on a groundhog named Punxsutawney Phil, has become the most frequently attended ceremony."
     },
     {
       "id": "02-02-0-43f765e1",
@@ -2123,7 +2318,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "The Days of Military Honour (Russian: Дни воинской славы, dni voinskoy slavy) are special memorable dates in the Russian Armed Forces dedicated to the most outstanding victories won by Russia. Some of these dates are state holidays but the majority of them are celebrated purely in the armed forces, while 7 November is marked by parades in Moscow and Samara."
     },
     {
       "id": "02-02-0-f26a58f8",
@@ -2143,7 +2340,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "World Wetlands Day is an environmentally related celebration which dates back to the year 1971 when several environmentalists gathered to reaffirm protection and love for wetlands, which are water ecosystems containing plant life and other organisms that bring ecological health in abundance to not only water bodies but environments as a whole. The World Wetlands Secretary Department is originally from Gland, Switzerland. The adoption of the Ramsar convention in the Iranian city of Ramsar occurred on February 2, 1971.\n\nWorld Wetlands Day is celebrated on the second day of February every year, though it was not celebrated until 1997. This day serves to highlight the influence and positive production that wetlands have had on the world and brings communities together for the benefit of Mother Nature. This day also raises global awareness of wetlands' significant role not only for people but for the planet. Community protectors and environmental enthusiasts all come together on this day to celebrate their love for nature through celebration, which recognises what wetlands have done for not only humans, but all sorts of organisms in the world.\n\nOver time, human construction has led to various ecological problems affecting wetlands. Overpopulation and construction has led to a decrease in environmental conservation."
     }
   ]
 }

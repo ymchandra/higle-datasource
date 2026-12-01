@@ -1,7 +1,7 @@
 {
   "date": "12-03",
   "display_date": "December 3",
-  "last_updated": "2026-11-24T11:20:41Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -133,7 +133,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43
     },
     {
       "id": "12-03-2014-52b4bb8a",
@@ -154,7 +155,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The Japan Aerospace Exploration Agency (JAXA) is the operator of the Japanese space program and Japan's national aeronautics research agency. It was formed in 2003 through the merger of the Institute of Space and Astronautical Science, the National Aerospace Laboratory of Japan, and the National Space Development Agency of Japan.\n\nJAXA has conducted missions including the SELENE lunar orbiter, the SLIM lunar lander and rovers, and the Hayabusa asteroid missions. Hayabusa returned samples from an asteroid in 2010, while Hayabusa2 deployed rovers on an asteroid surface. Akatsuki studied Venus from orbit between 2015 and 2024. IKAROS tested solar sail propulsion in interplanetary space. BepiColombo, launched jointly with the European Space Agency in 2018, is a mission to Mercury. Martian Moons eXploration was launched in October 2026 and is planned to return samples from Mars' moon, Phobos.\n\nJAXA operates the H3, a medium-lift launch vehicle, from Tanegashima Space Center and the Epsilon S, a small-lift launch vehicle, from Uchinoura Space Center. JAXA is one of five space agencies participating in the International Space Station (ISS) program. It developed Kibō, the station's largest module, and since 2009 has regularly resupplied the ISS using the HTV and later HTV-X cargo spacecraft."
     },
     {
       "id": "12-03-2014-f011afa4",
@@ -175,7 +178,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33
     },
     {
       "id": "12-03-2012-b3ebadb8",
@@ -196,7 +200,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50
     },
     {
       "id": "12-03-2009-fcbdbb99",
@@ -217,7 +222,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12
     },
     {
       "id": "12-03-2007-1973a70b",
@@ -238,7 +244,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "12-03-2005-e1ad837b",
@@ -254,7 +261,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-03-2004-7930f775",
@@ -275,7 +283,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62
     },
     {
       "id": "12-03-2003-9cd48dd9",
@@ -291,7 +300,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47
     },
     {
       "id": "12-03-1999-05b92a7c",
@@ -312,7 +322,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88
     },
     {
       "id": "12-03-1999-24aa403f",
@@ -333,7 +344,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The National Aeronautics and Space Administration (NASA) is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space. Headquartered in Washington, D.C., NASA operates ten field centers across the US and is organized into three mission directorates: Human Spaceflight, Research and Technology, and Science. Established in 1958 amid the Space Race, NASA succeeded the National Advisory Committee for Aeronautics (NACA) to give the US space program a distinct civilian orientation focused on peaceful applications. Since then, it has led most American spaceflight programs, including Project Mercury, Project Gemini, the Apollo program, Skylab, the Space Shuttle, the International Space Station (ISS), and the ongoing multinational Artemis program.\n\nNASA maintains extensive ground and communications infrastructure, including the Deep Space Network and the Near Earth Network. Its science programs focus on Earth observation through the Earth Observing System, heliophysics research, Solar System exploration with robotic missions such as New Horizons and the Perseverance rover, and astrophysics investigations using space-based observatories including the James Webb Space Telescope and the Hubble Space Telescope. The Launch Services Program oversees operations for uncrewed launches."
     },
     {
       "id": "12-03-1999-06e5fdbd",
@@ -354,7 +367,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9
     },
     {
       "id": "12-03-1997-dbaf42bf",
@@ -375,7 +389,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97
     },
     {
       "id": "12-03-1995-f3d59f49",
@@ -391,7 +406,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21
     },
     {
       "id": "12-03-1994-c533dad7",
@@ -412,7 +428,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Taiwan, officially the Republic of China (ROC), is a country in East Asia. The main island of Taiwan, formerly known as Formosa, lies between the East and South China Seas in the northwestern Pacific Ocean, with the People's Republic of China (PRC) to the northwest, Japan to the northeast, and the Philippines to the south. It has an area of 35,808 square kilometers (13,826 square miles), with mountain ranges dominating the eastern two-thirds and plains in the western third, where its highly urbanized population is concentrated. The combined territories under ROC control consist of 168 islands in total covering 36,193 square kilometers (13,974 square miles). The largest metropolitan area is formed by Taipei (the capital), New Taipei City, and Keelung. With around 23.9 million inhabitants, Taiwan is among the most densely populated countries.\n\nTaiwan has been settled for at least 25,000 years. Ancestors of Taiwanese indigenous peoples settled the island around 6,000 years ago. In the 17th century, large-scale Han Chinese immigration began under Dutch colonial rule and continued under the Kingdom of Tungning, the first predominantly Han Chinese state in Taiwanese history. The island was annexed in 1683 by the Qing dynasty and ceded to the Empire of Japan in 1895."
     },
     {
       "id": "12-03-1993-4bd96945",
@@ -433,7 +451,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34
     },
     {
       "id": "12-03-1992-7a5bb1a3",
@@ -449,7 +468,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13
     },
     {
       "id": "12-03-1992-8b69404a",
@@ -470,7 +490,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "An oil tanker, also known as a petroleum tanker, is a ship designed for the bulk transport of oil or its products. There are two basic types of oil tankers: crude tankers and product tankers. Crude tankers move large quantities of unrefined crude oil from its point of extraction to refineries. Product tankers, generally much smaller, are designed to move refined products from refineries to points near consuming markets.\n\nOil tankers are often classified by their size as well as their occupation. The size classes range from inland or coastal tankers of a few thousand metric tons of deadweight (DWT) to ultra-large crude carriers (ULCCs) of 550,000 DWT. Tankers move approximately 2.0 billion metric tons (2.2 billion short tons) of oil every year. Second only to pipelines in terms of efficiency, the average cost of transport of crude oil by tanker amounts to only US$5 to $8 per cubic metre ($0.02 to $0.03 per US gallon).\n\nSome specialized types of oil tankers have evolved. One of these is the naval replenishment oiler, a tanker which can fuel a moving vessel. Combination ore-bulk-oil carriers and permanently moored floating storage units are two other variations on the standard oil tanker design. Oil tankers have been involved in a number of damaging and high-profile oil spills."
     },
     {
       "id": "12-03-1989-ba6fa41b",
@@ -491,7 +513,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50
     },
     {
       "id": "12-03-1989-416852b5",
@@ -507,7 +530,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Connie Barriot Gay (August 22, 1914 – December 3, 1989) was an American music entrepreneur who is renowned as a \"founding father\" and \"major force\" in country music. He is credited with coining the country music genre, which had previously been called hillbilly music. Gay was the founding president of the Country Music Association (CMA) and co-founder of the Country Music Hall of Fame and Museum. The CMA established the Connie B. Gay Award to recognize outstanding service to the CMA by a member not serving on the board of directors.\n\nGay leveraged his musical insight into a profitable empire that extended his legacy into the modern era. He was responsible for discovering some of the talent that now resides in the Hall of Fame, and was himself inducted in 1980, for significant contributions as a music executive."
     },
     {
       "id": "12-03-1984-7959cf3f",
@@ -528,7 +553,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "12-03-1984-10000154",
@@ -549,7 +575,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-03-1982-e112cf51",
@@ -570,7 +597,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54
     },
     {
       "id": "12-03-1981-c0a09bb0",
@@ -591,7 +619,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36
     },
     {
       "id": "12-03-1980-0212a165",
@@ -612,7 +641,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91
     },
     {
       "id": "12-03-1979-4c28a16a",
@@ -633,7 +663,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Cincinnati (SIN-sin-AT-ee; colloquially nicknamed Cincy) is the most populous city in Hamilton County, Ohio, United States, and its county seat. It is located along the Ohio River across from its confluence with the Licking River in Kentucky. Cincinnati is the third-most populous city in Ohio (after Columbus and Cleveland), and the 66th-most populous city in the U.S., with a population of 309,317 at the 2020 census. The city serves as the economic and cultural hub of the tri-state Cincinnati metropolitan area, Ohio's most populous metropolitan area and the nation's 30th-largest, at over 2.3 million residents.\n\nSettled in 1788, Cincinnati was among the top 10 U.S. cities by population throughout much of the 19th century. Located at the crossroads of the Northern and Southern United States, the city developed as an inland port for cargo shipping by steamboats; this location also made it a hub of Underground Railroad activity. Although it had fewer immigrants and thus less influence from Europe than major East Coast cities in the same period, it received a significant number of German-speaking immigrants, who founded many of the city's early cultural institutions. Cincinnati later developed a manufacturing industrial economy as railroads displaced river traffic in the 20th century."
     },
     {
       "id": "12-03-1979-83fdc6da",
@@ -649,7 +681,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Iranian Revolution, also known as the Islamic Revolution, culminated in the overthrow of the Pahlavi dynasty in 1979. The revolution led to the replacement of the Imperial State of Iran by the Islamic Republic of Iran, as the monarchical government of Shah Mohammad Reza Pahlavi was superseded by Ruhollah Khomeini, an Islamist cleric who had headed one of the rebel factions, and became the country’s supreme leader.The ousting of Mohammad Reza Pahlavi, the last Shah of Iran, formally marked the end of Iran's historical monarchy.\n\nIn 1953, the CIA and MI6-backed 1953 Iranian coup d'état overthrew Iran's prime minister, Mohammad Mossadegh, who had nationalized the Anglo-Persian Oil Company. The coup reinstated Mohammad Reza Pahlavi as an absolute monarch and significantly increased the level of influence of the United States over Iran.\n\nIn 1963, the Shah had launched the White Revolution, a top-down modernization and land reform program that alienated many sectors of society, especially the clergy. Khomeini emerged as a vocal critic and was exiled in 1964. However, as ideological tensions persisted between Pahlavi and Khomeini, anti-government demonstrations began in October 1977, developing into a campaign of civil resistance that included communists, socialists, and Islamists. Mass protests were underway."
     },
     {
       "id": "12-03-1973-68e4da8b",
@@ -670,7 +704,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57
     },
     {
       "id": "12-03-1973-e14dd80b",
@@ -691,7 +726,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "12-03-1972-b206002c",
@@ -707,7 +743,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-03-1971-d4d7fbca",
@@ -723,7 +760,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83
     },
     {
       "id": "12-03-1967-ee098e5b",
@@ -744,7 +782,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64
     },
     {
       "id": "12-03-1967-5a0b302e",
@@ -765,7 +804,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-03-1965-50bc3edc",
@@ -786,7 +826,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Soviet Union, officially the Union of Soviet Socialist Republics (USSR), was a transcontinental country that spanned much of Northern Eurasia from its formation in 1922 until its dissolution in 1991. It was the world's third-most populous country, the largest by area, and bordered twelve other countries. As a diverse multinational state, it was organized as a federal union of national republics, with the largest and most populous being the Russian Soviet Federative Socialist Republic (SFSR). The world's flagship communist state, it was governed by the Communist Party under Marxism–Leninism, through soviet councils. The Soviet economy was also centrally planned. Its capital and largest city was Moscow.\n\nThe Soviet Union's roots lay in the October Revolution of 1917. It was the new government, led by Vladimir Lenin, established the Russian SFSR, and being the world's first constitutionally communist state. Following the Russian Revolution, and the Bolshevik victory in the Russian Civil War, the Russian SFSR and its subordinate republics were merged into the Soviet Union in 1922. Following Lenin's death in 1924, a six-year power struggle saw Joseph Stalin emerge as the country's undisputed personalist ruler. He initiated rapid industrialization and forced collectivization that led to significant growth, but contributed to a devastating famine in the 1930s that killed millions."
     },
     {
       "id": "12-03-1960-8daadaca",
@@ -802,7 +844,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62
     },
     {
       "id": "12-03-1959-4eee8287",
@@ -823,7 +866,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "12-03-1956-e8faa570",
@@ -839,7 +883,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59
     },
     {
       "id": "12-03-1956-f6e7bedc",
@@ -860,7 +905,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60
     },
     {
       "id": "12-03-1956-0561329f",
@@ -881,7 +927,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38
     },
     {
       "id": "12-03-1954-2aa760a8",
@@ -902,7 +949,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44
     },
     {
       "id": "12-03-1949-0df6c2a8",
@@ -923,7 +971,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Maria Alekseyevna Ouspenskaya (Russian: Мария Алексеевна Успенская; 29 July 1876 – 3 December 1949) was a Russian actress and acting teacher. She achieved success as a stage actress as a young woman in Russia, and as an older woman in Hollywood films. She was twice nominated for the Academy Award for Best Supporting Actress for Dodsworth (1936) and Love Affair (1939). Ouspenskaya is the first Russian actress to be nominated for an Oscar."
     },
     {
       "id": "12-03-1944-b278c8d4",
@@ -944,7 +994,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The Greek Civil War took place from 1946 to 1949. The conflict, which erupted shortly after the end of World War II, consisted of a Communist-led uprising against the established government of the Kingdom of Greece. The rebels declared a people's republic, the Provisional Democratic Government of Greece, which was governed by the Communist Party of Greece (KKE) and its military branch, the Democratic Army of Greece (DSE). The rebels were supported by Albania and Yugoslavia. With the support of the United Kingdom and the United States, the Greek royal government forces ultimately prevailed.\n\nThe war had its roots in divisions within Greece during World War II between the left-wing Communist-dominated resistance organisation, the EAM-ELAS, and loosely-allied anti-communist resistance forces. After the December events in late 1944 and the violence preceding the 1946 elections and referendum, the division escalated into a major civil war between the Greek state and the Communists. The DSE, despite a transition to conventional warfare in 1947 and military victories, was defeated by the Hellenic Army, under the command of Marshal Alexandros Papagos in its final stages. It was noted for the scale of war crimes, including massacres and child abductions, committed by both factions during the war, and its high casualty rate."
     },
     {
       "id": "12-03-1943-d3e0668b",
@@ -965,7 +1017,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13
     },
     {
       "id": "12-03-1938-16cff615",
@@ -986,7 +1039,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Nazi Germany, officially the German Reich and later the Greater German Reich, was the German state between 1933 and 1945, when Adolf Hitler and the Nazi Party controlled the country, transforming it into a totalitarian dictatorship. The Third Reich, meaning \"Third Empire\", was the Nazi claim that Nazi Germany was the successor to the Holy Roman Empire (800–1806) and the German Empire (1871–1918); the Nazis called it the Thousand-Year Reich, but it ended just 12 years later in May 1945, when the Allies defeated Germany and entered Berlin, ending World War II in Europe.\n\nAfter Hitler was appointed Chancellor of Germany in 1933, the Nazi Party began to eliminate political opposition and consolidate power. A 1934 referendum confirmed Hitler as sole Führer (leader). Power was centralised in Hitler's person, and his word became the highest law. The government was not a coordinated, cooperating body, but rather a collection of factions struggling to amass power. To address the Great Depression, the Nazis used heavy military spending, extensive public works projects, including the Autobahnen (motorways), and a massive secret rearmament programme, forming the Wehrmacht (armed forces), all financed by deficit spending. The return to economic stability and end of mass unemployment boosted the regime's popularity."
     },
     {
       "id": "12-03-1937-77c43544",
@@ -1007,7 +1062,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "William Bispham Propsting, CMG (4 June 1861 – 3 December 1937) was an Australian lawyer and politician. He served as premier of Tasmania from 1903 to 1904. He was a member of the parliament of Tasmania for over 35 years and also served terms as Attorney-General of Tasmania and president of the Tasmanian Legislative Council."
     },
     {
       "id": "12-03-1933-e42a40c0",
@@ -1028,7 +1085,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46
     },
     {
       "id": "12-03-1930-a47b5b72",
@@ -1049,7 +1107,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Raul Maravilla Gonzalez (December 3, 1930 – September 7, 2014) was the Chief Presidential Legal Counsel and was the Secretary of Justice of the Philippines."
     },
     {
       "id": "12-03-1929-71a646f1",
@@ -1070,7 +1130,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Herbert Clark Hoover (August 10, 1874 – October 20, 1964) was the 31st president of the United States from 1929 to 1933. A member of the Republican Party, his presidency was dominated by the Great Depression, and his ineffectual response to the growing economic crisis made him widely unpopular. He lost reelection to Democratic nominee Franklin D. Roosevelt in 1932.\n\nIn 1895, Hoover became one of the first graduates of the new Stanford University. He took a position with a London-based mining company working in Australia and China. Hoover rapidly became a wealthy mining engineer and businessman. In 1914, during World War I, he organized and headed the Commission for Relief in Belgium, an international organization that provided food to occupied Belgium. When the U.S. entered the war in 1917, President Woodrow Wilson appointed Hoover to lead the United States Food Administration. He became famous as his country's \"food dictator\". After the war, Hoover led the American Relief Administration, which fed starving millions in Central and Eastern Europe, especially Russia. His wartime service made him a favorite of many progressives, and he unsuccessfully sought the Republican nomination in the 1920 United States presidential election.\n\nHoover served as Secretary of Commerce under presidents Warren G. Harding and Calvin Coolidge."
     },
     {
       "id": "12-03-1928-d6792136",
@@ -1091,7 +1153,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Muhammad Habibur Rahman (3 December 1928 – 11 January 2014) was a Bangladeshi jurist and statesman who served as Chief Justice of Bangladesh in 1995. He was chief adviser of the 1996 caretaker government that oversaw the June 1996 Bangladeshi general election. He was a faculty member at the Department of Law, University of Rajshahi and University of Dhaka. Besides being a language activist, an advocate of the Bengali language, he wrote extensively and published eight books on the subject. He played a significant role in implementing Bengali in the Supreme Court of Bangladesh. He wrote Jathashabdo (1974), the first thesaurus in the Bengali language.\n\nHabibur Rahman was awarded the Bangla Academy Literary Award in 1984 and the Ekushey Padak in 2007 by the government of Bangladesh. He was a Fellow of the Bangla Academy, the Asiatic Society of Bangladesh, and Worcester College, Oxford."
     },
     {
       "id": "12-03-1928-f291c0bc",
@@ -1112,7 +1176,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Thomas Michael Foglietta (December 3, 1928 – November 13, 2004) was an American politician and diplomat. He represented Pennsylvania in the House of Representatives from 1981 to 1997, and later served as United States Ambassador to Italy from December 1997 to October 2001."
     },
     {
       "id": "12-03-1925-6d37707b",
@@ -1133,7 +1199,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Irish Free State (6 December 1922 – 29 December 1937), also known by its Irish name Saorstát Éireann, was the Irish state established in December 1922 under the Anglo-Irish Treaty of December 1921, initially as a Dominion. The treaty ended the three-year Irish War of Independence between the forces of the Irish Republic—the Irish Republican Army (IRA)—and British Crown forces.\n\nAs per the 6 December 1922 Constitution of the Irish Free State, the new state was called the Irish Free State and became a Dominion of the British Empire. It comprised 26 of the 32 counties of Ireland. Northern Ireland, which was made up of the remaining six counties, exercised its right under the Treaty to opt out of the new state. The Free State government consisted of the governor-general—the representative of the king—and the Executive Council (cabinet), which replaced both the revolutionary Dáil Government and the Provisional Government set up under the Treaty. W. T. Cosgrave, who had led both of these administrations since August 1922, became the first president of the Executive Council (prime minister). The Oireachtas or legislature consisted of Dáil Éireann (the lower house) and Seanad Éireann (the upper house), also known as the Senate. Members of the Dáil were required to take an Oath of Allegiance to the Constitution of the Free State and to declare fidelity to the king."
     },
     {
       "id": "12-03-1924-cd2969f8",
@@ -1154,7 +1222,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "John Warner Backus (December 3, 1924 – March 17, 2007) was an American computer scientist. He led the team that invented and implemented FORTRAN, the first widely used high-level programming language, and was the inventor of the Backus–Naur form (BNF), a widely used notation to define syntaxes of formal languages."
     },
     {
       "id": "12-03-1920-3d2866ba",
@@ -1175,7 +1245,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64
     },
     {
       "id": "12-03-1919-684490c9",
@@ -1196,7 +1267,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "The Quebec Bridge (French: pont de Québec) is a road, rail, and pedestrian bridge across the lower Saint Lawrence River between Sainte-Foy (a former suburb that in 2002 became the arrondissement Sainte-Foy–Sillery–Cap-Rouge in Quebec City) and Lévis, in Quebec, Canada. The project failed twice during its construction, in 1907 and 1916, at the cost of 88 lives and additional people injured. The bridge eventually opened in 1919.\n\nThe Quebec Bridge is a riveted-steel truss structure and is 987 metres (3,238 feet) long, 29 metres (95 ft) wide, and 104 metres (341 ft) high. Cantilever arms 177 metres (581 ft) long support a 195-metre (640 ft) central structure, for a total span of 549 metres (1,801 ft), still the longest cantilever bridge span in the world. (It was the all-categories longest span in the world until the Ambassador Bridge was completed in 1929.) It is the easternmost (farthest downstream) complete crossing of the Saint Lawrence River.\n\nThe bridge accommodates three highway lanes (there were none until 1929, when one was added; another was added in 1949 and a third in 1993), one rail line (two until 1949), and a pedestrian walkway (originally two). At one time, it also carried a streetcar line. From 1993 until 2024, it was owned by the Canadian National Railway, before it was purchased by the Government of Canada for a symbolic $1."
     },
     {
       "id": "12-03-1918-5584298a",
@@ -1217,7 +1290,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57
     },
     {
       "id": "12-03-1912-2522491f",
@@ -1238,7 +1312,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "The Tsardom of Bulgaria, also known as the Third Bulgarian Tsardom, commonly known in English as the Kingdom of Bulgaria, or simply Bulgaria, was a constitutional monarchy in Southeastern Europe, which was established on 5 October [O.S. 22 September] 1908, when the Bulgarian state was raised from a principality to a tsardom.\n\nPrince Ferdinand, founder of the royal family, was crowned as tsar at the Declaration of Independence, mainly because of his military plans and for seeking options for unification of all lands in the Balkans region with an ethnic Bulgarian majority (lands that had been seized from Bulgaria and given to the Ottoman Empire in the Treaty of Berlin). He and his successors were reckoned as kings internationally.\n\nThe state was frequently at war throughout its existence, lending to its nickname as \"the Balkan Prussia\". For several years, Bulgaria mobilized an army of more than 1 million people from its population of about 5 million, and in the 1910s it engaged in three wars – the First and Second Balkan Wars, and the First World War. Following the First World War the Bulgarian army was disbanded and forbidden to exist by the Allied Powers, and all plans for national unification of the Bulgarian lands failed."
     },
     {
       "id": "12-03-1912-34ea846d",
@@ -1259,7 +1335,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Prudente José de Morais Barros (4 October 1841 – 3 December 1902) was a Brazilian lawyer and politician who served as the third president of Brazil from 1894 to 1898. Morais was elected in 1894, being the first civilian president of the country, the first to be elected by direct popular ballot under the permanent provisions of Brazil's 1891 Constitution, and the first to serve a full term. Before his presidency he served as president (governor) of the state of São Paulo and president of the Senate from 1891 to 1894. He was also president of the Constituent Assembly that drafted and enacted the 1891 Constitution.\n\nMorais was born in Itu, São Paulo, in 1841. His father, José Marcelino de Barros, was murdered by a slave when Prudente was three years old. Raised in Piracicaba after his mother's remarriage to major Caetano José Gomes Carneiro, Morais graduated from the Faculty of Law of São Paulo in 1863. Returning to Piracicaba, he established a law firm and soon joined the Liberal Party, serving as a municipal councilor and later as provincial deputy. In the 1870s he joined the Republican cause, taking part in the foundation of the Republican Party of São Paulo and becoming one of the most prominent leaders of the republican propaganda in São Paulo."
     },
     {
       "id": "12-03-1911-0ba3fe01",
@@ -1280,7 +1358,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73
     },
     {
       "id": "12-03-1910-516c92e2",
@@ -1301,7 +1380,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51
     },
     {
       "id": "12-03-1910-d146656b",
@@ -1322,7 +1402,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Mary Morse Baker Eddy (née Baker; July 16, 1821 – December 3, 1910) was an American religious leader and author, who in 1879 founded The Church of Christ, Scientist, the Mother Church of the Christian Science movement. She also founded The Christian Science Monitor in 1908, and three religious magazines: the Christian Science Sentinel, The Christian Science Journal, and The Herald of Christian Science.\n\nBorn in 1821 in Bow to a Congregationalist family, Mary Morse Baker was often afflicted by unknown diseases as a child. Rejecting the Congregationalism of her family, she became influenced by the Mesmerist ideas of Phineas Parkhurst Quimby, and after falling on the ice in Lynn, Massachusetts in 1866 she said she underwent a miraculous recovery through reading the Bible. In the decades after, she would teach her doctrine to many students, establishing the Christian Science movement in the 1860s and 1870s. In the 1880s, Eddy opened a college in Massachusetts, writing and lecturing widely, while managing internal conflicts and growing public scrutiny. She was the leader of the Christian Science movement until her death in 1910. Christian Scientists today honor Eddy as the \"Discoverer and Founder of Christian Science\", while critics view Eddy's methods as harmful and ineffective."
     },
     {
       "id": "12-03-1904-dabf5954",
@@ -1343,7 +1425,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55
     },
     {
       "id": "12-03-1902-e3c439e8",
@@ -1364,7 +1447,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Robert Arthur Lawson (1 January 1833 – 3 December 1902) was one of New Zealand's pre-eminent 19th century architects. The Dictionary of New Zealand Biography states that he did more than any other designer to shape the face of the Victorian era architecture of the city of Dunedin. He is the architect of over forty churches, including Dunedin's First Church for which he is best remembered, but also other buildings, such as Larnach Castle, a country house, with which he is also associated.\n\nBorn at Newburgh, in Fife, Scotland, he emigrated in 1854 to Australia and then in 1862 to New Zealand. He died aged 69 in Canterbury, New Zealand. Lawson is acclaimed for his work in both the Gothic revival and classical styles of architecture. He was prolific, and while isolated buildings remain in Scotland and Australia, it is in the Dunedin area that most surviving examples can now be found.\n\nToday he is held in high esteem in his adopted country. However, at the time of his death his reputation was at a low ebb following the partial collapse of his Seacliff Lunatic Asylum, at the time New Zealand's largest building. In 1900, shortly before his death, he returned to New Zealand from a self-imposed, ten-year exile to re-establish his name, but his sudden demise prevented a full rehabilitation of his reputation."
     },
     {
       "id": "12-03-1900-44fe2b79",
@@ -1385,7 +1470,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "12-03-1900-e18a6e26",
@@ -1406,7 +1492,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Richard Johann Kuhn (3 December 1900 – 31 July 1967) was an Austrian-German biochemist who was awarded the Nobel Prize in Chemistry in 1938 \"for his work on carotenoids and vitamins\"."
     },
     {
       "id": "12-03-1899-f4e16910",
@@ -1427,7 +1515,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Hayato Ikeda (池田 勇人, Ikeda Hayato; 3 December 1899 – 13 August 1965) was a Japanese politician who served as prime minister of Japan from 1960 to 1964. He is best known for his Income Doubling Plan, which promised to double the size of Japan's economy in 10 years, and for presiding over the 1964 Tokyo Olympics.\n\nBorn in Hiroshima Prefecture, Ikeda studied law at Kyoto Imperial University and entered the Ministry of Finance in 1925, working there for the next two decades. After the war, he was first elected to the National Diet in 1947 and served as finance minister from 1949 to 1952 under Shigeru Yoshida, being responsible implementing an economic stabilization program. Ikeda briefly headed the Ministry of International Trade and Industry in 1952, but resigned after a no-confidence motion. He returned as finance minister under Tanzan Ishibashi from 1956 to 1957, and as international trade and industry minister from 1959 to 1960.\n\nIkeda succeeded Nobusuke Kishi as president of the Liberal Democratic Party (LDP) and prime minister in 1960, following Kishi's resignation amid the massive Anpo protests against the US-Japan Security Treaty. Seeking to redirect the nation's energies away from social conflict and in the direction of economic growth, Ikeda announced his Income Doubling Plan and helped Japan to double its GDP in a period of just seven years."
     },
     {
       "id": "12-03-1898-7e04ffc6",
@@ -1448,7 +1538,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4
     },
     {
       "id": "12-03-1894-3798ebb4",
@@ -1469,7 +1560,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Robert Louis Stevenson (born Robert Lewis Balfour Stevenson; 13 November 1850 – 3 December 1894) was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped (1886) and for the poetry collection A Child's Garden of Verses (1885).\n\nBorn and educated in Edinburgh, Stevenson suffered from serious bronchial trouble for much of his life but managed to write prolifically and travel widely despite his poor health. As a young man, he mixed in London literary circles, receiving encouragement from Sidney Colvin, Andrew Lang, Edmund Gosse, Leslie Stephen and W. E. Henley, the last of whom may have provided the model for Long John Silver in Treasure Island. In 1890 he settled in Samoa, where, alarmed at increasing European and American influence in the South Sea islands, his writing turned from romance and adventure fiction toward a darker realism. He died of a stroke in his island home in 1894 at age 44.\n\nA celebrity in his lifetime, Stevenson's critical reputation has fluctuated since his death, although today his works are held in general acclaim. In 2018 he was ranked just behind Charles Dickens as the 26th-most-translated author in the world."
     },
     {
       "id": "12-03-1888-bea8fe0b",
@@ -1490,7 +1583,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Carl Zeiss (11 September 1816 – 3 December 1888) was a German scientific instrument maker, optician and businessman. In 1846 he founded his workshop, which is still in business as Zeiss. Zeiss gathered a group of gifted practical and theoretical opticians and glass makers to reshape most aspects of optical instrument production. His collaboration with Ernst Abbe revolutionized optical theory and practical design of microscopes. Their quest to extend these advances brought Otto Schott into the enterprises to revolutionize optical glass manufacture. The firm of Carl Zeiss grew to one of the largest and most respected optical firms in the world."
     },
     {
       "id": "12-03-1887-4f3074f6",
@@ -1511,7 +1606,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73
     },
     {
       "id": "12-03-1886-2509ef62",
@@ -1532,7 +1628,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Karl Manne Georg Siegbahn (3 December 1886 – 24 September 1978) was a Swedish physicist who received the Nobel Prize in Physics in 1924 \"for his discoveries and research in the field of X-ray spectroscopy.\""
     },
     {
       "id": "12-03-1884-2594eb29",
@@ -1553,7 +1651,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87
     },
     {
       "id": "12-03-1884-058178f3",
@@ -1569,7 +1668,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Walther Stampfli (3 December 1884 – 11 October 1965) was a Swiss politician and member of the Swiss Federal Council (1940–1947).\n\nHe was elected to the Federal Council on 18 July 1940 and handed over office on 31 December 1947. He was affiliated to the Free Democratic Party (FDP/PRD).\n\nDuring his time in office he was in charge of the Federal Department of Economic Affairs and was President of the Confederation in 1944."
     },
     {
       "id": "12-03-1881-397e2dd6",
@@ -1590,7 +1691,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Tampere is a city in Finland and the regional capital of Pirkanmaa. It is in the Finnish Lakeland. Tampere's population is about 263,000, while the metropolitan area has a population of about 428,000. It is Finland's 3rd most populous municipality and the second most populous urban area in the country after the Helsinki metropolitan area.\n\nTampere is the most populous inland city in the Nordic countries and Fennoscandia. The urban area has a population of about 370,000. Tampere is considered the most important urban, economic and cultural centre in the whole of inland Finland.\n\nTampere and its surroundings are part of the historic province of Satakunta, but the area belonged to the province of Häme (Tavastia) from 1831 to 1997 and it has often been considered part of that province. For example, in Uusi tietosanakirja, published in the 1960s, the Tampere subregion is presented as part of the then province of Tavastia."
     },
     {
       "id": "12-03-1879-e8c7e48a",
@@ -1611,7 +1714,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "12-03-1879-02600901",
@@ -1632,7 +1736,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5
     },
     {
       "id": "12-03-1872-989bb262",
@@ -1653,7 +1758,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5
     },
     {
       "id": "12-03-1867-10b4c230",
@@ -1674,7 +1780,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "12-03-1859-c1993e0b",
@@ -1695,7 +1802,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "12-03-1856-da78034f",
@@ -1716,7 +1824,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "George Leake (3 December 1856 – 24 June 1902) was the third Premier of Western Australia, serving from May to November 1901 and then again from December 1901 to his death.\n\nLeake was born in Perth, into a prominent local family. Studying law, he was called to the bar in 1880, and in 1883 was appointed Crown Solicitor and Public Prosecutor (the equivalent of solicitor-general). Leake first entered parliament in 1886, when he served briefly in the Legislative Council. He was again briefly a member of that body in 1888. In 1890, Leake was elected unopposed to the Legislative Assembly (representing the seat of Roebourne), but he resigned shortly after in order to continue as Crown Solicitor.\n\nIn 1894, Leake re-entered the Legislative Assembly, representing the seat of Albany. An opponent of the government of John Forrest, he began to be regarded as the Leader of the Opposition, although that position was unofficial at the time. Forrest eventually resigned as premier in 1901 to enter federal politics, and was initially replaced by George Throssell. Throssell's government was short-lived, however, and he was replaced as premier by Leake, who also appointed himself attorney-general."
     },
     {
       "id": "12-03-1854-0827aadb",
@@ -1737,7 +1847,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29
     },
     {
       "id": "12-03-1850-fea21294",
@@ -1758,7 +1869,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Sir Richard Butler (3 December 1850 – 28 April 1925) was an Australian politician. He was a member of the South Australian House of Assembly from 1890 to 1924, representing Yatala (1890–1902) and Barossa (1902–1924). He served as Premier of South Australia from March to July 1905 and Leader of the Opposition from 1905 to 1909. Butler would also variously serve as Speaker of the House of Assembly (1921–1924), and as a minister under Premiers Charles Kingston, John Jenkins and Archibald Peake. His son, Richard Layton Butler, went on to serve as Premier from 1927 to 1930 and 1933 to 1938."
     },
     {
       "id": "12-03-1848-74b5c4d5",
@@ -1779,7 +1892,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3
     },
     {
       "id": "12-03-1842-d4a137bb",
@@ -1800,7 +1914,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Charles Alfred Pillsbury (December 3, 1842 – September 17, 1899) was an American businessman, flour industrialist, and politician. He was a co-founder of the Pillsbury Company."
     },
     {
       "id": "12-03-1842-79c883a6",
@@ -1821,7 +1937,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49
     },
     {
       "id": "12-03-1834-5c188884",
@@ -1842,7 +1959,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63
     },
     {
       "id": "12-03-1826-e9b8b9ef",
@@ -1863,7 +1981,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84
     },
     {
       "id": "12-03-1810-d86bca27",
@@ -1884,7 +2003,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5
     },
     {
       "id": "12-03-1800-0f583c71",
@@ -1905,7 +2025,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "A presidential election was held in the United States from October 31 to December 3, 1800. In what is sometimes called the \"Revolution of 1800\", the Democratic-Republican Party candidate, Vice President Thomas Jefferson, defeated the Federalist Party candidate and incumbent, President John Adams in the first peaceful transfer of power in the history of the United States, creating a political realignment that ushered in a generation of Democratic-Republican leadership. This was the first presidential election in U.S. history to be a rematch, the first election where an incumbent president lost re-election, leading to the first time in modern history where a national government changed hands peaceably following a free election.\n\nAdams had narrowly defeated Jefferson in the 1796 election. Under the rules of the electoral system in place before the 1804 ratification of the Twelfth Amendment to the United States Constitution, each member of the Electoral College cast two votes, with no distinction made between electoral votes for president and electoral votes for vice president. As Jefferson received the second-most votes in 1796, he was elected vice president.\n\nIn 1800, unlike in 1796, both parties formally nominated tickets."
     },
     {
       "id": "12-03-1800-44cce3e4",
@@ -1926,7 +2048,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57
     },
     {
       "id": "12-03-1799-976c157a",
@@ -1947,7 +2070,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "The War of the Second Coalition (French: Guerre de la Deuxième Coalition) (1798–1802) was the second war between revolutionary France and a coalition of European monarchies, led by Britain, Austria and Russia, and including the Ottoman Empire, Portugal, Naples and various German monarchies. Prussia did not join the coalition, while Spain supported France.\n\nThe overall goal of Britain and Russia was to stop the expansion of the French Republic and to restore the monarchy in France, while Austria – weakened and in deep financial debt from the War of the First Coalition – sought primarily to recover and strengthen its position. The first half of the war saw the Coalition drive the French back into Italy, Germany, and Holland, but they were not able to threaten an invasion of France, nor defeat the French decisively in battle. The second half of the war saw Napoleon and Moreau inflict major defeats, defeating most of the Coalition, which resulted in the status quo from the previous war being upheld.\n\nLargely due to the differences in strategy among the three major allied powers, the Second Coalition failed to overthrow the revolutionary government, and French territorial gains since 1793 were confirmed. In the Franco-Austrian Treaty of Lunéville in February 1801, France held all of its previous gains and obtained new lands in Tuscany, in Italy."
     },
     {
       "id": "12-03-1775-5ffe0cfa",
@@ -1968,7 +2093,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The American Revolution (1765–1789) was a political movement in the Thirteen Colonies of Great Britain. It began as a colonial rebellion and evolved into a revolution, the result of which was the creation of the United States following the colonies' victory in the American Revolutionary War (1775–1783) and British recognition of their sovereign independence in the Treaty of Paris. The Second Continental Congress, as the provisional government, established the Continental Army and appointed George Washington as its commander-in-chief in 1775. In May 1776, Congress voted to suppress all forms of Crown authority, to be replaced by locally created authority, and each state created a constitution. The Congress passed the Lee Resolution for independence on July 2 and unanimously adopted the Declaration of Independence on July 4 arguing for the separation based on \"inalienable rights\". The individual member states together created a shared sovereignty under the Articles of Confederation to facilitate international affairs and the promulgation of the war."
     },
     {
       "id": "12-03-1722-5dce69c7",
@@ -1989,7 +2116,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48
     },
     {
       "id": "12-03-1533-bacc5430",
@@ -2010,7 +2138,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96
     },
     {
       "id": "12-03-1483-c44d4b92",
@@ -2031,7 +2160,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-03-915-6874e9d2",
@@ -2052,7 +2182,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54
     },
     {
       "id": "12-03-0-a8bdbd68",
@@ -2072,7 +2203,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "12-03-0-49cdc205",
@@ -2087,7 +2219,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 11
     },
     {
       "id": "12-03-0-fef30d58",
@@ -2107,7 +2240,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "12-03-0-8ac5f302",
@@ -2127,7 +2261,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "National Doctors' Day is a day celebrated to recognize the contributions of physicians to individual lives and communities. The date varies from nation to nation depending on the event of commemoration used to mark the day. In some nations the day is marked as a holiday. Although supposed to be celebrated by patients in and benefactors of the healthcare industry, it is usually celebrated by health care organizations. Staff may organize a lunch for doctors during which physicians are presented with tokens of recognition. Historically, a card or red carnation may be sent to physicians and their spouses, along with a flower being placed on the graves of deceased physicians."
     },
     {
       "id": "12-03-0-fa116051",
@@ -2147,7 +2283,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 41
     }
   ]
 }

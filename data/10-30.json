@@ -1,7 +1,7 @@
 {
   "date": "10-30",
   "display_date": "October 30",
-  "last_updated": "2026-11-24T11:20:18Z",
+  "last_updated": "2026-12-01T12:55:22Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -137,7 +137,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "The rescue of Ori Megidish was an Israel Defense Forces military operation (Hebrew: מבצע ראשית האור, Mivtza Reshit ha'Or, lit. Operation \"Beginning of the Light\") on 30 October 2023 during the Gaza war that led to the rescue of Israeli soldier Ori Magidish from Hamas imprisonment in Gaza to Israel. Megidish was rescued in a joint operation between the IDF and the Israeli Shin Bet, based on specific intelligence of her whereabouts. Two Hamas militants were killed during the operation.\n\nMegidish's rescue was the first successful rescue operation by Israel in about two decades, and the first of the Gaza war."
     },
     {
       "id": "10-30-2022-222ee507",
@@ -158,7 +160,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "On 30 October 2022, a pedestrian suspension bridge over the Machchhu River in the city of Morbi in Gujarat, India, collapsed, causing the deaths of at least 141 people and injuries to more than 180 others.\n\nThe 19th-century bridge had reopened five days earlier, in time for Diwali and the Gujarati New Year, following a lengthy closure for repairs."
     },
     {
       "id": "10-30-2020-f892debc",
@@ -179,7 +183,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "An earthquake with a moment magnitude of 7.0 occurred on 30 October 2020 about 14 km (8.7 mi) northeast of the Greek island of Samos. Although Samos was closest to the epicentre, it was the large Turkish city İzmir, 70 km (43 mi) northeast that was heavily affected—more than 700 residential and commercial structures were seriously damaged or destroyed. One hundred and seventeen people died in İzmir Province while an additional 1,034 were injured. In Greece, there were two fatalities and 19 injured. The earthquake is the deadliest in the year 2020, and the third major earthquake to strike Turkey that year. It generated an unusually large tsunami. The event is called the Samos earthquake by the International Seismological Centre."
     },
     {
       "id": "10-30-2015-178cc8e7",
@@ -195,7 +201,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "On 30 October 2015, a nightclub fire which occurred in Bucharest, Romania, killed 64 people (26 on site, 38 in hospitals) and injured 146 others. The fire was caused by a fireworks accident and is the deadliest such incident in Romanian history. It occurred during a free concert performed by the metalcore band Goodbye to Gravity to celebrate the release of their new album, Mantras of War. The band's pyrotechnics, consisting of sparkler firework candles, ignited the club's flammable polyurethane acoustic foam, and the fire spread rapidly. Most of the victims were poisoned by toxins released from the burning foam. Overwhelmed by the high number of victims, Romanian authorities transferred some of the seriously injured to hospitals in Israel, the Netherlands, Belgium, Austria, the United Kingdom, Norway, Germany and France. Mass protests over the corruption linked to the fire led to the resignation of Prime Minister Victor Ponta.\n\nIn advance of the concert, the band announced that they would be including customised lighting, \"pyrotechnic effects\", and scenic elements brought in to \"give life to the science fiction artwork\" of the new album. The band's guitarists Vlad Țelea and Mihai Alexandru, as well as drummer Bogdan Lavinius and bassist Alex Pascu died. Vocalist Andrei Găluț was hospitalised with injuries."
     },
     {
       "id": "10-30-2014-5c85f3a2",
@@ -211,7 +219,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The Beechcraft Super King Air family is part of a line of twin-turboprop aircraft produced by Beechcraft. The Model 200 and Model 300 series were originally marketed as the \"Super King Air\" family; the \"Super\" designation was dropped in 1996. They form the King Air line together with the King Air Model 90 and 100 series.\n\nBeechcraft currently offers the 250 (design. B200GT) and the larger 350i (B300) models. The 350ER (B300CER) is available to government, military and commercial customers for special mission operations such as aerial survey, air ambulance, flight inspection and surveillance. The Beechcraft 1900 regional airliner was derived from the Model B200 King Air.\n\nThe Super King Air family has been in continuous production since 1974, the longest production run of any civilian turboprop aircraft in its class. It outlasted all of its previous competitors, and even its intended replacement, the Model 2000 Starship. As of March 2025, the only other pressurized multi-engine turboprop utility aircraft in production is the Piaggio P.180 Avanti."
     },
     {
       "id": "10-30-2014-547e3dcb",
@@ -232,7 +242,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The European Union (EU) is a political and economic union of 27 member states that are located primarily in Europe. A supranational union with a total area of 4,233,255 km2 (1,634,469 sq mi) and an estimated population of just under 452 million as of 2026, its member states generated a nominal gross domestic product (GDP) of around €18.802 trillion in 2025, accounting for approximately one sixth of global economic output. The EU is often described as a sui generis political entity combining characteristics of both a federation and a confederation.\n\nIts cornerstone, the Customs Union, paved the way to establishing an internal single market based on standardised legal framework and legislation that apply in all member states in those matters, and only those matters, where the states have agreed to act as one. EU policies aim to ensure the free movement of people, goods, services and capital within the internal market; enact legislation in justice and home affairs; and maintain common policies on trade, agriculture, fisheries and regional development.\n\nPassport controls have been abolished for travel within the Schengen Area. The eurozone is a group composed of the 21 EU member states that have fully implemented the EU's economic and monetary union and use the euro currency."
     },
     {
       "id": "10-30-2013-9079b527",
@@ -253,7 +265,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "The 2013 Mahabubnagar bus accident occurred on 30 October 2013 when a private Volvo bus on the way from Bangalore to Hyderabad caught fire after hitting a culvert while overtaking a car, killing 45 people and injuring another seven. The accident took place at Palem village, Mahbubnagar district, then in Indian state of Andhra Pradesh (but after 2 June 2014 in Telangana) at 5.30 AM."
     },
     {
       "id": "10-30-2009-e50c0359",
@@ -274,7 +288,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Claude Lévi-Strauss (klawd LAY-vee STROWSS; French: [klod levi stʁos]; 28 November 1908 – 30 October 2009) was a French anthropologist and ethnologist whose work was key in the development of the theories of structuralism and structural anthropology. He held the chair of Social Anthropology at the Collège de France between 1959 and 1982, was elected a member of the Académie française in 1973 and was a member of the School for Advanced Studies in the Social Sciences in Paris. He received numerous honors from universities and institutions throughout the world.\n\nLévi-Strauss argued that the \"savage\" mind had the same structures as the \"civilized\" mind and that human characteristics are the same everywhere. These observations culminated in his famous book Tristes Tropiques (1955) which established his position as one of the central figures in the structuralist school of thought. As well as sociology, his ideas reached into many fields in the humanities, including philosophy. Structuralism has been defined as \"the search for the underlying patterns of thought in all forms of human activity.\" He won the 1986 International Nonino Prize in Italy."
     },
     {
       "id": "10-30-2005-8318bebc",
@@ -295,7 +311,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "The Frauenkirche is a Lutheran church in Dresden, the capital of the German state of Saxony. Destroyed during the Allied firebombing of Dresden towards the end of World War II, the church was reconstructed between 1994 and 2005.\n\nThe current structure is the third church building to stand at this site. The earliest was founded as a Catholic church before being converted to Protestantism during the Reformation. It was replaced in the 18th century by a larger Baroque purpose-built Lutheran building. When its foundation stone was laid on 26 August 1726, it contained a copy of the Augsburg Confession which is primary confession of faith of the Evangelical Lutheran Church.\n\nConsidered an outstanding example of Protestant sacred architecture, it featured one of the largest domes in Europe. It was originally built as a sign of the will of the citizens of Dresden to remain Protestant after their ruler had converted to Catholicism. Having been reconstructed, it now also serves as a symbol of reconciliation between former warring enemies."
     },
     {
       "id": "10-30-2002-fe660d57",
@@ -316,7 +334,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Juan Antonio Bardem Muñoz (2 June 1922 – 30 October 2002) was a Spanish film director and screenwriter, born in Madrid. Bardem was best known for Muerte de un ciclista (1955) which won the FIPRESCI Prize at the 1955 Cannes Film Festival, and El puente (1977) which won the Golden Prize at the 10th Moscow International Film Festival. His 1979 film Seven Days in January won the Golden Prize at the 11th Moscow International Film Festival.\n\nIn 1953, he and Luis García Berlanga founded a film magazine, Objetivo, which existed until 1956. He was a member of the Communist Party.\n\nDuring the Franco dictatorship, Bardem was imprisoned due to the anti-fascist nature of his films."
     },
     {
       "id": "10-30-2000-4b67ec27",
@@ -337,7 +357,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Stephen Valentine Patrick William Allen (December 26, 1921 – October 30, 2000) was an American television and radio personality, comedian, musician, composer, writer, and actor. Though he got his start in radio, he is best known for his extensive network television career.\n\nAllen gained national attention as a guest host on Arthur Godfrey's Talent Scouts. In 1954, he achieved further national fame as the co-creator and first host of The Tonight Show, which was the first late-night nationwide television talk show. He then went on to host numerous game and variety shows, including his own The Steve Allen Show, I've Got a Secret, and The New Steve Allen Show. He was a regular panel member on CBS's What's My Line? and, from 1977 until 1981, he wrote, produced, and hosted the award-winning public broadcasting show Meeting of Minds, a series of historical dramas presented in a talk format.\n\nAllen was a pianist and a prolific composer. By his own estimate, he wrote more than 8,500 songs, some of which were recorded by numerous leading singers. Allen won the 1964 Grammy Award for Best Original Jazz Composition for \"Gravy Waltz,\" for which he wrote the lyrics. He also wrote more than 50 books, including novels, children's books, and books of opinions, including his final book, Vulgarians at the Gate: Trash TV and Raunch Radio (2001)."
     },
     {
       "id": "10-30-1997-83d7c331",
@@ -358,7 +380,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Samuel Michael Fuller (August 12, 1912 – October 30, 1997) was an American film director, screenwriter, novelist, journalist, and actor. He was known for directing low-budget genre movies with controversial themes, often made outside the conventional studio system.\n\nAfter working as a reporter and a pulp novelist, Fuller wrote his first screenplay for Hats Off in 1936, and made his directorial debut with the Western I Shot Jesse James (1949). He continued to direct several other Westerns and war films throughout the 1950s. He shifted genres in the 1960s with his low-budget thriller Shock Corridor in 1963, followed by the neo-noir The Naked Kiss (1964).\n\nFuller was inactive in filmmaking for most of the 1970s, before writing and directing the semi-autobiographical war epic The Big Red One (1980), and the drama White Dog (1982), whose screenplay he co-wrote with Curtis Hanson. Several of his films influenced French New Wave filmmakers, notably Jean-Luc Godard, who gave him a cameo appearance in Pierrot le Fou (1965). In the latter part of his career, he worked mainly in Europe and lived in Paris."
     },
     {
       "id": "10-30-1995-fa313626",
@@ -379,7 +403,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Quebec (French: Québec) is Canada's largest province by area. Located in Central Canada, it is the country's only Francophone-majority province. It is home to speakers of Québécois French. It shares borders with Ontario to the west, Newfoundland and Labrador to the northeast, New Brunswick to the southeast and a coastal border with the territory of Nunavut. To the south, it borders the United States. Quebec has a population of around eight million, making it Canada's second-most populous province, behind Ontario.\n\nBetween 1534 and 1763, what became Quebec was the French colony of Canada and was the most developed colony in New France. Following the Seven Years' War, Canada became a British colony, first as the Province of Quebec (1763–1791), then Lower Canada (1791–1841), and lastly part of the Province of Canada (1841–1867) as a result of the Lower Canada Rebellion. It was confederated with Ontario, Nova Scotia, and New Brunswick in 1867. The Catholic Church played a large role in Quebec's social and cultural institutions until the Quiet Revolution of the 1960s to 1980s increased the role of the Government of Quebec in l'État québécois (the public authority of Quebec).\n\nThe Government of Quebec functions within the context of Canada's Westminster system and is both a liberal democracy and a constitutional monarchy. The Premier of Quebec is head of government."
     },
     {
       "id": "10-30-1991-9a2ad823",
@@ -400,7 +426,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "The Madrid Conference of 1991 was a peace conference, held from 30 October to 1 November 1991 in Madrid, hosted by Spain and co-sponsored by the Soviet Union and the United States. It was an attempt by the international community to revive the Israeli–Palestinian peace process through negotiations, involving Israel and the Palestinians as well as Arab countries, including Jordan, Lebanon, Syria, and Egypt.\n\nOn 3 November, the conference was followed by bilateral negotiations between Israel and respectively the joint Jordanian-Palestinian delegation, Lebanon and Syria. Subsequent bilateral meetings took place in Washington starting 9 December 1991. On 28 January 1992, multilateral negotiations about regional cooperation were started in Moscow, attended by Israel, the Jordanian-Palestinian delegation and the international community, but without Lebanon and Syria."
     },
     {
       "id": "10-30-1987-3e013078",
@@ -421,7 +449,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Danielle Fong (born October 30, 1987) is a Canadian scientist and entrepreneur. She was the co-founder and chief scientist of LightSail Energy, and as of late 2025 is working at another startup, LightCell Energy."
     },
     {
       "id": "10-30-1985-203c1a00",
@@ -442,7 +472,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Space Shuttle Challenger (OV-099) was a Space Shuttle orbiter manufactured by Rockwell International and operated by NASA. Named after the commanding ship of a nineteenth-century scientific expedition that traveled the world, Challenger was the second Space Shuttle orbiter to fly into space after Columbia, and launched on its maiden flight in April 1983. It was destroyed in January 1986 soon after launch in a disaster that killed all seven crew members aboard.\n\nInitially manufactured as a test article not intended for spaceflight, it was used for ground testing of the Space Shuttle orbiter's structural design. However, after NASA found that their original plan to upgrade Enterprise for spaceflight would be more expensive than upgrading Challenger, the orbiter was pressed into operational service in the Space Shuttle program. Lessons learned from the first orbital flights of Columbia led to Challenger's design possessing fewer thermal protection system tiles and a lighter fuselage and wings. This led to it being 2,200 pounds (1,000 kilograms) lighter than Columbia, though still 5,700 pounds (2,600 kilograms) heavier than Discovery.\n\nDuring its three years of operation, Challenger was flown on ten missions in the Space Shuttle program, spending over 62 days in space and completing almost 1,000 orbits around Earth."
     },
     {
       "id": "10-30-1983-c9110fab",
@@ -463,7 +495,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "The 1983 Erzurum earthquake occurred in northeastern Turkey on 30 October 1983 at 07:12 local time (04:12 UTC). It had a moment magnitude of 6.6 and a maximum Mercalli intensity of IX (Violent). Reuters reports that about 1,340 people have died and 50 settlements in the provinces of Erzurum and Kars have been demolished by the earthquake."
     },
     {
       "id": "10-30-1983-5b312bd8",
@@ -484,7 +518,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "General elections were held in Argentina on 30 October 1983, marking the return of constitutional rule following the self-styled National Reorganization Process dictatorship installed in 1976. Voters fully chose the president, governors, mayors, and their respective national, province and town legislators, with a turnout of 85.6%."
     },
     {
       "id": "10-30-1980-d0b2438c",
@@ -505,7 +541,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "El Salvador, officially the Republic of El Salvador, is a sovereign nation in Central America. Situated along the Pacific coast, it is bounded by Guatemala to the northwest and Honduras to the northeast. The country's political, economic, and cultural center is its capital and largest city, San Salvador. As of 2024, El Salvador's population was estimated at approximately 6 million inhabitants.\n\nHistorically, the territory comprising modern-day El Salvador was inhabited by various Mesoamerican civilizations, notably the Olmecs - whose presence around the first millennium BCE is attested by archeological monuments - followed by the Maya and later the Cuzcatlecs. In 1524, the region was conquered by the Spanish Empire and subsequently incorporated into the Viceroyalty of New Spain. Because the central administration in Mexico City exercised limited direct oversight over the Central American isthmus, Spain established the Captaincy General of Guatemala in 1609, an administrative division that included the territory of El Salvador throughout the colonial period.\n\nFollowing its independence from Spain in 1821, El Salvador was briefly annexed by the First Mexican Empire before seceding to join the Federal Republic of Central America in 1823. Upon the dissolution of the federation in 1841, El Salvador established full sovereignty as an independent republic."
     },
     {
       "id": "10-30-1979-1b750fc6",
@@ -526,7 +564,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Sir Barnes Neville Wallis (26 September 1887 – 30 October 1979) was an English engineer and inventor. He is best known for having invented the bouncing bomb used by the Royal Air Force in Operation Chastise (the \"Dambusters\" raid) to attack the dams of the Ruhr Valley during World War II.\n\nThe raid was the subject of the 1955 film The Dam Busters, in which Wallis was played by Michael Redgrave. Among his other inventions were his version of the geodetic airframe and the earthquake bomb, including designs such as the Tallboy and Grand Slam bombs."
     },
     {
       "id": "10-30-1975-ff2d1fc5",
@@ -542,7 +582,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Inex-Adria Aviopromet Flight 450, JP 450, was an international charter flight from Tivat in the Socialist Federal Republic of Yugoslavia to Prague, Czechoslovakia which crashed in the Prague suburb of Suchdol on 30 October 1975, at 09:20 AM. The McDonnell Douglas DC-9-32 with 115 passengers and 5 crew on board descended, under Instrument Meteorological Conditions (IMC), below defined Minimum Descent Altitude (MDA) during the final approach to Prague Ruzyně Airport RWY 25, entered a gorge above Vltava river, and was unable to outclimb the rising terrain. 75 of the 120 occupants died during the crash itself while 4 others died later in hospital. The accident remains the worst aviation disaster on the territory of today's Czech Republic."
     },
     {
       "id": "10-30-1975-9de67148",
@@ -563,7 +605,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Juan Carlos I (Juan Carlos Alfonso Víctor María de Borbón y Borbón-Dos Sicilias; born 5 January 1938) is a member of the Spanish royal family who reigned as King of Spain from 1975 until his abdication in 2014. Although chosen by Francisco Franco as his successor, Juan Carlos helped dismantle the Francoist system and oversee the Spanish transition to democracy.\n\nJuan Carlos is the son of Infante Juan, Count of Barcelona, and grandson of Alfonso XIII, the last king of Spain before the abolition of the monarchy in 1931 and the subsequent declaration of the Second Spanish Republic. Juan Carlos was born in Rome, Italy, during his family's exile. General Francisco Franco took over the government of Spain after his victory in the Spanish Civil War in 1939, yet in 1947 Spain's status as a monarchy was affirmed and a law was passed allowing Franco to choose his successor. Juan Carlos's father assumed his claims to the throne after former king Alfonso XIII died in February 1941. However, Franco saw Juan Carlos's father to be too liberal and in 1969 declared Juan Carlos to be Prince of Spain, his successor as head of state.\n\nJuan Carlos spent his early years in Italy and came to Spain in 1947 to continue his studies. After completing his secondary education in 1955, he began his military training and entered the General Military Academy at Zaragoza."
     },
     {
       "id": "10-30-1975-964844ea",
@@ -584,7 +628,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Gustav Ludwig Hertz (22 July 1887 – 30 October 1975) was a German experimental physicist who shared the 1925 Nobel Prize in Physics with James Franck \"for their discovery of the laws governing the impact of an electron upon an atom.\""
     },
     {
       "id": "10-30-1973-c4595c6b",
@@ -605,7 +651,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Bosphorus Bridge (Turkish: Boğaziçi Köprüsü), known officially as the 15 July Martyrs Bridge (Turkish: 15 Temmuz Şehitler Köprüsü) and colloquially as the First Bridge (Turkish: Birinci Köprü), is the oldest and southernmost of the three suspension bridges spanning the Bosphorus strait (Turkish: Boğaziçi) in Istanbul, Turkey, thus connecting Europe and Asia (alongside the Fatih Sultan Mehmet Bridge and Yavuz Sultan Selim Bridge). The bridge extends between Ortaköy (in Europe) and Beylerbeyi (in Asia).\n\nIt is a gravity-anchored suspension bridge with steel towers and inclined hangers. The aerodynamic deck hangs on steel cables. It is 1,560 m (5,118 ft) long with a deck width of 33.40 m (110 ft). The distance between the towers (main span) is 1,074 m (3,524 ft) and the total height of the towers is 165 m (541 ft). The clearance of the bridge from sea level is 64 m (210 ft).\n\nUpon its completion in 1973, the Bosphorus Bridge had the fourth-longest suspension bridge span in the world, and the longest outside the United States (only the Verrazzano–Narrows Bridge, Golden Gate Bridge and Mackinac Bridge had a longer span in 1973)."
     },
     {
       "id": "10-30-1970-6a13cd26",
@@ -626,7 +674,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Salvatore Paul Belleci (born October 30, 1970) is an American television personality and model maker, best known for his work on the Discovery Channel television program MythBusters. He has also worked with Industrial Light and Magic on films including Star Wars: Episode I – The Phantom Menace and Star Wars: Episode II – Attack of the Clones. The Federation battleships and podracers are some of Belleci's pieces."
     },
     {
       "id": "10-30-1969-adc2a7af",
@@ -647,7 +697,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Stanislav Gross (30 October 1969 – 16 April 2015) was a Czech lawyer and politician who served as the prime minister of the Czech Republic and leader of the Czech Social Democratic Party from 2004 until 2005 when he resigned as a result of his financial irregularities. He previously served as minister of the Interior in cabinets of Miloš Zeman and Vladimír Špidla from 2000 to 2004. Gross was Member of the Chamber of Deputies (MP) from 1992 to 2004.\n\nGross died on 16 April 2015 at the age of 45 from amyotrophic lateral sclerosis (ALS)."
     },
     {
       "id": "10-30-1968-ff944ef2",
@@ -668,7 +720,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Korean People's Army (KPA; Korean: 조선인민군; MR: Chosŏn inmin'gun) encompasses the combined military forces of North Korea and the armed wing of the Workers' Party of Korea (WPK). The KPA consists of five branches: the Ground Force, the Naval Force, the Air Force, the Strategic Force, and the Special Operations Forces. It is commanded by the WPK Central Military Commission, which is chaired by the WPK general secretary, and the president of the State Affairs; both posts are currently headed by Kim Jong Un.\n\nThe KPA considers its primary adversaries to be the Republic of Korea Armed Forces and United States Forces Korea, across the Korean Demilitarized Zone, as it has since the Armistice Agreement of July 1953. As of 2021 it is the second largest military organisation in the world, with 29.9% of the North Korean population actively serving, in reserve, or in a paramilitary capacity."
     },
     {
       "id": "10-30-1968-0de7d71d",
@@ -689,7 +743,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Ramón Gil Samaniego (February 6, 1899 – October 30, 1968), known professionally as Ramon Novarro, was a Mexican actor. He began his career in American silent films in 1917 and eventually became a leading man and one of the top box-office attractions of the 1920s and early '30s. Novarro was promoted by MGM as a \"Latin lover\" and became known as a sex symbol after the death of Rudolph Valentino. He is recognized as the first Latin American actor to succeed in Hollywood."
     },
     {
       "id": "10-30-1963-2ae86ab4",
@@ -710,7 +766,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Rebecca Ann Heineman (October 30, 1963 – November 17, 2025) was an American video game designer and programmer. Heineman was a founder or co-founder of video game companies Interplay Productions, Logicware, Contraband Entertainment, and Olde Sküül. She was the chief executive officer of Olde Sküül from 2013 until her death in 2025."
     },
     {
       "id": "10-30-1961-de69cba6",
@@ -731,7 +789,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Soviet Union, officially the Union of Soviet Socialist Republics (USSR), was a transcontinental country that spanned much of Northern Eurasia from its formation in 1922 until its dissolution in 1991. It was the world's third-most populous country, the largest by area, and bordered twelve other countries. As a diverse multinational state, it was organized as a federal union of national republics, with the largest and most populous being the Russian Soviet Federative Socialist Republic (SFSR). The world's flagship communist state, it was governed by the Communist Party under Marxism–Leninism, through soviet councils. The Soviet economy was also centrally planned. Its capital and largest city was Moscow.\n\nThe Soviet Union's roots lay in the October Revolution of 1917. It was the new government, led by Vladimir Lenin, established the Russian SFSR, and being the world's first constitutionally communist state. Following the Russian Revolution, and the Bolshevik victory in the Russian Civil War, the Russian SFSR and its subordinate republics were merged into the Soviet Union in 1922. Following Lenin's death in 1924, a six-year power struggle saw Joseph Stalin emerge as the country's undisputed personalist ruler. He initiated rapid industrialization and forced collectivization that led to significant growth, but contributed to a devastating famine in the 1930s that killed millions."
     },
     {
       "id": "10-30-1961-f0230311",
@@ -752,7 +812,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Giorgos Papakonstantínou (Greek: Γιώργος Παπακωνσταντίνου; born 30 October 1961 in Athens, Greece) is a Greek economist and politician and former Minister for the Environment, Energy and Climate Change of Greece and former Minister for Finance. Following expulsion from his party PASOK, he received a one-year suspended sentence for misdemeanours over his handling of the infamous \"Lagarde list\". The court found him guilty of removing the names of three relatives of about 2,000 Greeks with money overseas. He is currently a professor at the European University Institute."
     },
     {
       "id": "10-30-1961-f0614e1e",
@@ -773,7 +835,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Luigi Numa Lorenzo Einaudi (24 March 1874 – 30 October 1961) was an Italian politician, economist and banker who served as the president of Italy from 1948 to 1955 and is considered one of the founding fathers of the Italian Republic."
     },
     {
       "id": "10-30-1959-b2318f46",
@@ -794,7 +858,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "On October 30, 1959, Piedmont Airlines Flight 349, a Douglas DC-3, crashed on Bucks Elbow Mountain near Crozet, Virginia, killing the crew of three and all but one of its twenty-four passengers. The sole survivor was seriously injured and lay on the ground near the wreckage, still strapped in his seat."
     },
     {
       "id": "10-30-1956-11a0ee3f",
@@ -815,7 +881,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "The Hungarian Revolution of 1956 (23 October – 4 November 1956; Hungarian: 1956-os forradalom), also known as the Hungarian Uprising, was an attempted countrywide revolution against the government of the Hungarian People's Republic (1949–1989) and the policies caused by the government's subordination to the Union of Soviet Socialist Republics (USSR). The uprising lasted 15 days before being crushed by Soviet troops on 7 November 1956 (outside of Budapest, firefights lasted until at least 12 November 1956). Thousands were killed or wounded, and nearly a quarter of a million Hungarians fled the country.\n\nThe Hungarian Revolution began on 23 October 1956 in Budapest when university students appealed to the civil populace to join them at the Hungarian Parliament Building to protest the USSR's geopolitical domination of Hungary through the communist government of Mátyás Rákosi. A delegation of students entered the building of Magyar Rádió to broadcast their sixteen demands for political and economic reforms to civil society, but were detained by security guards. When the student protesters outside the radio building demanded the release of their delegation, a group of police from the ÁVH (State Protection Authority) fatally shot several of the students. The siege of the Radio building began shortly after midnight and ended around 8 a.m."
     },
     {
       "id": "10-30-1955-e4c93d3d",
@@ -836,7 +904,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Mary Kathryn \"Heidi\" Heitkamp (, HYTE-kamp; born October 30, 1955) is an American politician and lawyer who served as a United States senator from North Dakota from 2013 to 2019. A member of the North Dakota Democratic–Nonpartisan League Party, her 2012 victory made her the first woman elected to Congress from North Dakota, where she served as the 20th tax commissioner from 1986 to 1992 and as the 28th state attorney general from 1992 to 2000. As of 2026, she is the last Democrat to have won or held statewide office in North Dakota.\n\nHeitkamp ran for governor of North Dakota in 2000 and lost to Republican John Hoeven. She considered a bid for the Democratic nomination in the 2010 U.S. Senate election to replace the retiring Byron Dorgan, but on March 3, 2010, declined to run against Hoeven, who was ultimately elected.\n\nIn November 2011, Heitkamp declared her candidacy to replace the retiring Kent Conrad as U.S. senator from North Dakota in the 2012 election. She narrowly defeated Republican Congressman Rick Berg on November 6, 2012, in that year's closest Senate race. Heitkamp was North Dakota's second female senator, after Jocelyn Burdick, and the first woman to be elected to the Senate from the state. On November 6, 2018, Republican congressman Kevin Cramer defeated Heitkamp in her bid for reelection."
     },
     {
       "id": "10-30-1953-77790175",
@@ -857,7 +927,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Dwight David Eisenhower (October 14, 1890 – March 28, 1969) was the 34th president of the United States, serving from 1953 to 1961, and a U.S. Army general who commanded the Allied Expeditionary Force in the invasions of Normandy and Nazi Germany in World War II.\n\nEisenhower graduated from West Point in 1915. During World War I, he was denied a request to serve in Europe and instead commanded a unit that trained tank crews. Between the wars he served in staff positions in the US and the Philippines, reaching the rank of brigadier general shortly before the entry of the US into World War II in 1941. After further promotion Eisenhower oversaw the Allied invasions of North Africa and Sicily before supervising the invasions of France and Germany. After the war ended in Europe, he served as military governor of the American-occupied zone of Germany (1945), as Army Chief of Staff (1945–1948), president of Columbia University (1948–1953), and as the first supreme commander of NATO (1951–1952).\n\nIn 1952, Eisenhower entered the presidential race as a Republican, in part to block the presidential prospects of Senator Robert A. Taft, who opposed NATO and sought to undo the New Deal. Eisenhower won that year's election and the 1956 election in landslides, both times defeating Adlai Stevenson II."
     },
     {
       "id": "10-30-1948-515e8cd3",
@@ -878,7 +950,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "A luzzu (pl. luzzijiet) is a traditional fishing boat from the Maltese islands. This type of boat developed in the early 20th century, although it is very similar to much older traditional Maltese boats such as the ferilla. They are usually painted in bright colours, while the bow has a pair of eyes."
     },
     {
       "id": "10-30-1944-cba67dc2",
@@ -899,7 +973,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Annelies Marie Frank (12 June 1929 – c. February or March 1945) was a German-born Jewish diarist and Holocaust victim. She gained worldwide notability posthumously for keeping a diary documenting her life in hiding during the German occupation of the Netherlands. In the diary, she regularly described her family's everyday life in their hiding place in a secret annex in Amsterdam from 1942 until their arrest in 1944.\n\nAnne Frank was born in Frankfurt, Germany, in 1929. In 1934, when she was four-and-a-half, Anne and her family moved to Amsterdam after Adolf Hitler of the Nazi Party was appointed to govern Germany. By May 1940, her family were trapped in Amsterdam due to Germany's occupation. Frank lost her German citizenship in 1941 and became stateless. Despite spending most of her life in the Netherlands and being a de facto Dutch national, she never officially became a Dutch citizen. As persecution of the Jewish population increased in July 1942, the family went into hiding in a secret annex concealed behind a bookcase in the building where Frank's father, Otto Frank, worked. The family were arrested two years later by the Gestapo, on 4 August 1944.\n\nFollowing their arrest, the Franks were transported to Westerbork transit camp and on to Auschwitz-Birkenau."
     },
     {
       "id": "10-30-1942-49ea63a5",
@@ -920,7 +996,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "10-30-1942-0bcdf866",
@@ -941,7 +1019,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Walter Selby Buckmaster (16 October 1872 – 30 October 1942) was a British polo player in the 1900 Summer Olympics and in the 1908 Summer Olympics."
     },
     {
       "id": "10-30-1941-e60d720a",
@@ -962,7 +1042,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs.\n\nThe Nazis developed their ideology based on racism and pursuit of \"living space\", and seized power in early 1933. Meant to force all German Jews to emigrate, regardless of means, the regime passed anti-Jewish laws, encouraged violence, and orchestrated a nationwide pogrom known as Kristallnacht in November 1938. After Germany's invasion of Poland in September 1939, occupation authorities began to establish ghettos to segregate Jews. Following the June 1941 invasion of the Soviet Union, 1.5 to 2 million Jews were murdered by German forces and local collaborators."
     },
     {
       "id": "10-30-1941-73781045",
@@ -983,7 +1065,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Franklin Delano Roosevelt (January 30, 1882 – April 12, 1945), also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945. He is the longest-serving US president and the only one to have served more than two terms. His first two terms centered on combating the Great Depression, while his third and fourth focused on US involvement in World War II. A member of the Democratic Party, Roosevelt served in the New York State Senate from 1911 to 1913 and as the 44th governor of New York from 1929 to 1932.\n\nBorn into the prominent Delano and Roosevelt families, Roosevelt graduated from Harvard University. He was elected to the New York State Senate in 1910, before becoming the assistant secretary of the Navy under President Woodrow Wilson in 1913. Roosevelt was the running mate of James M. Cox on the Democratic ticket in the 1920 presidential election, which Cox lost to Republican nominee Warren G. Harding. In 1921, an illness permanently paralyzed his legs. However, partly through the encouragement of his wife Eleanor, he was elected governor of New York in 1928. As governor, he promoted programs to combat the Great Depression.\n\nRoosevelt defeated President Herbert Hoover in a landslide victory in the 1932 presidential election."
     },
     {
       "id": "10-30-1938-56b9c9b6",
@@ -1004,7 +1088,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "George Orson Welles (May 6, 1915 – October 10, 1985) was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all time.\n\nAged 21, Welles directed high-profile stage productions for the Federal Theatre Project in New York City—starting with a celebrated 1936 adaptation of Macbeth with an African-American cast, and ending with the political musical The Cradle Will Rock in 1937. He and John Houseman then founded the Mercury Theatre, an independent repertory theatre company that presented Broadway productions through 1941—beginning with a modern, politically charged Caesar (1937) and ending with the premiere of Richard Wright's Native Son. In 1938, his radio anthology series The Mercury Theatre on the Air gave Welles the platform to find international fame as the director and narrator of a radio adaptation of H. G. Wells's novel The War of the Worlds, which caused some listeners to believe a Martian invasion was occurring. The event rocketed the 23-year-old to notoriety, drawing offers from Hollywood studios and culminating in what is regarded as the greatest contract ever offered to a filmmaker.\n\nHis first film was Citizen Kane (1941), which he co-wrote, produced, directed and starred in as the title character, Charles Foster Kane."
     },
     {
       "id": "10-30-1935-83bf876f",
@@ -1025,7 +1111,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Michael Robert Winner (30 October 1935 – 21 January 2013) was a British filmmaker. He is known for directing numerous action, thriller, and black comedy films in the 1960s, 1970s and 1980s, including several collaborations with actors Oliver Reed and Charles Bronson.\n\nWinner's best-known works include Death Wish (1974) and its first two sequels Death Wish II (1982) and Death Wish 3 (1985), the World War II comedy Hannibal Brooks (1969), the hitman thriller The Mechanic (1972), the supernatural horror film The Sentinel (1977), the neo-noir The Big Sleep (1978), the satirical comedy Won Ton Ton, the Dog Who Saved Hollywood (1976), and the Revisionist Westerns Lawman (1971) and Chato's Land (1972).\n\nWinner was known as a media personality in the United Kingdom, appearing regularly on television talk programmes and publishing a restaurant review column for The Sunday Times. He was also a founder of the Police Memorial Trust."
     },
     {
       "id": "10-30-1930-90ec3635",
@@ -1046,7 +1134,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Néstor Almendros Cuyás, ASC (30 October 1930 – 4 March 1992) was a Spanish cinematographer.\n\nHe was one of the most highly appraised contemporary cinematographers, having a working collaboration with filmmakers François Truffaut, Éric Rohmer and Robert Benton, while winning an Oscar for Best Cinematography for Terrence Malick's Days of Heaven."
     },
     {
       "id": "10-30-1928-d9438566",
@@ -1067,7 +1157,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Daniel Nathans (October 30, 1928 – November 16, 1999) was an American microbiologist. Along with American researcher Hamilton Smith and Swiss researcher Werner Arber, he shared the 1978 Nobel Prize in Physiology or Medicine for the discovery of restriction enzymes and their application in restriction mapping."
     },
     {
       "id": "10-30-1923-2901769e",
@@ -1088,7 +1180,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Andrew Bonar Law (16 September 1858 – 30 October 1923) was a British Conservative politician who was Prime Minister of the United Kingdom from 1922 to 1923. He was the first prime minister born outside of Britain or Ireland, and the shortest-serving British prime minister of the 20th century. Bonar Law served as the primary de facto Deputy Prime Minister to David Lloyd George between 1916 and 1921 during the Coalition Liberal government.\n\nLaw was born in the British colony of New Brunswick (now a Canadian province). He was of Scottish and Ulster Scots descent and moved to Scotland in 1870. He left school aged sixteen to work in the iron industry, becoming a wealthy man by the age of thirty. He entered the House of Commons at the 1900 general election at age 42, relatively late in life for a front-rank politician; he was made a junior minister, Parliamentary Secretary to the Board of Trade, in 1902. Law joined the Shadow Cabinet in opposition after the 1906 general election. In 1911, he was appointed a Privy Councillor, before standing for the vacant party leadership. Despite never having served in the Cabinet and trailing third after Walter Long and Austen Chamberlain, Law became leader when the two front-runners withdrew rather than risk a draw splitting the party."
     },
     {
       "id": "10-30-1918-cd84ae69",
@@ -1109,7 +1203,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "The Lands of the Crown of Saint Stephen (Hungarian: a Szent Korona Országai, lit. 'Countries of the Holy Crown'), informally Transleithania (meaning the lands or region \"beyond\" the Leitha River), were the Hungarian territories of Austria-Hungary, throughout the latter's entire existence (30 March 1867 – 16 November 1918), and which disintegrated following its dissolution. The name referenced the historic coronation crown of Hungary, known as the Crown of Saint Stephen of Hungary, which had a symbolic importance to the Kingdom of Hungary.\n\nAccording to the First Article of the Croatian–Hungarian Settlement of 1868, this territory, also called Arch-Kingdom of Hungary (Archiregnum Hungaricum, pursuant to Medieval Latin terminology), was officially defined as \"a state union of the Kingdom of Hungary and the Triune Kingdom of Croatia, Slavonia and Dalmatia\". Though Dalmatia actually lay outside the Lands of the Crown of Saint Stephen, being part of Cisleithania, the Austrian half of the empire, it was nevertheless included in its name, due to a long political campaign seeking recognition of the Triune Kingdom, which consisted of a united Croatia, Slavonia and Dalmatia."
     },
     {
       "id": "10-30-1918-8c069b9b",
@@ -1130,7 +1226,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "10-30-1915-6baf9ec2",
@@ -1151,7 +1249,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Sir Charles Tupper, 1st Baronet (July 2, 1821 – October 30, 1915), was a Canadian Father of Confederation who served as the sixth prime minister of Canada from May 1 to July 8, 1896. As the premier of Nova Scotia from 1864 to 1867, he led Nova Scotia into Confederation. He briefly served as the Canadian prime minister, from seven days after parliament had been dissolved, until he was dismissed by the governor general on July 8, 1896, following his party's loss in the 1896 Canadian federal election. He is the only medical doctor to have ever held the office of prime minister of Canada, and his 69-day tenure as prime minister is the shortest in Canadian history.\n\nTupper was born in Amherst, Nova Scotia, to the Rev. Charles Tupper and Miriam Lockhart. He was educated at Horton Academy, Wolfville, Nova Scotia, and studied medicine at the University of Edinburgh Medical School, graduating MD in 1843. By the age of 22 he had handled 116 obstetric cases. He practiced medicine periodically throughout his political career (and served as the first president of the Canadian Medical Association). He entered Nova Scotian politics in 1855 as a protégé of James William Johnston. During Johnston's tenure as premier of Nova Scotia in 1857–1859 and 1863–1864, Tupper served as provincial secretary. Tupper replaced Johnston as premier in 1864."
     },
     {
       "id": "10-30-1914-ae588f77",
@@ -1172,7 +1272,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Joseph Leabua Jonathan (30 October 1914 – 5 April 1987) was the first prime minister of Lesotho. He succeeded Chief Sekhonyana Nehemia Maseribane following a by-election and held that post from 1965 to 1986."
     },
     {
       "id": "10-30-1912-70b164ba",
@@ -1193,7 +1295,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "James Schoolcraft Sherman (October 24, 1855 – October 30, 1912) was the 27th vice president of the United States, serving from 1909 until his death in 1912, under President William Howard Taft. A member of the Republican Party, Sherman was previously a United States representative from New York from 1887 to 1891 and 1893 to 1909. He was a member of the interrelated Baldwin, Hoar, and Sherman families, prominent lawyers and politicians of New England and New York.\n\nKnown to his colleagues as \"Sunny Jim\", Sherman was recognized for his knowledge of parliamentary procedure. He was the first vice president to fly in an airplane (1911), and also the first to throw out the ceremonial first pitch at a baseball game. Sherman was the seventh and most recent vice president to have died in office."
     },
     {
       "id": "10-30-1910-2d8bbd1d",
@@ -1214,7 +1318,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Henry Dunant (born Jean-Henri Dunant; 8 May 1828 – 30 October 1910), also known as Henri Dunant, was a Swiss humanitarian, businessman, social activist, and co-founder of the Red Cross. His humanitarian efforts won him the first Nobel Peace Prize in 1901.\n\nDunant was born in Geneva to a devout Calvinist family and had business interests in French Algeria and Tunisia. In 1859, while on his way to petition Napoleon III, he witnessed the aftermath of the Battle of Solferino in northern Italy. Horrified by the suffering of the wounded and the lack of care they received, Dunant took the initiative to organize the local population in providing aid for the soldiers. After returning to Geneva, he recorded his experiences in the book A Memory of Solferino, in which he advocated the formation of an organization that would provide relief for the wounded without discrimination in times of war. In February 1863, Dunant was a member of a five-person committee that sought to put his plan into action, which in effect founded the organization that would become the International Committee of the Red Cross. A year later, he took part in a diplomatic conference organized by the Swiss government that led to the signing of the First Geneva Convention.\n\nDunant became embroiled in a business scandal in 1867 which resulted in his bankruptcy and expulsion from the International Committee."
     },
     {
       "id": "10-30-1905-154ea4f5",
@@ -1235,7 +1341,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Nicholas II (18 May [O.S. 6 May] 1868 – 17 July 1918) was the last Emperor of Russia from 1 November 1894 until his abdication in 1917, during the Russian Revolution. A member of the Romanov dynasty, he oversaw the Russian Empire's role in the Russo-Japanese War and the First World War. During the Russian Civil War, Nicholas and his family were murdered by the Bolsheviks.\n\nBorn in Tsarskoye Selo, Nicholas was the eldest son of Emperor Alexander III and Empress Maria Feodorovna. He was educated privately and trained for military service, but was widely considered ill-prepared for the demands of ruling a vast empire. Despite ostensibly presiding over a constitutional monarchy, Nicholas resisted political reform and retained autocratic control over the nation's governance even after the establishment of the Duma. While his reign witnessed significant industrial growth and diplomatic engagement, it was also marked by domestic unrest, military defeats, and widespread criticism of his leadership.\n\nNicholas faced mounting disapproval following Russia's defeat in the Russo-Japanese War as well as the turmoil of the 1905 Revolution. During World War I, his popularity declined even further as military losses and economic hardship eroded public confidence in his rule. In March 1917, the February Revolution forced his abdication, ending the Romanov dynasty's 304-year rule."
     },
     {
       "id": "10-30-1905-0db035f3",
@@ -1256,7 +1364,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Boyd Dunlop Morehead (24 August 1843 – 30 October 1905) was a politician in Queensland, Australia. He was Premier of Queensland from November 1888 to June 1890."
     },
     {
       "id": "10-30-1900-ca0240e1",
@@ -1277,7 +1387,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Ragnar Arthur Granit (30 October 1900 – 12 March 1991) was a Finnish and Swedish neurophysiologist who was awarded the Nobel Prize in Physiology or Medicine in 1967 along with Haldan Keffer Hartline and George Wald \"for their discoveries concerning the primary physiological and chemical visual processes in the eye\". Granit carried out fundamental research on the retina and the physiological mechanisms of colour vision at the University of Helsinki, and later investigated the neural control of movement at the Karolinska Institutet in Stockholm."
     },
     {
       "id": "10-30-1896-c1890ad9",
@@ -1298,7 +1410,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Harry R. Truman (October 30, 1896 – May 18, 1980) was an American businessman, bootlegger, and prospector. He lived near Mount St. Helens, a volcano in the Cascade Range in the state of Washington, and was the owner and caretaker of Mount St. Helens Lodge at Spirit Lake near the base of the mountain.\n\nAfter Mount St. Helens awoke from dormancy in March 1980, Truman became a folk hero in the weeks leading to the volcano's May eruption, refusing to evacuate his home despite repeated orders from authorities. He believed the dangers of eruption had been exaggerated by \"those goddamn geologists\". On May 18, 1980, Truman was killed in the cataclysmic eruption of Mount St. Helens by a pyroclastic flow that overtook his lodge and buried the site under 150 ft (46 m) of volcanic debris."
     },
     {
       "id": "10-30-1895-b47958f0",
@@ -1319,7 +1433,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Dickinson Woodruff Richards Jr. (October 30, 1895 – February 23, 1973) was an American physician and physiologist."
     },
     {
       "id": "10-30-1895-fca1174c",
@@ -1340,7 +1456,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Gerhard Johannes Paul Domagk (30 October 1895 – 24 April 1964) was a German pathologist and bacteriologist.\n\nHe is credited with the discovery of sulfonamidochrysoidine (KL730) as an antibiotic for which he received the 1939 Nobel Prize in Physiology or Medicine. The drug became the first commercially available antibiotic and marketed under the brand name Prontosil.\n\nWhile working in the pathology department of the University of Münster, Domagk was invited to join the IG Farben branch at Elberfeld (later Wuppertal) in 1927. His duty was to test chemical compounds prepared at the IG Farben laboratory for potential drugs. A novel compound synthesised by Fritz Mietzsch and Joseph Klarer, a benzene derivative of azo dye attached with sulphonamide group as a side chain was found to have antibacterial activity against human bacterium Streptococcus pyogenes. In 1935, Domagk's only daughter, Hildegarde, injured herself and contracted a streptococcal infection. In a desperate attempt to save his daughter's arm from amputation and her life, Domagk used the new compound that eventually cured the infection. Given the brand name Prontosil, the new drug became the first antibiotic commercially available for bacterial infections."
     },
     {
       "id": "10-30-1895-36316042",
@@ -1361,7 +1479,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Sir James Brown Patterson (18 November 1833 – 30 October 1895), was an Australian politician who served as premier of Victoria from 1893 to 1894.\n\nPatterson was born in 1833 at Patterson Cottage, Alnwick, Northumberland, England to James Patterson, contractor, and Agnes, née Brown. Patterson emigrated to Victoria in 1852 to seek his fortune on the goldfields. After a few years as a digger and four as a farmer, he settled in Chewton, where he went into business as a butcher, later moving into real estate. He was Mayor of Chewton for four years before he was elected to the Victorian Legislative Assembly for Castlemaine in 1870.\n\nA moderate conservative, Patterson served in the second third governments of the liberal leader Graham Berry, as commissioner for public works in August 1875 and as commissioner for public works and Vice-President of the Board of Land and Works in 1877–1880. From July 1878 to March 1880 he was also Postmaster-General. After 1881 he went into opposition, under the leadership of Duncan Gillies, and was commissioner for trade and customs in the Gillies government from 1889 to 1890."
     },
     {
       "id": "10-30-1894-e08e3762",
@@ -1382,7 +1502,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "Honoré Mercier (October 15, 1840 – October 30, 1894) was a Canadian lawyer, journalist and politician in Quebec. He was the ninth premier of Quebec from January 27, 1887, to December 21, 1891, as leader of the Parti National or Quebec Liberal Party (PLQ). He rose to power by mobilizing the Francophone opposition to the execution of Louis Riel, denouncing it as a betrayal by John A. Macdonald's Conservative government."
     },
     {
       "id": "10-30-1893-935a3d8d",
@@ -1403,7 +1525,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Sir John Joseph Caldwell Abbott (March 12, 1821 – October 30, 1893) was the third prime minister of Canada, serving from 1891 to 1892. He held office as the leader of the Conservative Party.\n\nAbbott was born in what is now Saint-André-d'Argenteuil, Quebec. He studied law at McGill University and became one of Montreal's best-known lawyers, later returning to McGill as a professor of law and earning a Doctor of Civil Law degree. He was perhaps best known for his successful defence of the perpetrators of the St. Albans Raid. Abbott involved himself in politics from a young age, signing the Montreal Annexation Manifesto in 1849 – which he later regretted – and winning election to the Legislative Assembly of the Province of Canada in 1860. In the lead-up to Confederation he was a prominent advocate for the rights of English-speaking Quebecers.\n\nIn the 1867 federal election, Abbott was elected to the new House of Commons of Canada as a member of the Conservative Party. A telegram leaked from his office played a key part in the Pacific Scandal of 1873, which led to the downfall of John A. Macdonald's first government. Abbott was appointed to the Senate in 1887, in order to become leader of the Government in the Senate. He became prime minister in June 1891 following Macdonald's death in office."
     },
     {
       "id": "10-30-1888-af0b39e7",
@@ -1424,7 +1548,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Lobengula Khumalo (c. 1835 – c. 1894) was the second and last official king of Mthwakazi (historically called Matabeleland in English). Both names in the Ndebele language mean \"the men of the long shields\", a reference to the Ndebele warriors' use of the Nguni shield."
     },
     {
       "id": "10-30-1887-6e438923",
@@ -1445,7 +1571,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Sukumar Ray (30 October 1887 – 10 September 1923) was a Bengali writer and poet from British India. He is remembered mainly for his writings for children. He was the son of children's story writer Upendrakishore Ray Chowdhury and the father of Indian filmmaker Satyajit Ray."
     },
     {
       "id": "10-30-1882-52d1eb8e",
@@ -1466,7 +1594,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "William Forster (16 October 1818 – 30 October 1882) was a pastoral squatter, colonial British politician, Premier of New South Wales from 27 October 1859 to 9 March 1860, and poet."
     },
     {
       "id": "10-30-1878-614b89bc",
@@ -1487,7 +1617,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Jacob Ludolf Arthur Scherbius (30 October 1878 – 13 May 1929) was a German electrical engineer who is best known for inventing the mechanical rotor cipher Enigma machine. He patented the invention and later sold the machine under the brand name Enigma."
     },
     {
       "id": "10-30-1873-73b0d37b",
@@ -1508,7 +1640,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Francisco Ignacio Madero González (30 October 1873 – 22 February 1913) was a Mexican businessman, revolutionary, writer, politician, and statesman who served as the 37th president of Mexico from 1911 until he was deposed and assassinated in a coup d'état in February 1913. He came to prominence as an advocate for democracy and as an opponent of President and dictator Porfirio Díaz. After Díaz claimed to have won the fraudulent election of 1910 despite promising a return to democracy, Madero started the Mexican Revolution to oust Díaz. The Mexican revolution would continue until 1920, well after Madero and Díaz's deaths, with hundreds of thousands dead.\n\nA member of one of Mexico's wealthiest families, Madero studied business at the École des Hautes Études Commerciales de Paris. An advocate for social justice and democracy, his 1908 book The Presidential Succession in 1910 called for Mexican voters to prevent the reelection of Porfirio Díaz, whose regime had become increasingly authoritarian. Bankrolling the opposition Anti-Reelectionist Party, Madero's candidacy garnered widespread support in the country. He challenged Díaz in the 1910 election, which resulted in his arrest."
     },
     {
       "id": "10-30-1864-1db495fe",
@@ -1529,7 +1663,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The Second Schleswig War or German-Danish War, also sometimes known as the Prusso-Danish War or Dano-Prussian War, was the second military conflict over the Schleswig–Holstein question of the 19th century. The war began on 1 February 1864, when Prussian and Austrian forces crossed the border into the Danish fief Schleswig. Denmark fought troops of the Kingdom of Prussia and the Austrian Empire representing the German Confederation.\n\nLike the First Schleswig War (1848–1852), it was fought for control of the duchies of Schleswig, Holstein, and Lauenburg. Succession disputes concerning the duchies arose when Frederick VII, King of Denmark died without an heir acceptable to the German Confederation. The war started after the passing of the November Constitution of 1863, which tied the Duchy of Schleswig more closely to the Danish kingdom, which was viewed by the German side as a violation of the London Protocol.\n\nThe war ended on 30 October 1864, with the Treaty of Vienna and Denmark's cession of the Duchies of Schleswig, Holstein and Saxe-Lauenburg to Prussia and Austria."
     },
     {
       "id": "10-30-1863-f86e52f4",
@@ -1550,7 +1686,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "George I (born Prince William of Schleswig-Holstein-Sonderburg-Glücksburg; 24 December 1845 – 18 March 1913) was King of Greece from 30 March 1863 until his assassination on 18 March 1913. He was the first monarch of a Greek dynasty that ruled, with a few breaks, until the monarchy was abolished in 1973.\n\nOriginally a Danish prince, George was born in Copenhagen, and seemed destined for a career in the Royal Danish Navy. He was only 17 years old when he was elected king by the Greek National Assembly, which had deposed the unpopular King Otto. His nomination was both suggested and supported by the great powers: the United Kingdom of Great Britain and Ireland, the Second French Empire and the Russian Empire. He married Grand Duchess Olga Constantinovna of Russia in 1867. Two of his sisters, Alexandra and Dagmar, married into the British and Russian royal families. Edward VII of the United Kingdom and Alexander III of Russia were his brothers-in-law, and George V of the United Kingdom, Christian X of Denmark, Haakon VII of Norway, and Nicholas II of Russia were his nephews.\n\nGeorge's reign of almost 50 years (the longest in modern Greek history) was characterized by territorial gains as Greece established its place in pre-World War I Europe."
     },
     {
       "id": "10-30-1858-e72c54c6",
@@ -1571,7 +1709,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Bradford is a city in West Yorkshire, England. It became a municipal borough in 1847, received a city charter in 1897 and, since the 1974 reform, the city status has belonged to the larger City of Bradford metropolitan borough. In the 2021 census, the city itself had a population of 352,317, making it the second-largest subdivision of the West Yorkshire Built-up Area after Leeds, which is approximately 9 mi (14 km) to the east. The wider metropolitan borough had a population of 546,976 at the same census, making it one of the most populous districts in England.\n\nHistorically part of the West Riding of Yorkshire, Bradford grew in the 19th century as an international centre of textile manufacture, particularly wool. It was a boomtown of the Industrial Revolution, and amongst the earliest industrialised settlements, rapidly becoming the \"wool capital of the world\". This gave rise to the nicknames \"Woolopolis\" and \"Wool City\". Lying in the eastern foothills of the Pennines, the area's access to supplies of coal, iron ore and soft water facilitated the growth of a manufacturing base, which, as textile manufacture grew, led to an explosion in population and was a stimulus to civic investment. There is a large amount of listed Victorian architecture in Bradford including the grand Italianate city hall."
     },
     {
       "id": "10-30-1857-727f4292",
@@ -1587,7 +1727,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Georges Albert Édouard Brutus Gilles de la Tourette (30 October 1857 – 22 May 1904) was a French neurologist and the eponym of Tourette syndrome, a neurodevelopmental disorder characterized by tics. His main contributions in medicine were in the fields of hypnotism and hysteria."
     },
     {
       "id": "10-30-1836-72f1620c",
@@ -1608,7 +1750,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Napoleon III (born Charles-Louis Napoléon Bonaparte; 20 April 1808 – 9 January 1873) was the first president of France from 1848 to 1852 and then Emperor of the French from 1852 until his deposition in 1870. He was the first elected president, second emperor, and the last monarch of France. He established the Second French Empire in 1852, which began a period of rapid industrialization and expansion of infrastructure in France and saw the rise of French influence in geopolitics after several decades of instability. As head of state of France for 22 years, he was the longest-reigning French head of state since the end of the Ancien régime.\n\nNapoleon III was born at the height of the First French Empire in the Tuileries Palace in Paris, the son of Louis Bonaparte, King of Holland (r. 1806–1810), and Hortense de Beauharnais. He was the paternal nephew of the reigning Emperor Napoleon I. As a young man, he led two failed coups against the July Monarchy, for which he was imprisoned in 1840. In 1848, after the overthrow of the July Monarchy in the February Revolution, he was elected president of the French Second Republic. He seized power by force in 1851 when he could not constitutionally be re-elected."
     },
     {
       "id": "10-30-1831-ff76f9b7",
@@ -1629,7 +1773,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Nat Turner (October 2, 1800 – November 11, 1831) was an enslaved Black American carpenter and preacher who led a four-day rebellion of both slave and free Black people in Southampton County, Virginia, in August 1831. Turner's Rebellion resulted in the death of 55 White people before state militias suppressed the uprising. At the same time, as many as 120 Black men, women, and children, many of whom were not involved in the revolt, were killed by soldiers and local mobs in retaliation.\n\nTurner was captured in October 1831 and, after a trial, was executed in November. Before his execution, he told his story to attorney Thomas Ruffin Gray, who published The Confessions of Nat Turner in November 1831.\n\nIn 2002, scholar Molefi Kete Asante included Nat Turner on his list of 100 Greatest African Americans. Turner has been depicted in films, literature, and plays, as well as many scholarly works."
     },
     {
       "id": "10-30-1817-842409de",
@@ -1650,7 +1796,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Simón José Antonio de la Santísima Trinidad Bolívar Palacios Ponte y Blanco (24 July 1783 – 17 December 1830) was a Venezuelan military officer and statesman who led what are currently the countries of Bolivia, Colombia, Ecuador, Panama, Peru, and Venezuela to independence from the Spanish Empire. He is known colloquially as El Libertador, \"the Liberator\", of America.\n\nBolívar was born in Caracas in the Captaincy General of Venezuela into a wealthy family of South American-born Spaniards (criollo) but lost both parents as a child. He was educated abroad and lived in Spain, as was common for men of upper-class families in his day. While living in Madrid from 1800 to 1802, he was introduced to Enlightenment philosophy and married María Teresa Rodríguez del Toro y Alaysa, who died in Venezuela from yellow fever in 1803. From 1803 to 1805, Bolívar embarked on a Grand Tour that ended in Rome, where he swore to end Spanish rule in the Americas. In 1807, Bolívar returned to Venezuela and promoted Venezuelan independence to other wealthy creoles. When Napoleon's Peninsular War weakened Spanish authority, Bolívar became a zealous combatant and politician in the Spanish American wars of independence."
     },
     {
       "id": "10-30-1809-39ae34d3",
@@ -1671,7 +1819,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "William Henry Cavendish Cavendish-Bentinck, 3rd Duke of Portland (14 April 1738 – 30 October 1809) was a British Whig and later Tory politician during the late Georgian era. He served as chancellor of the University of Oxford (1792–1809) and as Prime Minister of Great Britain (1783) and then of the United Kingdom (1807–1809). The gap of 23 years between his two terms as prime minister is the longest of any British prime minister. He is also an ancestor of Queen Elizabeth II and King Charles III, through his great-granddaughter Cecilia Bowes-Lyon, Countess of Strathmore and Kinghorne.\n\nPortland was known before 1762 by the courtesy title Marquess of Titchfield. He held a title for every degree of British nobility: duke, marquess, earl (Earl of Portland), viscount (Viscount Woodstock), and baron (Baron Cirencester). He was the leader of the Portland Whigs faction, which broke with the Whig leadership of Charles James Fox and joined with William Pitt the Younger in the wake of the French Revolution."
     },
     {
       "id": "10-30-1806-fe839388",
@@ -1692,7 +1842,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The War of the Fourth Coalition (French: Guerre de la Quatrième Coalition) was a war spanning 1806–1807 that saw a multinational coalition fight against Napoleon's French Empire, subsequently being defeated. The main coalition partners were Prussia and Russia with Saxony, Sweden, and Great Britain also contributing. Excluding Prussia, some members of the coalition had previously been fighting France as part of the Third Coalition, and there was no intervening period of general peace. On 9 October 1806, Prussia declared war on France and joined a renewed coalition, fearing the rise in French power after the defeat of Austria and establishment of the French-sponsored Confederation of the Rhine in addition to having learned of French plans to cede Prussian-desired Hanover to Britain in exchange for peace. Prussia and Russia mobilized for a fresh campaign with France, massing troops in Saxony.\n\nNapoleon decisively defeated the Prussians in an expeditious campaign that culminated at the Battle of Jena–Auerstedt on 14 October 1806. French forces under Napoleon occupied Prussia, pursued the remnants of the shattered Prussian Army, and captured Berlin. They then advanced all the way to East Prussia, Poland and the Russian frontier, where they fought an inconclusive battle against the Russians at the Battle of Eylau on 7–8 February 1807."
     },
     {
       "id": "10-30-1786-268952f1",
@@ -1713,7 +1865,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Philippe-Joseph Aubert de Gaspé (30 October 1786 – 29 January 1871) was a Canadian lawyer, writer, and seigneur. He is known chiefly for his novel Les Anciens Canadiens (translated as The Canadians of Old, 1864), considered the first classic of French Canadian fiction."
     },
     {
       "id": "10-30-1751-139d1b14",
@@ -1734,7 +1888,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Richard Brinsley Sheridan (30 October 1751 – 7 July 1816) was an Anglo-Irish playwright, writer and Whig politician who sat in the British House of Commons from 1780 to 1812, representing the constituencies of Stafford, Westminster and Ilchester. The owner of the Theatre Royal, Drury Lane, in London, he wrote several prominent plays such as The Rivals (1775), The Duenna (1775), The School for Scandal (1777) and A Trip to Scarborough (1777). He served as Treasurer of the Navy from 1806 to 1807. Sheridan died in 1816 and was buried at Poets' Corner in Westminster Abbey. His plays remain a central part of the Western canon and are frequently performed around the world."
     },
     {
       "id": "10-30-1735-7561601f",
@@ -1755,7 +1911,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "John Adams (October 30, 1735 – July 4, 1826) was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from Great Britain. During the latter part of the Revolutionary War and in the early years of the new nation, he served the Continental Congress of the United States as a senior diplomat in Europe. Adams was the first vice president of the United States, serving from 1789 to 1797. He was a dedicated diarist and regularly corresponded with contemporaries, including his wife and advisor Abigail Adams and his friend and rival Thomas Jefferson.\n\nA lawyer and political activist prior to the Revolution, Adams was devoted to the right to counsel and presumption of innocence. He defied anti-British sentiment and successfully defended British soldiers against murder charges arising from the Boston Massacre. Adams was a Massachusetts delegate to the Continental Congress and became a leader of the revolution. He seconded the Lee Resolution, which formally separated the United Colonies from Great Britain, and as a member of the Committee of Five assisted Jefferson in drafting the Declaration of Independence and was its primary advocate in Congress."
     },
     {
       "id": "10-30-1712-6173257b",
@@ -1776,7 +1934,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Canon Giovanni Pietro Francesco Agius de Soldanis (Maltese: Ġann Piet Franġisk Agius de Soldanis, 30 October 1712 – 30 January 1770), often called de Soldanis (Maltese: Sultana), was a Maltese linguist, historian and cleric from the island of Gozo. He wrote the first lexicon and systematic grammar of the Maltese language, and he was the first librarian of the Bibliotheca Publica, the precursor of the National Library of Malta."
     },
     {
       "id": "10-30-1697-930df0de",
@@ -1797,7 +1957,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Holy Roman Empire, also known as the Holy Roman Empire of the German Nation after 1512, was a polity comprising and controlling much of Central Europe and Western Europe, headed by the Holy Roman Emperor and characterized by a decentralized political structure. It developed in the Early Middle Ages (beginning in either 800 or 962) and lasted for a millennium until its dissolution in 1806 during the Napoleonic Wars. Initially, it consisted of three constituent kingdoms—Germany, Italy, and (from 1032) Burgundy—held together by the emperor's overlordship. By the 15th century, imperial governance had become concentrated in and upon the Kingdom of Germany, as the empire's effective control over Italy and Burgundy had largely disappeared.\n\nOn 25 December 800, Pope Leo III crowned Charlemagne (the Frankish king) as Roman Emperor, reviving the title more than three centuries after the fall of the Western Roman Empire in 476. The title had again lapsed by 924 but was revived again in 962 with the crowning of Otto of Saxony as emperor by Pope John XII. Otto the Great (as he became known) was King of the Germans but as emperor he became Charlemagne's successor, ruling in lands that had been first brought together as the Carolingian Empire. From 962 until the 13th century, the empire was one of the most powerful monarchies in Europe."
     },
     {
       "id": "10-30-1685-1be0adbc",
@@ -1818,7 +1980,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Michel Le Tellier, marquis de Barbezieux, seigneur de Chaville et de Viroflay (19 April 1603 – 30 October 1685) was a French statesman."
     },
     {
       "id": "10-30-1660-e805a5d1",
@@ -1839,7 +2003,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Ernest August, Duke of Schleswig-Holstein-Sonderburg-Augustenburg (30 October 1660 – 12 March 1731) was the third son of Duke Ernest Günther and his wife Auguste.\n\nErnest August converted to Catholicism and became a canon in Strasbourg. However, he later reverted to Lutheranism.\n\nIn 1692, he succeeded his childless brother Frederick as Duke of Augustenburg. In 1695 he married Baroness Maria Theresia of Weinberg (d. 1712). This marriage remained childless."
     },
     {
       "id": "10-30-1657-77e5642b",
@@ -1860,7 +2026,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "The Anglo-Spanish War of 1654–1660 was fought between the Commonwealth of England and Habsburg Spain. It was driven by the economic and religious rivalry between the two countries, with each side attacking the other's commercial and colonial interests in various ways, such as privateering and naval expeditions.\n\nIn 1655, an English amphibious expedition invaded Spanish territory in the Caribbean, eventually capturing the island of Jamaica. In 1657, England formed an alliance with France, merging the Anglo-Spanish war with the larger Franco-Spanish War, with major land actions that took place in the Spanish Netherlands.\n\nAlthough the war was terminated after the Restoration of King Charles II of England in 1660, tensions in the Caribbean with regard to the English possession of Jamaica kept the conflict going intermittently for over ten years. This included raids on Spanish territory by notable Privateer Henry Morgan. The war officially ended with two peace treaties, which were signed at Madrid in 1667 and 1670."
     },
     {
       "id": "10-30-1632-77cf1d76",
@@ -1881,7 +2049,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Sir Christopher Wren (30 October 1632 [O.S. 20 October] – 8 March 1723 [O.S. 25 February]) was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England. Known for his work in the English Baroque style, he was accorded responsibility for rebuilding 52 churches in the City of London after the Great Fire in 1666, including what is regarded as his masterpiece, St Paul's Cathedral, on Ludgate Hill, completed in 1710.\n\nThe principal creative responsibility for a number of the churches is now more commonly attributed to others in his office, especially Nicholas Hawksmoor. Other notable buildings by Wren include the Royal Hospital Chelsea, the Old Royal Naval College, Greenwich, and the south front of Hampton Court Palace. Educated in Latin and Aristotelian physics at the University of Oxford, Wren was a founder of the Royal Society and served as its president from 1680 to 1682. His scientific work was highly regarded by Isaac Newton and Blaise Pascal."
     },
     {
       "id": "10-30-1558-1249e16b",
@@ -1902,7 +2072,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Jacques Nompar de Caumont, 1st Duke of La Force (30 December 1558 – 10 May 1652) was a Marshal of France and Peer of France."
     },
     {
       "id": "10-30-1340-4d7d880a",
@@ -1923,7 +2095,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The Reconquista (Spanish and Portuguese for 'reconquest') or the fall of al-Andalus was a series of military campaigns by northern Iberian Christian polities against Muslim-ruled al-Andalus, which had been part of the Visigothic Kingdom before the Muslim Conquest of 711. The Reconquista concluded in 1492 with the capture of Granada by the Catholic Monarchs of Spain, thereby ending the presence of any Muslim rule on the Iberian Peninsula.\n\nThe beginning of the Reconquista is traditionally dated to the Battle of Covadonga (c. 718 or 722), approximately a decade after the Muslim conquest of the Iberian Peninsula began, in which the army of the Kingdom of Asturias achieved the first Christian victory over the forces of the Umayyad Caliphate since the beginning of the military invasion. By the early 11th century, the Umayyad state of Córdoba fell apart under the sustained military pressure into a series of petty successor states known as taifas. The northern kingdoms advanced further against these fiefdoms and often made them pay parias – tribute to ensure protection.\n\nFollowing an Almohad resurgence in the 12th century, the Christian kingdoms of León, Castile, Aragón, Navarre, and Portugal made further territorial gains over the ensuing decades."
     },
     {
       "id": "10-30-1270-ea632462",
@@ -1944,7 +2118,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The Eighth Crusade was the second Crusade launched by Louis IX of France, this one against the Hafsid dynasty in Ifriqiya in 1270. It is also known as the Crusade of Louis IX Against Tunis or the Second Crusade of Louis. The Crusade did not see any significant fighting as Louis died of dysentery shortly after arriving on the shores of Tunisia. The Treaty of Tunis was negotiated between the Crusaders and the Hafsids. No changes in territory occurred, though there were commercial and some political rights granted to the Christians. The Crusaders withdrew back to Europe soon after."
     },
     {
       "id": "10-30-701-e9509561",
@@ -1965,7 +2141,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Pope John VI (Latin: Ioannes VI; 655 – 11 January 705) was the bishop of Rome from 30 October 701 to his death on 11 January 705. John VI was a Greek from Ephesus who reigned during the Byzantine Papacy. His papacy was noted for military and political breakthroughs on the Italian Peninsula. He was succeeded by Pope John VII after a vacancy of less than two months. The body of the pope was buried in Old St. Peter's Basilica."
     },
     {
       "id": "10-30-637-2f8e86db",
@@ -1986,7 +2164,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The Arab–Byzantine wars or Muslim–Byzantine wars were a series of wars from the 7th to 11th centuries between the successive Islamic caliphates and the Byzantine Empire. Following the Byzantine defeat at the Battle of the Yarmuk, Muslim armies conquered most Byzantine territory in the Levant, Egypt and North Africa within decades. Arab expansion subsequently slowed to a more gradual rate, following two failed sieges of the Byzantine capital of Constantinople in the late 7th and early 8th centuries. By the mid-9th century, the Byzantines had partially recovered and proceeded to recapture some of their lost territory in Anatolia in the following decades.\n\nThe conflict began during early Muslim conquests under the expansionist Rashidun Caliphate, part of the initial spread of Islam. In the 630s, Rashidun forces from Arabia attacked and quickly overran Byzantium's Levantine and African provinces. Syria was captured in 639 and Egypt was conquered in 642. The Exarchate of Africa was gradually seized between 647 and 670. From the 650s onward, Arab naval forces began entering the Mediterranean Sea, which subsequently became a major battleground, with both sides launching raids and counterraids against islands and coastal settlements."
     },
     {
       "id": "10-30-0-0ae52fc2",
@@ -2006,7 +2186,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Benvenuta Bojani (4 May 1254 - 30 October 1292) was an Italian religious sister of the Third Order of Saint Dominic. Bojani dedicated her life to strict austerities as an act of repentance and devotion to God and was said to have had visions of angels and demons.\n\nThe confirmation of the late Bojani's popular devotion allowed for Pope Clement XIV to approve her beatification in 1763."
     },
     {
       "id": "10-30-0-bd9e8c00",
@@ -2026,7 +2208,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "John Wycliffe (also spelled Wyclif, Wickliffe, Wicklyf etc.; c. 1328 – 31 December 1384) was an English scholastic philosopher, Christian reformer, Catholic priest, and a theology professor at the University of Oxford. Wycliffe is traditionally believed to have advocated for or made a vernacular translation of the Vulgate Bible into Middle English, though more recent scholarship has minimised the extent of his advocacy or involvement for lack of direct contemporary evidence.\n\nHe became an influential dissident within the Catholic priesthood during the 14th century and his ideas are often considered an important predecessor to Protestantism. His political-theological theory of dominion meant that the church was not allowed to own property or have ecclesiastic courts, and men in mortal sin were not entitled to exercise authority in the church or state, nor to own property. Wycliffe insisted on the radical poverty of all clergy.\n\nWycliffe has been characterised as the \"evening star\" of scholasticism and as the \"morning star\" or stella matutina of the English Reformation."
     },
     {
       "id": "10-30-0-e9fa9b84",
@@ -2046,7 +2230,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Saint Marcellus of Tangier or Saint Marcellus the Centurion (Spanish: San Marcelo) (c. mid 3rd century – 298 AD) was a Roman centurion who is today venerated as a martyr-saint in both the Eastern Orthodox and the Catholic Church. His feast day is celebrated on October 30."
     },
     {
       "id": "10-30-0-7a00e103",
@@ -2066,7 +2252,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "October 30 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective October 30 are broadly the same, no matter which calendar is used."
     },
     {
       "id": "10-30-0-bc2c89c0",
@@ -2086,7 +2274,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Saint Saturninus of Cagliari (Italian: San Saturnino, Saturno) is venerated as the patron saint of Cagliari. According to Christian tradition, Saturninus was a local martyr –that is, he was killed at Cagliari by order of governor Barbarus. The legend states that he was beheaded for refusing to offer sacrifices to Jupiter during the persecutions of Christians by Diocletian.\n\nHowever, some scholars have determined that this tradition was invented centuries after the supposed martyrdom, and that the legend was devised a posteriori to attach a story to the name to whom the local ancient basilica was dedicated. But the name of the saint in Sardinian language, \"Santu Sadurru\" (Saint Saturnus) suggests that there really was the martyrdom of Saturnus, a young Christian by the pagans and the saint was exactly buried where the ancient church was erected.\n\nSaint Saturninus was confused with Saturninus of Toulouse (Sernin). \"Saturninus\" was the name of several other martyrs, including some belonging to the group of the Martyrs of Abitina, and close trading ties and communications between North Africa and Cagliari may have resulted in the cult of a North African saint becoming attached to this Sardinian location."
     },
     {
       "id": "10-30-0-bbea414d",
@@ -2106,7 +2296,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Serapion of Antioch was a Patriarch of Antioch (Greek: Σεραπίων; 191–211). He is known primarily through his theological writings, although all but a few fragments of his works have perished. His feast day is celebrated on 30 October."
     },
     {
       "id": "10-30-0-a94549ff",
@@ -2126,7 +2318,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "The Holy Martyrs Zenobios and Zenobia (died c.290; Greek:Ζηνόβιος καὶ Ζηνοβία; occasionally (and incorrectly) Σινόβιος καὶ Σινοβία; Latin: Zenobius et Zenobia, Slavonic: Зиновій и Зиновія) are recognized by Eastern Orthodox Church and the Roman Catholic Church; their day is October 30.\n\nAccording to the Byzantine hagiography, Zenobius and his sister Zenobia were from Aegae, Cilicia. Zenobios was a physician and because of his divine healing powers he was consecrated bishop of Aegae. They were tortured and beheaded around 290, during Diocletian's persecutions.\n\nIt has been argued that the characters are mythological, possibly arisen from the confusion of the reading of martyrologies. Hippolyte Delehaye suggested a possible compilation by an unknown hagiographer who put together parts from the hagiography of Saints Cosmas and Damian with mentions of various saints named Zenobios/Zenobius."
     },
     {
       "id": "10-30-0-f9ea518d",
@@ -2146,7 +2340,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "The Remembrance Day for the Victims of Political Repression (Russian: День памяти жертв политических репрессий) is an annual day when victims of political repression in the Soviet Union are remembered and mourned across the Russian Federation."
     },
     {
       "id": "10-30-0-568aae7b",
@@ -2166,7 +2362,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Mischief Night or Mischievous Night is an informal holiday where young people engage in jokes, pranks, vandalism, or parties on October 30th. It is celebrated mostly in Yorkshire and other parts of Northern England on the night before Guy Fawkes night, 4th November."
     },
     {
       "id": "10-30-0-feed6ccf",
@@ -2186,7 +2384,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Thevar Jayanthi (\"birth anniversary of Thevar\"), which falls on 30 October, is an annual commemoration of the birth anniversary of Pasumpon Muthuramalingam Thevar. It is celebrated primarily by the Thevar community in the southern districts of Tamil Nadu, the southernmost state of India. Although not an official public holiday, many schools and businesses in the area remain closed on the day."
     }
   ]
 }

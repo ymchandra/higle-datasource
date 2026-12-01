@@ -1,7 +1,7 @@
 {
   "date": "02-24",
   "display_date": "February 24",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:32:12Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -138,7 +138,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Russo-Ukrainian war began in February 2014 and is ongoing. Following Ukraine's Revolution of Dignity, Russia occupied Crimea and annexed it from Ukraine. It then supported Russian separatist armed groups who started a war in the eastern Donbas region against Ukraine's military. In 2018, Ukraine declared the region to be occupied by Russia. The first eight years of conflict also involved naval incidents and cyberwarfare. In February 2022, Russia launched a full-scale invasion of Ukraine and began occupying more of the country, starting the current phase of the war, the largest conflict in Europe since World War II. The war has resulted in a refugee crisis and hundreds of thousands of deaths.\n\nIn early 2014, the Euromaidan protests led to the Revolution of Dignity and the flight of Ukraine's pro-Russian president Viktor Yanukovych. Immediately after, unmarked Russian troops occupied Crimea. In March 2014, Russia annexed Crimea after an illegitimate referendum. Meanwhile, pro-Russian protests began in parts of southeastern Ukraine. In April 2014, Russian-backed militants seized towns and cities in Ukraine's eastern Donbas region and proclaimed the Donetsk People's Republic (DPR) and the Luhansk People's Republic (LPR) as independent states, starting the Donbas war."
     },
     {
       "id": "02-24-2020-1532c1ae",
@@ -159,7 +161,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Mahathir bin Mohamad (Jawi: محاضر بن محمد; Malay: [mahade (r) muhammad, -ðe (r)] ; born 10 July 1925) is a Malaysian politician, physician and author who served as the fourth and seventh prime minister of Malaysia from 1981 to 2003 and again from 2018 to 2020. He was the country's longest-serving prime minister, serving for a cumulative total of 24 years. His political career has spanned more than 75 years, from joining protests opposing citizenship policies for non-Malays in the Malayan Union in the 1940s to forming the Gerakan Tanah Air coalition in 2022. During his premiership, Mahathir was granted the title \"Father of Modernisation\" (Malay: Bapa Pemodenan) for his pivotal role in transforming the country's economy and infrastructure. At 101 years old, he is the second-oldest living former state leader in the world and the first Malaysian prime minister to reach that age.\n\nBorn and raised in Alor Setar, Kedah, Mahathir excelled at school and became a physician. He became active in UMNO before entering the parliament of Malaysia in 1964 as the Member of Parliament for Kota Setar Selatan, serving until he lost his seat in 1969, subsequently falling out with Prime Minister Tunku Abdul Rahman and being expelled from UMNO. In 1970, he released the book The Malay Dilemma."
     },
     {
       "id": "02-24-2018-30807582",
@@ -180,7 +184,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Haukur Hilmarsson (22 July 1986 – 24 February 2018) was an Icelandic political activist. He played a crucial role in initiating a movement for the rights of refugees in Iceland. He rose to prominence during the 2009 Icelandic financial crisis protests after climbing to the roof of the house of the Icelandic parliament, Alþingishúsið, and hoisting the flag of the Bónus supermarket chain on the building's flagpole. His arrest two weeks later resulted in an attempt by a crowd of protesters to storm the Icelandic Police headquarters in downtown Reykjavík where Haukur was held and from where he was subsequently released."
     },
     {
       "id": "02-24-2016-ef063bf3",
@@ -201,7 +207,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Tara Air Flight 193 was a scheduled domestic passenger flight from Pokhara to Jomsom, Nepal. On 24 February 2016, eight minutes after take-off, the aircraft serving the flight, a Viking Air DHC-6-400 Twin Otter went missing with 23 people on board.\n\nHours later, the wreckage was found near the village of Dana, Myagdi District. There were no survivors. It was Tara Air's deadliest accident."
     },
     {
       "id": "02-24-2016-07350b6a",
@@ -222,7 +230,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Sir Peter Kenilorea (23 May 1943 – 24 February 2016) was a Solomon Islander politician, officially styled The Rt Hon. Sir Peter Kenilorea as a member of the Privy Council of the United Kingdom. He was the first prime minister of an independent Solomon Islands, from 1978 to 1981, and also served a second term from 1984 to 1986."
     },
     {
       "id": "02-24-2015-4be8ceab",
@@ -243,7 +253,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Metrolink (reporting mark SCAX) is a commuter rail system in Southern California, serving Los Angeles, Orange, Riverside, San Bernardino, San Diego and Ventura counties. The system consists of eight lines and 68 stations operating on 545.6 miles (878.1 km) of track. This includes Arrow, which Metrolink operates under a contract with the San Bernardino County Transportation Authority (SBCTA).\n\nIn 2025, the system had a ridership of 6,063,500, or about 20,800 per weekday as of the third quarter of 2026.\n\nMetrolink connects with Los Angeles County's Metro Rail and Metro Busway systems, North County Transit District's Coaster commuter rail and Sprinter hybrid rail services, and with Amtrak's Pacific Surfliner, Coast Starlight, Southwest Chief, Sunset Limited, and Texas Eagle inter-city rail services. Metrolink owns several hundred miles of track and also operates over track shared with freight railroads and other public agencies."
     },
     {
       "id": "02-24-2014-ba92713d",
@@ -264,7 +276,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Alexis Jan Atthill Hunter (4 November 1948 – 24 February 2014) was a New Zealand painter and photographer, who used feminist theory in her work. She lived and worked in London UK, and Beaurainville France. Hunter was also a member of the Stuckism collective.\n\nHer archive and artistic legacy is now administered by the Alexis Hunter Trust."
     },
     {
       "id": "02-24-2014-1b6f9f6d",
@@ -285,7 +299,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Harold Allen Ramis (RAY-miss; November 21, 1944 – February 24, 2014) was an American actor, comedian, and filmmaker. His film acting roles include Egon Spengler in Ghostbusters (1984) and Ghostbusters II (1989), and as Russell Ziskey in Stripes (1981); he also co-wrote those films. As a director, his films include the comedies Caddyshack (1980), National Lampoon's Vacation (1983), Groundhog Day (1993), Analyze This (1999) and Analyze That (2002). Ramis was the original head writer of the television series SCTV, on which he also performed, as well as a co-writer of Groundhog Day and National Lampoon's Animal House (1978). The final film that he wrote, produced, directed, and acted in was Year One (2009).\n\nRamis's films influenced subsequent generations of comedians, comedy writers and actors. Filmmakers and actors including Jay Roach, Jake Kasdan, Adam Sandler, Judd Apatow, and Peter and Bobby Farrelly have listed his films among their favorites. Along with Danny Rubin, he won the BAFTA Award for Best Original Screenplay for Groundhog Day."
     },
     {
       "id": "02-24-2008-b15df04f",
@@ -306,7 +322,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Fidel Alejandro Castro Ruz (13 August 1926 – 25 November 2016) was a Cuban revolutionary and politician who was the leader of Cuba from 1959 to 2011. He served as prime minister from 1959 to 1976, president from 1976 to 2008, and first secretary of the Communist Party of Cuba from 1965 until 2011. Ideologically a Marxist–Leninist and Cuban nationalist, under his administration, Cuba became a one-party communist state; industry and business were nationalized, and socialist reforms were implemented throughout society.\n\nBorn in Birán, as the son of a wealthy Spanish farmer, Castro adopted leftist and anti-imperialist ideas while studying law at the University of Havana. After participating in rebellions against right-wing governments in the Dominican Republic and Colombia, he planned the overthrow of Cuban president Fulgencio Batista, launching a failed attack on the Moncada Barracks in 1953. After a year's imprisonment, Castro travelled to Mexico where he formed a revolutionary group, the 26th of July Movement, with his brother, Raúl Castro, and Ernesto \"Che\" Guevara. Returning to Cuba, Castro took a key role in the Cuban Revolution by leading the movement in a guerrilla war against Batista's forces from the Sierra Maestra. After Batista's overthrow in 1959, Castro assumed military and political power as Cuba's prime minister."
     },
     {
       "id": "02-24-2007-0d9c9105",
@@ -327,7 +345,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "A reconnaissance satellite or intelligence satellite (commonly, although unofficially, referred to as a spy satellite) is an Earth observation satellite or communications satellite deployed for military or intelligence applications.\n\nThe first generation type (i.e., Corona and Zenit) took photographs, then ejected canisters of photographic film which would descend back down into Earth's atmosphere. Corona capsules were retrieved in mid-air as they floated down on parachutes. Later, spacecraft had digital imaging systems and downloaded the images via encrypted radio links.\n\nIn the United States, most information available about reconnaissance satellites is on programs that existed up to 1972, as this information has been declassified due to its age. Some information about programs before that time is still classified information, and a small amount of information is available on subsequent missions."
     },
     {
       "id": "02-24-2006-3c9b2434",
@@ -348,7 +368,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The president of the Philippines (Filipino: pangulo ng Pilipinas or presidente ng Pilipinas) is the head of state, head of government, and chief executive of the Philippines. The president leads the executive branch of the Philippine government and is the commander-in-chief of the Armed Forces of the Philippines.\n\nThe president is directly elected by the citizens of the Philippines and is one of only two nationally elected executive officials, the other being the vice president of the Philippines. However, four vice presidents have assumed the presidency without having been elected to the office, by virtue of a president's intra-term death or resignation.\n\nFilipinos generally refer to their president as pangulo or presidente in their local language. The president is limited to a single six-year term. According to Article VII, Section 4 of the 1987 Philippine Constitution, the president \"shall not be eligible for any reelection\" and \"no person who has succeeded as president and has served as such for more than four years shall be qualified for election to the same office at any time.\" This constitutional limitation was not violated in the case of Gloria Macapagal Arroyo, although she served as president for 9 years, 5 months, and 29 days, from 2001 to 2004 (three and a half years) after succeeding President Joseph Estrada, who was ousted following the Second EDSA Revolution."
     },
     {
       "id": "02-24-2001-6dceeb41",
@@ -369,7 +391,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Claude Elwood Shannon (April 30, 1916 – February 24, 2001) was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\" and is generally credited with laying the foundations of the Information Age.\n\nShannon was among the first to describe the use of Boolean algebra—essential to all digital electronic circuits—and helped found the field of artificial intelligence. The roboticist Rodney Brooks declared Shannon the 20th century engineer who contributed the most to 21st century technologies, and the mathematician Solomon W. Golomb described his intellectual achievement as \"one of the greatest of the twentieth century\".\n\nAt the University of Michigan, Shannon graduated with Bachelor of Science degrees in electrical engineering and mathematics, both in 1936. The following year, in his MIT electrical engineering master's thesis \"A Symbolic Analysis of Relay and Switching Circuits\", he demonstrated that electrical applications of Boolean algebra could construct any logical numerical relationship, thereby establishing the theory behind digital computing and digital circuits. Called by some the most important master's thesis of all time, it is the \"birth certificate of the digital revolution\", and started him in a lifetime of work that led him to win a Kyoto Prize in 1985."
     },
     {
       "id": "02-24-2001-0c54e2f2",
@@ -390,7 +414,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "Theodore Norbert Marier (October 17, 1912 – February 24, 2001) was a church musician, educator, arranger and scholar of Gregorian Chant. He founded St. Paul's Choir School in Cambridge, Massachusetts in 1963, and served as the second president of the Church Music Association of America."
     },
     {
       "id": "02-24-2000-81775555",
@@ -411,7 +437,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Pope John Paul II (born Karol Józef Wojtyła; 18 May 1920 – 2 April 2005) was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005. He was the first non-Italian pope since Adrian VI in the 16th century, as well as the third longest-serving pope in history, after St. Peter and Pius IX. In addition to this, he was an important philosopher and theologian of the 20th century.\n\nIn his youth, Wojtyła worked occasionally as a stage actor. He graduated from an all-boys high school in Wadowice, Poland in 1938, shortly before World War II broke out. During the war, to avoid being kidnapped and sent to a German forced labour camp, he signed up for work in harsh conditions in a quarry. Wojtyła eventually took up acting and developed a love for the profession and participated at a local theatre. The linguistically skilled Wojtyła wanted to study Polish in university. During his studies, he was encouraged by a conversation with Adam Stefan Sapieha to study theology and become a priest. Eventually, Wojtyła rose to the position of Archbishop of Kraków and then to cardinal, both positions held by his mentor. Wojtyła was elected pope on the third day of the October 1978 conclave, becoming one of the youngest popes in more than a century. The conclave was called after the death of John Paul I, who served only 33 days as pope."
     },
     {
       "id": "02-24-1999-937e1459",
@@ -432,7 +460,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "China Southwest Airlines Flight 4509 (SZ4509) was a domestic flight in China from Chengdu Shuangliu International Airport, Sichuan to Wenzhou Yongqiang Airport, Zhejiang. On February 24, 1999, the Tupolev Tu-154M operating the flight crashed while on approach to Wenzhou Airport, killing all 61 passengers and crew members on board."
     },
     {
       "id": "02-24-1999-cba1e65f",
@@ -448,7 +478,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Andre Jules Dubus II (August 11, 1936 – February 24, 1999) was an American writer of short stories, novels, and essays."
     },
     {
       "id": "02-24-1996-40380bdf",
@@ -469,7 +501,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Miami is a coastal city in the southeast portion of the U.S. state of Florida, and the county seat of Miami-Dade County. It is the second-most populous city proper in Florida, with a population of 442,241 at the 2020 census. The Miami metropolitan area in South Florida has an estimated 6.39 million residents, ranking as the fifth-largest metropolitan area in the Southeast and eighth-largest metropolitan area in the United States. According to the Globalization and World Cities (GaWC) Research Network, Miami is classified as a Beta+ global city. Miami has the third-largest skyline in the U.S. with over 300 high-rises, 70 of which exceed 492 ft (150 m).\n\nMiami is a major urban center and leader in finance, commerce, culture, arts, and international trade. Miami's metropolitan area is the largest urban economy in Florida, with a 2023 gross domestic product of $533.674 billion. In a 2018 UBS study of 77 world cities, Miami was the third-richest city in the U.S. and the third-richest globally in purchasing power. Miami is a majority-minority city, with 70.2 percent of the city's population identifying as Hispanic and Latino as of 2020.\n\nDowntown Miami has one of the largest concentrations of international banks in the U.S. and is home to several large national and international companies."
     },
     {
       "id": "02-24-1991-02532606",
@@ -490,7 +524,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Gulf War was an armed conflict between Iraq and a 42-country coalition led by the United States in response to the Iraqi invasion of Kuwait on 2 August 1990. The coalition's efforts were carried out in two phases: Operation Desert Shield, which marked the military buildup in the Persian Gulf region from August 1990 to January 1991; and Operation Desert Storm, which began with the bombing campaign against Iraq on 17 January and continued until the liberation of Kuwait on 28 February.\n\nIraq's invasion of Kuwait was met with immediate international condemnation as well as unanimous resolutions by the UN Security Council, which demanded Iraq's immediate withdrawal on the day of the invasion and authorized a total embargo four days later. The ensuing assembly of the coalition involved the participation of 42 countries, making it the broadest military alliance since World War II, with its largest contributors being the US, Saudi Arabia, the United Kingdom, and Egypt.\n\nOn 29 November 1990, the Security Council issued an ultimatum empowering UN member states to use \"all necessary means\" to end the occupation of Kuwait if the country was not completely free of Iraqi forces by 15 January 1991. Two days after the deadline, on 17 January, the coalition began an aerial and naval bombardment of Iraq and Iraqi-occupied Kuwait, continuing this campaign for five weeks."
     },
     {
       "id": "02-24-1990-d9dbb0e1",
@@ -506,7 +542,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72
     },
     {
       "id": "02-24-1989-be42ea1b",
@@ -527,7 +564,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "United Airlines Flight 811 was a regularly scheduled international flight from Los Angeles to Sydney, with intermediate stops at Honolulu and Auckland. On February 24, 1989, the Boeing 747 serving the flight experienced a cargo-door failure in flight shortly after leaving Honolulu. The resulting explosive decompression blew out several rows of seats, killing nine passengers. The aircraft returned to Honolulu and landed without further incident.\n\nIn its report on the accident in April 1990, the NTSB asserted that it was not possible for a properly latched cargo door to have opened in mid-flight, and focused primarily on potential mishandling of the door by ground crew. It blamed the accident on in-service damage to the door locking mechanism. An alternative investigation by the parents of one of the victims focused instead on the design of the door latching mechanism and the electrical system that opens it. After the final report on the incident was issued, the cargo door was recovered by a deep-sea operation, and its condition was not consistent with the report."
     },
     {
       "id": "02-24-1986-01024ba5",
@@ -543,7 +582,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Thomas Clement Douglas (20 October 1904 – 24 February 1986) was a influential Scottish-born Canadian politician who served as the seventh premier of Saskatchewan from 1944 to 1961 and leader of the New Democratic Party from 1961 to 1971. A Baptist minister, he was elected to the House of Commons of Canada in 1935 as a member of the Co-operative Commonwealth Federation (CCF). He left federal politics to become leader of the Saskatchewan Co-operative Commonwealth Federation and then the seventh Premier of Saskatchewan. His government introduced the continent's first single-payer, universal health care program.\n\nAfter setting up Saskatchewan's universal healthcare program, Douglas stepped down and ran to lead the newly formed federal New Democratic Party (NDP), the successor party of the national CCF. He was elected as its first federal leader in 1961. Although Douglas never led the party to government, through much of his tenure the party held the balance of power in the House of Commons. He was noted as being the main opposition to the imposition of the War Measures Act during the 1970 October Crisis. He resigned as leader the next year but remained as a Member of Parliament until 1979.\n\nDouglas was awarded many honorary degrees, and a foundation was named for him and his political mentor M. J. Coldwell in 1971."
     },
     {
       "id": "02-24-1983-54215330",
@@ -564,7 +605,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The United States Congress is the legislative branch of the federal government of the United States. It is a bicameral legislature, including a lower body, the U.S. House of Representatives, and an upper body, the U.S. Senate. They both meet in the United States Capitol in Washington, D.C.\n\nMembers of Congress are chosen through direct election, though vacancies in the Senate may be filled by a governor's appointment. Congress has a total of 535 voting members: 100 senators and 435 representatives. The House of Representatives also has 6 additional non-voting members. The vice president of the United States, as president of the Senate, has a vote in the Senate only when there is a tie.\n\nCongresses convene for two-year terms (a Congress), commencing every other January. Each Congress is usually split into two sessions, one for each year. Elections are held every even-numbered year on Election Day. The members of the House of Representatives are elected for the two-year term of a Congress. The Reapportionment Act of 1929 established that there be 435 representatives, and the Uniform Congressional District Act requires that they be elected from single-member constituencies or districts."
     },
     {
       "id": "02-24-1978-64e96a2e",
@@ -580,7 +623,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "The Yuba County Five were young men from Yuba County, California, United States, each with mild intellectual disabilities or psychiatric conditions, who were reported missing after attending a college basketball game at California State University, Chico (also known as Chico State), on the night of February 24, 1978. Four of them—Bill Sterling, 29; Jack Huett, 24; Ted Weiher, 32; and Jack Madruga, 30—were later found dead; the fifth, Gary Mathias, 25, has never been found.\n\nSeveral days after their disappearance, Madruga's car, a 1969 Mercury Montego which the group drove to Chico, was found abandoned in a remote area of Plumas National Forest, on a high mountain dirt road far out of their way back to Yuba County. Investigators could not determine why the car was abandoned, as it was in good working order and could easily have been pushed out of the snowpack it was in. At that time, no trace of the men was found.\n\nIn June 1978, four of the men's bodies were discovered after the snow had melted. Ted Weiher was found inside a United States Forest Service (USFS) trailer some 20 miles north of the abandoned car."
     },
     {
       "id": "02-24-1975-5f08df45",
@@ -601,7 +646,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Nikolai Alexandrovich Bulganin (Russian: Николай Александрович Булганин; 11 June [O.S. 30 May] 1895 – 24 February 1975) was a Soviet and Russian politician and the Premier of the Soviet Union from 1955 to 1958. He also served as Minister of Defense, following service in the Red Army during World War II.\n\nBorn in Nizhny Novgorod, Bulganin joined the Bolshevik Party in 1917 and became a member of the Soviet political police Cheka a year later. After the Russian Civil War, he held a number of administrative positions until 1931, when he became chairman of the Moscow City Soviet with the support of Lazar Kaganovich. A loyal Stalinist, Bulganin rose through the Soviet hierarchy in the middle of Stalin's purges, and in 1937 he was named premier of the Russian SFSR and a full member of the Central Committee of the Communist Party. A year later he was appointed Deputy Prime Minister of the Soviet Union and head of the Soviet State Bank. Although he was never a front-line commander, Bulganin held a number of important political posts in the Red Army during World War II, and served in Stalin's State Defense Committee. In 1947, he succeeded Stalin as Minister for the Armed Forces and was named a Marshal of the Soviet Union. In early 1948, he became a full member of the Politburo."
     },
     {
       "id": "02-24-1974-fb76bf6a",
@@ -622,7 +669,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Gila Gamliel-Demri (Hebrew: גִּלָּה גַּמְלִיאֵל-דִּמְרִי; born 24 February 1974) is an Israeli politician who currently serves as Minister of Science and Technology and as a member of the Knesset for Likud. She also previously served as Minister for Social Equality, Minister of Environmental Protection and Minister of Intelligence."
     },
     {
       "id": "02-24-1971-70ca27a3",
@@ -643,7 +692,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The All India Forward Bloc (AIFB) is a left-wing nationalist political party in India. It emerged as a faction within the Indian National Congress in 1939, led by Netaji Subhas Chandra Bose, and was strongest in West Bengal. The party re-established as an independent political party after the independence of India. During the 1951–1952 and 1957 Indian general election, the party was known as Forward Bloc. The party's current Secretary-General is G. Devarajan. Veteran Indian politicians Sarat Chandra Bose (brother of Subhas Chandra Bose) and Chitta Basu had been the stalwarts of the party in independent India.\n\nLeveraging Netaji's sway over the populace, the organization had established its electoral footprint after Independence in states like Tamil Nadu, Andhra Pradesh, Kerala, and Assam, with West Bengal as its primary bastion. However, after eight decades, the party, now confined to select regions, lacks any Members of Parliament or Legislative Assembly representatives."
     },
     {
       "id": "02-24-1968-419d97f5",
@@ -664,7 +715,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "02-24-1967-6b2cc6c6",
@@ -680,7 +733,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Cultural Revolution, formally known as the Great Proletarian Cultural Revolution, was a sociopolitical movement in the People's Republic of China (PRC). It was launched by Mao Zedong, chairman of the Chinese Communist Party, in 1966 and lasted until his death in 1976. Its stated goal was to advance Chinese communism by purging remnants of capitalist and traditional elements from Chinese society and government.\n\nIn May 1966, with the help of the Cultural Revolution Group, Mao launched the revolution and said that bourgeois elements had infiltrated the government and society with the aim of restoring capitalism. Mao called on young people to 'Bombard the Headquarters', and proclaimed that \"to rebel is justified\". Mass upheaval began in Beijing with Red August in 1966. Many young people responded by forming cadres of Red Guards throughout China. Quotations from Chairman Mao Tse-tung became revered within a cult of personality. In 1967, emboldened radicals rebelled and seized power from local governments and party branches, establishing revolutionary committees in their place while smashing public security, procuratorate and judicial systems. These committees often split into factions, precipitating armed clashes among the radicals."
     },
     {
       "id": "02-24-1967-4c3f5ad9",
@@ -701,7 +756,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Brian Paul Schmidt (born 24 February 1967) is an American Australian astrophysicist at the Australian National University's Mount Stromlo Observatory and Research School of Astronomy and Astrophysics. He was the Vice-Chancellor of the Australian National University (ANU) from January 2016 to January 2024. He is known for his research in using supernovae as cosmological probes. He previously held a Federation Fellowship and a Laureate Fellowship from the Australian Research Council, and was elected a Fellow of the Royal Society (FRS) in 2012. Schmidt shared both the 2006 Shaw Prize in Astronomy and the 2011 Nobel Prize in Physics with Saul Perlmutter and Adam Riess for providing evidence that the expansion of the universe is accelerating."
     },
     {
       "id": "02-24-1966-d5ba4e00",
@@ -722,7 +779,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "The 1966 Ghanaian coup d'état (codenamed Operation Cold Chop) was a military overthrow of President Kwame Nkrumah on February 24, 1966, while he was visiting China. The swift coup led to the establishment of an eight-member National Liberation Council (NLC), comprising four army and four police officers. The NLC dissolved Nkrumah's Convention People's Party and the Parliament, and suspended the constitution."
     },
     {
       "id": "02-24-1965-b5cc22a4",
@@ -738,7 +797,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Jane Maria Swift (born February 24, 1965) is an American politician and nonprofit executive who served as the 69th lieutenant governor of Massachusetts from 1999 to 2003 and, concurrently, as acting governor from April 2001 to January 2003. She was the first woman to perform the duties of governor of Massachusetts. At the time she became acting governor, Swift was 36 years old, making her the youngest female governor in U.S. history."
     },
     {
       "id": "02-24-1955-eb001a4d",
@@ -759,7 +820,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Steven Paul Jobs (February 24, 1955 – October 5, 2011) was an American businessman, inventor, and investor. A pioneer of the personal computer revolution of the 1970s and 1980s, Jobs co-founded Apple Computer Company (now Apple Inc.) in 1976 with his early business partner Steve Wozniak. After the company's board of directors fired him in 1985, he founded NeXT in the same year and purchased Pixar in 1986, becoming its chairman and majority shareholder until 2007. Jobs returned to Apple in 1997 as CEO, where he was closely involved with the creation and promotion of many of the company's most influential products until his resignation in 2011.\n\nJobs was born in San Francisco in 1955 and adopted shortly afterward. He attended Reed College in 1972 before withdrawing that same year. In 1974, he traveled through India, seeking enlightenment before later studying Zen Buddhism. He and Wozniak co-founded Apple in 1976 to further develop and sell Wozniak's Apple I personal computer. Together, the duo gained fame and wealth a year later with the production and sale of the Apple II, one of the first highly successful mass-produced microcomputers.\n\nJobs saw the commercial potential of the Xerox Alto in 1979, which was mouse-driven and had a graphical user interface (GUI)."
     },
     {
       "id": "02-24-1954-3d3e55b3",
@@ -780,7 +843,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Sidney K. Meier (MIRE; born February 24, 1954) is an American businessman and computer programmer. A programmer, designer, and producer of many strategy and simulation video games, including the Civilization series, Meier co-founded MicroProse in 1982 with Bill Stealey and is the Director of Creative Development of Firaxis Games, which he co-founded with Jeff Briggs and Brian Reynolds in 1996. For his contributions to the video game industry, Meier was inducted into the Academy of Interactive Arts and Sciences Hall of Fame."
     },
     {
       "id": "02-24-1953-cda16e1a",
@@ -801,7 +866,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Robert Marion La Follette Jr. (February 6, 1895 – February 24, 1953) was an American politician who served as United States senator from Wisconsin from 1925 to 1947. A member of the La Follette family, he was often referred to by the nickname \"Young Bob\" to distinguish him from his father, Robert M. \"Fighting Bob\" La Follette, who had served as a U.S. senator and governor of Wisconsin. Robert Jr., along with his brother Philip La Follette, carried on their father's legacy of progressive politics and founded the Wisconsin Progressive Party. Robert Jr. was the last major Progressive Party politician in the U.S. Senate, ending in 1946 when the party disbanded. La Follette was defeated in the 1946 Republican Senate primary by Joseph McCarthy.\n\nHis son, Bronson La Follette was also a prominent politician in Wisconsin, serving as the 36th & 39th attorney general of Wisconsin."
     },
     {
       "id": "02-24-1951-3e73622d",
@@ -822,7 +889,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Andrew Leung Kwan-yuen (Chinese: 梁君彥; born 24 February 1951) is a Hong Kong politician who was the President of the Legislative Council of Hong Kong between 2016 and 2025.\n\nHe was elected to the legislature representing the Industrial (First) functional constituency before retiring in 2025, and served as the chairman of Business and Professionals Alliance for Hong Kong (BPA), the second largest party in the Legislative Council, from October 2012 to October 2016. During his nine-year presidency, the Legislative Council underwent revamp that saw the pro-democracy opposition removed and barred from being elected following Beijing's imposition of national security law, while the chamber fast-tracked legislations and was slammed for lacking meaningful debates."
     },
     {
       "id": "02-24-1951-c1c3ed47",
@@ -843,7 +912,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Laimdota Straujuma (born 24 February 1951) is a Latvian economist who was the prime minister of Latvia from January 2014 to February 2016. Before her tenure as prime minister, she served as the minister of Agriculture from 2011 to 2014. She was the first woman to serve as the head of government of the country. After her resignation on 7 December 2015, she announced her intention to resume a seat in the Saeima."
     },
     {
       "id": "02-24-1949-15fadd7d",
@@ -864,7 +935,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "The 1949 Armistice Agreements were signed between Israel and Egypt, Lebanon, Transjordan, and Syria. They formally ended the hostilities of the 1948 Palestine War and also demarcated the Green Line, which separated Arab-controlled territory (i.e., the Jordanian-annexed West Bank and the Egyptian-occupied Gaza Strip) from Israel until the latter's victory in the 1967 Six-Day War.\n\nTo monitor the agreed-upon de facto border, the United Nations (UN) established supervising and reporting agencies; discussions related to the ceasefire's enforcement led to the signing of the separate Tripartite Declaration of 1950, in which the United States, the United Kingdom, and France pledged to take action within and outside of the UN in order to prevent violations of the frontiers. It also outlined their commitment to peace and stability in the area, their opposition to the use or threat of force, and reiterated their opposition to the development of an arms race between Arab countries and Israel."
     },
     {
       "id": "02-24-1948-a34a8721",
@@ -880,7 +953,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Jayalalithaa Jayaram (24 February 1948 – 5 December 2016), popularly known as Amma, was an Indian politician and actress who served as the Chief Minister of Tamil Nadu for six terms spanning more than fourteen years between 1991 and 2016. She was the longest-serving General Secretary of the All India Anna Dravida Munnetra Kazhagam (AIADMK) and regarded as one of the most influential politicians of post-independence India.\n\nBefore entering politics, Jayalalithaa rose to prominence as a leading film actress in the mid-1960s, earning recognition for her versatility and classical dance skills. In 1982, she joined the AIADMK, founded by her frequent co-star M. G. Ramachandran (MGR), who was the Chief Minister. She rose swiftly within the party to become its Propaganda Secretary and was elected to the Rajya Sabha. After MGR's death in 1987, she outmanoeuvred the rival faction led by his widow V. N. Janaki to emerge as the party's sole leader.\n\nJayalalithaa first became Chief Minister in 1991, making her Tamil Nadu's youngest at the time. Her tenures were marked by strong centralisation of power, an extensive social-welfare agenda—most visibly the Amma-branded subsidised canteens, bottled water, salt, and cement—and an at-times ruthless posture towards political opponents."
     },
     {
       "id": "02-24-1946-2980ef25",
@@ -901,7 +976,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Juan Domingo Perón (8 October 1895 – 1 July 1974) was an Argentine military officer and politician who was the 29th and 40th president of Argentina, serving from 1946 to his overthrow in 1955, and from 1973 until his death in 1974. He was the only Argentine president elected three times and holds the highest percentage of votes in clean elections. Perón was one of the most important, and controversial, Argentine politicians of the 20th century; his influence extends to today. Perón's ideas, policies and movement are known as Peronism, which continues to be a force in Argentine politics.\n\nIn 1911, Perón entered military college, and rose through the ranks. In 1930, Perón supported the coup against President Hipólito Yrigoyen, a decision he regretted. Between 1939 and 1941, Perón served as a military attaché in Mussolini’s Italy. During this travel, Perón developed many of his ideas. Perón participated in the 1943 revolution and became Minister of Labor, then Minister of War and Vice President. He became known for adopting labor right reforms. Political disputes forced him to resign in October 1945 and he was arrested. On 17 October, workers gathered in the Plaza de Mayo to demand his release. Perón's surge in popularity helped him win the 1946 election."
     },
     {
       "id": "02-24-1945-2ba9cc28",
@@ -922,7 +999,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Egypt, officially the Arab Republic of Egypt, is a country spanning the northeast corner of Africa and southwest corner of Asia via the Sinai Peninsula. It is bordered by the Mediterranean Sea to the north, Palestine and Israel to the northeast, the Red Sea to the east, Sudan and the Sahara to the south, and Libya to the west. The Gulf of Aqaba in the northeast separates Egypt from Jordan and Saudi Arabia. Cairo is the capital, largest city, and leading cultural centre, while Alexandria is the second-largest city and an important hub of industry and tourism. With over 107 million inhabitants, Egypt is the most populous country in the Arab world, third-most populous country in Africa, and 15th-most populated in the world.\n\nEgypt has one of the longest histories of any country, tracing its heritage along the Nile Delta back to the 6th–4th millennia BCE. Considered a cradle of civilisation, Ancient Egypt saw some of the earliest developments of writing, agriculture, urbanisation, organised religion and central government. Following nearly three millennia of pharaonic rule, Egypt came under foreign rule beginning in the 6th century BC. Egypt was an early and important centre of Christianity, later adopting Islam from the seventh century onwards. Alexandria, Egypt's former capital and currently second largest city, was a hub of global knowledge through its Library."
     },
     {
       "id": "02-24-1944-ce5d64de",
@@ -943,7 +1022,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "David Jeffery Wineland (born February 24, 1944) is an American physicist at the Physical Measurement Laboratory of the National Institute of Standards and Technology (NIST). His most notable contributions include the laser cooling of trapped ions and the use of ions for quantum-computing operations. He received the 2012 Nobel Prize in Physics, jointly with Serge Haroche, for \"ground-breaking experimental methods that enable measuring and manipulation of individual quantum systems.\""
     },
     {
       "id": "02-24-1944-e0d945a5",
@@ -964,7 +1045,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Ivica Račan (24 February 1944 – 29 April 2007) was a Croatian politician who served as Prime Minister of Croatia from 2000 to 2003, heading two centre-left coalition governments.\n\nRačan became the first prime minister of Croatia not to be a member of the Croatian Democratic Union, namely the opposition coalition headed by his Social Democratic Party won the 2000 parliamentary election and came to power for the first time since independence. He was the leader of the party, the successor of the League of Communists of Croatia, from 1990 to 2007.\n\nBefore becoming prime minister, Račan served in the capacity of Leader of the Opposition on two occasions: firstly, from the first multi-party elections in May 1990 until the formation of a national unity government under Franjo Gregurić in July 1991; and secondly, from his defeat in the 2003 general election by Ivo Sanader until his death on 29 April 2007."
     },
     {
       "id": "02-24-1943-1b1bfeca",
@@ -985,7 +1068,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "02-24-1942-2e169678",
@@ -1006,7 +1091,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "The history of the Jews in Romania concerns the Jews both of Romania and of Romanian origins, from their first mention on what is present-day Romanian territory. Minimal until the 18th century, the size of the Jewish population increased after around 1850, and more especially after the establishment of Greater Romania in the aftermath of World War I. A diverse community, albeit an overwhelmingly urban one, Jews were a target of religious persecution and racism in Romanian society from the late-19th century debate over the \"Jewish Question\" and the Jewish residents' right to citizenship, leading to the genocide carried out in the lands of Romania as part of the Holocaust. The latter, coupled with successive waves of emigration, including aliyah to Israel, has accounted for a dramatic decrease in the overall size of Romania's present-day Jewish community.\n\nDuring the reign of Peter the Lame (1574–1579), the Jews of Moldavia, mainly traders from Poland who were competing with locals, were taxed and ultimately expelled. The authorities decided in 1650 and 1741 that Jews had to wear clothing evidencing their status and ethnicity. The first blood libel in Moldavia (and, as such, in Romania) was made in 1710, when the Jews of Târgu Neamț were charged with having killed a Christian child for ritual purposes. An anti-Jewish riot occurred in Bucharest in the 1760s."
     },
     {
       "id": "02-24-1942-ec54bb1b",
@@ -1027,7 +1114,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "The Battle of Los Angeles, also known as the Great Los Angeles Air Raid, is the name given by contemporary sources to a rumored attack on the continental United States by Imperial Japan and the subsequent anti-aircraft artillery barrage which took place from late February 24 to early February 25, 1942, over Los Angeles, California. Five civilians died during the barrage and four Japanese aircraft were erroneously reported shot down. The incident occurred less than three months after the U.S. entered World War II in response to the Imperial Japanese Navy's surprise attack on Pearl Harbor, and one day after the bombardment of Ellwood near Santa Barbara on 23 February. Initially, the target of the aerial barrage was thought to be an attacking force from Japan, but speaking at a press conference shortly afterward, Secretary of the Navy Frank Knox called the purported attack a \"false alarm\". Newspapers of the time published a number of reports and speculations of a cover-up to conceal an actual invasion by enemy airplanes.\n\nWhen documenting the incident in 1949, the United States Coast Artillery Association identified a meteorological balloon sent aloft at 1:00 am as having \"started all the shooting\" and concluded that \"once the firing started, imagination created all kinds of targets in the sky and everyone joined in\"."
     },
     {
       "id": "02-24-1938-d3c395e8",
@@ -1048,7 +1137,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Philip Hampson Knight (born February 24, 1938) is an American businessman who co-founded Nike, Inc., a global sports footwear, equipment, and apparel company. He previously was its chairman and CEO. As of October 2025, Forbes estimated his net worth at US$35.4 billion. He is also the owner of the stop motion film production company Laika. Knight is a graduate of the University of Oregon and the Stanford Graduate School of Business. He was part of the track and field club under coach Bill Bowerman at the University of Oregon with whom he would later co-found Nike.\n\nKnight has donated hundreds of millions of dollars to each of his alma maters, as well as Oregon Health & Science University."
     },
     {
       "id": "02-24-1934-3eeeb8b3",
@@ -1064,7 +1155,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Benedetto \"Bettino\" Craxi (24 February 1934 – 19 January 2000) was an Italian politician and statesman, leader of the Italian Socialist Party (PSI) from 1976 to 1993, and the 45th prime minister of Italy from 1983 to 1987. He was the first PSI member to become prime minister and the second from a socialist party to hold the office. He led the fourth-longest government in the Italian Republic and he is considered one of the most influential politicians of Italy.\n\nCraxi was involved in investigations conducted by Mani pulite judges in Milan, eventually being convicted for political corruption and illicit financing of the PSI. He always rejected the charges of corruption while admitting to the illegal funding that permitted costly political activity, the PSI being less financially powerful than the two larger parties, Christian Democracy (DC) and the Italian Communist Party (PCI). Craxi's government and party were also supported by future prime minister Silvio Berlusconi, a media magnate and personal friend of Craxi.\n\nCraxi maintained strong links with many leaders of the Western European left, including François Mitterrand, Felipe González, Andreas Papandreou, and Mário Soares, and was one of the main representatives of Western European socialism."
     },
     {
       "id": "02-24-1933-959b8cd8",
@@ -1080,7 +1173,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Ali Al'amin Mazrui (24 February 1933 – 12 October 2014), was a Kenyan-born American academic, professor, and political writer on African and Islamic studies, and North-South relations. He was born in Mombasa, Kenya. His positions included Director of the Institute of Global Cultural Studies at Binghamton University in Binghamton, New York, and Director of the Center for Afro-American and African Studies at the University of Michigan. He produced the 1980s television documentary series The Africans: A Triple Heritage."
     },
     {
       "id": "02-24-1932-4a133e24",
@@ -1101,7 +1196,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Zell Bryan Miller (February 24, 1932 – March 23, 2018) was an American politician who served as the 79th governor of Georgia from 1991 to 1999 and as a United States senator representing the state from 2000 to 2005. He was a member of the Democratic Party and is the last Democrat as of 2026 to be elected twice as Governor of Georgia.\n\nMiller served as lieutenant governor of Georgia from 1975 to 1991. He was a conservative Democrat as a senator in the 2000s. In 2004, he backed Republican president George W. Bush over Democratic nominee John Kerry in the presidential election. Miller was a keynote speaker at both major American political parties' national conventions–Democratic in 1992 and Republican in 2004.\n\nHe did not seek re-election to the Senate in 2004. After retiring from the Senate, he joined the law firm McKenna Long & Aldridge as a non-lawyer professional in the firm's national government affairs practice. Miller was also a Fox News contributor. After he left his office in 2005, no Georgia Democrats were elected to the United States Senate for 16 years until Raphael Warnock and Jon Ossoff won in 2020-21."
     },
     {
       "id": "02-24-1925-50852be4",
@@ -1122,7 +1219,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "George Everette \"Bud\" Day (24 February 1925 – 27 July 2013) was a United States Air Force officer, aviator, and veteran of World War II, Korean War and Vietnam War. He was also a prisoner of war, and recipient of the Medal of Honor and Air Force Cross. As of 2025, he is the only person to be awarded both the Medal of Honor and Air Force Cross. He was posthumously advanced to the rank of brigadier general effective March 27, 2018, as directed by the 2017 National Defense Authorization Act.\n\nDay's actions from 26 August 1967 through 14 March 1973 were the last to earn the Medal of Honor prior to the end of U.S. involvement in the Vietnam War on 30 April 1975, though some honorees (e.g. Leslie H. Sabo Jr., honored on 16 May 2012) were cited for their medals after Day's recognition on 4 March 1976. Having earned over 70 awards, decorations, and medals, Day is considered to be the most decorated United States military officer since Douglas MacArthur."
     },
     {
       "id": "02-24-1925-da228506",
@@ -1143,7 +1242,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Karl Hjalmar Branting (23 November 1860 – 24 February 1925) was a Swedish statesman and diplomat who served as Prime Minister of Sweden on three occasions from 1920 to 1925. From 1907 until his death in 1925, Branting led the Social Democratic Party (SAP), playing a major role in advocating universal suffrage, an eight-hour workday, and other labor rights. He was also instrumental in foreign policy, including his support for the League of Nations. In 1921, Branting shared the Nobel Peace Prize with the Norwegian secretary-general of the Inter-Parliamentary Union, Christian Lous Lange."
     },
     {
       "id": "02-24-1924-771b2228",
@@ -1159,7 +1260,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Erik Hersholt Nielsen (February 24, 1924 – September 4, 2008) was a Canadian lawyer and politician. He served as the longtime Progressive Conservative Member of Parliament for Yukon, and was Leader of the Opposition and the third deputy prime minister of Canada. He was the elder brother of actor Leslie Nielsen."
     },
     {
       "id": "02-24-1920-54832de7",
@@ -1180,7 +1283,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Nancy Witcher Langhorne Astor, Viscountess Astor (19 May 1879 – 2 May 1964) was an American-born British politician who was the first woman seated as a Member of Parliament (MP), serving from 1919 to 1945. Astor was born in Danville, Virginia, and raised in Greenwood, Virginia. Her first marriage, to socialite Robert Gould Shaw II, was unhappy and ended in divorce. She then moved to England and married American-born Englishman Waldorf Astor in 1906.\n\nAfter her second husband succeeded to his father's peerage and entered the House of Lords, she entered politics as a member of the Unionist Party (now the Conservative Party) and, at the by-election caused by his elevation, won his former seat of Plymouth Sutton in 1919, becoming the first woman to sit as an MP in the House of Commons. During her time in Parliament, Astor was an advocate for temperance, welfare, education reform and women's rights. She was also an ardent anti-Catholic and anti-communist, and received criticism for her antisemitism and sympathetic view of Nazism.\n\nAstor served in Parliament until 1945 when she was persuaded to step down, as her outspokenness had made her a political liability in the final years of the Second World War. She retired from politics and largely withdrew from public life following the death of her husband."
     },
     {
       "id": "02-24-1920-a465c649",
@@ -1201,7 +1306,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Nazi Party, officially the National Socialist German Workers' Party (German: Nationalsozialistische Deutsche Arbeiterpartei or NSDAP), was a far-right political party in Germany active between 1920 and 1945 that created and supported the ideology of Nazism. Its precursor, the German Workers' Party (Deutsche Arbeiterpartei; DAP), existed from 1919 to 1920. The Nazi Party emerged from the extremist German nationalist, racist, and populist Freikorps paramilitary culture, which fought against communist uprisings in post–World War I Germany. The party was created to draw workers away from communism and into völkisch nationalism. Initially, Nazi political strategy used socialist rhetoric to gain the support of the lower middle class whilst maintaining other views; that was later downplayed to gain the support of business leaders. By the 1930s, the antisemitic and anti-Marxist themes of the party became even further emphasized. The party had little popular support until the Great Depression, when worsening living standards and widespread unemployment drove Germans into political extremism.\n\nCentral to Nazism were themes of racial segregation expressed in the idea of a \"people's community\" (Volksgemeinschaft)."
     },
     {
       "id": "02-24-1917-78b1f882",
@@ -1222,7 +1329,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "02-24-1916-9893b2b5",
@@ -1243,7 +1352,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "The Governor-General of Chōsen (Japanese: 朝鮮総督, romanized: Chōsen Sōtoku; Korean: 조선총독, romanized: Joseon Chongdok) was the chief administrator of the Government-General of Chōsen, a part of an administrative organ established by the Imperial government of Japan. The position existed from 1910 to 1945.\n\nThe governor-general of Chōsen was established shortly after the Korean Empire was formally annexed by the Empire of Japan in the Japan–Korea Treaty of 1910 to replace the title of Resident-General. The governor-general of Chōsen was appointed from Tokyo and accountable to the emperor of Japan. The governor-general of Chōsen was responsible for the administrate ministry of the Chōsen regionin, including infrastructure, culture, justice, censorship, and the suppression of the Korean independence movement.\n\nThe governor-general of Chōsen was seated in the General Government Building in Keijō after its completion in 1926. Pending its completion, the governor-general resided at Namsan."
     },
     {
       "id": "02-24-1914-630bdf11",
@@ -1264,7 +1375,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Ralph Erskine ARIBA (24 February 1914 – 16 March 2005) was a British architect and planner who lived and worked in Sweden nearly his entire life."
     },
     {
       "id": "02-24-1914-c765dc81",
@@ -1285,7 +1398,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Joshua Lawrence Chamberlain (born Lawrence Joshua Chamberlain, September 8, 1828 – February 24, 1914) was an American college professor and politician from Maine who volunteered during the American Civil War to join the Union Army. He became a highly respected and decorated Union officer, reaching the rank of brigadier general (and brevet major general). He is best known for his gallantry at the Battle of Gettysburg, leading a bayonet charge, for which he was awarded the Medal of Honor.\n\nChamberlain was commissioned a lieutenant colonel in the 20th Maine Volunteer Infantry Regiment in 1862, and fought at the Battle of Fredericksburg. He became commander of the regiment in June 1863 when losses at the Battle of Chancellorsville elevated the original commander, Colonel Adelbert Ames, to brigade command. During the second day's fighting at Gettysburg on July 2, Chamberlain's regiment occupied the extreme left of the Union lines at Little Round Top. Chamberlain's men withstood repeated assaults from the 15th Alabama Infantry Regiment and finally drove the Confederates away with a downhill bayonet charge. Chamberlain was severely wounded while commanding a brigade during the Second Battle of Petersburg in June 1864, and was given what was intended to be a deathbed promotion to brigadier general."
     },
     {
       "id": "02-24-1900-72101d16",
@@ -1306,7 +1421,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Irmgard Bartenieff (February 24, 1900 – August 27, 1981) was a German-born American dance theorist, dancer, choreographer, physical therapist, and a leading pioneer of dance therapy. A student of Rudolf Laban, she pursued cross-cultural dance analysis, and generated a new vision of possibilities for human movement and movement training. From her experiences applying Laban's concepts of dynamism, three-dimensional movement and mobilization to the rehabilitation of people affected by polio in the 1940s, she went on to develop her own set of movement methods and exercises, known as Bartenieff Fundamentals.\n\nBartenieff incorporated Laban's spatial concepts into the mechanical anatomical activity of physical therapy, in order to enhance maximal functioning. In physical therapy, that meant thinking in terms of movement in space, rather than by strengthening muscle groups alone. The introduction of spatial concepts required an awareness of intent on the part of the patient as well, that activated the patient's will and thus connected the patient's independent participation to his or her own recovery. \"There is no such thing as pure “physical therapy” or pure “mental” therapy. They are continuously interrelated.\"\n\nBartenieff's presentation of herself was quiet and, according to herself, she did not feel comfortable marketing her skills and knowledge."
     },
     {
       "id": "02-24-1895-edbb24ed",
@@ -1327,7 +1444,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "In political science, a revolution (Latin: revolutio, 'a turn around') is a rapid, fundamental transformation of a society's class, state, ethnic, or religious structures. According to the sociologist Jack Goldstone, all revolutions contain \"a common set of elements at their core: (a) efforts to change the political regime that draw on a competing vision (or visions) of a just order, (b) a notable degree of informal or formal mass mobilization, and (c) efforts to force change through noninstitutionalized actions such as mass demonstrations, protests, strikes, or violence.\"\n\nRevolutions have occurred throughout human history and varied in their methods, durations and outcomes. Some revolutions started with peasant uprisings or guerrilla warfare on the periphery of a country; others started with urban insurrection aimed at seizing the country's capital city. Revolutions can be inspired by the rising popularity of certain political ideologies, moral principles, or models of governance such as nationalism, republicanism, egalitarianism, self-determination, human rights, democracy, liberalism, fascism, or socialism. A regime may become vulnerable to revolution due to a recent military defeat, or economic chaos, or an affront to national pride and identity, or persistent repression and corruption."
     },
     {
       "id": "02-24-1885-2a26d281",
@@ -1348,7 +1467,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Stanisław Ignacy Witkiewicz (24 February 1885 – 18 September 1939), commonly known as Witkacy, was a Polish writer, painter, philosopher, theorist, playwright, novelist, and photographer active before World War I and during the interwar period."
     },
     {
       "id": "02-24-1879-3f74f24e",
@@ -1369,7 +1490,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Shiranui Kōemon (不知火 光右衛門; 3 March 1825 – 24 February 1879) was a Japanese professional sumo wrestler from Kikuchi, Higo Province. He was the sport's 11th yokozuna. He gives his name to one of the two styles for the yokozuna's in-ring ceremony, although the question of whether he himself practiced this style is highly debated."
     },
     {
       "id": "02-24-1876-a3d47f5c",
@@ -1390,7 +1513,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Peer Gynt is a five-act play in verse written in 1867 by the Norwegian dramatist Henrik Ibsen. It is one of Ibsen's best known and most widely performed plays.\n\nPeer Gynt chronicles the journey of its titular character from the Norwegian mountains to the North African desert and back. According to Klaus Van Den Berg, \"its origins are Romantic, but the play also anticipates the fragmentations of emerging modernism\" and the \"cinematic script blends poetry with social satire and realistic scenes with surreal ones.\" Peer Gynt has also been described as the story of a life based on procrastination and avoidance.\n\nIbsen wrote Peer Gynt in deliberate disregard of the limitations that the conventional stagecraft of the 19th century imposed on drama. Its forty scenes move uninhibitedly in time and space and between consciousness and the unconscious, blending folkloric fantasy and unsentimental realism. Raymond Williams compares Peer Gynt with August Strindberg's early drama Lucky Peter's Journey (1882) and argues that both explore a new kind of dramatic action that was beyond the capacities of the theatre of the day; both created \"a sequence of images in language and visual composition\" that \"became technically possible only in film.\""
     },
     {
       "id": "02-24-1876-2d4275da",
@@ -1411,7 +1536,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Joseph Jenkins Roberts (March 15, 1809 – February 24, 1876) was an African American merchant who emigrated to Liberia in 1829, where he became a politician. Elected as the first (1848–1856) and seventh (1872–1876) president of Liberia after independence, he was the first man of African descent to govern the country, serving previously as governor from 1841 to 1848. He later returned to office in the 1871 general election following the 1871 Liberian coup d'état. Born free in Norfolk, Virginia, Roberts emigrated as a young man with his mother, siblings, wife, and child to the young West African colony. He opened a trading firm in Monrovia and later engaged in politics."
     },
     {
       "id": "02-24-1875-d1db628a",
@@ -1432,7 +1559,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "SS Gothenburg was an iron-hulled sail- and steamship that was built in England in 1854 and sailed between England and Sweden until 1862. She then moved to Australia, where she operated across the Tasman Sea to and from New Zealand until 1873, when she was rebuilt. After her rebuild, she operated in the Australian coastal trade.\n\nIn February 1875 Gothenburg was wrecked in a storm on the Great Barrier Reef off the north coast of Queensland. Twenty-two people survived in three lifeboats. Between 98 and 112 people were killed, including a number of civil servants and dignitaries."
     },
     {
       "id": "02-24-1868-d1f3e31b",
@@ -1453,7 +1582,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Andrew Johnson (December 29, 1808 – July 31, 1875) was the 17th president of the United States, serving from 1865 to 1869. The 16th vice president, he assumed the presidency following the assassination of Abraham Lincoln. Johnson was a War Democrat who ran with Lincoln on the National Union Party ticket in the 1864 presidential election, coming to office as the American Civil War concluded. Johnson favored quick restoration of the seceded states to the Union without protection for the newly freed people who were formerly enslaved, as well as pardoning ex-Confederates. This led to conflict with the Republican Party-dominated U.S. Congress, culminating in his impeachment by the House of Representatives in 1868. He was acquitted in the Senate by one vote.\n\nJohnson was born into poverty and never attended school. He was apprenticed as a tailor and worked in several frontier towns before settling in Greeneville, Tennessee, serving as an alderman and mayor before being elected to the Tennessee House of Representatives in 1835. After briefly serving in the Tennessee Senate, Johnson was elected to the U.S. House of Representatives in 1843, where he served five two-year terms. He was the governor of Tennessee for four years, and was elected by the legislature to the U.S. Senate in 1857."
     },
     {
       "id": "02-24-1868-d2713ec1",
@@ -1474,7 +1605,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Édouard Alphonse James de Rothschild (24 February 1868 – 30 June 1949), also known as Baron Édouard de Rothschild, was an aristocrat, French financier and a member of the prominent Rothschild banking family of France."
     },
     {
       "id": "02-24-1854-715b26b2",
@@ -1495,7 +1628,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "The Penny Red was a British postage stamp, issued in 1841. It succeeded the Penny Black and continued as the main type of postage stamp in the United Kingdom of Great Britain and Ireland until 1879, with only minor changes to the design during that time. The colour was changed from black to red because of difficulty in seeing a cancellation mark on the Penny Black; a black cancellation mark was readily visible on a Penny Red."
     },
     {
       "id": "02-24-1848-70e9e7ef",
@@ -1516,7 +1651,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Andrew Inglis Clark (24 February 1848 – 14 November 1907) was an Australian founding father and co-author of the Australian Constitution; he was also an engineer, barrister, politician, electoral reformer and jurist. He initially qualified as an engineer, but he re-trained as a barrister to effectively fight for social causes which deeply concerned him. After a long political career, mostly spent as Attorney-General and briefly as Opposition Leader, he was appointed a Senior Justice of the Supreme Court of Tasmania. Despite being acknowledged as the leading expert on the Australian Constitution, he was never appointed to the High Court of Australia.\n\nHe popularised the Hare-Clark voting system, and introduced it to Tasmania. In addition Clark was a prolific author, though most of his writings were never published, rather they were circulated privately. Clark was also Vice-Chancellor of the University of Tasmania. Throughout his life, Clark was a progressive. He championed the rights of workers to organise through trades unions, universal suffrage (including women's suffrage) and the rights to a fair trial – all issues which today we take for granted, but were so radical in the 1880s that he was described as a 'communist' by the Hobart Mercury."
     },
     {
       "id": "02-24-1835-eee8c6e9",
@@ -1537,7 +1674,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Sir Julius Vogel (24 February 1835 – 12 March 1899) was the eighth premier of New Zealand. His administration is best remembered for the issuing of bonds to fund railway construction and other public works. He was the first Jewish prime minister of New Zealand."
     },
     {
       "id": "02-24-1831-21a539d8",
@@ -1558,7 +1697,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "The Treaty of Dancing Rabbit Creek was a treaty which was signed on September 27, 1830, and proclaimed on February 24, 1831, between the Choctaw American Indian tribe and the United States government. This treaty was the first removal treaty which was carried into effect under the Indian Removal Act. The treaty ceded about 11 million acres (45,000 km2) of the Choctaw Nation primarily in the state of Mississippi, which had been admitted to the Union in 1817, in exchange for about 15 million acres (61,000 km2) in the Indian Territory, in a territory, which became the state of Oklahoma. The principal Choctaw negotiators were Chief Greenwood LeFlore, Mosholatubbee, and Nittucachee; the U.S. negotiators were Colonel John Coffee and Secretary of War John Eaton.\n\nThe site of the signing of this treaty is in the southwest corner of Noxubee County; the site was known to the Choctaw as Bok Chukfi Ahilha (creek \"bok\" rabbit \"chukfi\" place to dance \"a+hilha\" or Dancing Rabbit Creek). The Treaty of Dancing Rabbit Creek was the last major land cession treaty which was signed by the Choctaw. With ratification by the U.S. Congress in 1831, the treaty allowed those Choctaw who chose to remain in Mississippi to become the first major non-European ethnic group to gain recognition as U.S. citizens."
     },
     {
       "id": "02-24-1831-7c2c9814",
@@ -1579,7 +1720,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Georg Leo Graf von Caprivi de Caprara de Montecuccoli (English: Count George Leo of Caprivi, Caprara, and Montecuccoli; born Georg Leo von Caprivi; 24 February 1831 – 6 February 1899) was a German general and statesman. He served as the imperial chancellor of the German Empire from March 1890 to October 1894, succeeding longtime chancellor Otto von Bismarck.\n\nCaprivi was born into a Prussian noble family of Italian origin. After graduating from the Prussian Staff College, he rapidly rose through the ranks and distinguished himself in particular during the Franco-Prussian War, where he served as chief of staff of the X Army Corps. In 1883, he was appointed chief of the Imperial German Navy, but upon the ascension of Wilhelm II he quickly came into conflict with the Emperor, who envisioned an offensive navy capable of challenging the British. He resigned in 1888 and returned to the Imperial German Army.\n\nIn 1890, Wilhelm forced Bismarck's resignation and named Caprivi chancellor; he simultaneously became minister-president of Prussia. During his tenure, Caprivi promoted industrial and commercial development, and attempted to reconcile opposing domestic forces through a series of social reforms. As part of Wilhelm's \"new course\" in foreign policy, Caprivi abandoned Bismarck's military and political alignment with the Russian Empire by electing not to renew the Reinsurance Treaty."
     },
     {
       "id": "02-24-1826-9697d85f",
@@ -1595,7 +1738,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "The Treaty of Yandabo was the peace treaty that ended the First Anglo-Burmese War. The treaty was signed on 24 February 1826, nearly two years after the war formally broke out on 5 March 1824, by General Sir Archibald Campbell on the British side, and the Governor of Legaing Maha Min Hla Kyaw Htin from the Burmese side, without any due permission and consent of the Ahom kingdom, Kachari kingdo, m or the other territories covered in the treaty. With the British army at Yandabo village, only 80 km (50 mi) from the capital Ava, the Burmese were forced to accept the British terms without discussion."
     },
     {
       "id": "02-24-1821-b9c2ec61",
@@ -1616,7 +1761,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The Mexican War of Independence (Spanish: Guerra de Independencia de México, 16 September 1810 – 27 September 1821) was an armed conflict and political movement that eventually resulted in Mexico's independence from the Spanish Empire. It was not a single, coherent event, but local and regional struggles that occurred within the same period, and can be considered a revolutionary civil war. It culminated with the drafting of the Declaration of Independence of the Mexican Empire in Mexico City on September 28, 1821, following the collapse of royal government and the military triumph of forces for independence.\n\nMexican independence from Spain was not an inevitable outcome of the relationship between the Spanish Empire and its Mexican Criollos, but events in Spain had a direct impact on the outbreak of the armed insurgency in 1810 and the course of warfare through the end of the conflict. Napoleon Bonaparte's invasion of Spain in 1808 touched off a crisis of legitimacy of Spanish crown rule, since Napoleon had forcefully placed his brother Joseph on the Spanish throne after the abdication of the Spanish king Charles IV. In Spain and many of its overseas possessions, the local response was to set up juntas, ruling in the name of the Bourbon monarchy. Delegates in Spain and overseas territories met in Cádiz—as the Cortes of Cádiz, and drafted the Spanish Constitution of 1812."
     },
     {
       "id": "02-24-1809-6d6eb16a",
@@ -1637,7 +1784,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "The Theatre Royal, Drury Lane, commonly known as Drury Lane, is a West End theatre and Grade I listed building in Covent Garden, London, England. The building faces Catherine Street (earlier named Bridges or Brydges Street) and backs onto Drury Lane. The present building, opened in 1812, is the most recent of four theatres that have stood at the location since 1663, making it the oldest theatre site in London still in use. According to the author Peter Thomson, for its first two centuries, Drury Lane could \"reasonably have claimed to be London's leading theatre\". For most of that time, it was one of a handful of patent London theatres, granted monopoly rights to the production of \"legitimate\" drama (meaning spoken plays, rather than opera, dance, concerts, or plays with music).\n\nThe first theatre on the site was built at the behest of Thomas Killigrew in the early 1660s, when theatres were allowed to reopen during the English Restoration. It was initially known as \"Theatre Royal in Bridges Street\". The theatre's proprietors hired prominent actors who performed at the theatre on a regular basis, including Nell Gwyn and Charles Hart. In 1672, the theatre caught fire, and Killigrew built a larger theatre on the same plot, renamed the \"Theatre Royal in Drury Lane\", which opened in 1674."
     },
     {
       "id": "02-24-1803-d01c453d",
@@ -1653,7 +1802,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), is a landmark decision of the Supreme Court of the United States that established the principle of judicial review, meaning that American courts have the power to strike down laws and statutes they find to violate the Constitution of the United States. Decided in 1803, Marbury is regarded as the single most important decision in American constitutional law. It established that the U.S. Constitution is actually law, not merely a statement of political principles and ideals. It also helped define the boundary between the constitutionally separate executive and judicial branches of the federal government.\n\nThe case originated in early 1801 and stemmed from the rivalry between outgoing president John Adams and incoming president Thomas Jefferson. Adams, a member of the Federalist Party, had lost the U.S. presidential election of 1800 to Jefferson, who led the Democratic-Republican Party. In March 1801, just two days before his term as president ended, Adams appointed several dozen Federalist Party supporters to new circuit judge and justice of the peace positions in an attempt to frustrate Jefferson and the Democratic-Republicans."
     },
     {
       "id": "02-24-1762-65e658eb",
@@ -1674,7 +1825,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Charles Frederick Horn (24 February 1762 – 3 August 1830) was an English musician and composer. Born in the Holy Roman Empire, he emigrated to London with few possessions and no knowledge of the English language, yet rose to become a music teacher in the Royal Household. As an editor and arranger, he helped introduce the music of Johann Sebastian Bach to England."
     },
     {
       "id": "02-24-1739-6730f246",
@@ -1695,7 +1848,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "The Battle of Karnal (Persian: نبرد کرنال) (24 February 1739) was a decisive victory for Nader Shah, the founder of the Afsharid dynasty of Iran, during his invasion of India. Nader's forces defeated the army of Mughal emperor Muhammad Shah within three hours, paving the way for the Iranian sack of Delhi. The engagement is considered the crowning jewel in Nader's military career as well as a tactical masterpiece. The battle took place near Karnal in Haryana, 110 kilometres (68 mi) north of Delhi, India. As a result of the overwhelming defeat of the Mughal Empire at Karnal, the already-declining Mughal dynasty was critically weakened to such an extent as to hasten its demise. According to Axworthy, it is also possible that without the ruinous effects of Nader's invasion of India, European colonial takeover of the Indian subcontinent would have come in a different form or perhaps not at all."
     },
     {
       "id": "02-24-1721-3127c1fc",
@@ -1716,7 +1871,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "John Sheffield, 1st Duke of Buckingham and Normanby (8 September 1647 – 24 February 1721) was a British military officer, writer and Tory politician who served as Lord Privy Seal and Lord President of the Council. He was also known by his original title, Lord Mulgrave."
     },
     {
       "id": "02-24-1714-1e5c4b6a",
@@ -1737,7 +1894,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Sir Edmund Andros (6 December 1637 – 24 February 1714; also spelled Edmond) was an English army officer and colonial administrator. He was the governor of the Dominion of New England during most of its three-year existence. At other times, Andros served as governor of the provinces of New York, East and West Jersey, Virginia, and Maryland.\n\nBefore and while serving in North America, he served as Bailiff of Guernsey. His tenure in New England was authoritarian and turbulent, as his views were decidedly pro-Anglican, a negative quality in a region home to many Puritans. His actions in New England resulted in his overthrow during the 1689 Boston revolt. He became governor of Virginia three years later.\n\nAndros was considered a more effective governor in New York and Virginia. However, he became the enemy of prominent figures in both colonies, many of whom worked to remove him from office. Despite these enmities, he managed to negotiate several treaties of the Covenant Chain with the Haudenosaunee, establishing a long-lived peace involving the colonies and other tribes that interacted with that confederacy. His actions and governance generally followed his instructions upon appointment to office, and he received approbation from the monarchs and governments that appointed him."
     },
     {
       "id": "02-24-1711-3d72fcc2",
@@ -1758,7 +1917,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "George Frideric (or Frederick) Handel (5 March 1685 [O.S. 23 February 1684] – 14 April 1759) was a German-British Baroque composer well-known for his operas, oratorios, anthems, concerti grossi, and organ concerti.\n\nBorn in Halle, Handel spent his early life in Hamburg and Italy before settling in London in 1712, where he spent the bulk of his career and became a naturalised British subject in 1727. He was strongly influenced both by the middle-German polyphonic choral tradition and by composers of the Italian Baroque. In turn, Handel's music forms one of the peaks of the \"high baroque\" style, bringing Italian opera to its highest development, creating the genres of English oratorio and organ concerto, and introducing a new style into English church music. He is consistently recognised as one of the greatest composers of his age.\n\nHandel started three commercial opera companies to supply the English nobility with Italian opera. In 1737 he had a physical breakdown, changed direction creatively, addressed the middle class and made a transition to English choral works. After his success with Messiah (1742), he never composed an Italian opera again. His orchestral Water Music and Music for the Royal Fireworks remain steadfastly popular. One of his four coronation anthems, Zadok the Priest, has been performed at every British coronation since 1727."
     },
     {
       "id": "02-24-1685-270ba705",
@@ -1779,7 +1940,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Charles Howard, 1st Earl of Carlisle (1628 – 24 February 1685) was an English military leader and politician who sat in the House of Commons at various times between 1653 and 1660 and was created Earl of Carlisle in 1661."
     },
     {
       "id": "02-24-1607-f1640974",
@@ -1800,7 +1963,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "L'Orfeo (SV 318), or La favola d'Orfeo [la ˈfaːvola dorˈfɛːo], is a late Renaissance/early Baroque favola in musica, or opera, by Claudio Monteverdi, with a libretto by Alessandro Striggio. It is based on the Greek legend of Orpheus, and tells the story of his descent to Hades and his fruitless attempt to bring his dead bride Eurydice back to the living world. It was written in 1607 for a court performance during the annual Carnival at Mantua. While Jacopo Peri's Dafne is generally recognised as the first work in the opera genre, and the earliest surviving opera is Peri's Euridice, L'Orfeo is the earliest that is still regularly performed.\n\nBy the early 17th century the traditional intermedio—a musical sequence between the acts of a straight play—was evolving into the form of a complete musical drama or \"opera\". Monteverdi's L'Orfeo moved this process out of its experimental era and provided the first fully developed example of the new genre. After its initial performance the work was staged again in Mantua, and possibly in other Italian centres in the next few years. Its score was published by Monteverdi in 1609 and again in 1615. After the composer's death in 1643 the opera went unperformed for many years, and was largely forgotten until a revival of interest in the late 19th century led to a spate of modern editions and performances."
     },
     {
       "id": "02-24-1597-34814bf1",
@@ -1821,7 +1986,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "The Cudgel War (also known as the Club War; Finnish: Nuijasota; Swedish: Klubbekriget) was a 1596–1597 peasant uprising in Finland, which was then part of the Kingdom of Sweden. The name of the uprising derives from the fact that the peasants armed themselves with various blunt weapons, such as cudgels, flails, and maces, since they were seen as the most efficient weapons against their heavily armoured enemies. The yeomen also had swords, some firearms, and two cannons at their disposal. Their opponents, the troops of Clas Eriksson Fleming, were professional, heavily armed and armoured men-at-arms.\n\nModern Finnish historiography sees the uprising in the context of the conflict between Duke Charles and Sigismund, King of Sweden and Poland (War against Sigismund). Charles agitated the peasants to revolt against the nobility of Finland, which supported Sigismund during the conflict."
     },
     {
       "id": "02-24-1593-d604c64c",
@@ -1842,7 +2009,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Henry de Vere, 18th Earl of Oxford KB (24 February 1593 – June 1625) was an English nobleman, courtier, and soldier. He inherited one of England’s oldest earldoms in 1604, joining a prominent aristocratic family with centuries of influence in English politics and society. De Vere served at the court of King James I, participating in ceremonial events, military campaigns, and diplomatic missions, reflecting the close connection between noble and royal service in early modern England. He was created a Knight of the Bath (KB) and married Lady Diana Cecil, though the couple had no children. Upon his death in 1625, the earldom passed to his second cousin, Robert de Vere, as the 19th Earl of Oxford."
     },
     {
       "id": "02-24-1582-26fab031",
@@ -1863,7 +2032,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "A papal bull is a type of public decree, letters patent, or charter issued by the pope of the Catholic Church. It is named after the leaden seal (bulla) traditionally appended to authenticate it, and has nothing to do with the adult male cattle."
     },
     {
       "id": "02-24-1525-8e9f3482",
@@ -1884,7 +2055,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Guillaume Gouffier, seigneur de Bonnivet (c. 1488 – 24 February 1525) was a French soldier.\n\nThe younger brother of Artus Gouffier, seigneur de Boisy, tutor of Francis I of France, Bonnivet was brought up with Francis, and after the young king's accession he became one of the most powerful of the royal favourites. On 31 December 1517 he was made Admiral of France, in charge of all maritime affairs from which he received substantial revenues, including portions of the gains from wrecks and prizes. In the imperial election of 1519 he superintended the candidature of Francis, and spent vast sums of money in his efforts to secure votes, but without success. An implacable enemy of the Constable de Bourbon, he contributed to the downfall of the latter. In command of the army of Navarre in 1521, he occupied Fuenterrabia and was probably responsible for the renewal of hostilities resulting from its not being restored.\n\nBonnivet succeeded Odet de Foix, Vicomte de Lautrec, in 1523, as commander of the army of Italy and entered the Milanese, but was defeated and forced to effect a disastrous retreat, in which the chevalier Bayard perished. He was afterwards one of the principal commanders of the army which Francis led into Italy at the end of 1524, and died at the Battle of Pavia."
     },
     {
       "id": "02-24-1525-aa026042",
@@ -1905,7 +2078,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Richard de la Pole (died 24 February 1525) was a pretender to the English crown. Commonly nicknamed \"White Rose\", he was the last Yorkist claimant to actively and openly seek the crown of England. He lived in exile after many of his relatives were executed, becoming allied with Louis XII of France in the War of the League of Cambrai. Louis saw him as a more favourable ally and prospect for an English king than Henry VIII.\n\nDuring 1514, the stage was set for a Yorkist reclaiming of England under Richard. He was in Brittany with 12,000 mercenaries set for the invasion, leading his army to St. Malo; however, France and England made peace just as they were about to embark and it was thus called off. Later, with Francis I as king, Richard struck up an alliance in 1523 and planned a Yorkist invasion of England once again. However, this never came to fruition, as Richard died fighting alongside Francis I at the Battle of Pavia two years later."
     },
     {
       "id": "02-24-1303-bba2974d",
@@ -1926,7 +2101,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "The Battle of Roslin on 24 February 1303 was a Scottish victory in the First War of Scottish Independence. It took place near the village of Roslin, where a force led by the Scots John Comyn and Sir Simon Fraser ambushed and defeated an English reconnaissance party under Lord John Segrave."
     },
     {
       "id": "02-24-484-6a568b65",
@@ -1947,7 +2124,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Huneric, Hunneric or Honeric (died December 23, 484 AD) was king of the Vandals and Alans and the second king of the North African Vandal Kingdom, ruling from 477–484 AD, and the oldest son of his predecessor Gaiseric. He abandoned the imperial politics of his father and concentrated mainly on internal affairs. He was married to Eudocia, daughter of western Roman Emperor Valentinian III (ruled 425–455 AD) and his wife Licinia Eudoxia. The couple had one child, the future king Hilderic.\n\nHuneric was the first Vandal king to use the title King of the Vandals and Alans (Latin: Regnum Vandalorum et Alanorum). Despite adopting this title and the Vandals maintaining their sea-power and their hold on the islands of the western Mediterranean, Huneric did not have the prestige that his father Gaiseric had enjoyed with other states."
     },
     {
       "id": "02-24-0-eacd74bd",
@@ -1967,7 +2146,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "02-24-0-808b74be",
@@ -1987,7 +2168,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "02-24-0-91af7621",
@@ -2007,7 +2190,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "February 24 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective February 24 are broadly the same, no matter which calendar is used."
     },
     {
       "id": "02-24-0-8b1b5b75",
@@ -2027,7 +2212,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "The Rt. Rev. Philip Lindel Tsen (Chinese: 鄭和甫; January 7, 1885 – June 6, 1954) was a bishop of the Anglican Church in China (Chung Hua Sheng Kung Hui; Chinese: 中華聖公會). Tsen was the first Chinese Presiding Bishop of the Chung Hua Sheng Kung Hui and was succeeded by Bishop Robin Chen of the Diocese of Anhui province."
     },
     {
       "id": "02-24-0-38ab665c",
@@ -2042,7 +2229,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Modestus (died 489) was bishop of Trier when the Franks gained control over the city of Trier and he is considered a Pre-Congregational Saint. His feast day is 24 February.\n\nDespite the turmoil he lived through he died in Trier in 489 of natural causes and his relics are enshrined in the church Saint Matthias, Trier, Germany."
     },
     {
       "id": "02-24-0-717bbf83",
@@ -2057,7 +2246,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Saint Sergius (Greek: Σέργιος; died 304) was a Cappadocian monk who was martyred in the persecutions of Diocletian. His feast day is 24 February.\n\nSergius was a magistrate, who became a hermit.\n\nSome saints lists say his relics were brought to the Spanish town of Úbeda; it is a mistake: Primus Cabilonensis, in his Topographia (ca. 1450) states that Sergius' relics were moved to Baetulo (now Badalona, near Barcelona), but there is no evidence for this. The Latin name of the town has been confused with the Latin Betulla, now Úbeda (Andalusia), and different sources (mostly modern), state that relics are in the Andalusian town. Actually, there are no relics in Úbeda nor in Badalona."
     },
     {
       "id": "02-24-0-a46f809f",
@@ -2077,7 +2268,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Día de la Bandera (\"Flag Day\") is a national holiday in Mexico dedicated to the flag of Mexico. Flag Day is celebrated every year on February 24 since its implementation in 1934. It was established by the President of Mexico, General Lázaro Cárdenas, in front of the monument to General Vicente Guerrero; Guerrero was the first to pledge allegiance to the Mexican flag, on March 12, 1821."
     },
     {
       "id": "02-24-0-7ab1dd75",
@@ -2097,7 +2290,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Independence Day (Estonian: Eesti iseseisvuspäev), formally the Anniversary of the Republic of Estonia (Estonian: Eesti Vabariigi aastapäev), is a national holiday in Estonia commemorating the Estonian Declaration of Independence which was published in the capital city Tallinn (Reval) on 24 February 1918, establishing the Republic of Estonia. Since then, it has been the National Day of Estonia."
     },
     {
       "id": "02-24-0-0a287faa",
@@ -2112,7 +2307,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "The National Artist is a title given annually by the Office of the National Culture Commission of Thailand, recognizing notable Thai artists in the area of intangible cultural heritage such as literature, fine arts, visual arts, applied arts (architecture, design) and performing arts (Thai dance, international dance, puppetry, shadow play, Thai music, international music, drama and film).\n\nSince 1985, the honors have been presented on 24 February, \"National Artist Day\", in Thailand. The date was chosen because it is the birthdate of Buddha Loetla Nabhalai, or King Rama II, who was an artist himself. In 1986, King Bhumibol Adulyadej, an accomplished musician, photographer, and painter, was named \"Supreme Artist\".\n\nNational artists receive 25,000 baht monthly for life unless the award is retracted. They are also entitled to health insurance, emergency payments, funeral costs, and a stipend of 150,000 baht for writing a biography or autobiography."
     },
     {
       "id": "02-24-0-48e93c3d",
@@ -2132,7 +2329,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Sweden Finns' Day (Finnish: ruotsinsuomalaisten päivä; Swedish: sverigefinnarnas dag) is an anniversary celebrated in Sweden on 24 February. The anniversary was approved by the Swedish Academy in 2010, and was held for the first time in 2011. 24 February was chosen as the date of the anniversary, as this was also the birthday of Carl Axel Gottlund, a collector of folk poetry and a defender of the status of the Finnish language. The purpose of the day is to celebrate the Sweden Finns and to recognize their history, language and culture as a part of Sweden's cultural heritage.\n\nMunicipalities that have a significant Finnish-speaking minority raise the Sweden Finnish flag on Sweden Finns' Day. However, this is not an official Flag Day. The anniversary is observed in various parts of Sweden, including Stockholm, Eskilstuna, Gothenburg, Västerås and Nykvarn. The day's program has included concerts, dance performances, writer visits, karaoke dances and theater performances for children. For example, in 2017, more than a thousand people attended the celebration at Stockholm City Hall. In 2013 in particular, the celebration was significant in many places, when the day was celebrated with official ceremonies for the first time."
     }
   ]
 }

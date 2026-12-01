@@ -1,7 +1,7 @@
 {
   "date": "03-07",
   "display_date": "March 7",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:36:05Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -125,7 +125,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "James Edward Dunn (12 August 1950 – 7 March 2026) was an Australian television and radio personality, puppeteer, comedian and voice artist. He began his entertainment career as a drummer and a singer-songwriter, before moving into television and finding success working the puppet Agro on the Seven Network shows Wombat and Agro's Cartoon Connection among others."
     },
     {
       "id": "03-07-2024-8cdff8b6",
@@ -141,7 +143,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "On October 21, 2021, at the Bonanza Creek Ranch in Bonanza City, New Mexico, United States, cinematographer Halyna Hutchins was fatally shot and director Joel Souza was injured on the set of the film Rust when a live round was discharged from a revolver that actor Alec Baldwin was using as a prop.\n\nThe incident was investigated by the Santa Fe County Sheriff's Office, the New Mexico First Judicial District Attorney, the New Mexico Occupational Health and Safety Bureau, and the Federal Bureau of Investigation. In an affidavit, the Santa Fe County Sheriff's Office stated that neither Baldwin nor first assistant director David Halls knew that the gun in question was loaded. On January 31, 2023, the Santa Fe district attorney charged Baldwin and armorer Hannah Gutierrez-Reed with one count each of involuntary manslaughter. Halls agreed to plead guilty to the charge of the negligent use of a deadly weapon.\n\nOn February 23, 2023, Baldwin pleaded not guilty, and on April 20, it was reported that prosecutors had indicated that the charges against him were being dropped. Gutierrez-Reed was later charged with tampering with evidence. On March 6, 2024, Gutierrez-Reed was found guilty of involuntary manslaughter but was acquitted on the evidence tampering charge."
     },
     {
       "id": "03-07-2024-1805c8ca",
@@ -157,7 +161,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Sweden, formally the Kingdom of Sweden, is a Nordic country located on the Scandinavian Peninsula in Northern Europe. It borders Norway to the west and north, Finland to the east, and shares a maritime border with Denmark to the south. At 450,295 square kilometres (173,860 sq mi) and with a population of 10.6 million, Sweden is the largest and most populous Nordic country, and is the fifth-largest country in Europe. Its capital and largest city is Stockholm. The population density is 25.5 inhabitants per square kilometre (66/sq mi), and 88% of Swedes reside in urban areas, mostly in the southern and central portions of the country. Sweden's urban areas together cover 1.5% of its land area. Sweden has a diverse climate owing to the length of the country, which ranges from 55°N to 69°N.\n\nSweden has been inhabited since prehistoric times around 12,000 BC. The inhabitants emerged as the Geats (Swedish: Götar) and Swedes (Svear), who formed part of the sea-faring peoples known as the Norsemen. A unified Swedish state was established during the late 10th century. In 1397, Sweden joined Norway and Denmark to form the Scandinavian Kalmar Union, which Sweden left in 1523."
     },
     {
       "id": "03-07-2021-52ae96b9",
@@ -173,7 +179,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "During the afternoon of 7 March 2021, a series of four explosions occurred at a military barracks in the neighborhood of Nkoantoma, a district of Bata, Equatorial Guinea. At least 107 people died, and more than 600 others were injured, while significant infrastructural damage also occurred throughout the city.\n\nEquatoguinean President Teodoro Obiang Nguema Mbasogo attributed the disaster to negligently stored explosives on the base that detonated after nearby farmers cleared their fields by setting them on fire. However, human rights groups and the Associated Press have cast doubt on Obiang's theory, as there was no evidence of farming nearby."
     },
     {
       "id": "03-07-2016-f576e31d",
@@ -194,7 +202,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Lieutenant-Colonel Leonard Berney (11 April 1920 – 7 March 2016) was a British soldier who was one of the first British officers at the liberation of Bergen-Belsen. He also testified in the Belsen trial.\n\nIn 2015 to mark the 70th anniversary of the end of the Holocaust, he published the memoir Liberating Belsen Concentration Camp – A Personal Account by (former) Lt-Colonel Leonard Berney. He attended Brighton College and then St Paul's School, London 1933–38."
     },
     {
       "id": "03-07-2015-1bdf4b9a",
@@ -215,7 +225,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Frank Ray Keyser Jr. (August 17, 1927 – March 7, 2015) was an American lawyer and politician from Vermont. He served as Speaker of the Vermont House of Representatives from 1959 to 1961, and the 72nd governor of Vermont from 1961 to 1963."
     },
     {
       "id": "03-07-2013-22fa3571",
@@ -236,7 +248,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Claude King (February 5, 1923 – March 7, 2013) was an American country music singer and songwriter. He is best known for his 1962 million-selling hit, \"Wolverton Mountain\"."
     },
     {
       "id": "03-07-2009-555cd1b7",
@@ -256,7 +270,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "The dissident Irish republican campaign began in 1994 towards the end of the Troubles, a 30-year political conflict in Northern Ireland. Since the Provisional Irish Republican Army (IRA or PIRA) called ceasefires in 1994 and 1997, breakaway groups opposed to the ceasefire and to the peace agreements (dissident Irish republicans) have continued a low-level armed campaign against the security forces in Northern Ireland. Dissident republicans have targeted the Police Service of Northern Ireland (PSNI) and the British Army in gun and bomb attacks as well as with mortars and rockets. They have also carried out bombings that are meant to cause disruption. However, their campaign has not been as intensive as the Provisional IRA's and political support for dissident groups is \"tending towards zero\".\n\nIn 2007, the government declared the end of Operation Banner, ending the four-decade long deployment of the British Army in Northern Ireland. As a result, the PSNI has since been the main target of attacks.\n\nTo date, two British soldiers, two PSNI officers and two Prison Service guards have been killed as part of the republican campaign. At least 50 civilians (and former combatants) have also been killed by republican paramilitaries, 29 of whom died in the Omagh bombing carried out by the Real IRA."
     },
     {
       "id": "03-07-2009-626840ce",
@@ -272,7 +288,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "On 7 March 2009, two off-duty British soldiers of the 38 Engineer Regiment were shot dead outside Massereene Barracks in Antrim, Northern Ireland. Two other soldiers and two civilian delivery men were also wounded. A dissident Irish republican paramilitary group, the Real IRA, claimed responsibility.\n\nThe shootings were the first British military fatalities in Northern Ireland since 1997. Two days later the Continuity IRA shot dead Stephen Carroll, a Police Service of Northern Ireland (PSNI) officer; the first police officer to be killed by paramilitaries since 1998."
     },
     {
       "id": "03-07-2009-cbb3f142",
@@ -292,7 +310,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "The Kepler space telescope was a space telescope launched by NASA in 2009 to discover Earth-sized planets orbiting other stars. Named after astronomer Johannes Kepler (who, ironically, was convinced that planetary systems did not exist around any of the stars) the spacecraft was launched into an Earth-trailing heliocentric orbit. The principal investigator was William J. Borucki. After nine and a half years of operation, the telescope's reaction control system fuel was depleted, and NASA announced its retirement on October 30, 2018.\n\nDesigned to survey a portion of Earth's region of the Milky Way to discover Earth-size exoplanets in or near habitable zones and to estimate how many of the billions of stars in the Milky Way have such planets, Kepler's sole scientific instrument is a photometer that continually monitored the brightness of approximately 150,000 main sequence stars in a fixed field of view. These data were transmitted to Earth, then analyzed to detect periodic dimming caused by exoplanets that cross in front of their host star. Only planets whose orbits are seen edge-on from Earth could be detected. Kepler observed 530,506 stars, and had detected 2,778 confirmed planets as of June 16, 2023."
     },
     {
       "id": "03-07-2007-e4175161",
@@ -313,7 +333,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Garuda Indonesia Flight 200 (GA200/GIA200) was a scheduled domestic passenger flight of a Boeing 737-400 operated by Garuda Indonesia between Jakarta and Yogyakarta, Indonesia. The aircraft overran the runway, crashed into a rice field and burst into flames while landing at Adisucipto International Airport on 7 March 2007. Twenty passengers and one flight attendant were killed. Both pilots survived, and were fired shortly after the accident occurred. It was the fifth hull-loss of a Boeing 737 in Indonesia within less than six months and was the most recent accident with fatalities involving the airline."
     },
     {
       "id": "03-07-2007-96d3266b",
@@ -334,7 +356,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Reform of the House of Lords, the upper house of the Parliament of the United Kingdom, has been a topic of discussion in UK politics for more than a century. Multiple governments have attempted reform, beginning with the introduction of the Parliament Act 1911 by the incumbent Liberal Government. When the Labour Party came to power in the 1997 general election, the Blair government passed the House of Lords Act 1999. On 7 November 2001 the government undertook a public consultation. This helped to create a public debate on the issue of Lords reform, with 1,101 consultation responses and multiple debates in Parliament and the media. However, no consensus on the future of the upper chamber emerged.\n\nAll three of the main parties promised to take action on Lords reform in the 2010 general election, and following it the Coalition Agreement included a promise to \"establish a committee to bring forward proposals for a wholly or mainly elected upper chamber on the basis of proportional representation\". Deputy Prime Minister Nick Clegg introduced the House of Lords Reform Bill 2012 on 27 June 2012 which built on proposals published on 17 May 2011. However, this Bill was abandoned by the Government on 6 August 2012 following opposition from within the Conservative Party."
     },
     {
       "id": "03-07-2006-26b186e0",
@@ -355,7 +379,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Lashkar-e-Taiba (LeT) is a Pakistani Islamist Jihadist militant organisation driven by a Salafi jihadist ideology. The organisation's primary stated objective is to merge the whole of Kashmir with Pakistan. It also seeks the destruction of India, Hinduism, and Judaism through jihad. It was founded in 1985–1986 by Hafiz Saeed, Zafar Iqbal Shehbaz, Abdullah Azzam and several other Islamist mujahideen with funding from Osama bin Laden during the Soviet–Afghan War. It has been designated as a terrorist group by the United Nations and numerous other countries and been responsible for terrorist attacks on civilians in India, such as the 2000 Red Fort attack, 2005 Delhi bombings, 2006 Mumbai train bombings, 2008 Mumbai attacks, 2025 Pahalgam attack and the 2026 Kulgam attack.\n\nIt has been supported by Pakistan’s intelligence agency, the Inter-Services Intelligence (ISI), and is often viewed as a proxy militant organisation used by Pakistan against India in the insurgency in Indian-administered Jammu and Kashmir.\n\nIts affiliated front organisations include the Milli Muslim League, a political party, and Jamat-ud-Dawa (JuD), the group's \"charity wing\"."
     },
     {
       "id": "03-07-2006-ab235ecb",
@@ -376,7 +402,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Gordon Roger Alexander Buchanan Parks (November 30, 1912 – March 7, 2006) was an American photographer, composer, author, poet, and filmmaker, who became prominent in U.S. documentary photojournalism in the 1940s through 1970s—particularly in issues of civil rights, poverty and African Americans—and in glamour photography. He is best remembered for his iconic photos of poor Americans during the 1940s (taken for a federal government project), for his photographic essays for Life magazine, and as the director of the films Shaft, Shaft's Big Score, and the semiautobiographical The Learning Tree.\n\nParks was one of the first black American filmmakers to direct films within the Hollywood system, developing films relating the experience of slaves and struggling black Americans, and helping create the \"blaxploitation\" genre. The National Film Registry cites The Learning Tree as \"the first feature film by a black director to be financed by a major Hollywood studio.\""
     },
     {
       "id": "03-07-2005-5a168f6b",
@@ -392,7 +420,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "John Allan Hyatt Box OBE (27 January 1920 – 7 March 2005) was a British film production designer and art director. He won the Academy Award for Best Art Direction on four occasions and won the equivalent BAFTA three times, a record for both awards. Throughout his career he gained a reputation for recreating exotic locations in rather more mundane surroundings; he once created a walled Chinese city in Snowdonia."
     },
     {
       "id": "03-07-1999-05c611ec",
@@ -413,7 +443,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Stanley Kubrick (July 26, 1928 – March 7, 1999) was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers. His films spanned a number of genres and gained recognition for their attention to detail, innovative cinematography, extensive set design, and dark humor.\n\nBorn in New York City, Kubrick worked as a photographer for Look magazine in the late 1940s and early 1950s. He made his first major Hollywood film, The Killing, in 1956. This was followed by two collaborations with Kirk Douglas: the anti-war film Paths of Glory (1957) and the historical epic Spartacus (1960). In 1961, Kubrick settled in England. In 1978, he made his home at Childwickbury Manor with his wife Christiane, and it became his workplace where he centralized the writing, research, editing, and management of his productions. This permitted him almost complete artistic control over his films, with the rare advantage of financial support from major Hollywood studios. His first productions in England were two films with Peter Sellers: the comedy-drama Lolita (1962) and the Cold War satire Dr. Strangelove (1964).\n\nA perfectionist who assumed direct control over most aspects of his filmmaking, Kubrick cultivated expertise in writing, editing, color grading, promotion, and exhibition."
     },
     {
       "id": "03-07-1997-be71d711",
@@ -434,7 +466,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Edward Mills Purcell (August 30, 1912 – March 7, 1997) was an American physicist who shared the 1952 Nobel Prize in Physics with Felix Bloch for his independent discovery (published 1946) of nuclear magnetic resonance (NMR) in liquids and in solids. NMR has become widely used to study the molecular structure of pure materials and the composition of mixtures. Friends and colleagues knew him as Ed Purcell."
     },
     {
       "id": "03-07-1990-8c0ee2f1",
@@ -454,7 +488,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "West Virginia is a mountainous, landlocked state in the Southern and Mid-Atlantic regions of the United States. It is bordered by Pennsylvania and Maryland to the northeast, Virginia to the southeast, Kentucky to the southwest, and Ohio to the northwest. West Virginia is the 10th-smallest state by area and ranks as the 12th-least populous state, with 1,778,373 residents. The capital and most populous city is Charleston, with 49,055 residents.\n\nWest Virginia is dominated by mountainous terrain, shaped by the Allegheny and Cumberland ranges and cut by the Ohio, Kanawha, and Potomac river valleys. This geography isolated the region from the rest of Virginia. When Virginia seceded from the Union in 1861, some of its western counties refused to follow while others supported it; the resulting split led to West Virginia's admission into the Union on June 20, 1863, as a slave state and a key border state during the American Civil War. It was one of two states admitted during the war, along with Nevada, and the only state formed by separating from a Confederate state. Railroad expansion later opened the state's southern and northern coalfields to large-scale development, and by the early 20th century, West Virginia had become one of the nation's leading coal producers."
     },
     {
       "id": "03-07-1989-42168cf6",
@@ -475,7 +511,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Iran, officially the Islamic Republic of Iran, and historically known as Persia, is a country in West Asia. It borders Iraq to the west; Turkey, Azerbaijan, and Armenia to the northwest; the Caspian Sea to the north, Turkmenistan to the northeast; Afghanistan to the east; Pakistan to the southeast; and the Gulf of Oman and the Persian Gulf to the south. With a population of over 92 million, Iran ranks 17th globally in both geographic size and population. It is divided into five regions with 31 provinces. Tehran is the nation's capital and largest city and serves as its primary economic center.\n\nHome to one of the world's oldest continuous major civilizations, the territory of present-day Iran was first unified under the Medes in the 7th century BC and reached its territorial height in the 6th century BC, when Cyrus the Great founded the Achaemenid Empire. Alexander the Great conquered the empire in the 4th century BC. An Iranian rebellion in the 3rd century BC established the Parthian Empire, which later liberated the country. In the 3rd century AD, the Parthians were succeeded by the Sasanian Empire, which oversaw a golden age in the history of Iranian civilization. Ancient Iran saw some of the earliest developments of writing, agriculture, urbanization, religion, and administration."
     },
     {
       "id": "03-07-1986-344b3172",
@@ -496,7 +534,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "On January 28, 1986, Space Shuttle Challenger broke apart 73 seconds into its flight, killing all seven crew members. The spacecraft disintegrated about 46,000 feet (14 km) above the Atlantic Ocean, off the coast of Cape Canaveral, Florida, at 16:39:13 UTC (11:39:13 a.m. EST, local time at the launch site). It was the first fatal accident involving an American spacecraft while in flight.\n\nThe mission, designated STS-51-L, was the 10th flight for the orbiter and the 25th flight of the NASA's Space Shuttle program. The crew was scheduled to deploy a commercial communications satellite and study Halley's Comet while they were in orbit, in addition to taking schoolteacher Christa McAuliffe into space under the Teacher in Space Project. This latter task resulted in a higher-than-usual media interest in and coverage of the mission, and the launch and subsequent disaster were seen live in many schools across the United States.\n\nThe cause of the disaster was the failure of the primary and secondary O-ring seals in a joint in the right Space Shuttle Solid Rocket Booster (SRB). The record-low temperatures on the morning of the launch had stiffened the rubber O-rings, reducing their ability to seal the joints."
     },
     {
       "id": "03-07-1986-b16257a5",
@@ -517,7 +557,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Jacob Koppel Javits (JAV-its; May 18, 1904 – March 7, 1986) was an American lawyer and politician from the U.S. state of New York. A member of the Republican Party, he served in both chambers of the United States Congress, a member of the United States House of Representatives from 1947 to 1954 and a member of the United States Senate from 1957 to 1981. He also served as Attorney General of New York from 1955 to 1957. Generally considered a liberal Republican, he was often at odds with his own party. A supporter of labor unions, the Great Society, and the civil rights movement, he played a key role in the passing of civil rights legislation. An opponent of the Vietnam War, he drafted the War Powers Resolution in 1973.\n\nBorn to Jewish parents, Javits was raised in a tenement on the Lower East Side of Manhattan. He graduated from the New York University School of Law and established a law practice in New York City. During World War II, he served in the United States Army's Chemical Warfare Department. Outraged by the corruption of Tammany Hall, Javits joined the Republican Party and supported New York Mayor Fiorello H. La Guardia. He was elected to the U.S. House of Representatives in 1946 and served in that body until 1954. In the House, Javits supported President Harry S. Truman's Cold War foreign policy and voted to fund the Marshall Plan."
     },
     {
       "id": "03-07-1985-d82a65b4",
@@ -532,7 +574,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "A charity record, charity album, charity song, or charity single is a recording with most or all proceeds raised going to a dedicated foundation or charity. In 1956, The Lord's Taverners released a 78 rpm disc which contained six tracks donated by popular artists at the time. The record was released by The Decca Record Company and the entire profits of the record together with the royalties and fees from artists, publishers, etc., were donated to The National Playing Fields Association. This was the first charity record to make the UK charts and reached Number 2. Due to its success, it was followed by a second compilation in 1957.\n\nGeorge Harrison's \"Bangla Desh\" single in 1971 is commonly regarded as the first successful international charity single; it was recorded to help fund relief efforts following the 1970 Bhola cyclone and the Bangladesh Liberation War. The money raised was donated to UNICEF, as were takings from Harrison's Concert for Bangladesh (again, the first of its kind) held at Madison Square Garden, New York, and its spin-off live album and concert film. This is one way of using artistic talent as art for charity.\n\nSome of the other early charity records came from the January 1979 Music for UNICEF Concert, with the likes of ABBA's \"Chiquitita\" and the Bee Gees' \"Too Much Heaven\" released as singles, all the royalties from which went to UNICEF."
     },
     {
       "id": "03-07-1981-8b6bdef7",
@@ -553,7 +597,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Muhammad Zaki Abd al-Qadir (Arabic: محمد زكي عبد القادر, ALA-LC: Muḥammad Zakī ʻAbd al-Qādir; 1 January 1906 – 7 March 1981) was an Egyptian journalist and multi-topic writer. Although he graduated from Cairo University in law in 1928, he turned to journalism. One of the 100 founding members of the Syndicate of Journalists in 1941, collaborated with various Egyptian notable newspapers, such as Akhbār al-Yawm and Al-Ahram. Publicly known by \"Nahw Al-Noor\" (Towards the Light), a column he wrote in 1950s, which formed the core of his new-style journalism. He also wrote many books in literary and non-literary, fiction and non-fiction subjects and was elected a member of the Academy of the Arabic Language in Cairo."
     },
     {
       "id": "03-07-1973-5d0d936d",
@@ -574,7 +620,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Lawrence Jay Duplass Jr. (born March 7, 1973) is an American filmmaker, actor, producer and author widely known for his films The Puffy Chair (2005), Cyrus (2010), and Jeff, Who Lives at Home (2011), made in collaboration with his younger brother, Mark Duplass. Jay and Mark run Duplass Brothers Productions together.\n\nDuplass starred in the Amazon Video comedy-drama series Transparent (2014–2019), and co-created the HBO comedy-drama series Togetherness (2015–16) and the HBO anthology series Room 104 (2017–2020)."
     },
     {
       "id": "03-07-1971-8f50d35e",
@@ -595,7 +643,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Sheikh Mujibur Rahman (17 March 1920 – 15 August 1975) was a Bangladeshi politician, revolutionary, statesman, activist, and diarist who was the founding president of Bangladesh. As the leader of Bangladesh, he led the country as its 1st and 3rd president, and 2nd prime minister, from 1971 until his assassination in a coup d'état in 1975.\n\nBorn in an aristocratic Bengali Muslim family in Tungipara, Mujib emerged as a student activist in the province of Bengal during the final years of the British Raj. He was a member of the All-India Muslim League, supported Muslim nationalism, and advocated for the establishment of Pakistan in his early political career. In 1949, he became part of a liberal, secular and left-wing faction which later became the Awami League. In the 1950s, he was elected to Pakistan's parliament where he defended the rights of East Bengal. Mujib served 13 years in prison during the British Raj and Pakistani rule. By the 1960s, Mujib adopted Bengali nationalism and soon became the undisputed leader of East Pakistan. He became popular for opposing West Pakistan's political, ethnic and institutional discrimination against the Bengalis of East Pakistan; leading the six-point autonomy movement, he challenged the rule of Pakistani president Ayub Khan.\n\nIn 1970, Mujib led the Awami League to win Pakistan's first general election."
     },
     {
       "id": "03-07-1971-41cee90e",
@@ -611,7 +661,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Richard Merritt Montague (September 20, 1930 – March 7, 1971) was an American mathematician and philosopher who made contributions to mathematical logic and the philosophy of language. He is known for proposing Montague grammar to formalize the semantics of natural language. As a student of Alfred Tarski, he also contributed early developments to axiomatic set theory (ZFC). For the latter half of his life, he was a professor at the University of California, Los Angeles until his early death, believed to be a homicide, at age 40."
     },
     {
       "id": "03-07-1968-c6d64597",
@@ -631,7 +683,9 @@
       "is_featured": true,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "03-07-1965-046c7d18",
@@ -652,7 +706,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "On 7 March 1965, an Aeroflot Lisunov Li-2 operating as Aeroflot Flight 542 (Abakan to Kyzyl) crashed shortly after takeoff from Abakan. Approximately 40 minutes after departure, the aircraft banked left and dived into the mountains of the Krasnoyarsk Krai region of the USSR. All 31 passengers and crew died, making it the deadliest known accident involving the Li-2."
     },
     {
       "id": "03-07-1965-33d404e4",
@@ -673,7 +729,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "The Selma to Montgomery marches were three protest marches, held in 1965, along the 54-mile (87 km) highway from Selma, Alabama, to the state capital of Montgomery. The marches were organized by nonviolent activists to demonstrate the desire of African-American citizens to exercise their constitutional right to vote, in defiance of segregationist repression; they were part of a broader voting rights movement underway in Selma and throughout the American South. By highlighting racial injustice, they contributed to passage that year of the Voting Rights Act, a landmark federal achievement of the civil rights movement.\n\nSince the late 19th century, Southern state legislatures had passed and maintained a series of Jim Crow laws that had disenfranchised the millions of African Americans across the South and enforced racial segregation. The initial voter registration drive, started in 1963 by the African-American Dallas County Voters League (DCVL) and the Student Nonviolent Coordinating Committee (SNCC) failed as local White officials arrested the organizers and otherwise harassed Blacks wishing to register to vote. The passage of the Civil Rights Act of 1964 legally ended segregation but the situation in Selma changed little."
     },
     {
       "id": "03-07-1965-0e1d5809",
@@ -693,7 +751,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The civil rights movement was a social movement in the United States from 1954 to 1968 which aimed to abolish legalized racial segregation, discrimination, and disenfranchisement in the country, which most commonly affected African Americans. The movement had origins in the Reconstruction era in the late 19th century, and modern roots in the 1940s and in Mahatma Gandhi's nonviolent movement in India. After years of nonviolent protests and civil disobedience campaigns, the civil rights movement achieved many of its legislative goals in the 1960s, during which it secured new protections in federal law for the civil rights of all Americans, including the Civil Rights Act of 1964, the Voting Rights Act of 1965, and the Civil Rights Act of 1968.\n\nFollowing the American Civil War (1861–1865), the three Reconstruction Amendments to the U.S. Constitution abolished slavery and granted citizenship to all African Americans, the majority of whom had recently been enslaved in the southern states. During Reconstruction, African-American men in the South voted and held political office, but after 1877 they were increasingly deprived of civil rights under racist Jim Crow laws (which for example banned interracial marriage, introduced literacy tests for voters, and segregated schools) and were subjected to violence from white supremacists during the nadir of American race relations."
     },
     {
       "id": "03-07-1958-6f6280a5",
@@ -709,7 +769,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Richard Michael Mayall (7 March 1958 – 9 June 2014) was an English comedian, actor and writer. He formed a close partnership with Adrian Edmondson while they were students at Manchester University, and was a pioneer of alternative comedy in the 1980s.\n\nMayall starred in numerous successful comedy series throughout his career, including The Young Ones (1982–1984), The Comic Strip Presents... (1983–2012), Filthy Rich & Catflap (1987), The New Statesman (1987–1994), Bottom (1991–1995), and Believe Nothing (2002). He starred in the comedy films Drop Dead Fred (1991) and Guest House Paradiso (1999). Mayall won a Primetime Emmy Award for his voiceover performance as Mr. Toad in TVC London's 1996 animated movie The Willows in Winter (a sequel to TVC's 1995 production of The Wind in the Willows, in which Mayall also played Toad). His comedic style, defined by the over-the-top, grotesque and deeply unsympathethic characters he portrayed, was described as energetic \"post-punk\".\n\nMayall died of a heart attack at his home in London on 9 June 2014 at the age of 56."
     },
     {
       "id": "03-07-1954-f1696ee3",
@@ -730,7 +792,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Otto Paul Hermann Diels (23 January 1876 – 7 March 1954) was a German chemist. His most notable work was done with Kurt Alder on the Diels–Alder reaction, a method for cyclohexene synthesis. The pair was awarded the Nobel Prize in Chemistry in 1950 for their work. Their method of synthesizing cyclic organic compounds proved valuable for the manufacture of synthetic rubber and plastic. He completed his education at the University of Berlin, where he later worked. Diels was employed at the University of Kiel when he completed his Nobel Prize-winning work, and remained there until he retired in 1945. Diels was married, with five children."
     },
     {
       "id": "03-07-1952-f7e93b2b",
@@ -751,7 +815,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Lynn Curtis Swann (born March 7, 1952) is an American former professional football player, broadcaster, politician, and athletic director, best known for his association with the University of Southern California and the Pittsburgh Steelers. He served on the President's Council on Fitness, Sports, and Nutrition from 2002 to 2005. In 2006, he was the Republican nominee for Governor of Pennsylvania.\n\nSwann was born in Alcoa, Tennessee. He attended USC and played football as a wide receiver of the USC Trojans, where he was a consensus All-American. He is regarded as one of the most popular and one of the greatest wide receivers of his generation. He was selected by the Steelers in the first round of the 1974 NFL draft. With the Steelers, Swann won four Super Bowls, was selected to three Pro Bowls, and was named MVP of Super Bowl X. Swann was inducted into the Pro Football Hall of Fame in 2001 and the College Football Hall of Fame in 1993."
     },
     {
       "id": "03-07-1951-41de3029",
@@ -772,7 +838,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Ali Razmara, also known as Haj Ali Razmara (Persian: علی رزم‌آرا, romanized: ali Razm-ārā; 30 March 1901 – 7 March 1951), was an Iranian military officer and politician who served as the prime minister of Iran from 1950 to 1951.\n\nHe was assassinated by 26-year-old Khalil Tahmasebi of the Fada'iyan-e Islam organization outside the Shah Mosque in Tehran at the age of 49. Razmara was the third Iranian prime minister to be assassinated. In January 1965, Hasan Ali Mansur became the fourth Iranian Prime Minister to be assassinated, also by a Fada'iyan-e Islam member."
     },
     {
       "id": "03-07-1951-d0987622",
@@ -793,7 +861,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Korean War (25 June 1950 – 27 July 1953) was an armed conflict fought on the Korean Peninsula between North Korea (Democratic People's Republic of Korea; DPRK) and South Korea (Republic of Korea; ROK) and their allies. North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command (UNC).\n\nAfter the end of World War II in 1945, Korea, which had been a Japanese colony for 35 years, was divided by the Soviet Union and the United States into two occupation zones at the 38th parallel, with plans for a future independent state. The zones formed their own governments in 1948 due to political disagreements. North Korea was led by Kim Il Sung in Pyongyang, and South Korea by Syngman Rhee in Seoul; both claimed to be the sole legitimate government of all of Korea.\n\nBoth sides engaged in extensive border clashes while Rhee's government suppressed communist uprisings at Jeju and Yeosu-Suncheon. On 25 June 1950, North Korea launched an invasion of South Korea. In the absence of the Soviet Union's representative, the UN Security Council denounced the invasion, calling on member states to help repel the invasion. UN forces under the unified command comprised 21 countries, with the US providing around 90% of military personnel."
     },
     {
       "id": "03-07-1951-81d59523",
@@ -814,7 +884,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Northwest Orient Airlines Flight 307 was a scheduled international flight with several domestic legs in the United States with the routing Washington, DC–Pittsburgh-Cleveland-Detroit–Madison–Rochester–Minneapolis-St. Paul–Winnipeg. On Tuesday, March 7, 1950, a Martin 2-0-2, registered N93050, was operating the flight when it collided with a flagpole at Fort Snelling National Cemetery on approach to Minneapolis-Saint Paul International Airport. During an attempt to make an emergency landing, a section of the left wing departed the aircraft, rendering it uncontrollable and causing it to crash into the Doughty family house in the Lynnhurst neighborhood of Minneapolis. All three crew members and ten passengers on board were killed, as were two children, Janet and Tom Doughty, and the family dog inside the house."
     },
     {
       "id": "03-07-1950-d04cb637",
@@ -835,7 +907,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Franco Harris (March 7, 1950 – December 20, 2022) was an American professional football player who was a fullback for 13 seasons in the National Football League (NFL), primarily with the Pittsburgh Steelers. He played college football for the Penn State Nittany Lions and was selected by the Steelers in the first round of the 1972 NFL draft. Harris spent his first 12 seasons with Pittsburgh, earning nine Pro Bowl selections, and was a member of the Seattle Seahawks in his last.\n\nA four-time Super Bowl winner with the Steelers, Harris was the Most Valuable Player (MVP) of Super Bowl IX. He also scored the \"Immaculate Reception\" touchdown, one of professional football's most famous plays, which gave the Steelers their first-ever playoff win. Harris was inducted into the Pro Football Hall of Fame in 1990."
     },
     {
       "id": "03-07-1950-d6ef49e6",
@@ -856,7 +930,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "James Rodney Richard (March 7, 1950 – August 4, 2021) was an American professional baseball player. He played his entire career in Major League Baseball as a right-handed starting pitcher for the Houston Astros from 1971 to 1980. Richard led the National League (NL) twice in strikeouts and was named an NL All-Star player in 1980.\n\nAfter graduating from high school, Richard was selected by the Astros as the second overall pick in the first round of the 1969 amateur draft. From the time he made his major league debut with the Astros in 1971 until 1975, Richard had a limited role as an Astros pitcher, throwing no more than 72 innings in a season. In 1975, Richard played his first full season in the majors as a starting pitcher.\n\nFrom 1976 to 1980, he was one of the premier pitchers in the majors, leading the National League twice in strikeouts, once in earned run average, and three times in hits allowed per nine innings, winning at least 18 games a year between 1976 and 1979."
     },
     {
       "id": "03-07-1949-e79b733e",
@@ -877,7 +953,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Bradbury Norton Robinson Jr. (February 1, 1884 – March 7, 1949) was a pioneering American football player, physician, nutritionist, conservationist and local politician. He played college football at the University of Wisconsin in 1903 and at Saint Louis University from 1904 to 1907. In 1904, through personal connections to Wisconsin governor Robert M. La Follette, Sr. and his wife, Belle Case, Robinson learned of calls for reforms to the game of football from President Theodore Roosevelt, and began to develop tactics for passing. After moving to Saint Louis University, Robinson was credited as throwing the first legal forward pass in the history of American football on September 26, 1906, at a game at Carroll College in Waukesha, Wisconsin. However, in 2026, it was discovered that on September 22, 1906, Bates College sophomore quarterback Stephen Cobb completed the first legal forward pass in college football history, connecting with freshman Ralph Cummings. Robinson became the sport's first triple threat man, excelling at running, passing, and kicking. He was also a member of St. Louis' \"Olympic World's Champions\" football team in 1904.\n\nRobinson graduated from Saint Louis University in 1908 with a medical degree and practiced as a surgeon at the Mayo Clinic in Rochester, Minnesota."
     },
     {
       "id": "03-07-1945-18c1a3c4",
@@ -897,7 +975,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "03-07-1945-0e4bfa2e",
@@ -918,7 +998,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The 9th Armored Division (the \"Phantom Division\") was a light armored division of the United States Army during World War II. In honor of their World War II service, the 9th was officially nicknamed the \"Phantom Division.\"\n\nThe 9th Armored Division was cited for combat in the vicinity of Waldbillig and Savelborn, Luxembourg, from 16 to 22 December 1944, during which it repulsed attacks by a German division. Outnumbered five to one, with its infantry rifle companies surrounded for most of the period, clerks, cooks, mechanics, drivers, and others manned the 10,000 yards (9,100 m) defensive line. Supported by the fire of its artillery battalion, the force stopped attacks for six days until its surrounded infantry were ordered to fight their way back. This defense altered the German attack schedule and gave time for the United States III and XII Corps to assemble and launch a coordinated attack that raised the siege of Bastogne and prevented another German invasion of Luxembourg and its capital. They were awarded the Presidential Unit Citation."
     },
     {
       "id": "03-07-1944-908f673b",
@@ -934,7 +1016,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "John Townes Van Zandt (March 7, 1944 – January 1, 1997) was an American singer-songwriter. He wrote numerous songs, such as \"Pancho and Lefty\", \"If I Needed You\", \"Snake Mountain Blues\", \"Our Mother the Mountain\", \"Waitin' Round to Die\", and \"To Live's to Fly\". His musical style has often been described as melancholic and features rich, poetic lyrics. During his early years, Van Zandt was respected for his guitar playing and fingerpicking ability.\n\nMuch of Van Zandt's life was spent touring bars, music clubs, colleges, folk venues, and festivals, often lodging in motel rooms or the homes of friends. He suffered from drug addiction and alcoholism, and was diagnosed with bipolar disorder. When he was young, the now-discredited insulin shock therapy erased much of his long-term memory.\n\nIn 1983, Willie Nelson and Merle Haggard covered and popularized Van Zandt's song \"Pancho and Lefty\", reaching number one on the Billboard country music chart. Van Zandt's influence has been cited by countless artists across multiple genres and his music has been recorded or performed by Bob Dylan, Willie Nelson, Lyle Lovett, Alison Krauss, Merle Haggard, Norah Jones, Emmylou Harris, Counting Crows, Steve Earle, Colter Wall, Billy Strings, Jason Isbell, Jason Molina, Michael Weston King, Doc Watson, Cowboy Junkies, Kurt Vile, and Terry Allen."
     },
     {
       "id": "03-07-1943-aa812add",
@@ -955,7 +1039,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "William Stewart MacMillan (March 7, 1943 – July 14, 2023) was a Canadian hockey coach and player. MacMillan played and later coached in the National Hockey League (NHL). After several years with the Canada national team, including playing at two World Championships and the 1968 Winter Olympics, winning a bronze medal, MacMillan made his NHL debut in 1970 with the Toronto Maple Leafs. He played for Toronto, the Atlanta Flames, and New York Islanders between 1970 and 1977, and retired from playing in 1978. He became a coach during his final year, spent in the minor CHL and moved to the NHL in 1979 when he became an assistant coach for the Islanders. He was named the head coach of the Colorado Rockies in 1980, also serving as general manager the next season. MacMillan stayed with the team as they relocated in 1982 to become the New Jersey Devils, and was let go early in the 1983–84 season. Billy is the brother of Bob MacMillan."
     },
     {
       "id": "03-07-1942-62c3e7da",
@@ -976,7 +1062,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Tamara Faye Messner (previously Bakker, née LaValley; March 7, 1942 – July 20, 2007), known commonly as Tammy Faye, was an American evangelist. She co-founded the televangelist program The PTL Club with her then-husband Jim Bakker in 1974. They had hosted a puppet show in local television programming, in the early 1960s; she also had a career as a recording artist. In 1978, she and Jim Bakker built Heritage USA, a Christian theme park.\n\nDuring her career she was noted for her eccentric and glamorous persona, as well as for moral views that diverged from those of many mainstream evangelists, particularly her advocacy for LGBT persons and reaching out to HIV/AIDS patients at the height of the AIDS epidemic. She released three autobiographies during her lifetime, I Gotta Be Me in 1978, Tammy: Telling It My Way in 1996, and I Will Survive and You Will Too! in 2003.\n\nJim Bakker was exposed for sexual and financial misconduct and was indicted, convicted, and imprisoned on numerous counts of fraud and conspiracy in 1989, resulting in the dissolution of The PTL Club and the closure of Heritage USA. She supported Bakker throughout his trial but divorced him in 1992 while he was in prison. The following year, she married Roe Messner, a church property developer who had built Heritage USA and had been involved in Jim Bakker's payment of hush money to cover up the sex scandal."
     },
     {
       "id": "03-07-1941-5178e51e",
@@ -992,7 +1080,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "German submarine U-47 was a Type VIIB U-boat of Nazi Germany's Kriegsmarine during World War II. She was laid down on 25 February 1937 at Friedrich Krupp Germaniawerft in Kiel as yard number 582 and went into service on 17 December 1938 under the command of Günther Prien.\n\nDuring U-47's career, she sank a total of 31 enemy vessels, including the British battleship HMS Royal Oak, and damaged nine more. U-47 was the thirteenth most successful U-boat of World War II based on tonnage of enemy shipping sunk.\n\nU-47 disappeared in March 1941, and the 45 crew members are presumed to have died. Her fate remains unknown."
     },
     {
       "id": "03-07-1938-40952fbf",
@@ -1013,7 +1103,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "David Baltimore (March 7, 1938 – September 6, 2025) was an American biologist, university administrator, and 1975 Nobel laureate in Physiology or Medicine. He was a professor of biology at the California Institute of Technology (Caltech), where he served as president from 1997 to 2006. He founded the Whitehead Institute and directed it from 1982 to 1990. In 2008, he served as president of the American Association for the Advancement of Science.\n\nAt age 37, Baltimore won the Nobel Prize with Renato Dulbecco and Howard M. Temin \"for their discoveries concerning the interaction between tumour viruses and the genetic material of the cell\", specifically the discovery of the enzyme reverse transcriptase. He contributed to immunology, virology, cancer research, biotechnology, and recombinant DNA research. He also trained many doctoral students and postdoctoral fellows, several of whom have gone on to notable and distinguished research careers. In addition to the Nobel Prize, he received a number of other awards, including the U.S. National Medal of Science in 1999 and the Lasker Award in 2021."
     },
     {
       "id": "03-07-1936-c8ec22b4",
@@ -1033,7 +1125,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "The remilitarisation of the Rhineland began on 7 March 1936, when military forces of Nazi Germany entered the Rhineland, which directly contravened the Treaty of Versailles and the Locarno Treaties. Neither France nor Britain was prepared for a military response, so they did not act. After 1939, commentators often said that a strong military move in 1936 might have ruined the expansionist plans of Adolf Hitler, the dictator of Germany. However, recent historiography agrees that both public and elite opinion in Britain and France strongly opposed a military intervention, and neither had an army prepared to move in.\n\nAfter the end of World War I, the Rhineland came under Allied occupation. Under the 1919 Treaty of Versailles, the German military was forbidden from all territories west of the Rhine or within 50 km east of it. The 1925 Locarno Treaties reaffirmed the then-permanently-demilitarised status of the Rhineland. In 1929, German Foreign Minister Gustav Stresemann negotiated the withdrawal of the Allied forces. The last soldiers left the Rhineland in June 1930.\n\nAfter the Nazi regime took power in January 1933, Germany began working towards rearmament and the remilitarisation of the Rhineland."
     },
     {
       "id": "03-07-1934-1ad91c87",
@@ -1049,7 +1143,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Dwight Graydon \"Gray\" Morrow (March 7, 1934 – November 6, 2001) was an American illustrator of comics, magazine covers and paperback books. He was the co-creator of the Marvel Comics muck-monster the Man-Thing and of DC Comics Old West vigilante El Diablo."
     },
     {
       "id": "03-07-1934-ff56e21a",
@@ -1070,7 +1166,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Willard Herman Scott Jr. (March 7, 1934 – September 4, 2021) was an American weatherman, radio and television personality, actor, narrator, clown, comedian, and author, whose broadcast career spanned 68 years, 65 years with the NBC broadcast network. Scott was notable as a weather reporter on NBC's Today show where he also celebrated US centenarian birthdays and notable anniversaries. Scott was the creator and original performer of McDonald's mascot clown Ronald McDonald.\n\nThe 6'3\", 290 lb. (191 cm, 130 kg) Scott was described by The New York Times as a \"garrulous, gaptoothed, boutonnière-wearing, funny-hatted, sometimes toupee-clad, larger-than-life American Everyman\". Scott parlayed his national exposure as weather presenter into a highly successful career as a pitchman who promoted an ever-widening range of products the fees for which outstripped his million-dollar annual salary at NBC (equivalent to $2.26 million in 2025). Scott said, \"I run me like a conglomerate, because that's what I am. I always keep lots of balls in the air.\"\n\nScott credited his success to his efforts to make everyone, his audience, his clients feel loved. Scott said, \"If you watch, you’ll see that I am trying to weave a web of love. I want to make the whole country feel as if we are one. I may be a cornball, but I am me — not a sophisticated, slick New York wazoo act.\""
     },
     {
       "id": "03-07-1933-5a570002",
@@ -1091,7 +1189,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "John Blanchflower (7 March 1933 – 2 September 1998) was a footballer from Northern Ireland. He graduated from Manchester United's youth system and played for the club on 117 occasions, winning one league title, before his career was cut short due to injuries sustained in the Munich air disaster. He was also capped 12 times at senior level by Northern Ireland.\n\nHe was the younger brother of Danny Blanchflower, the captain of the Tottenham Hotspur side that dominated English football in the early 1960s."
     },
     {
       "id": "03-07-1932-5e892530",
@@ -1112,7 +1212,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Aristide Pierre Henri Briand (28 March 1862 – 7 March 1932) was a French statesman who served eleven terms as Prime Minister of France during the French Third Republic. He is mainly remembered for his focus on international issues and reconciliation politics during the interwar period (1918–1939).\n\nIn 1926, he received the Nobel Peace Prize along with German Foreign Minister Gustav Stresemann for the realization of the Locarno Treaties, which aimed at reconciliation between France and Germany after the First World War. To avoid another worldwide conflict, he was instrumental in the agreement known as the Kellogg–Briand Pact of 1928, as well to establish a \"European Union\" in 1929. However, all his efforts were compromised by the rise of nationalistic and revanchist ideas like Nazism and fascism following the Great Depression."
     },
     {
       "id": "03-07-1931-3b3fc36e",
@@ -1133,7 +1235,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "The Parliament House is the seat of the Parliament of Finland. It is located in the Finnish capital Helsinki, in the district of Etu-Töölö."
     },
     {
       "id": "03-07-1930-0b17880b",
@@ -1154,7 +1258,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Antony Charles Robert Armstrong-Jones, 1st Earl of Snowdon (7 March 1930 – 13 January 2017), also known professionally as Lord Snowdon, was a British photographer. He was best known internationally for his portraits of prominent cultural and political figures, many of which were published in Vogue, Vanity Fair, The Sunday Times Magazine, The Sunday Telegraph Magazine, and other major outlets.\n\nMore than 280 of his photographs are held in the permanent collections of the National Portrait Gallery. Between 1968 and 1973, he directed several television documentaries and contributed to design and accessibility reforms. A committed advocate for disabled people, he helped shape policy and infrastructure across the United Kingdom.\n\nIn 1960, Armstrong-Jones married Princess Margaret, sister of Queen Elizabeth II, and was created Earl of Snowdon the following year. He and Princess Margaret eventually divorced in 1978."
     },
     {
       "id": "03-07-1922-9efabcc6",
@@ -1175,7 +1281,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Olga Aleksandrovna Ladyzhenskaya (7 March 1922 – 12 January 2004) was a Russian mathematician who worked on partial differential equations, fluid dynamics, and the finite-difference method for the Navier–Stokes equations. She received the Lomonosov Gold Medal in 2002. She authored more than two hundred scientific publications, including six monographs."
     },
     {
       "id": "03-07-1921-5b09f96c",
@@ -1196,7 +1304,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "The Labin Republic or Albona Republic (Croatian: Labinska republika, Italian: Repubblica di Albona) was a short-lived self-governing republic that was proclaimed by miners in the Istrian city of Labin (Albona) on March 7, 1921, during a mining strike. It was created in what has been described as the world's first anti-fascist uprising. On April 8, the Italian authorities suppressed the strike by force."
     },
     {
       "id": "03-07-1920-2189e83f",
@@ -1217,7 +1327,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Jaan Poska VR III/1 (24 January [O.S. 12 January] 1866, Laiusevälja, near Jõgeva, Estonia – 7 March 1920, Tallinn, Estonia) was a lawyer, politician and the foreign minister of Estonia in 1918–1919."
     },
     {
       "id": "03-07-1915-cc03033d",
@@ -1238,7 +1350,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Jacques Chaban-Delmas (7 March 1915 – 10 November 2000) was a French Gaullist politician. He served as Prime Minister under Georges Pompidou from 1969 to 1972. He was the Mayor of Bordeaux from 1947 to 1995 and a deputy for the Gironde département between 1946 and 1997."
     },
     {
       "id": "03-07-1904-1ff443ae",
@@ -1259,7 +1373,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Reinhard Tristan Eugen Heydrich (7 March 1904 – 4 June 1942) was a high-ranking SS and police official in Nazi Germany as well as one of the principal architects of the Holocaust. He held the rank of SS-Obergruppenführer und General der Polizei. Many historians regard Heydrich as one of the most sinister figures within the Nazi regime. Adolf Hitler described him as \"the man with the iron heart\".\n\nBeginning in September 1939, Heydrich was chief of the Reich Security Main Office (including the Gestapo, Kripo, and SD). He was also Stellvertretender Reichsprotektor (Deputy Reich-Protector) of Bohemia and Moravia. He served as president of the International Criminal Police Commission (ICPC, now known as Interpol) and chaired the January 1942 Wannsee Conference which formalised plans for the \"Final Solution to the Jewish question\"—the deportation and genocide of all Jews in German-occupied Europe.\n\nHeydrich was the founding head of the Sicherheitsdienst (Security Service, SD), an intelligence organisation charged with seeking out and neutralising resistance to the Nazi Party via arrests, deportations, and murders. He helped organise Kristallnacht, a series of coordinated attacks against Jews throughout Nazi Germany and parts of Austria on 9–10 November 1938. The attacks were carried out by SA stormtroopers and civilians and presaged the Holocaust."
     },
     {
       "id": "03-07-1902-38f0ce96",
@@ -1280,7 +1396,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The Second Boer War was a conflict fought between 1899 and 1902 between the British Empire and the Boer republics (the South African Republic and Orange Free State), triggered by the discovery of gold in the Transvaal, specifically the Witwatersrand gold fields, and the ensuing political dispute over the voting rights of British expatriates (Uitlanders).\n\nIn 1877, the British annexed the bankrupt Transvaal, and the British military neutralized the regional threat of the Zulu Kingdom in 1879 in the Anglo-Zulu War. With their borders secure, the Boers subsequently revolted and regained their independence after defeating the British in the First Boer War (1880–1881).\n\nThe Witwatersrand Gold Rush caused an influx of \"foreigners\" (Uitlanders), most of them are British from the Cape Colony, to the South African Republic (SAR), an independent Boer Republic. As they were permitted to vote only after 14 years' residence, they protested to the British authorities in the Cape. Negotiations failed at the botched Bloemfontein Conference in June 1899. The conflict broke out in October after the British government decided to send 10,000 troops."
     },
     {
       "id": "03-07-1900-80fd1afa",
@@ -1300,7 +1418,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "An ocean liner is a type of passenger ship that was primarily used for transportation across seas or oceans. Ocean liners may also carry cargo or mail, and may sometimes be used for other purposes (such as for pleasure cruises or as hospital ships). The Queen Mary 2 is the only active ocean liner in 2026, serving with Cunard Line.\n\nThe category does not include ferries or other vessels engaged in short-sea trading, nor dedicated cruise ships where the voyage itself, and not transportation, is the primary purpose of the trip. Nor does it include tramp steamers, even those that carry limited numbers of passengers. Some shipping companies refer to themselves as \"lines\" and their passenger ships, which often operate over set routes according to established schedules, as \"liners\".\n\nWhile sharing certain similarities with cruise ships, such as comfort and luxuries for passengers, ocean liners must be able to carry passengers from one point to another between continents on a fixed schedule, the priority being to reach the destination rather than just enjoy the voyage, so must be faster and built to withstand the rough seas and adverse conditions encountered on long voyages across the open ocean. A cruise ship will usually travel within a particular region, while occasionally making an ocean voyage for repositioning."
     },
     {
       "id": "03-07-1897-85b6e4db",
@@ -1321,7 +1441,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Harriet Jacobs (1813 or 1815 – March 7, 1897) was an enslaved African-American abolitionist and writer whose autobiography, Incidents in the Life of a Slave Girl, published in 1861 under the pseudonym Linda Brent, is now considered an \"American classic\".\n\nBorn into slavery in Edenton, North Carolina, she was sexually harassed by her enslaver. When he threatened to sell her children if she did not submit to his desire, she hid in a tiny crawl space under the roof of her grandmother's house, so low she could not stand up in it. After staying there for seven years, she finally managed to escape to the free North, where she was reunited with her children Joseph and Louisa Matilda and her brother John S. Jacobs. She found work as a nanny and got into contact with abolitionist and feminist reformers. Even in New York City, her freedom was in danger until her employer was able to pay off her legal owner.\n\nDuring and immediately after the American Civil War, she travelled to Union-occupied parts of the Confederate South together with her daughter, organizing help and founding two schools for fugitive and freed slaves."
     },
     {
       "id": "03-07-1895-1651abce",
@@ -1342,7 +1464,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Dorothy de Rothschild (née Pinto; 7 March 1895 – 10 December 1988) was an English philanthropist and activist for Jewish affairs who married into the wealthy Rothschild banking family.\n\nMathilde Dorothy Pinto was born on 7 March 1895 in London, the daughter of Eugene Pinto (1854–1932) and Catherine Pinto née Cohen (1872–1939). Known to her friends as \"Dolly\", she married her cousin James Armand de Rothschild (known as Jimmy) at the age of 17 in 1913. He was 35 years old, the son of Edmond James de Rothschild of the Paris branch of the Rothschild family. In 1922 James de Rothschild inherited Waddesdon Manor in Buckinghamshire. This became their country home. They also had a London house in St James's Square.\n\nDorothy de Rothschild assisted her husband in his political campaigns, particularly from 1929 to 1945 when he was Liberal Member of Parliament for the Isle of Ely constituency."
     },
     {
       "id": "03-07-1876-9a82f600",
@@ -1363,7 +1487,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Alexander Graham Bell (born Alexander Bell; March 3, 1847 – August 2, 1922) was a Scottish-born Canadian-American inventor, scientist, and engineer who is credited with patenting the first practical telephone. He also co-founded the American Telephone and Telegraph Company (AT&T) in 1885.\n\nBell's father, grandfather, and brother had all been associated with work on elocution and speech, and both his mother and wife were deaf, profoundly influencing Bell's life's work. His research on hearing and speech further led him to experiment with hearing devices, which eventually culminated in his being awarded the first U.S. patent for the telephone, on March 7, 1876. Bell considered his invention an intrusion on his real work as a scientist and refused to have a telephone in his study.\n\nMany other inventions marked Bell's later life, including ground-breaking work in optical telecommunications, hydrofoils, and aeronautics. Bell also had a strong influence on the National Geographic Society and its magazine while serving as its second president from 1898 to 1903. For National Geographic, Bell wrote under the pseudonym H. A. Largelamb, an anagram of his name."
     },
     {
       "id": "03-07-1875-2ccb04a0",
@@ -1384,7 +1510,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "Joseph Maurice Ravel (7 March 1875 – 28 December 1937) was a French composer, pianist and conductor. He is often associated with Impressionism along with his elder contemporary Claude Debussy, although both composers rejected the term. In the 1920s and 1930s Ravel was internationally regarded as France's greatest living composer.\n\nBorn to a music-loving family, Ravel attended France's premier music college, the Paris Conservatoire; he was not well regarded by its conservative establishment, whose biased treatment of him caused a scandal. After leaving the conservatoire, Ravel found his own way as a composer, developing a style of great clarity and incorporating elements of modernism, baroque, neoclassicism and, in his later works, jazz. He liked to experiment with musical form, as in his best-known work, Boléro (1928), in which repetition takes the place of development. Renowned for his abilities in orchestration, Ravel made some orchestral arrangements of other composers' piano music, of which his 1922 version of Mussorgsky's Pictures at an Exhibition is the best known.\n\nA slow and painstaking worker, Ravel composed fewer pieces than many of his contemporaries. Among his works to enter the repertoire are pieces for piano, chamber music, two piano concertos, ballet music, two operas and eight song cycles; he wrote no symphonies or church music."
     },
     {
       "id": "03-07-1871-f732dd06",
@@ -1404,7 +1532,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "José Maria da Silva Paranhos, Viscount of Rio Branco (16 March 1819 – 1 November 1880), was a Brazilian politician, monarchist, diplomat, teacher and journalist. Rio Branco was born in Salvador, in what was then the Captaincy of Bahia, to a wealthy family, but most of the fortune was lost after his parents' deaths early in his childhood. In 1871, Rio Branco became the president of the Council of Ministers. He would be the Council's longest-serving president, and his cabinet the second longest, in Brazilian history. His government was marked by economic prosperity and several reforms. The most important of these initiatives was the Law of Free Birth, which granted freeborn status to children born to slave women. Rio Branco led the government that enacted this law, and its passage increased his popularity. His government was plagued by a long crisis with the Catholic Church that resulted from the expulsion of Freemasons from its lay brotherhoods. After more than four years heading the Cabinet, Rio Branco resigned in 1875. Following a long vacation in Europe, his health swiftly declined and he was diagnosed with oral cancer. Rio Branco died in 1880 and was widely mourned throughout the country. He is regarded by most historians as one of Brazil's greatest statesmen.\n\nRio Branco attended Brazil's Naval School and became a midshipman in 1841."
     },
     {
       "id": "03-07-1858-7e9f278f",
@@ -1425,7 +1555,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Ida Cecilie Thoresen Krog (née Thoresen; 7 March 1858 – 13 November 1911) was a Norwegian women's rights pioneer and Liberal Party politician, and the first female university student in Norway. She became famous when she was allowed to submit to examen artium in 1882, after an Act amendment had taken place. She was the first president of the women's rights association Skuld and a co-founder and vice president of its successor, the Norwegian Association for Women's Rights. She was also a co-founder and board member of the Norwegian Women's Public Health Association. She was active in the Liberal Party and her liberal views also colored her involvement in the women's rights movement. She was elected a deputy representative in Christiania City Council for the Liberal Party in 1901, as one of the first women elected to a political office in Norway."
     },
     {
       "id": "03-07-1857-5132d93a",
@@ -1446,7 +1578,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Julius Wagner-Jauregg (7 March 1857 – 27 September 1940) was an Austrian physician who won the Nobel Prize in Physiology or Medicine in 1927, and is the first psychiatrist to have done so. His Nobel award was \"for his discovery of the therapeutic value of malaria inoculation in the treatment of dementia paralytica\"."
     },
     {
       "id": "03-07-1850-7dc243ce",
@@ -1467,7 +1601,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The United States Senate is a chamber of the bicameral United States Congress; it is the upper house, and the U.S. House of Representatives is the lower house. Together, the Senate and House have the authority under Article One of the Constitution to make and pass or defeat federal legislation.\n\nThe Senate has exclusive power to confirm U.S. presidential appointments, to approve or reject treaties, and to convict or exonerate impeachment cases brought by the House. The Senate and the House provide a check and balance on the powers of the executive and judicial branches of government. The composition and powers of the Senate are established by Article One of the U.S. Constitution, which has been in effect since March 4, 1789. Each of the 50 states is represented by two senators who serve staggered six-year terms, for a total of 100 members.\n\nFrom the Senate's inception in 1789 until 1913, senators were appointed by the state legislatures of their respective states. Since 1913, however, following ratification of the Seventeenth Amendment, senators have been elected by statewide popular vote."
     },
     {
       "id": "03-07-1850-6f567e33",
@@ -1487,7 +1623,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Daniel Webster (January 18, 1782 – October 24, 1852) was an American lawyer, statesman, and diplomat who represented New Hampshire and Massachusetts in the U.S. Congress and served as the 14th and 19th U.S. secretary of state under presidents William Henry Harrison, John Tyler, and Millard Fillmore. Webster was one of the most prominent American lawyers of the 19th century, arguing over 200 cases before the United States Supreme Court in his career. During his life, Webster was a member of the Federalist Party, the National Republican Party, and the Whig Party. He was one of the Great Triumvirate along with Henry Clay and John C. Calhoun.\n\nBorn in Salisbury, New Hampshire, in 1782, Webster established a successful legal practice in Portsmouth, New Hampshire, after graduating from Dartmouth College and serving a legal apprenticeship. A prominent opponent of the War of 1812, he won election to the United States House of Representatives, where he served as a leader of the Federalist Party. Webster left office after two terms and moved to Boston, Massachusetts. He became a leading attorney before the U.S. Supreme Court, winning cases such as Dartmouth College v. Woodward, McCulloch v. Maryland, and Gibbons v. Ogden.\n\nWebster returned to Congress in 1823 and became a key supporter of President John Quincy Adams."
     },
     {
       "id": "03-07-1850-d5cd1200",
@@ -1508,7 +1646,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "James Beauchamp Clark (March 7, 1850 – March 2, 1921) was an American politician and attorney who served as the 36th speaker of the United States House of Representatives from 1911 to 1919. He was the only Democrat to serve as speaker during the Progressive Era when Republicans dominated the House, Senate and presidency. Clark represented Missouri's 9th district between 1893 and 1921.\n\nBorn in Kentucky, Clark established a law practice in Bowling Green, Missouri. After serving in local, county and state office, he won election to the U.S. House in 1892, lost his seat in 1894, and won the seat again in 1896. He became the House minority leader in 1908 and was elevated to speaker after Democrats took control of the house in the 1910 elections. He inadvertently helped defeat the Canadian–American Reciprocity Treaty of 1911 by arguing that ratification of the treaty would lead to the incorporation of Canada into the United States.\n\nEntering the 1912 Democratic National Convention, Clark had won the backing of a majority of the delegates, but lacked the necessary two-thirds majority to win the presidential nomination. After dozens of ballots, Woodrow Wilson emerged as the Democratic presidential nominee and later won the 1912 presidential election."
     },
     {
       "id": "03-07-1850-6fa1a0e5",
@@ -1529,7 +1669,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Tomáš Garrigue Masaryk (7 March 1850 – 14 September 1937) was a Czechoslovak statesman, political activist and philosopher who served as the first president of Czechoslovakia from 1918 to 1935. He is regarded as the founding father of Czechoslovakia.\n\nBorn in Hodonín, Moravia (then part of the Austrian Empire), Masaryk obtained a doctorate at the University of Vienna and was a professor of philosophy at the Czech Charles-Ferdinand University in Prague. He began his political career as a deputy of the Austrian Reichsrat, serving from 1891 to 1893 and from 1907 to 1914. He was an advocate of restructuring the Austro-Hungarian Empire into a federal state, but by the outbreak of the First World War, he had become a supporter of Czech and Slovak independence. He went into exile, and travelled around Europe to organise and promote the Czechoslovak cause. He played a pivotal role in the establishment of the Czechoslovak Legion, which fought against the Central Powers during the war. In 1918, Masaryk, along with his protégés Edvard Beneš and Milan Rastislav Štefánik, travelled to the United States to obtain support from President Woodrow Wilson and Secretary of State Robert Lansing. Their negotiations resulted in the Washington Declaration, which proclaimed the independence of a Czechoslovak state."
     },
     {
       "id": "03-07-1841-4a3468e8",
@@ -1550,7 +1692,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "William Rockhill Nelson (March 7, 1841 – April 13, 1915) was an American real estate developer and businessman who co-founded The Kansas City Star in Kansas City, Missouri.\n\nHe donated his estate for the establishment of the Nelson-Atkins Museum of Art."
     },
     {
       "id": "03-07-1839-ffb9da85",
@@ -1571,7 +1715,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Ludwig Mond FRS (7 March 1839 – 11 December 1909) was a German-born British chemist and industrialist. He discovered an important, previously unknown, class of compounds called metal carbonyls."
     },
     {
       "id": "03-07-1826-fe557b46",
@@ -1587,7 +1733,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "The Shrigley abduction was an 1826 British case of a forced marriage by Edward Gibbon Wakefield to the 15-year-old heiress Ellen Turner of Pott Shrigley. The couple were married in Gretna Green, Scotland, and had travelled to Calais, France, by the time authorities were notified by Turner's father and intervened. The marriage was annulled by Parliament, and Turner was legally married two years later, at the age of 17, to a wealthy neighbour of her class. Edward Gibbon Wakefield and his brother William, who had aided him, were each convicted at trial and sentenced to three years in prison."
     },
     {
       "id": "03-07-1814-f3bb81ce",
@@ -1608,7 +1756,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "The Battle of Craonne (7 March 1814) was fought between an Imperial French army under Emperor Napoleon I opposing a combined army of Imperial Russians and Prussians led by Prussian Field Marshal Gebhard Leberecht von Blücher. The War of the Sixth Coalition engagement began when the bulk of Napoleon's army tried to drive Mikhail Semyonovich Vorontsov's 22,000 Russians off the Chemin des Dames plateau to the west of Craonne. After a bitter struggle, Napoleon's attacks compelled Vorontsov's force to withdraw, but French casualties exceeded Russian losses. While the battle raged, Blücher's attempt to turn Napoleon's east flank ended in failure due to poor planning.\n\nIn late February 1814, Blücher's army separated from the main Allied army of Austrian field marshal Karl Philipp, Prince of Schwarzenberg, moving northwest and making a dash at Paris. Napoleon left Marshal Jacques MacDonald with one army to observe Schwarzenberg and started after Blücher with another army. Blücher evaded Napoleon's attempt to trap him and retreated north toward Laon, picking up reinforcements as he went. Russian forces under Ferdinand von Wintzingerode and a Prussian corps led by Friedrich Wilhelm Freiherr von Bülow would soon give Blücher a huge numerical advantage over the French. Napoleon came into contact with Vorontsov's corps on the evening of 6 March, believing that he had Blücher on the run."
     },
     {
       "id": "03-07-1814-b586ffc5",
@@ -1628,7 +1778,9 @@
       "is_featured": true,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The War of the Sixth Coalition (French: Guerre de la Sixième Coalition; December 1812 – May 1814), sometimes known in Germany as the Wars of Liberation (German: Befreiungskriege), saw a coalition of Austria, Prussia, Russia, Spain, the United Kingdom, Portugal, Sweden, Sardinia, and a number of German states defeat the First French Empire and force Napoleon into exile on Elba. Following the disastrous French invasion of Russia in 1812 in which they had been forced to support France, Prussia and Austria joined Russia, Britain, Sweden, Portugal and Spain against France.\n\nThe invasion of Russia cost the French many seasoned soldiers, so Napoleon took action to engage \"Marie-Louises\", young conscripts who were barely familiar with military affairs; they were called up from October 1813 to 1815. However, the constant warfare weakened the Coalition nations as well. The Russian military was particularly depleted after 1812, and Prussia also suffered a significant downgrade as a result of its losses in 1806–1807; nevertheless, it carried out large-scale reforms to improve the situation in the Prussian Army. Later, having encountered the Prussians in the Battle of Lützen, Napoleon would say: \"These animals have learned something.\"\n\nInitially, the Sixth Coalition enjoyed little success amidst stubborn fighting by the French."
     },
     {
       "id": "03-07-1810-85667df4",
@@ -1649,7 +1801,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Vice-Admiral of the Red Cuthbert Collingwood, 1st Baron Collingwood (26 September 1748 – 7 March 1810) was a Royal Navy officer who served in the American War of Independence and French Revolutionary and Napoleonic Wars. Born in Newcastle upon Tyne, he joined the British navy at a young age and was promoted to lieutenant during the American War of Independence, where he led a naval brigade at the Battle of Bunker Hill. In the 1780s and 1790s Collingwood participated in the French Revolutionary Wars, during which time he captained several ships and reached the rank of post-captain. He took part in several key naval battles of the time, including the Glorious First of June and the Battle of Cape St. Vincent.\n\nIn 1799, he was promoted to rear-admiral and later vice-admiral, where he undertook a variety of command roles during the Napoleonic Wars, including serving as second in command of the British Fleet under Nelson at the Battle of Trafalgar. Following Nelson's death, Collingwood became commander-in-chief of the Mediterranean Fleet. He remained in post despite worsening health for several years and after finally being allowed to resign, he would die a day later at sea on the journey back to England."
     },
     {
       "id": "03-07-1809-49f74041",
@@ -1670,7 +1824,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Jean-Pierre [François] Blanchard (4 July 1753 – 7 March 1809) was a French inventor, best known as a pioneer of gas balloon flight, who distinguished himself in the conquest of the air in a balloon, in particular the first aerial crossing of the English Channel, on 7 January 1785."
     },
     {
       "id": "03-07-1799-b7bd7114",
@@ -1691,7 +1847,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Napoleon Bonaparte (born Napoleone di Buonaparte; 15 August 1769 – 5 May 1821) was Emperor of the French from 18 May 1804 until his first abdication in 1814, with a brief restoration during the Hundred Days in 1815. He rose to prominence as a general during the French Revolution and led a series of military campaigns across Europe and the Middle East during the French Revolutionary and Napoleonic Wars. As a statesman, he implemented numerous legal and administrative reforms in France and Europe.\n\nBorn on the island of Corsica to a family of Italian origin, Napoleon moved to mainland France in 1779 and was commissioned as an officer in the French Royal Army in 1785. He supported the French Revolution in 1789 and promoted its cause in Corsica. He rose rapidly through the ranks after winning the siege of Toulon in 1793 and defeating royalist insurgents in Paris on 13 Vendémiaire in 1795. In 1796 he commanded a military campaign against the Austrians and their Italian allies in the War of the First Coalition, scoring decisive victories and becoming a national hero. He led an invasion of Egypt and Syria in 1798, which served as a springboard for his rise to political power. In November 1799 Napoleon engineered the Coup of 18 Brumaire against the French Directory and became First Consul of the Republic."
     },
     {
       "id": "03-07-1778-bb61fb17",
@@ -1712,7 +1870,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Charles De Geer (30 January 1720 – 7 March 1778) was an entomologist, industrialist, civil servant and book collector. He is sometimes referred to as Charles the Entomologist, to distinguish him from other relatives with the same name. Charles De Geer came from a prominent Swedish-Dutch family. Born in Sweden, he spent most of his childhood and youth in the Dutch Republic. At the age of 18 he moved back to Sweden and would spend the rest of his life there. Upon his return to Sweden, he took over the management of the ironworks of Lövstabruk. He was a successful businessman and with time became one of the richest men in Sweden, head of an early industry employing around 3,000 people. He had a successful civic career, became Marshal of the Court and was elevated to the rank of friherre (baron) in 1773.\n\nDe Geer had developed an interest in natural history and particularly entomology when he was still young. After his return to Sweden, his interest transformed into a serious scientific pursuit. He was elected a member of the Royal Swedish Academy of Sciences in 1739 and a corresponding member of the French Academy of Sciences in 1748. He published his main work on entomology, Mémoires pour servir à l'histoire des insectes, in French in eight volumes between 1752 and 1778. In it, he provided descriptions of the behaviour of over 1,400 insect species."
     },
     {
       "id": "03-07-1767-00bc9d2f",
@@ -1733,7 +1893,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Jean-Baptiste Le Moyne de Bienville (February 23, 1680 – March 7, 1767), also known as Sieur de Bienville, was a French-Canadian colonial administrator in New France. Born in Montreal, he was an early governor of French Louisiana, appointed four separate times during 1701–1743. He was the younger brother of explorer Pierre Le Moyne d'Iberville."
     },
     {
       "id": "03-07-1765-baf24e1f",
@@ -1754,7 +1916,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Joseph Nicéphore Niépce (7 March 1765 – 5 July 1833) was a French inventor and one of the pioneers of photography. Niépce developed heliography, a technique he used to create the world's oldest surviving products of a photographic process. In the mid-1820s, he used a primitive camera to produce the oldest surviving photograph of a real-world scene. Among Niépce's other inventions was the Pyréolophore, one of the world's first internal combustion engines, which he conceived, created, and developed with his older brother Claude Niépce."
     },
     {
       "id": "03-07-1730-fa1ddd40",
@@ -1775,7 +1939,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Louis Charles Auguste Le Tonnelier, Baron de Breteuil, Baron de Preuilly (7 March 1730 – 2 November 1807) was a French aristocrat, diplomat and statesman. He was the last chief minister of the Bourbon Monarchy, appointed by King Louis XVI only one hundred hours before the storming of the Bastille."
     },
     {
       "id": "03-07-1678-c3e3fd39",
@@ -1796,7 +1962,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Filippo Juvarra or Juvara (7 March 1678 – 31 January 1736) was an Italian architect, scenographer, engraver and goldsmith. He was active in a late-Baroque architecture style, working primarily in Italy, Spain, and Portugal."
     },
     {
       "id": "03-07-1578-a3e33e1c",
@@ -1817,7 +1985,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Margaret Douglas, Countess of Lennox (8 October 1515 – 7 March 1578), born Lady Margaret Douglas, was the daughter of the Scottish queen dowager Margaret Tudor and her second husband Archibald Douglas, 6th Earl of Angus, and thus the granddaughter of King Henry VII of England and the half-sister of King James V. She was the grandmother of King James VI and I.\n\nIn her youth she was high in the favour of her uncle, Henry VIII, but later incurred his anger for her unauthorised engagement to Lord Thomas Howard, who died imprisoned in the Tower of London in 1537. In 1544, she married Scottish nobleman Matthew Stewart, 4th Earl of Lennox. Her son Henry Stuart, Lord Darnley, married her niece Mary, Queen of Scots, and was the father of James VI and I."
     },
     {
       "id": "03-07-1573-a514ffe6",
@@ -1838,7 +2008,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "The Fourth Ottoman–Venetian War, also known as the War of Cyprus, was fought between 1570 and 1573. It was waged between the Ottoman Empire (with the Barbary States) and the Republic of Venice, the latter joined by the Holy League, a coalition of Christian states formed by the pope which included Spain (with Naples and Sicily), the Republic of Genoa, the Duchy of Savoy, the Knights Hospitaller, and the Grand Duchy of Tuscany.\n\nThe war, the pre-eminent episode of Sultan Selim II's reign, began with the Ottoman invasion of the Venetian-held island of Cyprus. The capital Nicosia and several other towns fell quickly to the considerably superior Ottoman army, leaving only Famagusta in Venetian hands. Christian reinforcements were delayed, and Famagusta eventually fell in August 1571 after an 11-month-long siege. Two months later, at the Battle of Lepanto, the united Christian fleet destroyed the Ottoman fleet. The Ottomans rebuilt their naval forces and forced Venice to negotiate a separate peace, ceding Cyprus to the Ottomans and paying an indemnity of 300,000 ducats."
     },
     {
       "id": "03-07-1277-a4e0e65d",
@@ -1853,7 +2025,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Étienne Tempier (also known as Stephanus of Orleans; died 3 September 1279) was a French bishop of Paris during the 13th century. He was Chancellor of the Sorbonne from 1263 to 1268, and bishop of Paris from 1268 until his death. He is best remembered for promulgating a Condemnation of 219 philosophical and theological propositions (or articles) that addressed concepts that were being disputed in the faculty of arts at the University of Paris."
     },
     {
       "id": "03-07-1277-ce3636d7",
@@ -1874,7 +2048,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "The Condemnations at the medieval University of Paris were enacted to restrict certain teachings as being heretical. These included a number of medieval theological teachings, but most importantly the physical treatises of Aristotle. The investigations of these teachings were conducted by the Bishops of Paris. The Condemnations of 1277 are traditionally linked to an investigation requested by Pope John XXI, although whether he actually supported drawing up a list of condemnations is unclear.\n\nApproximately sixteen lists of censured theses were issued by the University of Paris during the 13th and 14th centuries. Most of these lists of propositions were put together into systematic collections of prohibited articles. Of these, the Condemnations of 1277 are considered particularly important by those historians who consider that they encouraged scholars to question the tenets of Aristotelian science. From this perspective, some historians maintain that the condemnations had positive effects on the development of science, perhaps even representing the beginnings of modern science."
     },
     {
       "id": "03-07-1274-668b0d46",
@@ -1895,7 +2071,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Thomas Aquinas (Italian: Tommaso d'Aquino, lit. 'Thomas of Aquino'; c. 1225 – 7 March 1274) was an Italian Dominican friar and priest, theologian, and philosopher. He is considered one of the most influential thinkers in the history of Catholic theology and Western philosophy. He is the father of a school of thought (encompassing both theology and philosophy) known as Thomism.\n\nA proponent of natural theology, Thomas argued that God is the source of the light of natural reason and the light of faith. He embraced several ideas put forward by Aristotle and sought to synthesize Aristotelian philosophy with the principles of Christianity. Among his best-known ideas include his Five Ways for proving the existence of God, his virtue ethics, and his sacramental theology. In addition to its vast influence on Catholic thought, his philosophy has influenced modern virtue ethics, aesthetics, and cognitive theory.\n\nThomas's best-known work is the unfinished Summa Theologica, or Summa Theologiae (1265–1274), which is a comprehensive guide to the theology of the Catholic Church. His body of work also includes the Disputed Questions on Truth (1256–1259), the Summa contra Gentiles (1259–1265), and numerous commentaries on Christian Scripture and on Aristotle. He is also known for his Eucharistic hymns, which form a part of the Church's liturgy."
     },
     {
       "id": "03-07-1138-035d9624",
@@ -1916,7 +2094,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Conrad III (German: Konrad; Italian: Corrado; 1093 or 1094 – 15 February 1152) of the Hohenstaufen dynasty was from 1116 to 1120 Duke of Franconia, from 1127 to 1135 anti-king of his predecessor Lothair III, and from 1138 until his death in 1152 King of the Romans in the Holy Roman Empire. He was the son of Duke Frederick I of Swabia and Agnes, daughter of Emperor Henry IV.\n\nHis reign saw the start of the conflicts between the Guelphs and Ghibellines. He was involved in the failed Second Crusade with Louis VII, where he would fight and lose at Doryleum and would later fall ill and return to Constantinople. After recuperating, he went to Jerusalem but would experience a string of failed sieges. Later returning from the Crusade, he was entangled in some conflicts with Welf VI's claim to the Duchy of Bavaria. On his deathbed, he designated his nephew Frederick Barbarossa as his successor instead of his son, Frederick IV, Duke of Swabia."
     },
     {
       "id": "03-07-681-6f3667da",
@@ -1937,7 +2117,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "The Third Council of Constantinople, counted as the Sixth Ecumenical Council by the Eastern Orthodox and Catholic Churches, and by certain other Western Churches, met in 680–681 and condemned monoenergism and monothelitism as heretical and defined Jesus Christ as having two energies and two wills (divine and human)."
     },
     {
       "id": "03-07-321-44625c0e",
@@ -1957,7 +2139,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Constantine I (27 February 272 – 22 May 337), also known as Constantine the Great, was a Roman emperor from AD 306 to 337, co-ruling as part of the Tetrarchy until 324. The first Roman emperor to convert to Christianity, Constantine played a pivotal role in elevating the religion's status in the Roman Empire, with the Edict of Milan decriminalising its practice and ceasing Christian persecution. He founded the city of Constantinople (now Istanbul) and made it the capital of the Empire, which it remained for over a millennium.\n\nBorn in Naissus, a city located in the province of Moesia Superior (now Niš, Serbia), Constantine was the son of Flavius Constantius, a Roman army officer from Moesia Superior, who would become one of the four emperors of the Tetrarchy. His mother, Helena, was a woman of low birth, probably from Bithynia. Later canonised as a saint, she is credited for the conversion of her son in some traditions, though others believe that Constantine converted her. He served with distinction under emperors Diocletian and Galerius. He began his career by campaigning in the eastern provinces against the Persians, before being recalled to the west in AD 305 to fight with his father in the province of Britannia. After his father's death in 306, Constantine was proclaimed as augustus (emperor) by his army at Eboracum (York, England)."
     },
     {
       "id": "03-07-161-8abe6f9d",
@@ -1973,7 +2157,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Year 161 (CLXI) was a common year starting on Wednesday of the Julian calendar. At the time, it was known as the Year of the Consulship of Caesar and Aurelius (or, less frequently, year 914 Ab urbe condita). The denomination 161 for this year has been used since the early medieval period, when the Anno Domini calendar era became the prevalent method in Europe for naming years."
     },
     {
       "id": "03-07-0-1aac69df",
@@ -1988,7 +2174,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Leonid Ivanovich Feodorov (Russian: Леонид Иванович Фёдоров; 4 November 1879 – 7 March 1935) was a Studite hieromonk from the Russian Greek Catholic Church, the first Exarch of the Russian Catholic Apostolic Exarchate of Russia, and a survivor of the Gulag at Solovki prison camp. He was beatified at Lviv by Pope John Paul II on 27 June 2001."
     },
     {
       "id": "03-07-0-360f23a4",
@@ -2008,7 +2196,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "March 7 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective March 7 are broadly the same, no matter which calendar is used."
     },
     {
       "id": "03-07-0-7b27885f",
@@ -2028,7 +2218,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "María Antonia de Paz y Figueroa (religious name María Antonia of Saint Joseph; 1730 – 7 March 1799), later known as Mama Antula in Santiagueño Quechua, was a Catholic religious sister who established the Daughters of the Divine Savior (Spanish: Hijas del Divino Salvador). She was beatified on 27 August 2016. On 11 February 2024, she was canonised by Pope Francis. She is Argentina's first female saint."
     },
     {
       "id": "03-07-0-bf029264",
@@ -2048,7 +2240,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Perpetua and Felicity (Latin: Perpetua et Felicitas; c. 182 – c. 203) were Christian martyrs of the third century. Vibia Perpetua was a recently married, well-educated noblewoman, said to have been 22 years old at the time of her death, and mother of an infant son she was nursing. Felicity, a slave woman imprisoned with her and pregnant at the time, was martyred with her. They were put to death along with others at Carthage in the Roman province of Africa.\n\nThe Passion of Saints Perpetua and Felicity narrates their death. According to this text, five people were arrested and executed in military games to celebrate the birthday of Caesar Geta, the son of emperor Septimius Severus. Along with Felicity and Perpetua, these included two free men, Saturninus and Secundulus, and an enslaved man named Revocatus; all were catechumens (Christians being instructed in the faith but not yet baptized). To this group of five was added a sixth, Saturus, who voluntarily went before the magistrate and proclaimed himself to be Christian. Perpetua's first-person narrative was published posthumously as part of the Passion."
     },
     {
       "id": "03-07-0-845d972a",
@@ -2068,7 +2262,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Siméon-François Berneux (14 May 1814 – 8 March 1866) was a French Catholic missionary to Asia, and a member of the Paris Foreign Missions Society who was canonized as a saint. Berneux was executed in the anti-Christian purges at Saenamteo, Seoul, Korea, in 1866. His death provoked the French campaign against Korea the same year, which led to Korea reinforcing its ongoing policy of isolationism."
     },
     {
       "id": "03-07-0-3e1a4ac0",
@@ -2088,7 +2284,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Teresa Margaret of the Sacred Heart, OCD (born Anna Maria Redi; 15 July 1747 – 7 March 1770) was an Italian Discalced Carmelite nun. During her brief life of quiet service in the monastery, she came to be revered for her mystical gifts. She was canonized by Pope Pius XI in 1934."
     },
     {
       "id": "03-07-0-d93c7952",
@@ -2108,7 +2306,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 1,
+      "extract": "The Maritime Day (Slovene: dan pomorstva) is an anniversary in Slovenia dedicated to maritime activities and history. It is celebrated annually on 7 March. It was established with a decree by the Government of Slovenia on 7 March 1996. The event was celebrated with the unveiling of an eco-friendly ship in 2019 and with the opening of a centre for maritime traffic control and management in crisis situation in 2021.\n\nThe date was chosen in remembrance of the passing of the Resolution on Maritime Strategy of the Republic of Slovenia on 7 March 1991. The resolution consists of three parts: 1) The declaration that Slovenia is a maritime country; 2) the undertaking to use the coastal region in a sustainable way, and 3) the undertaking to observe the international maritime rules. It is a short document that contains the general development orientations for Slovenian maritime sector. Opinions on how well it has been put to use are mixed.\n\nSlovenia, which has 46.6 kilometres (29.0 mi) of the coast along the Adriatic Sea in the Gulf of Trieste, operates the Port of Koper with over 20 million tons of annual goods handling, the Faculty of Maritime Studies and Transport in Portorož, the Sergej Mašera Maritime Museum in Piran, and the Piran Marine Biological Station."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "date": "01-20",
   "display_date": "January 20",
-  "last_updated": "2026-11-24T11:20:15Z",
+  "last_updated": "2026-12-01T11:19:03Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -137,7 +137,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Cecile Richards (July 15, 1957 – January 20, 2025) was an American activist who served as the president of both the Planned Parenthood Federation of America and its affiliated Planned Parenthood Action Fund from 2006 to 2018. In 2010, Richards was elected to the Ford Foundation board of trustees. In spring 2019, Richards co-founded Supermajority, a women's political action group."
     },
     {
       "id": "01-20-2020-64f8cfc6",
@@ -158,7 +160,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Thomas Fisher Railsback (January 22, 1932 – January 20, 2020) was an American politician and lawyer who served eight terms in the United States House of Representatives from 1967 to 1983 for Illinois's 19th congressional district. A member of the Republican Party, he sat on the House Judiciary Committee, which in 1974, voted to refer articles of impeachment against President Richard Nixon to the full House."
     },
     {
       "id": "01-20-2018-89ca83a3",
@@ -179,7 +183,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Taliban is a Sunni Islamist political and militant organization which has governed Afghanistan since 2021. Having previously ruled the country from 1996 to 2001, the group was overthrown following the United States invasion of Afghanistan and fought a twenty-year war which ended in their return to power.\n\nEmerging in 1994 as a faction in the Afghan Civil War (1992–1996), the Taliban largely consisted of warlords from the Pashtun areas of eastern and southern Afghanistan. Under the leadership of Mullah Omar, it took control of most of the country and, after seizing the capital Kabul in 1996, established a government which enforced a strict interpretation of Sharia. They were internationally condemned and isolated for their human rights practices. The Northern Alliance continued a civil war against the group and maintained international recognition as a continuation of the previous government.\n\nAfter the September 11 attacks in 2001, the United States demanded the Taliban surrender al-Qaeda leader Osama bin Laden, who was residing in the country. Upon refusing to do so, Afghanistan was invaded by a US-led coalition and the Taliban government was overthrown, most of the group fleeing to neighboring Pakistan. Following the invasion, the Taliban regrouped and mounted an insurgency against the US-backed Islamic Republic of Afghanistan and coalition forces."
     },
     {
       "id": "01-20-2018-5af1c555",
@@ -200,7 +206,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Syrian civil war was an armed conflict that began with the Syrian revolution in March 2011, when popular discontent with the Ba'athist regime ruled by Bashar al-Assad triggered large-scale protests and pro-democracy rallies across Syria, as part of the wider Arab Spring. The Assad regime responded to the protests with lethal force, which led to a series of defections, the emergence of armed opposition groups, and the civilian uprising descending into a civil war. The war lasted almost 14 years and culminated in the fall of the Assad regime in December 2024. Many sources regard this as the end of the civil war even though clashes have continued into 2026.\n\nThe Syrian opposition to Bashar al-Assad began as an insurgency, forming groups such as the Free Syrian Army (FSA). Anti-Assad forces received arms and training from Qatar, Turkey, a United States-led program, and others. Pro-Assad forces received financial and military support from Iran, Russia, and Hezbollah: Iran launched a military intervention in support of the Syrian government in 2013, and Russia followed in 2015. By this time, rebels had established the Syrian Interim Government after capturing the regional capitals of Raqqa in 2013 and Idlib in 2015. Use of chemical weapons during the war, predominantly by Syrian government forces, was the deadliest since the Iran–Iraq War."
     },
     {
       "id": "01-20-2018-5ae15bb6",
@@ -216,7 +224,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Naomi Fern Parker Fraley (August 26, 1921 – January 20, 2018) was an American war worker who is considered the most likely model for the iconic \"We Can Do It!\" poster. During World War II, she worked on aircraft assembly at the Naval Air Station Alameda.\n\nThough Geraldine Hoff Doyle was initially credited as the subject of the iconic poster, a popular photograph of Fraley operating a machine tool at the Naval Air Station is now believed to be the inspiration.\n\nAfter the war, Fraley worked as a waitress in Palm Springs, California, and married three times. She died aged 96 in 2018."
     },
     {
       "id": "01-20-2016-7145b69f",
@@ -237,7 +247,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Mykolas Burokevičius (7 October 1927 – 20 January 2016) was a communist political leader in Lithuania. After the Communist Party of Lithuania separated from the Communist Party of the Soviet Union (CPSU), he established alternative pro-CPSU Communist Party of Lithuania in early 1990, and led it as the First Secretary of Central Committee until its ban in 1991. He was the only Lithuanian to serve in the Politburo of the CPSU Central Committee, and did so from 1990 until its ban in 1991."
     },
     {
       "id": "01-20-2009-a63b2d50",
@@ -258,7 +270,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Iceland is a Nordic island country between the Arctic Ocean and the North Atlantic Ocean, located on the Mid-Atlantic Ridge between Europe and North America. It is Europe's westernmost and most sparsely populated country. Its capital and largest city is Reykjavík, which is home to about 35% of the country's roughly 395,000 residents (excluding nearby towns/suburbs, which are separate municipalities and contribute a further substantial percentage). The official language of the country is Icelandic. Iceland is on a rift between tectonic plates, and its geologic activity includes geysers and frequent volcanic eruptions. The interior consists of a volcanic plateau with sand and lava fields, mountains and glaciers, and many glacial rivers flow to the sea through the lowlands. Iceland is warmed by the Gulf Stream and has a temperate climate, despite being at a latitude just south of the Arctic Circle. Its latitude and marine influence keep summers chilly, and most of its islands have a polar climate.\n\nAccording to the Landnámabók, an ancient manuscript, the settlement of Iceland began in 874 AD, when the Norwegian chieftain Ingólfr Arnarson became the island's first permanent settler. In following centuries, Norwegians and to a lesser extent other Scandinavians, migrated to Iceland, bringing with them thralls (i.e., slaves or serfs) of Gaelic origin."
     },
     {
       "id": "01-20-2009-4e3daab7",
@@ -278,7 +292,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "A major financial crisis took place in Iceland between 2008 and 2010. It involved the default of all three of the country's major privately owned commercial banks in late 2008, following problems in refinancing their short-term debt and a run on deposits in the Netherlands and the United Kingdom. Relative to the size of its economy, Iceland's systemic banking collapse was the largest of any country in economic history. The crisis led to a severe recession and the 2009 Icelandic financial crisis protests.\n\nIn the years preceding the crisis, three Icelandic banks, Kaupthing, Landsbanki and Glitnir, multiplied in size. This expansion was driven by ready access to credit in international financial markets, in particular money markets. As the 2008 financial crisis unfolded, investors perceived the Icelandic banks to be increasingly risky. Trust in the banks gradually faded, leading to a sharp depreciation of the Icelandic króna in 2008 and increased difficulties for the banks in rolling over their short-term debt. At the end of the second quarter of 2008, Iceland's external debt was 9.553 trillion Icelandic krónur (€50 billion), more than 7 times the GDP of Iceland in 2007. The assets of the three banks totaled 14.437 trillion krónur at the end of the second quarter 2008, equal to more than 11 times the national GDP."
     },
     {
       "id": "01-20-2005-802de44f",
@@ -299,7 +315,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Dame Miriam Louisa Rothschild (5 August 1908 – 20 January 2005) was a British natural scientist and author with contributions to zoology, entomology, and botany."
     },
     {
       "id": "01-20-2005-f3d4a779",
@@ -320,7 +338,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "(3 April 1913 – 20 January 2005) was a Norwegian politician from the Centre Party and the prime minister of Norway from 1965 to 1971. Per Borten is credited for leading the modernization of what was then named Bondepartiet (the Agrarian Party) into today's Centre Party. He was an active opponent of Norway joining the European Union."
     },
     {
       "id": "01-20-2001-7ce7f5a3",
@@ -341,7 +361,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The president of the Philippines (Filipino: pangulo ng Pilipinas or presidente ng Pilipinas) is the head of state, head of government, and chief executive of the Philippines. The president leads the executive branch of the Philippine government and is the commander-in-chief of the Armed Forces of the Philippines.\n\nThe president is directly elected by the citizens of the Philippines and is one of only two nationally elected executive officials, the other being the vice president of the Philippines. However, four vice presidents have assumed the presidency without having been elected to the office, by virtue of a president's intra-term death or resignation.\n\nFilipinos generally refer to their president as pangulo or presidente in their local language. The president is limited to a single six-year term. According to Article VII, Section 4 of the 1987 Philippine Constitution, the president \"shall not be eligible for any reelection\" and \"no person who has succeeded as president and has served as such for more than four years shall be qualified for election to the same office at any time.\" This constitutional limitation was not violated in the case of Gloria Macapagal Arroyo, although she served as president for 9 years, 5 months, and 29 days, from 2001 to 2004 (three and a half years) after succeeding President Joseph Estrada, who was ousted following the Second EDSA Revolution."
     },
     {
       "id": "01-20-1992-a1969ded",
@@ -357,7 +379,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Air Inter Flight 148 was a scheduled passenger flight from Lyon-Saint-Exupéry Airport (formerly known as Lyon Satolas Airport) to Strasbourg Airport in France. On 20 January 1992, the Airbus A320 operating the flight crashed into the slopes of the Vosges Mountains in Eastern France, near Mont Sainte-Odile, while on a non-precision approach to Strasbourg Airport. A total of 87 of the 96 people on board were killed, while the remaining 9 were all injured."
     },
     {
       "id": "01-20-1991-25049458",
@@ -378,7 +402,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Sudan, officially the Republic of the Sudan, is a country in Northeast Africa. It borders the Central African Republic to the southwest, Chad to the west, Libya to the northwest, Egypt to the north, the Red Sea to the east, Eritrea and Ethiopia to the southeast, and South Sudan to the south. Sudan has a population of 51.8 million people as of 2025 and occupies 1,886,068 square kilometres (728,215 square miles), making it Africa's third-largest country by area. Sudan's capital and most populous city is Khartoum.\n\nThe area that is now Sudan witnessed the Khormusan (c. 40000–16000 BC), Halfan culture (c. 20500–17000 BC), Sebilian (c. 13000–10000 BC), Qadan culture (c. 13000–9000 BC), the war of Jebel Sahaba, the earliest known war in the world, around 11500 BC, A-Group culture (c. 3800–3100 BC), Kingdom of Kerma (c. 2500–1500 BC), the Egyptian New Kingdom (c. 1500–1070 BC), and the Kingdom of Kush (c. 785 BC – 350 AD). After the fall of Kush, the Nubians formed the three Christian kingdoms of Nobatia, Makuria, and Alodia. Between the 14th and 15th centuries, most of Sudan was gradually settled by Arab nomads. From the 16th to the 19th centuries, central and eastern Sudan were dominated by the Funj sultanate, while Darfur ruled the west and the Ottomans the east.\n\nFrom the 19th century, the entirety of Sudan was conquered by the Egyptians under the Muhammad Ali dynasty."
     },
     {
       "id": "01-20-1990-5cb4b63d",
@@ -399,7 +425,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Black January (Azerbaijani: Qara Yanvar), also known as Black Saturday or the January Massacre, was a violent crackdown on anti-Soviet and anti-Armenian sentiments, Azerbaijani nationalism, and irredentism in Baku on 19 and 20 January 1990, as part of a state of emergency during the dissolution of the Soviet Union.\n\nGeneral Secretary of the Soviet Communist Party Mikhail Gorbachev and Defence Minister Dmitry Yazov asserted that military law was necessary to thwart efforts by the Azerbaijani independence movement to overthrow the Soviet Azerbaijani government. According to official estimates of Azerbaijan, 147 civilians were killed, 800 people were injured, and five people went missing.\n\nIn a resolution of 22 January 1990, the Supreme Soviet of Azerbaijan SSR declared that the decree of the Presidium of the Supreme Soviet of the USSR of 19 January, used to impose emergency rule in Baku and military deployment, constituted an act of aggression."
     },
     {
       "id": "01-20-1989-0b814f7c",
@@ -415,7 +443,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Alamgir Kabir (26 December 1938 – 20 January 1989) was a Bangladeshi film director and cultural activist. Three of his feature films are featured in the \"Top 10 Bangladeshi Films\" list by British Film Institute.\n\nKabir was awarded Independence Day Award posthumously in 2010 for his contribution to the Bangladeshi culture."
     },
     {
       "id": "01-20-1988-b0bdb08f",
@@ -436,7 +466,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Khan Abdul Ghaffar Khan (6 February 1890 – 20 January 1988), also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement against British rule in colonial India. After the partition occurred, he became a Pakistani politician and led the Azad Party.\n\nHe was a political and spiritual leader known for his nonviolent opposition and lifelong pacifism; he was a devout Muslim and an advocate for Hindu–Muslim unity in the subcontinent. Because of his similar ideology and close friendship with Mahatma Gandhi, Khan was nicknamed \"the Frontier Gandhi\" (سرحدی گاندھی, Sarhadi Gandhi). In 1929, Khan founded the Khudai Khidmatgar, an anti-colonial nonviolent resistance movement. The Khudai Khidmatgar's success and popularity eventually prompted the colonial government to launch numerous crackdowns against Khan and his supporters; the Khudai Khidmatgar experienced some of the most severe repression of the entire Indian independence movement.\n\nKhan strongly opposed the proposal for the partition of India into the Muslim-majority Dominion of Pakistan and the Hindu-majority Dominion of India, and consequently sided with the pro-union Indian National Congress and All-India Azad Muslim Conference against the pro-partition All-India Muslim League."
     },
     {
       "id": "01-20-1986-0367b492",
@@ -457,7 +489,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Martin Luther King Jr. Day (officially Birthday of Martin Luther King, Jr., and often referred to shorthand as MLK Day) is a federal holiday in the United States observed on the third Monday of January each year. King was the chief spokesperson for nonviolent activism in the civil rights movement, which protested legalized racial discrimination in federal and state law and civil society. The movement led to several groundbreaking legislative reforms in the United States.\n\nBorn in 1929, Martin Luther King Jr.'s actual birthday is January 15, which in 1929 fell on a Tuesday. The earliest Monday for this holiday is January 15 and the latest is January 21. The Monday observance is similar for those federal holidays which fall under the Uniform Monday Holiday Act.\n\nThe campaign for a federal holiday in King's honor began soon after his assassination in 1968. President Ronald Reagan signed the holiday into law in 1983, and it was first observed three years later on January 20, 1986. At first, some states resisted observing the holiday as such, giving it alternative names or combining it with other holidays. Official observance in each state's law as well as federal law occurred in 2000."
     },
     {
       "id": "01-20-1986-84290866",
@@ -478,7 +512,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Joseph Leabua Jonathan (30 October 1914 – 5 April 1987) was the first prime minister of Lesotho. He succeeded Chief Sekhonyana Nehemia Maseribane following a by-election and held that post from 1965 to 1986."
     },
     {
       "id": "01-20-1981-15f5343f",
@@ -499,7 +535,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Ronald Wilson Reagan (February 6, 1911 – June 5, 2004) was an American politician and actor who served as the 40th president of the United States from 1981 to 1989. A member of the Republican Party, he became an important figure in the American conservative movement. The period encompassing his presidency is known as the Reagan era.\n\nBorn in Tampico, Illinois, Reagan graduated from Eureka College in 1932 and was hired the next year as a sports broadcaster in Iowa. In 1937, he moved to California where he became a well-known film actor. During his acting career, Reagan was president of the Screen Actors Guild twice from 1947 to 1952 and from 1959 to 1960. In the 1950s, he hosted General Electric Theater and worked as a motivational speaker for General Electric. During the 1964 presidential election, Reagan's \"A Time for Choosing\" speech launched his rise as a leading conservative figure. After being elected governor of California in 1966, he raised state taxes, turned the state budget deficit into a surplus, and implemented crackdowns on university protests. Following his loss to Gerald Ford in the 1976 Republican Party presidential primaries, Reagan won the Republican Party's nomination and then obtained a landslide victory over President Jimmy Carter in the 1980 presidential election."
     },
     {
       "id": "01-20-1974-07c36f6a",
@@ -520,7 +558,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "The Paracel Islands, also known as the Xisha Islands (simplified Chinese: 西沙群岛; traditional Chinese: 西沙群島; pinyin: xīshā qúndǎo; lit. 'West Sand Archipelago') and the Hoàng Sa Archipelago (Vietnamese: Quần đảo Hoàng Sa; Chữ Hán: 羣島黃沙, lit. 'Yellow Sand Archipelago'), are an archipelago in the South China Sea. It is under the control of the People's Republic of China, but its sovereignty in whole or in part is disputed by Taiwan and Vietnam.\n\nThe word paracel is of Portuguese origin, meaning placer (a submerged bank or reef), and appears on 16th-century Portuguese maps. The archipelago includes about 130 small coral islands and reefs, most grouped into the northeastern Amphitrite Group or the western Crescent Group. They are distributed over a maritime area of around 15,000 square kilometers (5,800 sq mi), with a land area of approximately 7.75 square kilometers (2.99 sq mi). The archipelago is located about 220 miles (350 km) southeast of Hainan Island, equidistant from the coastlines of the People's Republic of China (PRC) and Vietnam, and approximately one-third of the way between central Vietnam and the northern Philippines. A feature of the Paracel Islands is Dragon Hole, the second deepest blue hole (underwater sinkhole) in the world."
     },
     {
       "id": "01-20-1973-a80dd5a3",
@@ -541,7 +581,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Amílcar Lopes Cabral (Portuguese: [ɐˈmilkaɾ ˈlɔpɨʃ kɐˈbɾal]; (1924-09-12)12 September 1924 – (1973-01-20)20 January 1973) was a Bissau-Guinean and Cape Verdean agricultural engineer, political organizer, diplomat, and half-brother of Luís Cabral. He was widely remembered as one of Africa's foremost anti-colonial leaders. He was also a pan-Africanist and intellectual nationalist revolutionary poet.\n\nAlso known by the nom de guerre Abel Djassi, he led the nationalist movement of Guinea-Bissau and the Cape Verde Islands and the ensuing war of independence in Guinea-Bissau.\n\nCabral was shot dead on 20 January 1973, about eight months before Guinea-Bissau's unilateral declaration of independence. He was deeply influenced by Marxism, becoming an inspiration to revolutionary socialists and national independence movements worldwide."
     },
     {
       "id": "01-20-1973-fa5991bf",
@@ -562,7 +604,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Stephen Crabb (born 20 January 1973) is a British politician who served as the Member of Parliament (MP) for Preseli Pembrokeshire from 2005 to 2024 and Chairman of the Welsh Affairs Select Committee from 2020 to 2024. A member of the Welsh Conservatives, he served as Secretary of State for Work and Pensions from March to July 2016 under Prime Minister David Cameron. Crabb had previously been appointed a government whip, Parliamentary Under-Secretary of State for Wales (2012–2014) and Secretary of State for Wales (2014–2016) under Cameron. He lost his seat in the 2024 general election."
     },
     {
       "id": "01-20-1973-ef96ddc8",
@@ -583,7 +627,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Amílcar Lopes Cabral (Portuguese: [ɐˈmilkaɾ ˈlɔpɨʃ kɐˈbɾal]; (1924-09-12)12 September 1924 – (1973-01-20)20 January 1973) was a Bissau-Guinean and Cape Verdean agricultural engineer, political organizer, diplomat, and half-brother of Luís Cabral. He was widely remembered as one of Africa's foremost anti-colonial leaders. He was also a pan-Africanist and intellectual nationalist revolutionary poet.\n\nAlso known by the nom de guerre Abel Djassi, he led the nationalist movement of Guinea-Bissau and the Cape Verde Islands and the ensuing war of independence in Guinea-Bissau.\n\nCabral was shot dead on 20 January 1973, about eight months before Guinea-Bissau's unilateral declaration of independence. He was deeply influenced by Marxism, becoming an inspiration to revolutionary socialists and national independence movements worldwide."
     },
     {
       "id": "01-20-1972-c6fb319d",
@@ -604,7 +650,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Pakistan is one of nine states that possess nuclear weapons. Pakistan is not party to the Nuclear Non-Proliferation Treaty. Pakistan's arsenal is estimated at 170 nuclear weapons as of 2025. Pakistan carried out two nuclear tests, Chagai-I and Chagai-II, both in 1998 and underground.\n\nPakistan's nuclear weapons programme began in 1972 under Prime Minister Zulfikar Ali Bhutto following Pakistan's defeat in the Indo-Pakistani War of 1971 and India's advancing nuclear programme. The programme was developed through a combination of domestic scientific research, clandestine procurement networks associated with Abdul Qadeer Khan, as well as external political and financial support.\n\nDuring its early development, the government sought political and financial backing from several Muslim-majority countries and Arab states in the MENA region. Scholars identify Saudi Arabia as providing prolonged financial assistance that helped sustain the programme during periods of economic pressure and international sanctions, while Libya under then dictator Muammar Qaddafi is described as having provided both financial and material support during the programme's formative period."
     },
     {
       "id": "01-20-1972-38ff74d2",
@@ -625,7 +673,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Nimarata Nikki Haley (née Randhawa; born January 20, 1972) is an American politician and diplomat who served as the 116th governor of South Carolina from 2011 to 2017 and as the 29th U.S. ambassador to the United Nations from 2017 to 2018. A Republican, Haley is the first Indian American to serve in a presidential cabinet. She came in second in the 2024 Republican Party presidential primaries after Donald Trump.\n\nHaley joined her family's clothing business before serving as treasurer and then president of the National Association of Women Business Owners. She was elected to the South Carolina House of Representatives in 2004 and served three terms. She was elected governor of South Carolina in 2010, making her the first female Asian-American governor of any state, as well as the state's first female governor and the second U.S. governor of Indian descent, after Bobby Jindal of Louisiana. During her time as governor, she received national attention for leading the state's response to the 2015 Charleston church shooting.\n\nIn January 2017, Haley became the U.S. ambassador to the United Nations in the administration of Donald Trump."
     },
     {
       "id": "01-20-1971-88645b55",
@@ -646,7 +696,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Gilbert M. \"Broncho Billy\" Anderson (born Maxwell Henry Aronson; March 21, 1880 – January 20, 1971) was an American actor, writer, film director, and film producer, who was the first star of the Western film genre. He was a founder and star for Essanay studios. In 1958, he received a special Academy Award for being a pioneer of the film industry."
     },
     {
       "id": "01-20-1971-ad329f2d",
@@ -667,7 +719,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Minanogawa Tōzō (Japanese: 男女ノ川 登三; September 17, 1903 – January 20, 1971), also known as Asashio Kyojiro (朝潮 供次郎), was a Japanese professional sumo wrestler from Tsukuba, Ibaraki. He was the sport's 34th yokozuna."
     },
     {
       "id": "01-20-1969-bccd9f84",
@@ -687,7 +741,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Amanullah Mohammad Asaduzzaman (known as Asad; 10 June 1942 – 20 January 1969) was an East Pakistani student activist whose death at the hands of police during a protest on 20 January 1969 \"changed the nature of the student-mass movement and ... turned into a mass-upsurge against the Ayub regime and its repressive measures\", according to Banglapedia. The Daily Star reports him as one of three martyrs of the 1969 uprising in East Pakistan which \"set the stage for the liberation war\". He was awarded the Independence Day Award in 2018 posthumously by the Government of Bangladesh."
     },
     {
       "id": "01-20-1968-3d198be5",
@@ -707,7 +763,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "The Houston Cougars men's basketball team represents the University of Houston in Houston, Texas, in NCAA Division I men's basketball competition. They compete as members of the Big 12 Conference. In addition to 27 NCAA tournament appearances, the Cougars have won 22 conference championships and have had three players and a coach elected to the Basketball Hall of Fame."
     },
     {
       "id": "01-20-1956-42ffe6d6",
@@ -728,7 +786,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "William Maher (born January 20, 1956) is an American television host, comedian, actor and political commentator. Known for his political satire, he is the host of the HBO political talk show Real Time with Bill Maher (2003–present) and podcast Club Random (2022–present). He previously hosted a late-night show called Politically Incorrect (1993–2002) on ABC and Comedy Central.\n\nOften described as a moderate liberal, Maher targets many topics including religion, political correctness, and the mass media. His critical views of religion were the basis for his 2008 documentary film Religulous. He is a supporter of animal rights, having served on the board of PETA since 1997. Maher supports the legalization of cannabis, serving on the advisory board of NORML.\n\nIn 2005, Maher ranked at No. 38 on Comedy Central's 100 greatest stand-up comedians of all time. He received a Hollywood Walk of Fame star in 2010, and the Mark Twain Prize for American Humor in 2026. Maher has earned 41 Primetime Emmy Award nominations and a win for his work as executive producer for Vice in 2014. He has also received two nominations for Grammy Awards and one for a Tony Award."
     },
     {
       "id": "01-20-1956-43daa23b",
@@ -749,7 +809,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Ingrid Maria Larsson (born 20 January 1956 in Långasjö) is a Swedish politician of the Christian Democrats who served as Governor of Örebro County from May 2015 to December 2022, appointed by the cabinet of Stefan Löfven. She previously served as Minister for Children and the Elderly from 2010 to 2014 and as Minister for the Elderly and Public Health from 2006 to 2010. A member of the Christian Democrats, she was an MP of the Swedish Riksdag from 1998 to 2014.\n\nFollowing the 2014 election defeat and her defeat from the Riksdag, Larsson announced that she will leave politics and step down as deputy party leader in 2015."
     },
     {
       "id": "01-20-1956-d6605209",
@@ -770,7 +832,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Richard Morecroft (20 January 1956 – 6 October 2026) was an Australian radio announcer, television newsreader and presenter, and conservationist. He presented the ABC News SA bulletin, before becoming the long-running host of the nightly bulletin of ABC News NSW from 1983 until 2002. Between 2010 and 2012, he hosted the quiz show Letters and Numbers."
     },
     {
       "id": "01-20-1954-a735cfe9",
@@ -786,7 +850,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "The National Negro Network was a black-oriented radio programming service in the United States founded on January 20, 1954 by Chicago advertiser W. Leonard Evans, Jr. It was the first black-owned radio network in the country, and its programming was broadcast on up to 45 affiliates. An article in the trade publication Broadcasting said that the network was expected \"to reach approximately 12 million of the 15 million Negroes in America.\"\n\nEvans was the network's president. Reggie Schuebel was vice president-treasurer, and John M. Wyatt was executive vice president.\n\nThe network featured a variety of different programming, including a popular soap opera The Story of Ruby Valentine, which was based on CBS's We Love and Learn and As the Twig is Bent, and starred Juanita Hall, Ruby Dee and Terry Carter. The serial was sponsored by, among others, Philip Morris and Pet Milk. Other short-lived series included The Life of Anna Lewis with Hilda Simms, and It's A Mystery Man with Cab Calloway."
     },
     {
       "id": "01-20-1953-02f99ef5",
@@ -807,7 +873,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Jeffrey Edward Epstein (January 20, 1953 – August 10, 2019) was an American financier and child sex offender. He began his career as a math and physics teacher at the Dalton School in New York City, before entering the banking and finance sector. Over several decades, Epstein made much of his fortune providing tax and estate services to billionaires, and cultivated an elite social circle of prominent individuals. In 2008, he was convicted of soliciting a minor for prostitution, and was indicted in 2019 for sex trafficking minors in the 2000s. He died in custody awaiting his trial and his death was ruled a suicide.\n\nPolice in Palm Beach, Florida, began investigating Epstein in 2005 after a woman reported that her 14-year-old stepdaughter had been paid by Epstein to strip and massage him. Investigators identified 36 girls between the ages of 14 and 17 with similar accounts of sexual abuse. Prosecutors had concerns about taking him to trial, citing victim reluctance to testify and witness credibility. This influenced a now-controversial plea deal negotiation, under which Epstein pleaded guilty to state charges of procuring a minor for prostitution, and soliciting a prostitute. He was registered as a sex offender, and served 13 months in jail with work release.\n\nFollowing Epstein's conviction, victims pursued lawsuits and media scrutiny grew."
     },
     {
       "id": "01-20-1950-681d2472",
@@ -823,7 +891,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "William Augustao Mgimwa (20 January 1950 – 1 January 2014) was a Tanzanian CCM politician and Member of Parliament for Kalenga constituency from 2010 to 2014. He also served as Tanzania's Minister of Finance from 2012 to 2014."
     },
     {
       "id": "01-20-1949-80e939d3",
@@ -844,7 +914,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Hans Göran Persson (born 20 January 1949) is a Swedish former politician who served as Prime Minister of Sweden from 1996 to 2006 and as Leader of the Swedish Social Democratic Party from 1996 to 2007. Since 2019, he has served as chairman of the banking group Swedbank.\n\nPersson was first elected to the Riksdag for Södermanland County in 1979, but left in 1985 and became a Municipal Commissioner of Katrineholm, serving until 1989. In 1991, he was re-elected to Parliament for the same constituency. He served as Minister for Schools from 1989 to 1991 in Ingvar Carlsson's first and second cabinets. From 1994 to 1996, Persson served as the Minister for Finance in Carlsson's third cabinet.\n\nAfter Carlsson announced his retirement as head of government, Persson was selected to become his successor. Persson began his premiership from where he left as Minister for Finance — by continuing to spearhead government efforts to alleviate Sweden's chronic budget deficit. In 1994, the annual shortfall was about thirteen percent of the country's gross domestic product (GDP). But after implementing welfare cuts and tax increases, it fell to a projected 2.6 percent of GDP in 1997, which placed Sweden in a position to qualify for the European Economic and Monetary Union."
     },
     {
       "id": "01-20-1948-8f6e1372",
@@ -865,7 +937,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Natan Sharansky (Hebrew: נתן שרנסקי; born 20 January 1948) is a Ukrainian-born Israeli politician, professional chess player, and author. He served as Chairman of the Executive for the Jewish Agency from June 2009 to August 2018, and currently serves as Chairman for the Institute for the Study of Global Antisemitism and Policy (ISGAP), an American non-partisan organization. A former Soviet dissident, he spent nine years imprisoned as a refusenik during the 1970s and 1980s."
     },
     {
       "id": "01-20-1947-d3406573",
@@ -886,7 +960,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Andrew John Volstead (October 31, 1859 – January 20, 1947) was an American member of the United States House of Representatives from Minnesota, 1903–1923, and a member of the Republican Party. His name is closely associated with the National Prohibition Act of 1919, usually called the Volstead Act. The act was the enabling legislation for the enforcement of Prohibition in the United States beginning in 1920."
     },
     {
       "id": "01-20-1945-6b7e6d95",
@@ -907,7 +983,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "01-20-1945-ecd8ef37",
@@ -928,7 +1006,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Béla Miklós de Dálnok, Vitéz of Dálnok was a Hungarian military officer and politician who served as acting Prime Minister of Hungary, at first in opposition, and then officially, from 1944 to 1945. He was the last Prime Minister of war-time Hungary."
     },
     {
       "id": "01-20-1945-14f372b4",
@@ -949,7 +1029,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Christopher Dennis Alexander Martin-Jenkins, MBE (20 January 1945 – 1 January 2013), also known as CMJ, was a British cricket journalist and a President of MCC. He was also the longest serving commentator for Test Match Special (TMS) on BBC Radio, from 1973 until diagnosed with terminal cancer in March 2012."
     },
     {
       "id": "01-20-1942-6c047828",
@@ -970,7 +1052,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs.\n\nThe Nazis developed their ideology based on racism and pursuit of \"living space\", and seized power in early 1933. Meant to force all German Jews to emigrate, regardless of means, the regime passed anti-Jewish laws, encouraged violence, and orchestrated a nationwide pogrom known as Kristallnacht in November 1938. After Germany's invasion of Poland in September 1939, occupation authorities began to establish ghettos to segregate Jews. Following the June 1941 invasion of the Soviet Union, 1.5 to 2 million Jews were murdered by German forces and local collaborators."
     },
     {
       "id": "01-20-1941-9b50a707",
@@ -991,7 +1075,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Bucharest is the capital and largest city of Romania. The metropolis stands on the River Dâmbovița in south-eastern Romania. Its population is officially estimated at 1.71 million residents within a greater metropolitan area of 2.33 million residents, which makes Bucharest the fifteenth-largest city in Europe. The city has an area of 239 km2 (92 sq mi), while the metropolitan area covers 1,803 km2 (696 sq mi). The city proper is administratively known as the \"Municipality of Bucharest\" (Romanian: Municipiul București), and has the same administrative level as that of a national county, being further subdivided into six sectors, each governed by a local mayor. Bucharest is a major cultural, political and economic hub, it is the country's seat of government, and it is an enclave completely surrounded by Ilfov County.\n\nBucharest was first mentioned in 1459, and became a centre of Wallachian commerce and governance in the 16th and 17th centuries. The city became the capital of the Romanian United Principalities in 1862, and boomed after the 1881 founding of the Romanian Kingdom. In the following decades, the city became known for its cosmopolitanism and eclectic architecture, being nicknamed \"Paris of the East\". However, it was severely damaged in the Second World War."
     },
     {
       "id": "01-20-1939-24022627",
@@ -1012,7 +1098,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Nalin Chandra Wickramasinghe (born 20 January 1939) is a Sri Lankan-born British mathematician and astronomer. His research interests include the interstellar medium, infrared astronomy, light scattering theory, applications of solid-state physics to astronomy, the early Solar System, comets, astrochemistry, the origin of life and astrobiology. A student and collaborator of Fred Hoyle, the pair worked jointly for over 40 years as the most famous proponents of a non-mainstream version of panspermia, the proposal that life was seeded (or continues to be seeded) on Earth through space-based processes. In 1974 they proposed that some dust in interstellar space matched the spectral characteristics of freeze-dried bacteria, which was largely ignored at its publishing while the ubiquity of polycyclic aromatic hydrocarbons explains the apparent match.\n\nWickramasinghe has advanced numerous fringe claims, including the argument that various outbreaks of illnesses on Earth are of extraterrestrial origins, including the 1918 flu pandemic and certain outbreaks of polio and mad cow disease. For the 1918 flu pandemic they proposed that cometary dust brought the virus to Earth simultaneously at multiple locations—a view dismissed by experts on this pandemic. Claims connecting terrestrial disease and extraterrestrial pathogens have been rejected by the scientific community."
     },
     {
       "id": "01-20-1927-a7196d95",
@@ -1028,7 +1116,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Qurratulain Hyder (20 January 1927 – 21 August 2007) was an Indian Urdu novelist and short story writer, academic, and journalist. One of the most outstanding and influential literary names in Urdu literature, she is best known for her magnum opus, Aag Ka Darya (River of Fire), a novel first published in Urdu in 1959, from Lahore, Pakistan, that stretches from the fourth century BC to post partition of India.\n\nPopularly known as \"Ainee Apa\" among her friends and admirers, she was the daughter of writer and pioneer of Urdu short story writing Syed Sajjad Haider Yaldram (1880–1943). Her mother, Nazar Zahra, who wrote at first as Bint-i-Nazrul Baqar and later as Nazar Sajjad Hyder (1894–1967), was also a novelist and protegee of Muhammadi Begam and her husband Syed Mumtaz Ali, who published her first novel.\n\nShe received the 1967 Sahitya Akademi Award in Urdu for Patjhar Ki Awaz (short stories), 1989 Jnanpith Award for Akhire Shab Ke Humsafar, and the highest award of the Sahitya Akademi, India's National Academy of Letters, the Sahitya Akademi Fellowship in 1994. She also received the Padma Bhushan from the Government of India in 2005."
     },
     {
       "id": "01-20-1923-a8a54d74",
@@ -1049,7 +1139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Irish Civil War (Irish: Cogadh Cathartha na hÉireann; 28 June 1922 – 24 May 1923) was a conflict that followed the Irish War of Independence and accompanied the establishment of the Irish Free State, an entity independent from the United Kingdom but within the British Empire.\n\nThe civil war was waged between the Provisional Government of Ireland and the Anti-Treaty IRA over the Anglo-Irish Treaty. The Provisional Government (which became the Free State in December 1922) supported the terms of the treaty, while the anti-Treaty opposition saw it as a betrayal of the Irish Republic proclaimed during the Easter Rising of 1916. Many of the combatants had fought together against the British in the Irish Republican Army during the War of Independence and had divided after that conflict ended and the treaty negotiations began.\n\nThe Civil War was won by the pro-treaty National Army, who first secured Dublin by early July, then went on the offensive against the anti-Treaty strongholds of the south and west, especially the 'Munster Republic'. All urban centres had been captured by the National Army by late August. The guerrilla phase of the Irish Civil War lasted another 10 months, before the IRA leadership issued a \"dump arms\" order to all units, effectively ending the conflict."
     },
     {
       "id": "01-20-1923-2b724d1d",
@@ -1070,7 +1162,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Ottis Dewey \"Slim\" Whitman Jr. (January 20, 1923 – June 19, 2013) was an American country music singer and guitarist known for his yodeling abilities and his use of falsetto. Recorded figures show 70 million sales, during a career that spanned more than seven decades. His prolific output included more than 100 albums and around 500 recorded songs; these consisted of country music, contemporary gospel, Broadway show tunes, love songs, and standards. Soon after being signed, in the 1950s Whitman toured with Elvis Presley."
     },
     {
       "id": "01-20-1921-54fc6e8e",
@@ -1091,7 +1185,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "HMS K5 was one of the K-class submarines that served in the Royal Navy from 1917–1921. She was lost with all hands when she sank en route to a mock battle in the Bay of Biscay."
     },
     {
       "id": "01-20-1921-8db544c4",
@@ -1112,7 +1208,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "The Constitution of 1921 (Ottoman Turkish: تشکیلات اساسييه قانونى, romanized: Teşkilât-i Esasiyye Kanunu; Turkish: 1921 Anayasası) was the fundamental law of Turkey for a brief period from 1921 to 1924. The first constitution of the modern Turkish state, it was ratified by the Grand National Assembly of Turkey in January 1921. It was a simple document consisting of only 23 short articles. In October 1923 the constitution was amended to declare Turkey to be a republic. In April the following year the constitution was replaced by an entirely new document, the Constitution of 1924."
     },
     {
       "id": "01-20-1918-c01a41c6",
@@ -1133,7 +1231,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Juan García Esquivel (January 20, 1918 – January 3, 2002), often known mononymously as Esquivel!, was a Mexican band leader, pianist, and composer for television and films. He is recognized today as one of the foremost exponents of a sophisticated style of largely instrumental music that combines elements of lounge music and jazz with Latin flavors. Esquivel is sometimes called \"The King of Space Age Pop\" and \"The Busby Berkeley of Cocktail Music\", and is considered one of the foremost exponents of a style of late 1950s-early 1960s quirky instrumental pop that became known (in retrospect) as \"Space Age Bachelor Pad Music\"."
     },
     {
       "id": "01-20-1915-52b70913",
@@ -1154,7 +1254,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Ghulam Ishaq Khan (20 January 1915 – 27 October 2006), commonly known by his initials GIK, was a Pakistani bureaucrat, politician, and statesman who served as the seventh president of Pakistan from 1988 to 1993. He previously served as chairman of the Senate from 1985 to 1988 under president Muhammad Zia-ul-Haq, and assumed the presidency in accordance with the constitutional line of succession following Zia's death.\n\nRaised in Bannu, Khyber Pakhtunkhwa, Khan graduated from Peshawar University and entered the Indian Civil Service, opting for Pakistan after independence in 1947. Appointed the first chairman of the Water and Power Development Authority by President Ayub Khan in 1961, Ghulam Ishaq also served as Finance Secretary from 1966 to 1970. A year later, he was appointed Governor of the State Bank by President Zulfikar Ali Bhutto, before being made Defence Secretary in 1975, assisting with Pakistan's atomic bomb programme. He was retained by President Zia-ul-Haq as Finance Minister in 1977, overseeing the country's highest GDP growth average. Elected Chairman of the Senate in 1985, Khan was elevated to the presidency after Zia's death in an air crash on 17 August 1988. He was elected president on 13 December, as the consensus candidate of the Islami Jamhoori Ittehad and Pakistan People's Party."
     },
     {
       "id": "01-20-1915-a305ff7a",
@@ -1175,7 +1277,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Arthur Edward Guinness, Baron Ardilaun, (1 November 1840 – 20 January 1915), styled Sir Arthur Guinness, Bt, between 1868 and 1880, was an Anglo-Irish businessman, politician and philanthropist. He is perhaps best known for giving St Stephen's Green to the Dublin Corporation for public use."
     },
     {
       "id": "01-20-1909-bc2bdd8c",
@@ -1196,7 +1300,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "General Motors Company (GM) is an American multinational automotive manufacturing company headquartered in Detroit, Michigan, United States. The company is most known for owning and manufacturing four automobile brands: Chevrolet, Buick, GMC, and Cadillac, each a separate division of GM. By total sales, it has continuously been the largest automaker in the United States, and was the largest in the world for 77 years before losing the title to Toyota in 2008.\n\nGeneral Motors operates manufacturing plants in eight countries. In addition to its four core brands, GM also holds interests in Chinese brands Baojun and Wuling via SAIC-GM-Wuling Automobile. GM further owns a namesake defense vehicles division which produces military vehicles for the United States government and military, the vehicle safety, security, and information services provider OnStar, the auto parts company ACDelco, and a namesake financial lending service.\n\nThe company originated as a holding company for Buick established on September 16, 1908, by William C. Durant. The current entity was established in 2009 after the General Motors Chapter 11 reorganization."
     },
     {
       "id": "01-20-1901-743e85f1",
@@ -1217,7 +1323,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Zénobe Théophile Gramme (4 April 1826 – 20 January 1901) was a Belgian electrical engineer. He was born at Jehay-Bodegnée on 4 April 1826, the sixth child of Mathieu-Joseph Gramme, and died at Bois-Colombes on 20 January 1901. He invented the Gramme machine, a type of direct current dynamo capable of generating smoother (less AC) and much higher voltages than the dynamos known to that point."
     },
     {
       "id": "01-20-1894-b0b61abf",
@@ -1233,7 +1341,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Harold Lincoln Gray (January 20, 1894 – May 9, 1968) was an American cartoonist, best known as the creator of the newspaper comic strip Little Orphan Annie."
     },
     {
       "id": "01-20-1889-1c9069d7",
@@ -1249,7 +1359,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Allan Haines Lockheed (né Allan Haines Loughead; January 20, 1889 – May 26, 1969) was an American aviation engineer and businessman. He formed the Alco Hydro-Aeroplane Company along with his brother, Malcolm Loughead, which became Lockheed Corporation.\n\nLoughead changed his name during 1934 to Allan Lockheed, the phonetic spelling of his family name, to avoid spelling confusion. He went on to begin two other aircraft manufacturing companies in the 1930s. He focused on real estate between the 1940s to 1960s."
     },
     {
       "id": "01-20-1887-eed4e17c",
@@ -1270,7 +1382,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The United States Senate is a chamber of the bicameral United States Congress; it is the upper house, and the U.S. House of Representatives is the lower house. Together, the Senate and House have the authority under Article One of the Constitution to make and pass or defeat federal legislation.\n\nThe Senate has exclusive power to confirm U.S. presidential appointments, to approve or reject treaties, and to convict or exonerate impeachment cases brought by the House. The Senate and the House provide a check and balance on the powers of the executive and judicial branches of government. The composition and powers of the Senate are established by Article One of the U.S. Constitution, which has been in effect since March 4, 1789. Each of the 50 states is represented by two senators who serve staggered six-year terms, for a total of 100 members.\n\nFrom the Senate's inception in 1789 until 1913, senators were appointed by the state legislatures of their respective states. Since 1913, however, following ratification of the Seventeenth Amendment, senators have been elected by statewide popular vote."
     },
     {
       "id": "01-20-1877-856b88b6",
@@ -1291,7 +1405,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The 1876–77 Constantinople Conference (Turkish: Tersane Konferansı \"Shipyard Conference\", after the venue Tersane Sarayı \"Shipyard Palace\") of the Great Powers (Austria-Hungary, Britain, France, Germany, Italy and Russia) was held in Constantinople (now Istanbul) from 23 December 1876 until 20 January 1877. Following the beginning of the Herzegovinian Uprising in 1875 and the April Uprising in April 1876, the Great Powers agreed on a project for political reforms in Bosnia and in the Ottoman territories with a majority-Bulgarian population. The Ottoman Empire refused the proposed reforms, leading to the Russo-Turkish War a few months later."
     },
     {
       "id": "01-20-1874-57f60aa5",
@@ -1312,7 +1428,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "The Pangkor Treaty of 1874 was a treaty signed between Great Britain and the Sultan of Perak on 20 January 1874, on the Colonial Steamer Pluto, off the coast of Perak. The treaty is significant in the history of the Malay states as it legitimised British control of the Malay rulers and paved the way for British imperialism in Malaya. It was the result of a multi-day conference organised by Andrew Clarke, the Governor of the Straits Settlements, to solve two problems: the Larut War and the disputed succession of the sultanship of Perak."
     },
     {
       "id": "01-20-1873-c9c87611",
@@ -1333,7 +1451,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Johannes Vilhelm Jensen (20 January 1873 – 25 November 1950) was a Danish author, known as one of the great Danish writers of the first half of 20th century. He was awarded the 1944 Nobel Prize in Literature \"for the rare strength and fertility of his poetic imagination with which is combined an intellectual curiosity of wide scope and a bold, freshly creative style\". One of his sisters, Thit Jensen, was also a well-known writer and a very vocal, and occasionally controversial, early feminist.\n\nJensen began his literary career by writing pulp fiction, but he made the move into more serious literature by the late 1890s. His early novels depict his disillusionment with large, modern cities. His historical novel The Fall of the King (1933) focuses on King Christian II. It was reportedly an \"indictment of Danish indecision and lack of vitality, which Jensen saw as a national disease\"."
     },
     {
       "id": "01-20-1873-a934a674",
@@ -1354,7 +1474,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Basile-Antoine Marie Moreau, C.S.C. (February 11, 1799 – January 20, 1873) was the French priest who founded the Congregation of Holy Cross from which two additional congregations were founded, namely the Marianites of Holy Cross and the Sisters of the Holy Cross. Moreau was beatified on September 15, 2007 in Le Mans, France."
     },
     {
       "id": "01-20-1859-ec69fc1c",
@@ -1375,7 +1497,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Bettina von Arnim (born Elisabeth Catharina Ludovica Magdalena Brentano; 4 April 1785 – 20 January 1859) was a German writer, composer, and novelist.\n\nBettina (or Bettine) Brentano was a writer, publisher, composer, singer, visual artist, illustrator, patron of young talent, and a social activist. She was the archetype of the Romantic era's zeitgeist and the crux of many creative relationships of canonical artistic figures. Best known for the company she kept, she numbered among her closest friends Goethe, Beethoven, Schleiermacher, and Pückler and tried to foster artistic agreement among them. Many leading composers of the time, including Felix and Fanny Mendelssohn, Robert and Clara Schumann, Franz Liszt, Johanna Kinkel, and Johannes Brahms, admired her spirit and talents. As a composer, von Arnim's style was unconventional, molding and melding favorite folk melodies and historical themes with innovative harmonies, phrase lengths, and improvisations that became synonymous with the music of the era. She was closely related to the German writers Clemens Brentano and Achim von Arnim: the first was her brother, the second her husband. Her daughter Gisela von Arnim became a prominent writer as well. Her nephews, via her brother Christian, were Franz and Lujo Brentano."
     },
     {
       "id": "01-20-1852-d33ed1c4",
@@ -1396,7 +1520,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Ōnomatsu Midorinosuke (Japanese: 阿武松 緑之助; 1794 – 20 January 1852) was a Japanese sumo wrestler from Noto Province. He was the sport's 6th yokozuna. He trained ōzeki Tsurugizan Taniemon."
     },
     {
       "id": "01-20-1841-8c0dacba",
@@ -1417,7 +1543,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Hong Kong Island is an island in the southern part of Hong Kong. The island, known originally and on road signs simply as Hong Kong, has a land area of approximately 78.59 square kilometres (30.34 sq mi) and a population of 1,289,500 with a population density of 16,390 per square kilometre (42,400/sq mi), as of 2023. It is the second largest island in Hong Kong, with the largest being Lantau Island. Hong Kong Island forms one of the three areas of Hong Kong, with the other two being Kowloon and the New Territories.\n\nIn 1842, following the Qing dynasty's defeat at the First Opium War (1839–1842), Hong Kong Island was formally ceded in perpetuity to the United Kingdom under the Treaty of Nanking. The City of Victoria was then established on the island by British forces, named in honour of Queen Victoria. At that time, the island had a population of about 3,000 inhabitants scattered in a dozen fishing villages.\n\nThe northern-east part of the island, being known as the Central area is the historical, political, and economic centre of Hong Kong, with many government buildings being in the area, namely the Government House, Central Government Complex, Legislative Council Complex, Hong Kong Court of Final Appeal, and Hong Kong High Court."
     },
     {
       "id": "01-20-1839-ff0a9642",
@@ -1438,7 +1566,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "The Battle of Yungay (or Yungai) was the final battle of the War of the Confederation, fought on January 20, 1839, near Yungay, Peru. The United Restoration Army, led by Chilean General Manuel Bulnes, consisting mainly of Chileans and 600 North Peruvian dissidents, attacked the Peru-Bolivian Confederation forces led by Andrés de Santa Cruz in northern Peru, 200 kilometers (120 mi) north of Lima.\n\nAfter six hours of fighting, the Restorers destroyed the Confederate Army, bringing the War of the Confederation to its end. Santa Cruz exiled himself in Guayaquil, Ecuador. The new Peruvian government paid its debt with Chile from the liberation expedition from a decade ago, and gave awards to Chilean and Peruvian officials. Peruvian officers who served under the Confederation, including Guillermo Miller, Mariano Necochea, Luis José Orbegoso, and Domingo Nieto, were banned from the Peruvian Army."
     },
     {
       "id": "01-20-1837-31daaa63",
@@ -1459,7 +1589,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Sir John Soane (né Soan; 10 September 1753 – 20 January 1837) was an English architect who specialised in the Neo-Classical style. The son of a bricklayer, he rose to the top of his profession, becoming professor of architecture at the Royal Academy and an official architect to the Office of Works. He received a knighthood in 1831.\n\nSoane's best-known work was the Bank of England (his work there is largely destroyed), a building which had a widespread effect on commercial architecture. He also designed Dulwich Picture Gallery, which, with its top-lit galleries, was a major influence on the planning of subsequent art galleries and museums.\n\nHis main legacy is Sir John Soane's Museum in Lincoln's Inn Fields in his former home and office, designed to display the art works and architectural artefacts that he collected during his lifetime. The museum is described in the Oxford Dictionary of Architecture as \"one of the most complex, intricate, and ingenious series of interiors ever conceived\"."
     },
     {
       "id": "01-20-1834-032d1566",
@@ -1480,7 +1612,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "George Dexter Robinson (born George Washington Robinson; January 20, 1834 – February 22, 1896) was an American lawyer and Republican politician from Chicopee, Massachusetts. After serving in the Massachusetts General Court and United States House of Representatives, Robinson served three one-year terms as Governor of Massachusetts, notably defeating Benjamin Franklin Butler in the 1883 election.\n\nAfter leaving office, his most famous legal client was Lizzie Borden, notoriously accused of killing her father and stepmother. She was acquitted in a highly sensationalized trial.\n\nBorn in Lexington and educated at Harvard, Robinson taught high school before becoming a lawyer. He gained a reputation as a fine Parliamentarian while serving in Congress. As governor, he promoted the passage of civil service reform legislation and labor-friendly wage and dispute-resolution laws. He aligned with the state's industrial leaders against public health advocates, and banned discrimination in the issuance of life insurance policies. As a lawyer, he gained notoriety for Borden's defense, and was criticized for defending fraudulent fraternal benefit societies."
     },
     {
       "id": "01-20-1819-5d29e6ff",
@@ -1501,7 +1635,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Göran Fredrik Göransson (20 January 1819 – 12 May 1900) was a Swedish merchant, ironmaster and industrialist. He was the founder of the company Sandvikens Jernverks AB (now called Sandvik AB) and was the first person to implement the Bessemer process successfully on an industrial scale and pioneered ingot steel in the Swedish iron and steel industry."
     },
     {
       "id": "01-20-1814-14827fbe",
@@ -1522,7 +1658,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "David Wilmot (January 20, 1814 – March 16, 1868) was an American politician and judge from Pennsylvania who served in the U.S. House of Representatives and U.S. Senate, and as a judge of the Court of Claims. He is best known for being the prime sponsor and eponym of the Wilmot Proviso, a failed legislative proposal to ban the expansion of slavery into western territories gained in the Mexican Cession. A northern Democrat when he introduced and supported the Proviso, he subsequently became a notable member of the anti-slavery Free Soil Party. Later, Wilmot was instrumental in establishing the Pennsylvania Republican Party."
     },
     {
       "id": "01-20-1812-7ab8468c",
@@ -1543,7 +1681,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Sir William Fox (20 January 1812 – 23 June 1893) was a New Zealand politician who was the second premier of New Zealand in 1856, from 1861 to 1862, from 1869 to 1872, and in 1873. Serving while New Zealand was still a British colony, he was known for his contributions to the education system (such as establishing the University of New Zealand), his social reform and opposition to alcohol, and his work to increase New Zealand's autonomy from Britain."
     },
     {
       "id": "01-20-1799-582f9b89",
@@ -1564,7 +1704,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Anson Jones (January 20, 1798 – January 9, 1858) was an American medical doctor, businessman, and politician, who was the fourth and last president of the Republic of Texas."
     },
     {
       "id": "01-20-1788-41a5dc93",
@@ -1585,7 +1727,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The First Fleet were eleven British ships which transported a group of settlers to mainland Australia, marking the beginning of the British (and European) colonisation of Australia. It consisted of two Royal Navy vessels, three storeships and six convict transports under the command of Captain Arthur Phillip. On 13 May 1787, the ships, with over 1,400 convicts, marines, sailors, and colonial officials on board, left Portsmouth and travelled over 24,000 kilometres (15,000 mi; 13,000 nmi) and over 250 days before arriving in Botany Bay, New South Wales, on 18 January 1788. Governor Arthur Phillip rejected Botany Bay, choosing instead Port Jackson to the north as the site for the new colony; the Fleet arrived there on 26 January 1788. The Fleet established the Colony of New South Wales as a penal colony; the first British settlement in Australia."
     },
     {
       "id": "01-20-1785-49bc0ea0",
@@ -1606,7 +1750,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "The Rattanakosin Kingdom, also known as the Kingdom of Siam after 1855, refers to the Siamese kingdom (in modern-day Thailand) between 1782 and 1932. It was founded in 1782 with the establishment of Rattanakosin (Bangkok), which replaced the city of Thonburi as the capital of Siam.\n\nThe kingdom governed based on the mandala system. This allows for high-autonomy locally with the kingdom influencing and effectively ruling its area of suzerainty. At its zenith in 1805 to 1812, the Kingdom was composed of 25 polities, ranging from duchies and principalities to federations and kingdoms. With the furthest extent reaching the Shan States, southern Yunnan, Laos, Cambodia, northern Si Rat Malai and Kawthoung. The kingdom was founded by Rama I of the Chakri dynasty. The first half of this period was characterized by the consolidation of Siamese power in the center of Mainland Southeast Asia and was punctuated by contests and wars for regional supremacy with rival powers Burma and Vietnam. The second period was one of engagements with the colonial powers of Britain and France in which Siam remained the only Southeast Asian state to maintain its independence.\n\nInternally, the kingdom developed into a centralized, absolutist, nation state with borders defined by interactions with Western powers."
     },
     {
       "id": "01-20-1783-7b399393",
@@ -1627,7 +1773,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Great Britain, officially the Kingdom of Great Britain, was a sovereign state in Western Europe from 1707 to the end of 1800. The state was created by the 1706 Treaty of Union and ratified by the Acts of Union 1707, which united the Kingdom of England (including Wales) and the Kingdom of Scotland to form a single kingdom encompassing the whole island of Great Britain and its outlying islands, with the exception of the Isle of Man and the Channel Islands. The unitary state was governed by a single parliament at the Palace of Westminster, but the distinct legal systems—English law and Scots law—remained in use, as did distinct educational systems and religious institutions, namely the Church of England and the Church of Scotland remaining as the national churches of England and Scotland respectively.\n\nThe formerly separate kingdoms had been in personal union since the Union of the Crowns in 1603 when James VI of Scotland became King of England and King of Ireland. Since the reign of James, who had been the first to refer to himself as \"king of Great Britain\", a political union between the two mainland British kingdoms had been repeatedly attempted and aborted by both the Parliament of England and the Parliament of Scotland. Queen Anne (r."
     },
     {
       "id": "01-20-1781-93731470",
@@ -1648,7 +1796,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Joseph Hormayr, Baron zu Hortenburg (German: Joseph Hormayr Freiherr zu Hortenburg, also known as Joseph Freiherr von Hormayr zu Hortenburg) (20 January 1781 – 5 November 1848) was an Austrian and German statesman and historian."
     },
     {
       "id": "01-20-1779-e4dbd830",
@@ -1669,7 +1819,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "David Garrick (19 February 1716 – 20 January 1779) was an English actor who wrote, produced and influenced nearly all aspects of 18th century European theatrical practice, and was a pupil and friend of Samuel Johnson. He appeared in several amateur theatricals, and with his appearance in the title role of Shakespeare's Richard III, audiences and managers began to take notice.\n\nImpressed by his portrayals of Richard III and several other roles, Charles Fleetwood engaged Garrick for a season at the Theatre Royal, Drury Lane in the West End. He remained with the Drury Lane company for the next five years and purchased a share of the theatre with James Lacy. This purchase inaugurated 29 years of Garrick's management of the Drury Lane, during which time it rose to prominence as one of the leading theatres in Europe. At his death, three years after he retired from Drury Lane and the stage, he was given a lavish public funeral at Westminster Abbey where he was buried in Poets' Corner.\n\nAs an actor, Garrick promoted realistic acting that departed from the bombastic style that was entrenched when he first came to prominence. His acting delighted many audiences and his direction of many of the top actors of the English stage influenced their styles as well. During his tenure as manager of Drury Lane, Garrick also sought to reform audience behaviour."
     },
     {
       "id": "01-20-1770-8903b752",
@@ -1690,7 +1842,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Charles Yorke PC (30 December 1722 – 20 January 1770) was a British lawyer and politician who briefly served as Lord High Chancellor of Great Britain. His father was also Lord Chancellor, and he began his career as a Member of Parliament. He served successively as Solicitor-General and Attorney-General for several governments, during which he was best known for writing what became the Quebec Act. He was appointed Lord Chancellor over his objections, but he committed suicide only three days after taking the post."
     },
     {
       "id": "01-20-1762-de2fe9c7",
@@ -1711,7 +1865,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Jérôme-Joseph de Momigny (20 January 1762 – 25 August 1842) was a Belgian/French composer and music-theorist."
     },
     {
       "id": "01-20-1732-491fd8b3",
@@ -1732,7 +1888,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Richard Henry Lee (January 20, 1732 – June 19, 1794) was an American statesman and Founding Father from Virginia, best known for the June 1776 Lee Resolution, the motion in the Second Continental Congress calling for the colonies' independence from Great Britain leading to the United States Declaration of Independence, which he signed. Lee also served a one-year term as the president of the Continental Congress, proposed and was a signatory to the Continental Association, signed the Articles of Confederation, and was a United States senator from Virginia from 1789 to 1792, serving part of that time as the second president pro tempore of the upper house. He was a member of the Lee family, a historically influential family in Virginia politics."
     },
     {
       "id": "01-20-1726-7cd082ee",
@@ -1753,7 +1911,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Johann Sebastian Bach (31 March [O.S. 21 March] 1685 – 28 July 1750) was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music.\n\nThe Bach family had already produced several composers when Johann Sebastian was born in Eisenach, the youngest child of the city musician Johann Ambrosius Bach. After being orphaned at age 10, he lived for five years with his eldest brother, Johann Christoph, then continued his musical education in Lüneburg. In 1703, he returned to Thuringia, working as a musician for Protestant churches in Arnstadt and Mühlhausen."
     },
     {
       "id": "01-20-1716-c672f9f9",
@@ -1774,7 +1934,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Jean-Jacques Barthélemy (20 January 1716 – 30 April 1795) was a French Catholic clergyman, archaeologist, numismatologist and scholar who became the first person to decipher an extinct language. He deciphered the Palmyrene alphabet in 1754 and the Phoenician alphabet in 1758."
     },
     {
       "id": "01-20-1649-4995292c",
@@ -1795,7 +1957,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "The trial of Charles I took place in January 1649, marking the first time a reigning monarch was tried and executed by his own subjects. Following years of conflict during the English Civil War, which pitted the Royalists loyal to Charles I against the Parliamentarians seeking to limit his powers, the king was captured by Parliamentary forces in 1646.\n\nIn November 1648, after a series of failed negotiations and increasing tensions, the Rump Parliament established the High Court of Justice to try Charles for treason. The court was presided over by John Bradshaw, and the proceedings were marked by controversy and legal disputes, as many questioned the legitimacy of trying a king. The charges against Charles included high treason, specifically waging war against the realm and betraying the trust of the people.\n\nIn accordance with his belief that he ruled by divine right and could not be subjected to the authority of Parliament, Charles maintained a defiant stance throughout the trial, refusing to recognise the court's legitimacy. He was ultimately found guilty and sentenced to death. On 30 January 1649 Charles I was executed outside the Banqueting House in Whitehall, London. His execution sent shockwaves across Europe and heralded a new era in English governance, leading to the establishment of the Commonwealth under Oliver Cromwell."
     },
     {
       "id": "01-20-1576-31005dd9",
@@ -1816,7 +1980,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "León, officially León de Los Aldama, is the most populous city and municipal seat of the municipality of León in the Mexican state of Guanajuato. In the 2020 census, INEGI reported 1,579,803 people living in the city of León and 1,721,215 in the municipality, making it the fourth-most populous city and third-most populous municipality in Mexico. The metropolitan area of León recorded a population of 2,140,094 in the 2020 state census, making it the seventh most populous metropolitan area in Mexico. León is part of the macroregion of the Bajío within the Mexican Plateau, located roughly in the center of the country.\n\nLeón has a large leather industry, making shoes, boots, belts, jackets, and other leather accessories for national and international markets. The leather industry earned its inhabitants the nickname of \"green belly\" (panzaverde in Spanish) because of the green tainting in the workers' bodies resulting from treating leather. Its hotel and service industry make it an important commercial center with numerous options for entertainment, gastronomy, leisure activities, arts, and recreation. It is also considered one of the most environmentally friendly cities in Mexico and has a high number of cyclists, in part because of integrating a network of bike lanes into the SIT system."
     },
     {
       "id": "01-20-1567-b140dbd4",
@@ -1837,7 +2003,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "The Battle of Rio de Janeiro or the Battle of Guanabara Bay took place on 20 January 1567 at Rio de Janeiro that ended with the definitive defeat of the French. Specifically, the battle was an attack on the fortification of Uruçú-mirim. The Portuguese commander, Estácio de Sá, was hit by an arrow which perforated his eye, and died on 20 February."
     },
     {
       "id": "01-20-1523-1cf31d79",
@@ -1858,7 +2026,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Christian II (1 July 1481 – 25 January 1559), also known as Christian the Tyrant, was a monarch under the Kalmar Union, reigning as King of Denmark and Norway from 1513 until 1523. He was briefly King of Sweden from 1520 until 1521. As king of Denmark, he was concurrently Duke of Schleswig and Holstein in joint rule with his uncle Frederick.\n\nAs king, Christian tried to maintain the Kalmar Union between the Scandinavian countries, which brought him to war with Sweden, lasting between 1518 and 1523. Though he captured the country in 1520, the subsequent slaughter of leading Swedish nobility, churchmen, and others, known as the Stockholm Bloodbath, caused the Swedes to rise against his rule. He was deposed in a rebellion led by the nobleman and later king of Sweden, Gustav Vasa. He attempted to bring in a radical reform of the Danish state in 1521–22, which would have strengthened the rights of commoners at the expense of the nobles and clergy. The nobility rose against him in 1523, and he was exiled to the Netherlands, ceding the Danish throne to his uncle Frederick. After attempting to reclaim the thrones in 1531, he was arrested and held in captivity for the rest of his life, first in Sønderborg Castle and later at Kalundborg Castle."
     },
     {
       "id": "01-20-1502-332d424e",
@@ -1879,7 +2049,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Sebastián de Aparicio y del Pardo (20 January 1502 – 25 February 1600) was a Spanish colonist in Mexico shortly after its conquest by Spain, who after a lifetime as a rancher and road builder entered the Order of Friars Minor as a lay brother. He spent the next 26 years of his long life as a beggar for the Order and died with a great reputation for holiness. He has been beatified by the Catholic Church."
     },
     {
       "id": "01-20-1488-a4142550",
@@ -1900,7 +2072,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Sebastian Münster (20 January 1488 – 26 May 1552) was a German cartographer and cosmographer. He also was a Christian Hebraist scholar who taught as a professor at the University of Basel. His well-known work, the highly accurate world map, Cosmographia, sold well and went through 24 editions. Its influence was widely spread by a production of woodcuts created of it by a variety of artists."
     },
     {
       "id": "01-20-1401-d56eb342",
@@ -1921,7 +2095,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "The Taula de canvi of Barcelona, created in 1401 and still extant in diminished form in the 19th century, was a municipal bank in Barcelona that has been described as the first-ever central bank. A Taula de canvi (literally \"table of exchange\" in Catalan), also Taula de cambi or simply Taula, was a type of municipal public bank that existed in the Crown of Aragon in the late Middle Ages and early modern period."
     },
     {
       "id": "01-20-1356-c85ba08c",
@@ -1942,7 +2118,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Edward Balliol or Edward de Balliol (Scottish Gaelic: Èideard Balliol; c. 1283 – January 1364) was a claimant to the Scottish throne during the Second War of Scottish Independence. With English help, he ruled parts of the kingdom from 1332 to 1356."
     },
     {
       "id": "01-20-1320-db046386",
@@ -1963,7 +2141,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Władysław I Łokietek, in English known as the \"Elbow-high\" or Ladislaus the Short (c. 1260/1261 – 2 March 1333), was King of Poland from 1320 to 1333, and duke of several of the provinces and principalities in the preceding years. He was a member of the royal Piast dynasty, the son of Duke Casimir I of Kuyavia, and great-grandson of High-Duke Casimir II the Just.\n\nWładysław I inherited a small portion of his father's domain, but his dominion grew as some of his brothers died young. He unsuccessfully tried to incorporate the Duchy of Kraków (the Seniorate Province) in 1289, following the death of his half-brother Leszek II the Black and the withdrawal from contention of his ally Bolesław II of Masovia. After a period in exile during the rule of Wenceslaus II, Władysław regained several duchies and then Kraków in 1306 when Wenceslaus III of Bohemia was murdered. He temporarily took control of part of Greater Poland after the death of his ally Przemysł II, lost it, and then regained it.\n\nWładysław was a skilled military leader, but also an administrator; he conquered Gdańsk Pomerania, and left it to familial governors. For the defense of this territory, he turned to the Teutonic Knights, who then demanded an exorbitant sum, or the land itself as an alternative. This led to an extended conflict with the Knights."
     },
     {
       "id": "01-20-1265-85bb1249",
@@ -1983,7 +2163,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Simon de Montfort, 6th Earl of Leicester, 1st Earl of Chester (c. 1208 – 4 August 1265), also known as Simon V de Montfort, was an English nobleman of French origin and a member of the English peerage, who led the baronial opposition to the rule of King Henry III, culminating in the Second Barons' War. Following his initial victories over royal forces, he became de facto ruler of England, and played a major role in the constitutional development of England.\n\nDuring his rule, Montfort called two famous parliaments: the Oxford Parliament stripped Henry of his unlimited authority, while the second included ordinary citizens from the towns. For this reason, Montfort is regarded today as one of the progenitors of modern parliamentary democracy. As Earl of Leicester he expelled Jews from the city; as he became ruler of England he also cancelled debts owed to Jews through violent seizures of records. Montfort's party massacred the Jews of London, Worcester and Derby, killing scores of Jews from Winchester to Lincoln. After a rule of just over a year, Montfort was killed by forces loyal to the king in the Battle of Evesham."
     },
     {
       "id": "01-20-1265-4caee535",
@@ -2004,7 +2186,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Simon de Montfort's Parliament was an English parliament held from 20 January 1265 until mid-March of the same year, called by Simon de Montfort, a baronial rebel leader.\n\nMontfort had seized power in England following his victory over Henry III at the Battle of Lewes during the Second Barons' War, but his grip on the country was under threat. To gain more support, he summoned not only the barons and the knights of the shires, as in previous parliaments, but also burgesses from the major towns. They discussed radical reforms and temporarily stabilised Montfort's political situation. Montfort was killed at the Battle of Evesham later that year, but the idea of inviting both knights and burgesses to parliaments became more popular under Henry's son Edward I. By the 14th century, it had become the norm, with the gathering becoming known as the House of Commons."
     },
     {
       "id": "01-20-1156-a2ed783d",
@@ -2025,7 +2209,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Lalli is an apocryphal character from Finnish history and one of the most well-known figures in Finnish medieval legend. According to tradition, he was a prosperous yeoman farmer who killed Bishop Henry, who was spreading Christianity to then pagan Finland, on the ice of lake Köyliö on 20 January in the late 1150s.\n\nIn medieval church art, Lalli became a central attribute in the iconography of Saint Henry, typically depicted being trampled underfoot by the bishop as a symbol of his sanctity. In the 19th and early 20th centuries, a fennomanist reinterpretation cast him as a symbol of Finnish resistance against Swedish dominance, and in some circles even as a folk hero."
     },
     {
       "id": "01-20-250-006c5015",
@@ -2046,7 +2232,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Pope Fabian (Latin: Fabianus) was the bishop of Rome and head of the Catholic Church from 10 January 236 until his death on 20 January 250, succeeding Anterus. A dove is said to have descended on his head to mark him as the Holy Spirit's unexpected choice to become the next pope. He was succeeded by Cornelius.\n\nMost of his papacy was characterized by amicable relations with the imperial government, and the schism between the Roman congregations of Pontian and Hippolytus was ended. He divided Rome into diaconates and appointed secretaries to collect the records of the martyrs. He sent out seven \"apostles to the Gauls\" as missionaries, but probably did not baptize Emperor Philip the Arab as is alleged. He died a martyr at the beginning of the Decian persecution and is venerated as a saint by the Catholic Church and the Orthodox Church."
     },
     {
       "id": "01-20-0-f310eecc",
@@ -2061,7 +2249,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "This is a list of public holidays in Mali."
     },
     {
       "id": "01-20-0-83ce6413",
@@ -2081,7 +2271,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "An Armed Forces Day, alongside its branch-specific variants often referred to as Army or Soldier's Day, Navy or Sailor's Day, and Air Force or Aviator's Day, is a holiday dedicated to honoring the armed forces, or one of their branches, of a sovereign state, including their personnel, history, achievements, and sacrifices. It's often patriotic or nationalistic in nature, carrying information value outside of the conventional boundaries of a military's subculture and into the wider civilian society. Many nations around the world observe this day. It is usually distinct from a Veterans or Memorial Day, as the former is dedicated to those who previously served and the latter is dedicated to those who perished in the fulfillment of their duties."
     },
     {
       "id": "01-20-0-b0c181a4",
@@ -2101,7 +2293,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Jacobite Arab Synaxarium or Synaxaire Arabe-Jacobite is a volume containing biographies of several saints. It is used by the Syriac Orthodox Church. It was initially published in French in 1904, in the Patrologia Orientalis by René Basset. It is not to be confused with the Coptic Synaxarium, although some of the hagiographies appear to be identical and they both use the Egyptian Calendar. Variations have been found, with additional Nubian Church material in them, albeit in fragmentary form."
     },
     {
       "id": "01-20-0-5d3a158e",
@@ -2116,7 +2310,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "This is a list of holidays in Cape Verde."
     },
     {
       "id": "01-20-0-26c339a9",
@@ -2136,7 +2332,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "There are several public holidays in Azerbaijan. Public holidays were regulated in the constitution of the Azerbaijan SSR for the first time on 19 May 1921. They are now regulated by the Constitution of Azerbaijan."
     },
     {
       "id": "01-20-0-0938fdd5",
@@ -2156,7 +2354,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Between seventy-three and seventy-nine days after the presidential election, the president-elect of the United States is inaugurated as president by taking the presidential oath of office. The inauguration takes place for each new presidential term, even if the president is continuing in office for another term.\n\nThe first inauguration of George Washington took place on April 30, 1789. Subsequent public inaugurations from 1793 until 1933 were held on March 4, with the exceptions of those in 1821, 1849, 1877, and 1917, when March 4 fell on a Sunday, thus the public inauguration ceremony took place on Monday, March 5. Since 1937, it has taken place at noon Eastern time on January 20, the first day of the new term, except in 1957, 1985, and 2013, when January 20 fell on a Sunday. In those years, the presidential oath of office was administered on that day privately and then again in a public ceremony the next day, on Monday, January 21. The most recent presidential inauguration was held on January 20, 2025, when Donald Trump reassumed office.\n\nRecitation of the presidential oath of office is the only component in this ceremony mandated by the United States Constitution (in Article II, Section One, Clause 8). Though it is not a constitutional requirement, the chief justice of the United States typically administers the presidential oath of office."
     }
   ]
 }

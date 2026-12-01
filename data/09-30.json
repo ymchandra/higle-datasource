@@ -1,7 +1,7 @@
 {
   "date": "09-30",
   "display_date": "September 30",
-  "last_updated": "2026-11-24T11:20:18Z",
+  "last_updated": "2026-12-01T12:48:27Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -133,7 +133,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Victoria A. Braithwaite (19 July 1967 – 30 September 2019) was an English scientist who was a Professor of Animal Behaviour and Cognition at Pennsylvania State University. She was the first person to demonstrate that fish feel pain, which impacted animal welfare research and changed guidelines for the treatment of fish in laboratories and fisheries in the UK, Europe, and Canada."
     },
     {
       "id": "09-30-2018-faacd79d",
@@ -149,7 +151,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Sonia Shainwald Orbuch (born Sarah Shainwald, May 24, 1925 – September 30, 2018) was an American Holocaust educator. During the Second World War, she was a Jewish resistance fighter in eastern Poland.\n\nOrbuch hid in the forests of Poland with her family during the Second World War. She joined a group of Soviet partisans, being renamed Sonia in case she was captured, and helped fight against the Germans. After the war, she returned home, where she met her future husband. After having a daughter in a refugee camp in Germany, the family eventually emigrated to the United States.\n\nShe spent the rest of life in public engagement, speaking about her experiences and in 2009, published her autobiography, Here, There Are No Sarahs: A Woman's Courageous Fight Against the Nazis and Her Bittersweet Fulfillment of the American Dream."
     },
     {
       "id": "09-30-2016-230ccf54",
@@ -170,7 +174,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Hurricane Matthew was a powerful and devastating tropical cyclone which caused catastrophic damage and a humanitarian crisis in Haiti, as well as widespread devastation across Cuba, the Bahamas, and the southeastern United States. The deadliest Atlantic hurricane since Hurricane Stan in 2005, and the first Category 5 Atlantic hurricane since Felix in 2007, Matthew was the thirteenth named storm, fifth hurricane and second major hurricane of the 2016 Atlantic hurricane season. It caused extensive damage to landmasses in the Greater Antilles, and severe damage in several islands of the Bahamas which were still recovering from Joaquin, which had pounded the archipelago nearly a year earlier. Matthew also approached the southeastern United States, but stayed just offshore, paralleling the Florida coastline.\n\nOriginating from a tropical wave that emerged off Africa on September 22, Matthew developed into a tropical storm just east of the Lesser Antilles on September 28. It became a hurricane north of Venezuela and Colombia on September 29, before undergoing explosive intensification, ultimately reaching Category 5 intensity on October 1 with peak 1-minute sustained winds of 165 mph. This strength was attained at just 13.4°N latitude – the lowest latitude ever recorded for a storm of this intensity in the Atlantic basin, breaking the record set by Hurricane Ivan in 2004."
     },
     {
       "id": "09-30-2016-7851ec49",
@@ -191,7 +197,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Van Gogh Museum is a Dutch art museum dedicated to the works of Vincent van Gogh and his contemporaries in the Museum Square in Amsterdam South, close to the Stedelijk Museum, the Rijksmuseum, and the Concertgebouw. The museum opened on 2 June 1973, and its buildings were designed by Gerrit Rietveld and Kisho Kurokawa.\n\nThe museum contains the largest collection of Van Gogh's paintings and drawings in the world. In 2017, the museum had 2.3 million visitors and was the most-visited museum in the Netherlands, and the 23rd-most-visited art museum in the world. In 2019, the Van Gogh Museum launched the Meet Vincent Van Gogh Experience, a technology-driven \"immersive exhibition\" on Van Gogh's life and works, which has toured globally."
     },
     {
       "id": "09-30-2014-10cad72f",
@@ -212,7 +220,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Martin Lewis Perl (June 24, 1927 – September 30, 2014) was an American chemical engineer and physicist who won the Nobel Prize in Physics in 1995 for his discovery of the tau lepton."
     },
     {
       "id": "09-30-2012-91fedd68",
@@ -233,7 +243,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Barry Commoner (May 28, 1917 – September 30, 2012) was an American cellular biologist, college professor, and politician. He was a leading ecologist and among the founders of the modern environmental movement. He was the director of the Center for Biology of Natural Systems and its Critical Genetics Project. He ran as the Citizens Party candidate in the 1980 U.S. presidential election. His work studying the radioactive fallout from nuclear weapons testing led to the Nuclear Test Ban Treaty of 1963."
     },
     {
       "id": "09-30-2012-99c7f48e",
@@ -254,7 +266,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Boris Šprem (14 April 1956 – 30 September 2012) was a Croatian politician who was the speaker of the Croatian Parliament from 2011 to 2012. He was the first and to date only speaker to die in office since country's independence in 1991."
     },
     {
       "id": "09-30-2011-db6ae813",
@@ -275,7 +289,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Ralph Marvin Steinman (January 14, 1943 – September 30, 2011) was a Canadian physician and medical researcher at Rockefeller University, who in 1973 discovered and named dendritic cells while working as a postdoctoral fellow in the laboratory of Zanvil A. Cohn, also at Rockefeller University. Steinman was one of the recipients of the 2011 Nobel Prize in Physiology or Medicine."
     },
     {
       "id": "09-30-2009-7b97f476",
@@ -296,7 +312,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "The moment magnitude scale (MMS; denoted explicitly with Mw or Mwg and generally implied with use of a single M for magnitude) is a measure of an earthquake's magnitude (\"size\" or strength) based on its seismic moment. Mw was defined in a 1979 paper by Thomas C. Hanks and Hiroo Kanamori. Before Hanks and Kanamori (1979), Kanamori (1977) developed Mw scale for large earthquakes above 7.5. Thus Mw and M are not the same mathematically even though they are considered the same. Similar to the local magnitude/Richter scale (ML) defined by Charles Francis Richter in 1935, it uses a logarithmic scale; small earthquakes have approximately the same magnitudes on both scales. Despite the difference, news media often use the term \"Richter scale\" when referring to the moment magnitude scale.\n\nMoment magnitude (Mw) is considered the authoritative magnitude scale for ranking earthquakes by size. It is more directly related to the energy of an earthquake than other scales, and does not saturate – that is, it does not underestimate magnitudes as other scales do in certain conditions. It has become the standard scale used by seismological authorities like the United States Geological Survey for reporting large earthquakes (typically M  4), replacing the local magnitude (ML) and surface-wave magnitude (Ms) scales."
     },
     {
       "id": "09-30-2005-d92ba248",
@@ -312,7 +330,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Jyllandsposten (lit. 'The Jutland Post'; formerly styled as Jyllands-Posten), commonly shortened to JP, is a Danish daily broadsheet newspaper. It is based in Aarhus C, Jutland, and with a weekday circulation of approximately 120,000 copies.\n\nThe foundation behind the newspaper, Jyllands-Postens Fond, defines it as an independent (centre-right) newspaper. The paper officially supported the Conservative People's Party until 1938.\n\nIn 2005–06, the newspaper published cartoons that depicted the Islamic prophet Muhammad which sparked violent protests around the world, and led to several attempted terrorist plots against the newspaper or its employees."
     },
     {
       "id": "09-30-2002-3842e42d",
@@ -333,7 +353,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Hans-Peter Tschudi (22 October 1913 – 30 September 2002) was a Swiss politician and member of the Swiss Federal Council (1959–1973) heading the Department of Home Affairs (Swiss interior minister).\n\nTschudi was a member of the Cantonal Government of Basel-City from 1953 to 1959. He was affiliated to the Social Democratic Party. From 1956, he represented the canton of Basel-City in the Swiss Council of States, until he was elected to the Federal Council of Switzerland on 17 December 1959.\n\nDuring his time in office he held the Department of Home Affairs and was President of the Confederation twice in 1965 and 1970. Tschudi handed over office on 31 December 1973. In his position as the head of the Department of Home Affairs, he promoted the expansion of social security during the economic boom years."
     },
     {
       "id": "09-30-2000-d3879cab",
@@ -354,7 +376,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Israelis and the Palestinians are engaged in an ongoing military and political conflict about land and self-determination within the former territory of Mandatory Palestine. Key aspects of the conflict have included Palestinian refugees, the Israeli occupation of the West Bank and Gaza Strip, the status of Jerusalem, Israeli settlements, borders, security, water rights, the permit regime in the West Bank and in the Gaza Strip, Palestinian freedom of movement, and the Palestinian right of return.\n\nThe conflict has its origins in the rise of Zionism in the late 19th century in Europe, a movement which aimed to establish a Jewish state through colonization in the region of Palestine. The Zionist movement garnered the support of an imperial power in the 1917 Balfour Declaration issued by Britain, which promised to support the creation of a \"Jewish homeland\" in Palestine. Following British occupation of the formerly Ottoman region during World War I, Mandatory Palestine was established as a British mandate. Increasing Jewish immigration led to the rapid growth of the Yishuv, or Jewish population in Palestine, heightening tensions and conflict between Jews and Arabs over land and economic issues."
     },
     {
       "id": "09-30-1999-a908182d",
@@ -375,7 +399,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The Tokaimura nuclear accidents were two nuclear incidents which occurred near the village of Tōkai, Ibaraki Prefecture, Japan. The first accident occurred on 11 March 1997, producing an explosion after an experimental batch of solidified nuclear waste caught fire at the Power Reactor and Nuclear Fuel Development Corporation (PNC) radioactive waste bituminisation facility. Over twenty people were exposed to radiation.\n\nThe second was a criticality accident at a separate fuel reprocessing facility belonging to Japan Nuclear Fuel Conversion Co. (JCO) on 30 September 1999 due to improper handling of liquid uranium fuel for an experimental reactor. The incident spanned approximately 20 hours and resulted in the deaths of two workers; of 436 people whose doses of radiation exposure were evaluated, none exceeded annual regulatory dosage limits.\n\nIt was determined that the accidents were due to inadequate regulatory oversight, lack of appropriate safety culture and inadequate worker training and qualification. After these two accidents, a series of lawsuits were filed and new safety measures were put into effect."
     },
     {
       "id": "09-30-1994-3fc9645e",
@@ -396,7 +422,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Space Shuttle Endeavour (Orbiter Vehicle Designation: OV-105) is a retired orbiter from NASA's Space Shuttle program and the fifth and final operational Shuttle built. It embarked on its first mission, STS-49, in May 1992 and its 25th and final mission, STS-134, in May 2011.\n\nThe United States Congress approved the construction of Endeavour in 1987 to replace the Space Shuttle Challenger, which was destroyed in 1986. NASA chose, on cost grounds, to build much of Endeavour from spare parts rather than refitting the Enterprise, and used structural spares built during the construction of Discovery and Atlantis in its assembly.\n\nThe shuttle has been on display at the California Science Center since October 2012. It stands vertically with an external tank and solid rocket boosters in a ready-to-launch configuration."
     },
     {
       "id": "09-30-1994-43768dde",
@@ -417,7 +445,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "André Michel Lwoff (8 May 1902 – 30 September 1994) was a French microbiologist and Nobel laureate."
     },
     {
       "id": "09-30-1990-32902727",
@@ -438,7 +468,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Patrick Victor Martindale White (28 May 1912 – 30 September 1990) was an Australian novelist and playwright who explored themes of religious experience, personal identity and the conflict between visionary individuals and a materialistic, conformist society. Influenced by the modernism of James Joyce, D. H. Lawrence and Virginia Woolf, he developed a complex literary style and a body of work that challenged the dominant realist prose tradition of his home country, was satirical of Australian society, and sharply divided local critics. He was awarded the Nobel Prize in Literature in 1973 and is the only Australian to receive it.\n\nBorn in London to affluent Australian parents, White spent his childhood in Sydney and on his family's rural properties. He was sent to an English public school at the age of 13, and went on to read modern languages at Cambridge. After graduating in 1935 he embarked on a literary career. His first published novel, Happy Valley (1939), was awarded the Gold Medal of the Australian Literature Society. In World War II he served as an intelligence officer in the Royal Air Force. While stationed in Alexandria, Egypt, in 1941, he met Manoly Lascaris, who became his life companion and, as White later wrote, \"the central mandala in my life's hitherto messy design.\"\n\nIn 1948 White returned to Australia, where he bought a small farm on the outskirts of Sydney."
     },
     {
       "id": "09-30-1980-dea01ef6",
@@ -459,7 +491,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Ethernet is a family of wired computer networking standards designed for (but not limited to) local area networks (LAN), access networks, and metropolitan area networks (MAN). It was commercially introduced in 1980 and first standardized in 1983 as ECMA-82 and shortly after as IEEE 802.3. It is an example of an open standard.\n\nEthernet has since been refined to support higher bit rates, a greater number of nodes, and longer link distances, but retains much backward compatibility. Over time, Ethernet has largely replaced competing wired LAN technologies such as Token Ring, FDDI and ARCNET.\n\nThe original 10BASE5 Ethernet uses a thick coaxial cable as a shared medium. Its immediate successor 10BASE2 uses a thinner and more flexible cable that is both less expensive and easier to use. More modern Ethernet variants use twisted pair and fiber optic links in conjunction with switches. Over the course of its history, Ethernet data transfer rates have been increased from the original 2.94 Mbit/s to the latest 800 Gbit/s, with rates up to 1.6 Tbit/s under development. The Ethernet standards include several wiring and signaling variants of the OSI physical layer."
     },
     {
       "id": "09-30-1978-50d58f6e",
@@ -475,7 +509,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Finnair Flight 405 was a scheduled domestic passenger flight between Oulu and Helsinki, Finland, that was hijacked on 30 September 1978. The Finnair operated Sud Aviation Caravelle with 44 passengers and 5 crew aboard was hijacked by Aarno Lamminparras, an unemployed home building contractor. The aircraft shuttled between Helsinki, Amsterdam and Oulu, with passengers offloaded in exchange for ransom demands in cash. The aircraft finally returned to Oulu where the hijacker made more ransom demands and released the three crew hostages. He was then allowed home as part of the deal, but was arrested at his home the following day.\n\nThe 2013 Finnish drama film The Hijack That Went South, directed by Aleksi Mäkelä, has been made on the basis of the case."
     },
     {
       "id": "09-30-1977-30fef751",
@@ -496,7 +532,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Nick Curran (September 30, 1977 – October 6, 2012) was an American blues/rock and roll singer and guitarist. He has been likened to T-Bone Walker, Little Richard, The Sonics, Doug Sahm, Misfits Eddie Cochran."
     },
     {
       "id": "09-30-1975-da895c96",
@@ -517,7 +555,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Malév Flight 240 was a regular service from Budapest Ferihegy International Airport, Hungary, to Beirut International Airport, Lebanon. On 30 September 1975, the aircraft operating the route, a Tupolev Tu-154 of Malév Hungarian Airlines, went missing on its final approach for landing in the Mediterranean Sea just off the coast of Lebanon. All fifty passengers and ten crew on board are thought to have been killed. No official statement was ever made on the crash and its cause has never been publicly disclosed."
     },
     {
       "id": "09-30-1974-1ca735e1",
@@ -538,7 +578,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Carlos Prats González (February 24, 1915 – September 30, 1974) was a Chilean Army officer and politician. He served as a minister in Salvador Allende's government while Commander-in-chief of the Chilean Army. He resigned in August 1973 amid growing national discontent. Immediately after General Augusto Pinochet's September 11, 1973 coup, Prats went into voluntary exile in Argentina. The following year, he and his wife, Sofía Cuthbert, were assassinated in Buenos Aires by a car bomb planted by the Dirección de Inteligencia Nacional (DINA)."
     },
     {
       "id": "09-30-1970-c4e3342d",
@@ -554,7 +596,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "In September 1970, members of the Popular Front for the Liberation of Palestine (PFLP) hijacked four airliners bound for New York City and one for London. Three aircraft were forced to land at Dawson Field, a remote desert airstrip near Zarqa, Jordan, formerly Royal Air Force Station Zarqa, which then became PFLP's \"Revolutionary Airport\". By the end of the incident, one hijacker had been killed and one injury reported. This was the second instance of mass aircraft hijacking, after three aircraft from communist Czechoslovakia were hijacked and taken to Munich, West Germany, in 1950.\n\nOn 6 September, TWA Flight 741 from Frankfurt (a Boeing 707) and Swissair Flight 100 from Zürich (a Douglas DC-8) were forced to land at Dawson's Field. On the same day, the hijacking of El Al Flight 219 from Amsterdam (another 707) was foiled: hijacker Patrick Argüello was shot and killed, and his partner Leila Khaled was subdued and handed over to British authorities in London. Two PFLP hijackers, who were prevented from boarding the El Al flight, hijacked instead Pan Am Flight 93, a Boeing 747, diverting the large aircraft first to Beirut and then to Cairo, rather than to the small Jordanian airstrip."
     },
     {
       "id": "09-30-1968-8a5b43aa",
@@ -575,7 +619,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Boeing 747 is a long-range wide-body airliner designed and manufactured by Boeing Commercial Airplanes in the United States between 1968 and 2023.\n\nIt was conceived in response to the demand of Pan Am for a jet 2+1⁄2 times the size of the 707, which had been introduced in October 1958, to reduce the airline's seat cost by 30%. The design team was led by Joe Sutter, who left the 737 development program in 1965 to design the 747. In April 1966, Pan Am ordered 25 Boeing 747-100 aircraft, and in late 1966, Pratt & Whitney agreed to develop the JT9D engine, a high-bypass turbofan. On September 30, 1968, the first 747 was rolled out of the purpose-built Everett Plant, the world's largest building by volume. The 747's first flight took place on February 9, 1969, and the 747 was certified in December 1969. It entered service with Pan Am on January 22, 1970. The 747 was the first airplane called a \"Jumbo Jet\" as the first wide-body airliner.\n\nThe 747 is a four-engined jet aircraft, initially powered by Pratt & Whitney JT9D turbofan engines, then General Electric CF6 and Rolls-Royce RB211 engines for the original variants. With a ten-abreast economy seating, it typically accommodates 366 passengers in three travel classes."
     },
     {
       "id": "09-30-1966-27f02b91",
@@ -596,7 +642,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Botswana, officially the Republic of Botswana, is a landlocked country in Southern Africa. Botswana is topographically flat, with approximately 70% of its territory being a part of the Kalahari Desert. It is bordered by South Africa to the south and southeast, Namibia to the west and north, Zambia to the north, and Zimbabwe to the northeast. Its total area is 581,730 square kilometres (224,610 sq mi). Gaborone, in the South-East District, is the country's capital and largest city.\n\nBotswana is one of the most sparsely populated countries in the world. While it is not enshrined by statutory law, Botswana is de facto the nation state of the Batswana people, who constitute nearly 80% of the population while legally undistinguished Kalanga people, who account for another 11%, are the single largest ethnic minority.\n\nThe Batswana ethnic group are descended mainly from Bantu-speaking peoples who migrated into southern Africa, including modern Botswana, in several waves before AD 600. In 1885, the British colonised the area and declared a protectorate named Bechuanaland. As part of the decolonisation of Africa, Bechuanaland became an independent Commonwealth republic under its current name on 30 September 1966."
     },
     {
       "id": "09-30-1961-9f75b0fb",
@@ -617,7 +665,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Onésime Gagnon (October 23, 1888 – September 30, 1961) was a Canadian politician who served as the 20th Lieutenant Governor of Québec."
     },
     {
       "id": "09-30-1960-05e4cd48",
@@ -638,7 +688,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Flintstones is an American animated sitcom by Hanna-Barbera Productions. It was originally broadcast on ABC from September 30, 1960, to April 1, 1966 as the first animated series with a prime-time slot on television, as well as the first animated sitcom. The series takes place in a romanticized Stone Age setting and follows the lives of the titular Fred and Wilma Flintstone and their pet dinosaur, Dino, along with the saber-toothed cat Baby Puss, and Fred and Wilma's eventual baby girl Pebbles. It also focuses on the Flintstones' neighbors and best friends Barney and Betty Rubble, and later their adopted baby boy Bamm-Bamm and pet hopparoo (kangaroo) Hoppy.\n\nProducers William Hanna and Joseph Barbera, who had earned seven Academy Awards for Tom and Jerry, and their staff faced a challenge in developing a thirty-minute animated program with one storyline that fit the parameters of family-based domestic situation comedies of the era. After considering several settings and selecting the Stone Age, one of several inspirations was The Honeymooners (which was itself influenced by The Bickersons and Laurel and Hardy). Hanna considered The Honeymooners to be one of the finest comedies on television.\n\nThe enduring popularity of The Flintstones mainly comes from its juxtaposition of modern, everyday concerns with the Stone Age setting."
     },
     {
       "id": "09-30-1959-44f98107",
@@ -659,7 +711,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Sir Henry Newman Barwell KCMG (26 February 1877 – 30 September 1959) was the 28th premier of South Australia."
     },
     {
       "id": "09-30-1954-2c1dc89a",
@@ -680,7 +734,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "USS Nautilus (SSN-571) was the world's first nuclear-powered boat, nuclear-powered submarine, and submarine to complete a submerged transit of the North Pole on 3 August 1958. Her initial commanding officer was Eugene \"Dennis\" Wilkinson, a widely respected naval officer, who set the stage for many of the protocols of today's Nuclear Navy in the U.S. and who had a storied career during military service and afterwards.\n\nNautilus shares the name of the fictional submarine in Jules Verne's classic 1870 science-fiction novel Twenty Thousand Leagues Under the Seas and the USS Nautilus (SS-168) that served with distinction in World War II.\n\nThe USS Nautilus was authorized in 1951, construction began in 1952, and she was launched in January 1954, sponsored by Mamie Eisenhower, wife of President Dwight D. Eisenhower. She was commissioned the following September into the United States Navy (USN) and was delivered in 1955."
     },
     {
       "id": "09-30-1953-d030b0f4",
@@ -701,7 +757,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Deborah Allen (born Deborah Lynn Thurmond on September 30, 1953) is an American country music singer and songwriter. Since 1976, she has released 12 albums and charted 14 singles on the Billboard Hot Country Songs chart. She recorded the 1983 crossover hit \"Baby I Lied\", which reached No. 4 on the country chart and No. 26 on the Billboard Hot 100. Allen has also written No. 1 singles for herself, Janie Fricke, and John Conlee; top 5 hits for Patty Loveless and Tanya Tucker; and a top 10 hit for the Whites."
     },
     {
       "id": "09-30-1946-ce687892",
@@ -722,7 +780,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Robert Michael James Gascoyne-Cecil, 7th Marquess of Salisbury, Baron Gascoyne-Cecil (born 30 September 1946) is a British Conservative politician. From 1979 to 1987 he represented South Dorset in the House of Commons, and in the 1990s he was Leader of the House of Lords under his courtesy title of Viscount Cranborne. Lord Salisbury lives in one of England's largest historic houses, the 17th-century Hatfield House in Hertfordshire, and formerly served as Chancellor of the University of Hertfordshire."
     },
     {
       "id": "09-30-1946-0deddb8d",
@@ -743,7 +803,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Takashi Sakai (酒井 隆, Sakai Takashi; 18 October 1887 – 30 September 1946) was a lieutenant general in the Imperial Japanese Army during World War II, known for his role as Governor of Hong Kong under Japanese occupation."
     },
     {
       "id": "09-30-1944-f4ffa413",
@@ -764,7 +826,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "The Battle of the Nijmegen salient or the Defence of the Nijmegen bridgehead was a series of engagements that took place in the Netherlands during World War II between 30 September and 8 October 1944. The battle occurred in the aftermath of Operation Market Garden, a failed attempt by the Allies to cut off German forces in the Netherlands and end the war quickly.\n\nWalter Model who commanded German forces during Market Garden attempted to regain the Nijmegen salient which had been seized by the allies to contain the offensive and drive them off the Betuwe, which became known as 'the Island'. Wilhelm Bittrich led the II SS Panzer Korps in the counter-offensive, in particular with the aim of retaking Nijmegen and its bridges. German forces were not prepared to make assaults and many units were without tank support. The 21st Army Group (General Bernard Montgomery) commanded the area from Southern Holland to the North sea. British forces on the island were led by General Ivor Thomas who commanded an ad hoc force assembled to defend the area. Despite losing some ground, the British managed to repel all the attacks. British troops then counter-attacked from 4 October, and managed to recapture all of the lost ground and gained a number of villages. The British were then reinforced by the US 101st Airborne Division and further German efforts were again defeated."
     },
     {
       "id": "09-30-1943-65c64386",
@@ -785,7 +849,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "The United States Merchant Marine Academy (USMMA or Kings Point) is a United States service academy in Kings Point, New York. It trains its midshipmen to serve as officers in the United States Merchant Marine. Graduates are eligible for officer commissions in the uniformed services, including the United States Armed Forces, the NOAA Corps, and the Public Health Service Corps. Midshipmen are trained in marine engineering, science, technology, engineering, and mathematics, navigation, logistics, maritime law, administration, personnel management, international law, customs, and other subjects of the maritime industry."
     },
     {
       "id": "09-30-1943-3c0dc672",
@@ -806,7 +872,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Johann Deisenhofer (born September 30, 1943) is a German biochemist who, along with Hartmut Michel and Robert Huber, received the Nobel Prize for Chemistry in 1988 for their determination of the first crystal structure of an integral membrane protein, a membrane-bound complex of proteins and co-factors that is essential to photosynthesis."
     },
     {
       "id": "09-30-1941-6a8e0d93",
@@ -827,7 +895,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Babi Yar (Russian: Бабий Яр) or Babyn Yar (Ukrainian: Бабин Яр) is a ravine in the Ukrainian capital Kyiv and a site of massacres carried out by Nazi Germany's forces during its campaign against the Soviet Union in World War II. The first and best documented of the massacres took place on 29–30 September 1941, in which some 33,771 Jews were murdered. Other victims of massacres at the site included Soviet prisoners of war, communists and Romanies. It is estimated that a total of between 100,000 and 150,000 people were murdered at Babi Yar during the German occupation.\n\nThe decision to murder all the Jews in Kyiv was made by the German military governor Generalmajor Kurt Eberhard, the Police Commander for Army Group South, SS-Obergruppenführer Friedrich Jeckeln, and the Einsatzgruppe C Commander Otto Rasch. Sonderkommando 4a as the sub-unit of Einsatzgruppe C, along with the aid of the SD and Order Police battalions with the Ukrainian Auxiliary Police backed by the Wehrmacht, carried out the orders. Sonderkommando 4a and the 45th Battalion of the German Order Police conducted the shootings. Servicemen of the 303rd Battalion of the German Order Police at this time guarded the outer perimeter of the execution site."
     },
     {
       "id": "09-30-1941-2ef966e1",
@@ -848,7 +918,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Kamalesh Sharma, GCVO (born 30 September 1941) is a retired Indian diplomat who served as the fifth secretary-general of the Commonwealth of Nations from 2008 to 2016. Previously, he was the High Commissioner of India to the United Kingdom from 2004 to 2008. In addition, he is the Chancellor Emeritus of Queen's University Belfast."
     },
     {
       "id": "09-30-1939-9653aa5c",
@@ -869,7 +941,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The National Broadcasting Company (NBC) is an American commercial broadcast television network, serving as the flagship property of NBC Entertainment, a division of NBCUniversal, which is a subsidiary of Comcast. It is one of NBCUniversal's two flagship namesake properties, alongside Universal Studios. It is the first and oldest major broadcast network in the United States.\n\nNBC's headquarters are located in New York City at Rockefeller Center's Comcast Building, the network's longtime home. The network's predecessor parent companies were integral to the center's construction. NBC also notably has offices at the NBC Tower in Chicago, Illinois, and at 10 Universal City Plaza in Los Angeles, California.\n\nFounded in 1926 by the Radio Corporation of America through its newly created \"National Broadcasting Company, Inc.\" division, then shortly thereafter co-owned by General Electric (GE), Westinghouse, and AT&T Corporation, NBC is the oldest of the traditional \"Big Three\" American television networks in the 21st century (along with ABC and CBS) and is sometimes referred to as the \"Peacock Network\" in reference to its stylized peacock logo, which was introduced in 1956 to promote the company's innovations in early color broadcasting."
     },
     {
       "id": "09-30-1939-4318c84c",
@@ -890,7 +964,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "09-30-1938-f2b47740",
@@ -911,7 +987,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Munich Agreement was reached in Munich on 30 September 1938, by Nazi Germany, the United Kingdom, France, and Italy. The agreement provided for the German annexation of part of the First Czechoslovak Republic called the Sudetenland, where three million people, mainly ethnic Germans, lived. The pact is known in some areas as the Munich Dictate (Czech: Mnichovský diktát; Slovak: Mníchovský diktát), or the Munich Betrayal (Czech: Mnichovská zrada; Slovak: Mníchovská zrada), because of a previous 1924 alliance agreement and a 1925 military pact between France and the Czechoslovak Republic.\n\nGermany had started a low-intensity undeclared war on Czechoslovakia on 17 September 1938. In reaction, Britain and France on 20 September formally requested Czechoslovakia cede the Sudetenland territory to Germany. This was followed by Polish and Hungarian territorial demands brought on 21 and 22 September, respectively. Meanwhile, German forces conquered parts of the Cheb District and Jeseník District, where battles included use of German artillery, Czechoslovak tanks, and armored vehicles. Lightly armed German infantry briefly overran other border counties before being repelled. Poland grouped its army units near its common border with Czechoslovakia and conducted an unsuccessful probing offensive on 23 September."
     },
     {
       "id": "09-30-1938-fc4ff49a",
@@ -932,7 +1010,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The League of Nations (LN or LoN) was the first worldwide intergovernmental organisation whose principal mission was to maintain world peace. It was founded on 10 January 1920 by the Paris Peace Conference that ended the First World War. The main organisation ceased operations on 18 April 1946 when many of its components were relocated into the new United Nations (UN) which was created in the aftermath of the Second World War. The League of Nations was the precursor organisation to the United Nations.\n\nThe League's primary goals were stated in its eponymous Covenant. They included preventing wars through collective security and disarmament and settling international disputes through negotiation and arbitration. Its other concerns included labour conditions, just treatment of native inhabitants, human and drug trafficking, the arms trade, global health, prisoners of war, and protection of minorities in Europe. The Covenant of the League of Nations was signed on 28 June 1919 as Part I of the Treaty of Versailles, and it became effective with the rest of the Treaty on 10 January 1920. Australia was granted the right to participate as an autonomous member nation, marking the start of Australian independence on the global stage."
     },
     {
       "id": "09-30-1936-09d9c694",
@@ -948,7 +1028,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "The New York World-Telegram, later known as the New York World-Telegram and The Sun, was a New York City newspaper from 1931 to 1966."
     },
     {
       "id": "09-30-1936-0bb3f17f",
@@ -969,7 +1051,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "James Ralph Sasser (September 30, 1936 – September 10, 2024) was an American politician, diplomat, and attorney from Tennessee. A member of the Democratic Party, he served three terms as a member of the United States Senate from 1977 to 1995, and was Chairman of the United States Senate Committee on the Budget. From 1996 to 1999, during the Clinton administration, he was the United States Ambassador to China. As of 2025, he was the most recent Democratic U.S. senator from Tennessee."
     },
     {
       "id": "09-30-1935-18c74df1",
@@ -990,7 +1074,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Hoover Dam is a concrete arch–gravity dam in the Black Canyon of the Colorado River, on the boundary between the U.S. states of Nevada and Arizona. Constructed between 1931 and 1936, during the Great Depression, it was dedicated on September 30, 1935, by President Franklin D. Roosevelt. Its construction was the result of a massive effort involving thousands of workers, and cost over 96 lives. Bills passed by Congress during its construction referred to it as Hoover Dam (after President Herbert Hoover), but the Roosevelt administration named it Boulder Dam. In 1947, Congress reinstated the name Hoover Dam.\n\nSince about 1900, the Black Canyon and nearby Boulder Canyon had been investigated for their potential to support a dam that would control floods, provide irrigation water, and produce hydroelectric power. In 1928, Congress authorized the project. The winning bid to build the dam was submitted by a consortium named Six Companies, Inc., which began construction in early 1931. Such a large concrete structure had never been built before, and some of the techniques used were unproven. The torrid summer weather and lack of facilities near the site also presented difficulties. Nevertheless, the dam was turned over to the federal government on March 1, 1936, more than two years ahead of schedule."
     },
     {
       "id": "09-30-1932-fb68e58c",
@@ -1011,7 +1097,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Shintaro Ishihara (石原 慎太郎, Ishihara Shintarō; 30 September 1932 – 1 February 2022) was a Japanese politician and writer, who served as the Governor of Tokyo from 1999 to 2012. Being the former leader of the radical right Sunrise Party, later merged with Toru Hashimoto's Japan Restoration Party out of which he split his faction into the Party for Japanese Kokoro, he was one of the most prominent ultranationalists in modern Japanese politics. Ishihara was criticized for his misogynistic comments, his xenophobic views, and his racist remarks against Chinese and Koreans in Japan, including his use of the antiquated pejorative term \"sangokujin\".\n\nA critic of relations between Japan and the United States, his artistic accomplishments included his authorship of a prize-winning novel, his authorship of best-sellers, and his work in theater, film, and journalism. His 1989 book, The Japan That Can Say No, co-authored with Sony chairman Akio Morita (published in English in 1991), called on the authors' countrymen to stand up to the United States.\n\nAfter an early career as a writer and a film director, Ishihara served as in the House of Councillors from 1968 to 1972, then he served as in the House of Representatives from 1972 to 1995, just four years before he served as Governor of Tokyo from 1999 to 2012."
     },
     {
       "id": "09-30-1928-a30e074d",
@@ -1032,7 +1120,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Eliezer \"Elie\" Wiesel (September 30, 1928 – July 2, 2016) was a Romanian-born American writer, professor, political activist, Nobel laureate, and Holocaust survivor. He authored 57 books, written mostly in French and English, including Night, which is based on his experiences as a Jewish prisoner at Auschwitz and Buchenwald during the Holocaust.\n\nAs a political activist, Wiesel became a regular speaker on the subject of the Holocaust and advocated for justice in numerous causes around the globe, including that of Soviet Jews and Ethiopian Jews, South African apartheid, the Rwandan genocide, the Bosnian genocide, the War in Darfur, the Kurdish independence movement, the Armenian genocide, Argentina's Desaparecidos, Nicaragua's Miskito people, the Sri Lankan Tamils, and the Cambodian genocide. He was also an outspoken advocate for Israel and frequently weighed in to support the country during escalations of the Arab–Israeli conflict and throughout the Iran–Israel proxy conflict. He backed Netanyahu publicly, including his controversial 2015 Congress speech on Iran, and signed ads praising Jewish settlers. He said Jerusalem \"belongs to the Jewish people\" and opposed territorial compromise there. He also hosted direct talks to facilitate the Israeli–Palestinian peace process."
     },
     {
       "id": "09-30-1926-c33d479c",
@@ -1053,7 +1143,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Robin Evan Roberts (September 30, 1926 – May 6, 2010) was an American Major League Baseball starting pitcher who pitched primarily for the Philadelphia Phillies (1948–1961). He spent the latter part of his career with the Baltimore Orioles (1962–1965), Houston Astros (1965–1966), and Chicago Cubs (1966). A workhorse pitcher, Roberts won over 15 games in seven of his first eight years in the league, which saw him lead the National League in wins in four straight seasons (1952–1955) along with games and innings pitched multiple times; he topped out in wins with 28 in 1952, where he finished second in the MVP voting. In the \"Whiz Kids\" year of 1950, he went 20–11 with a league-leading five shutouts while pitching ten innings in the final game of the season to clinch the pennant for the Phillies, which was their first since 1915. Roberts subsequently started Game 2 of the World Series in his only postseason appearance for his career as the team was swept. A seven-time All-Star from 1950 to 1956, he departed the Phillies in 1961 with franchise records of 234 wins, 1,871 strikeouts, 529 games played and 3739+1⁄3 innings pitched and had his jersey retired the following year as the first Phillie to receive the honor; he still holds the franchise record for innings pitched and games played."
     },
     {
       "id": "09-30-1925-1eccc1e2",
@@ -1069,7 +1161,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Arkady Ilyich Ostashev (Russian: Аркадий Ильич Осташев; 30 September 1925 – 12 July 1998) was a Soviet and Russian scientist, engineer – mechanic in the former Soviet space program, working on as a designer many of rocket propulsion and control system of Soviet satellites. He was a participant in the launch of the first artificial satellite of the Earth and the first cosmonaut, candidate of technical sciences, docent, laureate of the Lenin (1960) and State (1979) prizes, one of the leading managers of work in the field of experimental development of rocket technology OKB-1, personal pensioner of republican significance, student and interpersonal relationship of Sergei Korolev."
     },
     {
       "id": "09-30-1922-5e5fe5b3",
@@ -1085,7 +1179,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Hrishikesh Mukherjee (30 September 1922 – 27 August 2006) was an Indian film director, editor and writer. He is regarded as one of the greatest filmmakers of Indian cinema. Popularly known as Hrishi-da, he directed 42 films during his career spanning over four decades, and is named the pioneer of the 'middle cinema' of India. Renowned for his social films that reflected the changing middle-class ethos, Mukherjee \"carved a middle path between the extravagance of mainstream cinema and the stark realism of art cinema\".\n\nHe is known for a number of films, including Anari, Satyakam, Chupke Chupke, Anupama, Anand, Abhimaan, Guddi, Gol Maal, Majhli Didi, Chaitali, Aashirwad, Bawarchi, Khubsoorat, Kissi Se Na Kehna, and Namak Haraam.\n\nHe also remained the chairman of the Central Board of Film Certification (CBFC) and of the National Film Development Corporation (NFDC). The Government of India honoured him with the Dada Saheb Phalke Award in 1999 and the Padma Vibhushan in 2001. He received the NTR National Award in 2001 and won eight Filmfare Awards."
     },
     {
       "id": "09-30-1919-f688543d",
@@ -1106,7 +1202,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "The Elaine massacre occurred on September 30 – October 2, 1919, at Hoop Spur in the vicinity of Elaine in rural Phillips County, Arkansas, where African Americans were organizing against peonage and abuses in tenant farming. As many as several hundred African Americans were murdered and five White men were killed. The White mobs were aided by federal troops (requested by Arkansas governor Charles Hillman Brough) and local terrorist organizations. Gov. Brough led a contingent of 583 US soldiers from Camp Pike, with a 12-gun machine-gun battalion.\n\nAfter the massacre, state officials concocted an elaborate cover-up, claiming that Black residents were planning an insurrection. National newspapers repeated the falsehood that Black community members in Arkansas were staging an insurrection. A New York Times headline read, \"Planned Massacre of Whites Today\", and the Arkansas Gazette (the leading newspaper in Arkansas) wrote that Elaine was \"a zone of negro insurrection\". Subsequent to this reporting, more than 100 African Americans were indicted, with 12 being sentenced to death by electrocution. After a years-long legal battle by the NAACP, the 12 men were acquitted.\n\nEstimates of deaths made in the immediate aftermath of the Elaine Massacre by eyewitnesses range from 50 to \"more than a hundred\"."
     },
     {
       "id": "09-30-1919-8f4e5c4a",
@@ -1127,7 +1225,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "William Lewis Guy (September 30, 1919 – April 26, 2013) was an American politician who was the 26th governor of North Dakota from 1961 to 1973. Guy was North Dakota's longest-serving governor in state history, serving two consecutive two-year terms and two four-year terms in office."
     },
     {
       "id": "09-30-1918-a44ca0e8",
@@ -1148,7 +1248,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The Ukrainian War of Independence, also referred to as the Ukrainian–Soviet War in Ukraine, lasted from March 1917 to November 1921 and was part of the wider Russian Civil War. It saw the establishment and development of an independent Ukrainian republic, most of which was absorbed into the Ukrainian Soviet Socialist Republic between 1919 and 1920. The Ukrainian Soviet Socialist Republic was one of the constituent republics of the Soviet Union between 1922 and 1991.\n\nThe war was fought between different governmental, political and military forces. Belligerents included Ukrainian nationalists, Ukrainian anarchists, the forces of Germany and Austria-Hungary, the White Russian Volunteer Army, and Second Polish Republic forces. They struggled for control of Ukraine after the February Revolution of 1917.\n\nThe war ensued soon after the October Revolution, when the Bolshevik leader Vladimir Lenin dispatched the Antonov's expeditionary group to Ukraine and Southern Russia."
     },
     {
       "id": "09-30-1915-63436776",
@@ -1169,7 +1271,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "09-30-1915-a5b514cc",
@@ -1190,7 +1294,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Lester Garfield Maddox Sr. (September 30, 1915 – June 25, 2003) was an American politician who served as the 75th governor of Georgia from 1967 to 1971.\n\nA populist Southern Democrat, Maddox came to prominence as a staunch segregationist, when he refused to serve African-American customers in his Atlanta restaurant, the Pickrick, in violation of the Civil Rights Act of 1964. He was soon after elected governor in 1966. Ineligible to run for a second consecutive term in 1970, he sought and won election as lieutenant governor instead, serving alongside his successor as governor, Jimmy Carter. Maddox later ran for president in 1976 for the American Independent Party."
     },
     {
       "id": "09-30-1909-db406cf2",
@@ -1211,7 +1317,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "RMS Mauretania was a British ocean liner built for the Cunard Line by Swan, Hunter & Wigham Richardson at Wallsend on the River Tyne, England, launched in 1906. She was the world's largest ship until the launch of RMS Olympic in 1910. Mauretania captured the eastbound Blue Riband speed record on her maiden return voyage in December 1907, then claimed the westbound record during her 1909 season and then held both speed records for 20 years.\n\nThe liner was requisitioned by the British government for military service during World War I as a hospital ship and troopship, and was returned to Cunard in 1919. Mauretania remained in service until September 1934, when Cunard-White Star retired her and she was scrapped in 1935 at Rosyth."
     },
     {
       "id": "09-30-1907-178798be",
@@ -1232,7 +1340,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The McKinley National Memorial in Canton, Ohio, United States, is the final resting place of William McKinley, who served as the 25th president of the United States, and his wife, First Lady of the United States, Ida Saxton McKinley. Canton was a significant place in McKinley's life; it was where he lived, practiced as an attorney, and conducted his political campaigns."
     },
     {
       "id": "09-30-1906-aa67e003",
@@ -1248,7 +1358,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "The Royal Galician Academy (Galician: Real Academia Galega, RAG) is an institution dedicated to the study of Galician culture and especially the Galician language; it promulgates norms of grammar, spelling, and vocabulary and works to promote the language. The Academy is based in A Coruña, Galicia, Spain. The incumbent president, since 2017, is Víctor Fernández Freixanes.\n\nThe RAG is the institition who promulgates the official, Spanish-based spelling for the Galician language, opposed to the reintegrationist, Portuguese-based spelling promulgated by the Galician Language Association."
     },
     {
       "id": "09-30-1905-5c66e95c",
@@ -1264,7 +1376,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Sir Nevill Francis Mott (30 September 1905 – 8 August 1996) was a British theoretical physicist who won the Nobel Prize for Physics in 1977 for his work on the electronic structure of magnetic and disordered systems, especially amorphous semiconductors. The Prize was shared with Philip W. Anderson and John Van Vleck. The three had conducted loosely related research. Mott and Anderson clarified the reasons why magnetic or amorphous materials can sometimes be metallic and sometimes insulating."
     },
     {
       "id": "09-30-1895-97055845",
@@ -1285,7 +1399,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Friedrich Wilhelm Nietzsche (15 October 1844 – 25 August 1900) was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career. In 1869, at age 24, he was appointed Professor of Classical Philology at the University of Basel. Plagued by health problems for most of his life, he resigned from the university in 1879. He afterward lived as an independent writer, spending much of his life in relative solitude and financial insecurity while moving between Switzerland, Italy, and southern France in search of climates that might alleviate his condition, and in the following decade, he completed much of his core writing. In 1889, aged 44, he suffered a neurological collapse, and thereafter a complete loss of his mental faculties, with paralysis and vascular dementia; he lived out his remaining 11 years, first under the care of his mother, and later his sister, until his death. His works and his philosophy have fostered not only extensive scholarship but also much popular interest.\n\nNietzsche's work encompasses poetry, cultural criticism, and philosophical essays, and displays a fondness for aphorisms and irony."
     },
     {
       "id": "09-30-1895-71ab0ede",
@@ -1306,7 +1422,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Lewis Milestone (born Leib Mendelevich Milstein; September 30, 1895 – September 25, 1980) was a Russian-American film director, screenwriter, and producer active during the Golden Age of Hollywood. He twice won the Academy Award for Best Director, for Two Arabian Knights (1927) and All Quiet on the Western Front (1930), with a third nomination for The Front Page (1931).\n\nMilestone's other notable directing credits included The General Died at Dawn (1936), Of Mice and Men (1939), The North Star (1943), A Walk in the Sun (1945), The Strange Love of Martha Ivers (1946), Pork Chop Hill (1959), Ocean's 11 (1960), and his final film Mutiny on the Bounty (1962)."
     },
     {
       "id": "09-30-1893-1ae833bb",
@@ -1327,7 +1445,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Lansdale Ghiselin Sasscer (September 30, 1893 – November 5, 1964) was an American politician who served as the U.S. representative for Maryland's 5th congressional district for seven terms from 1939 to 1953. He was a member of the Democratic Party.\n\nSasscer was born in Upper Marlboro, Maryland, and graduated from Dickinson School of Law in Carlisle, Pennsylvania in 1914. He was admitted to the bar the same year and commenced practice in Upper Marlboro. During World War I, he served from 1917 to 1919, being overseas for thirteen months as a first lieutenant in the Fifty-ninth Artillery of the United States Army.\n\nAfter the War, Sasscer resumed the practice of law, and served as a member of the Maryland State Senate from 1922 to 1938, serving as President of the Senate in 1935 and 1937. He was delegate to the 1924 and 1936 Democratic National Conventions, and vice chairman of the committee on reorganization of the State government in 1939."
     },
     {
       "id": "09-30-1891-9e993936",
@@ -1348,7 +1468,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Georges Ernest Jean-Marie Boulanger (29 April 1837 – 30 September 1891), nicknamed Général Revanche ('General Revenge'), was a French Army officer and politician. An enormously popular public figure during the second decade of the Third Republic, he won multiple elections. At the zenith of his popularity in January 1889, he was feared to be powerful enough to establish himself as dictator. His base of support was the working-class districts of Paris and other cities, plus rural traditionalist Catholics and royalists. He advocated revanche (revenge on Germany), révision (revision of the constitution), and restauration (restoration of the Orléanist monarchy).\n\nThe elections of September 1889 marked a decisive defeat for the Boulangists. Changes in the electoral laws prevented Boulanger from running in multiple constituencies, and the aggressive opposition of the established government, combined with Boulanger's self-imposed exile, contributed to a rapid decline of the movement. The decline of Boulanger severely undermined the political strength of the conservative and royalist elements of French political life; they would not recover strength until the establishment of the Vichy regime in 1940. The defeat of the Boulangists ushered in a period of political dominance by the Moderate Republicans.\n\nAcademics have attributed the failure of the movement to Boulanger's own weaknesses."
     },
     {
       "id": "09-30-1888-d24f06d9",
@@ -1369,7 +1491,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Jack the Ripper was an unidentified serial killer active in and around the impoverished Whitechapel district of the East End of London, in 1888. In both criminal case files and the contemporaneous journalistic accounts, the killer was also called the Whitechapel Murderer and Leather Apron.\n\nAttacks ascribed to Jack the Ripper typically involved women working as prostitutes who lived in the slums of the East End of London. Their throats were cut prior to abdominal mutilations. The removal of internal organs from at least three of the victims led to speculation that the killer had some anatomical or surgical knowledge. Rumours that the murders were connected intensified in September and October 1888, and numerous letters were received by media outlets and Scotland Yard from people purporting to be the murderer.\n\nThe name \"Jack the Ripper\" originated in the \"Dear Boss letter\" written by someone claiming to be the murderer, which was disseminated in the press. The letter is widely believed to have been a hoax and may have been written by journalists to heighten interest in the story and increase their newspapers' circulation. Another, the \"From Hell letter\", was received by George Lusk of the Whitechapel Vigilance Committee and came with half a preserved human kidney, purportedly taken from one of the victims."
     },
     {
       "id": "09-30-1883-5b66c0b8",
@@ -1390,7 +1514,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Nora Stanton Barney (née Blatch; 30 September 1883 – 18 January 1971) was an English-born American civil engineer and suffragist. Barney was among the first women to graduate with an engineering degree in the United States. Given an ultimatum to either stay a wife or practice engineering she chose engineering. She was the granddaughter of Elizabeth Cady Stanton."
     },
     {
       "id": "09-30-1882-cd1bba06",
@@ -1411,7 +1537,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Thomas Alva Edison (February 11, 1847 – October 18, 1931) was an American inventor and businessman known for his work on the incandescent light bulb, the phonograph, electric power distribution and early motion pictures. The merger of the Edison General Electric Company and the competitor Thomson-Houston Electric Company resulted in the formation of General Electric. Edison registered 1,093 patents in the United States.\n\nEdison was born in Milan, Ohio, but grew up in Michigan with little formal schooling. He became deaf as a child and learned through books and tinkering. Edison began working at a young age; as a railroad telegrapher, he spent much of his time inventing improvements to telegraph systems. By the age of 22, he had sold a few of his early inventions and moved to New York City to focus on engineering. He had three children with his first wife, Mary, but Edison was neglectful. She died at 29 years old. Edison had troubled relationships with his children for the rest of his life. With the help of friends, the inventor attracted investment and grew his company. By the age of 29, he owned a telegraph recorder factory in Newark with over one hundred employees.\n\nEdison expanded, developing Menlo Park, now considered the first industrial research laboratory."
     },
     {
       "id": "09-30-1870-85104a20",
@@ -1432,7 +1560,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Jean Baptiste Perrin (30 September 1870 – 17 April 1942) was a French physicist who, in his studies of the Brownian motion of minute particles suspended in liquids (sedimentation equilibrium), verified Albert Einstein's explanation of this phenomenon and thereby confirmed the atomic nature of matter. For this work, he was awarded the Nobel Prize in Physics in 1926."
     },
     {
       "id": "09-30-1863-db3ea210",
@@ -1453,7 +1583,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Georges Bizet (né Alexandre César Léopold Bizet; 25 October 1838 – 3 June 1875) was a French composer of the Romantic era. Best known for his operas in a career cut short by his early death, Bizet achieved few successes before his final work, Carmen, which has become one of the most popular and frequently performed works in the entire opera repertoire.\n\nDuring a brilliant student career at the Conservatoire de Paris, Bizet won many prizes, including the prestigious Prix de Rome in 1857. He was recognised as an outstanding pianist, though he chose not to capitalise on this skill and rarely performed in public. Returning to Paris after almost three years in Italy, he found that the main Parisian opera theatres preferred the established classical repertoire to the works of newcomers. His keyboard and orchestral compositions were likewise largely ignored; as a result, his career stalled, and he earned his living mainly by arranging and transcribing the music of others. Restless for success, he began many theatrical projects during the 1860s, most of which were abandoned. Neither of his two operas that reached the stage in this time—Les pêcheurs de perles and La jolie fille de Perth—were immediately successful."
     },
     {
       "id": "09-30-1861-4c5fb092",
@@ -1474,7 +1606,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "William Mills Wrigley Jr. (September 30, 1861 – January 26, 1932) was an American chewing gum industrialist. He founded the Wm. Wrigley Jr. Company in 1891."
     },
     {
       "id": "09-30-1852-50caa6bb",
@@ -1495,7 +1629,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Sir Charles Villiers Stanford (30 September 1852 – 29 March 1924) was an Anglo-Irish composer, music teacher, and conductor of the late Romantic era. Born to a well-off and highly musical family in Dublin, Stanford was educated at the University of Cambridge before studying music in Leipzig and Berlin. He was instrumental in raising the status of the Cambridge University Musical Society, attracting international stars to perform with it.\n\nWhile still an undergraduate, Stanford was appointed organist of Trinity College, Cambridge. In 1882, aged 29, he was one of the founding professors of the Royal College of Music, where he taught composition for the rest of his life. From 1887 he was also Professor of Music at Cambridge. As a teacher, Stanford was sceptical about modernism, and based his instruction chiefly on classical principles as exemplified in the music of Brahms. Among his pupils were rising composers whose fame went on to surpass his own, such as Gustav Holst and Ralph Vaughan Williams. As a conductor, Stanford held posts with the Bach Choir and the Leeds Triennial Music Festival.\n\nStanford composed a substantial number of concert works, including seven symphonies, but his best-remembered pieces are his choral works for church performance, chiefly composed in the Anglican tradition."
     },
     {
       "id": "09-30-1827-78dc8c07",
@@ -1516,7 +1652,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Ellis Henry Roberts (September 30, 1827 – January 8, 1918) was an American politician who served as a Representative from New York and 20th Treasurer of the United States.\n\nRoberts was born in Utica, Oneida County, New York on September 30, 1827. He attended the common schools and the Whitestown Seminary and graduated from Yale College in 1850, where he was a member of the Alpha Delta Phi and Skull and Bones. He served as principal of Utica Free Academy in 1850 and 1851 and became editor and proprietor of the Utica Morning Herald 1851 - 1889. He was a delegate to the Republican National Conventions in 1864, 1868, and 1876; and a member of the New York State Assembly (Oneida Co., 2nd D.) in 1867.\n\nRoberts was elected as a Republican to the Forty-second and Forty-third Congresses (March 4, 1871 – March 3, 1875); unsuccessful candidate for reelection in 1874 to the Forty-fourth Congress; resumed his former newspaper activities in Utica, N.Y.; Assistant Treasurer of the United States 1889 - 1893; president of the Franklin National Bank of New York City 1893 - 1897; appointed Treasurer of the United States on July 1, 1897, and served until June 30, 1905, when he resigned; again engaged in banking; died in Utica, New York, January 8, 1918; interment in Forest Hill Cemetery in Utica."
     },
     {
       "id": "09-30-1814-82c18517",
@@ -1537,7 +1675,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Lucinda Hinsdale Stone (pen name, L. H. S.; September 30, 1814 – March 14, 1900) was an early American feminist, educator, traveler, writer, and philanthropist. Stone was the first woman in the United States to take classes of young women abroad to study, as a means to illustrate history and literature.\n\nShe came to Kalamazoo, Michigan, with her husband who was president of Kalamazoo College, then a part of the University of Michigan. She taught there and she established co-education at the university. Through her influence, women were placed in the university's faculty and scholarships were awarded to women. She believed in self-development for service and was directly responsible for founding fifty woman's literary and study clubs in the Midwestern United States. She was awarded the Honorary Degree LL.D., by the University of Michigan.\n\nStone advocated for women's voting rights and educational opportunities, in addition to abolition of slavery. At the end of the 19th century, Stone was the oldest woman journalist in Michigan, and was the honorary president of the Michigan Woman's Press Association. In 1890, she traveled the length of the Southern Peninsula to become a charter member and help organize the first Michigan Woman's Press Association."
     },
     {
       "id": "09-30-1800-9b1be9be",
@@ -1558,7 +1698,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Decimus Burton (30 September 1800 – 14 December 1881) was one of the foremost English architects and landscapers of the 19th century. He was the foremost Victorian architect in the Roman Revival, Greek Revival, Georgian neoclassical and Regency styles. He was a founding fellow and vice-president of the Royal Institute of British Architects, and from 1840 architect to the Royal Botanic Society, and an early member of the Athenaeum Club, London, whose clubhouse he designed and which the company of his father, James Burton, the pre-eminent Georgian London property developer, built.\n\nBurton's works are Hyde Park, London (including the gate or screen of Hyde Park Corner, the Wellington Arch, and the Gates); Green Park and St James's Park; Regent's Park (including Cornwall Terrace, York Terrace, Clarence Terrace, Chester Terrace, and the villas of the Inner Circle which include his own mansion, The Holme, and the original Winfield House); the enclosure of the forecourt of Buckingham Palace from which he had Nash's Marble Arch moved; the clubhouse of the Athenaeum Club, London; Carlton House Terrace; Spring Gardens in St. James's; and the Palm House and the Temperate House at Kew Gardens. Burton designed the seaside towns of St Leonards-on-Sea, Fleetwood, and Folkestone, and also Royal Tunbridge Wells."
     },
     {
       "id": "09-30-1791-af3f7993",
@@ -1579,7 +1721,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "The National Constituent Assembly (French: Assemblée nationale constituante) was a constituent assembly in the Kingdom of France formed from the National Assembly on 9 July 1789 during the first stages of the French Revolution. It dissolved on 30 September 1791 and was succeeded by the Legislative Assembly."
     },
     {
       "id": "09-30-1791-5689bf63",
@@ -1600,7 +1744,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Magic Flute, K. 620, is an opera in two acts by Wolfgang Amadeus Mozart to a German libretto by Emanuel Schikaneder. It is a Singspiel, a popular form that included both singing and spoken dialogue. The work premiered on 30 September 1791 at Schikaneder's theatre, the Freihaus-Theater auf der Wieden in Vienna, just two months before Mozart's death. It was Mozart's last opera. It was an outstanding success from its first performances, and remains a staple of the opera repertory.\n\nIn the opera, the Queen of the Night persuades Prince Tamino to rescue her daughter Pamina from captivity under the high priest Sarastro; instead, he learns the high ideals of Sarastro's community and seeks to join it. Separately, then together, Tamino and Pamina undergo severe trials of initiation, which end in triumph, with the Queen and her cohorts vanquished. The earthy Papageno, who accompanies Tamino on his quest, fails the trials completely but is rewarded anyway with the hand of his ideal female companion Papagena."
     },
     {
       "id": "09-30-1770-ca3c2dc4",
@@ -1621,7 +1767,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Thomas Robinson, 1st Baron Grantham, (c. 1695 – 30 September 1770) was a British diplomat and politician who represented Thirsk and Christchurch in the House of Commons of Great Britain between 1727 and 1761."
     },
     {
       "id": "09-30-1744-67d52df8",
@@ -1642,7 +1790,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The War of the Austrian Succession, 1740 to 1748, was a conflict between the European great powers, fought primarily in Europe, the Atlantic Ocean and Mediterranean Sea. Related conflicts include King George's War, the War of Jenkins' Ear, the First Carnatic War, and the First and Second Silesian Wars.\n\nIts immediate cause was the right of Maria Theresa to inherit Austria. This was challenged by a coalition between France, Prussia, and Bavaria, while Maria Theresa was backed by Great Britain, the Dutch Republic, and Hanover, collectively known as the Pragmatic Allies. The conflict later drew in other participants, including Spain, Savoy, Saxony, Sweden, and Russia.\n\nFighting began when Prussia occupied the wealthy Austrian province of Silesia in December 1740. Neither side was able to achieve a decisive victory and despite success in the Austrian Netherlands, by early 1748 France was close to bankruptcy due to the cost of the war and a crippling British naval blockade. This led to the Treaty of Aix-la-Chapelle in October which confirmed Maria Theresa in her titles, but many signatories were unhappy with the terms. In return for vast expenditure, France gained very little, although their Spanish ally made minor gains in Italy and repelled a British invasion of South America at the Battle of Cartagena de Indias."
     },
     {
       "id": "09-30-1732-5d0dd546",
@@ -1663,7 +1813,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Jacques Necker (30 September 1732 – 9 April 1804) was a Genevan banker, financier and statesman who served as finance minister of France for Louis XVI. He was a reformer, but his innovations sometimes caused great discontent. Necker was a constitutional monarchist, a political economist, and a moralist, who wrote a severe critique of the new principle of equality before the law.\n\nNecker initially held the finance post between July 1777 and 1781. In 1781, he earned widespread recognition for his unprecedented decision to publish the Compte rendu – thus making the country's budget public – \"a novelty in an absolute monarchy where the state of finances had always been kept a secret.\" Necker was dismissed within a few months. By 1788, the inexorable compounding of interest on the national debt brought France to a fiscal crisis. Necker was recalled to royal service. His dismissal on 11 July 1789 was a factor in causing the Storming of the Bastille. Within two days, Necker was recalled by the king and the assembly. Necker entered France in triumph and tried to accelerate the tax reform process. Faced with the opposition of the Constituent Assembly, he resigned in September 1790 to a reaction of general indifference."
     },
     {
       "id": "09-30-1714-bf988044",
@@ -1684,7 +1836,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Étienne Bonnot de Condillac (KON-ih-yak; 30 September 1714 – 2 August or 3 August 1780) was a French philosopher and Catholic priest who focused on psychology and the philosophy of the mind."
     },
     {
       "id": "09-30-1710-31c82cd4",
@@ -1705,7 +1859,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "John Russell, 4th Duke of Bedford (30 September 1710 – 5 January 1771) was a British Whig statesman who served as the Lord Lieutenant of Ireland from 1757 to 1761. A leading member of the Whig party during the Seven Years' War, he negotiated the 1763 Treaty of Paris which ended the conflict. Bedford was also an early promoter of cricket and a patron of the arts who commissioned numerous works from prominent artists, most notably Canaletto."
     },
     {
       "id": "09-30-1687-07740cd1",
@@ -1726,7 +1882,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Girolamo Corner or Cornaro (25 June 1632 – 1 October 1690) was a Venetian nobleman and statesman. He served in high military posts during the Morean War against the Ottoman Empire, leading the Venetian conquest of Castelnuovo and Knin in Dalmatia, the capture of Monemvasia in Greece and of Valona and Kanina in Albania."
     },
     {
       "id": "09-30-1628-64ced0ed",
@@ -1747,7 +1905,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Fulke Greville, 1st Baron Brooke (3 October 1554 – 30 September 1628) was an Elizabethan poet, dramatist, and statesman who served in the House of Commons at various times between 1581 and 1621, when he was raised to the peerage.\n\nGreville was a capable administrator who served the English Crown under Elizabeth I and James I as, successively, treasurer of the navy, chancellor of the exchequer, and commissioner of the Treasury, and who for his services was in 1621 made Baron Brooke, peer of the realm. Greville was granted Warwick Castle in 1604, making numerous improvements. Greville is best known today as the biographer of Sir Philip Sidney, and for his sober poetry, which presents dark and thoughtful views on art, literature, beauty and other philosophical matters."
     },
     {
       "id": "09-30-1572-4201bde7",
@@ -1768,7 +1928,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Francis Borgia, (Valencian: Francesc de Borja; Spanish: Fr. Don Francisco Crespí de Borja; 28 October 1510 – 30 September 1572) was a Spanish Jesuit priest. The great-grandson of both Pope Alexander VI and King Ferdinand II of Aragon, he was Duke of Gandía and a grandee of Spain. After the death of his wife, Borgia renounced his titles and became a priest in the Society of Jesus, later serving as its third superior general. He was canonized on 20 June 1670 by Pope Clement X."
     },
     {
       "id": "09-30-1551-b982d4dc",
@@ -1789,7 +1951,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "The Tainei-ji incident (大寧寺の変, Taineiji no Hen) was a coup d'état in September 1551 led by Sue Takafusa (later known as Sue Harukata) against Ōuchi Yoshitaka, hegemon and shugo daimyō of western Japan, which ended in the latter's forced suicide in Tainei-ji, a temple in Nagato Province. The coup put an abrupt end to the prosperity of the Ōuchi clan, though they ruled western Japan in name for another six years under the figurehead Ōuchi Yoshinaga, who was not related to the Ōuchi by blood."
     },
     {
       "id": "09-30-1541-6a4f0d44",
@@ -1810,7 +1974,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Hernando de Soto (c. 1497 – 21 May 1542) was a Spanish explorer and conquistador, who was involved in expeditions in Nicaragua and the Yucatan Peninsula. He played an important role in Francisco Pizarro's conquest of the Inca Empire in Peru, but is best known for leading the first European expedition deep into the territory of the modern-day United States (through Florida, Georgia, Tennessee, Alabama, North Carolina, South Carolina, Mississippi, and most likely Arkansas). He is the first European documented as having crossed the Mississippi River.\n\nDe Soto's North American expedition was a vast undertaking. It ranged throughout what is now the southeastern United States, searching both for gold, which had been reported by various Native American tribes and earlier coastal explorers, and for a passage to China or the Pacific coast. De Soto died in 1542 on the banks of the Mississippi River; sources disagree on the exact location, whether it was what is now Lake Village, Arkansas, or Ferriday, Louisiana.\n\nAlthough the scribe (Garcilaso) and the translator (Hakluyt) took different approaches regarding the presentation of de Soto's voyage, both intellectuals took unofficial accounts and instilled them with authority for the benefit of their respective empires."
     },
     {
       "id": "09-30-1520-6891a738",
@@ -1831,7 +1997,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Suleiman I (6 November 1494 – 6 September 1566), commonly known as Suleiman the Magnificent, was the Ottoman sultan from 1520 to 1566.\n\nThe longest reign among the Ottoman sultans, his rule brought about a notable peak in the Ottoman Empire's economic, military and political power, and raised the number of the empire's subjects to at least 25 million people.\n\nAfter succeeding his father Selim I on 30 September 1520, Suleiman began his reign by launching military campaigns against the Christian powers of Central and Eastern Europe and the Mediterranean; Belgrade fell to him in 1521 and Rhodes in 1522, and at Mohács in 1526, Suleiman broke the strength of the Kingdom of Hungary. Hungary was subsequently divided, with much of it incorporated directly into the empire. However, his defeat at the siege of Vienna in 1529 prevented him from advancing further into Europe. Suleiman also fought for years against the Shia Islamic Safavid Empire of Iran and annexed Iraq. In North Africa, Ottoman Tripolitania was established and the Ottoman fleet dominated the seas from the Mediterranean to the Red Sea and into the Persian Gulf."
     },
     {
       "id": "09-30-1487-bd0c6122",
@@ -1852,7 +2020,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "John Sutton VI, 1st Baron Dudley (25 December 1400 – 30 September 1487) was an English nobleman, diplomat, and councillor of King Henry VI. He fought in several battles during the Hundred Years' War and the Wars of the Roses, as well as acted as Lord Lieutenant of Ireland from 1428 to 1430."
     },
     {
       "id": "09-30-1440-86e18ba6",
@@ -1873,7 +2043,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Reynold Grey, 3rd Baron Grey of Ruthyn (c. 1362 – 30 September 1440), a powerful Welsh marcher lord, succeeded to the title on his father's death in July 1388."
     },
     {
       "id": "09-30-1399-f87910b2",
@@ -1894,7 +2066,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Henry IV (c. April 1367 – 20 March 1413), also known as Henry Bolingbroke (having been born at Bolingbroke Castle), was King of England from 1399 to 1413, Lord of Ireland and duke of Aquitaine. Henry was the son of John of Gaunt, Duke of Lancaster, and a grandson of King Edward III.\n\nWhen Henry came of age, he was involved in the 1388 revolt of the Lords Appellant against his first cousin, King Richard II. Henry was later exiled from England in 1397. After Henry's father died in 1399, Richard blocked Henry's inheritance to the holdings of the House of Lancaster. So, Henry rallied Lancastrian supporters, imprisoned Richard II and formally deposed him, usurping the throne. These actions later contributed to dynastic disputes in the Wars of the Roses (1455–1487).\n\nHenry was the first English ruler whose mother tongue was English (rather than French) since the Norman Conquest, over 300 years earlier. He was also the first monarch to come from the House of Lancaster. As king, he faced a number of rebellions, most seriously those of Owain Glyndŵr, the last Welshman to claim the title of Prince of Wales, and the English knight Henry Percy (Hotspur), who was killed in the Battle of Shrewsbury in 1403. Henry IV had six children from his first marriage to Mary de Bohun, while his second marriage to Joan of Navarre produced no surviving children."
     },
     {
       "id": "09-30-1288-54ce965a",
@@ -1915,7 +2089,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Leszek II the Black (c. 1241 – 30 September 1288) was a Polish prince of the House of Piast, Duke of Sieradz since 1261, Duke of Łęczyca since 1267, Duke of Inowrocław from 1273 to 1278, Duke of Sandomierz and High Duke of Poland from 1279 until his death."
     },
     {
       "id": "09-30-1061-77c13acb",
@@ -1936,7 +2112,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "The 1061 papal election was held on 30 September 1061 in San Pietro in Vincoli (\"Saint Peter in Chains\") in Rome, following the death of Pope Nicholas II. In accordance with Nicholas II's bull, In Nomine Domini, the cardinal bishops were the sole electors of the pope for the first time in the history of the Roman Catholic Church. Bishop Anselmo de Baggio of Lucca, a non-cardinal and one of the founders of the Pataria, was elected Pope Alexander II and crowned at nightfall on 1 October 1061 in San Pietro in Vincoli Basilica because opposition to the election made a coronation in St. Peter's Basilica impossible."
     },
     {
       "id": "09-30-737-d51770f5",
@@ -1957,7 +2135,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Year 737 (DCCXXXVII) was a common year starting on Tuesday of the Julian calendar. The denomination 737 for this year has been used since the early medieval period, when the Anno Domini calendar era became the prevalent method in Europe for naming."
     },
     {
       "id": "09-30-489-8869e95d",
@@ -1978,7 +2158,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The Ostrogoths (Latin: Ostrogothi, Austrogothi) were a Roman-era Germanic people who, in the 5th and 6th centuries, established one of the two major Gothic kingdoms within the Western Roman Empire. The Ostrogoths were associated with the earlier Greuthungi mentioned by Roman authors such as Ammianus Marcellinus, and later identified by the historian Jordanes with the realm of Ermanaric in the 4th century. Ancient sources often referred to them simply as \"Goths,\" but modern scholarship distinguishes them as one of the two main branches of the Gothic peoples, alongside the Visigoths. They drew on large Gothic populations settled in the Balkans and rose to prominence under Theodoric the Great, who in 493 founded the Ostrogothic Kingdom in Italy after defeating Odoacer.\n\nTheodoric belonged to the Amal dynasty, which had gained power in Pannonia after the collapse of Attila's Hunnic empire. Backed by the Byzantine emperor Zeno, Theodoric invaded Italy and established his rule from Ravenna, preserving Roman administration, law, and culture while governing Goths and Romans under parallel systems. His reign marked the height of Ostrogothic power and stability in Italy. After Theodoric's death in 526, dynastic instability weakened the kingdom. In 535, Emperor Justinian I launched the Gothic War (535–554), aiming to restore imperial authority in the West."
     },
     {
       "id": "09-30-0-c3852970",
@@ -1993,7 +2175,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "This is a list of holidays in São Tomé and Príncipe."
     },
     {
       "id": "09-30-0-7cdc6216",
@@ -2013,7 +2197,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 55
     },
     {
       "id": "09-30-0-5e58b449",
@@ -2028,7 +2213,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Holidays in Poland are regulated by the Non-working Days Act of 18 January 1951 (Ustawa z dnia 18 stycznia 1951 o dniach wolnych od pracy; Journal of Laws 1951 No. 4, Item 28). The Act, as amended in 2010, currently defines fourteen public holidays."
     },
     {
       "id": "09-30-0-bbc9906f",
@@ -2048,7 +2235,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "09-30-0-7f6aec69",
@@ -2068,7 +2257,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Gregory the Illuminator (c. 257 – c. 331) was the founder and first official head of the Armenian Apostolic Church. He converted Armenia from Zoroastrianism to Christianity in the early fourth century (traditionally dated to 301), making Armenia the first state to adopt Christianity as its official religion. He is venerated as a saint in the Armenian Apostolic Church and in some other churches.\n\nGregory is said to have been the son of a Parthian nobleman, Anak, who assassinated Khosrov, the Arsacid king of Armenia. The young Gregory was saved from the extermination of Anak's family and was raised as a Christian in Caesarea of Cappadocia, then part of the Roman Empire. Gregory returned to Armenia as an adult and entered the service of King Tiridates III, who had Gregory tortured after he refused to make a sacrifice to a pagan goddess. After discovering Gregory's true identity, Tiridates had him thrown into a deep pit well called Khor Virap for 14 years. Gregory was miraculously saved from death and released after many years with the help of Tiridates' sister Khosrovidukht. Gregory then converted the King to Christianity, and Armenia then, in 301 AD, became the first country to adopt Christianity as a state religion. Gregory the Illuminator then healed King Tiridates, whom the hagiographical sources say had been driven mad by his sins, and preached Christianity in Armenia."
     },
     {
       "id": "09-30-0-bde4fe80",
@@ -2083,7 +2274,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Honorius (died 30 September 653) was a member of the Gregorian mission to Christianize the Anglo-Saxons from their native Anglo-Saxon paganism in 597 who later became Archbishop of Canterbury. During his archiepiscopate, he consecrated the first native English bishop of Rochester as well as helping the missionary efforts of Felix among the East Anglians. Honorius was the last to die among the Gregorian missionaries."
     },
     {
       "id": "09-30-0-c7c2055f",
@@ -2098,7 +2291,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "The Independence Day of Botswana, commonly called Boipuso in Setswana, is a national holiday observed in Botswana on September 30 of every year. The date celebrates Botswana's Declaration of Independence from the United Kingdom on September 30, 1966.\n\nIndependence Day is commonly associated with fireworks, parades, fairs, picnics, concerts, family reunions, and political speeches and ceremonies, in addition to various other public and private events celebrating the history, government, and traditions of Botswana. Independence Day is the National Day of Botswana."
     },
     {
       "id": "09-30-0-7b588f24",
@@ -2118,7 +2313,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "International Translation Day is an international day recognising translation professionals. It is celebrated every year on 30 September, which is the day of the feast of St. Jerome, the Bible translator who is considered the patron saint of translators."
     },
     {
       "id": "09-30-0-5aba121e",
@@ -2138,7 +2335,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The National Day for Truth and Reconciliation (NDTR; French: Journée nationale de la vérité et de la réconciliation; sometimes shortened to T&R Day), originally and still colloquially known as Orange Shirt Day (French: Jour du chandail orange), is a Canadian day of memorial to recognize the atrocities and multi-generational effects of the Canadian Indian residential school system. It occurs every year on September 30."
     }
   ]
 }

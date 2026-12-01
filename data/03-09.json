@@ -1,7 +1,7 @@
 {
   "date": "03-09",
   "display_date": "March 9",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:36:18Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -133,7 +133,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "On 9 March 2023, a mass shooting occurred at a Jehovah's Witnesses Kingdom Hall in the Alsterdorf quarter of Hamburg, Germany. The shooter, identified as 35-year-old Philipp Fusz, entered the building after a service was held there and opened fire, killing six people and injuring eight others, before killing himself minutes later. One of the fatalities was pregnant, leading to the foetus's loss. Fusz was a former member of the Jehovah's Witnesses, had no previous criminal record, and was not a known extremist. Police received an anonymous letter indicating he was angry at Witnesses and his former employer, which may help them determine a motive."
     },
     {
       "id": "03-09-2020-2648d33f",
@@ -154,7 +156,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Giuseppe Conte (born 8 August 1964) is an Italian jurist, academic, and politician who served as prime minister of Italy from June 2018 to February 2021. He has been the president of the Five Star Movement (M5S) since August 2021.\n\nConte spent the greater part of his career as a private law professor and was also a member of the Italian Bureau of Administrative Justice from 2013 to 2018. Following the 2018 Italian general election, he was proposed as the independent leader of a coalition government between the M5S and the League, despite him having never held any political position before. After both parties agreed on a programme of government, he was sworn in as prime minister on 1 June by President Sergio Mattarella, appointing the M5S and League leaders as his joint deputies. In August 2019, the League filed a motion of no confidence in the coalition government and Conte offered to resign as prime minister; the M5S and the Democratic Party agreed to form a new government, with Conte remaining at its head. This made Conte the first prime minister to lead two separate Italian governments made up of right-wing and left-wing coalition partners."
     },
     {
       "id": "03-09-2016-da3094de",
@@ -175,7 +179,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Clyde Edward Lovellette (loh-VEL-et; September 7, 1929 – March 9, 2016) was an American professional basketball player. Lovellette was inducted into the Naismith Memorial Basketball Hall of Fame in 1988. He was the first basketball player in history to achieve the Triple Crown – playing on an NCAA championship team, Olympics gold medal basketball team, and NBA championship squad."
     },
     {
       "id": "03-09-2015-c958a174",
@@ -191,7 +197,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "The Airbus Helicopters H125 (previously the Eurocopter AS350) Écureuil, or Squirrel, is a single-engine light utility helicopter designed and originally manufactured by the French corporation Aérospatiale, later by Eurocopter, which became Airbus Helicopters. In North America, the H125 is marketed as the AStar. The AS355 Ecureuil 2 is a twin-engine variant, marketed in North America as the TwinStar.\n\nThe Eurocopter EC130 is a derivative of the AS350 airframe and is considered by the manufacturer to be part of the Écureuil single-engine family."
     },
     {
       "id": "03-09-2015-4fe6d960",
@@ -207,7 +215,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "James Henry Molyneaux, Baron Molyneaux of Killead, KBE, PC (27 August 1920 – 9 March 2015), often known as Jim Molyneaux, was a unionist politician from Northern Ireland who served as leader of the Ulster Unionist Party (UUP) from 1979 to 1995, and as the Member of Parliament (MP) for South Antrim from 1970 to 1983, and later Lagan Valley from 1983 to 1997. An Orangeman, he was also Sovereign Grand Master of the Royal Black Institution from 1971 to 1995, and a leading member of the Conservative Monday Club."
     },
     {
       "id": "03-09-2012-d9ca7ba8",
@@ -228,7 +238,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "From March 2012 to May 2014, the Salvadoran government, the Catholic Church, and the country's two largest criminal gangs — Mara Salvatrucha (MS-13) and the 18th Street gang (Barrio 18) — came to a truce, known in El Salvador simply as the Gang Truce (Spanish: tregua entre pandillas), to lower the country's rate of homicides and extortions in exchange for improved prison conditions and certain visitation privileges. The truce's principal negotiators were Minister of Public Security David Munguía Payés, former deputy Raúl Mijango, and Bishop Fabio Reynaldo Colindres Abarca, and the negotiations were overseen by President Mauricio Funes.\n\nThe existence of the truce was alleged by the online newspaper El Faro in early March 2012, after 30 gang leaders were transferred from a maximum-security prison to a lower-security prison, and confirmed after representatives from the gangs and the Catholic Church admitted that they negotiated a truce with the government. However, the government initially denied that they had negotiated with the gangs and that any truce existed; as the truce resulted in a decrease in crime, the government began to acknowledge its existence, but continued to attribute the decrease in crime to its security policies. The government formally recognized its role in negotiating the truce in September 2012."
     },
     {
       "id": "03-09-2011-eb669d67",
@@ -249,7 +261,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Space Shuttle Discovery (Orbiter Vehicle Designation: OV-103) is a retired American Space Shuttle orbiter. The spaceplane was one of the orbiters from NASA's Space Shuttle program and the third of five fully operational orbiters to be built. Its first mission, STS-41-D, flew from August 30 to September 5, 1984. Over 27 years of service it launched and landed 39 times, aggregating more spaceflights than any other spacecraft as of December 2024. The Space Shuttle launch vehicle had three main components: the Space Shuttle orbiter, a single-use central fuel tank, and two reusable solid rocket boosters. Nearly 25,000 heat-resistant tiles cover the orbiter to protect it from high temperatures on re-entry.\n\nDiscovery became the third operational orbiter to enter service, preceded by Columbia and Challenger. After the Challenger and Columbia accidents, Discovery became the oldest surviving orbiter. It embarked on its final mission, STS-133, on February 24, 2011, and touched down for the last time at Kennedy Space Center on March 9, having spent a cumulative total of nearly a full year in space. Discovery performed both research and International Space Station (ISS) assembly missions, and also carried the Hubble Space Telescope into orbit among other satellites.\n\nDiscovery was the first operational shuttle to be retired, followed by Endeavour and then Atlantis."
     },
     {
       "id": "03-09-2006-9847063b",
@@ -270,7 +284,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "John Dennis Profumo (30 January 1915 – 9 March 2006) was a British politician whose career ended in 1963 after a sexual relationship with the 19-year-old model Christine Keeler in 1961. The scandal, which became known as the Profumo affair, led to his resignation from the Conservative government of Harold Macmillan.\n\nAfter his resignation Profumo worked as a volunteer at Toynbee Hall, a charity in East London, and became its chief fundraiser. These charitable activities helped to restore his reputation and he was appointed a Commander of the Order of the British Empire (CBE) in 1975."
     },
     {
       "id": "03-09-2003-bfd89c02",
@@ -291,7 +307,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Bernard Annen Auwen Dowiyogo (14 February 1946 – 9 March 2003) was a Nauruan politician who served as President of Nauru on seven occasions between 1976 and 2003. During this time, he also served as a Member of Parliament for the constituency of Ubenide."
     },
     {
       "id": "03-09-2000-340983f6",
@@ -312,7 +330,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Nupedia was a multi-language online encyclopedia whose articles were written by volunteer contributors with relevant subject-matter expertise, reviewed by expert editors before publication, and licensed as free content. It was founded by Jimmy Wales and underwritten by Bomis, with Larry Sanger as editor-in-chief. Nupedia operated from March 2000 until September 2003. It is best known today as the predecessor of Wikipedia. Nupedia had a seven-step approval process to control content of articles before being posted, rather than live wiki-based updating. Nupedia was designed by a committee of experts who predefined the rules. It had 21 articles in its first year, compared with Wikipedia having 200 articles in the first month, and 18,000 in the first year.\n\nUnlike Wikipedia, Nupedia was not a wiki; it was instead characterized by an extensive peer-review process, designed to make its articles of a quality comparable to that of professional encyclopedias. Nupedia wanted scholars (ideally with PhDs) to volunteer content. Before it ceased operating, Nupedia produced 24 approved articles that had completed its review process and another 150 articles were in progress. Wales preferred Wikipedia's easier posting of articles, while Sanger preferred the peer-reviewed approach used by Nupedia and later founded Citizendium in 2006 as an expert-reviewed alternative to Wikipedia."
     },
     {
       "id": "03-09-1997-bb03a912",
@@ -333,7 +353,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Comet Hale–Bopp (formally designated C/1995 O1) is a long-period comet that was one of the most widely observed of the 20th century and one of the brightest seen for many decades.\n\nAlan Hale and Thomas Bopp discovered Comet Hale–Bopp separately on July 23, 1995, before it became visible to the naked eye. It is difficult to predict the maximum brightness of new comets with any degree of certainty, but Hale–Bopp exceeded most predictions when it passed perihelion on April 1, 1997, reaching about magnitude −1.8. Its massive nucleus size made it visible to the naked eye for a record 18 months. This is twice as long as the Great Comet of 1811, the previous record holder. Accordingly, Hale–Bopp was dubbed the Great Comet of 1997."
     },
     {
       "id": "03-09-1997-0cc45a03",
@@ -349,7 +371,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Christopher George Latore Wallace (May 21, 1972 – March 9, 1997), known professionally as the Notorious B.I.G. or Biggie Smalls, was an American rapper and songwriter. Rooted in the East Coast hip-hop and gangsta rap traditions, he is widely considered one of the greatest rappers of all time. Wallace became known for his distinctive, laidback lyrical delivery, offsetting his lyrics' often grim content. His music was semi-autobiographical, telling of hardship and criminality but also of debauchery and celebration.\n\nWallace was born and raised in Brooklyn, New York City. In 1993, he became the first artist to sign with Sean Combs's Bad Boy Records and gained recognition for his guest appearances on other artists' singles. His debut studio album, Ready to Die (1994), received acclaim and included the successful singles \"Juicy\", \"Big Poppa\", and \"One More Chance\". Ready to Die made Wallace the central figure of East Coast hip-hop and helped restore its prominence at a time when the West Coast was dominating the genre. In 1995, Wallace was named Rapper of the Year at the Billboard Music Awards, and with his protégé group, Junior M.A.F.I.A.—which included longtime friends like Lil' Kim and Lil' Cease—released the album Conspiracy."
     },
     {
       "id": "03-09-1994-02a21155",
@@ -365,7 +389,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Henry Charles Bukowski (boo-KOW-skee; August 16, 1920 – March 9, 1994) was a German-American poet, novelist, and short story writer. His writing was influenced by the social, cultural, and economic ambience of his adopted home city of Los Angeles. Bukowski's work addresses the ordinary lives of poor Americans, the act of writing, alcohol, relationships with women, and the drudgery of work.\n\nBukowski published extensively in small literary magazines and with small presses beginning in the early 1940s and continuing on through the early 1990s. He wrote thousands of poems, hundreds of short stories and six novels, eventually publishing over sixty books during the course of his career, including his Poems Written Before Jumping Out of an 8 Story Window, published by his friend and fellow poet Charles Potts, and Burning in Water, Drowning in Flame. His poems and stories were republished by John Martin's Black Sparrow Press (now HarperCollins/Ecco Press) as collected volumes of his work. As a reviewer noted, \"Bukowski continued to be, thanks to his antics and deliberate clownish performances, the king of the underground… stressing his loyalty to those small press editors who had first championed his work.\"\n\nTime called Bukowski a \"laureate of American lowlife\"."
     },
     {
       "id": "03-09-1994-ce7179ae",
@@ -381,7 +407,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Eddie Creatchman (February 27, 1928 – March 9, 1994) was a Canadian professional wrestling manager. He was known as Eddie \"The Brain\" Creatchman, manager of wrestlers such as The Sheik and Steve Strong."
     },
     {
       "id": "03-09-1992-c42b9eee",
@@ -402,7 +430,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Menachem Begin (16 August 1913 – 9 March 1992) was an Israeli politician who founded the political parties Herut and Likud and served as prime minister of Israel from 1977 to 1983.\n\nBefore the creation of the state of Israel, Begin was the leader of the Zionist militant group Irgun, the Revisionist breakaway from the larger Jewish paramilitary organization Haganah. He proclaimed a revolt, on 1 February 1944, against the British mandatory government, which was opposed by the Jewish Agency. As head of the Irgun, he targeted the British in Palestine, with a notable attack being the King David Hotel bombing. Later, the Irgun fought the Arabs during the 1947–48 civil war in Mandatory Palestine and, as its chief, Begin was described by the British government as the \"leader of the notorious terrorist organisation\". It declined him an entry visa to the United Kingdom between 1953 and 1955. However, Begin's overtures of friendship eventually paid off and he was granted a visa in 1972, five years prior to becoming prime minister.\n\nBegin was elected to the first Knesset, as head of Herut, the party he founded, and was at first on the political fringe, embodying the opposition to the Mapai-led government and Israeli establishment."
     },
     {
       "id": "03-09-1988-de7bd810",
@@ -423,7 +453,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Kurt Georg Kiesinger (6 April 1904 – 9 March 1988) was a German politician and lawyer who served as the chancellor of West Germany from 1 December 1966 to 21 October 1969. Before he became chancellor, he served as Minister-President of Baden-Württemberg from 1958 to 1966 and as President of the Bundesrat from 1962 to 1963. He was chairman of the Christian Democratic Union (CDU) from 1967 to 1971.\n\nKiesinger passed his second state examination in October 1934 and worked as a lawyer at Berlin's Kammergericht and a private law teacher (Repetitor) from 1935 to 1940. Having joined the Nazi Party in 1933, he remained a largely inactive member. To avoid conscription, in 1940 a former student of his helped having him appointed to the broadcast policy department of the Foreign Office by Joachim von Ribbentrop, and he became deputy head of the broadcasting and propaganda departments in 1942. In 1946, he became a member of the Christian Democratic Union. He was elected to the Bundestag in 1949, and was a member of the Bundestag until 1958 and again from 1969 to 1980. He left federal politics for eight years (from 1958 to 1966) to serve as Minister-President of Baden-Württemberg, and subsequently became chancellor by forming a grand coalition with Willy Brandt's Social Democratic Party (SPD)."
     },
     {
       "id": "03-09-1987-bbadb4a4",
@@ -444,7 +476,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "FCA US, LLC, doing business as Stellantis North America and known historically as the Chrysler Corporation, is one of the \"Big Three\" automobile manufacturers in the United States, headquartered in Auburn Hills, Michigan. It is the American subsidiary of the multinational automotive company Stellantis. Stellantis North America sells vehicles worldwide under the Chrysler, Dodge, Jeep, and Ram Trucks nameplates. It also includes Mopar, its automotive parts and accessories division, and SRT, its performance automobile division. The division also distributes Alfa Romeo, Fiat, and Maserati vehicles in North America.\n\nThe original Chrysler Corporation was founded in 1925 by Walter Chrysler from the remains of the Maxwell Motor Company. In 1998, it merged with Daimler-Benz, which renamed itself DaimlerChrysler but in 2007 sold off its Chrysler stake. The company operated as Chrysler LLC through 2009, then as Chrysler Group LLC. In 2014, it was acquired by Fiat S.p.A.; it subsequently operated as a subsidiary of the new Fiat Chrysler Automobiles (FCA), then as a subsidiary of Stellantis, the company formed from the 2021 merger of FCA and PSA Group (Peugeot Société Anonyme).\n\nAfter founding the company, Walter Chrysler used General Motors (GM)'s brand diversification and hierarchy strategy that he knew of when he worked at its Buick division."
     },
     {
       "id": "03-09-1983-d7bc6b3e",
@@ -465,7 +499,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Ulf Svante von Euler (7 February 1905 – 9 March 1983) was a Swedish physiologist and pharmacologist. He shared the Nobel Prize in Physiology or Medicine in 1970 for his work on neurotransmitters."
     },
     {
       "id": "03-09-1981-a69e8300",
@@ -486,7 +522,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Chad Everett Gilbert (March 9, 1981 – September 20, 2026) was an American guitarist, record producer and songwriter. He was a founding member of the punk rock band New Found Glory, for whom he played lead guitar and sang backing vocals. He was also the lead vocalist for the band's now-defunct side-project International Superheroes of Hardcore. Additionally, he was the vocalist for the hardcore punk band Shai Hulud from 1995 to 1998 and 2012 to 2013.\n\nGilbert produced several records, notably H2O's Nothing to Prove and A Day to Remember's albums Homesick, What Separates Me from You and Common Courtesy. In 2010, he announced he would release solo material online, free of charge, and released several demos and 7\" vinyl records under the name What's Eating Gilbert."
     },
     {
       "id": "03-09-1978-f3c9a8cc",
@@ -507,7 +545,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Suharto (8 June 1921 – 27 January 2008) was an Indonesian military general and politician who served as the second and longest-serving president of Indonesia from 1967 to 1998.\n\nSuharto was born in Kemusuk, near the city of Yogyakarta, during the Dutch colonial era. He grew up in humble circumstances. His Javanese Muslim parents divorced not long after his birth, and he lived with foster parents for much of his childhood. During the Japanese occupation, Suharto served in the Japanese-organized Indonesian security forces. During Indonesia's independence struggle, he joined the newly formed Indonesian Army and rose to the rank of major general some time after full Indonesian independence was achieved. An attempted coup on 30 September and 1 October 1965 was countered by Suharto-led troops. The army subsequently led a nationwide violent anti-communist purge. In March 1967, the MPRS appointed Suharto as acting president, and he was appointed president the following year. When Suharto came to power, inflation was running at over 650%. He appointed an economic advisory group that implemented free market policies, and by 1969 the country entered a period of price stability. Suharto ordered an invasion of East Timor in 1975, followed by a 23-year occupation of the country and genocide."
     },
     {
       "id": "03-09-1977-dbe7ab72",
@@ -528,7 +568,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "The 1977 Hanafi Siege was a terrorist attack, hostage-taking, and standoff in Washington, D.C., lasting from March 9 to March 11, 1977. Three buildings (the District Building, B'nai B'rith headquarters, and Islamic Center of Washington) were seized by twelve Hanafi Movement gunmen, who took 149 hostages. During the initial attack and takeover of the buildings, the assailants killed a journalist and mortally wounded a police officer; three others, including a city councilor, were injured. After a 39-hour standoff, the gunmen surrendered and all remaining hostages were released.\n\nThe gunmen were led by Hamaas Abdul Khaalis, who wanted to bring attention to the murder of his family in 1973. They had several demands, including that the government hand over the killers of Khaalis' family and Malcolm X to them, as well as that the premiere of Mohammad, Messenger of God be canceled, and the film destroyed, because they considered it sacrilegious."
     },
     {
       "id": "03-09-1976-b41d0dca",
@@ -549,7 +591,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "The Cavalese cable car crash is the deadliest cable car crash in history. On 9 March 1976, the steel supporting cable broke as a fully loaded cable car was descending from Mt. Cermis, near the Italian ski resort of Cavalese in the Dolomites, 40 km (25 mi) north-east of Trento. The cause of the disaster was an overlap of the carrier cable with the support cable near the first pylon, which resulted in the carrier shearing the support cable."
     },
     {
       "id": "03-09-1974-99499281",
@@ -570,7 +614,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Mars 7 (Russian: Марс-7), also known as 3MP No.51P was a Soviet spacecraft launched in 1973 to explore Mars. A 3MP bus spacecraft which comprised the final mission of the Mars programme, it consisted of a lander and a coast stage with instruments to study Mars as it flew past. Due to a malfunction, the lander failed to perform a maneuver necessary to enter the Martian atmosphere, missing the planet and remaining in heliocentric orbit along with the coast stage."
     },
     {
       "id": "03-09-1974-8617f308",
@@ -591,7 +637,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Earl Wilbur Sutherland Jr. (November 19, 1915 – March 9, 1974) was an American pharmacologist and biochemist born in Burlingame, Kansas. Sutherland won a Nobel Prize in Physiology or Medicine in 1971 \"for his discoveries concerning the mechanisms of the action of hormones\", especially epinephrine, via second messengers, namely cyclic adenosine monophosphate, or cyclic AMP."
     },
     {
       "id": "03-09-1967-45199325",
@@ -607,7 +655,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Trans World Airlines (TWA) was a trunk carrier, a scheduled airline in the United States that operated from 1930 until it was acquired by American Airlines in 2001. It was formed as Transcontinental & Western Air to operate a route from New York City to Los Angeles via St. Louis, Kansas City, and other stops, with Ford Trimotors. With American, United, and Eastern, it was one of the \"Big Four\" domestic airlines in the United States formed by the Spoils Conference of 1930.\n\nHoward Hughes began to acquire TWA stock in 1939 and held a controlling interest by 1944. After World War II, Hughes led the expansion of the airline, adding service to Paris in 1946, changing its name to Trans World Airline as it added wider service to Europe, the Middle East, and Asia, and making the final adjustment to the plural Trans World Airlines in 1950, by which time TWA was a second unofficial flag carrier of the United States after Pan Am. Hughes gave up control in the 1960s, and the new management of TWA acquired Hilton International and Century 21 in an attempt to diversify the company's business.\n\nAs the Airline Deregulation Act of 1978 led to a wave of airline failures, start-ups, and takeovers in the United States, TWA was spun off from its holding company in 1984. Carl Icahn acquired control of TWA and took the company private in a leveraged buyout in 1988."
     },
     {
       "id": "03-09-1961-fe7bb26f",
@@ -628,7 +678,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Korabl-Sputnik 4 (Russian: Корабль-Спутник 4 meaning Ship-Satellite 4) or Vostok-3KA No.1, also known as Sputnik 9 in the West, was a Soviet spacecraft which was launched on 9 March 1961. Carrying the mannequin Ivan Ivanovich, a dog named Chernushka, some mice and the first guinea pig in space, it was a test flight of the Vostok spacecraft.\n\nKorabl-Sputnik 4 was launched at 06:29:00 UTC on 9 March 1961, atop a Vostok-K carrier rocket flying from Site 1/5 at the Baikonur Cosmodrome. It was successfully placed into low Earth orbit. The spacecraft was only intended to complete a single orbit, so it was deorbited shortly after launch, and reentered on its first pass over the Soviet Union. It landed at 08:09:54 UTC, and was successfully recovered. During the descent, the mannequin was ejected from the spacecraft in a test of its ejection seat, and descended separately under its own parachute."
     },
     {
       "id": "03-09-1960-f8db29d9",
@@ -644,7 +696,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Belding Hibbard Scribner (January 18, 1921 – June 19, 2003) was an American physician and a pioneer in kidney dialysis."
     },
     {
       "id": "03-09-1959-26da27e8",
@@ -665,7 +719,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Barbie is a fashion doll franchise created by American businesswoman Ruth Handler, manufactured by American toy and entertainment company Mattel and introduced on March 9, 1959. The toy was based on the German Bild Lilli doll which Handler had purchased while in Europe. The figurehead of an eponymous brand that includes a range of fashion dolls and accessories, Barbie has been an important part of the toy fashion doll market since its launch. Mattel has sold over a billion Barbie dolls, making it the company's largest and most profitable line. The brand has expanded into a multimedia franchise since 1984, including video games, animated films, television/web series, and a live-action film.\n\nBarbie and her male counterpart, Ken, have been described as the two most popular dolls in the world. Mattel generates a large portion of Barbie's revenue through related merchandise – accessories, clothes, friends, and relatives of Barbie. Writing for Journal of Popular Culture in 1977, Don Richard Cox noted that Barbie has a significant impact on social values by conveying characteristics of female independence, and with her multitude of accessories, an idealized upscale lifestyle that can be shared with affluent friends."
     },
     {
       "id": "03-09-1959-5e3b3eee",
@@ -686,7 +742,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Takaaki Kajita (梶田 隆章, Kajita Takaaki; born 9 March 1959) is a Japanese physicist, known for neutrino experiments at the Kamioka Observatory – Kamiokande and its successor, Super-Kamiokande. In 2015, he was awarded the Nobel Prize in Physics jointly with Canadian physicist Arthur B. McDonald for the discovery of neutrino oscillations. On 1 October 2020, he became the president of the Science Council of Japan."
     },
     {
       "id": "03-09-1957-1a20a063",
@@ -707,7 +765,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "The 1957 Andreanof Islands earthquake occurred at 04:22 local time on March 9 with a moment magnitude estimated at 8.6 and a maximum Modified Mercalli intensity of VIII (Severe). It occurred south of the Andreanof Islands group, which is part of the Aleutian Islands arc. The event occurred along the Aleutian Trench, the convergent plate boundary that separates the Pacific plate and the North American plates near Alaska. A basin-wide tsunami followed, with effects felt in Alaska and Hawaii, and strong waves recorded across the Pacific rim. Total losses were around $5 million (equivalent to $57,316,351 in 2025)."
     },
     {
       "id": "03-09-1956-2f0bbcb2",
@@ -728,7 +788,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Tbilisi is the capital and largest city of Georgia, located on the banks of the Kura River. With more than 1.3 million inhabitants, it contains almost one third of the country's population. Tbilisi was founded in the 5th century CE by Vakhtang I of Iberia and has since served as the capital of various Georgian kingdoms and republics. Between 1801 and 1917, then part of the Russian Empire, it was the seat of the Caucasus Viceroyalty, governing both the northern and southern sides of the Caucasus.\n\nBecause of its location at the crossroads between Europe and Asia, and its proximity to the lucrative Silk Road, throughout history, Tbilisi has been a point of contention among various global powers. To this day, the city's location ensures its position as an important transit route for energy and trade projects. Tbilisi's history is reflected in its architecture, which is a mix of medieval, neoclassical, Beaux Arts, Art Nouveau, Stalinist, and Modern structures.\n\nHistorically, Tbilisi has been home to people of diverse cultural, ethnic, and religious backgrounds, though its population is overwhelmingly Eastern Orthodox Christian. Notable tourist destinations include the Sameba and Sioni cathedrals, Freedom Square, Rustaveli Avenue and Aghmashenebeli Avenue, medieval Narikala Fortress, the pseudo-Moorish Opera Theater, and the Georgian National Museum."
     },
     {
       "id": "03-09-1956-5ce972cc",
@@ -744,7 +806,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Shashi Tharoor (born 9 March 1956) is an Indian politician, author, intellectual, diplomat, and bureaucrat. A member of the Indian National Congress, he has represented Thiruvananthapuram, Kerala, in the Lok Sabha since 2009. He was formerly an Under-Secretary-General of the United Nations and ran for the office of Secretary-General in 2006, coming second."
     },
     {
       "id": "03-09-1954-e0dcb2e5",
@@ -765,7 +829,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "McCarthyism is a political practice defined by the accusation and investigation of left-wing individuals of communist and Soviet influence on American institutions and of Soviet espionage in the United States during the late 1940s through the 1950s, heavily associated with the McCarthy era. After the mid-1950s, U.S. senator Joseph McCarthy, who had spearheaded the campaign, gradually lost his public popularity after several of his accusations were found to be false. The U.S. Supreme Court under Chief Justice Earl Warren made a series of rulings on civil and political rights that overturned several key laws and legislative directives, and helped bring an end to the Second Red Scare.\n\nHistorians have suggested since the 1980s that as McCarthy's involvement was less central than that of others, a different and more accurate term should be used instead that more accurately conveys the breadth of the phenomenon, and that the term McCarthyism is, in the modern day, outdated. Ellen Schrecker has suggested that Hooverism, after Federal Bureau of Investigation (FBI) head J. Edgar Hoover, is more appropriate. Following the end of the Cold War, documents revealed substantial Soviet spy activity in the United States, although many of the agents were never properly identified by McCarthy."
     },
     {
       "id": "03-09-1954-2a54d727",
@@ -781,7 +847,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Robert Gerard Sands (Irish: Roibeárd Gearóid Ó Seachnasaigh; 9 March 1954 – 5 May 1981) was a member of the Provisional Irish Republican Army (IRA) who died on hunger strike while imprisoned at HM Prison Maze in Northern Ireland. Sands helped to plan the 1976 Balmoral Furniture Company bombing in Dunmurry, which was followed by a gun battle with the Royal Ulster Constabulary. Sands was arrested while trying to escape and sentenced to 14 years for firearms possession.\n\nHe was the leader of the 1981 hunger strike in which Irish republican prisoners protested against the removal of Special Category Status. During Sands's strike, he was elected to the UK Parliament as an Anti H-Block candidate. His death and those of nine hunger strikers were followed by a surge of IRA recruitment and activity. International media coverage brought attention to the hunger strikers, and the republican movement in general, attracting both praise and criticism."
     },
     {
       "id": "03-09-1954-24679c8b",
@@ -802,7 +870,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "Vagn Walfrid Ekman (3 May 1874 – 9 March 1954) was a Swedish oceanographer.\n\nBorn in Stockholm to Fredrik Laurentz Ekman, himself an oceanographer, he became committed to oceanography while studying physics at the University of Uppsala and, in particular, on hearing Vilhelm Bjerknes lecture on fluid dynamics.\n\nDuring the expedition of the Fram, Fridtjof Nansen had observed that icebergs tend to drift not in the direction of the prevailing wind but at an angle of 20° to 40° to the right. Bjerknes invited Ekman, still a student, to investigate the problem. Later, in 1905, Ekman published his theory of the Ekman spiral which explains the phenomenon in terms of the balance between frictional effects in the ocean and the Coriolis force, which arises from moving objects in a rotating environment, like planetary rotation."
     },
     {
       "id": "03-09-1951-60862bcb",
@@ -823,7 +893,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Otta Helene Maree (born 9 March 1951), known as Helen Zille, is a South African politician. She served as the Chairperson of the Federal Council of the Democratic Alliance from October 2019 to April 2026. From 2009 until 2019, she was the Premier of the Western Cape province for two five-year terms, and a member of the Western Cape Provincial Parliament. She served as Federal Leader of the Democratic Alliance from 2007 to 2015 and as Mayor of Cape Town from 2006 to 2009.\n\nZille is a former journalist and anti-apartheid activist and was one of the journalists who exposed the cover-up around the death of Black Consciousness leader Steve Biko while working for the Rand Daily Mail in the late 1970s. She also worked with the Black Sash and other pro-democracy groups during the 1980s. Zille speaks English, Afrikaans, Xhosa, and German.\n\nFollowing her departure from the premiership in May 2019, she joined the South African Institute of Race Relations as a senior policy fellow in July 2019, though she suspended her fellowship in October 2019. She started her own podcast, Tea with Helen, in August 2019. Zille has announced her intention to run for the mayorship of Johannesburg."
     },
     {
       "id": "03-09-1948-4bda2bcc",
@@ -839,7 +911,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Emma Bonino (9 March 1948 – 11 September 2026) was an Italian politician who was a senator for Rome between 2008 and 2013, and again between 2018 and 2022. She also served as Minister of Foreign Affairs from 2013 to 2014. Previously, she was a Member of the European Parliament and a member of the Chamber of Deputies. She served in the second Prodi government of Italy as Minister of International Trade from 2006 to 2008. She was European Commissioner for Health and Consumer Protection in the Santer Commission (1995–1999).\n\nBonino was a leading member of the Italian Radicals, a political party which describes itself as \"liberale, liberista, and libertario\", where liberista denotes economic liberalism and libertario denotes a form of cultural liberalism concerning moral issues, with some ideological connection with historical left-libertarianism. She graduated in modern languages and literature from Bocconi University in Milan in 1972. A veteran legislator in Italian politics and an activist for various reform policies, she was elected six times as a deputy and two times as a senator. She was the leader of More Europe, a liberal, European federalist party list she launched in December 2017, ahead of the 2018 Italian general election."
     },
     {
       "id": "03-09-1946-e2e7a2b4",
@@ -855,7 +929,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Bolton Wanderers Football Club is a professional association football club based in the Horwich area of Bolton, Greater Manchester, England. The club competes in the EFL Championship, the second tier of the English Football League, in the 2026–27 season following promotion from EFL League One via the play-offs in May 2026.\n\nThe club started as Christ Church FC in 1874 and became Bolton Wanderers three years later in 1877. It was among the 12 founding members of the Football League in 1888. The club won the Second Division title in the 1908–09 season and claimed the FA Cup on four occasions, winning in 1923, 1926, 1929 and 1958. Their 1923 triumph came in the first FA Cup final held at Wembley Stadium, a match later known as the \"White Horse Final\". Bolton were relegated from the top division in 1964 and again in 1971, but returned after winning the Third Division title in 1972–73 and the Second Division title in 1977–78. However, a series of subsequent relegations saw the club fall to the Fourth Division by 1987. They secured promotion from the Fourth Division in 1987–88 and won the Football League Trophy in 1989, having previously finished as runners-up in the competition in 1986.\n\nPromotions in the 1992–93 and 1994–95 seasons saw Bolton Wanderers reach the Premier League for the first time."
     },
     {
       "id": "03-09-1945-b1b55518",
@@ -876,7 +952,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "The Japanese coup d'état in French Indochina, known as Meigō Sakusen (明号作戦, Operation Bright Moon; Minh Hào tác chiến or Chiến dịch Giăng Sáng), was a Japanese operation that took place on 9 March 1945, towards the end of World War II. With Japanese forces losing the war and the threat of an Allied invasion of Indochina imminent, the Japanese were concerned about an uprising against them by French colonial forces.\n\nDespite the French having anticipated an attack, the Japanese struck in a military campaign attacking garrisons all over the colony. The French were caught off guard and all of the garrisons were overrun, with some then having to escape to Nationalist China, where they were harshly interned. The Japanese replaced French officials, and effectively dismantled their control of Indochina. The Japanese were then able to install and create a new Empire of Vietnam, Kingdom of Kampuchea and Kingdom of Luang Prabang which under their direction would acquiesce to their military presence and forestall a potential invasion by the Allies."
     },
     {
       "id": "03-09-1945-4ad04dd4",
@@ -897,7 +975,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Allies, or Allied powers, formally referred to as the United Nations from 1942, were an international military coalition formed during World War II (1939–1945) to oppose the Axis powers. Its principal members were the \"Big Four\"—the United Kingdom, the Soviet Union, the United States, and China.\n\nMembership in the Allies varied during the course of the war. When the conflict broke out on 1 September 1939, the Allied coalition consisted of the United Kingdom, France, and Poland, as well as their respective dependencies, such as British India. They were joined by the independent dominions of the British Commonwealth: Canada, Australia, New Zealand and South Africa. Consequently, the initial alliance resembled that of the First World War. As Axis forces began invading northern Europe and the Balkans, the Allies added the Netherlands, Belgium, Norway, Greece, and Yugoslavia. The Soviet Union, which initially had a non-aggression pact with Germany (which resulted in the Soviet invasion of Poland) joined the Allies after the German invasion of the Soviet Union in June 1941. The United States, while providing some material support to European Allies since September 1940, remained formally neutral until the Japanese attack on Pearl Harbor in December 1941, after which it declared war and officially joined the Allies."
     },
     {
       "id": "03-09-1945-70a84e1a",
@@ -913,7 +993,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Robert Newton Calvert (9 March 1945 – 14 August 1988) was a South African-British writer, poet, and musician. He is principally known for his role as lyricist, performance poet and lead vocalist of the space rock band Hawkwind."
     },
     {
       "id": "03-09-1944-42072c1a",
@@ -934,7 +1016,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "03-09-1942-07c61125",
@@ -955,7 +1039,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "03-09-1942-2e5404e7",
@@ -976,7 +1062,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "John Davies Cale (born 9 March 1942) is a Welsh singer, musician, composer, record producer and arranger. He was a founding member of the influential American rock band the Velvet Underground, with whom he recorded two studio albums. Over his six-decade career, Cale has worked in various styles of rock and avant-garde music.\n\nJohn Cale studied music at Goldsmiths, University of London, before moving to New York City in 1963, where he performed as part of the drone collective the Theatre of Eternal Music and formed the Velvet Underground with Lou Reed. Since leaving the band in 1968, Cale has released seventeen solo studio albums, including Paris 1919 (1973), which is retrospectively considered to be his masterpiece; Fear (1974); Slow Dazzle (1975); and Music for a New Society (1982). In 1990, he collaborated with Reed on Songs for Drella, a tribute to the Velvet Underground's mentor and one-time manager Andy Warhol.\n\nCale has worked as a record producer with artists including Nico, the Stooges, the Modern Lovers, Patti Smith, Squeeze, Happy Mondays and Siouxsie and the Banshees. Cale was inducted into the Rock and Roll Hall of Fame as a member of the Velvet Underground in 1996."
     },
     {
       "id": "03-09-1942-3b64dc42",
@@ -997,7 +1085,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Mark Lindsay (born March 9, 1942) is an American musician, best known as the lead singer of the rock band Paul Revere & the Raiders."
     },
     {
       "id": "03-09-1937-c31daf00",
@@ -1018,7 +1108,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Bernard Landry (March 9, 1937 – November 6, 2018) was a Canadian politician who served as the 28th premier of Quebec from 2001 to 2003. A member of the Parti Québécois (PQ), he led the party from 2001 to 2005, also serving as the leader of the Opposition from 2003 to 2005."
     },
     {
       "id": "03-09-1935-b8885f5a",
@@ -1039,7 +1131,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Andrew James Viterbi (born Andrea Giacomo Viterbi, March 9, 1935) is an American electrical engineer and businessman who co-founded Qualcomm Inc. and invented the Viterbi algorithm. He is the Presidential Chair Professor of Electrical Engineering at the University of Southern California's Viterbi School of Engineering, which was named in his honor in 2004 in recognition of his $52 million gift."
     },
     {
       "id": "03-09-1934-b5380b54",
@@ -1060,7 +1154,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Yuri Alekseyevich Gagarin (9 March 1934 – 27 March 1968) was a Soviet pilot and cosmonaut who became the first person to journey into outer space during the first successful crewed spaceflight. He was launched from the Baikonur Cosmodrome in the Kazakh SSR. Travelling on Vostok 1, Gagarin completed one orbit of Earth on 12 April 1961. The flight took 108 minutes. By achieving this major milestone for the Soviet Union amidst the Space Race, he became an international celebrity and earned numerous accolades, including his country's highest distinction: Hero of the Soviet Union.\n\nBorn in the village of Klushino in the Russian SFSR, Gagarin was a foundryman at a steel plant in Lyubertsy in his youth. He later joined the Soviet Air Forces as a pilot and was stationed at the Luostari Air Base, near the Norway–Soviet Union border, before his selection for the Soviet space programme alongside five other cosmonauts. Following his spaceflight, Gagarin became the deputy training director of the Cosmonaut Training Centre, which was later named after him. He was also elected as a deputy of the Soviet of the Union in 1962 and then to the Soviet of Nationalities, the lower and upper chambers of the Supreme Soviet respectively."
     },
     {
       "id": "03-09-1933-db56b9d1",
@@ -1081,7 +1177,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Franklin Delano Roosevelt (January 30, 1882 – April 12, 1945), also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945. He is the longest-serving US president and the only one to have served more than two terms. His first two terms centered on combating the Great Depression, while his third and fourth focused on US involvement in World War II. A member of the Democratic Party, Roosevelt served in the New York State Senate from 1911 to 1913 and as the 44th governor of New York from 1929 to 1932.\n\nBorn into the prominent Delano and Roosevelt families, Roosevelt graduated from Harvard University. He was elected to the New York State Senate in 1910, before becoming the assistant secretary of the Navy under President Woodrow Wilson in 1913. Roosevelt was the running mate of James M. Cox on the Democratic ticket in the 1920 presidential election, which Cox lost to Republican nominee Warren G. Harding. In 1921, an illness permanently paralyzed his legs. However, partly through the encouragement of his wife Eleanor, he was elected governor of New York in 1928. As governor, he promoted programs to combat the Great Depression.\n\nRoosevelt defeated President Herbert Hoover in a landslide victory in the 1932 presidential election."
     },
     {
       "id": "03-09-1933-52d3239d",
@@ -1102,7 +1200,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Sir David John Weatherall (9 March 1933 – 8 December 2018) was a British physician and researcher in molecular genetics, haematology, pathology and clinical medicine."
     },
     {
       "id": "03-09-1930-199df576",
@@ -1123,7 +1223,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Randolph Denard Ornette Coleman (March 9, 1930 – June 11, 2015) was an American jazz saxophonist, trumpeter, violinist, and composer. He is best known as a principal founder of the free jazz genre, a term derived from his 1960 album Free Jazz: A Collective Improvisation. His pioneering works often abandoned the harmony-based composition, tonality, chord changes, and fixed rhythm found in earlier jazz idioms; instead, Coleman emphasized an experimental approach to improvisation rooted in ensemble playing and blues phrasing. Thom Jurek of AllMusic called him \"one of the most beloved and polarizing figures in jazz history\", noting that while \"now celebrated as a fearless innovator and a genius, he was initially regarded by peers and critics as rebellious, disruptive, and even a fraud.\"\n\nBorn and raised in Fort Worth, Texas, Coleman taught himself to play the saxophone when he was a teenager. He began his musical career playing in local R&B and bebop groups and eventually formed his own jazz group in Los Angeles, featuring members such as Ed Blackwell, Don Cherry, Charlie Haden, and Billy Higgins. In November 1959, his quartet began a controversial residency at the Five Spot Café in New York City and he released the influential album The Shape of Jazz to Come on Atlantic Records."
     },
     {
       "id": "03-09-1929-adcc3ce4",
@@ -1144,7 +1246,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Hugh Desmond Hoyte (9 March 1929 – 22 December 2002) was a Guyanese politician who served as Prime Minister of Guyana from 1984 to 1985 and President of Guyana from 1985 until 1992."
     },
     {
       "id": "03-09-1929-b183be13",
@@ -1160,7 +1264,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Mohammed Zillur Rahman (9 March 1929 – 20 March 2013) was a Bangladeshi politician who served as President of Bangladesh from 2009 until his death in 2013. He was also a senior presidium member of the Awami League. He is the third president of Bangladesh to die in office and the first to die of natural causes, as both Sheikh Mujibur Rahman and Ziaur Rahman were assassinated."
     },
     {
       "id": "03-09-1923-365a8d9d",
@@ -1181,7 +1287,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "James Lane Buckley (March 9, 1923 – August 18, 2023) was an American politician, jurist, diplomat, and author. Buckley served in the United States Senate as a member of the Conservative Party of New York State, held multiple positions within the Reagan administration, and served as a judge of the United States Court of Appeals for the District of Columbia Circuit. He was a brother of prominent conservative author and commentator William F. Buckley Jr.\n\nBuckley defeated incumbent Republican U.S. Senator Charles Goodell and Democratic U.S. Representative Richard Ottinger in the 1970 U.S. Senate election as the nominee of the Conservative Party of New York State. He served in the Senate from 1971 to 1977; Democrat Daniel Moynihan defeated him in 1976. Buckley also ran for the U.S. Senate in the 1980 United States Senate election in Connecticut, but was defeated by Democrat Chris Dodd. During the first Reagan administration, Buckley served as Undersecretary of State for International Security Affairs. He was also President of Radio Free Europe/Radio Liberty from 1982 to 1985.\n\nBuckley was nominated by President Ronald Reagan to a seat on the United States Court of Appeals for the District of Columbia Circuit on October 16, 1985. On December 17, 1985, he was confirmed by the U.S. Senate and received his commission. Buckley assumed senior status in 1996."
     },
     {
       "id": "03-09-1923-c566f18b",
@@ -1202,7 +1310,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Walter Kohn (March 9, 1923 – April 19, 2016) was an Austrian-American theoretical physicist and theoretical chemist. He was awarded, with John Pople, the Nobel Prize in Chemistry in 1998. The award recognized their contributions to understanding the electronic properties of materials. In particular, Kohn played the leading role in the development of density functional theory, which made it possible to calculate quantum mechanical electronic structure by equations involving the electronic density (rather than the many-body wavefunction). This computational simplification led to more accurate calculations on complex systems as well as many new insights, and it has become an essential tool for materials science, condensed-phase physics, and the chemical physics of atoms and molecules."
     },
     {
       "id": "03-09-1918-d4ceb3f6",
@@ -1223,7 +1333,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "George Lincoln Rockwell (March 9, 1918 – August 25, 1967) was an American neo-Nazi activist and politician who became one of the most notorious white supremacists in the United States until his assassination in 1967. While Rockwell remains obscure to the American public and never achieved political power, he remains an influence on far-right extremism.\n\nBorn in Bloomington, Illinois, to two vaudeville performers, Rockwell briefly studied philosophy at Brown University before dropping out to join the Navy. He trained as a pilot and served in World War II in the European and Pacific theaters, as well as the Korean War in non-combat roles, achieving the rank of Commander. Rockwell's politics grew more radical and vocal in the 1950s, and he was honorably discharged due to his views in 1960. He founded the American Nazi Party in 1959 in Arlington, Virginia, using high-profile media stunts to increase its notoriety as a step to power. This did not work, and despite their notoriety Rockwell remained politically fringe. Rockwell coined the expression White Power, which was also the title of his posthumously published political manifesto.\n\nIn early 1967, Rockwell renamed the ANP the National Socialist White People's Party (NSWPP) as part of an effort to broaden the party's white supremacist vision."
     },
     {
       "id": "03-09-1916-7c305cca",
@@ -1244,7 +1356,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Mexican Revolution (Spanish: Revolución mexicana) was an extended sequence of armed regional conflicts in Mexico from 20 November 1910 to 1 December 1920. It has been called \"the defining event of modern Mexican history\". It saw the destruction of the Federal Army, its replacement by a revolutionary army, and the transformation of Mexican culture and government. The northern Constitutionalist faction prevailed on the battlefield and drafted the present-day Constitution of Mexico, which aimed to create a strong central government. Revolutionary generals held power from 1920 to 1940. The revolutionary conflict was primarily a civil war, but foreign powers, having important economic and strategic interests in Mexico, figured in the outcome of Mexico's power struggles; U.S. involvement was particularly high. The conflict led to the deaths of around one million people, mostly non-combatants.\n\nAlthough the decades-long regime of President Porfirio Díaz (1876–1911) was increasingly unpopular, there was no foreboding in 1910 that a revolution was about to break out. The aging Díaz failed to find a controlled solution to presidential succession, resulting in a power struggle among competing elites and the middle classes, which occurred during a period of intense labor unrest, exemplified by the Cananea and Río Blanco strikes."
     },
     {
       "id": "03-09-1911-a297a20b",
@@ -1265,7 +1379,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Clara Reisenberg Rockmore (née Reisenberg; 9 March 1911 – 10 May 1998) was a Litvak classical violin prodigy and a virtuoso performer of the theremin, an electronic musical instrument. She was the sister of pianist Nadia Reisenberg."
     },
     {
       "id": "03-09-1908-a7588428",
@@ -1286,7 +1402,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Football Club Internazionale Milano, widely referred to in Italian as Internazionale or simply Inter, and commonly known as Inter Milan in English-speaking countries, is an Italian professional football club based in Milan, Lombardy. Inter is the only team to have an unbroken presence in the top division of Italian football, currently Serie A, since its debut in 1909, having never been relegated to Serie B. Since 1947, Inter has shared the San Siro stadium, the largest stadium in Italy, with AC Milan, with whom it contests the long-standing Derby della Madonnina, one of the most widely followed rivalries in world football.\n\nThe club was founded on 9 March 1908 after a split within the Milan Foot-Ball and Cricket Club (now AC Milan), and won its first championship in 1910. Since its formation, the club has won 39 domestic trophies, including 21 league titles, 10 Coppa Italia, and 8 Supercoppa Italiana. From 2006 to 2010, the club won five successive league titles, equaling the all-time record at that time. It has won the European Cup/Champions League three times. Its latest win in 2010 completed an unprecedented Italian seasonal treble, with Inter also winning the Serie A title and the Coppa Italia in the same year. The club has also won three UEFA Cups, two Intercontinental Cups, and one FIFA Club World Cup."
     },
     {
       "id": "03-09-1895-cd29422b",
@@ -1307,7 +1425,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Leopold Ritter von Sacher-Masoch (27 January 1836 – 9 March 1895) was an Austrian nobleman, writer and journalist, who gained renown for his romantic stories of Galician life. The term masochism is derived from his name, invented by his contemporary, the Austrian psychiatrist Richard von Krafft-Ebing. Masoch did not approve of this use of his name.\n\nDuring his lifetime, Sacher-Masoch was well known as a man of letters, in particular a utopian thinker who espoused socialist and humanist ideals in his fiction and non-fiction. Most of his works remain untranslated into English."
     },
     {
       "id": "03-09-1892-0ca638fb",
@@ -1328,7 +1448,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Victoria Mary, Lady Nicolson, CH (née Sackville-West; 9 March 1892 – 2 June 1962), usually known as Vita Sackville-West, was an English author and garden designer.\n\nSackville-West was a successful novelist, poet and journalist, as well as a prolific letter writer and diarist. She published more than a dozen collections of poetry and 13 novels during her life. She was twice awarded the Hawthornden Prize for Imaginative Literature: in 1927 for her pastoral epic, The Land, and in 1933 for her Collected Poems. She was the inspiration for the protagonist of Orlando: A Biography, by her friend and lover Virginia Woolf.\n\nShe wrote a column in The Observer from 1946 to 1961 and is remembered for the celebrated garden at Sissinghurst in Kent, created with her husband, Sir Harold Nicolson."
     },
     {
       "id": "03-09-1891-012fdfc8",
@@ -1349,7 +1471,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "José Paciano Laurel y García (March 9, 1891 – November 6, 1959) was a Filipino politician, lawyer, and judge, who served as the president of the Second Philippine Republic from 1943 to 1945, which was a Japanese puppet state during World War II.\n\nLaurel was the runner-up in the 1949 Philippine presidential election. In the 1951 Philippine Senate election, he was elected to the Senate of the Philippines for the Nacionalista Party. He headed a mission to negotiate trade and other matters with the United States, which led to the Laurel–Langley Agreement of 1954.\n\nSince the administration of President Diosdado Macapagal (1961–1965), Laurel has been recognized by later administrations as a former president of the Philippines."
     },
     {
       "id": "03-09-1890-fff78ef3",
@@ -1370,7 +1494,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Vyacheslav Mikhaylovich Molotov (né Skryabin; 9 March [O.S. 25 February] 1890 – 8 November 1986) was a Soviet politician, diplomat, and revolutionary. He was one of the most prominent figures in the Soviet government during the rule of his benefactor, Joseph Stalin. In addition to serving as Chairman of the Council of People's Commissars from 1930 to 1941, he held office as Minister of Foreign Affairs from 1939 to 1949 and again from 1953 to 1956. The Molotov cocktail was named for him.\n\nAn Old Bolshevik, Molotov joined the Russian Social Democratic Labour Party in 1906 and was arrested and internally exiled twice before the October Revolution of 1917. He briefly headed the party's Secretariat before supporting Stalin's rise to power in the 1920s, becoming one of his closest associates. Molotov was made a full member of the Politburo in 1926 and premier in 1930, overseeing Stalin's agricultural collectivisation (and resulting famine) and his Great Purge. Following his appointment as Foreign Minister in 1939, he signed the Molotov–Ribbentrop Pact with Nazi Germany, which led to their joint occupation of Poland and the ensuing annexation of the Baltic states. During World War II, he became deputy chairman of the State Defence Committee as well as Stalin's main negotiator with the Allies."
     },
     {
       "id": "03-09-1883-6f8464a0",
@@ -1391,7 +1517,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "The demonstration of 9 March 1883 was an anarchist protest in Paris led by approximately 15,000 unemployed people, carpenters, and workers. Louise Michel, Émile Pouget and Émile Digeon, three notable figures of the anarchist movement, took part. Paule Mink also took part in it, charging the police with a revolver. In addition to causing serious disturbances in the French capital, and narrowly missing the Élysée Palace or the French Interior Ministry, the demonstration is known for Michel's action, where she displayed the black flag, making it a central symbol of the anarchist movement.\n\nFollowing the founding and development of anarchism, which a number of former Communards like Michel joined, this ideology and movement influenced and was joined by a number of workers and artisans, such as carpenters. As the repression against the movement intensified, the Chambre syndicale des menuisiers du bâtiment ('Carpenters' Union of the Building Industry') called for a large demonstration at Les Invalides against poverty and hunger.\n\nThe French authorities were alarmed by the situation and deployed a significant police presence around Les Invalides, which managed to push back the demonstrators and prevent them from entering the square."
     },
     {
       "id": "03-09-1862-453d3f5c",
@@ -1412,7 +1540,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "03-09-1851-f9a71ab9",
@@ -1433,7 +1563,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Hans Christian Ørsted (14 August 1777 – 9 March 1851), sometimes transliterated as Oersted (UR-sted), was a Danish chemist and physicist who discovered that electric currents create magnetic fields. This phenomenon is known as Oersted's law. He also discovered aluminium, a chemical element.\n\nA leader of the Danish Golden Age, Ørsted was a close friend of Hans Christian Andersen and the brother of politician and jurist Anders Sandøe Ørsted, who served as Prime Minister of Denmark from 1853 to 1854."
     },
     {
       "id": "03-09-1847-26e94eb4",
@@ -1454,7 +1586,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The Mexican–American War, also known in the United States as the Mexican War and in Mexico as the United States intervention in Mexico, (April 25, 1846 – February 2, 1848) was an invasion of Mexico by the United States. It followed the 1845 American annexation of Texas, which Mexico still considered its territory because it refused to recognize the Treaties of Velasco, signed by President Antonio López de Santa Anna after he was captured by the Texian Army during the 1836 Texas Revolution. The Republic of Texas was de facto an independent country, but most of its Anglo-American citizens who had moved from the United States to Texas after 1822 wanted to be annexed by the United States.\n\nSectional politics over slavery in the United States had previously prevented annexation because Texas would have been admitted as a slave state, upsetting the balance of power between Northern free states and Southern slave states. In the 1844 United States presidential election, Democrat James K. Polk was elected on a platform of expanding U.S. territory to Oregon, California (also Mexican territory), and Texas by any means, with the 1845 annexation of Texas furthering that goal. However, the boundary between Texas and Mexico was disputed, with the Republic of Texas and the U.S. asserting it to be the Rio Grande and Mexico claiming it to be the more northerly Nueces River."
     },
     {
       "id": "03-09-1847-640a5fd6",
@@ -1475,7 +1609,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Martin Pierre Marsick (1847–1924), was a Belgian violinist, organist, singer, composer and teacher. Marsick was the owner of the Marsick Stradivarius."
     },
     {
       "id": "03-09-1842-1f8a4629",
@@ -1496,7 +1632,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Rancho San Francisco was a land grant in present-day northwestern Los Angeles County and eastern Ventura County, California. It was a grant of 48,612 acres (19,673 ha) by Governor Juan B. Alvarado to Antonio del Valle, a Mexican army officer, in recognition for his service to Alta California. It is not related to the city of San Francisco.\n\nThe rancho is the location of the first popularly known finding of gold in the Southern California area in 1842, in Placerita Canyon. Much of the present day city of Santa Clarita lies within the boundary of what was Rancho San Francisco. The adobe headquarters of the rancho, and the site of the gold find (known today as the \"Oak of the Golden Dream\"), are designated California Historical Landmarks. The rancho included portions of the San Gabriel, Santa Susana, Topatopa, and Sierra Pelona Mountain ranges."
     },
     {
       "id": "03-09-1842-e92373ac",
@@ -1517,7 +1655,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Giuseppe Fortunino Francesco Verdi (VAIR-dee; 9 or 10 October 1813 – 27 January 1901) was an Italian composer best known for his operas. He was born near Busseto, a small town in the modern province of Parma, to a family of moderate means, receiving a musical education with the help of a local patron named Antonio Barezzi.\n\nVerdi came to dominate the Italian opera scene after the era of Gioachino Rossini, Vincenzo Bellini, and Gaetano Donizetti, whose works significantly influenced him. He was also strongly influenced by the French Grand opera style, particularly Giacomo Meyerbeer and Gaspare Spontini.\n\nIn his early operas, Verdi demonstrated sympathy with the Risorgimento movement which sought the unification of Italy. He also served briefly as an elected politician. The chorus \"Va, pensiero\" from his early opera Nabucco (1842), and similar choruses in later operas, were much in the spirit of the unification movement, and the composer himself became esteemed as a representative of these ideals. Macbeth (1847) has been called his first masterpiece."
     },
     {
       "id": "03-09-1841-4feeef75",
@@ -1538,7 +1678,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Supreme Court of the United States (SCOTUS) is the highest court in the federal judiciary of the United States. It has ultimate appellate jurisdiction over all U.S. federal court cases, and over state court cases that turn on questions of U.S. constitutional or federal law. It also has original jurisdiction over a narrow range of cases, specifically \"all Cases affecting Ambassadors, other public Ministers and Consuls, and those in which a State shall be Party\". In 1803, the court asserted the power of judicial review, the ability to invalidate a statute for violating a provision of the Constitution. It is also able to strike down presidential directives for violating either the Constitution or statutory law.\n\nUnder Article Three of the United States Constitution, the composition and procedures of the Supreme Court were originally established by the 1st Congress through the Judiciary Act of 1789. As currently constituted the court consists of nine justices—the chief justice of the United States and eight associate justices—who meet at the Supreme Court Building in Washington, D.C. Justices have lifetime tenure, meaning they remain on the court until they die, retire, resign, or are impeached and removed from office. When a vacancy occurs, the president, with the advice and consent of the Senate, appoints a new justice."
     },
     {
       "id": "03-09-1831-2d4c808c",
@@ -1559,7 +1701,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Friedrich Maximilian von Klinger (17 February 1752 – 9 March 1831) was a German dramatist and novelist. His play Sturm und Drang (1776) gave its name to the Sturm und Drang artistic epoch. He was a childhood friend of Johann Wolfgang von Goethe and is often closely associated with Jakob Michael Reinhold Lenz. Klinger worked as a playwright for the Seylersche Schauspiel-Gesellschaft for two years, but eventually left the Kingdom of Prussia to become a General in the Imperial Russian Army."
     },
     {
       "id": "03-09-1825-0caa9f7a",
@@ -1580,7 +1724,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Anna Laetitia Barbauld (, by herself possibly, as in French, née Aikin; 20 June 1743 – 9 March 1825) was a prominent English poet, essayist, literary critic, editor, and author of children's literature. A prominent member of the Blue Stockings Society and a \"woman of letters\" who published in multiple genres, Barbauld had a successful writing career that spanned more than half a century.\n\nShe was a noted teacher at the Palgrave Academy and an innovative writer of works for children. Her primers provided a model for more than a century. Her essays showed it was possible for a woman to be engaged in the public sphere; other women authors such as Elizabeth Benger emulated her. Barbauld's literary career spanned numerous periods in British literary history: her work promoted the values of the enlightenment and of sensibility, while her poetry made a founding contribution to the development of British Romanticism. Barbauld was also a literary critic. Her anthology of 18th-century novels helped to establish the canon as it is known today.\n\nThe publication of Eighteen Hundred and Eleven in 1812, which criticised Britain's participation in the Napoleonic Wars, received negative reviews after which she continued to write poetry but not publish in the public sphere."
     },
     {
       "id": "03-09-1824-b9c7e301",
@@ -1601,7 +1747,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Amasa Leland Stanford (March 9, 1824 – June 21, 1893) was an American attorney, industrialist, philanthropist, and Republican Party politician from Watervliet, New York. He served as the eighth governor of California from 1862 to 1863 and represented the state in the United States Senate from 1885 until his death in 1893. Stanford and his wife Jane founded Stanford University, named after their late son.\n\nStanford became a successful merchant and wholesaler after migrating to California in 1852 during the gold rush; he built a business empire. Stanford was an influential executive of the Central Pacific Railroad and later of the Southern Pacific railroads from 1861 to 1890; these positions gave him tremendous power in the Western United States which left a lasting impact on California.\n\nStanford also played a significant role as a shareholder and executive in the early history of Pacific Life and Wells Fargo. He was the first Republican governor of California. Stanford is widely considered a robber baron."
     },
     {
       "id": "03-09-1815-a44bf1f2",
@@ -1622,7 +1770,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Sir Francis Ronalds (21 February 1788 – 8 August 1873) was an English scientist and inventor, sometimes described as the first electrical engineer. He was knighted for creating the first working electric telegraph over a substantial distance. In 1816 he laid an 8-mile (13 km) length of iron wire between wooden frames in his mother's garden and sent pulses using electrostatic generators. He also created the first electric clock in 1814."
     },
     {
       "id": "03-09-1811-5e804f8e",
@@ -1643,7 +1793,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Manuel José Joaquín del Corazón de Jesús Belgrano (3 June 1770 – 20 June 1820), usually referred to as Manuel Belgrano, was an Argentine public servant, economist, lawyer, politician, journalist, and military leader. He took part in the Argentine Wars of Independence and designed what became the flag of Argentina. Argentines regard him as one of the main Founding Fathers of the country. He was also a supporter of free trade.\n\nBelgrano was born in Buenos Aires, the fourth child of Italian businessman Domingo Belgrano y Peri and of María Josefa González Casero. He came into contact with the ideas of the Age of Enlightenment while at university in Spain around the time of the 1789 French Revolution. In 1794 he returned to the Viceroyalty of the Río de la Plata, where he became a notable member of the criollo population of Buenos Aires; he tried to promote some of the new political and economic ideals, but found severe resistance from local peninsulares. This rejection led him to work towards greater autonomy for his country from the Spanish colonial regime. At first he unsuccessfully promoted the aspirations of Carlota Joaquina to become a regent ruler for the Viceroyalty during the period when the French imprisoned the Spanish King Ferdinand VII during the Peninsular War (1807–1814)."
     },
     {
       "id": "03-09-1796-2c3e6b76",
@@ -1664,7 +1816,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Napoleon Bonaparte (born Napoleone di Buonaparte; 15 August 1769 – 5 May 1821) was Emperor of the French from 18 May 1804 until his first abdication in 1814, with a brief restoration during the Hundred Days in 1815. He rose to prominence as a general during the French Revolution and led a series of military campaigns across Europe and the Middle East during the French Revolutionary and Napoleonic Wars. As a statesman, he implemented numerous legal and administrative reforms in France and Europe.\n\nBorn on the island of Corsica to a family of Italian origin, Napoleon moved to mainland France in 1779 and was commissioned as an officer in the French Royal Army in 1785. He supported the French Revolution in 1789 and promoted its cause in Corsica. He rose rapidly through the ranks after winning the siege of Toulon in 1793 and defeating royalist insurgents in Paris on 13 Vendémiaire in 1795. In 1796 he commanded a military campaign against the Austrians and their Italian allies in the War of the First Coalition, scoring decisive victories and becoming a national hero. He led an invasion of Egypt and Syria in 1798, which served as a springboard for his rise to political power. In November 1799 Napoleon engineered the Coup of 18 Brumaire against the French Directory and became First Consul of the Republic."
     },
     {
       "id": "03-09-1776-aa2f9742",
@@ -1685,7 +1839,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Adam Smith (baptised 16 June [O.S. 5 June] 1723 – 17 July 1790) was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment. Seen by many as the \"father of economics\", or the \"father of capitalism\", he is primarily known for two classic works: The Theory of Moral Sentiments (1759) and An Inquiry into the Nature and Causes of the Wealth of Nations (1776). The latter, often abbreviated as The Wealth of Nations, is regarded as his magnum opus, marking the inception of modern economic scholarship as a comprehensive system and an academic discipline. Smith refuses to explain the distribution of wealth and power in terms of divine will and instead appeals to natural, political, social, economic, legal, environmental and technological factors, as well as the interactions among them. The work is notable for its contribution to economic theory, particularly in its exposition of the concept of absolute advantage.\n\nBorn in Kirkcaldy, Fife, he studied social philosophy at the University of Glasgow and at the University of Oxford, where he was one of the only students to benefit from scholarships set up by John Snell. Following his graduation, he delivered a successful series of public lectures at the University of Edinburgh, that met with acclaim."
     },
     {
       "id": "03-09-1765-0e609736",
@@ -1706,7 +1862,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "François-Marie Arouet (21 November 1694 – 30 May 1778), known by his pen name Voltaire (, US also), was a French Enlightenment writer, philosopher (philosophe), satirist, and historian. Famous for his wit and his criticisms of the Catholic Church and slavery, Voltaire was an advocate of freedom of speech, freedom of religion, and separation of church and state.\n\nVoltaire produced works in almost every literary form, including plays, poems, novels, essays, histories, and scientific expositions. He wrote more than 20,000 letters and 2,000 books and pamphlets. Voltaire was one of the first authors to become renowned and commercially successful internationally. He was an outspoken advocate of civil liberties and was at constant risk from the strict censorship laws of the Catholic French monarchy. His polemics satirized intolerance and religious dogma, as well as the French institutions of his day. His best-known work and magnum opus, Candide, is a novella that comments on, criticizes, and ridicules many events, thinkers and philosophies of his time, most notably Gottfried Leibniz and his belief that our world is of necessity the \"best of all possible worlds\"."
     },
     {
       "id": "03-09-1758-e29c3ac8",
@@ -1727,7 +1885,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Franz Joseph Gall or Franz Josef Gall (German: [gal]; 9 March 1758 – 22 August 1828) was a German neuroanatomist, physiologist, and pioneer in the study of the localization of mental functions in the brain.\n\nClaimed as the founder of the pseudoscience of phrenology, Gall was an early and important researcher in his fields. His contributions to the field of neuropsychology were controversial at the time and are now widely referred to as pseudoscience. However, Gall's study of phrenology helped establish psychology, contributed to the emergence of the naturalistic approach to the study of man, and played an important part in the development of evolutionist theories, anthropology, and sociology."
     },
     {
       "id": "03-09-1749-752dab69",
@@ -1748,7 +1908,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Honoré Gabriel Riqueti, Count of Mirabeau (French: [miʁabo]; 9 March 1749 – 2 April 1791), known simply as Mirabeau, was a French writer, orator, and statesman, and a prominent figure of the early stages of the French Revolution.\n\nA member of the nobility, Mirabeau had been involved in numerous scandals that had left his reputation in ruins. Well-known for his oratory skills, Mirabeau quickly rose to the top of the French political hierarchy following his election to the Estates-General in 1789, and was recognized as a leader of the newly organized National Assembly. Among the revolutionaries, Mirabeau was an advocate of the moderate position of constitutional monarchy modelled after that of Great Britain. He was also a leading member of the Jacobin Club.\n\nMirabeau died of pericarditis in 1791 and was regarded as a national hero and a father of the Revolution. He received a grand burial and was the first to be interred at the Panthéon. During the 1792 trial of Louis XVI, the discovery that Mirabeau had secretly been in the pay of the king brought him into posthumous disgrace, and two years later his remains were removed from the Panthéon. Historians are split on whether Mirabeau was a great leader who almost saved the nation from the Terror, a venal demagogue lacking political or moral values, or a traitor in the pay of the enemy."
     },
     {
       "id": "03-09-1709-9db553e2",
@@ -1769,7 +1931,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Ralph Montagu, 1st Duke of Montagu (24 December 1638 – 9 March 1709) was an English courtier, diplomat and politician."
     },
     {
       "id": "03-09-1701-b210e5b6",
@@ -1790,7 +1954,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Guarded Domains of Iran, commonly called Safavid Iran, Safavid Persia, Safavid State or the Safavid Empire, was one of the largest and longest-lasting Iranian empires. It was ruled by the Safavid dynasty from 1501 to 1736, though some historians date its fall to 1722, when Isfahan fell to the Afghans. It is often considered the beginning of modern Iranian history, as well as one of the gunpowder empires. At their height, they controlled all of what is now Iran, Azerbaijan, Armenia, eastern Georgia, parts of the North Caucasus including Russia, and Iraq, as well as parts of Turkey, Syria, Pakistan, Afghanistan, Turkmenistan, and Uzbekistan. Shah Ismail I established Twelver Shi'ism as the official religion of the empire, marking one of the most important turning points in the history of Islam.\n\nA dynasty rooted in the Safavid order, a dervish order of Sufism, founded by sheikhs of native Iranian (possibly Kurdish) origin, it was not only Persian-speaking, but also Turkic-speaking and Turkified. From their base in Ardabil, the Safavids established control over parts of Greater Iran and reasserted the Iranian identity of the region, thus becoming the first native dynasty since the Buyids to establish a national state officially known as Iran."
     },
     {
       "id": "03-09-1661-06874155",
@@ -1811,7 +1977,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Jules Mazarin (born Giulio Raimondo Mazzarino or Mazarini; 14 July 1602 – 9 March 1661), from 1641 known as Cardinal Mazarin, was an Italian Catholic prelate, diplomat and statesman who served as the chief minister to the Kings of France Louis XIII and Louis XIV from 1642 to his death. He was made a cardinal in 1641.\n\nAfter serving as a papal diplomat for Pope Urban VIII, Mazarin offered his diplomatic services to Cardinal Richelieu and moved to Paris in 1640. After the death of Richelieu in 1642, Mazarin took his place as first minister of Louis XIII, and then of Louis XIV, when he succeeded to the throne in 1643. Mazarin acted as the head of the government for Anne of Austria, the regent for the young Louis XIV, and was also responsible for the king's education until he came of age. The first years of Mazarin in office were marked by military victories in the Thirty Years' War, which he used to make France the main European power and establish the Peace of Westphalia (1646–1648). A major uprising against Anne of Austria and Mazarin, called the Fronde and led by the nobles of the Parlement of Paris, broke out in Paris in 1648, followed by a second Fronde, led by Louis, Grand Condé, who had turned from his chief ally to his chief enemy. Mazarin took Anne of Austria and Louis XIV out of Paris and then shifted his base to Germany for a time."
     },
     {
       "id": "03-09-1649-023f9f44",
@@ -1832,7 +2000,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Henry Rich, 1st Earl of Holland (baptised 15 August 1590, died 9 March 1649), was an English courtier and politician executed by Parliament after being captured fighting for the Royalists during the Second English Civil War. Younger brother of Robert Rich, 2nd Earl of Warwick, a Puritan activist and commander of the Parliamentarian navy during the Wars of the Three Kingdoms, Henry was better known as an \"extravagant, decorative, quarrelsome and highly successful courtier\".\n\nA close friend of Charles I and his favourite the Duke of Buckingham, Rich performed various diplomatic errands, including negotiations for Charles' marriage to Henrietta Maria of France in 1625. He took part in the unsuccessful attack on Saint-Martin-de-Ré in 1627 and held a number of important positions at court during the 1630s. When the First English Civil War began in August 1642, Rich remained in London rather than joining the Royalists, but like other moderates became disillusioned with the war. He defected in July 1643 after failing to persuade his cousin and commander-in-chief of the Parliamentarian army, Robert Devereux, 3rd Earl of Essex, to negotiate peace terms.\n\nWhen Charles agreed a truce with the Catholic Confederation in September 1643, Rich returned to London and narrowly escaped being tried for treason."
     },
     {
       "id": "03-09-1649-58aef33e",
@@ -1853,7 +2023,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "James Hamilton, 1st Duke of Hamilton (19 June 1606 – 9 March 1649), known as the 3rd Marquess of Hamilton from March 1625 until April 1643, was a Scottish nobleman and influential political and military leader during the Thirty Years' War and the Wars of the Three Kingdoms."
     },
     {
       "id": "03-09-1568-2381dc8a",
@@ -1874,7 +2046,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Aloysius de Gonzaga, SJ (Italian: Luigi Gonzaga; 9 March 1568 – 21 June 1591) was an Italian aristocrat who became a member of the Society of Jesus. While still a student at the Roman College, he died as a result of caring for the victims of a serious epidemic. He was beatified in 1605 and canonized in 1726."
     },
     {
       "id": "03-09-1534-5cbee61b",
@@ -1895,7 +2069,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "José de Anchieta y Díaz de Clavijo, SJ (Joseph of Anchieta; 19 March 1534 – 9 June 1597) was a Spanish missionary to the Portuguese colony of Brazil in the second half of the 16th century. A highly influential figure in Brazil's history in the first century after its European discovery, Anchieta was one of the founders of São Paulo in 1554 and of Rio de Janeiro in 1565. He is the first playwright, the first grammarian and the first poet born in the Canary Islands, and is considered the father of Brazilian literature.\n\nAnchieta took part in the religious instruction, evangelization, and conversion to the Catholic faith of the Indigenous population. His efforts along with those of another Jesuit missionary, Manuel da Nóbrega, at Indigenous pacification were crucial to the establishment of stable colonial settlements in the colony.\n\nWith his book Arte de gramática da língua mais usada na costa do Brasil (1595), Anchieta became the first person to provide an orthography to Old Tupi, the language most commonly spoken along the coast of Brazil."
     },
     {
       "id": "03-09-1500-06d16184",
@@ -1916,7 +2092,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Pedro Álvares Cabral (born Pedro Álvares de Gouveia; c. 1467 or 1468 – c. 1520) was a Portuguese nobleman, colonizer, military commander, navigator and explorer regarded as the European discoverer of Brazil. He was the first human in history to ever be on four continents, uniting all of them in his famous voyage of 1500, where he also conducted the first substantial exploration of the northeast coast of South America and claimed it for Portugal. While details of Cabral's early life remain unclear, it is known that he came from a minor noble family and received a good education. He was appointed to head an expedition to India in 1500, following Vasco da Gama's newly opened route around Africa. The undertaking had the aim of returning with valuable spices and of establishing trade relations in India—bypassing the monopoly on the spice trade then in the hands of Arab, Turkish and Italian merchants. Although the previous expedition of Vasco da Gama to India, on its sea route, had recorded signs of land west of the southern Atlantic Ocean (in 1497), Cabral led the first known expedition to have touched four continents: Europe, Africa, South America, and Asia.\n\nHis fleet of 13 ships sailed far into the western Atlantic Ocean, perhaps intentionally, and made landfall (April 1500) on what he initially assumed to be a large island."
     },
     {
       "id": "03-09-1454-6c34c51a",
@@ -1937,7 +2115,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Amerigo Vespucci (9 March 1454 – 22 February 1512) was an Italian explorer and navigator from the Republic of Florence after whom the Americas are named.\n\nVespucci participated in at least two voyages of the Age of Discovery between 1497 and 1504, first on behalf of Spain (1499–1500) and then for Portugal (1501–1502). In 1503 and 1505, two booklets were published under his name containing colourful descriptions of these explorations and other voyages. Both publications were extremely popular and widely read throughout much of Europe. Historians still dispute the authorship and veracity of these accounts, but they were instrumental in raising awareness of the discoveries and enhancing the reputation of Vespucci as an explorer and navigator.\n\nVespucci claimed to have understood in 1501 that Brazil was part of a fourth continent unknown to Europeans, which he called the \"New World\" (Mundus Novus). The claim inspired cartographer Martin Waldseemüller to recognize Vespucci's accomplishments in 1507 by applying the Latinized form \"America\" to a map showing the New World. Other cartographers followed suit, securing the tradition of marking the name \"America\" on maps of the newly discovered continents. It is unknown whether Vespucci was ever aware of these honours."
     },
     {
       "id": "03-09-1230-6e8f138c",
@@ -1958,7 +2138,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Bulgaria, officially the Republic of Bulgaria, is a country in Southeastern Europe. It is situated on the eastern portion of the Balkans directly south of the Danube river and west of the Black Sea. Bulgaria is bordered by Greece and Turkey to the south, Serbia and North Macedonia to the west, and Romania across the Danube river to the north. It covers a territory of 110,994 square kilometres (42,855 sq mi), making it the tenth largest within the European Union and the sixteenth-largest country in Europe by area. Sofia is the nation's capital and largest city; other major cities include Plovdiv, Varna, and Burgas.\n\nOne of the earliest societies in the lands of modern-day Bulgaria was the Karanovo culture (6,500 BC). In the 6th to 3rd century BC, the region was a battleground for ancient Thracians, Persians, Celts, and Macedonians; stability came when the Roman Empire conquered the region in AD 45. After the Roman state splintered, tribal invasions in the region resumed. Around the 6th century, these territories were settled by the early Slavs. The Bulgars, led by Asparuh, attacked from the lands of Old Great Bulgaria and then permanently invaded the Balkans in the late 7th century. They established the First Bulgarian Empire, recognised by treaty in 681 AD by the Byzantine Empire."
     },
     {
       "id": "03-09-1226-d065d184",
@@ -1979,7 +2161,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "The Anushtegin dynasty or Anushteginids (English:, Persian: خاندان انوشتکین), also known as the Khwarazmian dynasty (Persian: خوارزمشاهیان) was a Sunni Muslim dynasty of Turkic mamluk origin from the Bekdili clan of the Oghuz Turks. The Anushteginid dynasty ruled the Khwarazmian Empire, consisting in large parts of present-day Central Asia, Afghanistan and Iran in the approximate period of 1077 to 1231, first as vassals of the Seljuks and the Qara Khitai (Western Liao), and later as independent rulers, up until the Mongol conquest of the Khwarazmian Empire in the 13th century.\n\nThe dynasty was founded by commander Anushtegin Gharchai, a former Turkic slave of the Seljuq sultans, who was appointed as governor of Khwarazm. His son, Qutb ad-Din Muhammad I, became the first hereditary Shah of Khwarazm. Anush Tigin may have belonged to either the Begdili tribe of the Oghuz Turks or to Chigil, Khalaj, Qipchaq, Qangly, or Uyghurs."
     },
     {
       "id": "03-09-1202-e2368b88",
@@ -2000,7 +2184,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Sverre Sigurdsson (c. 1145/1151 – 9 March 1202) was the king of Norway from 1184 to 1202. Many consider him one of the most important rulers in Norwegian history. He assumed power as the leader of the rebel party known as the Birkebeiner in 1177, during their struggle against King Magnus Erlingsson. After Magnus fell at the Battle of Fimreite in 1184, Sverre ruled as sole king of Norway. Differences with the Church, however, led to his excommunication in 1194. Another civil war began against the church-supported Baglers, which lasted beyond Sverre's death in 1202.\n\nThe most important historical source on Sverre's life is his biography, the Sverris saga, in part written while Sverre was alive. This saga is likely biased, since the foreword states that part of it was written under Sverre's direct sponsorship. Correspondence between the Pope and the Norwegian bishops can be used as an alternate source when it comes to church affairs. The saga and the letters mostly agree about the hard facts.\n\nSupposedly, King Sverre was short, so he usually directed his troops from horseback during battles. This contrasts greatly to the traditional Norse warrior ideals where the king was expected to lead his men from the front of the battle line. Sverre was a talented improviser, both in political and military life."
     },
     {
       "id": "03-09-1044-1de1bef9",
@@ -2021,7 +2207,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Constantinople, the modern Istanbul, was the capital of the Roman Empire and Byzantine Empire from 330 until its takeover by the Ottoman Empire in 1453. After this, it continued to function as the Ottoman capital until the abolition of the Ottoman sultanate in 1922. It was located at the core of the modern city of Istanbul, on a peninsula at the southeastern tip of Thrace in Europe; with the Bosporus strait and the ancient cities of Chalcedon and Chrysopolis in Bithynia, Anatolia (Asia Minor) to the east; the Golden Horn and the citadel of Galata (Pera) to the north; the Sea of Marmara to the south; and the Princes' Islands to the southeast.\n\nConstantinople was founded on the site of the existing city of Byzantium in 324, during the reign of Constantine the Great, initially as Nova Roma (\"New Rome\"). In 330 it became the new eastern capital of the Roman Empire, and remained as the sole capital of the empire after the western parts were lost in the 5th century. The ascendancy of Constantinople marks the empire's \"Byzantine\" era.\n\nFrom the mid-5th century to the early 13th century, Constantinople was the largest and wealthiest city in Europe. The city became famous for its architectural masterpieces, such as Hagia Sophia (a cathedral), the Imperial Palace of the emperors, the Hippodrome, the Golden Gate of the Land Walls, and opulent aristocratic palaces."
     },
     {
       "id": "03-09-1009-29f7d181",
@@ -2042,7 +2230,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Lithuania, officially the Republic of Lithuania, is a country in the Baltic region of Europe. It is one of three Baltic states and lies on the eastern shore of the Baltic Sea, bordered by Latvia to the north, Belarus to the east and south, Poland to the south, and the Russian semi-exclave of Kaliningrad Oblast to the southwest, with a maritime border with Sweden to the west. Lithuania covers an area of 65,300 km2 (25,200 sq mi), and has a population of 2.9 million. Its capital and largest city is Vilnius; other major cities include Kaunas, Klaipėda, Šiauliai and Panevėžys. Lithuanians are the titular nation, belong to the ethnolinguistic group of Balts, and speak Lithuanian.\n\nFor millennia, the southeastern shores of the Baltic Sea were inhabited by various Baltic tribes. In the 1230s, Lithuanian lands were united for the first time by Mindaugas, who formed the Kingdom of Lithuania on 6 July 1253. Subsequent expansion and consolidation resulted in the Grand Duchy of Lithuania, which by the 14th century was the largest country in Europe. In 1386, the grand duchy entered into a de facto personal union with the Crown of the Kingdom of Poland. The two realms were united into the Polish-Lithuanian Commonwealth in 1569, forming one of the largest and most prosperous states in Europe."
     },
     {
       "id": "03-09--141-dc354c88",
@@ -2058,7 +2248,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "A posthumous name is an honorary name given mainly to revered dead people in East Asian culture. It is predominantly used in Asian countries such as China, Korea, Vietnam, Japan, Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Timor-Leste and Thailand. Reflecting on the person's accomplishments or reputation, the title is assigned after death and essentially replaces the name used during life. Although most posthumous names are given to royalty, some posthumous names are given to honor significant people without hereditary titles, such as courtiers or military generals.\n\nTo create a posthumous name, one or more adjectives are inserted before the deceased's title. The name of the state or domain of the owner may be added to avoid ambiguity."
     },
     {
       "id": "03-09-0-ba35c5e7",
@@ -2078,7 +2270,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Catherine of Bologna (Bolognese: Caterina de' Vigri; 8 September 1413 – 9 March 1463) was an Italian Poor Clare, writer, teacher, mystic, artist, and saint. The patron saint of artists and against temptations, she was venerated for nearly three centuries in her native Bologna before being formally canonized in 1712 by Pope Clement XI. Her feast day is 9 March."
     },
     {
       "id": "03-09-0-71af77c3",
@@ -2098,7 +2292,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "The Forty Martyrs of Sebaste or the Holy Forty (Katharevousa and Ancient Greek: Ἅγιοι Τεσσαράκοντα; Demotic: Άγιοι Σαράντα) were a group of Roman soldiers in the Legio XII Fulminata (Armed with Lightning) whose martyrdom in the year 320 AD for the Christian faith is recounted in traditional martyrologies.\n\nThey were killed near the city of Sebaste, in Lesser Armenia (present-day Sivas in Turkey), victims of the persecutions of Licinius who, after 316, persecuted the Christians of the East. The earliest account of their existence and martyrdom is given by Bishop Basil of Caesarea (370–379) in a homily he delivered on their feast day. The Feast of the Forty Martyrs is thus older than Basil himself, who eulogised them only fifty or sixty years after their deaths."
     },
     {
       "id": "03-09-0-07156df9",
@@ -2118,7 +2314,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Francesca Bussa de' Leoni (1384 – 9 March 1440), known as Frances of Rome (Italian: Francesca Romana; Latin: Francisca Rōmāna), was an Italian Catholic mystic, organizer of charitable services and a Benedictine oblate who founded a religious community of oblates, who share a common life without religious vows. She was canonized in 1608."
     },
     {
       "id": "03-09-0-7e9e2e0b",
@@ -2138,7 +2336,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Teachers' Day is a special day for the appreciation of teachers. It may include celebrations to honor them for their special contributions in a particular field area, or the community tone in education. This is one of the most celebrated days and the primary reason why countries celebrate this day on different dates, unlike many other International Days. For example, Argentina has commemorated Domingo Faustino Sarmiento's death on 11 September as Teachers' Day since 1915. In India, the birthday of the second president Sarvepalli Radhakrishnan, 5 September, is celebrated as Teachers' Day since 1962.\n\nMany countries celebrate their Teachers' Day on 5 October in conjunction with World Teachers' Day, which was established by UNESCO in 1994."
     }
   ]
 }

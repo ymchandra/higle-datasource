@@ -1,7 +1,7 @@
 {
   "date": "01-19",
   "display_date": "January 19",
-  "last_updated": "2026-11-24T11:20:15Z",
+  "last_updated": "2026-12-01T11:02:32Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -138,7 +138,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "ByteDance is a Chinese internet technology company based in Haidian, Beijing. Its associated variable interest entity, ByteDance Ltd, is incorporated in the Cayman Islands.\n\nZhang Yiming and Liang Rubo founded ByteDance in 2012 with a group of colleagues. The company developed the video-sharing app TikTok and its Chinese counterpart, Douyin, as well as the news platform Toutiao, the video-editing app CapCut, and the social media app Lemon8. It also develops generative AI models for Chinese and international markets.\n\nByteDance has attracted regulatory and media attention in several countries over security, surveillance, and censorship concerns."
     },
     {
       "id": "01-19-2024-aada8e49",
@@ -159,7 +161,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The Japan Aerospace Exploration Agency (JAXA) is the operator of the Japanese space program and Japan's national aeronautics research agency. It was formed in 2003 through the merger of the Institute of Space and Astronautical Science, the National Aerospace Laboratory of Japan, and the National Space Development Agency of Japan.\n\nJAXA has conducted missions including the SELENE lunar orbiter, the SLIM lunar lander and rovers, and the Hayabusa asteroid missions. Hayabusa returned samples from an asteroid in 2010, while Hayabusa2 deployed rovers on an asteroid surface. Akatsuki studied Venus from orbit between 2015 and 2024. IKAROS tested solar sail propulsion in interplanetary space. BepiColombo, launched jointly with the European Space Agency in 2018, is a mission to Mercury. Martian Moons eXploration was launched in October 2026 and is planned to return samples from Mars' moon, Phobos.\n\nJAXA operates the H3, a medium-lift launch vehicle, from Tanegashima Space Center and the Epsilon S, a small-lift launch vehicle, from Uchinoura Space Center. JAXA is one of five space agencies participating in the International Space Station (ISS) program. It developed Kibō, the station's largest module, and since 2009 has regularly resupplied the ISS using the HTV and later HTV-X cargo spacecraft."
     },
     {
       "id": "01-19-2015-4d1f8d58",
@@ -180,7 +184,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Ward Lamar Swingle (September 21, 1927 – January 19, 2015) was an American vocalist and jazz musician who founded The Swingle Singers in France in 1962."
     },
     {
       "id": "01-19-2014-efbfe012",
@@ -201,7 +207,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Azaria Alon (Hebrew: עזריה אלון; 15 November 1918 – 19 January 2014) was an Israel Prize-winning environmentalist, and a co-founder of the Society for the Protection of Nature in Israel (HaHevra LeHaganat HaTeva)."
     },
     {
       "id": "01-19-2014-c3df95d7",
@@ -222,7 +230,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Sir Christopher John Chataway (31 January 1931 – 19 January 2014) was a British middle- and long-distance runner, television news broadcaster and Conservative politician."
     },
     {
       "id": "01-19-2013-aaefafc0",
@@ -238,7 +248,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Toktamış Ateş (4 April 1944 – 19 January 2013) was a Turkish academic, political commentator, columnist and writer. He was professor of political sciences at Istanbul University."
     },
     {
       "id": "01-19-2012-9fc8a113",
@@ -254,7 +266,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "File sharing is the practice of distributing or providing access to digital media, such as computer programs, multimedia (audio, images and video), documents or electronic books. Common methods of storage, transmission and dispersion include removable media, centralized servers on computer networks, Internet-based hyperlinked documents, and the use of distributed peer-to-peer networking.\n\nFile sharing technologies, such as BitTorrent, are integral to modern media piracy, as well as the sharing of scientific data and other free content."
     },
     {
       "id": "01-19-2007-7219b2ac",
@@ -275,7 +289,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Snowkiting (with variants of kite skiing and kite snowboarding) is an outdoor winter sport in which a skier or snowboarder uses the power generated by a kite to propel them over snow or sometimes ice. With proper wind and terrain conditions, the kite can be used for jumps as well. The kite handling is similar to water-based kiteboarding. The kites used in snowboarding are identical or similar to the ones used on water, with a slight preference for foil kites, especially single skin foil kites. Since 2013, newly developed racing foil kites dominate speed races and expedition races, like Red Bull Ragnarok (held on the Norwegian Hardangervidda plateau) and the Vake mini-expedition race (held at Norway's most northern Varanger peninsula). Snowkiting differs from other alpine sports in that it is possible for the snowkiter to travel uphill and downhill with any wind direction. Like kiteboarding, snowkiting can be very hazardous and should be learned and practiced with care. Snowkiting has become more popular in places often associated with skiing and snowboarding, such as Russia, Canada, Iceland, France, Switzerland, Austria, Norway, Sweden, Finland and the Northern and Central United States. The sport has become more diverse as adventurers use kites to travel great distances and sports enthusiasts push the boundaries of freestyle, big air, speed and backcountry exploration."
     },
     {
       "id": "01-19-2007-f50ab722",
@@ -291,7 +307,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Hrant Dink (Armenian: Հրանդ Տինք; 15 September 1954 – 19 January 2007) was a Turkish-Armenian journalist, human rights activist, founder and editor-in-chief of Agos. As editor-in-chief of the bilingual Turkish-Armenian newspaper Agos, Dink was a prominent member of the Armenian minority in Turkey best known for advocating Turkish–Armenian reconciliation and human and minority rights in Turkey. He was often critical of both Turkey's denial of the Armenian genocide and of the Armenian diaspora's campaign for its international recognition. Dink was prosecuted three times for \"insulting Turkishness\", while receiving numerous death threats from Turkish nationalists.\n\nDink was assassinated in Istanbul on 19 January 2007 by Ogün Samast, a 17-year-old Turkish nationalist. Dink was shot three times in the head dying instantly. Photographs of the assassin flanked by smiling Turkish police and gendarmerie, posing with the killer side by side in front of the Turkish flag, surfaced. The photos sparked a scandal in Turkey, prompting a spate of investigations and the removal from office of those involved. Samast was later sentenced to 22 years in prison by a Turkish court. He was released on parole for \"good behaviour\" on 15 November 2023, after spending 16 years and 10 months in prison."
     },
     {
       "id": "01-19-2006-08ee6daf",
@@ -307,7 +325,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The Antonov An-24 (Russian/Ukrainian: Антонов Ан-24; NATO reporting name: Coke) is a 50-seat twin turboprop regional airliner designed in 1957 in the Soviet Union by the Antonov Design Bureau. Later variants saw other uses, such as military transport and aerial cartography. The aircraft was manufactured by the Kyiv, Irkutsk and Ulan-Ude Aviation Factories. It was license-produced in China as the early versions of the Xi'an Y-7.\n\nThe An-24 was the first of a future family of turboprops by Antonov. The first variant was the An-30, which came equipped with a cartographic configuration. It was then followed by the An-26, which was a more militarized version of the airliner. The final variant was the An-32, which was given more modernized equipment and powerful engines. The An-132 was the result of a joint venture between Antonov and Saudi Arabia's Taqnia to develop a modernized version of the An-24 family, but Taqnia left the project and the only prototype was destroyed, which led to the project being cancelled."
     },
     {
       "id": "01-19-2003-ecbd11f2",
@@ -328,7 +348,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Françoise Giroud, born Lea France Gourdji (21 September 1916 – 19 January 2003), was a French journalist, screenwriter, writer, and politician."
     },
     {
       "id": "01-19-2000-2e915025",
@@ -344,7 +366,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Amatu'l-Bahá Rúhíyyih Khánum (born Mary Sutherland Maxwell; 8 August 1910 – 19 January 2000) was an American-born Canadian Hand of the Cause of the Baháʼí Faith. She was the wife of Shoghi Effendi, who, in accordance with the Will and Testament of his grandfather ʻAbdu'l-Bahá, was appointed to the station of Guardian of the Bahá’í Faith. He became the Guardian of the Baháʼí Faith between 1921 and 1957. Appointed as a Hand of the Cause in 1952, her primary responsibility was to expand and protect the global Baháʼí community. In this capacity, she was among the leading Hands of the Cause who, following Effendi's death in 1957, took on the role of ensuring the transfer of the religion's supreme legal authority to the Universal House of Justice, which has governed out of Haifa, Israel, since 1963.\n\nKhánum was born to Canadian architect William Sutherland Maxwell and American spiritualist Mary Ellis Bolles, both Christians who later became Baháʼís. As an adolescent, she embarked on two pilgrimages to Haifa's Baháʼí World Centre, where she first met Effendi, whom she would marry in 1937. Since Effendi died without having any children, she was regarded by many Baháʼís as the last remaining link to his great-grandfather Baháʼu'lláh, who founded the Baháʼí Faith in Iran and the Ottoman Empire in the 19th century."
     },
     {
       "id": "01-19-2000-3eeeb8b3",
@@ -360,7 +384,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Benedetto \"Bettino\" Craxi (24 February 1934 – 19 January 2000) was an Italian politician and statesman, leader of the Italian Socialist Party (PSI) from 1976 to 1993, and the 45th prime minister of Italy from 1983 to 1987. He was the first PSI member to become prime minister and the second from a socialist party to hold the office. He led the fourth-longest government in the Italian Republic and he is considered one of the most influential politicians of Italy.\n\nCraxi was involved in investigations conducted by Mani pulite judges in Milan, eventually being convicted for political corruption and illicit financing of the PSI. He always rejected the charges of corruption while admitting to the illegal funding that permitted costly political activity, the PSI being less financially powerful than the two larger parties, Christian Democracy (DC) and the Italian Communist Party (PCI). Craxi's government and party were also supported by future prime minister Silvio Berlusconi, a media magnate and personal friend of Craxi.\n\nCraxi maintained strong links with many leaders of the Western European left, including François Mitterrand, Felipe González, Andreas Papandreou, and Mário Soares, and was one of the main representatives of Western European socialism."
     },
     {
       "id": "01-19-2000-c3ce0f1f",
@@ -381,7 +407,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Hedy Lamarr (born Hedwig Eva Maria Kiesler; November 9, 1914 – January 19, 2000) was an Austrian and American actress and inventor. Regarded as a successful film star, she also co-invented a radio guidance system during World War II.\n\nAfter a brief early film career in Czechoslovakia, including the controversial erotic romantic drama Ecstasy (1933), she fled from her first husband, Friedrich Mandl, and secretly moved to Paris. Traveling to London, she met Louis B. Mayer, who offered her a film contract in Hollywood. Lamarr became a film star with her performance in the romantic drama Algiers (1938). She achieved further success with the Western Boom Town (1940) and the drama White Cargo (1942). Lamarr's most successful film was the religious epic Samson and Delilah (1949). She also acted on television before the release of her final film in 1958. She was honored with a star on the Hollywood Walk of Fame in 1960.\n\nAt the beginning of World War II, along with composer George Antheil, Lamarr co-invented a radio guidance system for Allied torpedoes that used spread spectrum and frequency hopping technology to defeat the threat of radio jamming by the Axis powers. This approach, conceptualized as a \"Secret Communication System\", was intended to provide secure, jam-resistant communication for weapon guidance by spreading the signal across multiple frequencies."
     },
     {
       "id": "01-19-1997-bc4aec46",
@@ -402,7 +430,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Yasser Arafat (c. August 1929 – 11 November 2004), also popularly known by his kunya Abu Ammar, was a Palestinian political leader. He was chairman of the Palestine Liberation Organization (PLO) from 1969 to 2004, President of Palestine from 1989 to 2004 and President of the Palestinian Authority (PNA) from 1994 to 2004. Ideologically an Arab nationalist and a socialist, Arafat was a founding member of the Fatah political party, which he led from 1959 until 2004.\n\nArafat was born to Palestinian parents in Cairo, Egypt, where he spent most of his youth. He studied at the University of King Fuad I. While a student, he embraced Arab nationalist and anti-Zionist ideas. Opposed to the 1948 creation of the State of Israel, he fought alongside the Muslim Brotherhood during the 1948 Arab–Israeli War. Following the defeat of Arab forces, Arafat returned to Cairo and served as president of the General Union of Palestinian Students from 1952 to 1956.\n\nIn the latter part of the 1950s, Arafat co-founded Fatah, a paramilitary organization which sought Israel's replacement with a Palestinian state. Fatah operated within several Arab countries, from where it launched attacks on Israeli targets. In the latter part of the 1960s Arafat's profile grew; in 1967 he joined the Palestinian Liberation Organization (PLO) and in 1969 was elected chair of the Palestinian National Council (PNC)."
     },
     {
       "id": "01-19-1996-018b22a6",
@@ -423,7 +453,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "The North Cape oil spill took place on Friday, January 19, 1996, when the tank barge North Cape and the tug Scandia grounded on Moonstone Beach in South Kingstown, Rhode Island, after the tug caught fire in its engine room during a winter storm. An estimated 828,000 US gallons (3,130 m3) of home heating oil was spilled. Oil spread throughout a large area of Block Island Sound, including Trustom Pond National Wildlife Refuge, resulting in the closure of a 250-square-mile (650 km2) area of the sound for fishing.\n\nHundreds of oiled birds and large numbers of dead lobsters, surf clams, and starfish were recovered in the weeks following the spill. US federal and Rhode Island state governments undertook considerable work to clean up the spill and restore lost fishery stocks and coastal marine habitat. The North Cape oil spill is considered a significant legal precedent in that it was the first major oil spill in the continental U.S. after the passage of the Oil Pollution Act of 1990, resulting from the Exxon Valdez oil spill in Alaska on March 24, 1989."
     },
     {
       "id": "01-19-1995-b1546619",
@@ -444,7 +476,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Bristow Helicopters Flight 56C was a helicopter flight that flew between Aberdeen and the Brae Alpha oil rig in the North Sea. On 19 January 1995, the AS 332L Super Puma helicopter operating the route, registered G-TIGK and named Cullen, was struck by lightning. The flight was carrying 16 oil workers from Aberdeen to an oil platform at the Brae oilfield. All 18 people on board survived."
     },
     {
       "id": "01-19-1991-42a18ca1",
@@ -465,7 +499,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Gulf War was an armed conflict between Iraq and a 42-country coalition led by the United States in response to the Iraqi invasion of Kuwait on 2 August 1990. The coalition's efforts were carried out in two phases: Operation Desert Shield, which marked the military buildup in the Persian Gulf region from August 1990 to January 1991; and Operation Desert Storm, which began with the bombing campaign against Iraq on 17 January and continued until the liberation of Kuwait on 28 February.\n\nIraq's invasion of Kuwait was met with immediate international condemnation as well as unanimous resolutions by the UN Security Council, which demanded Iraq's immediate withdrawal on the day of the invasion and authorized a total embargo four days later. The ensuing assembly of the coalition involved the participation of 42 countries, making it the broadest military alliance since World War II, with its largest contributors being the US, Saudi Arabia, the United Kingdom, and Egypt.\n\nOn 29 November 1990, the Security Council issued an ultimatum empowering UN member states to use \"all necessary means\" to end the occupation of Kuwait if the country was not completely free of Iraqi forces by 15 January 1991. Two days after the deadline, on 17 January, the coalition began an aerial and naval bombardment of Iraq and Iraqi-occupied Kuwait, continuing this campaign for five weeks."
     },
     {
       "id": "01-19-1990-978b3015",
@@ -486,7 +522,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "The Exodus of Kashmiri Hindus, or Pandits, is their early-1990 migration, or flight, from the Muslim-majority Kashmir Valley in Indian-administered Kashmir following rising violence in an insurgency."
     },
     {
       "id": "01-19-1990-fc1d7ca6",
@@ -507,7 +545,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Richard Herbert Wehner (11 July 1906 – 19 January 1990) was a German politician. A former member of the Communist Party of Germany (KPD), he joined the Social Democratic Party of Germany (SPD) after World War II. He served as Federal Minister of Intra-German Relations from 1966 to 1969 and thereafter as chairman of the SPD parliamentary group in the Bundestag until 1983.\n\nDuring his tenure in the Bundestag from 1949 to 1983, Wehner became famous for his caustic rhetoric and heckling style, often hurling personal insults at MPs with whom he disagreed. He holds the record for official censures (77 by one count, 78 or 79 by others) handed down by the presiding officer."
     },
     {
       "id": "01-19-1988-e2f43696",
@@ -528,7 +568,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Trans-Colorado Airlines Flight 2286 was a scheduled domestic passenger flight from Denver, Colorado, United States, to Durango, Colorado, United States, operated for Continental Express by Trans-Colorado Airlines. On January 19, 1988, the Swearingen Metroliner crashed onto terrain near Bayfield, Colorado, while on approach to Durango-La Plata County Airport. Out of the 17 people on board, 9 were killed, including both crew members.\n\nThe National Transportation Safety Board (NTSB) investigation determined the most probable cause of the accident was the crew's failure to follow the proper descent profile, and that recent cocaine use by the captain was a contributing factor."
     },
     {
       "id": "01-19-1983-78844960",
@@ -549,7 +591,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Ham (July 1957 – January 19, 1983), a chimpanzee also known as Ham the Chimp and Ham the Astrochimp, was the first ape launched into space. On January 31, 1961, Ham flew a suborbital flight on the Mercury-Redstone 2 mission, part of the U.S. space program's Project Mercury.\n\nHam was known as \"No. 65\" before he safely returned to Earth. His name was likely in honor of the commander of Holloman Aeromedical Laboratory, Lieutenant Colonel Hamilton \"Ham\" Blackshear. It was also an acronym for the laboratory that prepared him for his historic mission, the Holloman Aerospace Medical Center, located at Holloman Air Force Base in New Mexico, southwest of Alamogordo."
     },
     {
       "id": "01-19-1981-edec3e04",
@@ -570,7 +614,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Iran hostage crisis (Persian: بحران گروگانگیری سفارت آمریکا) began on November 4, 1979, when 66 Americans, including diplomats and other civilian personnel, were taken hostage at the Embassy of the United States in Tehran, with 52 of them being held until the end of the crisis on January 20, 1981. The incident occurred after the Muslim Student Followers of the Imam's Line stormed and occupied the building in the months following the Iranian Revolution. With support from Ruhollah Khomeini, who had led the Iranian Revolution and would eventually establish the present-day Islamic Republic of Iran, the hostage-takers demanded that the United States extradite Iranian king Mohammad Reza Pahlavi, who had been granted asylum by the Carter administration for cancer treatment. Notable among the assailants were Hossein Dehghan (future Minister of Defense of Iran), Mohammad Ali Jafari (future Commander-in-Chief of the Islamic Revolutionary Guard Corps), and Mohammad Bagheri (future Chief of the General Staff of the Iranian Armed Forces). The hostage crisis contributed to a dramatic decline in Iran–United States relations. After 444 days, it came to an end with the signing of the Algiers Accords between the Iranian and American governments; Pahlavi had died in Cairo, Egypt, on July 27, 1980."
     },
     {
       "id": "01-19-1980-424ec3be",
@@ -591,7 +637,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "William Orville Douglas (October 16, 1898 – January 19, 1980) was an American jurist who served as an associate justice of the Supreme Court of the United States from 1939 to 1975. Douglas was known for his strong progressive and civil libertarian views and is often cited as the most liberal justice in the U.S. Supreme Court’s history. Nominated by President Franklin D. Roosevelt in 1939, Douglas was confirmed at the age of 40, becoming one of the youngest justices appointed to the court. He is the longest-serving U.S. Supreme Court justice in history, having served for 36 years and 209 days.\n\nAfter a childhood in which he moved frequently, Douglas attended Whitman College on a scholarship. He graduated from Columbia Law School in 1925 and joined the Yale Law School faculty. After serving as the third chairman of the Securities and Exchange Commission, Douglas was successfully nominated to the Supreme Court in 1939, succeeding Justice Louis Brandeis. He was among those seriously considered for the 1944 Democratic vice presidential nomination and was subject to an unsuccessful draft movement prior to the 1948 U.S. presidential election. Douglas served on the Court until his retirement in 1975 and was succeeded by John Paul Stevens. Douglas holds a number of records as a Supreme Court justice, including the most opinions."
     },
     {
       "id": "01-19-1978-4c088fe8",
@@ -612,7 +660,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Volkswagen Beetle, officially the Volkswagen Type 1, is a small family car produced by the German company Volkswagen from 1938 to 2003. A global cultural icon known for its bug-like design, the Beetle is widely regarded as one of the most influential cars of the 20th century. Its production period of 65 years is the longest for any single generation of automobile. With 21.5 million units produced over twenty locations worldwide, the Beetle is the best-selling car of a single platform in history and the second best-selling car nameplate of the 20th century.\n\nThe Beetle was conceived in the early 1930s, when the leader of Nazi Germany, Adolf Hitler, decided there was a need for a people's car—an inexpensive, simple, mass-produced car—to serve Germany's new road network, the Reichsautobahn. Engineer Ferdinand Porsche and his design team began developing and designing the car in the early 1930s, but the fundamental design concept can be attributed to Béla Barényi in 1925, predating Porsche's claims by almost ten years. The result was the Volkswagen Type 1 and the introduction of the Volkswagen brand. Volkswagen initially slated production for the late 1930s, but the outbreak of World War II in 1939 delayed production until the war ended in 1945."
     },
     {
       "id": "01-19-1977-e6c8fb8f",
@@ -633,7 +683,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Gerald Rudolph Ford Jr. (born Leslie Lynch King Jr.; July 14, 1913 – December 26, 2006) was the 38th president of the United States, serving from 1974 to 1977. He assumed the presidency after the resignation of Richard Nixon, under whom he served as the 40th vice president from 1973 to 1974 after the resignation of Spiro Agnew. A member of the Republican Party, Ford previously served in the United States House of Representatives from 1949 to 1973.\n\nFord was born in Omaha, Nebraska, and raised in Grand Rapids, Michigan. He attended the University of Michigan, where he also played for the university football team, winning two national championships, before eventually graduating from Yale Law School with a Bachelor of Laws. Afterward, he served in the U.S. Naval Reserve from 1942 to 1946. Ford was elected to the House of Representatives in 1948 from Michigan's 5th congressional district, and served in this capacity for nearly twenty-five years, the final eight of them as the House minority leader. During his career in the House, he was also part of the Warren Commission, which investigated the assassination of President John F. Kennedy. In December 1973, two months after the resignation of vice president Agnew, Ford was appointed to the vice presidency, becoming the first person appointed to become vice president under the terms of the twenty-fifth amendment."
     },
     {
       "id": "01-19-1969-c5d401f9",
@@ -654,7 +706,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Jan Palach (11 August 1948 – 19 January 1969) was a Czech student of history and political economics at Charles University in Prague. His self-immolation in 1969 at the age of 20 was a political protest against the Warsaw Pact invasion of Czechoslovakia in 1968 which brought an end to the Prague Spring."
     },
     {
       "id": "01-19-1960-ea8f56ab",
@@ -670,7 +724,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Scandinavian Airlines System Flight 871 was a scheduled flight from Copenhagen in Denmark to the Egyptian capital of Cairo, with several intermediate stops, operated by Scandinavian Airlines System. On 19 January 1960, the Sud Aviation Caravelle flying the service crashed while operating a leg between Yeşilköy Airport, Turkey and Esenboğa International Airport in Turkey. The flight was on approach but crashed 6 NM (11 km; 7 mi) from the airport, killing all 42 occupants on board. This was the first fatal crash of a Caravelle."
     },
     {
       "id": "01-19-1957-15aa6bd8",
@@ -691,7 +747,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Kenneth Davison McClintock-Hernández (born January 19, 1957) is a politician who served as the twenty-second Secretary of State of Puerto Rico, one of the four longest serving in that post. McClintock served as co-chair of Hillary Clinton’s National Hispanic Leadership Council in 2008, he co-chaired her successful Puerto Rico primary campaign that year and served as the Thirteenth President of the Senate of Puerto Rico until December 31, 2008. He chaired Luis Fortuño’s Incoming Committee on Government Transition in 2008 and the Outgoing Committee on Government Transition in 2012, the first Puerto Rican to serve in both capacities. He was sworn into office as secretary of state on January 2, 2009, by Chief Justice Federico Hernández Denton, fulfilling the role of lieutenant governor (first-in-line of succession) in the islands.\n\nHe was appointed by Governor Pedro Pierluisi as a member of the Civil Rights Commission (Puerto Rico) on February 8, 2024, a nomination pending Senate confirmation."
     },
     {
       "id": "01-19-1956-000ca2ab",
@@ -712,7 +770,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Carman Domenic Licciardello (January 19, 1956 – February 16, 2021), known professionally as Carman, was an American contemporary Christian music singer, television host and evangelist. He was nominated for four Grammys and sold over 10 million records.\n\nCarman's album Mission 3:16 (1998) peaked at number 94 on the Billboard 200 chart. His album No Plan B (2014) peaked at number 66 on the Billboard 200, and at number 3 on the Top Christian Albums charts.\n\nIn addition to music, Carman was a frequent host on the Trinity Broadcasting Network, most notably its flagship program Praise the Lord."
     },
     {
       "id": "01-19-1953-4be72083",
@@ -733,7 +793,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "I Love Lucy is an American sitcom that aired on CBS from October 15, 1951, to May 6, 1957, with 180 half-hour episodes across six seasons. The series starred Lucille Ball and her husband Desi Arnaz, along with Vivian Vance and William Frawley, and follows the life of Lucy Ricardo (Ball), a young, middle-class housewife living in New York City, who often concocts plans with her best friends and landlords, Ethel and Fred Mertz (Vance and Frawley), to appear alongside her bandleader husband, Ricky Ricardo (Arnaz), in his nightclub. Lucy is depicted trying numerous schemes to mingle with and be a part of show business. After the series ended in 1957, a modified version of the show continued for three more seasons, with 13 one-hour specials, which ran from 1957 to 1960. It was first known as The Lucille Ball–Desi Arnaz Show, and later, in reruns, as The Lucy–Desi Comedy Hour.\n\nI Love Lucy became the most-watched show in the United States in four of its six seasons and it was the first to end its run at the top of the Nielsen ratings. As of 2011, episodes of the show have been syndicated in dozens of languages across the world and remains popular with an American audience of 40 million each year. A colorized version of its Christmas episode attracted more than eight million viewers when CBS aired it in prime time in 2013, 62 years after the show premiered."
     },
     {
       "id": "01-19-1948-7b4d44ca",
@@ -754,7 +816,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Francis Joseph McKenna (born January 19, 1948) is a Canadian businessman and former politician and diplomat. He is currently Chair of Brookfield Corporation and Deputy Chairman of the Toronto-Dominion Bank. He served as Canadian Ambassador to the United States from 2005 to 2006. He served as the 27th premier of New Brunswick from 1987 to 1997, winning every seat in the province in his first election."
     },
     {
       "id": "01-19-1948-1508a22a",
@@ -775,7 +839,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Tony Garnier (13 August 1869 – 19 January 1948) was a noted French architect and city planner. He was most active in his home city of Lyon, where he notably designed the Halle Tony Garnier and Stade de Gerland. Garnier is considered one of the forerunners of 20th-century French architects."
     },
     {
       "id": "01-19-1946-aad7b4f5",
@@ -796,7 +862,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Douglas MacArthur (26 January 1880 – 5 April 1964) was an American general. He served with distinction in World War I; as chief of staff of the United States Army from 1930 to 1935; as Supreme Commander, Southwest Pacific Area, from 1942 to 1945; as Supreme Commander for the Allied Powers overseeing the occupation of Japan from 1945 to 1951; and as head of the United Nations Command in the Korean War from 1950 to 1951. He is one of only five people to hold the rank of General of the Army, and the only person to hold the rank of Field Marshal in the Philippine Army.\n\nMacArthur, a son of Medal of Honor recipient Arthur MacArthur Jr., graduated first in his class from the U.S. Military Academy in 1903. During the 1914 U.S. occupation of Veracruz, he conducted a reconnaissance mission for which he was nominated for the Medal of Honor. On the Western Front during World War I, he rose to the rank of brigadier general, was again nominated for a Medal of Honor, and was awarded the Distinguished Service Cross twice and the Silver Star seven times. From 1919 to 1922, MacArthur served as Superintendent of the U.S. Military Academy. His next posting was in the Philippines, where in 1924 he was instrumental in quelling the Philippine Scout Mutiny. In 1925, MacArthur became the Army's youngest major general at the age of 45, and in 1930 was appointed Chief of Staff of the U.S. Army."
     },
     {
       "id": "01-19-1946-6b03ac33",
@@ -817,7 +885,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Julian Patrick Barnes (born 19 January 1946) is an English essayist, novelist and short story writer.\n\nAfter completing his education, Barnes spent three years as a lexicographer for the Oxford English Dictionary supplement. His first work of fiction – Metroland – was published in 1980, with his second – Before She Met Me – following two years later. Flaubert's Parrot was shortlisted for the 1984 Booker Prize, was a finalist for the 1988 Grinzane Cavour Prize, and won both the 1985 Geoffrey Faber Memorial Prize and the 1986 Prix Médicis Essai. Barnes published Staring at the Sun and A History of the World in 10½ Chapters later the same decade.\n\nTalking It Over – published in 1991 – won the 1992 Prix Femina étranger, and was followed nine years later by a sequel titled Love, etc, in between which the short story collection Cross Channel and two longer works – The Porcupine and England, England – appeared. Arthur & George was shortlisted for both the 2005 Booker Prize and 2007 Dublin Literary Award, while The Sense of an Ending won the former prize in 2011. Two further short story collections – The Lemon Table and Pulse – were published in 2004 and 2011 respectively."
     },
     {
       "id": "01-19-1945-18f3bf96",
@@ -838,7 +908,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Workers' and Peasants' Red Army, often referred by its shortened name as the Red Army, was the army and air force of the Russian Soviet Republic and, from 1922, the Soviet Union. The army was established in January 1918 by a decree of the Council of People's Commissars to oppose the military forces of the new nation's adversaries during the Russian Civil War, especially the various groups collectively known as the White Army. In February 1946, the Red Army (which embodied the main component of the Soviet Armed Forces alongside the Soviet Navy) was renamed the \"Soviet Army\". Following the dissolution of the Soviet Union, it was split between the post-Soviet states, with its bulk becoming the Russian Ground Forces, commonly considered to be the successor of the Soviet Army.\n\nAlthough the Red Army's performance in the Polish-Soviet War, the Winter War, and the opening stages of Operation Barbarossa was mixed and often poor, it ultimately emerged as a highly effective fighting force that was capable of shattering the Axis frontline. The Red Army provided the largest ground force in the Allied victory in the European theatre of World War II, and its invasion of Manchuria assisted the unconditional surrender of Japan."
     },
     {
       "id": "01-19-1944-f2d9e96b",
@@ -859,7 +931,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Thom Mayne (born January 19, 1944) is an American architect. He is based in Los Angeles. In 1972, Mayne helped found the Southern California Institute of Architecture (SCI-Arc), where he is a trustee and the coordinator of the Design of Cities postgraduate program. Since then he has held teaching positions at SCI-Arc, the California State Polytechnic University, Pomona (Cal Poly Pomona) and the University of California, Los Angeles (UCLA). He is principal of Morphosis Architects, an architectural firm based in Culver City, California and New York City, New York. Mayne received the Pritzker Architecture Prize in March 2005."
     },
     {
       "id": "01-19-1941-81910818",
@@ -880,7 +954,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "01-19-1937-6b374a0a",
@@ -901,7 +977,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Howard Robard Hughes Jr. (December 24, 1905 – April 5, 1976) was an American aviator, aerospace engineer, business magnate, film producer, and an investor. He was one of the richest and most influential people in the world during his lifetime. He first became prominent as a film producer, and then as an important figure in the aviation industry. Later in life, he became known for his eccentric behavior and reclusive lifestyle—oddities that were caused in part by his worsening obsessive–compulsive disorder (OCD), chronic pain from a near-fatal plane crash, and increasing deafness.\n\nAs a film tycoon, Hughes gained fame in Hollywood beginning in the late 1920s, when he produced big-budget and often controversial films such as The Racket (1928), Hell's Angels (1930), and Scarface (1932). He later acquired the RKO Pictures film studio in 1948, recognized then as one of the Big Five studios in Hollywood, although the production company struggled under his control and ultimately ceased operations in 1957.\n\nIn 1932, Hughes founded Hughes Aircraft Company and spent the next two decades setting multiple world air speed records and building landmark planes like the Hughes H-1 Racer (1935) and the H-4 Hercules (the Spruce Goose, 1947). The H-4 was the largest flying boat in history with the longest wingspan of any aircraft from the time it was built until 2019."
     },
     {
       "id": "01-19-1936-a43fa037",
@@ -917,7 +995,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Fred J. Lincoln (January 19, 1936 – January 16, 2013) was an American director, producer, screenwriter, actor, editor, and cinematographer of pornographic films."
     },
     {
       "id": "01-19-1936-b22e3229",
@@ -938,7 +1018,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Willie Lee \"Big Eyes\" Smith (January 19, 1936 – September 16, 2011) was an American electric blues vocalist, harmonica player, and drummer. He was best known for several stints with the Muddy Waters band beginning in the early 1960s."
     },
     {
       "id": "01-19-1936-2350dccd",
@@ -959,7 +1041,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Ziaur Rahman (19 January 1936 – 30 May 1981) was a Bangladeshi military leader and politician who served as the sixth president of Bangladesh from 1977 until his assassination in 1981. One of the leading figures of the country's independence war, Zia broadcast the Bangladeshi declaration of independence in March 1971 from Chittagong. In the aftermath of the Sipahi-Janata revolution in 1975, he consolidated power to lead Bangladesh with pragmatic policies through economic liberalisation and civic nationalism that significantly contributed to the economic recovery of the country. He is often referred to as the Shaheed President (lit. 'Martyr President') in Bangladesh. He also founded the Bangladesh Nationalist Party (BNP).\n\nZiaur, sometimes known as Zia, was born in Gabtali and trained at the Pakistan Military Academy in Abbottabad. He served as a company commander in the Pakistan Army in the Second Kashmir War against the Indian Army. Ziaur was a prominent Bangladesh Forces commander during the country's war in 1971. He broadcast the declaration of independence on 27 March from the Swadhin Bangla Betar Kendra radio station in Kalurghat, Chittagong, and was since known as the \"Announcer of the Liberation\"."
     },
     {
       "id": "01-19-1932-1bc3b413",
@@ -980,7 +1064,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Harold K. Lonsdale (January 19, 1932 – November 11, 2014) was an American scientist, businessman, and politician. A Democrat, he ran for United States Senate in the U.S. state of Oregon three times, losing twice in the primaries and once as the Democratic candidate, losing in the 1990 general election to incumbent Republican Mark Hatfield. In 2011 Lonsdale sponsored a research challenge to determine the origin of life on Earth."
     },
     {
       "id": "01-19-1930-55c568ae",
@@ -1001,7 +1087,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Nathalie Kay \"Tippi\" Hedren (born January 19, 1930) is an American former actress. Initially a fashion model, appearing on the front covers of Life and Glamour magazines (among others), she became an actress after being discovered by director Alfred Hitchcock while appearing on a television commercial in 1961. Hedren received worldwide recognition due to her work in two of his films, the suspense-thriller The Birds (1963) (for which she won a Golden Globe Award for New Star of the Year) and the psychological drama Marnie (1964). She performed in over 80 films and television shows, including Charlie Chaplin's final film A Countess from Hong Kong (1967), the political satire Citizen Ruth (1996), and the existential comedy I Heart Huckabees (2004). Among other honors, her contributions to world cinema have been recognized with the Jules Verne Award and a star on the Hollywood Walk of Fame.\n\nHedren's strong commitment to animal rescue began in 1969 while she was shooting two films in Africa and was introduced to the plight of African lions. In an attempt to raise awareness for wildlife, she spent over a decade bringing Roar (1981) to the screen."
     },
     {
       "id": "01-19-1930-fb511642",
@@ -1017,7 +1105,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Frank Plumpton Ramsey (22 February 1903 – 19 January 1930) was a British philosopher, mathematician, and economist who made major contributions to all three fields before his death at the age of 26. He was a close friend of Ludwig Wittgenstein and, as an undergraduate, translated Wittgenstein's Tractatus Logico-Philosophicus into English. He was also influential in persuading Wittgenstein to return to philosophy and Cambridge University. Like Wittgenstein, he was a member of the Cambridge Apostles, a secret intellectual society at the university, from 1921."
     },
     {
       "id": "01-19-1923-55a0fead",
@@ -1033,7 +1123,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Robert McFadden (January 19, 1923 – January 7, 2000) was an American singer, impressionist, and voice-over actor perhaps best known for his many contributions to animated cartoons.\n\nHis most popular television cartoon characters included Milton the Monster from the ABC series The Milton The Monster Show; Cool McCool from the NBC series Cool McCool; and Snarf from the syndicated series ThunderCats.\n\nMcFadden was also the voice behind numerous radio and television commercial parts including Franken Berry in the animated commercials for the General Mills Franken Berry cereal as well as the pet parrot who cackled \"ring around the collar\" in the TV commercials for Wisk laundry detergent. He also performed the voices for the Sad Cat theatrical cartoons."
     },
     {
       "id": "01-19-1920-b02d2eae",
@@ -1054,7 +1146,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The American Civil Liberties Union (ACLU) is an American nonprofit civil rights organization founded in 1920. ACLU affiliates are active in all 50 states, Washington, D.C., and Puerto Rico. As of 2024, the ACLU's budget is $383 million.\n\nThe ACLU provides legal assistance in cases where it considers civil liberties at risk with advocacy from a secularist stance against excessive religious entanglement over the United States government. Legal support from the ACLU can take the form of direct legal representation or preparation of amicus curiae briefs expressing legal arguments when another law firm is already providing representation. In addition to representing persons and organizations in lawsuits, the ACLU lobbies for policy positions established by its board of directors."
     },
     {
       "id": "01-19-1920-03bd4360",
@@ -1075,7 +1169,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The United States Senate is a chamber of the bicameral United States Congress; it is the upper house, and the U.S. House of Representatives is the lower house. Together, the Senate and House have the authority under Article One of the Constitution to make and pass or defeat federal legislation.\n\nThe Senate has exclusive power to confirm U.S. presidential appointments, to approve or reject treaties, and to convict or exonerate impeachment cases brought by the House. The Senate and the House provide a check and balance on the powers of the executive and judicial branches of government. The composition and powers of the Senate are established by Article One of the U.S. Constitution, which has been in effect since March 4, 1789. Each of the 50 states is represented by two senators who serve staggered six-year terms, for a total of 100 members.\n\nFrom the Senate's inception in 1789 until 1913, senators were appointed by the state legislatures of their respective states. Since 1913, however, following ratification of the Seventeenth Amendment, senators have been elected by statewide popular vote."
     },
     {
       "id": "01-19-1920-c40c0d1c",
@@ -1096,7 +1192,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Javier Felipe Ricardo Pérez de Cuéllar Guerra (19 January 1920 – 4 March 2020) was a Peruvian diplomat and politician who served as the fifth secretary-general of the United Nations from 1982 to 1991. He later served as prime minister of Peru from 2000 to 2001.\n\nHis two terms as secretary-general coincided with the final decade of the Cold War, and he engaged in efforts to address the Iran–Iraq War, the Western Sahara conflict, the Cyprus problem, Namibian independence under the Tripartite Accord, the Soviet withdrawal from Afghanistan, the Gulf War, and the opening of the Croatian War of Independence.\n\nPérez de Cuéllar was a member of the Club of Madrid, a group of former heads of state and government, and the Inter-American Dialogue."
     },
     {
       "id": "01-19-1918-8065b77d",
@@ -1117,7 +1215,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "John Harold Johnson (January 19, 1918 – August 8, 2005) was an American business executive and publisher. In 1942, he founded the Johnson Publishing Company, headquartered in Chicago, Illinois. Johnson's company was among the most influential African-American businesses in media in the second half of the twentieth century, with the inception of print magazines, Ebony (1945) and Jet (1951) peaking at 9 million subscribers.\n\nJohnson was born into a poor family in Arkansas. In the early 1930s, during the eve of the Great Depression, which coincided with the Great Migration of African Americans out of the Southern United States, his family moved to Chicago. He became a standout student at DuSable High School, and received a scholarship to the University of Chicago. He worked for an African American owned insurance company in his early career and to put himself through university. Seeing a need for African American representation in American media, he founded his publishing company in the early 1940s and would remain its leader until his death in 2005.\n\nIn 1982, Johnson became the first African American to appear on the Forbes 400. In 1987, he was named Black Enterprise Entrepreneur of the decade. Johnson was awarded the Presidential Medal of Freedom by United States President Bill Clinton in 1996."
     },
     {
       "id": "01-19-1917-9cac5f9d",
@@ -1133,7 +1233,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "The Silvertown explosion occurred in Silvertown in West Ham, Essex (now part of the London Borough of Newham) on Friday, 19 January 1917 at 6:52 p.m. The blast occurred at a munitions factory that was manufacturing explosives for Britain's First World War military effort. Approximately 50 tonnes of trinitrotoluene (TNT) exploded, killing 73 people and injuring 400 more, as well as causing substantial damage in the local area. This was not the first, last, largest, or the most deadly explosion at a munitions facility in Britain during the war; an explosion at Faversham involving 200 long tons (200 tonnes) of TNT killed 105 in 1916, and the National Shell Filling Factory, Chilwell, exploded in 1918, killing 137."
     },
     {
       "id": "01-19-1915-6cbd2342",
@@ -1154,7 +1256,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Georges Claude (24 September 1870 – 23 May 1960) was a French engineer and inventor. He is noted for his early work on the industrial liquefaction of air, for the invention and commercialization of neon lighting, and for a large experiment on generating energy by pumping cold seawater up from the depths. He has been considered by some to be \"the Edison of France\". The Claude process for manufacturing ammonia was named for him.\n\nClaude was an active collaborator with the German occupiers of France during the Second World War, for which he was imprisoned in 1945 and stripped of his honors."
     },
     {
       "id": "01-19-1915-b1faaa33",
@@ -1175,7 +1279,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "The German Empire conducted a strategic bombing campaign against the United Kingdom throughout the First World War. After some initial attacks by seaplanes, the main campaign began in January 1915 with airships. Until the Armistice of 11 November 1918, the Marine-Fliegerabteilung (Navy Aviation Department) and Die Fliegertruppen des deutschen Kaiserreiches (Imperial German Flying Corps) mounted over fifty bombing raids. The raids were generally referred to in Britain as Zeppelin raids but Schütte-Lanz airships were also used. In the autumn of 1916 the Flying Corps abandoned airship raids in favour of bomber aircraft, although the Navy persisted with airships until the end of the war. Although London was the main focus for the raids, many other towns were hit, either as secondary targets or as the result of navigation errors. In all, more than 1,400 people were killed in the raids with almost 3,500 people injured and causing damage amounting to nearly £3 million, for the loss of thirty airships and sixty-two large aeroplanes."
     },
     {
       "id": "01-19-1913-adc85a5d",
@@ -1191,7 +1297,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Rudolf Walter Wanderone (né Rudolf Walter Wanderon Jr.; January 19, 1913 – January 15, 1996), commonly known as Minnesota Fats, was an American professional pool player. Although he never won a major pool tournament as \"Fats\", he was at one time perhaps the most publicly recognized pool player in the United States—not only as a player, but also as an entertainer. Wanderone was inducted in 1984 into the Billiard Congress of America Hall of Fame for his decades-long public promotion of pool. In 2026 Wanderone was awarded entertainer by Best in Billiards awards that celebrated America's 250 years.\n\nWanderone began playing at a young age in New York City. As a teenager, he became a traveling pool hustler. Later, in his thirties, he moved to Du Quoin, Illinois, where he met and married Evelyn, who became his first wife. She was a waitress at a steakhouse, The Perfection Club. They married two months after they met. During World War II, he hustled servicemen in Norfolk, Virginia. With the end of the war, Wanderone returned to Illinois and entered semi-retirement.\n\nWanderone, who was sometimes known by the nickname \"New York Fats\" in his role as a pool player, adopted the name \"Minnesota Fats\" from the character of that name in the 1961 film The Hustler, claiming that the character, played by Jackie Gleason, was based upon him."
     },
     {
       "id": "01-19-1912-f38a4717",
@@ -1212,7 +1320,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Leonid Vitalyevich Kantorovich (19 January 1912 – 7 April 1986) was a Soviet mathematician and economist, known for his theory and development of techniques for the optimal allocation of resources. He is regarded as the founder of linear programming. He was the winner of the Stalin Prize in 1949 and the Nobel Memorial Prize in Economic Sciences in 1975."
     },
     {
       "id": "01-19-1906-6714ba78",
@@ -1233,7 +1343,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Bartolomé Mitre (26 June 1821 – 19 January 1906) was an Argentine general, statesman and author. He was President of Argentina from 1862 to 1868 and the first president of unified Argentina.\n\nMitre is known as a versatile statesman, military man, politician, journalist, historian, writer and poet. He was a major figure in the history of Argentina during the second half of the 19th century.\n\nHe was the figure that best characterized liberalism in Argentina, but he was a moderate and flexible liberal, not dogmatic."
     },
     {
       "id": "01-19-1901-8a8e51bd",
@@ -1254,7 +1366,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Victoria (Alexandrina Victoria; 24 May 1819 – 22 January 1901) was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901. Her reign of 63 years and 216 days, which was longer than those of any of her predecessors, constituted the Victorian era, a period of industrial, political, scientific, and military change within the United Kingdom marked by a great expansion of the British Empire. In 1876, the British Parliament voted to grant her the additional title of Empress of India.\n\nVictoria was the daughter of Prince Edward, Duke of Kent and Strathearn, who was the fourth son of King George III. After the deaths of her father and grandfather in 1820, she was raised under close supervision by her mother, Princess Victoria of Saxe-Coburg-Saalfeld, and her comptroller, John Conroy. She inherited the throne aged 18 after her father's three elder brothers died without surviving legitimate issue. Victoria attempted privately to influence government policy and ministerial appointments; publicly, she became a national icon who was identified with strict standards of personal morality.\n\nVictoria married her maternal first cousin, Prince Albert of Saxe-Coburg and Gotha, in 1840. Their nine children married into royal and noble families across the continent, earning Victoria the sobriquet \"grandmother of Europe\"."
     },
     {
       "id": "01-19-1895-80c75703",
@@ -1275,7 +1389,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "D. António Luís de Seabra e Sousa, 1st Viscount of Seabra (2 December 1798 – 19 January 1895) was a Portuguese politician, jurist, and magistrate. A notable figure of the Constitutional Monarchy period, he was a government minister, a rector of the University of Coimbra, a judge in the Oporto appellate court, a member of Parliament, a Peer of the Realm, and a judge of the Supreme Court of Justice.\n\nThe Viscount of Seabra is best known as the author of the first Portuguese Civil Code, in 1867, which remained in force for a full century; the original Code is still generally referred to as \"the Seabra Code\"."
     },
     {
       "id": "01-19-1892-29c5cfc9",
@@ -1296,7 +1412,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Ólafur Tryggvason Thors (19 January 1892 – 31 December 1964) was an Icelandic politician of the Independence Party, who served six times as prime minister of Iceland."
     },
     {
       "id": "01-19-1883-19b5ebe2",
@@ -1317,7 +1435,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Thomas Alva Edison (February 11, 1847 – October 18, 1931) was an American inventor and businessman known for his work on the incandescent light bulb, the phonograph, electric power distribution and early motion pictures. The merger of the Edison General Electric Company and the competitor Thomson-Houston Electric Company resulted in the formation of General Electric. Edison registered 1,093 patents in the United States.\n\nEdison was born in Milan, Ohio, but grew up in Michigan with little formal schooling. He became deaf as a child and learned through books and tinkering. Edison began working at a young age; as a railroad telegrapher, he spent much of his time inventing improvements to telegraph systems. By the age of 22, he had sold a few of his early inventions and moved to New York City to focus on engineering. He had three children with his first wife, Mary, but Edison was neglectful. She died at 29 years old. Edison had troubled relationships with his children for the rest of his life. With the help of friends, the inventor attracted investment and grew his company. By the age of 29, he owned a telegraph recorder factory in Newark with over one hundred employees.\n\nEdison expanded, developing Menlo Park, now considered the first industrial research laboratory."
     },
     {
       "id": "01-19-1882-44de8bcd",
@@ -1338,7 +1458,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "John Cain (19 January 1882 – 4 August 1957) was an Australian politician who served as the 34th premier of Victoria for four days in 1943, from 1945 to 1947, and again from 1952 to 1955 and leader of the Victorian Labor Party from 1937 to 1957. He was the member of the Legislative Assembly (MP) for the district of Jika Jika from 1917 to 1927, and that of Northcote from 1927 to 1957. Cain lead the Victorian Labor Party to its first parliamentary majority in the state’s history and remains the only premier whose son later served in the same office."
     },
     {
       "id": "01-19-1876-511d29ea",
@@ -1359,7 +1481,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Wakashima Gonshirō (Japanese: 若島 権四郎; January 19, 1876 – October 23, 1943) was a Japanese professional sumo wrestler from Ichikawa, Chiba Prefecture. He was the sport's 21st yokozuna and the first official yokozuna from the Osaka Sumo Association."
     },
     {
       "id": "01-19-1874-8f4953b8",
@@ -1380,7 +1504,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Hitachiyama Taniemon (常陸山 谷右衞門; January 19, 1874 – June 19, 1922) was a Japanese professional sumo wrestler from Mito, Ibaraki Prefecture. He was the sport's 19th yokozuna from 1903 till 1914. His great rivalry with Umegatani Tōtarō II created the \"Ume-Hitachi Era\" and did much to popularise sumo. He is remembered as much for his exploits in promoting the sport as for his strength on the dohyō. In his later years as head coach of Dewanoumi stable he trained hundreds of wrestlers, including three yokozuna. Many consider him the most honorable yokozuna in sumo history, which earned him the nickname \"Kakusei\" (角聖), or \"sumo saint\"."
     },
     {
       "id": "01-19-1874-de9d384d",
@@ -1401,7 +1527,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "August Heinrich Hoffmann von Fallersleben (2 April 1798 – 19 January 1874) was a German poet associated with the Young Germany movement. He is best known for writing \"Das Lied der Deutschen\", whose third stanza is now the national anthem of Germany, and a number of popular children's songs."
     },
     {
       "id": "01-19-1871-f0afa847",
@@ -1422,7 +1550,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Franco-Prussian War, occasionally known as the Franco-German War, and sometimes referred to in France as the War of 1870, was a conflict between France and the North German Confederation led by Prussia. Lasting from 19 July 1870 to 28 January 1871, the conflict was caused primarily by France's determination to reassert its dominant position in continental Europe, which appeared in question following the decisive Prussian victory over Austria in 1866.\n\nAfter Prince Leopold of Hohenzollern of the Roman Catholic branch Hohenzollern-Sigmaringen had been offered the vacant Spanish throne in 1870 and had withdrawn his acceptance, the French ambassador approached Prussian King Wilhelm I at his vacationing site in Ems demanding Prussia renounce any future claims, which Wilhelm rejected. The internal Ems dispatch reported this to Berlin on July 13; Prussian chancellor Otto von Bismarck quickly then made it public with altered wording. Thus the French newspapers for July 14, the French national holiday contained translations of Bismarck's press release, but not a report from their own ambassador. A crowd in the streets of Paris demanded war, and soon French mobilization was ordered."
     },
     {
       "id": "01-19-1871-417a7d28",
@@ -1443,7 +1573,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Damyan Yovanov Gruev (Bulgarian: Дамян Йованов Груев; Macedonian: Дамјан Јованов Груев, romanized: Damjan Jovanov Gruev; January 19, 1871 – December 23, 1906) was а Macedonian Bulgarian teacher, revolutionary and leader of the Internal Macedonian Revolutionary Organization in the Ottoman regions of Macedonia and Thrace. He was one of the six founders of the Organization. Gruev is seen as a national hero in Bulgaria and North Macedonia, but his ethnicity is disputed between both countries."
     },
     {
       "id": "01-19-1862-dbde93b5",
@@ -1464,7 +1596,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The Battle of Mill Springs, also known as the Battle of Fishing Creek in the Confederacy, and the Battle of Logan's Cross Roads or Battle of Somerset in the Union, was fought in Wayne and Pulaski counties, near the current unincorporated community of Nancy, Kentucky, on January 19, 1862, as part of the American Civil War. The Union victory concluded an early Confederate offensive campaign in south central Kentucky.\n\nIn late 1861, Confederate Brig. Gen. Felix Zollicoffer guarded Cumberland Gap, the eastern end of a defensive line extending from Columbus, Kentucky. In November he advanced west into Kentucky to strengthen control in the area around Somerset and made Mill Springs his winter quarters, taking advantage of a strong defensive position. Union Brig. Gen. George H. Thomas, ordered to break up the army of Maj. Gen. George B. Crittenden (Zollicoffer's superior), sought to drive the Confederates across the Cumberland River. His force arrived at Logan's Crossroads on January 17, 1862, where he waited for Brig. Gen. Albin Schoepf's troops from Somerset to join him. The Confederate force under Crittenden attacked Thomas at Logan's Crossroads at dawn on January 19. Unbeknownst to the Confederates, some of Schoepf's troops had arrived as reinforcements. The Confederates achieved early success, but Union resistance rallied and Zollicoffer was killed."
     },
     {
       "id": "01-19-1862-612e18b2",
@@ -1485,7 +1619,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Felix Kirk Zollicoffer (May 19, 1812 – January 19, 1862) was an American newspaperman, slave owner, politician, and soldier. He was three-term U.S. representative from Tennessee, an officer in the United States Army, and a Confederate brigadier general during the American Civil War; he led the first Confederate invasion of eastern Kentucky and was killed in action at the Battle of Mill Springs. Zollicoffer was the first Confederate general to die in the Western Theater."
     },
     {
       "id": "01-19-1861-1506db04",
@@ -1506,7 +1642,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "01-19-1853-9691dfdc",
@@ -1527,7 +1665,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Giuseppe Fortunino Francesco Verdi (VAIR-dee; 9 or 10 October 1813 – 27 January 1901) was an Italian composer best known for his operas. He was born near Busseto, a small town in the modern province of Parma, to a family of moderate means, receiving a musical education with the help of a local patron named Antonio Barezzi.\n\nVerdi came to dominate the Italian opera scene after the era of Gioachino Rossini, Vincenzo Bellini, and Gaetano Donizetti, whose works significantly influenced him. He was also strongly influenced by the French Grand opera style, particularly Giacomo Meyerbeer and Gaspare Spontini.\n\nIn his early operas, Verdi demonstrated sympathy with the Risorgimento movement which sought the unification of Italy. He also served briefly as an elected politician. The chorus \"Va, pensiero\" from his early opera Nabucco (1842), and similar choruses in later operas, were much in the spirit of the unification movement, and the composer himself became esteemed as a representative of these ideals. Macbeth (1847) has been called his first masterpiece."
     },
     {
       "id": "01-19-1852-f943f5c6",
@@ -1548,7 +1688,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Thomas Price (19 January 1852 – 31 May 1909) served as the South Australian United Labor Party's first Premier of South Australia. He formed a minority government at the 1905 election and was re-elected with increased representation at the 1906 election, serving in the premiership until his death in 1909. It was the world's first stable Labor government. Shortly afterwards, John Verran led Labor to form the state's first of many majority governments at the 1910 election.\n\nAchievements of the Price government included free state secondary schools, the formation of wages boards and a minimum wage, establishing the Municipal Tramways Trust through nationalisation, the costly administration of the Northern Territory was surrendered to the Federal government, and reform (though limited) of the upper house. The government also attained successive budget surpluses and reduced the accumulated public debt."
     },
     {
       "id": "01-19-1847-d4fc0f53",
@@ -1569,7 +1711,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Charles Bent (November 11, 1799 – January 19, 1847) was an American businessman and politician who served as the first civilian United States governor of the United States provisional government of New Mexico, newly invaded and occupied by the United States during the Mexican-American War by the Military Governor, Stephen Watts Kearny, in September 1846 until his death.\n\nBent had been working as a fur trader in the region since 1828, with his younger brother, William, and later partner Ceran St. Vrain. Though his office was in Santa Fe, Bent maintained his residence and a trading post in Taos, New Mexico Territory, in present-day New Mexico. On January 19, 1847, Bent was scalped and killed by Pueblo warriors, during the Taos Revolt."
     },
     {
       "id": "01-19-1829-f167cdf9",
@@ -1590,7 +1734,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Johann Wolfgang von Goethe (28 August 1749 – 22 March 1832) was a German polymath who is widely regarded as the most influential writer in the German language. His work has had a wide-ranging influence on literary, political, Christian views, and philosophical thought in the Western world from the late 18th century to the present. A poet, playwright, novelist, scientist, statesman, theatre-director, and critic, Goethe wrote a wide range of works, including plays, poetry and aesthetic criticism, as well as treatises on botany, anatomy, and colour.\n\nGoethe took up residence in Weimar in 1775 following the success of his first novel, The Sorrows of Young Werther (1774), and joined a thriving intellectual and cultural environment under the patronage of Duchess Anna Amalia that formed the basis of Weimar Classicism. He was ennobled by Karl August, Duke of Saxe-Weimar, in 1782. Goethe was an early participant in the Sturm und Drang literary movement. During his first ten years in Weimar, Goethe became a member of the Duke's privy council (1776–1785), sat on the war and highway commissions, oversaw the reopening of silver mines in nearby Ilmenau, and implemented a series of administrative reforms at the University of Jena. He also contributed to the planning of Weimar's botanical park and the rebuilding of its Ducal Palace."
     },
     {
       "id": "01-19-1817-6aa51735",
@@ -1611,7 +1757,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "José Francisco de San Martín y Matorras (25 February 1778 – 17 August 1850), nicknamed \"the Liberator of Argentina, Chile, and Peru\", was an Argentine general and the primary leader of the southern and central parts of South America's successful struggle for independence from the Spanish Empire who served as the Protector of Peru. Born in Yapeyú, Corrientes, in modern-day Argentina, he left the Viceroyalty of the Río de la Plata at the early age of seven to study in Málaga, Spain.\n\nIn 1808, after taking part in the Peninsular War against France, San Martín contacted South American supporters of independence from Spain in London. In 1812, he set sail for Buenos Aires and offered his services to the United Provinces of the Río de la Plata, present-day Argentina and other countries. After the Battle of San Lorenzo and time commanding the Army of the North during 1814, he organized a plan to defeat the Spanish forces that menaced the United Provinces from the north, using an alternative path to the Viceroyalty of Peru. This objective first involved the establishment of a new army, the Army of the Andes, in Cuyo Province, Argentina. From there, he led the Crossing of the Andes to Chile, and triumphed at the Battle of Chacabuco and the Battle of Maipú (1818), thus liberating Chile from royalist rule. Then he sailed to attack the Spanish stronghold of Lima, Peru."
     },
     {
       "id": "01-19-1809-500c2504",
@@ -1632,7 +1780,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Edgar Allan Poe (January 19, 1809 – October 7, 1849) was an American writer, poet, editor, and literary critic who is best known for his poetry and short stories, particularly his tales involving mystery and the macabre. He is widely regarded as one of the central figures of Romanticism and Gothic fiction in the United States and of early American literature.\n\nPoe was one of the country's first successful practitioners of the short story, and is generally considered to be one of the pioneers of the detective fiction genre. In addition, he is credited with contributing significantly to the emergence of science fiction. He is the first well-known American writer to earn a living exclusively through writing, which resulted in a financially difficult life and career.\n\nPoe was born in Boston. He was the second child of actors David and Eliza Poe. His father abandoned the family in 1810, and when Eliza died the following year, Poe was taken in by John and Frances Allan of Richmond, Virginia. They never formally adopted him, but he lived with them well into young adulthood."
     },
     {
       "id": "01-19-1803-745c84d3",
@@ -1653,7 +1803,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Sarah Helen Power Whitman (January 19, 1803 – June 27, 1878) was an American poet, essayist, transcendentalist, spiritualist and a romantic interest of Edgar Allan Poe."
     },
     {
       "id": "01-19-1798-afb97dad",
@@ -1674,7 +1826,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Isidore Auguste Marie François Xavier Comte (; French: [oɡyst kɔ̃t] ; 19 January 1798 – 5 September 1857) was a French philosopher and writer who formulated the doctrine of positivism. He is often regarded as the first philosopher of science in the modern sense of the term. Comte's ideas were fundamental to the development of sociology, as he coined the term and treated the discipline as the crowning achievement of the sciences.\n\nInfluenced by Henri de Saint-Simon, Comte's work attempted to remedy the social disorder caused by the French Revolution, which he believed indicated an imminent transition to a new form of society. He sought to establish a new social doctrine based on science, which he labeled positivism. He had a major impact on 19th-century thought, influencing the work of social thinkers such as John Stuart Mill and George Eliot. His concept of Sociology and social evolutionism set the tone for early social theorists and anthropologists such as Harriet Martineau and Herbert Spencer, evolving into modern academic sociology presented by Émile Durkheim as practical and objective social research.\n\nComte's social theories culminated in his \"Religion of Humanity\", which presaged the development of non-theistic religious humanist and secular humanist organizations in the 19th century. He may also have coined the word altruism."
     },
     {
       "id": "01-19-1795-622dde7a",
@@ -1695,7 +1849,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The Batavian Republic was the successor state to the Republic of the Seven United Netherlands. It was proclaimed on 19 January 1795 after the Batavian Revolution and ended on 5 June 1806, with the accession of Louis Bonaparte to the Dutch throne. From October 1801 onward, it was known as the Batavian Commonwealth. Both names refer to the Germanic tribe of the Batavi, representing both the Dutch ancestry and their ancient quest for liberty in their nationalist lore.\n\nIn early 1795, intervention by the French Republic led to the downfall of the old Dutch Republic. The new republic enjoyed widespread support from the Dutch populace and was the product of a genuine popular revolution. However, it was founded with the armed support of the French Revolutionary Army. The Batavian Republic became a client state, the first of the \"sister republics\", and later part of the French Empire of Napoleon. Its politics were deeply influenced by the French, who supported three different coups d'état to bring the different political factions to power that France favoured at different moments in its own political development. Nevertheless, the process of creating a written Dutch constitution was mainly driven by internal political factors and not by French influence until Napoleon forced the Dutch government to accept his brother, Louis Bonaparte, as monarch."
     },
     {
       "id": "01-19-1766-638cd3bd",
@@ -1716,7 +1872,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Jean-Nicolas Servan (2 May 1695 – 19 January 1766), also known as Giovanni Niccolò Servandoni, was an Italian decorator, architect, painter, firework designer and trompe-l'œil specialist."
     },
     {
       "id": "01-19-1764-6b4d6db8",
@@ -1737,7 +1895,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Bolle Willum Luxdorph (24 July 1716 – 13 August 1788) was a Danish government official and book collector. Today, he is best remembered for his diaries and his collection of uncensored books."
     },
     {
       "id": "01-19-1764-a0e9077b",
@@ -1758,7 +1918,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "John Wilkes (17 October 1725 – 26 December 1797) was a British radical, journalist, politician, magistrate and writer. He was first elected a Member of Parliament in 1757. In the Middlesex election dispute, he fought for the right of his voters – rather than the House of Commons – to determine their representatives. In 1768, angry protests of his supporters were suppressed in the Massacre of St George's Fields. In 1771, he was instrumental in obliging the government to concede the right of printers to publish verbatim accounts of parliamentary debates. In 1776, he introduced the first bill for parliamentary reform in the British Parliament.\n\nDuring the American War of Independence, Wilkes was an active supporter of the Patriots’ cause, and the Patriots in turn supported his ardent defense of constitutional rights. In an existential respect the Patriots found their political fate bound up with Wilkes’ overseas fight against arbitrary exercise of governmental power, and the slogan “Wilkes and Liberty” became a popular rallying cry in the colonies. In 1780 he commanded militia forces which helped put down the Gordon Riots, damaging his popularity with many British radicals. This marked a turning point, leading him to embrace increasingly conservative policies which caused dissatisfaction among the radical low- to middle-income landowners."
     },
     {
       "id": "01-19-1755-7a700c91",
@@ -1779,7 +1941,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Jean-Pierre Christin (31 May 1683 – 19 January 1755) was a French physicist, mathematician, astronomer, and musician. His proposal in 1743 to reverse the Celsius thermometer scale (from water boiling at 0 degrees and ice melting at 100 degrees, to where zero represented the freezing point of water and 100 represented the boiling point of water) was widely accepted and is still in use today.\n\nChristin was born in Lyon, Lyonnais. He was a founding member of the Académie des sciences, belles-lettres et arts de Lyon and served as its Permanent Secretary from 1713 until 1755. His thermometer was known in France before the Revolution as the thermometer of Lyon. One of these thermometers was kept at the Science Museum in London."
     },
     {
       "id": "01-19-1739-ef0b365a",
@@ -1800,7 +1964,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Joseph Bonomi the Elder (19 January 1739 – 9 March 1808) was an Italian architect and draughtsman who spent most of his career in England where he became a successful designer of country houses. Bonomi was Robert Adam’s leading draughtsman."
     },
     {
       "id": "01-19-1639-be33f219",
@@ -1821,7 +1987,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Hämeenlinna (Swedish: Tavastehus; Karelian: Hämienlinna; Latin: Tavastum or Croneburgum) is a city in Finland and the regional capital of Kanta-Häme. It is located in the southern interior of the country and on the shores of Lake Vanajavesi. The population of Hämeenlinna is approximately 69,000, while the sub-region has a population of approximately 94,000. It is the 15th most populous municipality in Finland, and the 14th most populous urban area in the country.\n\nHämeenlinna was located in the heart of the historic province of Häme (Tavastia). Since then, Hämeenlinna has remained an important regional centre. The medieval Häme Castle (also known as Tavastia Castle) is located in the town.\n\nHämeenlinna is known as the birthplace of the Finnish national composer Jean Sibelius and designer Antti Nurmesniemi. It is now part of the Kanta-Häme region and was the residence of the Governor of the province of Southern Finland until 2010. Nearby cities include the capital Helsinki (98 km or 61 mi), Tampere (73 km or 45 mi) and Lahti (72 km or 45 mi), the regional centre of Päijät-Häme."
     },
     {
       "id": "01-19-1607-5eecc147",
@@ -1842,7 +2010,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "The Archdiocesan Shrine of Our Lady of Consolation and Cincture, also known as the San Agustin Church (Filipino: Simbahan ng San Agustín) and Immaculate Conception Parish (Filipino: Parokya ng Kalinis-linisang Concepción), is a Roman Catholic church under the auspices of the Order of Saint Augustine located inside the historic walled city of Intramuros in Manila, Philippines. Completed in 1607, it is the oldest stone church in the country.\n\nIn 1993, San Agustin Church was one of four Philippine churches constructed during the Spanish colonial period to be designated as a World Heritage Site by UNESCO, under the collective title Baroque Churches of the Philippines. It was named a National Historical Landmark by the Philippine government in 1976."
     },
     {
       "id": "01-19-1520-776518c4",
@@ -1863,7 +2033,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Sten Sture the Younger (Swedish: Sten Sture den yngre) (1493 – 3 February 1520), was a Swedish nobleman who served as the regent of Sweden during the era of the Kalmar Union. He successfully led Swedish forces in repelling several invasions by King Christian II of Denmark, but was mortally wounded by a cannonball at the Battle of Bogesund in January 1520 and died."
     },
     {
       "id": "01-19-1421-91966ed3",
@@ -1884,7 +2056,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "John VIII Palaiologos (Greek: Ἰωάννης Παλαιολόγος, romanized: Iōánnēs Palaiológos; 18 December 1392 – 31 October 1448) was the penultimate Roman emperor to rule in Constantinople. Ruling from 1425 to 1448, he attempted to bring about the reunification of the Orthodox and Catholic churches and prioritised the protection of Constantinople against the Ottoman Empire. He was succeeded by his brother, Constantine XI, who would become the final emperor."
     },
     {
       "id": "01-19-1419-387a4931",
@@ -1905,7 +2079,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Hundred Years' War (French: Guerre de Cent Ans; 1337–1453) was a series of conflicts between the kingdoms of England and France, and a civil war in France during the late Middle Ages. It emerged from feudal disputes over the Duchy of Aquitaine and was triggered by a claim to the French throne made by Edward III of England. The war grew into a broader military, economic, and political struggle involving various factions from across Western Europe, fueled by emerging nationalism on both sides. The periodization of the war typically charts it as taking place over 116 years. However, it was an intermittent conflict which was frequently interrupted by external factors, such as the Black Death, and several years of truces.\n\nThe Hundred Years' War was a significant conflict in the Middle Ages. During the war, five generations of kings from two rival dynasties fought for the throne of France, then the wealthiest and most populous kingdom in Western Europe. The war had a lasting effect on European history: both sides produced innovations in military technology and tactics, including professional standing armies and artillery, that permanently changed European warfare. Chivalry reached its height during the conflict and subsequently declined. Stronger national identities took root in both kingdoms, which became more centralized and gradually emerged as global powers."
     },
     {
       "id": "01-19-649-d488a3a6",
@@ -1926,7 +2102,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "The Tang campaign against Kucha was led by the Tang dynasty general Ashina She'er against the Tarim Basin oasis state of Kucha in Xinjiang, which was aligned with the Western Turkic Khaganate. The campaign began in 648 and ended on 19 January 649, after the surrender of the Kuchan forces following a forty-day siege of Aksu. Kuchean soldiers tried to recapture the kingdom with the assistance of the Western Turkic Khaganate, but were defeated by the Tang army."
     },
     {
       "id": "01-19-379-f7a45370",
@@ -1947,7 +2125,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Gratian (Latin: Gratianus; 18 April 359 – 25 August 383) was emperor of the Western Roman Empire from 367 to 383. The eldest son of Valentinian I, Gratian was raised to the rank of Augustus as a child and inherited the West after his father's death in 375. He nominally shared the government with his infant half-brother Valentinian II, who was also acclaimed emperor in Pannonia on Valentinian's death. The East was ruled by his uncle Valens, who was later succeeded by Theodosius I.\n\nGratian subsequently led a campaign across the Rhine, attacked the Lentienses, and forced the tribe to surrender. That same year, the eastern emperor Valens was killed fighting the Goths at the Battle of Adrianople, which led to Gratian elevating Theodosius to replace him in 379. Gratian favoured Catholicism over traditional Roman religion, issuing the Edict of Thessalonica, refusing the office of pontifex maximus, and removing the Altar of Victory from the Roman Senate's Curia Julia. The city of Cularo on the Isère river in Roman Gaul was renamed Gratianopolis after him, which later evolved to Grenoble. By 383 Gratian had become unpopular with his army, which abandoned him during a confrontation with the usurper Magnus Maximus near Lutetia (Paris). Gratian fled to Lugdunum and was later murdered."
     },
     {
       "id": "01-19-0-5d00a7a3",
@@ -1967,7 +2147,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Bassianus of Lodi (Italian: Bassiano di Lodi, Latin: Bassianus Laudensis; c. 320 – 413) was an Italian saint, the patron saint of Lodi, Bassano del Grappa, and Pizzighettone in Italy."
     },
     {
       "id": "01-19-0-f3471f33",
@@ -1987,7 +2169,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Liberata and Faustina of Como were sisters who lived as holy virgins in Como, Italy, during the 6th century. They founded the Convent of Santa Margarita in the town, and both died around 580 AD."
     },
     {
       "id": "01-19-0-43994e1a",
@@ -2007,7 +2191,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Henry (Finnish: Henrik; Swedish: Henrik; Latin: Henricus; died c. 20 January 1156) was a medieval English clergyman. He came to Sweden with Cardinal Nicholas Breakspeare in 1153 and was most likely designated to be the new Archbishop of Uppsala, but the independent church province of Sweden could only be established in 1164 after the civil war, and Henry would have been sent to organize the Church in Finland, where Christians had already existed for two centuries.\n\nAccording to legend, he entered Finland during the First Swedish Crusade together with the king, Saint Eric of Sweden, and died as a martyr, becoming the patron saint of the Catholic Church in Finland. However, the authenticity of the accounts of his life and ministry are widely disputed and there are no historical records of his birth, death, or even his existence.\n\nTogether with his alleged murderer, peasant Lalli, Henry is an important figure in the early history of Finland. His feast is celebrated by the majority Lutheran Church of Finland, as well as by the Catholic Church of Finland. He is commemorated in the liturgical calendars of several Lutheran and Anglican churches."
     },
     {
       "id": "01-19-0-518ccf83",
@@ -2027,7 +2213,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Saints Marius, Martha, Audifax, and Abachum (died 270) were, according to their largely legendary passio of the 6th century, four saints of the same family (a married couple and their two sons). They came from Persia to Rome, and were martyred in 270 for sympathizing with Christian martyrs and burying their bodies. Some ancient martyrologies place the date of their death between 268 and 270, during the reign of Claudius II, although there was no persecution of Christians during this time.\n\nTheir story relates how the family's assistance to Christians exposed them to persecution. They were seized and delivered to the judge Muscianus or Marcianus, who, unable to persuade them to abjure their faith, condemned them to various tortures. Despite the torture, the saints refused to abjure. Marius and his two sons were thus beheaded on the Via Cornelia, and their bodies were burnt. Martha meanwhile was killed at a place called in Nimpha or Nymphae Catabassi (later called Santa Ninfa), thirteen miles from Rome. Tradition states that Martha was cast into a well."
     },
     {
       "id": "01-19-0-23c995c3",
@@ -2047,7 +2235,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Mark of Ephesus (Greek: Μᾶρκος ὁ Ἐφέσιος, born Manuel Eugenikos, also called Markos Eugenikos) was a hesychast theologian of the late Palaiologan period of the Byzantine Empire who became famous for his rejection of the Council of Ferrara–Florence (1438–1439). As a monk in Constantinople, Mark was a prolific hymnographer and a follower of Gregory Palamas' theological views. As a theologian and a scholar, he was instrumental in the preparations for the Council of Ferrara–Florence, and as Metropolitan of Ephesus and delegate for the Patriarch of Alexandria, he was one of the most important voices at the synod. At the beginning of the Council, Mark was initially favorable toward accepting the union. During the commission's work, he authored several theological works, including Ten Arguments Against the Existence of Purgatory, Summa of Sayings on the Holy Spirit, Chapters Against the Latins, Confession of Faith, and On the Time of the Transubstantiation. Over this period, he distanced himself from the idea of accepting the union, concluding that the teachings of the Western Church were inconsistent with the dogmas of the Ecumenical Councils. After renouncing the council as a lost cause, Mark became the leader of the Orthodox opposition to the Union of Florence, thus sealing his reputation as a defender of Eastern Orthodoxy and pillar of the Eastern Orthodox Church."
     },
     {
       "id": "01-19-0-a14c8fee",
@@ -2067,7 +2257,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Wulfstan (c. 1008 – 20 January 1095) was an English Benedictine monk who served as Bishop of Worcester from 1062 to 1095. He was the last surviving pre-Norman Conquest bishop. Wulfstan is revered as a saint in the Catholic and Anglican churches."
     },
     {
       "id": "01-19-0-017bf002",
@@ -2087,7 +2279,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Robert E. Lee Day is a state holiday observed on various dates in parts of the Southern US, commemorating the January 19 birthday of Confederate general Robert E. Lee. It is rooted in the Lost Cause myth prevalent throughout the Southern United States, as Lee was a central figure in Lost Cause mythology due to his social status, military exploits, and personality."
     },
     {
       "id": "01-19-0-498a0439",
@@ -2107,7 +2301,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 1,
+      "extract": "Man's Day and Woman's Day are traditional celebration days in Iceland, which were traditionally determined according to the old Icelandic calendar."
     },
     {
       "id": "01-19-0-f178f783",
@@ -2122,7 +2318,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Kokborok Day (Tripuri language Day) is a festival celebrated in the Indian state of Tripura to celebrate the development of the Kokborok language. It is observed on 19 January every year. The Kokborok language is an official language in Tripura. This day is chosen to commemorate its initial recognition as an official language in 1979. The activities include cultural programmes and literary activities."
     },
     {
       "id": "01-19-0-f1efa018",
@@ -2142,7 +2340,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Timkat is an Ethiopian Orthodox Tewahedo Church and Eritrean Orthodox Tewahedo Church celebration of Epiphany. It is celebrated on 19 January (or 20 in a leap year), corresponding to the 11th day of Terr in the Ge'ez calendar.\n\nTimkat celebrates the baptism of Jesus in the River Jordan. This festival is best known for its ritual reenactment of baptism (similar to such reenactments performed by numerous Christian the Holy Land when they visit the Jordan).\n\nDuring the ceremonies of Timkat, the Tabot, a model of the Ark of the Covenant, which is present on every Ethiopian altar (somewhat like the Western altar stone), is reverently wrapped in rich cloth and borne in procession on the head of the priest. The Tabot, which is otherwise rarely seen by the laity, represents the manifestation of Jesus as the Messiah when he came to the Jordan for baptism. The Divine Liturgy is celebrated near a stream or pool early in the morning (around 2 a.m.). Then the nearby body of water is blessed towards dawn and sprinkled on the participants, some of whom enter the water and immerse themselves, symbolically renewing their baptismal vows."
     }
   ]
 }

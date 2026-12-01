@@ -1,7 +1,7 @@
 {
   "date": "11-12",
   "display_date": "November 12",
-  "last_updated": "2026-11-24T11:20:18Z",
+  "last_updated": "2026-12-01T12:58:21Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -132,7 +132,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "John Joseph Horgan (August 7, 1959 – November 12, 2024) was a Canadian politician and diplomat who served as the 36th premier of British Columbia from 2017 to 2022 and the ambassador of Canada to Germany from 2023 to 2024. He led the British Columbia New Democratic Party from 2014 to 2022, guiding the party to government after 16 years in opposition. A member of the Legislative Assembly of British Columbia (MLA) from 2005 to 2023, he represented the riding of Langford-Juan de Fuca.\n\nHorgan was born and raised in Victoria, British Columbia. He attended Reynolds Secondary School in Saanich, before moving to Peterborough, Ontario, to attend Trent University, where he met his wife, Ellie, and graduated with a Bachelor of Arts in 1983. Horgan studied in Australia at the University of Sydney, earning a master's in history in 1986 before he returned to Canada to work in politics and public policy. Horgan was elected to the BC Legislative Assembly in 2005.\n\nIn June 2006, he was appointed the Opposition critic for energy and mines in NDP leader Carole James's shadow cabinet, having previously served as the Opposition critic for education. In January 2011, he announced his candidacy for leadership of the BC NDP in the 2011 leadership election, finishing third. Following the leadership election, he was appointed the Official Opposition critic for Energy, and Opposition house leader."
     },
     {
       "id": "11-12-2024-23ac665c",
@@ -148,7 +150,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Thomas Eugene Kurtz (February 22, 1928 – November 12, 2024) was an American computer scientist and educator. A Dartmouth professor of mathematics, he and colleague John G. Kemeny are best known for co-developing the BASIC programming language and the Dartmouth Time-Sharing System in 1963 and 1964. These innovations made computing more accessible by simplifying programming for non-experts and allowing multiple users to share a single computer, transforming how computers were used in education and research.\n\nFor his role in creating BASIC, the IEEE honored Kurtz in 1991 with the Computer Pioneer Award, and in 1994, he was inducted as a fellow of the Association for Computing Machinery."
     },
     {
       "id": "11-12-2022-d70df1db",
@@ -169,7 +173,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Boeing B-17 Flying Fortress is an American four-engined heavy bomber aircraft that was developed in the mid-1930s for the United States Army Air Corps (USAAC). A fast and high-flying bomber used primarily in the European Theater of Operations, the B-17 dropped more bombs than any other aircraft during World War II. It is the third-most produced bomber in history, behind the American four-engined Consolidated B-24 Liberator and the German multirole, twin-engined Junkers Ju 88. The B-17 was also employed in transport, anti-submarine warfare, and search and rescue roles.\n\nIn a USAAC competition, Boeing's prototype Model 299/XB-17 outperformed two other entries but crashed, losing the initial 200-bomber contract to the Douglas B-18 Bolo. Still, the Air Corps ordered 13 more B-17s for further evaluation, which were introduced into service in 1938. The B-17 evolved through numerous design advances but from its inception, the USAAC (from 1941 the United States Army Air Forces, USAAF) promoted the aircraft as a strategic weapon. It was a relatively fast, high-flying, long-range bomber with heavy defensive armament at the expense of bomb load. It also developed a reputation for toughness based upon stories and photos of badly damaged B-17s safely returning to air bases."
     },
     {
       "id": "11-12-2021-3f6fc61e",
@@ -190,7 +196,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "The Superior Court of California, County of Los Angeles, informally known as the Los Angeles County Superior Court, is the California Superior Court with jurisdiction over Los Angeles County. It is the largest single unified trial court in the United States.\n\nThe Superior Court operates 36 courthouses throughout the county. Currently, Sergio C. Tapia II serves as Presiding Judge and David W. Slayton serves as Executive Officer/Clerk of Court. They, together with 583 judicial officers and 4,800 employees, operate the nearly 600 courtrooms throughout the county, with an annual budget of over $1 billion."
     },
     {
       "id": "11-12-2018-64a336c2",
@@ -211,7 +219,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Stan Lee (born Stanley Martin Lieber; December 28, 1922 – November 12, 2018) was an American comic book writer, editor, publisher, and producer. He rose through the ranks of a family-run business called Timely Comics, which later became Marvel Comics. Lee was Marvel's primary creative leader for two decades, expanding it from a small publishing house division to a prominent multimedia corporation that dominated the comics and film industries.\n\nIn collaboration with others at Marvel—particularly co-plotters and artists Jack Kirby and Steve Ditko—he co-created iconic characters, including Spider-Man, the X-Men, Iron Man, Thor, the Hulk, Ant-Man, the Wasp, the Fantastic Four, Black Panther, Daredevil, Doctor Strange, the Scarlet Witch, and Black Widow. These and other characters' introductions in the 1960s pioneered a more naturalistic approach in superhero comics. In the 1970s, Lee challenged the restrictions of the Comics Code Authority, indirectly leading to changes in its policies. In the 1980s, he pursued the development of Marvel properties in other media, with mixed results.\n\nFollowing his retirement from Marvel in the 1990s, Lee remained a public figurehead for the company."
     },
     {
       "id": "11-12-2017-2bc8fb45",
@@ -232,7 +242,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "On 12 November 2017 at 18:18 UTC (21:48 Iran Standard Time, 21:18 Arabia Standard Time), an earthquake with a moment magnitude of 7.4 occurred on the Iran–Iraq border, with the Iraqi Kurdish city of Halabja, and the Kurdish dominated places of Ezgeleh, Salas-e Babajani County, Kermanshah province in Iran, closest to the epicentre, 30 kilometres (19 mi) south of the city of Halabja, Iraqi Kurdistan.\n\nIt was felt as far away as Israel and the United Arab Emirates. With at least 630 people killed (mostly in Iraq's Kurdish Halabja area and the Iranian Kurdish dominated province of Kermanshah), more than 8,100 injured, and many more unaccounted for, it was the deadliest earthquake of 2017."
     },
     {
       "id": "11-12-2015-ac4c5182",
@@ -253,7 +265,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "A suicide attack (also known by a wide variety of other names, see below) is a deliberate attack in which the perpetrators intentionally end their own lives as part of the attack. These attacks are a form of murder–suicide that is often associated with terrorism or war. When the attackers are labelled as terrorists, the attacks are sometimes referred to as an act of suicide terrorism. Military use of suicide is not directly regulated by international law, but suicide attacks sometimes violate prohibitions against perfidy or targeting civilians. Suicide attacks have occurred in various contexts, ranging from military campaigns—such as the Japanese kamikaze pilots during World War II (1944–1945)—to more contemporary Islamic terrorist campaigns—including the September 11 attacks in 2001.\n\nSuicide attacks have been used by a wide range of political ideologies, from far-right (Japan and Germany in WWII) to far-left (such as the PKK and JRA)."
     },
     {
       "id": "11-12-2014-d09a6d56",
@@ -274,7 +288,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Mil Mi-24 (Russian: Миль Ми-24; NATO reporting name: Hind) is a large helicopter gunship, attack helicopter and low-capacity troop transport with room for eight passengers. It is produced by Mil Moscow Helicopter Plant and was introduced by the Soviet Air Force in 1972. As of 2026, the helicopter is used worldwide by 52 countries.\n\nIn NATO circles, the export versions, Mi-25 and Mi-35, are denoted with a letter suffix as \"Hind D\" and \"Hind E\". Soviet pilots called the Mi-24 the \"flying tank\" (Russian: летающий танк, romanized: letayushchiy tank), a term used historically with the famous World War II Soviet Il-2 Shturmovik armored ground attack aircraft. Other common unofficial nicknames were \"Galina\" (or \"Galya\"), \"Crocodile\" (Russian: Крокодил, romanized: Krokodil), due to the helicopter's camouflage scheme, and \"Drinking Glass\" (Russian: Стакан, romanized: Stakan), because of the flat glass plates that surround earlier Mi-24 variants' cockpits."
     },
     {
       "id": "11-12-2014-c82e6aa6",
@@ -290,7 +306,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The European Space Agency is a 23-member international organisation devoted to space exploration. It has its headquarters in Paris and a staff of around 3,000 people globally as of 2025. ESA was founded in 1975 in the context of European integration. Its 2026 annual budget was around €8.3 billion.\n\nThe ESA human spaceflight programme includes participation in the International Space Station (ISS) and collaboration with NASA on the Artemis programme, especially manufacturing of the Orion spacecraft's European Service Module (ESM). ESA launches and operates uncrewed missions to the Moon, Mars, Jupiter, Venus, Mercury, the Sun, and various comets and asteroids. Other activities include space telescopes, Earth observation satellites, asteroid impact avoidance, telecommunication and navigation satellites, designing launch vehicles (e.g. Ariane 6 is operated through Arianespace with ESA sharing in the costs), and maintaining Europe's spaceport (the Guiana Space Centre in Kourou, French Guiana), as well as space safety and commercialisation."
     },
     {
       "id": "11-12-2011-12fca343",
@@ -311,7 +329,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Silvio Berlusconi (BAIR-luu-SKOH-nee; 29 September 1936 – 12 June 2023) was an Italian media tycoon and politician who served as the prime minister of Italy in three governments from 1994 to 1995, 2001 to 2006 and 2008 to 2011. He was a member of the Chamber of Deputies from 1994 to 2013; a member of the Senate of the Republic from 2022 until his death in 2023, and previously from March to November 2013; and a member of the European Parliament (MEP) from 2019 to 2022, and previously from 1999 to 2001. At the time of his death in 2023, he had a net worth of US$6.8 billion according to Forbes, making him the 352nd-richest man in the world and the third-wealthiest person in Italy.\n\nBerlusconi rose into the financial elite of Italy in the late 1960s. He was the controlling shareholder of Mediaset and owned the Italian football club AC Milan from 1986 to 2017. He was nicknamed Il Cavaliere ('The Knight') for his Order of Merit for Labour; he voluntarily resigned from this order in March 2014. In 2009, Forbes ranked him 12th in the list of the World's Most Powerful People due to his domination of Italian politics throughout more than fifteen years at the head of the centre-right coalition."
     },
     {
       "id": "11-12-2008-d529a7bd",
@@ -332,7 +352,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Catherine Baker Knoll (September 3, 1930 – November 12, 2008) was an American politician and member of the Democratic Party. She was the 30th lieutenant governor of Pennsylvania, serving under Governor Ed Rendell from 2003 to 2008, when she died in office. Prior to that, she served as the 72nd Pennsylvania treasurer from 1989 to 1997. She was the first woman to be lieutenant governor of Pennsylvania."
     },
     {
       "id": "11-12-2007-09137dfc",
@@ -353,7 +375,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Ira Marvin Levin (August 27, 1929 – November 12, 2007) was an American novelist, playwright, and songwriter. His works include the novels A Kiss Before Dying (1953), Rosemary's Baby (1967), The Stepford Wives (1972), This Perfect Day (1970), The Boys from Brazil (1976), and Sliver (1991). Levin also wrote the play Deathtrap (1978). Many of his novels and plays have been adapted into films. He received the Prometheus Hall of Fame Award and several Edgar Awards. In 1996 he was given the Bram Stoker Award for Lifetime Achievement."
     },
     {
       "id": "11-12-2003-a5945bae",
@@ -374,7 +398,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Iraq War (Arabic: حرب العراق, romanized: ḥarb al-ʿirāq), also referred to as the Second Gulf War (Gulf War II), was a protracted armed conflict in Iraq from 2003 to 2011. It began in March 2003 with the invasion by a United States–led coalition, which resulted in the overthrow of the Ba'athist government of Saddam Hussein. During the US occupation of Iraq, the conflict persisted as an insurgency that arose against coalition forces and the newly established Iraqi government. US forces were officially withdrawn in 2011. In 2014, the US became re-engaged in Iraq, leading a new coalition under Combined Joint Task Force – Operation Inherent Resolve, as the conflict evolved into the ongoing Islamic State insurgency.\n\nThe Iraq invasion was part of the Bush administration's broader war on terror, launched in response to the September 11 attacks. In October 2002, the US Congress passed a bipartisan resolution granting Bush authority to use military force against Iraq. The war began on March 20, 2003, when the US, joined by the UK, Australia, and Poland, initiated a \"shock and awe\" bombing campaign. Coalition forces launched a ground invasion, defeating Iraqi forces and toppling the Ba'athist regime. Saddam Hussein was captured in 2003 and executed in 2006."
     },
     {
       "id": "11-12-2003-89299e0e",
@@ -395,7 +421,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Shanghai maglev train (SMT) or Shanghai Transrapid (Chinese: 上海磁浮示范运营线; pinyin: Shànghǎi Cífú Shìfàn Yùnyíng Xiàn; lit. 'Shanghai Maglev Demonstration Operation Line') is a magnetic levitation train (maglev) line that operates in Shanghai, China. The line uses technology developed by Transrapid, a ThyssenKrupp and Siemens joint venture. The Shanghai maglev is the world's first commercial high-speed maglev and has a maximum cruising speed of 300 km/h (186 mph). Prior to May 2021, the cruising speed was 431 km/h (268 mph), making the train service the fastest in commercial operation at the time.\n\nThe train line connects Shanghai Pudong International Airport (also on Shanghai Metro's Line 2) and Longyang Road station (in the outskirts of central Pudong district of the city, with transfers to lines 2, 7, 16, and 18), where passengers can interchange to the Shanghai Metro to continue their trip to the city center. The line is not part of the Shanghai Metro network, which operates on its own right-of-way to Pudong Airport.\n\nThe journey takes 8 minutes and 10 seconds to complete the distance of 30 km (18.6 mi). A train can reach 300 km/h (186 mph) in 2 minutes and 15 seconds, while the historical maximum operational speed of 431 km/h (268 mph) could be reached after 4 minutes."
     },
     {
       "id": "11-12-2001-5cb5ce6c",
@@ -416,7 +444,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "American Airlines Flight 587 was a regularly scheduled international passenger flight from John F. Kennedy International Airport, New York City, to Las Américas International Airport, Santo Domingo, Dominican Republic. On November 12, 2001, the Airbus A300 flying the route crashed into the neighborhood of Belle Harbor on the Rockaway Peninsula of Queens, New York City, shortly after takeoff, killing all 251 passengers and nine crew members aboard, as well as five people on the ground. It is the second-deadliest aviation accident to have occurred in the United States, behind the crash of American Airlines Flight 191 in 1979, and the second-deadliest aviation incident involving any Airbus aircraft, after Iran Air Flight 655.\n\nThe location of the accident, and that it took place only two months after the September 11 attacks on the World Trade Center in nearby Manhattan, initially spawned fears of another terrorist attack, but the National Transportation Safety Board (NTSB) attributed the disaster to the first officer's overuse of rudder controls in response to wake turbulence from a preceding Japan Airlines Boeing 747-400 that took off minutes before it."
     },
     {
       "id": "11-12-2001-19529a22",
@@ -437,7 +467,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The war in Afghanistan was a prolonged armed conflict from 2001 to 2021. It began with an invasion by a United States–led coalition under the name Operation Enduring Freedom in response to the September 11 attacks (9/11) carried out by the Taliban-allied and Afghanistan-based al-Qaeda. The Taliban were expelled from major population centers by American-led forces supporting the anti-Taliban Northern Alliance, thus toppling the Taliban-ruled Islamic Emirate. In 2004, the U.S.-backed Islamic Republic was established, but by then, the Taliban, led by founder Mullah Omar, had reorganized and begun an insurgency against the Afghan government and coalition forces. The conflict ended as the 2021 Taliban offensive reestablished the Islamic Emirate. It was the longest war in United States military history, surpassing the Vietnam War by seven months.\n\nFollowing 9/11, masterminded by al-Qaeda leader Osama bin Laden, American president George W. Bush demanded that the Taliban immediately extradite him to the United States and close down al-Qaeda's camps in Afghanistan; the Taliban refused and demanded evidence of bin Laden's guilt before offering to hand him over to a neutral country. The US dismissed these offers and invaded."
     },
     {
       "id": "11-12-1999-c0e3d726",
@@ -458,7 +490,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "The 1999 Düzce earthquake occurred on 12 November at 18:57:22 local time with a moment magnitude of 7.2 and a maximum Mercalli intensity of IX (Violent), causing damage and at least 845 fatalities in Düzce, Turkey. The epicenter was approximately 100 km (62 mi) to the east of the extremely destructive 1999 İzmit earthquake that happened nearly three months earlier. Both strike-slip earthquakes were caused by movement on the North Anatolian Fault."
     },
     {
       "id": "11-12-1996-dda860c9",
@@ -474,7 +508,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Saudia is the first flag carrier of Saudi Arabia, headquartered in Jeddah. Its main hub is King Abdulaziz International Airport in Jeddah, with secondary hubs at Prince Mohammad bin Abdulaziz International Airport in Medina and King Fahd International Airport in Dammam, and a hub at King Khalid International Airport in Riyadh, which it plans to vacate by 2030 for the launch of Riyadh Air.\n\nSaudia primarily serves the Middle East and North Africa market and operates scheduled domestic and international flights to over 100 destinations across Africa, Asia, Europe, and North America. Charter flights are typically operated during the Ramadan and Hajj seasons. The airline has been a member of the SkyTeam airline alliance since 29 May 2012, becoming the first carrier from the Middle East to join the alliance. Saudia is also a founding member of the Arab Air Carriers' Organization, having joined in 1965."
     },
     {
       "id": "11-12-1995-15a21ec2",
@@ -495,7 +531,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "The Erdut Agreement (Serbo-Croatian: Erdutski sporazum / Ердутски споразум), officially the Basic Agreement on the Region of Eastern Slavonia, Baranja and Western Sirmium, is an agreement reached on 12 November 1995 between the authorities of the Republic of Croatia and the local Serb authorities of the Eastern Slavonia, Baranja and Western Syrmia region on the peaceful resolution to the Croatian War of Independence in eastern Croatia. It effectively ended the ethno-nationalist conflict in the region and initiated the process of peaceful reintegration of the region to central government control of Croatia. The reintegration was directly implemented by the United Nations. The agreement provided a set of guarantees on human and minority rights as well as on the refugee return. It was named after Erdut, the village in which it was signed by local Serb representatives.\n\nThe signers were Hrvoje Šarinić, the former prime minister of Croatia, and Milan Milanović, a local Serb politician representing the self-proclaimed Republic of Serbian Krajina (RSK) under instructions from the authorities of the Federal Republic of Yugoslavia. The witnesses were Peter Galbraith, the ambassador of the United States to Croatia at the time, and Thorvald Stoltenberg, the United Nations intermediary."
     },
     {
       "id": "11-12-1995-b01250c7",
@@ -516,7 +554,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Space Shuttle Atlantis (Orbiter Vehicle designation: OV‑104) is a retired Space Shuttle orbiter vehicle which belongs to NASA, the spaceflight and space exploration agency of the United States. Atlantis was manufactured by the Rockwell International company in Southern California and was delivered to the Kennedy Space Center in Eastern Florida in April 1985. Atlantis is the fourth operational and the second-to-last Space Shuttle built. Its maiden flight was STS-51-J made from October 3 to 7, 1985. It was, along with Challenger, one of only two orbiters equipped to carry the Shuttle-Centaur booster.\n\nAtlantis embarked on its 33rd and final mission, and the final mission of the Space Shuttle program, STS-135, on July 8, 2011. STS-134 by Endeavour was expected to be the final flight before STS-135 was authorized in October 2010. STS-135 took advantage of the processing for the STS-335 Launch on Need mission that would have been necessary if STS-134's crew became stranded in orbit. Atlantis landed for the final time at the Kennedy Space Center on July 21, 2011.\n\nBy the end of its final mission, Atlantis had orbited the Earth a total of 4,848 times, traveling nearly 126,000,000 mi (203,000,000 km), which is more than 525 times the distance from the Earth to the Moon."
     },
     {
       "id": "11-12-1993-2941d827",
@@ -537,7 +577,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Harry Robbins \"Bob\" Haldeman (October 27, 1926 – November 12, 1993) was an American political aide and businessman, best known for his service as White House Chief of Staff to President Richard Nixon and his consequent involvement in the Watergate scandal.\n\nBorn in California, Haldeman served in the Navy Reserves in World War II and attended UCLA. In 1949, he joined the J. Walter Thompson advertising agency, where he worked for 20 years as a prominent advertising executive in both Los Angeles and New York City. He made a name for himself early in Los Angeles social circles from his work as chairman of the UCLA Alumni Association and a member of the University of California Board of Regents.\n\nA long family association with the Republican Party and his own interest drew Haldeman to politics. In the 1950s, he became acquainted with Nixon, for whom he developed both an intense respect and steadfast loyalty. He began as an advance man on President Dwight D. Eisenhower's reelection campaign in 1956, again worked as an advance man on Nixon's 1960 presidential campaign, and managed Nixon's 1962 run for governor of California. When Nixon was elected President in 1968, he selected Haldeman as his chief of staff."
     },
     {
       "id": "11-12-1991-add7b842",
@@ -558,7 +600,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "The Santa Cruz massacre (also known as the Dili massacre) was the murder of at least 250 East Timorese pro-independence demonstrators in the Santa Cruz cemetery in the capital, Dili, on 12 November 1991, during the Indonesian occupation of East Timor and is part of the East Timor genocide."
     },
     {
       "id": "11-12-1990-c6957333",
@@ -579,7 +623,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "A crown prince or hereditary prince is the heir apparent to the throne in a royal or imperial monarchy. The female form of the title, crown princess, is held by a woman who is heir apparent or is married to the heir apparent.\n\nCrown prince as a descriptive term has been used throughout history for the prince who is first-in-line to a throne and is expected to succeed (i.e. the heir apparent), barring any unforeseen future event preventing this. In certain monarchies, a more specific substantive title may be accorded and become associated with the position of heir apparent (e.g. Prince of Wales in the United Kingdom, Prince of Asturias in the Kingdom of Spain and formerly the Dauphin in France). In these monarchies, the term crown prince may be used less often than the substantive title (or never).\n\nUntil the late twentieth century, no modern monarchy adopted a system whereby women would be guaranteed to succeed to the throne (i.e. absolute primogeniture). A crown princess would therefore be more likely to refer to the spouse of a crown prince. She would be styled crown princess, not in her own right but by courtesy. Many European countries have now abolished male primogeniture; a notable exception is Spain."
     },
     {
       "id": "11-12-1982-13a2d5b5",
@@ -600,7 +646,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Soviet Union, officially the Union of Soviet Socialist Republics (USSR), was a transcontinental country that spanned much of Northern Eurasia from its formation in 1922 until its dissolution in 1991. It was the world's third-most populous country, the largest by area, and bordered twelve other countries. As a diverse multinational state, it was organized as a federal union of national republics, with the largest and most populous being the Russian Soviet Federative Socialist Republic (SFSR). The world's flagship communist state, it was governed by the Communist Party under Marxism–Leninism, through soviet councils. The Soviet economy was also centrally planned. Its capital and largest city was Moscow.\n\nThe Soviet Union's roots lay in the October Revolution of 1917. It was the new government, led by Vladimir Lenin, established the Russian SFSR, and being the world's first constitutionally communist state. Following the Russian Revolution, and the Bolshevik victory in the Russian Civil War, the Russian SFSR and its subordinate republics were merged into the Soviet Union in 1922. Following Lenin's death in 1924, a six-year power struggle saw Joseph Stalin emerge as the country's undisputed personalist ruler. He initiated rapid industrialization and forced collectivization that led to significant growth, but contributed to a devastating famine in the 1930s that killed millions."
     },
     {
       "id": "11-12-1981-f5f23793",
@@ -621,7 +669,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Space Shuttle program was the fourth human spaceflight program carried out by the U.S. National Aeronautics and Space Administration (NASA), which accomplished routine transportation for Earth-to-orbit crew and cargo from 1981 to 2011. Its official program name was carried over from the 1969 plan for the Space Transportation System (STS) of reusable spacecraft. Only the shuttle and supporting rockets were funded for development; a proposed nuclear lunar shuttle in the plan was canceled in 1972. It flew 135 missions and carried 355 astronauts from 16 countries, many on multiple trips.\n\nThe Space Shuttle, composed of an orbiter launched with two reusable solid rocket boosters and a disposable external fuel tank, carried up to eight astronauts and up to 50,000 lb (23,000 kg) of payload into low Earth orbit (LEO). When its mission was complete, the orbiter would reenter the Earth's atmosphere and land like a glider at either the Kennedy Space Center or Edwards Air Force Base.\n\nThe Shuttle is the only winged crewed spacecraft to have achieved orbit and landing, and the first reusable crewed space vehicle that made multiple flights into orbit. Its missions involved carrying large payloads to various orbits including the International Space Station (ISS), providing crew rotation for the space station, and performing service missions on the Hubble Space Telescope."
     },
     {
       "id": "11-12-1980-afbc4b02",
@@ -642,7 +692,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The National Aeronautics and Space Administration (NASA) is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space. Headquartered in Washington, D.C., NASA operates ten field centers across the US and is organized into three mission directorates: Human Spaceflight, Research and Technology, and Science. Established in 1958 amid the Space Race, NASA succeeded the National Advisory Committee for Aeronautics (NACA) to give the US space program a distinct civilian orientation focused on peaceful applications. Since then, it has led most American spaceflight programs, including Project Mercury, Project Gemini, the Apollo program, Skylab, the Space Shuttle, the International Space Station (ISS), and the ongoing multinational Artemis program.\n\nNASA maintains extensive ground and communications infrastructure, including the Deep Space Network and the Near Earth Network. Its science programs focus on Earth observation through the Earth Observing System, heliophysics research, Solar System exploration with robotic missions such as New Horizons and the Perseverance rover, and astrophysics investigations using space-based observatories including the James Webb Space Telescope and the Hubble Space Telescope. The Launch Services Program oversees operations for uncrewed launches."
     },
     {
       "id": "11-12-1979-67565969",
@@ -663,7 +715,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Iran hostage crisis (Persian: بحران گروگانگیری سفارت آمریکا) began on November 4, 1979, when 66 Americans, including diplomats and other civilian personnel, were taken hostage at the Embassy of the United States in Tehran, with 52 of them being held until the end of the crisis on January 20, 1981. The incident occurred after the Muslim Student Followers of the Imam's Line stormed and occupied the building in the months following the Iranian Revolution. With support from Ruhollah Khomeini, who had led the Iranian Revolution and would eventually establish the present-day Islamic Republic of Iran, the hostage-takers demanded that the United States extradite Iranian king Mohammad Reza Pahlavi, who had been granted asylum by the Carter administration for cancer treatment. Notable among the assailants were Hossein Dehghan (future Minister of Defense of Iran), Mohammad Ali Jafari (future Commander-in-Chief of the Islamic Revolutionary Guard Corps), and Mohammad Bagheri (future Chief of the General Staff of the Iranian Armed Forces). The hostage crisis contributed to a dramatic decline in Iran–United States relations. After 444 days, it came to an end with the signing of the Algiers Accords between the Iranian and American governments; Pahlavi had died in Cairo, Egypt, on July 27, 1980."
     },
     {
       "id": "11-12-1977-0d368c36",
@@ -679,7 +733,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "France, officially the French Republic, is a country primarily located in Western Europe. Its overseas regions and territories include French Guiana in South America, Saint Pierre and Miquelon in the North Atlantic, the French West Indies, and many islands in Oceania and the Indian Ocean. Metropolitan France shares borders with Belgium and Luxembourg to the north; Germany to the northeast; Switzerland to the east; Italy and Monaco to the southeast; Andorra and Spain to the south; and a maritime border with the United Kingdom to the northwest. Its metropolitan area extends from the Rhine to the Atlantic Ocean and from the Mediterranean Sea to the English Channel and the North Sea. Its 18 integral regions—five of which are overseas—span a combined area of 632,702 km2 (244,288 sq mi), with a total population estimated at over 69.1 million in 2026. Its capital, largest city and main cultural and economic centre is Paris, with a metropolitan population of over 13 million.\n\nMetropolitan France was settled during the Iron Age by Celtic tribes known as Gauls before Rome annexed the area in 51 BC, leading to a distinct Gallo-Roman culture. In the Early Middle Ages, the Franks formed the kingdom of Francia, which became the heartland of the Carolingian Empire. The Treaty of Verdun of 843 partitioned the empire, with West Francia evolving into the Kingdom of France."
     },
     {
       "id": "11-12-1971-ef85f937",
@@ -700,7 +756,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Vietnamization was a policy enacted in early 1969 by the Richard Nixon administration aimed at ending U.S. involvement in the Vietnam War by expanding, equipping, and training the South Vietnamese armed forces (ARVN) and increasing their combat role, while at the same reducing involvement of U.S. combat troops. The policy of Vietnamization, despite its successful execution, was ultimately a failure as the improved ARVN forces were unable to stop North Vietnam and its People's Army of Vietnam (PAVN). The South Vietnamese government collapsed with the fall of Saigon in April 1975 and north and south Vietnam were subsequently unified under communism as the Socialist Republic of Vietnam.\n\nThe policy of Vietnamization was brought on by North Vietnam's Tet Offensive in early 1968 which had led to increasing opposition among the American public to continued involvement in the war. This continued to increase following other events such as the 1968 My Lai massacre, the 1970 invasion of Cambodia, and the 1971 leaking of the Pentagon Papers. The term \"Vietnamization\" originated from a meeting on January 28, 1969, of the National Security Council. General Andrew Goodpaster, commander of the Military Assistance Command, Vietnam, stated that the ARVN had been improving to the point that the war could be \"de-Americanized\"."
     },
     {
       "id": "11-12-1970-b233ba49",
@@ -721,7 +779,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "The 1970 Bhola cyclone, also known as the Great Cyclone of 1970 or simply the Bhola Cyclone, was the deadliest tropical cyclone on record, as well as one of the deadliest humanitarian disasters ever recorded. It struck East Pakistan (present-day Bangladesh) and India's West Bengal on 12 November 1970. At least 300,000 people died in the storm, possibly as many as 500,000, primarily as a result of the storm surge that flooded much of the low-lying islands of the Ganges Delta. The Bhola cyclone was the sixth and strongest cyclonic storm of the 1970 North Indian Ocean cyclone season.\n\nThe cyclone formed over the central Bay of Bengal on 8 November and travelled northward, intensifying as it did so. It reached its peak with winds of 185 km/h (115 mph) on 10 November, and made landfall on the coast of East Pakistan on the following afternoon. The storm surge devastated many of the offshore islands, wiping out villages and destroying crops throughout the region. In the most severely affected upazila Tazumuddin, over 45% of the population of 167,000 were killed by the storm.\n\nThe Pakistani government, led by junta leader General Yahya Khan, was criticized for its delayed handling of relief operations following the storm, both by local political leaders in East Pakistan and by the international media."
     },
     {
       "id": "11-12-1969-1f47da7c",
@@ -742,7 +802,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "11-12-1969-195c17af",
@@ -763,7 +825,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Liu Shaoqi (Chinese: 刘少奇; 24 November 1898 – 12 November 1969) was a Chinese revolutionary and politician. He was the chairman of the Standing Committee of the National People's Congress from 1954 to 1959, first-ranking vice chairman of the Chinese Communist Party (CCP) from 1956 to 1966, and the chairman of the People's Republic of China (president of China) from 1959 to 1968. He was considered to be a possible successor to Chairman Mao Zedong, but was purged during the Cultural Revolution.\n\nIn his early years, Liu participated in the labor movement, including the May Thirtieth Movement. After the Chinese Civil War began in 1927, he was assigned by the CCP to work in Shanghai and Northeast China, and travelled to the Jiangxi Soviet in 1932. He participated in the Long March, and was appointed as the Party Secretary in North China in 1936 to lead anti-Japanese resistance efforts in the area. During the Second Sino-Japanese War, Liu led the CCP's Central Plains Bureau. After the New Fourth Army incident in 1941, Liu became a political commissar of the New Fourth Army. After Liu returned to Yan'an in 1943, he became a secretary of the CCP Secretariat and a vice chairman of the Central Military Commission.\n\nAfter the proclamation of the People's Republic of China in 1949, Liu became a vice chairman of the Central People's Government."
     },
     {
       "id": "11-12-1965-52b2425a",
@@ -784,7 +848,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Syedna Taher Saifuddin (4 August 1888 – 12 November 1965), also known as Taher Saifuddin, was the 51st and longest serving Da'i al-Mutlaq of the Dawoodi Bohras. Saifuddin adapted the modernisation in Western and European ideas, and established its benefits for the Bohras, whilst still steeped in the traditions and the culture of the community's Fatimid heritage. Saifuddin laid substantial groundwork in terms of philanthropy, education, entrepreneurship, social outreach, political outreach, and community upliftment upon which his successors continued to build, resulting in an unprecedented era of prosperity among the Dawoodi Bohras."
     },
     {
       "id": "11-12-1963-4f1a4240",
@@ -805,7 +871,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Michael Rogers (born November 12, 1963) is an American media executive, journalist, fundraiser, blogger and gay rights activist. He is partner and vice chairman of Raw Story Media, Inc., co-owner of Alternet Media, and founder and Director of Netroots Connect. He is also known for his work in reporting on closeted gay politicians who are anti-gay. He was the subject of the 2009 American HBO documentary film Outrage."
     },
     {
       "id": "11-12-1962-c7e6ffc3",
@@ -826,7 +894,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Roque Victoriano González Garza (March 23, 1885 – November 12, 1962) was a Mexican general and politician who served as acting President of Mexico from January to June 1915. He was appointed by the Convention of Aguascalientes during the Mexican Revolution, and had previously been an important advisor to President Francisco Madero and a member of the Chamber of Deputies. He was later a founder of the anti-communist, xenophobic, antisemitic, nationalist Revolutionary Mexicanist Action party and its leader from 1933 to 1934."
     },
     {
       "id": "11-12-1961-0a5b99ce",
@@ -847,7 +917,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "A ketch is a two-masted sailboat whose mainmast is taller than the mizzen mast (or after-mast), and whose mizzen mast is stepped forward of the rudder post. The mizzen mast being stepped forward of the rudder post is what distinguishes the ketch from a yawl, which has its mizzen mast stepped aft of its rudder post. In the 19th and 20th centuries, ketch rigs were often employed on larger yachts and working watercraft, but ketches are also used as smaller working watercraft as short as 15 feet, or as small cruising boats, such as Bill Hanna's Tahiti ketches or L. Francis Herreshoff's Rozinante and H-28."
     },
     {
       "id": "11-12-1958-66dcc937",
@@ -863,7 +935,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Warren Harding (June 18, 1924 – February 27, 2002) was an American rock climber. He was the leader of the first team to climb El Capitan, Yosemite Valley, in 1958. Harding made many first ascents in Yosemite, some 28 in all, including The Wall of Early Morning Light (later The Dawn Wall).\n\nHe was nicknamed \"Batso\", a reference to his penchant for spending days living on vertical cliffs and his exuberant and iconoclastic nature. Harding developed specialized equipment for climbing big walls, such as the \"bat tent\" for sleeping, and \"bat hooks\" used to hook precariously on small cut-out bits of granite—examples of his B.A.T. or 'Basically Absurd Technology' products.\n\nHarding authored the book Downward Bound: A Mad! Guide to Rock Climbing. The book contains a description of the ascent of the Nose and the Wall of Early Morning Light (1970), as well as instructions in climbing basics, ratings of prominent climbers of the period and a humorous account of rock climbing controversies and lifestyles of the 1960s and 1970s."
     },
     {
       "id": "11-12-1958-566d6a4c",
@@ -884,7 +958,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Gustaf Fredrik \"Jotte\" Söderström (November 25, 1865 in Stockholm – November 12, 1958 in Lidingö) was a Swedish athlete and tug of war competitor.\n\nSöderström represented Djurgårdens IF. He is the brother of Olympic medal-winning athlete Bruno Söderström.\n\nSöderström became two times Swedish national champion in both the shot put and discus throw. In 1897 his mark in the discus throw was a distance of 38.70 m and was further than the world record. Howeverz, for an unknown reason, this achievement became an official world record."
     },
     {
       "id": "11-12-1956-6dea539b",
@@ -905,7 +981,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Suez Crisis, also known as the second Arab–Israeli war, the Tripartite Aggression in the Arab world and the Sinai War in Israel, was a British–French–Israeli invasion of Egypt in 1956. Israel invaded on 29 October, with the primary objective of re-opening the Straits of Tiran and the Gulf of Aqaba as the recent tightening of the eight-year-long Egyptian blockade prevented Israeli passage. After issuing a joint ultimatum for a ceasefire, the United Kingdom and France joined the Israelis on 31 October in an attempt to depose Egyptian President Gamal Abdel Nasser and regain control of the Suez Canal (which Nasser had nationalised earlier that year). The countries came under heavy political pressure from the United States, the Soviet Union and the United Nations, prompting their withdrawal from Egypt.\n\nThe crisis demonstrated that the United Kingdom and France could no longer implement independent foreign policies without U.S. consent. Israel's four-month-long occupation of the Egyptian-occupied Gaza Strip and Egypt's Sinai Peninsula enabled it to freely navigate the Straits of Tiran, but the Suez Canal was closed from October 1956 to March 1957.\n\nThe crisis strengthened Nasser's standing, internationally humiliating the British (as historians questioned its role as a superpower) and the French during the Cold War."
     },
     {
       "id": "11-12-1955-1682a842",
@@ -926,7 +1004,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Alfréd Hajós (1 February 1878 – 12 November 1955) was a Hungarian swimmer, football (soccer) player, referee, manager, and career architect. He was the first modern Olympic swimming champion and the first Olympic champion of Hungary. Formerly excelling in track including discus and hurdles, he was part of the first National European football/soccer team fielded by Hungary in 1902, later serving as a referee as well as the manager and coach of the national football team."
     },
     {
       "id": "11-12-1955-f95b1008",
@@ -947,7 +1027,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Sarah Wambaugh (March 6, 1882 – November 12, 1955) was an American political scientist."
     },
     {
       "id": "11-12-1948-660c3b1c",
@@ -968,7 +1050,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The aftermath of World War II saw the rise of two global superpowers, the United States and the Soviet Union. The aftermath of World War II was also defined by the rising threat of nuclear warfare, the creation and implementation of the United Nations as an intergovernmental organization, and the decolonization of Asia, Oceania, South America and Africa by European and East Asian powers, most notably by the United Kingdom, France, and Japan.\n\nOnce allies during World War II, the United States and the Soviet Union became competitors on the world stage and engaged in the Cold War, so called because it never resulted in overt, declared total war between the two powers. It was instead characterized by espionage, political subversion, and proxy wars. Western Europe was rebuilt through the American Marshall Plan, whereas Central and Eastern Europe fell under the Soviet sphere of influence and eventually behind an \"Iron Curtain\". Europe was divided into a U.S.-led Western Bloc and a Soviet-led Eastern Bloc. Internationally, alliances with the two blocs gradually shifted, with some nations trying to stay out of the Cold War through the Non-Aligned Movement."
     },
     {
       "id": "11-12-1948-1a34cb22",
@@ -989,7 +1073,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Hassan Rouhani (born Hassan Fereydoun, 12 November 1948) is an Iranian politician who served as the president of Iran from 2013 to 2021. He is also a sharia lawyer (\"Wakil\"), academic, former diplomat and Islamic cleric. He served as a member of Iran's Assembly of Experts from 1999 to 2024. He was a member of the Expediency Council from 1991 to 2013, and was a member of the Supreme National Security Council from 1989 to 2021.\n\nRouhani was deputy speaker of the fourth and fifth terms of the Parliament of Iran (Majlis) and Secretary of the Supreme National Security Council from 1989 to 2005. In the latter capacity, he was the country's top negotiator with the EU three, the UK, France, and Germany, on nuclear technology in Iran, and has also served as a Shia mujtahid (a senior cleric), and economic trade negotiator.\n\nOn 7 May 2013, Rouhani registered for the presidential election that was held on 14 June 2013. He campaigned on promises to restore the economy, improve rocky relations with Western nations, and prepare a \"civil rights charter\" if elected. He also expressed official support for upholding the rights of ethnic and religious minorities. He was elected as President of Iran on 15 June, defeating Tehran mayor Mohammad Bagher Ghalibaf and four other candidates; he took office on 3 August 2013."
     },
     {
       "id": "11-12-1946-d5408607",
@@ -1010,7 +1096,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Madan Mohan Malaviya (25 December 1861 — 12 November 1946; Hindi pronunciation: [məd̪ən̪ moːɦən̪ maːlʋiːj] ) was an Indian scholar, educational reformer, and activist notable for his role in the Indian independence movement. He was president of the Indian National Congress four times and the founder of Akhil Bharat Hindu Mahasabha. He was addressed as Pandit, a title of respect. Malaviya is known as the founder of one of the most prestigious universities of India named Banaras Hindu University.\n\nMalaviya strove to promote modern education among Indians and founded the Banaras Hindu University (BHU) at Varanasi in 1916, which was created under the 1915 BHU Act. It is the largest residential university in Asia and one of the largest in the world, with over 40,000 students across arts, commerce, sciences, engineering, linguistic, ritual, medicine, agriculture, performing arts, law, management, and technology disciplines from all over the world. He was the Vice Chancellor of the Banaras Hindu University from 1919 to 1938.\n\nMalaviya was one of the founders of the Bharat Scouts and Guides. He founded a highly influential English newspaper, The Leader, in 1919, published from Allahabad. He was also the chairman of Hindustan Times from 1924 to 1946. His efforts resulted in the launch of its Hindi edition named Hindustan Dainik in 1936."
     },
     {
       "id": "11-12-1945-b52d00f9",
@@ -1031,7 +1119,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "John Tracy Kidder (November 12, 1945 – March 24, 2026) was an American writer of nonfiction books. He received the Pulitzer Prize for The Soul of a New Machine (1981), about the creation of a new computer at Data General Corporation. Kidder received praise and awards for other works, including Mountains Beyond Mountains (2003), a biography of physician and anthropologist Paul Farmer, the founder of Partners in Health.\n\nKidder was considered a literary journalist because of the strong story line and personal voice in his writing. He cited as his writing influences John McPhee, A. J. Liebling, and George Orwell. In a 1984 interview he said, \"McPhee has been my model. He's the most elegant of all the journalists writing today, I think.\"\n\nHe wrote in a 1994 essay, \"In fiction, believability may have nothing to do with reality or even plausibility. It has everything to do with those things in nonfiction. I think that the nonfiction writer's fundamental job is to make what is true believable.\""
     },
     {
       "id": "11-12-1944-da402aca",
@@ -1052,7 +1142,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "11-12-1944-f2987f65",
@@ -1073,7 +1165,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Booker Taliaferro Jones Jr. (born November 12, 1944) is an American musician, songwriter, record producer and arranger, best known as the frontman of the band Booker T. & the M.G.'s. He has also worked as a session musician with many well-known artists of the 20th and 21st centuries, earning him a Grammy Award for Lifetime Achievement.\n\nWith the death of guitarist Steve Cropper on December 3, 2025, Jones is the last surviving original member of Booker T. & the M.G.’s."
     },
     {
       "id": "11-12-1942-196bd7ed",
@@ -1094,7 +1188,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The Naval Battle of Guadalcanal took place from 12 to 15 November 1942 and was the decisive engagement in a series of naval battles between Allied (primarily American) and Imperial Japanese forces during the months-long Guadalcanal campaign in the Solomon Islands during World War II. The action consisted of combined air and sea engagements over four days, most near Guadalcanal and all related to a Japanese effort to reinforce land forces on the island. The only two U.S. Navy admirals to be killed in a surface engagement in the war were lost in this battle.\n\nAllied forces landed on Guadalcanal on 7 August 1942 and seized an airfield, later called Henderson Field, that was under construction by the Japanese military. There were several subsequent attempts to recapture the airfield by the Imperial Japanese Army and Navy using reinforcements delivered to Guadalcanal by ship, efforts which ultimately failed. In early November 1942, the Japanese organized a transport convoy to take 7,000 infantry troops and their equipment to Guadalcanal to attempt once again to retake the airfield. Several Japanese warship forces were assigned to bombard Henderson Field with the goal of destroying Allied aircraft that posed a threat to the convoy."
     },
     {
       "id": "11-12-1941-097708ce",
@@ -1115,7 +1211,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Soviet Union, officially the Union of Soviet Socialist Republics (USSR), was a transcontinental country that spanned much of Northern Eurasia from its formation in 1922 until its dissolution in 1991. It was the world's third-most populous country, the largest by area, and bordered twelve other countries. As a diverse multinational state, it was organized as a federal union of national republics, with the largest and most populous being the Russian Soviet Federative Socialist Republic (SFSR). The world's flagship communist state, it was governed by the Communist Party under Marxism–Leninism, through soviet councils. The Soviet economy was also centrally planned. Its capital and largest city was Moscow.\n\nThe Soviet Union's roots lay in the October Revolution of 1917. It was the new government, led by Vladimir Lenin, established the Russian SFSR, and being the world's first constitutionally communist state. Following the Russian Revolution, and the Bolshevik victory in the Russian Civil War, the Russian SFSR and its subordinate republics were merged into the Soviet Union in 1922. Following Lenin's death in 1924, a six-year power struggle saw Joseph Stalin emerge as the country's undisputed personalist ruler. He initiated rapid industrialization and forced collectivization that led to significant growth, but contributed to a devastating famine in the 1930s that killed millions."
     },
     {
       "id": "11-12-1941-01f5aa0f",
@@ -1131,7 +1229,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Chervona Ukraina (Ukrainian: \"Червона Україна\", lit. \"Red Ukraine\") was an Admiral Nakhimov-class light cruiser of the Soviet Navy assigned to the Black Sea Fleet. During World War II, she supported Soviet forces during the Sieges of Odessa and Sevastopol before being sunk at Sevastopol on 12 November 1941 by German aircraft. She was raised in 1947 and was used as a training hulk before becoming a target ship in 1950."
     },
     {
       "id": "11-12-1940-1c861a89",
@@ -1152,7 +1252,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "11-12-1940-1208161c",
@@ -1173,7 +1275,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "11-12-1938-1169454a",
@@ -1194,7 +1298,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Like many other countries at the time, Germany suffered the economic effects of the Great Depression in the early 1930s, with unemployment soaring after the Wall Street crash of 1929. After Adolf Hitler became Chancellor of Germany in January 1933, he introduced policies aimed at improving the economy. The changes included privatization of state-owned industries, tariffs, and an attempt to achieve autarky (national economic self-sufficiency). Weekly earnings increased by 19% in real terms from 1933 to 1939, but this largely resulted from employees working longer hours, while the hourly wage-rates remained close to the lowest levels reached during the Great Depression. Reduced foreign trade would mean rationing of consumer goods like poultry, fruit, and clothing for many Germans.\n\nThe Nazis believed in war as the primary engine of human progress, and saw the purpose of a country's economy as enabling that country to fight and win wars of expansion. As such, almost immediately after coming to power, they embarked on a vast program of military rearmament, which quickly dwarfed civilian investment. During the 1930s, Nazi Germany increased its military spending faster than any other state in peacetime, and the military sector eventually came to represent the majority of the German economy in the 1940s."
     },
     {
       "id": "11-12-1938-1860956d",
@@ -1215,7 +1321,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Benjamin William Mkapa (12 November 1938 – 23 July 2020) was the third president of Tanzania, in office from 1995 to 2005. He was Chairman of the Revolutionary State Political Party (Chama Cha Mapinduzi, CCM)."
     },
     {
       "id": "11-12-1933-895995ac",
@@ -1236,7 +1344,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Jalal Talabani (Kurdish: جەلال تاڵەبانی, romanized: Celal Talebanî, Arabic: جلال طالباني, romanized: Jalāl Ṭālabānī; 1933 – 3 October 2017) was an Iraqi Kurdish politician who served as the 6th president of Iraq from 2005 to 2014, as well as the president of the Governing Council of Iraq.\n\nTalabani was the founder and secretary-general of one of the main Kurdish political parties, the Patriotic Union of Kurdistan (PUK). He was a prominent member of the Interim Iraq Governing Council, which was established following the overthrow of Saddam Hussein in the 2003 invasion of Iraq. Talabani was an advocate for Kurdish rights and democracy in Iraq for more than 50 years."
     },
     {
       "id": "11-12-1929-739676ef",
@@ -1257,7 +1367,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Grace Patricia Kelly (November 12, 1929 – September 14, 1982) was an American actress and Princess of Monaco as the wife of Prince Rainier III from their marriage on April 18, 1956, until her death in 1982. Prior to her marriage, she achieved stardom in several significant Hollywood films in the early to mid-1950s. She received an Academy Award and three Golden Globe Awards, and was ranked 13th on the American Film Institute's 25 Greatest Female Stars list.\n\nKelly was born into a prominent Catholic family in Philadelphia. After graduating from the American Academy of Dramatic Arts in 1949, she began appearing in New York City theatrical productions and television broadcasts. Kelly made her film debut in Fourteen Hours (1951) and gained stardom from her roles in Fred Zinnemann's western film High Noon (1952), and John Ford's adventure-romance Mogambo (1953), the latter of which earned her the Academy Award for Best Supporting Actress nomination. She won the Academy Award for Best Actress for her performance in the drama The Country Girl (1954). Other notable works include the war film The Bridges at Toko-Ri (1954), the romantic comedy High Society (1956), and three Alfred Hitchcock suspense thrillers: Dial M for Murder (1954), Rear Window (1954), and To Catch a Thief (1955).\n\nKelly retired from acting at age 26 to marry Rainier and began her duties as Princess of Monaco."
     },
     {
       "id": "11-12-1928-66bb9217",
@@ -1278,7 +1390,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "SS Vestris was a 1912 steam ocean liner operated by Lamport and Holt Line and used on its service between New York and the River Plate. On 12 November 1928 she began listing in heavy seas about 200 miles (300 km) off Hampton Roads, Virginia, was abandoned, and sank, killing more than 100 people. Her wreck is thought to lie some 1.2 miles (2 km) beneath the North Atlantic.\n\nThe sinking attracted much press coverage at the time and remains notable for the loss of life, particularly of women and children when the ship was being abandoned. The sinking and subsequent inquiries may also have shaped the second International Convention for the Safety of Life at Sea (SOLAS) in 1929."
     },
     {
       "id": "11-12-1927-5f8570a2",
@@ -1299,7 +1413,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Lev Davidovich Trotsky (né Bronstein; 7 November [O.S. 26 October] 1879 – 21 August 1940), better known as Leon Trotsky, was a Russian revolutionary, Soviet politician, and political theorist. He was a key figure in the 1905 Revolution, the October Revolution of 1917, the Russian Civil War, and the establishment of the Soviet Union, from which he was exiled in 1929 before his assassination in 1940. Trotsky and Vladimir Lenin were widely considered the two most prominent figures in the Soviet state from 1917 until Lenin's death in 1924. Ideologically a Marxist and a Leninist, Trotsky's ideas and beliefs inspired a school of Marxism known as Trotskyism.\n\nTrotsky joined the Russian Social Democratic Labour Party in 1898, being arrested and exiled to Siberia for his activities. In 1902 he escaped to London, where he met Lenin. Trotsky initially sided with the Mensheviks against Lenin's Bolsheviks in the party's 1903 schism, but declared himself non-factional in 1904. During the 1905 Revolution, Trotsky was elected chairman of the Saint Petersburg Soviet. He was again exiled to Siberia, but escaped in 1907 and lived abroad. After the February Revolution of 1917, Trotsky joined the Bolsheviks and was elected chairman of the Petrograd Soviet."
     },
     {
       "id": "11-12-1926-8f2dea85",
@@ -1320,7 +1436,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Robert Lionel Archibald Goff, Baron Goff of Chieveley, (12 November 1926 – 14 August 2016) was an English barrister and judge who was Senior Lord of Appeal in Ordinary, the equivalent of today's President of the Supreme Court. Best known for establishing unjust enrichment as a branch of English law, he has been described by Andrew Burrows as \"the greatest judge of modern times\". Goff was the original co-author of Goff & Jones, the leading English law textbook on restitution and unjust enrichment, first published in 1966. He practised as a commercial barrister from 1951 to 1975, following which he began his career as a judge. He was appointed to the Judicial Committee of the House of Lords in 1986.\n\nGoff was born in his mother's family home in Perthshire, Scotland, and was raised in Hampshire, England. He obtained a place at New College, Oxford, but was called up in December 1944 and served in the Scots Guards in Italy until going to Oxford in October 1948. He earned a first-class degree in Jurisprudence there, and three weeks after receiving his examination results was offered a fellowship at Oxford. He accepted this on condition that he could be called to the Bar first. He was called to the Bar at the Inner Temple in 1951, and appointed fellow and tutor at Lincoln College, Oxford, and a university lecturer in Jurisprudence in 1952."
     },
     {
       "id": "11-12-1920-5a00e9f5",
@@ -1341,7 +1459,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The Kingdom of Italy was a unitary state that existed from 17 March 1861, when Victor Emmanuel II, King of Sardinia, was proclaimed King of Italy, until 18 June 1946, when the monarchy was abolished, following civil discontent that led to an institutional referendum on 2 June, resulting in the establishment of the modern Italian Republic. The kingdom was established through the unification of several states over a decades-long process, called the Risorgimento. That process was influenced by House of Savoy-ruled Sardinia, which was one of Italy's legal predecessor states.\n\nIn 1866, the Third Italian War of Independence broke out; it was part of the Italo-Prussian Alliance against the Austrian Empire. Upon victory, Italy received Veneto. Italian troops captured Rome in 1870, ending the more than one thousand years of Papal temporal power.\n\nIn the last two decades of the 19th century, Italy developed into a colonial power, resulting to the establishment of the Italian Empire in 1882; that year, it entered into the 'Triple Alliance' with the German Empire and the Austro-Hungarian Empire, following strong disagreements with the French Third Republic about their respective colonial expansions. Although relations with Berlin became very friendly, the alliance with Vienna remained purely formal, due in part to Italy's desire to acquire Trentino and Trieste from Austria-Hungary."
     },
     {
       "id": "11-12-1920-50845a68",
@@ -1362,7 +1482,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Richard Quine (November 12, 1920 – June 10, 1989) was an American director, actor, and singer.\n\nHe began acting as a child in radio, vaudeville, and stage productions before being signed to Metro-Goldwyn-Mayer in his early twenties. When his acting career began to wane after World War II, Quine began working as a film director. He later moved into producing and directing television. Quine's films as director include Bell, Book and Candle (1958), The World of Suzie Wong (1960), Paris When It Sizzles (1964), How to Murder Your Wife (1965), and The Prisoner of Zenda (1979). George Axelrod called him \"sweet and highly talented, but totally insane, which made him exactly my kind of person.\""
     },
     {
       "id": "11-12-1918-8ef981ec",
@@ -1383,7 +1505,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "The dissolution of Austria-Hungary was a major political event that occurred as a result of the growth of internal social contradictions and the separation of different parts of Austria-Hungary. The more immediate reasons for the collapse of the state were World War I, the worsening food crisis since late 1917, general starvation in Cisleithania during the winter of 1917–1918, the demands of Austria-Hungary's military alliance with the German Empire and its de facto subservience to the German High Command, and its conclusion of the Bread Peace of 9 February 1918 with Ukraine, resulting in uncontrollable civil unrest and nationalist secessionism. The Austro-Hungarian Empire had additionally been weakened over time by a widening gap between Hungarian and Austrian interests. Furthermore, a history of chronic overcommitment rooted in the 1815 Congress of Vienna in which Metternich pledged Austria to fulfill a role that necessitated unwavering Austrian strength and resulted in overextension. Upon this weakened foundation, additional stressors during World War I catalyzed the collapse of the empire. The 1917 October Revolution and the Wilsonian peace pronouncements from January 1918 onward encouraged socialism on the one hand, and nationalism on the other, or alternatively a combination of both tendencies, among all peoples of the Habsburg monarchy."
     },
     {
       "id": "11-12-1916-2a90a173",
@@ -1404,7 +1528,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Percival Lowell (March 13, 1855 – November 12, 1916) was an American businessman, author, mathematician, and astronomer who fueled speculation that there were canals on Mars, and furthered theories of a ninth planet within the Solar System. He founded the Lowell Observatory in Flagstaff, Arizona, and formed the beginning of the effort that led to the discovery of Pluto 14 years after his death."
     },
     {
       "id": "11-12-1912-0daa4197",
@@ -1425,7 +1551,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "The Terra Nova Expedition, officially the British Antarctic Expedition, was an expedition to Antarctica which took place between 1910 and 1913. Led by Captain Robert Falcon Scott, the expedition had various scientific and geographical objectives. Scott wished to continue the scientific work that he had begun when leading the Discovery Expedition from 1901 to 1904, and wanted to be the first to reach the geographic South Pole.\n\nHe and four companions attained the pole on 17 January 1912, where they found that a Norwegian team led by Roald Amundsen had preceded them by 34 days. Scott's party of five died on the return journey from the pole; some of their bodies, journals, and photographs were found by a search party eight months later. The expedition, named after its supply ship, was a private venture financed by public contributions and a government grant. It had further backing from the Admiralty, which released experienced seamen to the expedition, and from the Royal Geographical Society. The expedition's team of scientists carried out a comprehensive scientific programme, while other parties explored Victoria Land and the Western Mountains. An attempted landing on and exploration of King Edward VII Land was unsuccessful. A journey to Cape Crozier in June and July 1911 was the first extended sledging journey in the depths of the Antarctic winter."
     },
     {
       "id": "11-12-1912-595ad31f",
@@ -1446,7 +1574,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The First Balkan War lasted from October 1912 to May 1913 and involved actions of the Balkan League (the Kingdoms of Bulgaria, Serbia, Greece and Montenegro) against the Ottoman Empire. The Balkan states' combined armies overcame the initially numerically inferior (significantly superior by the end of the conflict) and strategically disadvantaged Ottoman armies, achieving rapid success.\n\nThe war was a comprehensive and unmitigated disaster for the Ottomans, who lost 83% of their European territories and 69% of their European population. As a result of the war, the League captured and partitioned almost all of the Ottoman Empire's remaining territories in Europe. Ensuing events also led to the creation of an independent Albania, which dissatisfied the Serbs. Bulgaria, meanwhile, was dissatisfied over the division of the spoils in Macedonia and attacked its former allies, Serbia and Greece, on 16 June 1913, which provoked the start of the Second Balkan War.\n\nDuring the war, many civilians were either killed or forced to flee their homes."
     },
     {
       "id": "11-12-1909-8221e678",
@@ -1467,7 +1597,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Henry Ringling North (November 12, 1909 – October 2, 1993) was an American businessman, as a circus proprietor who was the vice president, treasurer, director and operations chief, while his brother, John Ringling North, was the president and chairman of the Ringling Bros. and Barnum & Bailey Circus, founded by their uncles."
     },
     {
       "id": "11-12-1905-f3ca702b",
@@ -1488,7 +1620,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "A referendum regarding the choice of the new monarch was held in Norway on 12 and 13 November 1905. Voters were asked whether they approved of the Storting's decision to authorise the government to make the offer of the throne of the newly self-ruling country. The Storting had wanted to offer the throne to Prince Carl of Denmark, but the prince insisted that the Norwegian people had a choice to decide if they wanted him to be the future King or not.\n\nThe proposal was approved by 79% of voters. Following the referendum, the Storting formally offered the throne to Carl on 18 November; Carl accepted, assuming the throne as King Haakon VII. The new royal family arrived in Norway on 25 November. King Haakon and Queen Maud were crowned in a ceremony in Nidaros Cathedral in Trondheim on 22 June 1906. Haakon became Norway's first separate monarch in 518 years."
     },
     {
       "id": "11-12-1896-5f80c504",
@@ -1509,7 +1643,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Joseph James Cheeseman (March 7, 1843 – November 12, 1896) was the 12th president of Liberia. Born at Edina in Grand Bassa County, he was elected three times on the True Whig ticket. Cheeseman was educated at Liberia College (now University of Liberia)."
     },
     {
       "id": "11-12-1894-e53ad0c2",
@@ -1530,7 +1666,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Thorleif Schjelderup-Ebbe (12 November 1894 in Kristiania – 8 June 1976 in Oslo) was a Norwegian zoologist and comparative psychologist. He was the first person to describe a pecking order of hens, a discovery that contributed to understanding dominance hierarchies across species and influenced the field of ethology."
     },
     {
       "id": "11-12-1893-c7519ab0",
@@ -1551,7 +1689,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Abdur Rahman Khan Barakzai (1840/1844 – 1 October 1901), also known by his epithet as the Iron Emir, was Emir of Afghanistan from 11 August 1880 until his death on 1 October 1901. He is known for uniting the country after years of strong decentralization and internal fighting, and for the negotiation of the Durand Line agreement with British India.\n\nAbdur Rahman Khan was the only son of Mohammad Afzal Khan, and grandson of Dost Mohammad Khan, founder of the Barakzai dynasty. Abdur Rahman Khan re-established the writ of the Afghan government after the disarray that followed the Second Anglo-Afghan war. He became known as The Iron Emir because of his government's military despotism. This despotism rested upon a well-appointed army and was administered through officials subservient to an inflexible will and controlled by a widespread system of espionage.\n\nThe nickname, The Iron Amir, is also associated due to his victory over a number of rebellions by various tribes who were led by his relatives. One source says that during his reign there were over 40 rebellions against his rule. Abdur Rahman Khan's rule was termed by one British official as a \"reign of terror\", as he was considered despotic and had up to 100,000 people judicially executed during his 21 years as Emir."
     },
     {
       "id": "11-12-1892-b1a4f0c8",
@@ -1572,7 +1712,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "William Walter \"Pudge\" Heffelfinger (December 20, 1867 – April 2, 1954), also spelled Hafelfinger, was an American football player and coach. He is considered the greatest lineman of his time and the first athlete to play American football professionally, having been paid to play in 1892 for the Allegheny Athletic Association.\n\nHeffelfinger played college football from 1888 to 1891 at Yale University, where he was a three-time consensus All-American as a guard. He served as the head football coach at the University of California in 1893, Lehigh University in 1894, and the University of Minnesota in 1895, compiling a career coaching record of 17–13–1. He was inducted into the College Football Hall of Fame as player with the inaugural class of 1951."
     },
     {
       "id": "11-12-1889-b65c13fe",
@@ -1593,7 +1735,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "William Roy DeWitt Wallace (November 12, 1889 – March 30, 1981), publishing as DeWitt Wallace, was an American magazine publisher.\n\nWallace co-founded Reader's Digest with his wife Lila Bell Wallace, publishing the first issue in 1922."
     },
     {
       "id": "11-12-1866-c0713256",
@@ -1614,7 +1758,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Sun Yat-sen (12 November 1866 – 12 March 1925) was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT). Sun is credited with leading the 1911 Revolution and overthrowing the Qing dynasty. He served as the first president of the Provisional Government of the Republic of China (1912) and as the inaugural premier of the Kuomintang.\n\nBorn to a poor peasant family in Guangdong, Sun was educated in Hawaii before graduating from the Hong Kong College of Medicine for Chinese in 1892. In 1894 he submitted a petition to reform the Qing government to Li Hongzhang, which was rejected. Sun subsequently went into exile and led anti-Qing movements overseas, founding the Revive China Society, the Tongmenghui, and the People's News.\n\nFollowing the 1911 Revolution, Sun proclaimed the establishment of the Republic of China but relinquished the presidency to Beiyang Army leader Yuan Shikai in exchange for securing the Qing court's abdication. After the assassination of Song Jiaoren in 1913, widely attributed to Yuan, Sun led a failed Second Revolution against him, after which Sun fled to Japan. In 1917, Sun established a Constitutional Protection junta in Guangzhou, but before his planned Northern Expedition against the warlords, he was forced to resign due to infighting."
     },
     {
       "id": "11-12-1848-7d301b91",
@@ -1635,7 +1781,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Eduard Müller (12 November 1848 – 9 November 1919) was a Swiss politician who was Mayor of Bern (1888–1895), President of the Swiss National Council (1890/1891) and member of the Swiss Federal Council (1895–1919). He was a member of the Free Democratic Party."
     },
     {
       "id": "11-12-1847-95edd784",
@@ -1656,7 +1804,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "William Christopher Zeise (15 October 1789 – 12 November 1847) was a Danish organic chemist. He is best known for synthesising one of the first organometallic compounds, named Zeise's salt in his honour. He also performed pioneering studies in organosulfur chemistry, discovering the xanthates in 1823."
     },
     {
       "id": "11-12-1842-0b396bb2",
@@ -1677,7 +1827,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "John William Strutt, 3rd Baron Rayleigh (RAY-lee; 12 November 1842 – 30 June 1919), was a British physicist and hereditary peer who received the Nobel Prize in Physics in 1904 for his discovery of argon.\n\nIn 1871, Rayleigh published the first theoretical treatment of the elastic scattering of light by particles much smaller than the light's wavelength, a phenomenon now known as Rayleigh scattering, which notably explains why the sky is blue. He studied and described transverse surface waves in solids, now known as Rayleigh waves. He contributed extensively to fluid dynamics, with concepts such as the Rayleigh number (a dimensionless number associated with natural convection), Rayleigh flow, the Rayleigh–Taylor instability, and Rayleigh's criterion for the stability of Taylor–Couette flow.\n\nRayleigh also formulated the circulation theory of aerodynamic lift. In optics, he proposed a well-known criterion for angular resolution. His derivation of the Rayleigh–Jeans law for classical black-body radiation later played an important role in the birth of quantum mechanics (see ultraviolet catastrophe). His textbook, The Theory of Sound (1877), is still used today by acousticians and engineers. He introduced the Rayleigh test for circular non-uniformity, which the Rayleigh plot visualises."
     },
     {
       "id": "11-12-1840-42cd01e0",
@@ -1698,7 +1850,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "François Auguste René Rodin (; French: [fʁɑ̃swa oɡyst ʁəne ʁɔdɛ̃]; 12 November 1840 – 17 November 1917) was a French sculptor considered a founder of modern sculpture. Rejected three times from the prestigious École des Beaux Arts, Rodin trained at an applied arts school in Paris and in various studios and workshops before gaining public attention and individual commissions in his late 30s. Rodin is known for the boldly expressive, emotive physicality of his sculptures including Monument to Balzac, The Kiss, The Burghers of Calais, and The Gates of Hell, a sculptural composition that includes a figure later known as The Thinker.\n\nMany of Rodin's sculptures were criticized as unfinished or fragmented and because his work departed from traditional themes of mythology and allegory. Although Rodin was sensitive to the controversy surrounding his work, he refused to change his style, and his continued output brought increasing favor from the government and the artistic community.\n\nFrom the unexpected naturalism of Rodin's first major figure – inspired by his 1875 trip to Italy – to the unconventional memorials whose commissions he later sought, his reputation grew, and Rodin became the preeminent French sculptor of his time. By 1900, he was a world-renowned artist."
     },
     {
       "id": "11-12-1836-774027fc",
@@ -1719,7 +1873,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Juan Ramón González de Balcarce (16 March 1773 – 12 November 1836) was an Argentine military leader and politician."
     },
     {
       "id": "11-12-1817-6892d28d",
@@ -1740,7 +1896,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "Baháʼu'lláh (12 November 1817 – 29 May 1892) was an Iranian religious leader who founded the Baháʼí Faith. He was born to an aristocratic family in Iran and was exiled due to his adherence to the messianic Bábism. In 1863, in Ottoman Iraq, he first announced his claim to a revelation from God. He spent the rest of his life in further imprisonment in the Ottoman Empire. His teachings revolved around the principles of unity and religious renewal, ranging from moral and spiritual progress to world governance.\n\nBaháʼu'lláh was raised with no formal education but was well-read and devoutly religious. His family was considerably wealthy, and at the age of 22 he turned down a position in the government, instead managing family properties and donating time and money to charities. At the age of 27 he accepted the claim of the Báb and became one of the most outspoken supporters of the new religious movement which advocated, among other things, abrogation of Islamic law, which attracted heavy opposition. At the age of 33, during a governmental attempt to exterminate the movement, Baháʼu'lláh narrowly escaped death, his properties were confiscated, and he was banished from Iran. Just before leaving, while imprisoned in the Síyáh-Chál dungeon, Baháʼu'lláh describes receiving revelations from God marking the beginning of his divine mission."
     },
     {
       "id": "11-12-1795-b9909e9f",
@@ -1761,7 +1919,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Thaddeus William Harris (November 12, 1795 – January 16, 1856) was an American entomologist and librarian. His focus on insect life cycles and interactions with plants was influential in broadening American entomological studies beyond a narrow taxonomic approach. He was an early agricultural entomologist and served as a mentor and role model for others in this new field. For 25 years Harris served as the librarian of Harvard University where oversaw the rapid growth of the library and introduced one of the earliest American library card catalogs."
     },
     {
       "id": "11-12-1793-f9ef196a",
@@ -1782,7 +1942,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Johann Friedrich Gustav von Eschscholtz (1 November 1793 – 7 May 1831) was a Baltic German physician, naturalist, and entomologist. He was one of the earliest scientific explorers of the Pacific region, making significant collections of flora and fauna in Alaska, California, and Hawaii."
     },
     {
       "id": "11-12-1793-dcf4e137",
@@ -1803,7 +1965,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Jean Sylvain Bailly (15 September 1736 – 12 November 1793) was a French astronomer, mathematician, freemason, and political leader of the early part of the French Revolution. He presided over the Tennis Court Oath, served as the mayor of Paris from 1789 to 1791, and was ultimately guillotined during the Reign of Terror."
     },
     {
       "id": "11-12-1755-dc79525c",
@@ -1824,7 +1988,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Gerhard Johann David von Scharnhorst (12 November 1755 – 28 June 1813) was a Hanoverian-born general in Prussian service from 1801. As the first Chief of the Prussian General Staff, he was noted for his military theories, his reforms of the Prussian army, and his leadership during the Napoleonic Wars. Scharnhorst limited the use of corporal punishments, established promotion for merit, abolished the enrollment of foreigners, began the organization of a reserve army, and organized and simplified the military administration."
     },
     {
       "id": "11-12-1746-79668186",
@@ -1845,7 +2011,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Jacques Alexandre César Charles (12 November 1746 – 7 April 1823) was a French inventor, scientist, and balloonist.\n\nCharles wrote almost nothing about mathematics, and most of what has been credited to him was due to mistaking him with another Jacques Charles (sometimes called Charles the Geometer), also a member of the Paris Academy of Sciences, entering on 12 May 1785.\n\nCharles and the Robert brothers launched the world's first hydrogen-filled gas balloon August 27, 1783; then December 1, 1783, Charles and his co-pilot Nicolas-Louis Robert ascended to a height of about 1,800 feet (550 m) in a piloted gas balloon. Their pioneering use of hydrogen for lift led to this type of gas balloon being named a Charlière (as opposed to the hot-air Montgolfière)."
     },
     {
       "id": "11-12-1746-003227aa",
@@ -1866,7 +2034,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Joaquim José da Silva Xavier (12 November 1746 – 21 April 1792), known as Tiradentes, was a leading member of the colonial Brazilian revolutionary movement known as the Inconfidência Mineira, whose aim was full independence from Portuguese rule and the creation of a republic. When the conspirators plot was uncovered by authorities, Tiradentes was arrested, tried and publicly hanged.\n\nSince the advent of the Brazilian Republic, Tiradentes has been considered a national hero of Brazil and patron of the Military Police."
     },
     {
       "id": "11-12-1729-bf1668f8",
@@ -1887,7 +2057,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Louis-Antoine, Comte de Bougainville (12 November 1729 – 31 August 1811) was a French military officer and explorer. After having served in the Seven Years' War and the American Revolutionary War, Bougainville later gained fame for his expeditions, including a circumnavigation of the globe in a scientific expedition in 1763, the first recorded settlement on the Falkland Islands, and voyages into the Pacific Ocean. Bougainville Island of Papua New Guinea as well as the flowering plant Bougainvillea are named in his honour."
     },
     {
       "id": "11-12-1614-a3953ced",
@@ -1908,7 +2080,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "The War of the Jülich Succession, also known as the Jülich War or the Jülich-Cleves Succession Crises (German: Jülich-Klevischer Erbfolgestreit), was a war of succession in the United Duchies of Jülich-Cleves-Berg. The first phase of the war lasted between 10 June 1609 and 24 October 1610, with the second phase starting in May 1614 and finally ending on 13 October 1614. At first, the war pitted Catholic Archduke Leopold V against the combined forces of the Protestant claimants, Johann Sigismund, Elector of Brandenburg and Wolfgang Wilhelm of Palatinate-Neuburg, ending in the former's military defeat. The representatives of Brandenburg and Neuburg later entered conflict amongst themselves, partly due to religious conversions, which led to the resumption of hostilities.\n\nThe war was further complicated by the involvement of Spain, the Dutch Republic, France, England, and the Protestant Union, making it closely tied to the Eighty Years' War, as well as part of the European wars of religion. It also corresponded to a Protestant uprising in the Free Imperial City of Aachen. It was finally settled by the Treaty of Xanten, whose provisions favored Spain, though the conflict was not fully resolved until later."
     },
     {
       "id": "11-12-1606-7be76e0a",
@@ -1929,7 +2103,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Jeanne Mance (November 12, 1606 – June 18, 1673) was a French nurse and settler of New France. She arrived in New France two years after the Ursuline nuns came to Quebec. Among the founders of Montreal in 1642, she established its first hospital, the Hotel-Dieu de Montreal, in 1645. She returned twice to France to seek financial support for the hospital. After providing most of the care directly for years, in 1657 she recruited three sisters of the Religieuses hospitalieres de Saint-Joseph and continued to direct operations of the hospital. During her era, she was also known as Jehanne Mance by the French, and as Joan Mance by the English."
     },
     {
       "id": "11-12-1555-4bf18d4b",
@@ -1950,7 +2126,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Stephen Gardiner (27 July 1483 – 12 November 1555) was an English Catholic bishop and politician during the English Reformation period who served as Lord Chancellor during the reign of Queen Mary I.\n\nSkilled in canon law, he had a significant career as a civil servant and diplomat, being brought to King Henry VIII's attention when working for Cardinal Wolsey, then serving as the king's secretary. As a bishop, he was the most important religious conservative to retain his diocese during the later reign of Henry, supporting the king's claim as Supreme Governor of the Church of England. He spent most of the reign of Edward VI in prison, but was restored by Mary I of England, in whose reign he died."
     },
     {
       "id": "11-12-1555-0d8b7a3a",
@@ -1971,7 +2149,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Yang Jisheng (Chinese: 楊繼盛; 16 June 1516 – 12 November 1555) was a Chinese court official of the Ming dynasty who held multiple posts during the reign of the Jiajing Emperor. He is remembered as a political opponent of Yan Song, on whose initiative he was arrested and eventually executed. His death, widely perceived as unjust, was followed by significant posthumous veneration of his memory during the late imperial era.\n\nIn his lifetime, Yang Jisheng was known by the courtesy name Zhongfang (仲芳), but frequently used the art name Jiaoshan (椒山, \"Pepper Mountain\"). He was also granted the posthumous name Zhongmin (忠愍)."
     },
     {
       "id": "11-12-1494-79e2b509",
@@ -1992,7 +2172,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Margaret of Anhalt (12 November 1494, Köthen – 7 October 1521, Weimar) was a member of the House of Ascania and was a princess of Anhalt by birth and by marriage Duchess of Saxony."
     },
     {
       "id": "11-12-1330-dcedb78d",
@@ -2013,7 +2195,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Voivode is a title denoting a military leader or warlord in Central, Southeastern and Eastern Europe, in use since the Early Middle Ages. It primarily referred to the medieval rulers of the Romanian-inhabited states and of governors and military commanders of Polish, Hungarian, Lithuanian, Balkan, Russian and other Slavic-speaking populations.\n\nIn the Polish–Lithuanian Commonwealth, voivode was interchangeably used with palatine. In the Tsardom of Russia, a voivode was a military governor. Among the Danube principalities, and in Bohemia, voivode was considered a princely title."
     },
     {
       "id": "11-12-954-c9d49eee",
@@ -2034,7 +2218,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Lothair (French: Lothaire; Latin: Lothārius; 941 – 2 March 986), sometimes called Lothair II, III or IV, was the penultimate Carolingian king of West Francia, reigning from 10 September 954 until his death in 986."
     },
     {
       "id": "11-12-0-0dbcdafe",
@@ -2054,7 +2240,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "The following are considered public holidays in Taiwan. Some are official holidays, and some are not."
     },
     {
       "id": "11-12-0-6b70fc59",
@@ -2074,7 +2262,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Saint Arsatius or Arsacius is a saint of whose life virtually nothing is known. He is said to have been a bishop of Milan, who lived either around 400 or in the 6th century, and possibly a martyr, but there is no evidence. Because of the traditional connection with Milan, he is further supposed to have been a disciple of Saint Ambrose, who was also Bishop of Milan, but there is no evidence of this either.\n\nHis relics were brought in 766 from Rome to Ilmmünster Monastery where a cultus grew up around them and where the well-known Arsatius-Basilika is still dedicated to him. They were moved to Munich in 1495, but returned to Ilmmünster in 1846. His feast day is 12 November."
     },
     {
       "id": "11-12-0-1d2d9796",
@@ -2094,7 +2284,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "There are several public holidays in Azerbaijan. Public holidays were regulated in the constitution of the Azerbaijan SSR for the first time on 19 May 1921. They are now regulated by the Constitution of Azerbaijan."
     },
     {
       "id": "11-12-0-ca4dd40b",
@@ -2114,7 +2306,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Father's Day is a day set aside for honoring one's father, as well as fatherhood, paternal bonds, and the influence of fathers in society. \"Father's Day\" complements similar celebrations honoring family members, such as Mother's Day and, in some countries, Siblings Day, Children's Day, and Grandparents' Day. The day is held on various dates across the world, and different regions maintain their own traditions of honoring fatherhood.\n\nIn Catholic countries of Europe, it has been celebrated on 19 March as Saint Joseph's Day since the Middle Ages. In the United States, Father's Day was founded in the state of Washington by Sonora Smart Dodd in 1910. Father's Day is a recognized public holiday in Lithuania and some parts of Spain and was regarded as such in Italy until 1977. It is a national holiday in Samoa, and equivalently in South Korea, where it is celebrated as Parents' Day."
     },
     {
       "id": "11-12-0-06d2b566",
@@ -2129,7 +2323,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "The following table indicates declared Indonesian government national holidays. Cultural variants also provide opportunity for holidays tied to local events. Beside official holidays, there are the so-called \"libur bersama\" or \"cuti bersama\", or joint leave (s) declared nationwide by the government. In total there are 20 public holidays every year."
     },
     {
       "id": "11-12-0-c751dfd5",
@@ -2144,7 +2340,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "The culture of Timor-Leste reflects numerous cultural influences, including Portuguese, Roman Catholic, and Malay, on the indigenous Austronesian cultures in Timor-Leste."
     },
     {
       "id": "11-12-0-0bbfb1b3",
@@ -2159,7 +2357,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "World Pneumonia Day (12 November) provides an annual forum for the world in the fight against pneumonia. More than 100 organizations representing the interests of children joined forces as the Global Coalition against Child Pneumonia to hold the first World Pneumonia Day on 12 November 2009. Save The Children artist ambassadors Gwyneth Paltrow and Hugh Laurie, Charles MacCormack of Save The Children, Orin Levine of PneumoADIP, Lance Laifer of Hedge Funds vs. Malaria & Pneumonia, the Global Health Council, the GAVI Alliance, and the Sabin Vaccine Institute joined together in a call to action asking people to participate in World Pneumonia Day on 2 November.\n\nPneumonia is a preventable and treatable disease that sickens 155 million children under 5 and kills 1.6 million each year. This makes pneumonia the number 1 killer of children under 5, claiming more lives in this age group than AIDS, malaria, and measles combined. Despite the overwhelming death toll of pneumonia, it rarely receives coverage in the news media. World Pneumonia Day aims to help bring this health crisis to the public’s attention and encourages policy makers and grassroots organizers alike to combat the disease.\n\nAffordable treatment and prevention options exist against pneumonia."
     }
   ]
 }

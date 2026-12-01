@@ -1,7 +1,7 @@
 {
   "date": "11-25",
   "display_date": "November 25",
-  "last_updated": "2026-11-25T21:00:19Z",
+  "last_updated": "2026-12-01T13:08:09Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs",
@@ -12,7 +12,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -39,7 +39,7 @@
       "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -125,7 +125,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Fidel Alejandro Castro Ruz (13 August 1926 – 25 November 2016) was a Cuban revolutionary and politician who was the leader of Cuba from 1959 to 2011. He served as prime minister from 1959 to 1976, president from 1976 to 2008, and first secretary of the Communist Party of Cuba from 1965 until 2011. Ideologically a Marxist–Leninist and Cuban nationalist, under his administration, Cuba became a one-party communist state; industry and business were nationalized, and socialist reforms were implemented throughout society.\n\nBorn in Birán, as the son of a wealthy Spanish farmer, Castro adopted leftist and anti-imperialist ideas while studying law at the University of Havana. After participating in rebellions against right-wing governments in the Dominican Republic and Colombia, he planned the overthrow of Cuban president Fulgencio Batista, launching a failed attack on the Moncada Barracks in 1953. After a year's imprisonment, Castro travelled to Mexico where he formed a revolutionary group, the 26th of July Movement, with his brother, Raúl Castro, and Ernesto \"Che\" Guevara. Returning to Cuba, Castro took a key role in the Cuban Revolution by leading the movement in a guerrilla war against Batista's forces from the Sierra Maestra. After Batista's overthrow in 1959, Castro assumed military and political power as Cuba's prime minister."
     },
     {
       "id": "11-25-2014-420e230b",
@@ -146,7 +148,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Irvin J. Borowsky (November 23, 1924 – November 25, 2014) was an American publisher and philanthropist."
     },
     {
       "id": "11-25-2011-2a24dce6",
@@ -167,7 +171,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "11-25-2010-6b329710",
@@ -183,7 +188,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "11-25-2010-e7f369b8",
@@ -204,7 +210,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63
     },
     {
       "id": "11-25-2009-8ed8ba78",
@@ -225,7 +232,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18
     },
     {
       "id": "11-25-2008-64498847",
@@ -246,7 +254,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "11-25-2006-9bdf81dd",
@@ -267,7 +276,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Phyllis Cerf Wagner (born Helen Brown Nichols; April 13, 1916 – November 24, 2006), also known as Phyllis Fraser, was an American socialite, writer, publisher, and actress. She was a co-founder of Beginner Books."
     },
     {
       "id": "11-25-2000-2c1f64ac",
@@ -288,7 +299,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "11-25-1999-0ba8bf3d",
@@ -309,7 +321,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Elián González Brotons (born December 6, 1993) is a Cuban engineer and politician. As a six-year-old child, he was at the center of a high-profile international custody dispute between members of his family that also involved Cuba and the United States.\n\nOn November 21, 1999, Elián's mother, her partner, and Elián fled Cuba by boat as part of a group of refugees attempting to reach the United States. The boat sank during the journey, and Elián's mother, along with most of the passengers, drowned. Elián was found floating on an inner tube and rescued by two fishermen, who turned him over to the U.S. Coast Guard. Elián was taken to a hospital and treated for dehydration and minor cuts. In addition to Elián, a young couple survived and reached shore separately.\n\nThe Immigration and Naturalization Service (INS) granted Elián temporary permission to stay in the U.S. and placed him with his granduncle, Lázaro González, in Miami. His granduncle wanted Elián to remain in the country, while his father, Juan Miguel González, sought his return to Cuba. This led to a high-profile and protracted custody battle involving his father, his Miami relatives, and U.S. and Cuban officials. Elián was returned to his father's custody after an INS raid on his Miami relatives' home on April 22, 2000. They returned to Cuba when the legal dispute concluded on June 28, 2000."
     },
     {
       "id": "11-25-1998-2e1e8c86",
@@ -330,7 +344,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71
     },
     {
       "id": "11-25-1997-9440c0df",
@@ -351,7 +366,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74
     },
     {
       "id": "11-25-1992-2137be12",
@@ -372,7 +388,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29
     },
     {
       "id": "11-25-1987-0f2917e7",
@@ -393,7 +410,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18
     },
     {
       "id": "11-25-1987-8a286e2a",
@@ -414,7 +432,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Harold Lee Washington (April 15, 1922 – November 25, 1987) was an American politician and lawyer who was the 51st mayor of Chicago from 1983 until his death in 1987. A member of the Democratic Party, he was the first Black person to hold the office.\n\nEntering politics as a critic of Chicago mayor Richard J. Daley, Washington served in both houses of the Illinois General Assembly. He was subsequently elected to the United States House of Representatives in 1980 and was reelected in 1982. He ran for Mayor of Chicago in the 1983 election. During the Democratic primary, he defeated incumbent mayor Jane Byrne and State's Attorney Richard M. Daley, son of the late mayor. Many members of the city's ethnic white Democratic political machine backed his Republican opponent, Bernard Epton, in the general election. However, Washington prevailed, winning the close race.\n\nWashington's first term as mayor was dominated by a racially polarized political conflict dubbed the Council Wars. A 29-alderman majority on the Chicago City Council, led by Edward Vrdolyak and Edward Burke, battled Washington and effectively blocked his agenda. Running for reelection in 1987, he won the Democratic primary against former mayor Jane Byrne. He went on to defeat Vrdolyak in the general election, expanding upon his 1983 margins."
     },
     {
       "id": "11-25-1986-3b61ed15",
@@ -435,7 +455,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Iran–Contra affair or Iran–Contra scandal (Persian: ماجرای ایران-کنترا), also referred to as the Iran Initiative or Contragate, was a political scandal in the United States that centered on arms trafficking to Iran between 1981 and 1986, facilitated by senior officials of the Reagan administration. The administration hoped to use the proceeds of the arms sale to fund the Contras, an anti-Sandinista rebel group in Nicaragua. Under the Boland Amendments, a series of laws passed by Congress and signed by Ronald Reagan, further funding of the Contras by legislative appropriations was prohibited by Congress, but the Reagan administration continued funding them secretly using non-appropriated funds.\n\nThe administration's justification for the arms shipments was that they were part of an attempt to free seven U.S. hostages being held in Lebanon by Hezbollah, an Islamist paramilitary group connected to Iran's Islamic Revolutionary Guard Corps. The idea to exchange arms for hostages was proposed by Manucher Ghorbanifar, an expatriate Iranian arms dealer. Some within the Reagan administration hoped the sales would influence Iran to get Hezbollah to release the hostages.\n\nAfter the Lebanese Magazine Ash-Shiraa reported on the weapon dealings in November 1986, it broke international news, prompting Reagan to appear on national television."
     },
     {
       "id": "11-25-1985-d1f0bc51",
@@ -456,7 +478,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75
     },
     {
       "id": "11-25-1984-9b6f991d",
@@ -477,7 +500,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79
     },
     {
       "id": "11-25-1984-ad66e6dc",
@@ -493,7 +517,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Yashwantrao Balwantrao Chavan (12 March 1913 – 25 November 1984) was an Indian independence activist and politician who served as 5th Deputy Prime Minister of India in the short-lived Charan Singh ministry in 1979. He served as the last Chief Minister of Bombay State and the first of Maharashtra after the latter was created by the division of Bombay State. His also held significant ministerial post was as the 8th Minister of Finance from 1970 to 1971 and from 1971 to 1974.\n\nHe was a strong Congress leader, co-operative leader, social activist and writer. He was popularly known as Leader of Common People. He advocated social democracy in his speeches and articles and was instrumental in establishing co-operatives in Maharashtra for the betterment of the farmers."
     },
     {
       "id": "11-25-1981-11bfcb7c",
@@ -514,7 +540,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Pope John Paul II (born Karol Józef Wojtyła; 18 May 1920 – 2 April 2005) was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005. He was the first non-Italian pope since Adrian VI in the 16th century, as well as the third longest-serving pope in history, after St. Peter and Pius IX. In addition to this, he was an important philosopher and theologian of the 20th century.\n\nIn his youth, Wojtyła worked occasionally as a stage actor. He graduated from an all-boys high school in Wadowice, Poland in 1938, shortly before World War II broke out. During the war, to avoid being kidnapped and sent to a German forced labour camp, he signed up for work in harsh conditions in a quarry. Wojtyła eventually took up acting and developed a love for the profession and participated at a local theatre. The linguistically skilled Wojtyła wanted to study Polish in university. During his studies, he was encouraged by a conversation with Adam Stefan Sapieha to study theology and become a priest. Eventually, Wojtyła rose to the position of Archbishop of Kraków and then to cardinal, both positions held by his mentor. Wojtyła was elected pope on the third day of the October 1978 conclave, becoming one of the youngest popes in more than a century. The conclave was called after the death of John Paul I, who served only 33 days as pope."
     },
     {
       "id": "11-25-1980-5f655137",
@@ -535,7 +563,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46
     },
     {
       "id": "11-25-1977-983af3d0",
@@ -556,7 +585,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Benigno Simeón \"Ninoy\" Aquino Jr. (November 27, 1932 – August 21, 1983), was a Filipino politician and journalist who served as a senator of the Philippines (1967–1972) and governor of the province of Tarlac (1963–1967). Aquino was the husband of Corazon Aquino, who became the 11th president of the Philippines after his assassination, and father of Benigno Aquino III, who became the 15th president of the Philippines. Aquino, together with Gerry Roxas and Jovito R. Salonga, helped form the leadership of the Liberal Party-based coalition against ex-President Ferdinand Marcos. Aquino was a significant emotional leader, who, together with the intellectual leader Sen. Jose W. Diokno, led the overall opposition.\n\nEarly in his Senate career, Aquino vigorously attempted to investigate the Jabidah massacre in March 1968. Shortly after the imposition of martial law in 1972, Aquino was arrested along with other members of the opposition. He was incarcerated for seven years. He has been described as Marcos' \"most famous political prisoner\". He founded his own party, Lakas ng Bayan, and ran in the 1978 Philippine parliamentary election, but all the party's candidates lost in the election. In 1980, he was permitted by Marcos and his wife Imelda to travel to the United States for medical treatment following a heart attack."
     },
     {
       "id": "11-25-1975-0dc00146",
@@ -577,7 +608,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Johan Henri Eliza Ferrier (12 May 1910 – 4 January 2010) was a Surinamese politician who served as the first president of Suriname from 1975 to 1980. He was also the country's last governor-general before independence, serving from 1968 to 1975, before becoming the first president upon independence from the Kingdom of the Netherlands in 1975 and also served as the fifth prime minister from 1955 to 1958.\n\nHe was named the twentieth century's most important politician in Suriname in 1999."
     },
     {
       "id": "11-25-1974-0f8ee783",
@@ -598,7 +631,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Thant (22 January 1909 – 25 November 1974), known honorifically as U Thant, was a Burmese diplomat and the third secretary-general of the United Nations from 1961 to 1971, the first Asian to hold the position. He held the office for a record 10 years and one month.\n\nA native of Pantanaw, Thant was educated at the National High School and at Rangoon University. In the days of tense political climate in Burma, he held moderate views positioning himself between fervent nationalists and British loyalists. He was a close friend of Burma's first Prime Minister U Nu and served in various positions in Nu's cabinet from 1948 to 1961. Thant had a calm and unassuming demeanour that won his colleagues' respect.\n\nHe succeeded James Barrington as Burma's Permanent Representative to the United Nations. He was appointed Secretary-General in 1961, six weeks after his predecessor, Dag Hammarskjöld, had died in an air crash. In his first term, Thant facilitated negotiations between U.S. president John F. Kennedy and Soviet premier Nikita Khrushchev during the Cuban Missile Crisis of 1962, helping to avert a global catastrophe. Later, in December that year, Thant ordered Operation Grandslam, which ended a secessionist insurgency in Congo. He was reappointed as Secretary-General on 2 December 1966, by a unanimous vote of the Security Council."
     },
     {
       "id": "11-25-1973-a8028f2e",
@@ -619,7 +654,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Georgios Papadopoulos (5 May 1919 – 27 June 1999) was a Greek military officer and dictator who ruled Greece from 1967 to 1973. He led the military junta that overthrew Prime Minister Panagiotis Kanellopoulos in 1967 and established his dictatorship. He was proclaimed Prime Minister of Greece from 1967 and served until 1973. He was elected President of Greece under the junta in June 1973, following a referendum. However, after causing a massacre by deploying military riflemen and a tank brigade to attack non-violent protestors to suppress the Athens Polytechnic uprising, he was overthrown by hardliner Dimitrios Ioannidis, in a string of events that would culminate in the fall of regime in 1974. His dictatorship's legacy, as well as its methods he constructed and effects on Greek economy and society as a whole, are still fiercely debated.\n\nHe joined the Hellenic Army during the Second World War and initially helped resist the Italian invasion of Greece in the Greco-Italian War. He is widely believed to have later collaborated as a member of the Axis-aligned Security Battalions. After the war, he rose to the rank of colonel.\n\nIn April 1967, Papadopoulos and a group of other mid-level Army officers overthrew the democratic government and established a military junta that lasted until 1974."
     },
     {
       "id": "11-25-1972-29812582",
@@ -635,7 +672,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Henri Marie Coandă (7 June 1886 – 25 November 1972) was a Romanian inventor, aerodynamics pioneer, and builder of an experimental aircraft, the Coandă-1910, which never flew. He invented a great number of devices, designed a \"flying saucer\" and discovered the Coandă effect of fluid dynamics.\n\nIn the 1950s, Coandă inflated his importance in aviation history, describing falsely how he had invented the air-breathing jet engine and incorporated that design into the Coandă-1910 aircraft. However, his ducted engine design, the \"turbo-propulseur\", was described in its patent as working the same way with either water or air running through."
     },
     {
       "id": "11-25-1970-e1eb3fe9",
@@ -656,7 +695,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96
     },
     {
       "id": "11-25-1968-3374996e",
@@ -677,7 +717,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10
     },
     {
       "id": "11-25-1963-f5bab2f3",
@@ -698,7 +739,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53
     },
     {
       "id": "11-25-1958-c075193e",
@@ -719,7 +761,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71
     },
     {
       "id": "11-25-1956-98e52cd4",
@@ -740,7 +783,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Alexander or Aleksandr Petrovich Dovzhenko, also known as Oleksandr Petrovych Dovzhenko (September 10 [O.S. August 29] 1894 – November 25, 1956), was a Soviet film director and screenwriter of Ukrainian origin. He is often cited as one of the most important early Soviet filmmakers, alongside Sergei Eisenstein, Dziga Vertov, and Vsevolod Pudovkin, as well as being a pioneer of Soviet montage theory."
     },
     {
       "id": "11-25-1952-b353864d",
@@ -761,7 +806,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan (née Miller, 15 September 1890 – 12 January 1976), usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections, particularly those revolving around fictional detectives Hercule Poirot (with the novel debut being The Mysterious Affair at Styles in 1920), Tommy and Tuppence (with the novel debut being The Secret Adversary in 1922), and Miss Marple (with the novel debut being The Murder at the Vicarage in 1930). She is widely regarded as one of the greatest writers of all time, particularly in the mystery genre.\n\nA writer during the \"Golden Age of Detective Fiction\", Christie has been called the \"Queen of Crime\"—a nickname now trademarked by her estate—or the \"Queen of Mystery\". She wrote the world's longest-running play, the murder mystery The Mousetrap, which has been performed in the West End of London since 1952. She also wrote six novels under the pseudonym Mary Westmacott. In 1971, she was made a Dame (DBE) by Queen Elizabeth II for her contributions to literature. She is the best-selling novelist of all time, her books having sold more than two billion copies.\n\nChristie was born into a wealthy upper-middle-class family in Torquay, Devon, and was largely home-schooled."
     },
     {
       "id": "11-25-1952-e94a8b7e",
@@ -782,7 +829,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Korean War (25 June 1950 – 27 July 1953) was an armed conflict fought on the Korean Peninsula between North Korea (Democratic People's Republic of Korea; DPRK) and South Korea (Republic of Korea; ROK) and their allies. North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command (UNC).\n\nAfter the end of World War II in 1945, Korea, which had been a Japanese colony for 35 years, was divided by the Soviet Union and the United States into two occupation zones at the 38th parallel, with plans for a future independent state. The zones formed their own governments in 1948 due to political disagreements. North Korea was led by Kim Il Sung in Pyongyang, and South Korea by Syngman Rhee in Seoul; both claimed to be the sole legitimate government of all of Korea.\n\nBoth sides engaged in extensive border clashes while Rhee's government suppressed communist uprisings at Jeju and Yeosu-Suncheon. On 25 June 1950, North Korea launched an invasion of South Korea. In the absence of the Soviet Union's representative, the UN Security Council denounced the invasion, calling on member states to help repel the invasion. UN forces under the unified command comprised 21 countries, with the US providing around 90% of military personnel."
     },
     {
       "id": "11-25-1952-c21cf8ee",
@@ -803,7 +852,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21
     },
     {
       "id": "11-25-1950-6de224b3",
@@ -824,7 +874,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "11-25-1950-c9c87611",
@@ -845,7 +896,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Johannes Vilhelm Jensen (20 January 1873 – 25 November 1950) was a Danish author, known as one of the great Danish writers of the first half of 20th century. He was awarded the 1944 Nobel Prize in Literature \"for the rare strength and fertility of his poetic imagination with which is combined an intellectual curiosity of wide scope and a bold, freshly creative style\". One of his sisters, Thit Jensen, was also a well-known writer and a very vocal, and occasionally controversial, early feminist.\n\nJensen began his literary career by writing pulp fiction, but he made the move into more serious literature by the late 1890s. His early novels depict his disillusionment with large, modern cities. His historical novel The Fall of the King (1933) focuses on King Christian II. It was reportedly an \"indictment of Danish indecision and lack of vitality, which Jensen saw as a national disease\"."
     },
     {
       "id": "11-25-1948-92d16dbb",
@@ -866,7 +919,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5
     },
     {
       "id": "11-25-1948-7b1d389a",
@@ -887,7 +941,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18
     },
     {
       "id": "11-25-1947-c6129060",
@@ -908,7 +963,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72
     },
     {
       "id": "11-25-1944-fb6fbe04",
@@ -929,7 +985,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84
     },
     {
       "id": "11-25-1944-d5220d73",
@@ -945,7 +1002,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Michael Christopher Kijana Wamalwa (25 November 1944 – 23 August 2003) was a renowned Kenyan politician who at the time of his death was serving as the eighth Vice-President of Kenya."
     },
     {
       "id": "11-25-1943-fd25ef4d",
@@ -966,7 +1025,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Bosnia and Herzegovina, often referred to as Bosnia-Herzegovina or simply Bosnia, is a country in Southeastern Europe. Situated on the Balkan Peninsula, it borders Serbia to the east, Montenegro to the southeast, and Croatia to the north and southwest, with a 20-kilometre-long (12-mile) coast on the Adriatic Sea in the south. Bosnia has a moderate continental climate with hot summers and cold, snowy winters. Its geography is largely mountainous, particularly in the central and eastern regions, which are dominated by the Dinaric Alps. Herzegovina, the smaller, southern region, has a Mediterranean climate and is mostly mountainous. Sarajevo is the capital and the largest city.\n\nThe area has been inhabited since at least the Upper Palaeolithic, with permanent human settlement traced to the Neolithic cultures of Butmir, Kakanj, and Vučedol. After the arrival of the first Indo-Europeans, the area was populated by several Illyrian and Celtic civilisations. Most of modern Bosnia was incorporated into the Roman province of Dalmatia by the mid-first century BCE. The ancestors of the modern South Slavic peoples arrived between the sixth and ninth centuries. In the 12th century, the Banate of Bosnia was established as the first independent Bosnian polity."
     },
     {
       "id": "11-25-1940-f4f94e1b",
@@ -987,7 +1048,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "11-25-1936-160adf4e",
@@ -1008,7 +1070,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74
     },
     {
       "id": "11-25-1934-aba9c6d1",
@@ -1029,7 +1092,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Nicholas Edward Brown (11 July 1849 in Redhill, Surrey – 25 November 1934 in Kew Gardens, London) was an English plant taxonomist and authority on succulents. He was also an authority on several families of plants, including Asclepiadaceae, Aizoaceae, Labiatae and Cape plants."
     },
     {
       "id": "11-25-1931-1023332e",
@@ -1050,7 +1115,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Nazi Party, officially the National Socialist German Workers' Party (German: Nationalsozialistische Deutsche Arbeiterpartei or NSDAP), was a far-right political party in Germany active between 1920 and 1945 that created and supported the ideology of Nazism. Its precursor, the German Workers' Party (Deutsche Arbeiterpartei; DAP), existed from 1919 to 1920. The Nazi Party emerged from the extremist German nationalist, racist, and populist Freikorps paramilitary culture, which fought against communist uprisings in post–World War I Germany. The party was created to draw workers away from communism and into völkisch nationalism. Initially, Nazi political strategy used socialist rhetoric to gain the support of the lower middle class whilst maintaining other views; that was later downplayed to gain the support of business leaders. By the 1930s, the antisemitic and anti-Marxist themes of the party became even further emphasized. The party had little popular support until the Great Depression, when worsening living standards and widespread unemployment drove Germans into political extremism.\n\nCentral to Nazism were themes of racial segregation expressed in the idea of a \"people's community\" (Volksgemeinschaft)."
     },
     {
       "id": "11-25-1926-7eeb1b4a",
@@ -1071,7 +1138,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45
     },
     {
       "id": "11-25-1926-6621a632",
@@ -1092,7 +1160,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Ranganath Misra (25 November 1926 – 13 September 2012) was an Indian jurist, who served as the 21st Chief Justice of India, from 25 September 1990 to 24 November 1991. He was also the first chairman of the National Human Rights Commission of India. He also served as Member of Parliament in Rajya Sabha from the Congress Party between 1998 and 2004. He is the second Supreme Court judge to become a Rajya Sabha member after Baharul Islam who was also elected as Indian National Congress member."
     },
     {
       "id": "11-25-1924-5f2975ed",
@@ -1108,7 +1178,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Sybil Elizabeth Stockdale (née Bailey; November 25, 1924 – October 10, 2015) was an American campaigner for families of Americans missing in South East Asia.\n\nSybil was the founder and first national coordinator of the National League of Families of American Prisoners and Missing in Southeast Asia, a nonprofit organization that worked on behalf of American Vietnam-era Missing in Action and Prisoner of War Families. In her capacity as national coordinator for the League, she also served as its liaison to the White House and the Department of Defense. She was the wife of Vietnam War United States Navy pilot James Stockdale who became a prisoner of war (POW).\n\nStockdale is credited with helping to publicize the mistreatment of U.S. prisoners by North Vietnam and for helping to improve American policies concerning the treatment and handling of POW families. Stockdale is the recipient of the Navy Distinguished Public Service Award, the highest award given by the Department of the Navy to a citizen not employed by the Department. She is the only wife of an active-duty officer ever to have been so honored."
     },
     {
       "id": "11-25-1923-d18e3e7c",
@@ -1129,7 +1201,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Mauno Henrik Koivisto (25 November 1923 – 12 May 2017) was a Finnish politician who served as the president of Finland from 1982 to 1994. He also served as the country's prime minister twice, from 1968 to 1970 and again from 1979 to 1982. He was also the first member of the Social Democratic Party to be elected as President of Finland."
     },
     {
       "id": "11-25-1920-ee8bb040",
@@ -1150,7 +1224,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31
     },
     {
       "id": "11-25-1918-3e3c9cdb",
@@ -1171,7 +1246,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88
     },
     {
       "id": "11-25-1917-b931aa22",
@@ -1192,7 +1268,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "11-25-1917-51353434",
@@ -1213,7 +1291,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Alparslan Türkeş (25 November 1917 – 4 April 1997) was a Turkish politician, who was the founder and president of the Nationalist Movement Party (MHP) and the Grey Wolves (Ülkü Ocakları). He ran the Grey Wolves training camps from 1968 to 1978. He represented the far-right of the Turkish political spectrum. He was and still is called Başbuğ (\"Leader\") by his devotees."
     },
     {
       "id": "11-25-1915-2e147c0b",
@@ -1234,7 +1314,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Albert Einstein (14 March 1879 – 18 April 1955) was a German-born theoretical physicist best known for developing the theory of relativity. Einstein also made important contributions to quantum theory. His mass–energy equivalence formula E = mc2, which arises from special relativity, has been called \"the world's most famous equation\". He received the 1921 Nobel Prize in Physics for \"his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\".\n\nHe was born a subject of the Kingdom of Württemberg, part of the German Empire, which he later renounced on 28 January 1896, six weeks before he turned seventeen, avoiding conscription into military service. The family moved to Munich in 1880, where he grew up and attended primary, lower and higher secondary schools. In 1895, he moved to Pavia, Italy, to stay with his family which moved there a year earlier and then further to the Swiss canton of Aargau to attend a final year in gymnasium in Aarau. In 1896, at the age of seventeen, he enrolled in the mathematics and physics teaching diploma program at the Swiss federal polytechnic school in Zurich, graduating in 1900. He acquired Swiss citizenship a year later, which he kept for the rest of his life, and afterwards secured a permanent position at the Swiss Patent Office in Bern."
     },
     {
       "id": "11-25-1915-03b6f9db",
@@ -1255,7 +1337,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Armando Villanueva del Campo (25 November 1915 – 14 April 2013) was a Peruvian politician who was the leader of the Peruvian American Popular Revolutionary Alliance. Born in Lima, his parents were Pedro Villanueva Urquijo, a gynecologist in the city, and Carmen Rosa Portal del Campo. His only legitimate sibling was his older brother Ing. Pedro Villanueva del Campo Portal."
     },
     {
       "id": "11-25-1915-d1f02494",
@@ -1276,7 +1360,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Augusto José Ramón Pinochet Ugarte (25 November 1915 – 10 December 2006) was a Chilean army officer and military dictator who ruled Chile from 1973 to 1990. He led the Chilean Army in the overthrow of President Salvador Allende in 1973 and established a military junta. He was proclaimed President of Chile by the junta in 1974 and served until 1990, when he stepped down to pave the way for democratic elections. Throughout his dictatorship, thousands of political opponents were tortured or executed. Pinochet is the longest-serving head of state in the history of Chile.\n\nBorn in Valparaíso, Pinochet rose through the ranks of the Chilean Army to become General Chief of Staff in early 1972 before being appointed its commander-in-chief on 23 August 1973 by President Salvador Allende."
     },
     {
       "id": "11-25-1912-f86aed6f",
@@ -1297,7 +1383,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Românul de la Pind (\"The Romanian of the Pindus\" in Romanian) was a Romanian weekly newspaper. It was founded on 26 May 1903 in Bucharest, Romania, by the Aromanian cultural activist Nicolae Constantin Batzaria, who was the director of the newspaper, in collaboration with several other Aromanian colleagues in the Ottoman Empire. Early issues of the newspaper carried the name Reforme (\"Reforms\" in Romanian), and were under the authorship of an anonymous committee. During this time, editors called for measures and reforms to take place for the protection of the supposedly Romanian minorities south of the Danube. As of issue 12, the newspaper began to be titled Românul de la Pind, revealing being led by intellectuals from the Ottoman Empire. In 1904, editors of the newspaper began to sign their articles, these including Batzaria himself, Aromanian writers Marcu Beza and Nicolae Velo and Aromanian schoolteacher Ion D. Arginteanu. Other editors of the newspaper throughout its existence were the Aromanian poet and author of the Aromanian anthem Constantin Belimace and the Megleno-Romanian editor and professor Constantin Noe. In 1906, Revista Macedoniei (\"Macedonia's Magazine\"), newspaper in circulation from 25 September 1905 to 17 September 1906, was merged into Românul de la Pind. Revista Macedoniei was a weekly newspaper operated by the Macedo-Romanian Cultural Society."
     },
     {
       "id": "11-25-1901-b74dcc57",
@@ -1318,7 +1406,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55
     },
     {
       "id": "11-25-1900-4c2b3724",
@@ -1339,7 +1428,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Rudolf Franz Ferdinand Höss (also Höß, Hoeß, or Hoess; German: [hœs]; 25 November 1901 – 16 April 1947) was a German SS officer, the commandant of the Auschwitz concentration camp, and a war criminal. After the defeat of Nazi Germany and the end of World War II, he lived under a false name until discovered in 1946 by the British military, who then turned him over to Polish authorities. Höss was convicted in Poland and executed for war crimes committed on the prisoners of the Auschwitz concentration camp and for his role in the Holocaust.\n\nHöss was the longest-serving commandant of Auschwitz Concentration Camp (from 4 May 1940 to November 1943, and again from 8 May 1944 to 18 January 1945). He tested and implemented means to accelerate the systematic extermination of the Jewish population of Nazi-occupied Europe, known as the Final Solution. On the initiative of one of his subordinates, Karl Fritzsch, Höss introduced the pesticide Zyklon B to be used in gas chambers, where over a million people were killed.\n\nHöss was hanged in 1947 following a trial before the Polish Supreme National Tribunal. During his imprisonment, at the request of the Polish authorities, Höss wrote his memoirs, released in English under the title Commandant of Auschwitz: The Autobiography of Rudolf Hoess."
     },
     {
       "id": "11-25-1895-a1a5e1de",
@@ -1360,7 +1451,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Anastas Ivanovich Mikoyan (US:; Armenian: Անաստաս Հովհաննեսի Միկոյան, romanized: Anastas Hovhannesi Mikoyan; 25 November [O.S. 13 November] 1895 – 21 October 1978) was a Soviet statesman, diplomat, and Bolshevik revolutionary. An ethnic Armenian, he served as the Chairman of the Presidium of the Supreme Soviet, the head of state of the Soviet Union. As a member of the Communist Party's Central Committee from 1923 to 1976, Mikoyan was the only Soviet politician who remained in power from Lenin, through the eras of Stalin and Khrushchev, to his retirement under Brezhnev. His longevity inspired the popular Russian saying \"from Ilyich [Lenin] to Ilyich [Brezhnev] without heart attack and paralysis\".\n\nA native of Armenia's northern Lori region, Mikoyan joined the Bolsheviks in 1915, and following the October Revolution of 1917 participated in the Baku Commune. In the 1920s, he was the party's boss in the North Caucasus. Mikoyan was elected to the Politburo in 1935, served as foreign trade minister from 1926 to 1930 and again from 1938, and during World War II became a member of the State Defense Committee. After the war, Mikoyan began to lose favour, losing his position as minister in 1949 and being criticized by Stalin at the 19th Party Congress in 1952."
     },
     {
       "id": "11-25-1895-04048c9c",
@@ -1381,7 +1474,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Ludvík Svoboda (25 November 1895 – 20 September 1979) was a Czech general and politician. He fought in both World Wars, for which he was regarded as a national hero, and he later served as the president of Czechoslovakia from 1968 to 1975."
     },
     {
       "id": "11-25-1885-ad5434af",
@@ -1402,7 +1497,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Thomas Andrews Hendricks (September 7, 1819 – November 25, 1885) was an American politician and lawyer from Indiana who served as the 16th governor of Indiana from 1873 to 1877 and the 21st vice president of the United States from March 1885 until his death in November of that year. Hendricks represented Indiana in the U.S. House of Representatives (1851–1855) and the U.S. Senate (1863–1869). He also represented Shelby County, Indiana, in the Indiana General Assembly (1848–1850) and as a delegate to the 1851 Indiana constitutional convention. In addition, Hendricks served as commissioner of the United States General Land Office (1855–1859). Hendricks, a popular member of the Democratic Party, was a fiscal conservative. He defended the Democratic position in the U.S. Senate during the American Civil War and Reconstruction era and voted against the Thirteenth, Fourteenth, and Fifteenth Amendments to the U.S. Constitution. He also opposed Radical Reconstruction and President Andrew Johnson's removal from office following Johnson's impeachment in the U.S. House.\n\nBorn in Muskingum County, Ohio, Hendricks moved to Indiana, with his parents in 1820; the family settled in Shelby County in 1822. After leaving Hanover College without graduating, Hendricks studied law in Shelbyville, Indiana, and Chambersburg, Pennsylvania. He was admitted to the Indiana bar in 1843."
     },
     {
       "id": "11-25-1880-fc958cb3",
@@ -1423,7 +1520,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41
     },
     {
       "id": "11-25-1876-34453a78",
@@ -1444,7 +1542,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The American Indian Wars, also known as the American Frontier Wars, and the Indian Wars, were initially fought by European colonial empires, the United States, Confederate States, Mexico and Republic of Texas against various American Indian tribes in North America. These conflicts occurred from the time of the earliest European colonial settlements in the 17th century until the end of the 19th century. The various conflicts resulted from a wide variety of factors, the most common being the desire of settlers and governments for tribal lands. The European powers and their colonies enlisted allied American Indian tribes to help them conduct warfare against each other's colonial settlements. After the American Revolution, many conflicts were local to specific states or regions and frequently involved disputes over land use; many involved retaliatory violence.\n\nAs American settlement expanded westward after the American Revolution, conflicts between the United States and American Indian nations increased in scale and frequency. A major turning point came during the War of 1812, when American Indian confederacies in the Old Northwest and the Southern United States allied with the British against the United States."
     },
     {
       "id": "11-25-1865-0874b272",
@@ -1465,7 +1565,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27
     },
     {
       "id": "11-25-1863-652635a9",
@@ -1486,7 +1587,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "11-25-1862-566d6a4c",
@@ -1507,7 +1610,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Gustaf Fredrik \"Jotte\" Söderström (November 25, 1865 in Stockholm – November 12, 1958 in Lidingö) was a Swedish athlete and tug of war competitor.\n\nSöderström represented Djurgårdens IF. He is the brother of Olympic medal-winning athlete Bruno Söderström.\n\nSöderström became two times Swedish national champion in both the shot put and discus throw. In 1897 his mark in the discus throw was a distance of 38.70 m and was further than the world record. Howeverz, for an unknown reason, this achievement became an official world record."
     },
     {
       "id": "11-25-1845-867d60f3",
@@ -1528,7 +1633,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "José Maria de Eça de Queiroz or Queirós (25 November 1845 – 16 August 1900) was a Portuguese author, journalist and diplomat.\n\nBorn in northern Portugal, he earned a law degree from the University of Coimbra before being appointed a local administrative official in Leiria, the town that would later serve as the setting of his breakthrough novel in the realist style, The Crime of Father Amaro. He then embarked on a diplomatic career as Portuguese consul in Havana, Newcastle upon Tyne, Bristol and Paris, where he died in 1900, aged 54.\n\nThe beginnings of his literary career are inextricably linked to his role as a leading member of the Generation of '70, alongside such figures as Antero de Quental and Oliveira Martins, a group of young radical intellectuals committed to artistic reform who denounced late Portuguese Romanticism as outmoded and intellectually barren. Eça's works, modelled on French Realism and Zola's scientifically minded naturalist school, chronicle his country's cultural decline and ennui during the last decades of the Portuguese monarchy. They are often satirical in tone, inasmuch as they are set against the backdrop of, and wryly interrogate, the bourgeois social mores, hypocrisies and institutions of late-19th-century Portugal. As in much of realist literature, adultery and sexuality are recurring themes."
     },
     {
       "id": "11-25-1844-7e684101",
@@ -1549,7 +1656,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Carl (or Karl) Friedrich Benz (born Karl Friedrich Michael Vaillant; 25 November 1844 – 4 April 1929) was a German engine designer and automotive engineer. His Benz Patent-Motorwagen from 1885 is considered the first practical, modern automobile and the first car to be put into series production. He received a patent for the motorcar in 1886, the same year he first publicly drove the Benz Patent-Motorwagen.\n\nHis company Benz & Cie., based in Mannheim, was the world's first automobile plant and largest of its day. In 1926, it merged with Daimler Motoren Gesellschaft to form Daimler-Benz, which produces the Mercedes-Benz among other brands.\n\nFor his achievements, Benz is widely regarded as \"the father of the car\", and as the \"father of the automobile industry\"."
     },
     {
       "id": "11-25-1835-c5930f31",
@@ -1570,7 +1679,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Andrew Carnegie (November 25, 1835 – August 11, 1919) was a Scottish-American industrialist and philanthropist. Carnegie led the expansion of the American steel industry in the late-19th century and became one of the richest Americans in history.\n\nHe became a leading philanthropist in the United States, Great Britain, and the British Empire. During the last 18 years of his life, he gave away around $350 million (equivalent to $6.9 billion in 2025 dollars), almost 90 percent of his fortune, to charities, foundations and universities. His 1889 article proclaiming \"The Gospel of Wealth\" called on the rich to use their wealth to improve society, expressed support for progressive taxation and an estate tax, and stimulated a wave of philanthropy.\n\nCarnegie was born in Dunfermline, Scotland. He immigrated to what is now Pittsburgh, Pennsylvania, with his parents in 1848 at the age of 12. Carnegie started work in a cotton mill and later worked as a telegrapher. By the 1860s, he had investments in railroads, railroad sleeping cars, bridges, and oil derricks. He accumulated further wealth as a bond salesman, raising money for American enterprise in Europe. He built Pittsburgh's Carnegie Steel Company, which he sold to J. P. Morgan in 1901 for $303,450,000; it formed the basis of the U.S. Steel Corporation."
     },
     {
       "id": "11-25-1833-5c52ad20",
@@ -1591,7 +1702,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25
     },
     {
       "id": "11-25-1826-677ec8c2",
@@ -1612,7 +1724,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10
     },
     {
       "id": "11-25-1817-164f5a4d",
@@ -1633,7 +1746,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "11-25-1795-78152edf",
@@ -1654,7 +1768,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "The Partitions of Poland were three partitions of the Polish–Lithuanian Commonwealth that took place between 1772 and 1795, toward the end of the 18th century. The partitions ended the existence of the state, resulting in the elimination of sovereign Poland and Lithuania for 123 years. The partitions were conducted by the Habsburg monarchy, the Kingdom of Prussia, and the Russian Empire, which divided up the commonwealth's lands among themselves progressively in the process of territorial seizures and annexations.\n\nThe First Partition was decided on 5 August 1772, after the Bar Confederation lost the war with Russia. The Second Partition occurred in the aftermath of the Polish–Russian War of 1792 and the Targowica Confederation, when Russian and Prussian troops entered the commonwealth and the partition treaty was signed during the Grodno Sejm on 23 January 1793 (without Austria). The Third Partition took place on 24 October 1795, in reaction to the unsuccessful Polish Kościuszko Uprising the previous year. With this partition, the commonwealth ceased to exist.\n\nIn English, the term \"Partitions of Poland\" is sometimes used geographically as toponymy, to mean the three parts that the partitioning powers divided the commonwealth into, namely: the Austrian Partition, the Prussian Partition and the Russian Partition. In Polish, there are two separate words for the two meanings."
     },
     {
       "id": "11-25-1783-732885a3",
@@ -1675,7 +1791,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "11-25-1758-c0ccd196",
@@ -1696,7 +1814,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The French and Indian War (1754–1763) was a conflict in North America between Great Britain and France, along with their respective Indigenous allies. Historians generally consider it part of the global Seven Years' War, which lasted from 1756 to 1763, although in the United States it is often viewed as a distinct conflict unassociated with any larger European war.\n\nBritain and France had been officially at peace following the Treaty of Aix-la-Chapelle in 1748, but tensions over trade continued in North America. These tensions culminated in a dispute over the Forks of the Ohio, and the related French Fort Duquesne which controlled them. In May 1754, this led to the Battle of Jumonville Glen, when Virginia militia led by George Washington ambushed a French patrol.\n\nIn 1755, Edward Braddock, the new Commander-in-Chief, North America, planned a four-way attack on the French. None succeeded, while the Braddock Expedition ended in disaster at the Battle of the Monongahela on July 9, with Braddock himself dying of his wounds a few days later. From 1755 to 1757, further British operations in Pennsylvania and New York failed, but were offset by the British capture of Fort Beauséjour on the border between British Nova Scotia and French Acadia. Over the next nine years, French settlers were expelled from Acadia and replaced by those from New England."
     },
     {
       "id": "11-25-1758-53fd6cc8",
@@ -1717,7 +1837,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40
     },
     {
       "id": "11-25-1755-7581b0cb",
@@ -1738,7 +1859,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79
     },
     {
       "id": "11-25-1700-71448608",
@@ -1759,7 +1881,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Stephanus van Cortlandt (May 7, 1643 – November 25, 1700) was the first native-born mayor of New York City, a position which he held from 1677 to 1678 and from 1686 to 1688. He was the patroon of van Cortlandt Manor and was on the governor's executive council from 1691 to 1700. He was the first resident of Sagtikos Manor in West Bay Shore on Long Island, which was built around 1697. A number of his descendants married English military leaders and Loyalists active in the American Revolution, and their descendants became prominent members of English society."
     },
     {
       "id": "11-25-1678-e5950b61",
@@ -1780,7 +1904,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "The Trunajaya Rebellion (also spelled Trunojoyo) or Trunajaya War was a conflict in the 1670s led by the Madurese prince Trunajaya and Makassarese fighters against the Mataram Sultanate and the Dutch East India Company (VOC) in Java (in modern-day Indonesia).\n\nThe uprising was initially successful; the rebels gained Gegodog (1676), the majority of Java's north coast (1677), and the capital of Mataram (1677) from the royal army. During the retreat of the royal court, King Amangkurat I died. Amangkurat II, his son and successor, asked the VOC for assistance in exchange for cash payments and territorial concessions. The subsequent engagement of the VOC changed the course of the battle. Trunajaya was driven from Surabaya (1677) by VOC and Mataram forces, who also helped Amangkurat II reclaim lost territory and take control of Trunajaya's new capital at Kediri (1678). However, the uprising persisted until Trunajaya was captured at the end of 1679 and the other rebel leaders were overthrown, killed, or submitted (1679–1680). Amangkurat II personally executed Trunajaya in 1680 while he was a prisoner of the VOC.\n\nAfter his father died in 1677, Amangkurat II also faced rival claims to the throne. The most serious rival was his brother Pangeran Puger, who took the capital Plered in 1677 and did not surrender until 1681."
     },
     {
       "id": "11-25-1638-5ee894c4",
@@ -1801,7 +1927,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83
     },
     {
       "id": "11-25-1609-3c009fb2",
@@ -1822,7 +1949,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Henrietta Maria of France (French: Henriette Marie; 25 November 1609 – 10 September 1669) was Queen of England, Scotland and Ireland from her marriage to King Charles I on 13 June 1625 until his execution on 30 January 1649. She was the mother of Charles II and James II and VII. Under a decree of her husband, she was known in England as Queen Mary, but she did not like this name and signed her letters \"Henriette\" or \"Henriette Marie\".\n\nHenrietta Maria's Roman Catholicism made her unpopular in England, and also prohibited her from being crowned in a Church of England service; therefore, she never had a coronation. She immersed herself in national affairs as civil war loomed, and in 1644, following the birth of her youngest daughter, Henrietta, during the height of the First English Civil War, was compelled to seek refuge in France. The execution of Charles I in 1649 left her impoverished. She settled in Paris and returned to England in 1660 after the Restoration of Charles II to the throne. In 1665, she moved back to Paris, where she died four years later.\n\nThe North American Province of Maryland, a major haven for Roman Catholic settlers, was named in her honour. The name was carried over into the current U.S. state of Maryland."
     },
     {
       "id": "11-25-1596-6c770901",
@@ -1843,7 +1972,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "The Cudgel War (also known as the Club War; Finnish: Nuijasota; Swedish: Klubbekriget) was a 1596–1597 peasant uprising in Finland, which was then part of the Kingdom of Sweden. The name of the uprising derives from the fact that the peasants armed themselves with various blunt weapons, such as cudgels, flails, and maces, since they were seen as the most efficient weapons against their heavily armoured enemies. The yeomen also had swords, some firearms, and two cannons at their disposal. Their opponents, the troops of Clas Eriksson Fleming, were professional, heavily armed and armoured men-at-arms.\n\nModern Finnish historiography sees the uprising in the context of the conflict between Duke Charles and Sigismund, King of Sweden and Poland (War against Sigismund). Charles agitated the peasants to revolt against the nobility of Finland, which supported Sigismund during the conflict."
     },
     {
       "id": "11-25-1510-660c5e47",
@@ -1864,7 +1995,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48
     },
     {
       "id": "11-25-1491-e6899acd",
@@ -1885,7 +2017,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73
     },
     {
       "id": "11-25-1343-b2e39261",
@@ -1906,7 +2039,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "A tsunami ( (t)soo-NAH-mee, (t)suu-; from Japanese: 津波, lit. 'harbour wave', pronounced [tsɯnami]) is a series of waves in a water body caused by the displacement of a large volume of water, generally in an ocean or a large lake. Earthquakes, volcanic eruptions, underwater explosions, landslides, glacier calvings, meteorite impacts and other disturbances above or below water all have the potential to generate a tsunami. Unlike normal ocean waves, which are generated by wind, or tides, which are in turn generated by the gravitational pull of the Moon and the Sun, a tsunami is generated by the displacement of water from a large event.\n\nTsunami waves do not resemble normal undersea currents or sea waves because their wavelength is far longer. Rather than appearing as a breaking wave, a tsunami may instead initially resemble a rapidly rising tide. For this reason, it is often referred to as a tidal wave, although this usage is not favoured by the scientific community because it might give the false impression of a causal relationship between tides and tsunamis. Tsunamis generally consist of a series of waves, with periods ranging from minutes to hours, arriving in a so-called \"wave train\". Wave heights of tens of metres can be generated by large events."
     },
     {
       "id": "11-25-1177-d74bf3a2",
@@ -1927,7 +2062,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Baldwin IV (1161–1185), known as the Leper King, was the king of Jerusalem from 1174 until his death in 1185. Baldwin ascended to the throne when he was thirteen despite having leprosy. He made several attempts to curb the increasing power of the Muslim ruler Saladin, though much of his life was marked by infighting amongst the kingdom's nobles. Throughout his reign, and especially at the end of his brief life, he was troubled by his succession, working to select a suitable heir to the throne and prevent a succession crisis. Choosing competent advisers, Baldwin ruled a thriving crusader state, protecting it from Saladin.\n\nBaldwin's parents, King Amalric and Agnes of Courtenay, separated when Baldwin was two. At nine years old, he was sent to be educated by Archbishop William of Tyre. William noticed preliminary symptoms of leprosy, but Baldwin was only diagnosed after he succeeded his father as king. Thereafter, his hands and face became increasingly disfigured. He mastered horse riding despite gradually losing sensation in his extremities and fought in battles until his last years. First, Miles of Plancy ruled the kingdom in Baldwin's name, then Count Raymond III of Tripoli took over until Baldwin reached the age of majority in 1176. Baldwin became closer to his mother and uncle, Agnes and Joscelin of Courtenay, as Agnes returned to court."
     },
     {
       "id": "11-25-1120-0b7a4484",
@@ -1948,7 +2085,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71
     },
     {
       "id": "11-25-1120-9ecee3aa",
@@ -1969,7 +2107,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65
     },
     {
       "id": "11-25--571-20abc027",
@@ -1990,7 +2129,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Servius Tullius was the legendary sixth king of Rome, and the second of its Etruscan dynasty. He reigned from 578 to 535 BC. Roman and Greek sources describe his servile origins and later marriage to a daughter of Lucius Tarquinius Priscus, Rome's first Etruscan king, who was assassinated in 579 BC. The constitutional basis for his accession is unclear; he is variously described as the first Roman king to accede without election by the Senate, having gained the throne by popular and royal support; and as the first to be elected by the Senate alone, with support of the reigning queen but without recourse to a popular vote.\n\nSeveral traditions describe Servius's father as divine. Livy depicts Servius's mother as a captured Latin princess enslaved by the Romans; her child is chosen as Rome's future king after a ring of fire is seen around his head. The Emperor Claudius discounted such origins and described him as an originally Etruscan mercenary, named Mastarna, who fought for Caelius Vibenna.\n\nServius was a popular king, and one of Rome's most significant benefactors. He had military successes against Veii and the Etruscans, and expanded the city to include the Quirinal, Viminal and Esquiline hills."
     },
     {
       "id": "11-25-0-41ee405b",
@@ -2005,7 +2146,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 9
     },
     {
       "id": "11-25-0-a2bd01bb",
@@ -2025,7 +2167,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 87
     },
     {
       "id": "11-25-0-551a13e3",
@@ -2045,7 +2188,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "11-25-0-27936d2d",
@@ -2065,7 +2209,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 63
     },
     {
       "id": "11-25-0-d7ccd557",
@@ -2085,7 +2230,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4
     },
     {
       "id": "11-25-0-b0382391",
@@ -2105,7 +2251,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3
     },
     {
       "id": "11-25-0-3f94f67b",
@@ -2125,7 +2272,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4
     },
     {
       "id": "11-25-0-cbba1bd0",
@@ -2145,7 +2293,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 41
     },
     {
       "id": "11-25-0-d4c7c497",
@@ -2165,7 +2314,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 11
     }
   ]
 }

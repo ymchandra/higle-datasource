@@ -1,7 +1,7 @@
 {
   "date": "12-05",
   "display_date": "December 5",
-  "last_updated": "2026-11-24T11:20:41Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -139,7 +139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The International Olympic Committee (IOC) is the international, non-governmental, sports governing body of the modern Olympic Games. Founded in 1894 by Pierre de Coubertin and Demetrios Vikelas, it is based in Lausanne, Switzerland. The IOC is the authority responsible for organising the Summer, Winter, and Youth Olympics. The IOC is also the governing body of the National Olympic Committees (NOCs) and the worldwide Olympic Movement, which includes all entities and individuals involved in the Olympic Games. Since 2025, the IOC president has been Kirsty Coventry.\n\nAs of 2026, a total of 206 countries and territories are officially recognised by the IOC and participate in the Olympics."
     },
     {
       "id": "12-05-2016-16a09540",
@@ -155,7 +157,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Jayalalithaa Jayaram (24 February 1948 – 5 December 2016), popularly known as Amma, was an Indian politician and actress who served as the Chief Minister of Tamil Nadu for six terms spanning more than fourteen years between 1991 and 2016. She was the longest-serving General Secretary of the All India Anna Dravida Munnetra Kazhagam (AIADMK) and regarded as one of the most influential politicians of post-independence India.\n\nBefore entering politics, Jayalalithaa rose to prominence as a leading film actress in the mid-1960s, earning recognition for her versatility and classical dance skills. In 1982, she joined the AIADMK, founded by her frequent co-star M. G. Ramachandran (MGR), who was the Chief Minister. She rose swiftly within the party to become its Propaganda Secretary and was elected to the Rajya Sabha. After MGR's death in 1987, she outmanoeuvred the rival faction led by his widow V. N. Janaki to emerge as the party's sole leader.\n\nJayalalithaa first became Chief Minister in 1991, making her Tamil Nadu's youngest at the time. Her tenures were marked by strong centralisation of power, an extensive social-welfare agenda—most visibly the Amma-branded subsidised canteens, bottled water, salt, and cement—and an at-times ruthless posture towards political opponents."
     },
     {
       "id": "12-05-2015-b474d132",
@@ -176,7 +180,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Tibor \"Ted\" Rubin (June 18, 1929 – December 5, 2015) was a Hungarian-American Army Corporal. A Holocaust survivor who immigrated to the U.S. in 1948, he fought in the Korean War and was awarded the Medal of Honor for his actions during the war, as a combatant and a prisoner of war (POW).\n\nRubin received the award from President George W. Bush on September 23, 2005, 55 years after the Korean War. Rubin was repeatedly nominated for various military decorations, but was overlooked because of antisemitism by a superior. Fellow soldiers who filed affidavits supporting Rubin's nomination for the Medal of Honor said that Rubin's sergeant \"was an anti-Semite who gave Rubin dangerous assignments in hopes of getting him killed\". In November, 2016, President Obama signed legislation renaming the Long Beach California VA Medical Center after Rubin."
     },
     {
       "id": "12-05-2015-4cce932a",
@@ -192,7 +198,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6
     },
     {
       "id": "12-05-2014-a119357b",
@@ -213,7 +220,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36
     },
     {
       "id": "12-05-2013-e71f9703",
@@ -229,7 +237,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "12-05-2013-343882f8",
@@ -250,7 +259,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "12-05-2013-90123dff",
@@ -271,7 +281,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Nelson Rolihlahla Mandela (18 July 1918 – 5 December 2013) was a South African anti-apartheid revolutionary, politician, and philanthropist who served as President of South Africa from 1994 to 1999. He was the country's first black head of state and the first elected in a fully representative democratic election. His government focused on dismantling the legacy of apartheid by tackling institutionalised racism and fostering racial reconciliation. Ideologically an African nationalist and socialist, he served as President of the African National Congress (ANC) party from 1991 to 1997.\n\nA Xhosa, Mandela was born in Mvezo to the Thembu royal family. He studied law at the University of Fort Hare and the University of the Witwatersrand before working as a lawyer in Johannesburg. There he became involved in anti-colonial and African nationalist politics, joining the ANC in 1943 and co-founding its Youth League in 1944. After the National Party's white-only government established apartheid—a system of racial segregation that privileged whites—he and the ANC committed themselves to its overthrow. Mandela was appointed President of the ANC's Transvaal branch, rising to prominence for his involvement in the 1952 Defiance Campaign and the 1955 Congress of the People. He was repeatedly arrested for seditious activities and was unsuccessfully prosecuted in the 1956 Treason Trial."
     },
     {
       "id": "12-05-2013-06e29f5a",
@@ -292,7 +304,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 1
     },
     {
       "id": "12-05-2012-a566bb65",
@@ -313,7 +326,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81
     },
     {
       "id": "12-05-2010-14aef439",
@@ -334,7 +348,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62
     },
     {
       "id": "12-05-2007-988f516c",
@@ -355,7 +370,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62
     },
     {
       "id": "12-05-2006-eb4e4594",
@@ -376,7 +392,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Josaia Voreqe \"Frank\" Bainimarama (born 27 April 1954) is a Fijian former politician and naval officer who served as the prime minister of Fiji from 2007 until 2022. A member of the FijiFirst party, which he founded in 2014, he began his career as an officer in the Fijian navy and commander of the Fijian military.\n\nDespite being suspended from Parliament, he served as the opposition leader from 24 December 2022 until 8 March 2023, when he resigned and was replaced by Inia Seruiratu.\n\nBainimarama attended Marist Brothers High School, the Asian Institute of Technology and Dalhousie University. He joined the Fijian Navy in 1975 and rose through the ranks, becoming an able seaman and a midshipman in 1976, an ensign in 1977, and later promoted to a sub-lieutenant at the end of that year. He was promoted to lieutenant-commander in 1986 and became a commander in 1988. He later became captain in 1991. In 1997, he was appointed Chief of Staff of the Republic of Fiji Military Forces."
     },
     {
       "id": "12-05-2006-1f5923aa",
@@ -397,7 +415,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54
     },
     {
       "id": "12-05-2005-1b941e1a",
@@ -418,7 +437,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16
     },
     {
       "id": "12-05-2001-220022c0",
@@ -439,7 +459,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Space Shuttle Endeavour (Orbiter Vehicle Designation: OV-105) is a retired orbiter from NASA's Space Shuttle program and the fifth and final operational Shuttle built. It embarked on its first mission, STS-49, in May 1992 and its 25th and final mission, STS-134, in May 2011.\n\nThe United States Congress approved the construction of Endeavour in 1987 to replace the Space Shuttle Challenger, which was destroyed in 1986. NASA chose, on cost grounds, to build much of Endeavour from spare parts rather than refitting the Enterprise, and used structural spares built during the construction of Discovery and Atlantis in its assembly.\n\nThe shuttle has been on display at the California Science Center since October 2012. It stands vertically with an external tank and solid rocket boosters in a ready-to-launch configuration."
     },
     {
       "id": "12-05-1995-bd76e252",
@@ -455,7 +477,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27
     },
     {
       "id": "12-05-1995-b70351e3",
@@ -476,7 +499,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Sri Lankan civil war was fought from 1983 to 2009. Beginning on 23 July 1983, it was an intermittent insurgency against the government by the Liberation Tigers of Tamil Eelam (LTTE, also known as the Tamil Tigers) led by Velupillai Prabhakaran. The LTTE fought to create an independent Tamil state called Tamil Eelam in the north-east of the island in response to continuous discrimination and violent persecution against Sri Lankan Tamils by the predominantly Sinhalese government of Sri Lanka.\n\nViolent persecution erupted in the form of the 1956, 1958, 1977, 1981 and 1983 anti-Tamil pogroms, as well as the 1981 burning of the Jaffna Public Library. These were carried out by the majority Sinhalese mobs, often with state support, in the years following Sri Lanka's independence from the British Empire in 1948. Shortly after gaining independence, Sinhalese was recognised as the sole official language of the nation. After a 26-year military campaign, the Sri Lankan military defeated the Tamil Tigers in May 2009, bringing the civil war to an end.\n\nUp to 70,000 had been killed by 2007. Immediately following the end of war, on 20 May 2009, the UN estimated a total of 80,000–100,000 deaths."
     },
     {
       "id": "12-05-1994-c7d43cd8",
@@ -497,7 +522,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83
     },
     {
       "id": "12-05-1994-c20159eb",
@@ -513,7 +539,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37
     },
     {
       "id": "12-05-1991-c9be6b5b",
@@ -534,7 +561,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78
     },
     {
       "id": "12-05-1986-4c884e82",
@@ -550,7 +578,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40
     },
     {
       "id": "12-05-1977-7c23b226",
@@ -571,7 +600,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Egypt, officially the Arab Republic of Egypt, is a country spanning the northeast corner of Africa and southwest corner of Asia via the Sinai Peninsula. It is bordered by the Mediterranean Sea to the north, Palestine and Israel to the northeast, the Red Sea to the east, Sudan and the Sahara to the south, and Libya to the west. The Gulf of Aqaba in the northeast separates Egypt from Jordan and Saudi Arabia. Cairo is the capital, largest city, and leading cultural centre, while Alexandria is the second-largest city and an important hub of industry and tourism. With over 107 million inhabitants, Egypt is the most populous country in the Arab world, third-most populous country in Africa, and 15th-most populated in the world.\n\nEgypt has one of the longest histories of any country, tracing its heritage along the Nile Delta back to the 6th–4th millennia BCE. Considered a cradle of civilisation, Ancient Egypt saw some of the earliest developments of writing, agriculture, urbanisation, organised religion and central government. Following nearly three millennia of pharaonic rule, Egypt came under foreign rule beginning in the 6th century BC. Egypt was an early and important centre of Christianity, later adopting Islam from the seventh century onwards. Alexandria, Egypt's former capital and currently second largest city, was a hub of global knowledge through its Library."
     },
     {
       "id": "12-05-1977-209bd069",
@@ -592,7 +623,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76
     },
     {
       "id": "12-05-1971-feeb85af",
@@ -613,7 +645,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61
     },
     {
       "id": "12-05-1969-e62b8956",
@@ -629,7 +662,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Sir Sajid Javid (born 5 December 1969) is a British former politician who served as Secretary of State for Health and Social Care from June 2021 to July 2022, having previously served as Home Secretary from 2018 to 2019 and Chancellor of the Exchequer from 2019 to 2020. A member of the Conservative Party, he was Member of Parliament for Bromsgrove between 2010 and 2024.\n\nBorn in Rochdale into a Pakistani family, Javid was brought up largely in Bristol. He studied Economics and Politics at the University of Exeter, where he joined the Conservative Party. Working in banking, he rose to become a managing director at Deutsche Bank. He was elected to the House of Commons in May 2010. Under the coalition government of David Cameron he was a Junior Treasury Minister before being promoted to Cameron's Cabinet as Culture Secretary, following Maria Miller's resignation. Following the 2015 general election, Cameron promoted Javid to Business Secretary.\n\nJavid was a prominent supporter of the unsuccessful Britain Stronger in Europe campaign for the UK to remain in the European Union. Following the 2016 referendum vote to leave the European Union, he went on to serve under Cameron's successor Prime Minister Theresa May, as Communities Secretary from 2016 to 2018."
     },
     {
       "id": "12-05-1969-80dd493b",
@@ -650,7 +685,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42
     },
     {
       "id": "12-05-1969-1be73c89",
@@ -671,7 +707,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Princess Alice of Battenberg (Victoria Alice Elizabeth Julia Marie; 25 February 1885 – 5 December 1969) was the mother of Prince Philip, Duke of Edinburgh, mother-in-law of Queen Elizabeth II, and paternal grandmother of King Charles III. After marrying Prince Andrew of Greece and Denmark in 1903, she adopted the style of her husband, becoming Princess Andrew of Greece and Denmark.\n\nA great-granddaughter of Queen Victoria, Alice was born at Windsor Castle and grew up in the United Kingdom, Germany and Malta. A Hessian princess by birth, she was a member of the Battenberg family, a morganatic branch of the House of Hesse-Darmstadt. She was congenitally deaf. She lived in Greece until the exile of most of the Greek royal family in 1917. On returning to Greece a few years later, her husband was blamed in part for the country's defeat in the Greco-Turkish War (1919–1922), and the family was once again forced into exile until the restoration of the Greek monarchy in 1935.\n\nIn 1930, Alice was diagnosed with schizophrenia and committed to a sanatorium in Switzerland; thereafter, she lived separately from her husband. After her recovery, she devoted most of her remaining years to charity work in Greece."
     },
     {
       "id": "12-05-1965-609369fb",
@@ -692,7 +730,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Joseph Erlanger (January 5, 1874 – December 5, 1965) was an American physiologist who is best known for his contributions to the field of neuroscience. Together with Herbert Spencer Gasser, he identified several varieties of nerve fiber and established the relationship between action potential velocity and fiber diameter. They were awarded the Nobel Prize in Physiology or Medicine in 1944 for these achievements."
     },
     {
       "id": "12-05-1964-f805a5a2",
@@ -713,7 +753,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Lloyd John Old (September 23, 1933 – November 28, 2011) was an American medical researcher, and one of the founders of the field of cancer immunology. When Old began his career in 1958, tumor immunology was in its infancy. Today, cancer immunotherapies are a significant advance in cancer therapy."
     },
     {
       "id": "12-05-1964-222af17e",
@@ -734,7 +776,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "12-05-1963-02c802e9",
@@ -755,7 +799,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69
     },
     {
       "id": "12-05-1958-420a7bc0",
@@ -776,7 +821,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27
     },
     {
       "id": "12-05-1955-c221962d",
@@ -797,7 +843,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59
     },
     {
       "id": "12-05-1955-1e45f08a",
@@ -818,7 +865,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The civil rights movement was a social movement in the United States from 1954 to 1968 which aimed to abolish legalized racial segregation, discrimination, and disenfranchisement in the country, which most commonly affected African Americans. The movement had origins in the Reconstruction era in the late 19th century, and modern roots in the 1940s and in Mahatma Gandhi's nonviolent movement in India. After years of nonviolent protests and civil disobedience campaigns, the civil rights movement achieved many of its legislative goals in the 1960s, during which it secured new protections in federal law for the civil rights of all Americans, including the Civil Rights Act of 1964, the Voting Rights Act of 1965, and the Civil Rights Act of 1968.\n\nFollowing the American Civil War (1861–1865), the three Reconstruction Amendments to the U.S. Constitution abolished slavery and granted citizenship to all African Americans, the majority of whom had recently been enslaved in the southern states. During Reconstruction, African-American men in the South voted and held political office, but after 1877 they were increasingly deprived of civil rights under racist Jim Crow laws (which for example banned interracial marriage, introduced literacy tests for voters, and segregated schools) and were subjected to violence from white supremacists during the nadir of American race relations."
     },
     {
       "id": "12-05-1955-e417eadb",
@@ -839,7 +888,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Glenn Luther Martin (January 17, 1886 – December 5, 1955) was an early American aviation pioneer. He designed and built his own aircraft and was an active pilot, as well as an aviation record-holder. He founded an aircraft company in 1912 which through several mergers amalgamated into what is today known as Lockheed Martin."
     },
     {
       "id": "12-05-1952-a2e4e021",
@@ -860,7 +911,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83
     },
     {
       "id": "12-05-1949-127709dd",
@@ -881,7 +933,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-05-1947-cd9af4f8",
@@ -902,7 +955,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69
     },
     {
       "id": "12-05-1945-9d1b5807",
@@ -923,7 +977,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72
     },
     {
       "id": "12-05-1943-7c190cd5",
@@ -944,7 +999,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51
     },
     {
       "id": "12-05-1941-c8b62145",
@@ -965,7 +1021,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Finland, officially the Republic of Finland, is a Nordic country in Northern Europe. It borders Sweden to the northwest, Norway to the north, and Russia to the east, with the Gulf of Bothnia to the west and the Gulf of Finland to the south, opposite Estonia. Its capital and largest city is Helsinki. Finland has a population of 5.7 million. The official languages are Finnish and Swedish, the mother tongues of 83.5 percent and 5.0 percent of the population, respectively. Finland's climate varies from humid continental in the south to boreal in the north. Its land is predominantly covered by boreal forest, with over 180,000 recorded lakes.\n\nFinland was first settled around 9000 BC after the last Ice Age. During the Stone Age, various cultures emerged, distinguished by different styles of ceramics. The Bronze Age and Iron Ages were marked by contacts with other cultures in Fennoscandia and the Baltic region. From the middle of the 13th century, Finland became part of Sweden during the Northern Crusades. In 1809, as a result of the Finnish War, Finland was captured from Sweden and became an autonomous grand duchy within the Russian Empire. During this period, Finnish art flourished and an independence movement gradually developed.\n\nFollowing the Russian Revolution of 1917, Finland declared its independence."
     },
     {
       "id": "12-05-1941-cb71b471",
@@ -986,7 +1044,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "12-05-1936-a8995347",
@@ -1007,7 +1067,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Soviet Union, officially the Union of Soviet Socialist Republics (USSR), was a transcontinental country that spanned much of Northern Eurasia from its formation in 1922 until its dissolution in 1991. It was the world's third-most populous country, the largest by area, and bordered twelve other countries. As a diverse multinational state, it was organized as a federal union of national republics, with the largest and most populous being the Russian Soviet Federative Socialist Republic (SFSR). The world's flagship communist state, it was governed by the Communist Party under Marxism–Leninism, through soviet councils. The Soviet economy was also centrally planned. Its capital and largest city was Moscow.\n\nThe Soviet Union's roots lay in the October Revolution of 1917. It was the new government, led by Vladimir Lenin, established the Russian SFSR, and being the world's first constitutionally communist state. Following the Russian Revolution, and the Bolshevik victory in the Russian Civil War, the Russian SFSR and its subordinate republics were merged into the Soviet Union in 1922. Following Lenin's death in 1924, a six-year power struggle saw Joseph Stalin emerge as the country's undisputed personalist ruler. He initiated rapid industrialization and forced collectivization that led to significant growth, but contributed to a devastating famine in the 1930s that killed millions."
     },
     {
       "id": "12-05-1935-2b8f01ac",
@@ -1028,7 +1090,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72
     },
     {
       "id": "12-05-1934-307f08a4",
@@ -1049,7 +1112,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54
     },
     {
       "id": "12-05-1933-9b008557",
@@ -1070,7 +1134,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68
     },
     {
       "id": "12-05-1933-a3642f7c",
@@ -1091,7 +1156,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Alexander Movsesi Atabekian (Armenian: Ալեքսանդր Մովսեսի Աթաբեկյան; 2 February 1869 – 5 December 1933) was an Armenian physician, publisher and anarchist communist.\n\nBorn in the region of Nagorno-Karabakh, he moved abroad to study medicine, enrolling in the University of Geneva in Switzerland. There he began working as a typesetter and became experienced in publishing while working on the journal Hunchak, the organ of the Social Democrat Hunchakian Party (SDHP). In 1890, he became a disciple of the Russian anarchist Peter Kropotkin and joined the anarchist movement. In Geneva, Atabekian established the Anarchist Library, which published several seminal anarchist texts in the Armenian and Russian languages, with the intention of smuggling them into the Russian Empire. He also made links with the nascent Armenian Revolutionary Federation (ARF), helping to set up publication of its newspaper Droshak in Geneva.\n\nHe pursued his medical studies to Paris, where he began publishing the journal Hamaink, the first anarchist periodical in the Armenian language. He wrote extensively about the oppression of Armenians by the Ottoman Empire and European countries and elaborated his vision for a social revolution in Armenia. He ceased publication after hearing news of the Hamidian massacres, after which he re-established connections with other anarchists within the ARF."
     },
     {
       "id": "12-05-1925-7b513916",
@@ -1112,7 +1179,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Anastasio \"Tachito\" Somoza Debayle (5 December 1925 – 17 September 1980) was a Nicaraguan politician, military officer, hydraulic engineer, and dictator who served as the 53rd President of Nicaragua from 1967 to 1972 and again from 1974 until his fall in 1979. As head of the National Guard, he was de facto ruler of the country between 1967 and 1979, even during the period when he was not the de jure ruler.\n\nSomoza Debayle succeeded his older brother, Luis Somoza Debayle, in office. He was the last member of the Somoza family to be president, ending a dynasty that had been in power since 1937. After insurgents led by the Sandinista National Liberation Front (Spanish: Frente Sandinista de Liberación Nacional; FSLN) were closing in on Managua in July 1979, Somoza fled Nicaragua. Power was ceded to the Junta of National Reconstruction. He was assassinated in 1980 while in exile in Paraguay."
     },
     {
       "id": "12-05-1921-ef5f5ae7",
@@ -1128,7 +1197,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Football Association (the FA) is the governing body of association football in England and the Crown Dependencies of Jersey, Guernsey and the Isle of Man. Formed in 1863, it is the oldest football association in the world and is responsible for overseeing all aspects of the amateur and professional game in its territory.\n\nThe FA facilitates all competitive football matches within its remit at national level, and indirectly at local level through the county football associations. It runs numerous competitions, the most famous of which is the FA Cup. It is also responsible for appointing the management of the men's, women's, and youth national football teams.\n\nThe FA is a member of both UEFA and FIFA and holds a permanent seat on the International Football Association Board (IFAB) which is responsible for the Laws of the Game. As the first football association, it does not use the national name \"English\" in its title. The FA is based at Wembley Stadium in London. The FA is a member of the British Olympic Association, meaning that the FA has control over the men's and women's Great Britain Olympic football team."
     },
     {
       "id": "12-05-1919-3430bc1f",
@@ -1149,7 +1220,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The Ukrainian War of Independence, also referred to as the Ukrainian–Soviet War in Ukraine, lasted from March 1917 to November 1921 and was part of the wider Russian Civil War. It saw the establishment and development of an independent Ukrainian republic, most of which was absorbed into the Ukrainian Soviet Socialist Republic between 1919 and 1920. The Ukrainian Soviet Socialist Republic was one of the constituent republics of the Soviet Union between 1922 and 1991.\n\nThe war was fought between different governmental, political and military forces. Belligerents included Ukrainian nationalists, Ukrainian anarchists, the forces of Germany and Austria-Hungary, the White Russian Volunteer Army, and Second Polish Republic forces. They struggled for control of Ukraine after the February Revolution of 1917.\n\nThe war ensued soon after the October Revolution, when the Bolshevik leader Vladimir Lenin dispatched the Antonov's expeditionary group to Ukraine and Southern Russia."
     },
     {
       "id": "12-05-1918-89f81a3b",
@@ -1170,7 +1243,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Schalk Willem Burger (6 September 1852 – 5 December 1918) was a South African military leader, lawyer, politician, and statesman who was acting president of the South African Republic from 1900 to 1902, whilst Paul Kruger was in exile. At the age of 21, Burger worked as a clerk in the office of the field coronet. He married his wife, Alida Claudina de Villiers, during this time."
     },
     {
       "id": "12-05-1916-790ae309",
@@ -1191,7 +1266,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Hilary Koprowski (5 December 1916 – 11 April 2013) was a Polish virologist and immunologist. He was the first scientist to produce attenuated poliovirus and to conduct large-scale clinical research studies of an oral polio vaccine. His vaccine was used to immunize millions of children during trials in the Belgian Congo and Poland. He was the director of the Wistar Institute of Anatomy and Biology from 1957 to 1991 where he developed an improved rabies vaccine and pioneered the usage of monoclonal antibodies for cancer diagnosis and treatment. He was a professor of microbiology and immunology at the University of Pennsylvania and director of the Center of Neurovirology and Biotechnology Foundation Laboratories at Thomas Jefferson University. He co-founded the biotechnology firm Centocor in 1979.\n\nHe was accused in the oral polio vaccine AIDS hypothesis that HIV/AIDS originated from his oral polio vaccine studied in the Belgian Congo. This hypothesis was challenged and scientists have largely rejected it.\n\nHe received the Philadelphia Award in 1989; the Albert B. Sabin Gold Medal for his work in biomedical research in 2007; the John Scott Medal; and the Legion of Honour. Drexel University College of Medicine established the Hilary Koprowski Prize in Neurovirology in his honor. In 2018, Poland posthumously conferred the Order of the White Eagle upon Koprowski."
     },
     {
       "id": "12-05-1914-e7ed3182",
@@ -1212,7 +1289,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "The Imperial Trans-Antarctic Expedition (abbreviated as ITAE) of 1914–1917 is considered to be the last major expedition of the Heroic Age of Antarctic Exploration. Conceived by Sir Ernest Shackleton, the expedition was an attempt to make the first land crossing of the Antarctic continent. After Roald Amundsen's South Pole expedition in 1911, this crossing remained, in Shackleton's words, the \"one great main object of Antarctic journeyings\". Shackleton's expedition failed to accomplish this objective but became recognised instead as an epic feat of endurance.\n\nShackleton had served in the Antarctic on the Discovery Expedition of 1901–1904 and had led the Nimrod Expedition of 1907–1909. In this new venture, he proposed to sail to the Weddell Sea and to land a shore party near Vahsel Bay, in preparation for a transcontinental march via the South Pole to the Ross Sea. A supporting group, the Ross Sea party, would meanwhile establish camp in McMurdo Sound and from there lay a series of supply depots across the Ross Ice Shelf to the foot of the Beardmore Glacier. These depots would be essential for the transcontinental party's survival, as the group would not be able to carry enough provisions for the entire crossing. The expedition required two ships: Endurance under Shackleton for the Weddell Sea party, and Aurora, under Aeneas Mackintosh, for the Ross Sea party."
     },
     {
       "id": "12-05-1907-317aed43",
@@ -1233,7 +1312,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Lin Biao (Chinese: 林彪; 5 December 1907 – 13 September 1971) was a Chinese military commander and politician. Pivotal to the Communist victory in the Chinese Civil War, he commanded the Liaoshen and Pingjin campaigns at the head of the Manchurian Field Army, led the People's Liberation Army into Beijing, and swept the Kuomintang from the coastal provinces of Southeast China. He was ranked third among the Ten Marshals of the People's Republic of China, behind Zhu De and Peng Dehuai.\n\nAfter 1949, Lin initially withdrew from active politics. He served as a Vice Premier from 1954 and as one of the Vice Chairmen of the Chinese Communist Party from 1958, before assuming the additional post of Minister of National Defense in 1959. In the early 1960s he played a key role in cultivating Mao Zedong's cult of personality, and was rewarded during the Cultural Revolution by being designated Mao's sole successor as the Party's only Vice Chairman, a position he held from 1966 until his death.\n\nLin died on 13 September 1971 when a Hawker Siddeley Trident crashed near Öndörkhaan, Mongolia, in circumstances that remain disputed. The official Chinese account of the \"Lin Biao incident\" holds that Lin and his family were fleeing after a failed coup attempt against Mao; others contend they fled fearing imminent purge."
     },
     {
       "id": "12-05-1905-eb9acb1a",
@@ -1254,7 +1335,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Francisco Javier Arana Castro (3 December 1905 – 18 July 1949) was a Guatemalan military leader and one of the three members of the revolutionary junta that ruled Guatemala from 20 October 1944 to 15 March 1945 during the early part of the Guatemalan Revolution. A major in the Guatemalan army under the dictator Jorge Ubico, he allied with a progressive faction of the army to topple Ubico's successor Federico Ponce Vaides. He led the three-man junta that oversaw the transition to a democratic government, although he was personally reluctant to allow the elected President Juan José Arévalo to take office in 1945. He served as the Chief of the Armed Forces in the new government until 1949. On 18 July 1949 he was killed in a shootout with supporters of the Arévalo government after he threatened to launch a coup."
     },
     {
       "id": "12-05-1903-50ba71f2",
@@ -1275,7 +1358,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Cecil Frank Powell (5 December 1903 – 9 August 1969) was a British experimental physicist who received the Nobel Prize in Physics in 1950 for heading the team that developed the photographic method of studying nuclear processes, and for the resulting discovery of the pion (pi-meson)."
     },
     {
       "id": "12-05-1902-f52aebc5",
@@ -1291,7 +1376,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59
     },
     {
       "id": "12-05-1902-c10783f1",
@@ -1312,7 +1398,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "James Strom Thurmond (December 5, 1902 – June 26, 2003) was a United States Senator from South Carolina who served from 1954 to 1956 and from 1956 to 2003. An avid segregationist, he was the States' Rights Democratic Party (\"Dixiecrat\") candidate in the 1948 presidential election against Harry S. Truman and Thomas E. Dewey, finishing in third place with 2.4% of the popular vote. Thurmond was originally a Southern Democrat who turned to the Republican Party amid his support for presidential nominee Barry Goldwater and following the passage of the Civil Rights Act of 1964. Although he opposed civil rights legislation for most of his life, he moderated his stances starting from the 1970s.\n\nA staunch opponent of civil rights legislation in the 1950s and 1960s, Thurmond completed the longest single-person Senate filibuster, at 24 hours and 18 minutes in length, in opposition to the Civil Rights Act of 1957. In the 1960s, Thurmond voted against both the Civil Rights Act of 1964 and the Voting Rights Act of 1965. Despite his support for Jim Crow laws, Thurmond denied the accusation that he was a racist by insisting he was a supporter of states' rights and an opponent of excessive federal authority."
     },
     {
       "id": "12-05-1901-6fd23d41",
@@ -1333,7 +1421,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Walter Elias Disney (DIZ-nee; December 5, 1901 – December 15, 1966) was an American animator, film producer, voice actor, and entrepreneur. A pioneer of the American animation industry, he introduced several developments in the production of cartoons. As a film producer, he holds the record for most Academy Awards won by (22) and nominated for (59) an individual. He was presented with two Golden Globe Special Achievement Awards and an Emmy Award, among other honors. Several of his films are included in the National Film Registry by the Library of Congress and have also been named as some of the greatest films ever by the American Film Institute.\n\nBorn in Chicago in 1901 and raised largely in Missouri, Disney developed an early interest in drawing. He took art classes as a boy and took a job as a commercial illustrator at the age of 18. He moved to California in the early 1920s and set up the Disney Brothers Studio (now the Walt Disney Company) with his brother Roy. With Ub Iwerks, he developed the character Mickey Mouse in 1928, his first highly popular success; he also provided the voice for his creation in the early years. As the studio grew, he became more adventurous, introducing synchronized sound, full-color three-strip Technicolor, animated feature films and technical developments in cameras."
     },
     {
       "id": "12-05-1896-afa762e0",
@@ -1354,7 +1444,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Carl Ferdinand Cori, ForMemRS (December 5, 1896 – October 20, 1984) was an Austrian-American biochemist and pharmacologist. He, together with his wife Gerty Cori and Argentine physiologist Bernardo Houssay, received a Nobel Prize in 1947 for their discovery of how the glucose derivative glycogen (animal starch) is broken down and resynthesized in the body for use as a store and source of energy. In 2004, both Coris were designated a National Historic Chemical Landmark in recognition of their work that elucidated carbohydrate metabolism."
     },
     {
       "id": "12-05-1895-4dbb8cdf",
@@ -1375,7 +1467,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3
     },
     {
       "id": "12-05-1894-dcbfb0c4",
@@ -1396,7 +1489,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Charles Robberts Swart (5 December 1894 – 16 July 1982), nicknamed \"Blackie\", was a South African politician who served as the last governor-general of the Union of South Africa from 1959 to 1961 and the first state president of the Republic of South Africa from 1961 to 1967."
     },
     {
       "id": "12-05-1886-d35d50ab",
@@ -1417,7 +1512,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12
     },
     {
       "id": "12-05-1879-b00adf61",
@@ -1438,7 +1534,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Clyde Vernon Cessna (December 5, 1879 – November 20, 1954) was an American aircraft designer, aviator, and early aviation entrepreneur. He is best known as the principal founder of the Cessna Aircraft Corporation, which he started in 1927 in Wichita, Kansas."
     },
     {
       "id": "12-05-1867-c1c47315",
@@ -1459,7 +1557,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Józef Klemens Piłsudski (5 December 1867 – 12 May 1935) was a Polish statesman who served as the Chief of State (1918–1922) and first Marshal of Poland (from 1920). In the aftermath of World War I, he became an increasingly dominant figure in Polish politics and exerted significant influence on shaping the country's foreign policy. Piłsudski is viewed as a father of the Second Polish Republic, which was re-established in 1918, 123 years after the final partition of Poland in 1795, and was considered de facto leader (1926–1935) of the Second Republic as the Minister of Military Affairs.\n\nSeeing himself as a descendant of the culture and traditions of the Polish–Lithuanian Commonwealth, Piłsudski believed in a multi-ethnic Poland—\"a home of nations\" including indigenous ethnic and religious minorities to be assimilated as Poles. Early in his political career, Piłsudski became a leader of the Polish Socialist Party. Believing Poland's independence would be won militarily, he formed the Polish Legions. In 1914, he predicted a new major war would defeat the Russian Empire and the Central Powers. After World War I began in 1914, Piłsudski's Legions fought alongside Austria-Hungary against Russia. In 1917, with Russia faring poorly in the war, he withdrew his support for the Central Powers, and was imprisoned in Magdeburg by the Germans."
     },
     {
       "id": "12-05-1865-3b1d986c",
@@ -1480,7 +1580,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54
     },
     {
       "id": "12-05-1863-6f005542",
@@ -1501,7 +1602,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Paul Painlevé (5 December 1863 – 29 October 1933) was a French mathematician and statesman who served as Prime Minister of the French Third Republic in 1917 and 1925. After working as a professor at the Sorbonne University, he entered politics in 1906.\n\nHis first term as prime minister lasted only nine weeks but dealt with weighty issues, such as the Russian Revolution, the American entry into World War I, the failure of the Nivelle Offensive, quelling the French Army Mutinies and relations with the British. In the 1920s as Minister of War he was a key figure in building the Maginot Line. In his second term as prime minister he dealt with the outbreak of rebellion in Syria's Jabal Druze in July 1925 which had excited public and parliamentary anxiety over the general crisis of France's empire."
     },
     {
       "id": "12-05-1859-72dc288f",
@@ -1522,7 +1625,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65
     },
     {
       "id": "12-05-1855-c244b6e9",
@@ -1543,7 +1647,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Clinton Hart Merriam (December 5, 1855 – March 19, 1942) was an American zoologist, mammalogist, ornithologist, entomologist, ecologist, ethnographer, geographer, naturalist and physician. He was commonly known as the \"father of mammalogy,\" a branch of zoology referring to the study of mammals."
     },
     {
       "id": "12-05-1849-f177ce82",
@@ -1564,7 +1670,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12
     },
     {
       "id": "12-05-1848-09a22d19",
@@ -1585,7 +1692,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The California gold rush (1848–1855) was a gold rush in California, which began on January 24, 1848, when gold was found by James W. Marshall at Sutter's Mill in Coloma, California. The news of gold brought approximately 300,000 people from the rest of the United States and abroad to California, which had recently been conquered from Mexico. The sudden influx of gold into the money supply reinvigorated the American economy; the sudden population increase allowed California to grow rapidly into statehood in the Compromise of 1850. The gold rush had severe effects on Native Californians and accelerated the Native American population's decline from factors including disease, starvation, and according to certain sources, acts of unprovoked aggression.\n\nThe effects of the gold rush were substantial. The arrival of large numbers of \"forty-niners\" (referring to 1849, the peak year for gold rush immigration) led to significant conflict between the newcomers and indigenous people, eventually resulting in whole tribes being displaced in some cases. Outside of California, the first to arrive were from Oregon, Hawaii, and Latin America in late 1848. Of the approximately 300,000 people who came to California during the gold rush, about half arrived by sea and half came overland on the California Trail and the California Road; forty-niners often faced substantial hardships on the trip."
     },
     {
       "id": "12-05-1831-588096c0",
@@ -1606,7 +1715,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "John Quincy Adams (July 11, 1767 – February 23, 1848) was the sixth president of the United States, serving from 1825 to 1829. He previously served as the eighth United States secretary of state from 1817 to 1825; minister to Great Britain, Prussia, and Russia; and senator for Massachusetts. After his presidency, Adams uniquely returned to Congress as a member of the lower house until his death in 1848. He was the eldest son of John Adams, the second president, and First Lady Abigail Adams. Among his children were Charles Francis Adams Sr. Initially a Federalist like his father, Adams spent his presidency as a member of the Democratic-Republican Party, and later, in the mid-1830s, became affiliated with the Whig Party.\n\nBorn in Braintree, Massachusetts, Adams spent much of his youth in Europe, where his father served as a diplomat during the American Revolutionary War. After returning to the United States, Adams established a successful legal practice in Boston. In 1794, President George Washington appointed Adams as the U.S. minister to the Netherlands, while President Adams named him minister to Prussia. After he was recalled in 1801 by the new president Thomas Jefferson, Federalist leaders in Massachusetts arranged for Adams's election to the United States Senate in 1802. However, Adams broke with the Party over foreign policy and was denied re-election."
     },
     {
       "id": "12-05-1829-ec248a5a",
@@ -1627,7 +1738,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Sir Henri-Gustave Joly de Lotbinière, (December 5, 1829 – November 16, 1908), lawyer, businessman and politician, served as the fourth premier of Quebec, a federal Cabinet minister, and the seventh Lieutenant Governor of British Columbia."
     },
     {
       "id": "12-05-1822-94ab36fb",
@@ -1648,7 +1761,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Elizabeth Cabot Agassiz (pseudonym, Actaea; née Cary; December 5, 1822 – June 27, 1907) was an American educator, naturalist, writer, and the co-founder and first president of Radcliffe College. A researcher of natural history, she was an author and illustrator of natural history texts as well as a co-author of natural history texts with her husband, Louis Agassiz, and her stepson Alexander Agassiz.\n\nAgassiz traveled to Brazil with her husband from 1865 to 1866, and on the Hassler expedition from 1871 to 1872; of the second, she wrote an account for the Atlantic Monthly. She published A First Lesson in Natural History (Boston, 1859) and edited Geological Sketches (1866)."
     },
     {
       "id": "12-05-1782-41a772ca",
@@ -1669,7 +1784,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Martin Van Buren (December 5, 1782 – July 24, 1862) was the eighth president of the United States, serving from 1837 to 1841. He founded the Democratic Party with Andrew Jackson and served as Jackson's vice president from 1833 to 1837.\n\nVan Buren was born in Kinderhook, New York, where most residents were of Dutch descent and spoke Dutch as their primary language. He is the only president to have spoken English as a second language. Van Buren entered politics as a member of the Democratic-Republican Party, won a seat in the New York State Senate in 1813, and was elected to the United States Senate eight years later. As the leader of the Bucktails faction of the party, he established the political machine known as the Albany Regency. Van Buren ran successfully for governor of New York to support Andrew Jackson's candidacy in the 1828 presidential election, but resigned shortly after Jackson was inaugurated so he could accept appointment as Jackson's secretary of state. In the cabinet, Van Buren was a key Jackson advisor and built the organizational structure for the coalescing Democratic Party. He ultimately resigned to help resolve the Petticoat affair and briefly served as ambassador to the United Kingdom."
     },
     {
       "id": "12-05-1775-91227618",
@@ -1689,7 +1806,9 @@
       "is_featured": true,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "12-05-1775-cd9f85e8",
@@ -1710,7 +1829,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68
     },
     {
       "id": "12-05-1770-1a83e2f3",
@@ -1731,7 +1851,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21
     },
     {
       "id": "12-05-1757-f8f75216",
@@ -1752,7 +1873,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Seven Years' War, 1756 to 1763, was a global conflict fought by numerous great powers, primarily in Europe, with significant subsidiary campaigns in North America and the Indian subcontinent. The primary warring states were Great Britain and Prussia fighting against France and Austria, with other countries joining these coalitions: Portugal, Spain, Sweden, and Russia, plus Saxony and many other minor states of the Holy Roman Empire. Related conflicts include the Third Silesian War, French and Indian War, Third Carnatic War, Anglo-Spanish War (1762–1763), and Spanish–Portuguese War.\n\nAlthough the War of the Austrian Succession ended with the Treaty of Aix-la-Chapelle (1748), none of the signatories were happy with the terms, and it was generally viewed as a temporary armistice. It led to a strategic realignment known as the Diplomatic Revolution that ended the long-running rivalry between Austria and France. The two declared war on Britain after signing the Treaty of Versailles in 1756, with a second agreement in 1757 bringing Prussia into the war on the side of Britain.\n\nSpain became a French ally in 1762, unsuccessfully invading Portugal, and losing Havana and Manila to Britain. Although these were returned under the Treaty of Paris in 1763, France lost its possessions in North America, while Britain established its commercial dominance in India."
     },
     {
       "id": "12-05-1749-49f24cc4",
@@ -1773,7 +1896,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Pierre Gaultier de Varennes, sieur de La Vérendrye (17 November 1685 – 5 December 1749) was a military officer, fur trader, and explorer. In the 1730s, he and his four sons explored the area west of Lake Superior and established trading posts there. They were part of a process that added Western Canada to the original New France territory that was centred along the Saint Lawrence basin.\n\nHe was the first known European to reach present-day North Dakota and the upper Missouri River in the United States. In the 1740s, two of his sons crossed the prairie as far as present-day Wyoming, United States, and were the first Europeans to see the Rocky Mountains north of New Mexico."
     },
     {
       "id": "12-05-1661-430418ca",
@@ -1794,7 +1919,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Robert Harley, 1st Earl of Oxford and Earl Mortimer, KG, PC, FRS (5 December 1661 – 21 May 1724) was a British statesman of the late Stuart and early Georgian periods. He began his career as a Whig, before defecting to a new Tory ministry. He was raised to the peerage of Great Britain as an earl in 1711. Between 1711 and 1714 he served as Lord High Treasurer, effectively Queen Anne's chief minister. He has been called a prime minister, although it is generally accepted that the de facto first minister to be a prime minister was Robert Walpole in 1721.\n\nThe central achievement of Harley's government was the negotiation of the Treaty of Utrecht with France in 1713, which brought an end to twelve years of English and Scottish involvement in the War of the Spanish Succession. In 1714 Harley fell from favour following the accession of the first monarch of the House of Hanover, George I, and was for a time imprisoned in the Tower of London by his political enemies.\n\nHe was also a noted literary figure, serving as a patron of both the October Club and the Scriblerus Club. Harley Street is sometimes said to be named after him, although it was his son Edward Harley who actually developed the area."
     },
     {
       "id": "12-05-1649-a8f08d7a",
@@ -1815,7 +1942,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Raahe (Swedish: Brahestad) is a town in Finland, located on the western coast of the country. Raahe is situated in the North Ostrobothnia region, along the Gulf of Bothnia. The population of Raahe is approximately 23,000, while the sub-region has a population of approximately 31,000. It is the 43rd most populous municipality in Finland.\n\nFounded in 1649 by the Swedish statesman and Governor General of Finland, Count Per Brahe the Younger, it is one of 10 remaining historic wooden towns (or town centres) in Finland. Examples of other historic wooden towns in Finland are Kaskinen (Kaskö), Old Rauma, Porvoo (Borgå), Jakobstad (Pietarsaari) and Vaasa (Vasa). After a devastating fire in 1810, Raahe was rebuilt according to new design principles that minimised the risk of fire and enlarged some of the civic spaces. Old Raahe (or \"Wooden Raahe\") is notable for its Renaissance-inspired rectilinear town plan with an unusual central square (called Pekkatori) with closed corners.\n\nRaahe is located 75 kilometres (47 mi) southwest of Oulu and 126 kilometres (78 mi) northeast of Kokkola, and covers an area of 1,889.00 square kilometres (729.35 sq mi) of which 870.77 km2 (336.21 sq mi) is water. The population density is 23.09/km2 (59.8/sq mi).."
     },
     {
       "id": "12-05-1578-a6e10e1d",
@@ -1836,7 +1965,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Sir Francis Drake (c. 1540 – 28 January 1596) was an English explorer and privateer known for making the second circumnavigation of the world in a single expedition between 1577 and 1580 (being the first English expedition to accomplish this). He is also known for participating in the early English slaving voyages of his cousin, John Hawkins, and John Lovell. Having started as a simple seaman, in 1588 he was part of the fight against the Spanish Armada as a vice admiral.\n\nAt an early age, Drake was placed into the household of a relative, William Hawkins, a prominent sea captain in Plymouth. In 1572, he set sail on his first independent mission, privateering along the Spanish Main. Drake's circumnavigation began on 13 December 1577. He crossed the Pacific Ocean, until then an area of exclusive Spanish interest, and laid claim to New Albion, plundering coastal towns and ships for treasure and supplies as he went. He arrived back in England on 26 September 1580. Elizabeth I awarded Drake a knighthood in 1581 which he received aboard his galleon the Golden Hind.\n\nDrake's circumnavigation of the Earth inaugurated an era of conflict with the Spanish and in 1585, the Anglo-Spanish War began. Drake was in command of an expedition to the Americas that attacked Spanish shipping and ports."
     },
     {
       "id": "12-05-1560-6de5f1a0",
@@ -1857,7 +1988,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88
     },
     {
       "id": "12-05-1496-b5e0f4b9",
@@ -1878,7 +2010,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80
     },
     {
       "id": "12-05-1484-f6a858a4",
@@ -1899,7 +2032,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70
     },
     {
       "id": "12-05-1408-b70081de",
@@ -1915,7 +2049,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86
     },
     {
       "id": "12-05-1033-76f90a72",
@@ -1936,7 +2071,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25
     },
     {
       "id": "12-05--63-cf9c0216",
@@ -1957,7 +2093,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96
     },
     {
       "id": "12-05-0-b1f68c8a",
@@ -1977,7 +2114,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Children's Day is a commemorative date celebrated annually in honour of children, whose date of observance varies by country.\n\nIn 1925, International Children's Day was first proclaimed in Geneva during the World Conference on Child Welfare. Since 1950, it is celebrated on 1 June in many countries that were part of the Eastern Bloc and Non-Aligned Movement, which follow the suggestion from Women's International Democratic Federation. World Children's Day is celebrated on 20 November to commemorate the issuance of the Declaration of the Rights of the Child by the UN General Assembly on 20 November 1959, along with the adoption of the Convention on the Rights of the Child on that date in 1989. In some countries, it is Children's Week and not Children's Day."
     },
     {
       "id": "12-05-0-6491f59d",
@@ -1997,7 +2136,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 77
     },
     {
       "id": "12-05-0-d80b17a9",
@@ -2012,7 +2152,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "12-05-0-d4cee66e",
@@ -2032,7 +2173,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 6
     },
     {
       "id": "12-05-0-4dc57641",
@@ -2052,7 +2194,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "The Days of Military Honour (Russian: Дни воинской славы, dni voinskoy slavy) are special memorable dates in the Russian Armed Forces dedicated to the most outstanding victories won by Russia. Some of these dates are state holidays but the majority of them are celebrated purely in the armed forces, while 7 November is marked by parades in Moscow and Samara."
     },
     {
       "id": "12-05-0-36d7f5b9",
@@ -2067,7 +2211,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Discovery Day is the name of several holidays commemorating the discovery of land, gold, and other significant national discoveries."
     },
     {
       "id": "12-05-0-dbc42604",
@@ -2087,7 +2233,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 32
     },
     {
       "id": "12-05-0-28436fea",
@@ -2102,7 +2249,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4
     },
     {
       "id": "12-05-0-69be5df2",
@@ -2122,7 +2270,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 87
     },
     {
       "id": "12-05-0-a7800e46",
@@ -2137,7 +2286,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Public holidays in Thailand are regulated by the government, and most are observed by both the public and private sectors. There are usually nineteen public holidays in a year, but more may be declared by the cabinet. Other observances, both official and non-official, local and international, are observed to varying degrees throughout the country.\n\nAll public holidays are observed by government agencies, while the Bank of Thailand regulates bank holidays, which differ slightly from those observed by the government. Private businesses are required by the Labour Protection Act to observe at least 13 holidays per year, including National Labour Day, but may choose the other observances they follow. If a holiday falls on a weekend, one following workday is observed by the government as a compensatory holiday."
     }
   ]
 }

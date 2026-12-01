@@ -1,7 +1,7 @@
 {
   "date": "12-31",
   "display_date": "December 31",
-  "last_updated": "2026-11-24T11:20:42Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -139,7 +139,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59
     },
     {
       "id": "12-31-2022-23f99d9e",
@@ -155,7 +156,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Pope Benedict XVI (born Joseph Alois Ratzinger; 16 April 1927 – 31 December 2022) was the head of the Catholic Church and sovereign of the Vatican City from 2005 until his resignation in 2013. Following his resignation, he chose to be known as \"pope emeritus\", a title he held until his death on 31 December 2022. The pope was an important philosopher and theologian of the 20th and early 21st centuries.\n\nOrdained as a priest in 1951 in Bavaria, Ratzinger embarked on an academic career that established him as a highly regarded theologian by the late 1950s. He was appointed a full professor in 1958 at age 31. After a long career as a professor of theology at several German universities, he was appointed Archbishop of Munich and Freising and created a cardinal by Pope Paul VI in 1977, an unusual promotion for someone who had only been ordained to the episcopate less than a month prior and having little pastoral experience. In 1981, he was appointed Prefect of the Congregation for the Doctrine of the Faith, one of the most important dicasteries of the Roman Curia. In 2002, he also became Dean of the College of Cardinals. Before becoming pope, he had been \"a major figure on the Vatican stage for a quarter of a century\"; his influence was \"second to none when it came to setting church priorities and directions\" as one of John Paul II's closest confidants."
     },
     {
       "id": "12-31-2020-8c19cb9e",
@@ -176,7 +179,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "12-31-2019-4be66d9d",
@@ -197,7 +201,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The World Health Organization (WHO) is a specialized agency of the United Nations (UN) which coordinates responses to international public health issues and emergencies. It is headquartered in Geneva, Switzerland, and has six regional offices and 150 field offices worldwide. Only sovereign states are eligible to join, and it is the largest intergovernmental health organization at the international level.\n\nThe WHO's stated purpose is to achieve the highest possible level of health for all the world's people, defining health as \"a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity.\" The main functions of the World Health Organization include promoting the control of epidemic and endemic diseases; providing and improving the teaching and training in public health, the medical treatment of disease, and related matters; and promoting the establishment of international standards for biological products.\n\nThe WHO was established on 7 April 1948, and formally began its work on 1 September 1948. It incorporated the assets, personnel, and duties of the League of Nations' Health Organization and the Paris-based Office International d'Hygiène Publique, including the International Classification of Diseases (ICD). The agency's work began in earnest in 1951 after a significant infusion of financial and technical resources."
     },
     {
       "id": "12-31-2018-0a997593",
@@ -218,7 +224,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23
     },
     {
       "id": "12-31-2015-34604775",
@@ -239,7 +246,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47
     },
     {
       "id": "12-31-2014-0d39e8f9",
@@ -260,7 +268,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26
     },
     {
       "id": "12-31-2014-0e82bf54",
@@ -281,7 +290,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Brigadier Arthur Valerian Wellesley, 8th Duke of Wellington (2 July 1915 – 31 December 2014), styled Marquess of Douro between 1943 and 1972, was a British peer and army officer. His main residence was Stratfield Saye House in Hampshire.\n\nHe was a member of the House of Lords from 1972 until 1999, losing his seat by the House of Lords Act."
     },
     {
       "id": "12-31-2011-06973c05",
@@ -302,7 +313,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The National Aeronautics and Space Administration (NASA) is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space. Headquartered in Washington, D.C., NASA operates ten field centers across the US and is organized into three mission directorates: Human Spaceflight, Research and Technology, and Science. Established in 1958 amid the Space Race, NASA succeeded the National Advisory Committee for Aeronautics (NACA) to give the US space program a distinct civilian orientation focused on peaceful applications. Since then, it has led most American spaceflight programs, including Project Mercury, Project Gemini, the Apollo program, Skylab, the Space Shuttle, the International Space Station (ISS), and the ongoing multinational Artemis program.\n\nNASA maintains extensive ground and communications infrastructure, including the Deep Space Network and the Near Earth Network. Its science programs focus on Earth observation through the Earth Observing System, heliophysics research, Solar System exploration with robotic missions such as New Horizons and the Perseverance rover, and astrophysics investigations using space-based observatories including the James Webb Space Telescope and the Hubble Space Telescope. The Launch Services Program oversees operations for uncrewed launches."
     },
     {
       "id": "12-31-2010-a7157b88",
@@ -323,7 +336,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13
     },
     {
       "id": "12-31-2010-c2525249",
@@ -344,7 +358,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Per Oscar Heinrich Oscarsson (28 January 1927 – 31 December 2010) was a Swedish actor. He is best known for his role in the 1966 film Hunger, which earned him a Cannes Film Festival Award for Best Actor."
     },
     {
       "id": "12-31-2009-038621bc",
@@ -365,7 +381,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33
     },
     {
       "id": "12-31-2009-5b2181f0",
@@ -381,7 +398,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11
     },
     {
       "id": "12-31-2006-c72d674b",
@@ -402,7 +420,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51
     },
     {
       "id": "12-31-2005-25d90137",
@@ -418,7 +437,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16
     },
     {
       "id": "12-31-2004-bbe9aa11",
@@ -439,7 +459,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92
     },
     {
       "id": "12-31-2004-d88794e2",
@@ -460,7 +481,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Gérard Debreu (4 July 1921 – 31 December 2004) was a French-born economist and mathematician. Best known as a professor of economics at the University of California, Berkeley, where he began work in 1962, he won the 1983 Nobel Memorial Prize in Economic Sciences."
     },
     {
       "id": "12-31-1999-5079f1ef",
@@ -476,7 +499,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81
     },
     {
       "id": "12-31-1999-5410b31a",
@@ -497,7 +521,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Vladimir Vladimirovich Putin (born 7 October 1952) is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 1999 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012. He has been described as the de facto leader of Russia since 1999.\n\nBorn in Leningrad (now Saint Petersburg), Putin worked as a KGB foreign intelligence officer for 16 years, rising to the rank of lieutenant colonel. He resigned in 1991 to begin a political career in Saint Petersburg. In 1996, Putin moved to Moscow to join the administration of President Boris Yeltsin. He briefly served as the director of the Federal Security Service (FSB) and then as secretary of the Security Council of Russia before being appointed prime minister in August 1999. Following Yeltsin's resignation, Putin became acting president and, less than three months later in March 2000, was elected to his first term as president. Formally an independent politician, he created the party United Russia and has led it de facto since then. He was reelected in 2004. Due to constitutional limitations on two consecutive presidential terms, Putin served as Prime Minister again from 2008 to 2012 under Dmitry Medvedev."
     },
     {
       "id": "12-31-1999-0e4e2aa1",
@@ -518,7 +544,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Panama Canal (Spanish: Canal de Panamá) is an artificial 82-kilometer (51-mile) waterway in Panama that connects the Caribbean Sea in the Atlantic Ocean with the Pacific Ocean. It cuts across the narrowest point of the Isthmus of Panama and is a conduit for maritime trade between the Atlantic Ocean and the Pacific Ocean. Locks at each end lift ships up to Gatun Lake, an artificial fresh water lake 26 meters (85 ft) above sea level, created by damming the Chagres River and Lake Alajuela to reduce the amount of excavation work required for the canal. Locks then lower the ships at the other end. The original locks are 33.5 meters (110 ft) wide and allow the passage of Panamax ships. A third, wider lane of locks was constructed between September 2007 and May 2016. The expanded waterway began commercial operation on 26 June 2016. The new locks allow for the transit of larger, Neopanamax ships. An average of 200,000,000 litres (52 million US gallons) of fresh water is used in a single passing of a ship. The canal is threatened by low water levels during droughts.\n\nThe Panama Canal shortcut greatly reduces the time for ships to travel between the Atlantic and Pacific oceans, enabling them to avoid the lengthy, hazardous route around the southernmost tip of South America via the Drake Passage, the Strait of Magellan or the Beagle Channel."
     },
     {
       "id": "12-31-1999-ba605bda",
@@ -539,7 +567,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Elliot Lee Richardson (July 20, 1920 – December 31, 1999) was an American lawyer and politician who was a member of the cabinets of Richard Nixon and Gerald Ford between 1970 and 1977. A member of the Republican Party, Richardson is one of two persons to hold four cabinet positions, the other being George Shultz. As United States attorney general, Richardson played a prominent role in the Watergate scandal when he resigned in protest against President Nixon's order to fire special prosecutor Archibald Cox. His resignation precipitated a crisis of confidence in Nixon which ultimately led to the president's resignation.\n\nBorn into a Boston Brahmin family, Richardson attended Harvard University. After graduating, he served in World War II as a combat medic and participated in the invasion of Normandy. He returned home, attended Harvard Law School, and clerked for Learned Hand and Felix Frankfurter before beginning his legal career at Ropes & Gray. Richardson began a long career in public office in 1959 when he was appointed by President Dwight Eisenhower to the position of United States attorney in the District of Massachusetts, the lead federal prosecutor in the state. Through the 1960s, he was a leading figure in the Massachusetts Republican Party and won election as the 62nd lieutenant governor in 1964 and the attorney general in 1966."
     },
     {
       "id": "12-31-1998-8e0de6f5",
@@ -560,7 +590,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66
     },
     {
       "id": "12-31-1994-80c58fe9",
@@ -581,7 +612,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The First Chechen War, also referred to as the First Russo-Chechen War, was a conflict between the separatist Chechen Republic of Ichkeria and the Russian Federation from 1994 to 1996. The conflict ended in a peace treaty that saw Russian forces withdraw from the territory only for them to invade again three years later, sparking the Second Chechen War of 1999–2009.\n\nDuring the dissolution of the Soviet Union in late 1991, Dzhokhar Dudayev with the support of the majority of Chechen populace established the Chechen Republic as a secessionist state, what became known as the Chechen Revolution. The conflict between Russia and Chechnya escalated quickly, and shortly after Chechnya proclaimed independence, Russian president Boris Yeltsin launched an attempt to suppress it, but it failed before any active fighting took place. Yeltsin supported militias in Chechnya loyal to the Russian government until 1994, when he launched a military operation to \"establish constitutional order in Chechnya.\" Thousands of Chechen civilians were killed in aerial bombings and urban warfare before Grozny was captured in March 1995, but a Russian victory was denied as efforts to establish control over the remaining lowlands and mountainous regions of Chechnya were met with fierce resistance and frequent surprise raids by Chechen guerrillas."
     },
     {
       "id": "12-31-1994-7cb2faff",
@@ -602,7 +635,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Kiribati, officially the Republic of Kiribati, is an archipelagic country spanning the Micronesia and Polynesia sub-regions of Oceania in the central Pacific Ocean. The state comprises 32 atolls and other islands and one remote raised coral island, Banaba. Its total land area is 811 km2 (313 sq mi) which is dispersed over 3,441,810 km2 (1,328,890 sq mi) of ocean. The spread of the country's islands, from Banaba in the west to Kiritimati in the east, straddles the equator and the 180th meridian. The International Date Line goes around Kiribati and swings far to the east, almost reaching 150°W. This brings Kiribati's easternmost islands, the southern Line Islands south of Hawaii, into the same day as the Gilbert Islands and places them in the most advanced time zone on Earth: UTC+14.\n\nThe permanent population of Kiribati is just over 138,000 as of the 2026 census, and more than half live on Tarawa. There is also a significant number of I‑Kiribati forming a diaspora, the largest of which still growing via emigration is probably in New Zealand; historically, diasporic communities were created through over-population resettlement in the Solomon Islands on Ghizo and Wagina, and through intermarriage in the United Kingdom and United States. Another country with growing diasporic communities born of recent labour immigration is Australia."
     },
     {
       "id": "12-31-1993-cb9df1f7",
@@ -623,7 +658,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Zviad Konstantines dze Gamsakhurdia (Georgian: ზვიად კონსტანტინეს ძე გამსახურდია; Russian: Звиа́д Константи́нович Гамсаху́рдия, romanized: Zviad Konstantinovich Gamsakhurdiya; 31 March 1939 – 31 December 1993) was a Georgian politician, human rights activist, dissident, professor of English language studies and American literature at Tbilisi State University, and writer who became the first democratically elected President of Georgia in May 1991. He was posthumously awarded the title and Order of National Hero of Georgia in 2013.\n\nA prominent exponent of Georgian nationalism and pan-Caucasianism, Zviad Gamsakhurdia was involved in the Soviet dissident movement from a young age. His activities attracted the attention of the Soviet authorities, and he was arrested and imprisoned numerous times. Gamsakhurdia co-founded the Georgian Helsinki Group, which sought to draw attention to human rights violations in the Soviet Union.\n\nHe organized numerous pro-independence protests in Georgia, one of which was suppressed by the Soviet Army in 1989, with Gamsakhurdia being briefly arrested. Eventually, a number of underground political organizations united around Gamsakhurdia to form the Round Table—Free Georgia coalition, which successfully challenged the ruling Communist Party of Georgia in the 1990 elections."
     },
     {
       "id": "12-31-1992-a809f487",
@@ -644,7 +681,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Czechoslovakia (Czech: Československo) was a country in Central Europe. The country was bordered by Austria and Hungary to the south, Germany to the west and northwest, Poland to the northeast, and Soviet Union to its southeast. To the southeast Czechoslovakia had a hilly and mostly mountainous landscape that covered an area of 127,906 square kilometers (49,385 sq mi) with a mostly temperate continental and oceanic climate. The capital and largest city was Prague; other major cities and urban areas include Brno, Ostrava, Plzeň, Liberec, Bratislava and Košice.\n\nChampioned by nationalists and first presidents Tomáš Masaryk and Edvard Beneš, Czechoslovakia declared independence in 1918 amid the dissolution of Austria-Hungary and had its sovereignty affirmed in the Treaty of Saint-Germain-en-Laye. Following the Munich Agreement in 1938, the Sudetenland was annexed by Nazi Germany while the Second Czechoslovak Republic was formed as a client state. In 1939, the German Protectorate of Bohemia and Moravia was proclaimed while the Slovak Republic was administered separately and Carpathian Ruthenia was annexed by Hungary. Although the state thus ceased to exist, following the outbreak of World War II, Beneš formed a government-in-exile that was recognised by the Allies."
     },
     {
       "id": "12-31-1991-007e544e",
@@ -665,7 +704,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Soviet Union, officially the Union of Soviet Socialist Republics (USSR), was a transcontinental country that spanned much of Northern Eurasia from its formation in 1922 until its dissolution in 1991. It was the world's third-most populous country, the largest by area, and bordered twelve other countries. As a diverse multinational state, it was organized as a federal union of national republics, with the largest and most populous being the Russian Soviet Federative Socialist Republic (SFSR). The world's flagship communist state, it was governed by the Communist Party under Marxism–Leninism, through soviet councils. The Soviet economy was also centrally planned. Its capital and largest city was Moscow.\n\nThe Soviet Union's roots lay in the October Revolution of 1917. It was the new government, led by Vladimir Lenin, established the Russian SFSR, and being the world's first constitutionally communist state. Following the Russian Revolution, and the Bolshevik victory in the Russian Civil War, the Russian SFSR and its subordinate republics were merged into the Soviet Union in 1922. Following Lenin's death in 1924, a six-year power struggle saw Joseph Stalin emerge as the country's undisputed personalist ruler. He initiated rapid industrialization and forced collectivization that led to significant growth, but contributed to a devastating famine in the 1930s that killed millions."
     },
     {
       "id": "12-31-1990-e95ed683",
@@ -686,7 +727,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Giovanni Michelucci (2 January 1891 – 31 December 1990) was an Italian architect, urban planner, and designer. He is known for projects such as the Firenze Santa Maria Novella railway station and the San Giovanni Battista church on the Autostrada del Sole."
     },
     {
       "id": "12-31-1986-d322ec98",
@@ -707,7 +750,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38
     },
     {
       "id": "12-31-1983-a555cca7",
@@ -728,7 +772,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Nigeria, officially the Federal Republic of Nigeria, is a country in West Africa between the Sahel to the north and the Gulf of Guinea in the Atlantic Ocean to the south. It covers an area of 923,769 square kilometres (356,669 mi2). With a population of more than 242 million, it is the most populous country in Africa, and the world's sixth-most populous country. Nigeria borders Niger in the north, Chad in the northeast, Cameroon in the east, and Benin in the west. Nigeria is a federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located. The largest city in Nigeria by population is Lagos, one of the largest metropolitan areas in the world and the second largest in Africa.\n\nNigeria is a multinational state inhabited by more than 250 ethnic groups speaking 500 distinct languages, all identifying with a wide variety of cultures. The three largest ethnic groups are the Hausa, Yoruba, and Igbo, together constituting over 60% of the total population. The official language is English. Nigeria's constitution ensures freedom of religion. The country is divided roughly in half between Muslims and Christians; indigenous religions, such as those native to the Igbo and Yoruba ethnicities, are in the minority.\n\nNigeria has been home to several indigenous material cultures, pre-colonial states and kingdoms since the second millennium BC."
     },
     {
       "id": "12-31-1982-d7d8aa70",
@@ -749,7 +795,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31
     },
     {
       "id": "12-31-1981-66db6d00",
@@ -770,7 +817,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "12-31-1980-091ccb3e",
@@ -791,7 +839,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68
     },
     {
       "id": "12-31-1972-4a6bd733",
@@ -807,7 +856,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29
     },
     {
       "id": "12-31-1972-c078ae59",
@@ -828,7 +878,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Roberto Enrique Clemente Walker (Spanish pronunciation: [roˈβeɾto enˈrike kleˈmente (ɣ)walˈkeɾ]; August 18, 1934 – December 31, 1972) was a Puerto Rican professional baseball player who played 18 seasons in Major League Baseball (MLB) for the Pittsburgh Pirates, primarily as a right fielder. On December 31, 1972, Clemente was killed when his Douglas DC-7 airplane, which he had chartered for a flight to deliver emergency relief goods for the survivors of a massive earthquake in Nicaragua, crashed and plunged into the water off the coast of Isla Verde, Puerto Rico. He was 38 years old. After his death, the National Baseball Hall of Fame changed its rules so that a player who had been dead for at least six months would be eligible for entry. In 1973, Clemente was posthumously inducted, becoming the first Latino and Caribbean player and second of Hispanic descent (after Lefty Gomez in 1972) to be honored in the Hall of Fame. He is widely referred to as \"the Great One.\"\n\nBorn in Carolina, Puerto Rico, Clemente was a track and field star and an Olympic hopeful in his youth before deciding to turn his full attention to baseball. His professional career began at the age of eighteen, with the Cangrejeros de Santurce of the Puerto Rican Professional Baseball League. He quickly attracted the attention of the Brooklyn Dodgers who signed him to a bonus of $10,000 ($120,491.45 in 2025)."
     },
     {
       "id": "12-31-1968-638aecc9",
@@ -849,7 +901,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16
     },
     {
       "id": "12-31-1968-00382efd",
@@ -870,7 +923,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Tupolev Tu-144 (Russian: Tyполев Ту-144; NATO reporting name: Charger; Nickname: \"Concordski\") is a Soviet supersonic passenger airliner designed by Tupolev that operated commercially from 1975 to 1983, including 1977–1978 passenger service.\n\nThe Tu-144 was the world's first commercial supersonic transport aircraft with its prototype's maiden flight from Zhukovsky Airport on 31 December 1968, two months before the British-French Concorde. The Tu-144 was a product of the Tupolev Design Bureau, an OKB headed by aeronautics pioneer Aleksey Tupolev, and 16 aircraft were manufactured by the Voronezh Aircraft Production Association in Voronezh. The Tu-144 conducted 102 commercial flights, of which only 55 carried passengers, at an average service altitude of 16,000 metres (52,000 ft) and cruised at a speed of around 2,200 kilometres per hour (1,400 mph) (Mach 2). The Tu-144 first went supersonic on 5 June 1969, four months before Concorde, and on 26 May 1970 became the world's first commercial transport to exceed Mach 2.\n\nReliability and developmental issues restricted the viability of the Tu-144 for regular use; these factors, together with repercussions of the 1973 Paris Air Show Tu-144 crash, projections of high operating costs, and rising fuel prices and environmental concerns outside the Soviet Union, caused foreign customer interest to wane."
     },
     {
       "id": "12-31-1968-7de89b25",
@@ -891,7 +946,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69
     },
     {
       "id": "12-31-1965-c8abdbd9",
@@ -907,7 +963,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Jean-Bédel Bokassa (22 February 1921 – 3 November 1996) was a Central African politician and military officer who served as the second president of the Central African Republic (CAR) and Emperor of the Central African Empire (CAE) as Bokassa I, ruling these two states from 1966 to 1979.\n\nBokassa seized power in the Saint-Sylvestre coup d'état on 1 January 1966. He served about eleven years as president and three years as self-proclaimed Emperor of Central Africa, and although the regime gave the appearance of being a constitutional monarchy, in practice it was an autocratic regime. His imperial regime lasted from 4 December 1976 until his overthrow in a 21 September 1979 coup. Following his overthrow, the CAR was restored under his predecessor, David Dacko. Bokassa's self-proclaimed imperial title did not achieve international diplomatic recognition.\n\nIn his trial in absentia, Bokassa was tried and sentenced to death. He returned to the CAR in 1986 and was put on trial for treason and murder. In 1987, the jury did not decide on the charges of cannibalism because of a general amnesty, but found him guilty of the murder of schoolchildren and other crimes. The resulting death sentence was later commuted to life in solitary confinement, but he was freed in 1993. Bokassa then lived a private life in Bangui, and died in November 1996."
     },
     {
       "id": "12-31-1964-29c5cfc9",
@@ -928,7 +986,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Ólafur Tryggvason Thors (19 January 1892 – 31 December 1964) was an Icelandic politician of the Independence Party, who served six times as prime minister of Iceland."
     },
     {
       "id": "12-31-1963-1e0f9a37",
@@ -949,7 +1009,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "The Federation of Rhodesia and Nyasaland, also known as the Central African Federation (CAF), was a colonial federation that consisted of three southern African territories: the self-governing British colony of Southern Rhodesia and the British protectorates of Northern Rhodesia and Nyasaland. It existed between 1953 and 1963. Rhodesia and Nyasaland bordered Angola (Portuguese province), Bechuanaland (British protectorate), Congo-Léopoldville (Belgian colony before 1960), Mozambique (Portuguese province), South Africa, South West Africa (South African mandate) and Tanganyika (British mandate before 1961).\n\nThe Federation was established on 1 August 1953, with a Governor-General as the Queen's representative at the centre. The constitutional status of the three territories – a self-governing Colony and two Protectorates – was not affected, though certain enactments applied to the Federation as a whole as if it were part of Her Majesty's dominions and a Colony. A novel feature was the African Affairs Board, set up to safeguard the interests of Africans and endowed with statutory powers for that purpose, particularly in regard to discriminatory legislation. The economic advantages to the Federation were never seriously called into question, and the causes of the Federation's failure were purely political: the strong and growing opposition of the African inhabitants."
     },
     {
       "id": "12-31-1961-f3f123ed",
@@ -970,7 +1032,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75
     },
     {
       "id": "12-31-1959-93a10640",
@@ -991,7 +1054,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47
     },
     {
       "id": "12-31-1955-c3068a60",
@@ -1012,7 +1076,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "General Motors Company (GM) is an American multinational automotive manufacturing company headquartered in Detroit, Michigan, United States. The company is most known for owning and manufacturing four automobile brands: Chevrolet, Buick, GMC, and Cadillac, each a separate division of GM. By total sales, it has continuously been the largest automaker in the United States, and was the largest in the world for 77 years before losing the title to Toyota in 2008.\n\nGeneral Motors operates manufacturing plants in eight countries. In addition to its four core brands, GM also holds interests in Chinese brands Baojun and Wuling via SAIC-GM-Wuling Automobile. GM further owns a namesake defense vehicles division which produces military vehicles for the United States government and military, the vehicle safety, security, and information services provider OnStar, the auto parts company ACDelco, and a namesake financial lending service.\n\nThe company originated as a holding company for Buick established on September 16, 1908, by William C. Durant. The current entity was established in 2009 after the General Motors Chapter 11 reorganization."
     },
     {
       "id": "12-31-1951-ba5dff8a",
@@ -1033,7 +1099,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "12-31-1946-2ed2474b",
@@ -1054,7 +1122,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Harry S. Truman (May 8, 1884 – December 26, 1972) was the 33rd president of the United States, serving from 1945 to 1953. As the 34th vice president in 1945, he assumed the presidency upon the death of Franklin D. Roosevelt in April. Truman set up the Marshall Plan to rebuild the badly damaged economy of Western Europe. He established the Truman Doctrine and supported the founding of NATO to contain the expansion of Soviet communism. A member of the Democratic Party, he proposed numerous New Deal coalition liberal domestic reforms, but few were enacted by the conservative coalition that dominated the United States Congress.\n\nBorn in rural Missouri, Truman was raised in Independence, Missouri, and during World War I, he fought in France as a captain in the Field Artillery. Returning home, he opened a haberdashery in Kansas City, Missouri, and was elected as a judge of Jackson County in 1922. Truman was elected to the U.S. Senate for Missouri in 1934. Between 1940 and 1944, he gained national prominence as the chairman of the Truman Committee, which aimed to reduce waste and inefficiency in wartime contracts. Truman was elected vice president in the 1944 presidential election and became president upon Roosevelt's death in April 1945. Only then was he told about the ongoing Manhattan Project and the atomic bomb."
     },
     {
       "id": "12-31-1946-62406a49",
@@ -1075,7 +1145,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9
     },
     {
       "id": "12-31-1944-02861ed1",
@@ -1096,7 +1167,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55
     },
     {
       "id": "12-31-1942-25288bd0",
@@ -1117,7 +1189,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "12-31-1934-dcf6c052",
@@ -1138,7 +1212,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "12-31-1930-cf1c303a",
@@ -1159,7 +1234,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66
     },
     {
       "id": "12-31-1926-0ae42a6e",
@@ -1180,7 +1256,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39
     },
     {
       "id": "12-31-1919-b81e4690",
@@ -1201,7 +1278,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "12-31-1908-5d18a430",
@@ -1222,7 +1300,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Simon Wiesenthal (31 December 1908 – 20 September 2005) was an Austrian Holocaust survivor, Nazi hunter, and writer. He studied architecture, and was living in Lviv at the outbreak of World War II. He survived the Janowska concentration camp (late 1941 to September 1944), the Kraków-Płaszów concentration camp (September to October 1944), the Gross-Rosen concentration camp, a death march to Chemnitz, Buchenwald, and the Mauthausen concentration camp (February to May 1945).\n\nAfter the war, Wiesenthal did not return to his original profession as an architect, instead dedicating his life to tracking down and gathering information on fugitive Nazi war criminals, so that they could be brought to trial. In 1947, he co-founded the Jewish Historical Documentation Centre in Linz, Austria, where he and others gathered information for future war crime trials and aided Jewish refugees in their search for lost relatives. In 1961, he resumed this activity in Vienna, where he opened the Documentation Centre of the Association of Jewish Victims of the Nazi Regime and continued to try locating missing Nazi war criminals. He may have played a small role in locating Adolf Eichmann who was captured by Mossad in Buenos Aires in 1960, and worked closely with the Austrian justice ministry to prepare a dossier on Franz Stangl, who was sentenced to life imprisonment in 1971."
     },
     {
       "id": "12-31-1907-4b34e4ab",
@@ -1243,7 +1323,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58
     },
     {
       "id": "12-31-1901-5735da18",
@@ -1264,7 +1345,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Karl-August Fagerholm (31 December 1901, in Siuntio – 22 May 1984, in Helsinki) was a Finnish politician. Fagerholm served as Speaker of Parliament and three times as Prime Minister of Finland (1948–50, 1956–57, and 1958–59). Fagerholm became one of the leading politicians of the Social Democrats after the armistice in the Continuation War. As a Scandinavia-oriented Swedish-speaking Finn, he was believed to be more to the taste of the Soviet Union's leadership than his predecessor, Väinö Tanner. Fagerholm's postwar career was, however, marked by fierce opposition from both the Soviet Union and the Communist Party of Finland. He narrowly lost the presidential election to Urho Kekkonen in 1956."
     },
     {
       "id": "12-31-1899-cdc563a7",
@@ -1285,7 +1368,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36
     },
     {
       "id": "12-31-1889-5ca380d4",
@@ -1306,7 +1390,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "George Briscoe Kerferd (21 January 1831 – 31 December 1889), Australian colonial politician, was the 10th Premier of Victoria."
     },
     {
       "id": "12-31-1884-073182a0",
@@ -1327,7 +1413,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "12-31-1880-4f8504b8",
@@ -1348,7 +1435,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "George Catlett Marshall Jr. (31 December 1880 – 16 October 1959) was an American military officer and diplomat. He rose through the United States Army to become Chief of Staff of the U.S. Army under presidents Franklin D. Roosevelt and Harry S. Truman, then served as Secretary of State and Secretary of Defense under Truman. Winston Churchill lauded Marshall as the \"organizer of victory\" for his leadership of the Allied victory in World War II. During the subsequent year, he unsuccessfully tried to prevent the continuation of the Chinese Civil War. As Secretary of State, Marshall advocated for a U.S. economic and political commitment to post-war European recovery, including the Marshall Plan that bore his name. In recognition of this work, he was awarded the Nobel Peace Prize in 1953, the only Army general ever to receive the honor.\n\nBorn in Uniontown, Pennsylvania, Marshall graduated from the Virginia Military Institute (VMI) in 1901. He received his commission as a second lieutenant of Infantry in February 1902 and immediately went to the Philippines. He served in the United States and overseas in positions of increasing rank, including platoon leader and company commander in the Philippines during the Philippine–American War."
     },
     {
       "id": "12-31-1879-3c893066",
@@ -1369,7 +1458,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Thomas Alva Edison (February 11, 1847 – October 18, 1931) was an American inventor and businessman known for his work on the incandescent light bulb, the phonograph, electric power distribution and early motion pictures. The merger of the Edison General Electric Company and the competitor Thomson-Houston Electric Company resulted in the formation of General Electric. Edison registered 1,093 patents in the United States.\n\nEdison was born in Milan, Ohio, but grew up in Michigan with little formal schooling. He became deaf as a child and learned through books and tinkering. Edison began working at a young age; as a railroad telegrapher, he spent much of his time inventing improvements to telegraph systems. By the age of 22, he had sold a few of his early inventions and moved to New York City to focus on engineering. He had three children with his first wife, Mary, but Edison was neglectful. She died at 29 years old. Edison had troubled relationships with his children for the rest of his life. With the help of friends, the inventor attracted investment and grew his company. By the age of 29, he owned a telegraph recorder factory in Newark with over one hundred employees.\n\nEdison expanded, developing Menlo Park, now considered the first industrial research laboratory."
     },
     {
       "id": "12-31-1878-df4bc122",
@@ -1390,7 +1481,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Carl (or Karl) Friedrich Benz (born Karl Friedrich Michael Vaillant; 25 November 1844 – 4 April 1929) was a German engine designer and automotive engineer. His Benz Patent-Motorwagen from 1885 is considered the first practical, modern automobile and the first car to be put into series production. He received a patent for the motorcar in 1886, the same year he first publicly drove the Benz Patent-Motorwagen.\n\nHis company Benz & Cie., based in Mannheim, was the world's first automobile plant and largest of its day. In 1926, it merged with Daimler Motoren Gesellschaft to form Daimler-Benz, which produces the Mercedes-Benz among other brands.\n\nFor his achievements, Benz is widely regarded as \"the father of the car\", and as the \"father of the automobile industry\"."
     },
     {
       "id": "12-31-1878-bb53ac35",
@@ -1411,7 +1504,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56
     },
     {
       "id": "12-31-1874-f731250d",
@@ -1432,7 +1526,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Julius L. Meier (December 31, 1874 – July 14, 1937) was an American businessman, civic leader, and politician in the state of Oregon. The son of the Meier & Frank department store founder, he would become a lawyer before entering the family business in Portland. Politically an independent, Meier served a single term as the 20th governor of Oregon from 1931 to 1935. He is the only independent to be elected Governor of Oregon, as well as the state’s first Jewish governor."
     },
     {
       "id": "12-31-1873-4cb40c75",
@@ -1453,7 +1549,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Konstantin Konik (31 December [O.S. 19 December] 1873 – 3 August 1936) was an Estonian politician and surgeon who served as a member of the Estonian Salvation Committee.\n\nKonstantin Konik was born to a working-class family in Tartu; his father made living as a carter. After studying at the Governorate Gymnasium in Tartu, Konstantin Konik graduated from the faculty of Medicine of the Imperial University of Dorpat (now University of Tartu) in 1873, and made his doctorate degree at the Odessa University in 1903.\n\nOn 8 March 1920 Konik made history at the University of Tartu by giving the first lecture ever made on medicine in Estonian. The University of Tartu was established as an Estonian institution only in 1919, it had been the University of Dorpat, a Baltic German institution, before, where only German and since the 1880s–90s Russian language had been used."
     },
     {
       "id": "12-31-1862-72e2c9c2",
@@ -1474,7 +1572,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Abraham Lincoln (February 12, 1809 – April 15, 1865) was the 16th president of the United States, from 1861 until his assassination in 1865. He led the United States through the American Civil War, defeating the Confederacy and playing a major role in the abolition of slavery.\n\nBorn in a one-room log cabin in Kentucky, Lincoln was raised on the frontier. He was self-educated and became a lawyer, Illinois state legislator, and U.S. representative. Angered by the Kansas–Nebraska Act of 1854, which opened the territories to slavery, he became a leader of the new Republican Party. He reached a national audience in the 1858 Senate campaign debates against Stephen A. Douglas. Lincoln won the 1860 presidential election, becoming the first Republican president. His victory prompted a majority of the slave states to begin seceding and form the Confederate States. A month after Lincoln assumed the presidency, Confederate forces attacked Fort Sumter, starting the Civil War.\n\nAs a moderate Republican, Lincoln had to navigate conflicting political opinions from contentious factions during the war effort. He closely supervised the Union's strategy and tactics, including the selection of generals and the implementation of a naval blockade of Southern ports."
     },
     {
       "id": "12-31-1862-e6ca53ff",
@@ -1495,7 +1595,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60
     },
     {
       "id": "12-31-1860-093bb6d0",
@@ -1511,7 +1612,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Joseph Stephen Cullinan (December 31, 1860 – March 11, 1937) was a U.S. oil industrialist. Although he was a native of Pennsylvania, his lifetime business endeavors would help shape the early phase of the oil industry in Texas. He founded The Texas Company, which would eventually be known as Texaco Incorporated."
     },
     {
       "id": "12-31-1857-c1d1c645",
@@ -1532,7 +1635,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Victoria (Alexandrina Victoria; 24 May 1819 – 22 January 1901) was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901. Her reign of 63 years and 216 days, which was longer than those of any of her predecessors, constituted the Victorian era, a period of industrial, political, scientific, and military change within the United Kingdom marked by a great expansion of the British Empire. In 1876, the British Parliament voted to grant her the additional title of Empress of India.\n\nVictoria was the daughter of Prince Edward, Duke of Kent and Strathearn, who was the fourth son of King George III. After the deaths of her father and grandfather in 1820, she was raised under close supervision by her mother, Princess Victoria of Saxe-Coburg-Saalfeld, and her comptroller, John Conroy. She inherited the throne aged 18 after her father's three elder brothers died without surviving legitimate issue. Victoria attempted privately to influence government policy and ministerial appointments; publicly, she became a national icon who was identified with strict standards of personal morality.\n\nVictoria married her maternal first cousin, Prince Albert of Saxe-Coburg and Gotha, in 1840. Their nine children married into royal and noble families across the continent, earning Victoria the sobriquet \"grandmother of Europe\"."
     },
     {
       "id": "12-31-1853-8a36fd13",
@@ -1553,7 +1658,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "12-31-1844-4361cdf4",
@@ -1574,7 +1680,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Philippines, officially the Republic of the Philippines, is an archipelagic country in Southeast Asia. Located in the western Pacific Ocean, it consists of about 7,641 islands, with a total area of about 300,000 square kilometers. The islands are broadly categorized into three main geographical divisions: from north to south, Luzon, Visayas, and Mindanao. With a population of over 114 million, it is the world's thirteenth-most-populous country.\n\nThe Philippines is bounded by the South China Sea to the west, the Philippine Sea to the east, and the Celebes Sea to the south. It shares maritime borders with Taiwan to the north, Japan to the northeast, Palau to southeast, Indonesia to the south, Malaysia to the southwest, Vietnam to the west, and China to the northwest. It has diverse ethnicities and a rich culture. Manila is the country's capital, and its most populated city is Quezon City. Both are within Metro Manila.\n\nNegritos, the archipelago's earliest inhabitants, were followed by waves of Austronesian peoples. The adoption of animism, Hinduism with Buddhist influence, and Islam established island-kingdoms. Extensive overseas trade with neighbors such as the late Tang or Song empire brought Chinese people to the archipelago as well, who would also gradually settle in and intermix over the centuries."
     },
     {
       "id": "12-31-1838-241215db",
@@ -1595,7 +1703,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67
     },
     {
       "id": "12-31-1833-af89cf81",
@@ -1616,7 +1725,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Sir Hugh Muir Nelson, (31 December 1833 – 1 January 1906) was an Australian politician who was Premier of Queensland from 1893 to 1898.\n\nHugh Nelson was born at Kilmarnock, Scotland, the son of William Lambie Nelson. Nelson died at Toowoomba on 1 January 1906."
     },
     {
       "id": "12-31-1798-a0074930",
@@ -1637,7 +1748,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Friedrich Robert Faehlmann (Fählmann) (31 December 1798 in Ao, Kreis Jerwen, Governorate of Estonia – 22 April 1850 in Tartu) was an Estonian writer, medical doctor and philologist. He was a co-founder of the Learned Estonian Society and its chairman (1843-1850).\n\nFriedrich Robert Faehlmann was born in 1798 in the Ao manor (now in Väike-Maarja Parish, Estonia) where his father was the estate manager. In 1825, he graduated from the medical department of the University of Tartu (Dorpat). In 1827, he earned the Doctor of Medicine degree and become a practicing physician in Tartu. In addition, he worked as an Estonian language lecturer at the university in 1842–1850.\n\nIn the 1820s he started to research Estonian culture, and in 1838 he became a co-founder of the Learned Estonian Society at the university."
     },
     {
       "id": "12-31-1790-c23978df",
@@ -1658,7 +1771,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "12-31-1776-506984ff",
@@ -1679,7 +1793,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "12-31-1775-4be7a531",
@@ -1700,7 +1815,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "12-31-1759-55364b1d",
@@ -1721,7 +1838,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78
     },
     {
       "id": "12-31-1757-88564e4d",
@@ -1742,7 +1860,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91
     },
     {
       "id": "12-31-1738-f2e17bdf",
@@ -1763,7 +1882,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "General Charles Cornwallis, 1st Marquess Cornwallis (31 December 1738 – 5 October 1805) was a British Army officer, Whig politician and colonial administrator. In the United States and United Kingdom, he is best known as one of the leading British general officers in the American War of Independence. His surrender in 1781 to a combined Franco-American force at the siege of Yorktown ended significant hostilities in North America. Cornwallis later served as a civil and military governor in Ireland, where he helped to bring about the Act of Union; and in India, where he helped to enact the Cornwallis Code and the Permanent Settlement.\n\nBorn into an aristocratic family and educated at Eton College and the University of Cambridge, Cornwallis joined the British Army in 1757, seeing action in the Seven Years' War. Upon his father's death in 1762 he succeeded to his peerage and entered the House of Lords. From 1766 to 1805 he was colonel of the 33rd Regiment of Foot. Cornwallis next saw military action in 1776 in the American War of Independence. Active in the advance forces of many campaigns, in 1780 he inflicted a major defeat on the Continental Army at the Battle of Camden. He also commanded British forces in the March 1781 in a pyrrhic victory at Guilford Court House."
     },
     {
       "id": "12-31-1720-81ec25b9",
@@ -1784,7 +1905,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Charles Edward Louis John Sylvester Maria Casimir Stuart (31 December 1720 – 30 January 1788) was the elder son of James Francis Edward Stuart, making him the grandson of James VII and II, and the Stuart claimant to the thrones of England, Scotland, and Ireland from 1766. He is also known as the Young Pretender, the Young Chevalier and Bonnie Prince Charlie, and to Jacobites as Charles III. He led the failed Jacobite Rising of 1745 in an attempt to restore the Stuart dynasty to the thrones of England, Scotland, and Ireland.\n\nBorn in Rome to the exiled Stuart court, he spent much of his early and later life in Italy. In 1744, he travelled to France to take part in a planned invasion of England to restore the Stuart monarchy under his father. When storms partly wrecked the French fleet, Charles resolved to proceed to Scotland following discussion with leading Jacobites. This resulted in Charles landing by ship on the west coast of Scotland, leading to the Jacobite rising of 1745. The Jacobite forces under Charles initially achieved several victories in the field, including the Battle of Prestonpans in September 1745 and the Battle of Falkirk Muir in January 1746. However, by April 1746, Charles was defeated at Culloden, effectively ending the Stuart cause."
     },
     {
       "id": "12-31-1705-5ee894c4",
@@ -1805,7 +1928,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83
     },
     {
       "id": "12-31-1673-d931155f",
@@ -1826,7 +1950,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21
     },
     {
       "id": "12-31-1670-cfc23b28",
@@ -1847,7 +1972,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9
     },
     {
       "id": "12-31-1585-4009d5a3",
@@ -1868,7 +1994,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Gonzalo Fernández de Córdoba y Cardona-Anglesola (31 December 1585 – 16 February 1635) was one of the main Spanish military leaders during the Eighty Years' War, Thirty Years' War, and the War of the Mantuan Succession."
     },
     {
       "id": "12-31-1514-5c66c3f8",
@@ -1889,7 +2017,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Andries van Wezel (31 December 1514 – 15 October 1564), Latinized as Andreas Vesalius, was an anatomist and physician who wrote De Humani Corporis Fabrica Libri Septem (On the fabric of the human body in seven books), which is considered one of the most influential books on human anatomy and a major advance over the long-dominant work of Galen. Vesalius is often referred to as the founder of modern human anatomy. He was born in Brussels, which was then part of the Habsburg Netherlands. He was a professor at the University of Padua (1537–1542) and later became Imperial physician at the court of Emperor Charles V."
     },
     {
       "id": "12-31-1501-c67e9ca0",
@@ -1910,7 +2040,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18
     },
     {
       "id": "12-31-1460-812bdb07",
@@ -1931,7 +2062,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61
     },
     {
       "id": "12-31-1298-aa6ee8b9",
@@ -1952,7 +2084,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33
     },
     {
       "id": "12-31-1229-d645a1da",
@@ -1973,7 +2106,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "James I the Conqueror (Catalan: Jaume I or Jaume el Conqueridor; Aragonese: Chaime I o Conqueridor; 2 February 1208 – 27 July 1276) was the 11th King of Aragon, 38th Count of Barcelona, and Lord of Montpellier from 1213 to 1276; King of Majorca from 1231 to 1276; and King of Valencia from 1238 to 1276. His long reign of 62 years is not only the longest of any Iberian monarch, but one of the longest monarchical reigns in history, ahead of Hirohito of Japan but remaining behind Elizabeth II of Britain, Queen Victoria of Britain, Ferdinand I of the Two Sicilies, Bhumibol Adulyadej of Thailand, and King Louis XIV of France.\n\nKing James I saw the expansion of the Crown of Aragon in three directions: Languedoc to the north, the Balearic Islands to the southeast, and Valencia to the south. By a treaty with Louis IX of France, he achieved the renunciation of any possible claim of French suzerainty over the County of Barcelona and the other Catalan counties, while he renounced northward expansion and taking back the once Catalan territories in Occitania and vassal counties loyal to the County of Barcelona, lands that were lost by his father Peter II of Aragon in the Battle of Muret during the Albigensian Crusade and annexed by the Kingdom of France, and then decided to turn south."
     },
     {
       "id": "12-31-1225-65843a41",
@@ -1994,7 +2129,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51
     },
     {
       "id": "12-31-1105-e69cc31c",
@@ -2015,7 +2151,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91
     },
     {
       "id": "12-31-870-93b7f906",
@@ -2036,7 +2173,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-31-535-98ac2559",
@@ -2057,7 +2195,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Byzantine Empire, also known as the Eastern Roman Empire, was the continuation of the Eastern part of the Roman Empire centred on Constantinople during late antiquity and the Middle Ages. Having survived the fall of the Western Roman Empire in the 5th century AD, it endured until the fall of Constantinople to the Ottoman Empire in 1453. The term 'Byzantine Empire' was coined only after its demise; its citizens used the term 'Roman Empire' and called themselves 'Romans'.\n\nDuring the early centuries of the Roman Empire, the western provinces were Latinised, but the eastern parts kept their Hellenistic culture. Constantine I (r. 324–337) legalised Christianity and founded the new Eastern capital of Constantinople. Theodosius I (r. 379–395) made Christianity the state religion and Greek gradually replaced Latin for official use. The empire adopted a defensive strategy and, throughout its remaining history, experienced recurring cycles of decline and recovery.\n\nThe Byzantine Empire reached its greatest extent under the reign of Justinian I (r. 527–565), who briefly reconquered much of Italy and the western Mediterranean coast. Around 541, the empire was hit by a plague, and prolonged wars with Persia placed fiscal and military strain on the empire, contributing to political and strategic challenges in the decades that followed."
     },
     {
       "id": "12-31-0-e1bc8916",
@@ -2077,7 +2217,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 5
     },
     {
       "id": "12-31-0-c51de241",
@@ -2097,7 +2238,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Pope Sylvester I (also Silvester, before 284 – 31 December 335) was the bishop of Rome from 31 January 314 until his death on 31 December 335. He filled the See of Rome at an important era in the history of the Western Church, though very little is known of his life.\n\nDuring his pontificate, he notably convened the Council of Arles in 314, which condemned the separatist Donatist sect, and the First Council of Nicaea in 325, which aimed to resolve the Arian controversy.\n\nSylvester I's pontificate coincided with the construction of churches including Old St. Peter's Basilica, the Basilica of the Holy Cross in Jerusalem (Santa Croce in Gerusalemme), as well as the Archbasilica of Saint John Lateran. His feast is celebrated as Saint Sylvester's Day, on 31 December in Western Christianity, and on 2 January in Eastern Christianity."
     },
     {
       "id": "12-31-0-36622857",
@@ -2112,7 +2255,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 10
     },
     {
       "id": "12-31-0-40f69373",
@@ -2132,7 +2276,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "12-31-0-5134e254",
@@ -2152,7 +2297,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "The Twelve Days of Christmas, or Twelve Days of Christmastide, is the festive Christian season celebrating the Nativity of Jesus. In Western Christianity it begins with Christmas Day (25 December) and includes Saint Stephen's Day (26 December), the Feast of Saint John the Apostle (27 December), Childermas (28 December), New Year's Eve or Saint Sylvester's Day (31 December), New Year's Day or the Feast of the Circumcision of Christ (1 January), and the Feast of the Holy Family (date varies). It ends with Twelfth Night or Epiphany Eve (the evening of 5 January).\n\nFor Christian denominations such as the Evangelical-Lutheran Churches and Anglican Communion, the Twelve Days are identical to Christmastide (25 December through to 5 January), and this is followed by the season of Epiphanytide, which begins on 6 January. For the Catholic Church, however, Christmastide lasts longer, until the Feast of the Baptism of the Lord. For some, the Twelve Days are considered 26 December to 6 January, thus including Epiphany."
     },
     {
       "id": "12-31-0-ed2db715",
@@ -2167,7 +2314,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 81
     }
   ]
 }

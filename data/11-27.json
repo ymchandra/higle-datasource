@@ -1,7 +1,7 @@
 {
   "date": "11-27",
   "display_date": "November 27",
-  "last_updated": "2026-11-27T20:38:18Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs",
@@ -12,7 +12,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -39,7 +39,7 @@
       "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -114,7 +114,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30
     },
     {
       "id": "11-27-2020-0d4c813a",
@@ -135,7 +136,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "The Utah monolith was a metal pillar that stood in a slot canyon in northern San Juan County, Utah, United States. The pillar was 9.5 ft (2.9 m) tall and made of metal sheets riveted into a triangular prism. It was unlawfully placed on public land between July and October 2016, where it stood unnoticed for over four years until its discovery and removal in late 2020. The identity of its creators and their objectives remain unknown as of 2026.\n\nOfficials with the Utah Division of Wildlife Resources discovered the monolith in November 2020 during a helicopter survey of wild bighorn sheep. Within days of its discovery, members of the public located the pillar using GPS mapping software; many visitors then traveled to the remote location, causing damage to the local environment. Following intense media coverage, the monolith was covertly removed on November 27, 2020, by four residents of Moab, Utah, including athlete Andy Lewis. After nearly a month in their possession, Lewis gave the monolith to the Bureau of Land Management.\n\nFollowing the discovery of the monolith, over two hundred similar metal columns were erected throughout the world, including elsewhere in North America and in countries in Europe and Australia. Many were built by local artists as deliberate imitations of the Utah monolith."
     },
     {
       "id": "11-27-2020-b0e49897",
@@ -156,7 +159,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61
     },
     {
       "id": "11-27-2014-333c0c81",
@@ -172,7 +176,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3
     },
     {
       "id": "11-27-2011-1896013d",
@@ -193,7 +198,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89
     },
     {
       "id": "11-27-2009-afb1faae",
@@ -214,7 +220,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27
     },
     {
       "id": "11-27-2008-433bcecf",
@@ -235,7 +242,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52
     },
     {
       "id": "11-27-2008-cf230d75",
@@ -256,7 +264,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Vishwanath Pratap Singh (25 June 1931 – 27 November 2008) was an Indian politician who served as the Prime Minister of India from 1989 to 1990 and the Raja Bahadur of Manda.\n\nHe was educated at Allahabad University and Fergusson College in Pune. In 1969, he joined the Indian National Congress party and was elected as a member of the Uttar Pradesh Legislative Assembly.\n\nIn the Rajiv Gandhi ministry, Singh was given various cabinet posts, including Minister of Finance and Minister of Defence. Singh was also the Leader of the Rajya Sabha from 1984 to 1987. During his tenure as Minister of Defence, the Bofors scandal came to light, and Singh resigned from the ministry. In 1988, he formed the Janata Dal party by merging various factions of the Janata Party. In the 1989 elections, the National Front, with the support of the Bharatiya Janata Party (BJP), formed the government and Singh became the prime minister."
     },
     {
       "id": "11-27-2007-05f836a7",
@@ -272,7 +282,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "James Robert Cade (September 26, 1927 – November 27, 2007) was an American physician, university professor, research scientist and inventor. Cade, a native of Texas, earned his bachelor and medical degrees at the University of Texas, and became a professor of medicine and nephrology at the University of Florida. Although Cade engaged in many areas of medical research, he is most widely remembered as the leader of the research team that created the sports drink Gatorade. Gatorade went on to have significant medical applications for treating dehydration in patients, and has generated over $500 million in royalties for the university.\n\nIn his later years, Cade became a prominent philanthropist, donating significant sums to charities affiliated with the Lutheran Church, creating scholarships and donating freely to the University of Florida and other colleges and universities, and endowing his own charitable foundations. He established the Cade Museum for Creativity and Invention in Gainesville, Florida."
     },
     {
       "id": "11-27-2006-c9107421",
@@ -293,7 +305,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85
     },
     {
       "id": "11-27-2004-3ea092df",
@@ -314,7 +327,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18
     },
     {
       "id": "11-27-2004-66def90f",
@@ -335,7 +349,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Pope John Paul II (born Karol Józef Wojtyła; 18 May 1920 – 2 April 2005) was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005. He was the first non-Italian pope since Adrian VI in the 16th century, as well as the third longest-serving pope in history, after St. Peter and Pius IX. In addition to this, he was an important philosopher and theologian of the 20th century.\n\nIn his youth, Wojtyła worked occasionally as a stage actor. He graduated from an all-boys high school in Wadowice, Poland in 1938, shortly before World War II broke out. During the war, to avoid being kidnapped and sent to a German forced labour camp, he signed up for work in harsh conditions in a quarry. Wojtyła eventually took up acting and developed a love for the profession and participated at a local theatre. The linguistically skilled Wojtyła wanted to study Polish in university. During his studies, he was encouraged by a conversation with Adam Stefan Sapieha to study theology and become a priest. Eventually, Wojtyła rose to the position of Archbishop of Kraków and then to cardinal, both positions held by his mentor. Wojtyła was elected pope on the third day of the October 1978 conclave, becoming one of the youngest popes in more than a century. The conclave was called after the death of John Paul I, who served only 33 days as pope."
     },
     {
       "id": "11-27-2001-d5d2c9fe",
@@ -351,7 +367,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95
     },
     {
       "id": "11-27-1999-c2d59d58",
@@ -367,7 +384,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78
     },
     {
       "id": "11-27-1999-62fb9655",
@@ -388,7 +406,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Alain Peyrefitte (26 August 1925 – 27 November 1999) was a French scholar and politician. He was a confidant of Charles de Gaulle and had a long career in public service, serving as a diplomat in Germany and Poland. Peyrefitte is remembered for his support for partitioning Algeria amid the Algerian War.\n\nPeyrefitte served as Minister of Information from 1962 to 1966, establishing the rules of presidential debates between the two electoral rounds; and as Minister of Justice from 1977 to 1981, being involved in the affair surrounding the mysterious death of Robert Boulin in 1979.\n\nHe became a member of the Académie française in 1977."
     },
     {
       "id": "11-27-1992-6aee6e36",
@@ -409,7 +429,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87
     },
     {
       "id": "11-27-1989-4cb22c51",
@@ -430,7 +451,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73
     },
     {
       "id": "11-27-1989-519add47",
@@ -451,7 +473,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63
     },
     {
       "id": "11-27-1985-c8c5badb",
@@ -472,7 +495,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Space Shuttle program was the fourth human spaceflight program carried out by the U.S. National Aeronautics and Space Administration (NASA), which accomplished routine transportation for Earth-to-orbit crew and cargo from 1981 to 2011. Its official program name was carried over from the 1969 plan for the Space Transportation System (STS) of reusable spacecraft. Only the shuttle and supporting rockets were funded for development; a proposed nuclear lunar shuttle in the plan was canceled in 1972. It flew 135 missions and carried 355 astronauts from 16 countries, many on multiple trips.\n\nThe Space Shuttle, composed of an orbiter launched with two reusable solid rocket boosters and a disposable external fuel tank, carried up to eight astronauts and up to 50,000 lb (23,000 kg) of payload into low Earth orbit (LEO). When its mission was complete, the orbiter would reenter the Earth's atmosphere and land like a glider at either the Kennedy Space Center or Edwards Air Force Base.\n\nThe Shuttle is the only winged crewed spacecraft to have achieved orbit and landing, and the first reusable crewed space vehicle that made multiple flights into orbit. Its missions involved carrying large payloads to various orbits including the International Space Station (ISS), providing crew rotation for the space station, and performing service missions on the Hubble Space Telescope."
     },
     {
       "id": "11-27-1983-d258b995",
@@ -488,7 +513,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51
     },
     {
       "id": "11-27-1978-8e27ec87",
@@ -509,7 +535,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "San Francisco, officially the City and County of San Francisco, is the 17th-largest city and second-densest major city in the United States, with a 2025 population of 826,079. It is the fourth-most populous city in California and the second most-populous in the Bay Area. Some 4.6 million residents live in the city's metropolitan statistical area. Around 9.2 million live in the San Jose–San Francisco–Oakland combined statistical area, the fifth-largest in the United States. San Francisco is a global center for technology and finance, and is well-known for its affluence, eclectic architecture, and mild climate.\n\nPrior to European settlement, San Francisco was inhabited by the Yelamu Ohlone. On June 29, 1776, settlers from New Spain established the Presidio of San Francisco at the Golden Gate, and the Mission San Francisco de Asís a few miles away, both named for Francis of Assisi. The California gold rush of 1849 brought rapid growth, making it the largest city on the West Coast at the time. In 1856, San Francisco became a consolidated city-county. After three-quarters of the city was destroyed by the 1906 earthquake and fire, it was quickly rebuilt, hosting the Panama–Pacific International Exposition nine years later. In World War II, it was a major port of embarkation for naval service members shipping out to the Pacific theater."
     },
     {
       "id": "11-27-1978-b770d8f1",
@@ -530,7 +558,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Kurdistan Workers' Party (PKK) is a Kurdish militant political organization and armed guerrilla group primarily based in the mountainous Kurdish-majority regions of southeastern Turkey, northern Iraq and north-eastern Syria. It was founded in Ziyaret, Lice, on 27 November 1978 and was involved in asymmetric warfare in the Kurdistan Workers' Party insurgency (with several ceasefires between 1993 and 2013–2015). Although the PKK initially sought an independent Kurdish state, in the 1990s, its official platform changed to seeking autonomy and increased political and cultural rights for Kurds within Turkey.\n\nThe PKK is designated as a terrorist organization by Turkey, the United States, the European Union, Australia, and Japan. Some analysts and organizations disagree with this designation, believing that the PKK no longer engages in organized terrorist activities or systemically targets civilians. Turkey has often characterized the demand for education in Kurdish as supporting terrorist activities by the PKK. Finland and Sweden's alleged support for the PKK is one of the points which caused Turkey to oppose Finland and Sweden's NATO accession bids.\n\nThe PKK's ideology was originally a fusion of revolutionary socialism and Marxism–Leninism with Kurdish nationalism, seeking the foundation of an independent Kurdistan."
     },
     {
       "id": "11-27-1978-956b3adc",
@@ -551,7 +581,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "George Richard Moscone (November 24, 1929 – November 27, 1978) was an American attorney and politician who served as the 37th mayor of San Francisco from January 1976 until his assassination in November 1978.\n\nHe was known as \"The People's Mayor\", who opened up City Hall and its commissions to reflect the diversity of San Francisco, appointing African Americans, Asian Americans, and gay people. A member of the Democratic Party, Moscone served in the California State Senate from 1967 until becoming mayor; in the Senate he served as majority leader. He is remembered for being an advocate of civil progressivism."
     },
     {
       "id": "11-27-1975-1b49bdc0",
@@ -572,7 +604,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Provisional Irish Republican Army (Provisional IRA), officially known as the Irish Republican Army (IRA; Irish: Óglaigh na hÉireann) and informally known as the Provos, was an Irish republican paramilitary force that sought to end British rule in Northern Ireland, facilitate Irish reunification and bring about an independent socialist republic, which would encompass all of Ireland. It was the most active republican paramilitary group during the Troubles. It argued that the all-island Irish Republic continued to exist, and it saw itself as that state's army, the sole legitimate successor to the original IRA from the Irish War of Independence. It was designated a terrorist organisation in the United Kingdom and an unlawful organisation in the Republic of Ireland, both of whose authority it rejected.\n\nThe Provisional IRA emerged in December 1969, due to a split within the previous incarnation of the IRA and the broader Irish republican movement. It was initially the minority faction in the split compared to the Official IRA but became the dominant faction by 1972. The Troubles had begun shortly before when a largely Catholic, nonviolent civil rights campaign was met with violence from both Ulster loyalists and the Royal Ulster Constabulary (RUC), culminating in the August 1969 riots and deployment of British soldiers."
     },
     {
       "id": "11-27-1975-e84a8f74",
@@ -588,7 +622,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55
     },
     {
       "id": "11-27-1973-86e5e7cf",
@@ -609,7 +644,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The Twenty-fifth Amendment (Amendment XXV) to the United States Constitution addresses issues related to presidential succession and disability.\n\nIt clarifies that the vice president becomes president if the president dies, resigns, or is removed from office by impeachment. It also establishes the procedure for filling a vacancy in the office of the vice president.\n\nThe amendment provides for the temporary transfer of the president's powers and duties to the vice president, either on the president's initiative alone or on the initiative of the vice president, together with a majority of the president's cabinet. In either case, the vice president becomes the acting president until the president's powers and duties are restored."
     },
     {
       "id": "11-27-1971-962c67bd",
@@ -630,7 +667,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The Soviet space program (Russian: Космическая программа СССР, romanized: Kosmicheskaya programma SSSR) was the state space program of the Soviet Union, active from 1951 until the dissolution of the Soviet Union in 1991. Unlike its Space Race competitor, the United States, which consolidated its space program under NASA, the Soviet space program was divided between several competing design bureaus led by Korolev, Kerimov, Keldysh, Yangel, Glushko, Chelomey, Makeyev, Chertok and Reshetnev, often under the Ministry of General Machine-Building. The program was an important part of the Soviet claim to superpower status.\n\nFrom the 1890s, Russian scientist Konstantin Tsiolkovsky pioneered the fields of astronautics and rocketry. Soviet rocketry began with the Gas Dynamics Laboratory in 1921, and these endeavors expanded during the 1930s and 1940s. After the surrender of Nazi Germany, German V-2 rocket technology and expertise was utilized by Soviet and by US aerospace alike; Soviet spaceflight began with the derivative R-1 missile tests in 1948. In the 1950s, the Soviet program was formalized, led by Sergei Korolev.\n\nThe Soviet space program set many records in space exploration. In 1957, it achieved the first intercontinental missile (R-7 \"Semyorka\"), orbital launch vehicle (Sputnik), artificial satellite (Sputnik 1), and animal in Earth orbit (Laika the dog)."
     },
     {
       "id": "11-27-1969-be46d59a",
@@ -651,7 +690,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36
     },
     {
       "id": "11-27-1965-c447d4c1",
@@ -672,7 +712,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "11-27-1963-6b42d7bb",
@@ -692,7 +734,9 @@
       "is_featured": true,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Lyndon Baines Johnson (August 27, 1908 – January 22, 1973), also known as LBJ, was the 36th president of the United States, serving from 1963 to 1969. The 37th vice president, he assumed the presidency following the assassination of John F. Kennedy. Johnson was a Southern Democrat who represented Texas in both houses of the U.S. Congress and earned a reputation as a talented and persuasive legislator. His presidency was marked by the passage of landmark civil rights legislation, the creation of Great Society programs such as Medicare and Medicaid, and a significant escalation in U.S. involvement in the Vietnam War.\n\nBorn in Stonewall, Texas, Johnson worked as a teacher and a congressional aide before winning election to the U.S. House of Representatives in 1937. In 1948, he was controversially declared the winner in the Democratic primary for the U.S. Senate election in Texas before winning the general election. He became Senate majority whip in 1951, Senate Democratic leader in 1953 and majority leader in 1954. Senator Kennedy bested Johnson and his other rivals for the 1960 Democratic presidential nomination before surprising many by offering to make Johnson his vice presidential running mate in order to balance the ticket and appeal to Southern voters. The Kennedy–Johnson ticket won the general election. Johnson assumed the presidency in 1963, after Kennedy was assassinated."
     },
     {
       "id": "11-27-1960-95029952",
@@ -713,7 +757,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85
     },
     {
       "id": "11-27-1960-2aa72ca7",
@@ -734,7 +779,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43
     },
     {
       "id": "11-27-1957-f1ad2446",
@@ -755,7 +801,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91
     },
     {
       "id": "11-27-1954-c9849bda",
@@ -776,7 +823,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Alger Hiss (November 11, 1904 – November 15, 1996) was an American government official who, in 1948, was accused of spying for the Soviet Union in the 1930s. The statute of limitations had expired for espionage, but he was convicted of perjury in connection with this charge in 1950. Before the trial, Hiss was involved in the establishment of the United Nations, both as a U.S. State Department official and as a UN official. In later life, he worked as an author, lecturer and salesman.\n\nOn August 3, 1948, Whittaker Chambers, a former Communist Party USA member, testified under subpoena before the House Un-American Activities Committee (HUAC) that Hiss had secretly been a communist while in federal service. Hiss categorically denied the charge and subsequently sued Chambers for libel. During the pretrial discovery process of the libel case, Chambers produced new evidence allegedly indicating that he and Hiss had been involved in espionage. A federal grand jury indicted Hiss on two counts of perjury. After a mistrial due to a hung jury, Hiss was tried a second time, and in January 1950 he was found guilty and received two concurrent five-year sentences, of which he eventually served three and a half years."
     },
     {
       "id": "11-27-1952-adf86951",
@@ -797,7 +846,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39
     },
     {
       "id": "11-27-1946-b48ee4f8",
@@ -813,7 +863,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76
     },
     {
       "id": "11-27-1945-8c847344",
@@ -834,7 +885,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49
     },
     {
       "id": "11-27-1945-1a413927",
@@ -855,7 +907,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "11-27-1944-823ca951",
@@ -876,7 +929,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44
     },
     {
       "id": "11-27-1942-5c2d8053",
@@ -897,7 +951,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "11-27-1940-5ade7d61",
@@ -918,7 +973,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The Kingdom of Romania (Romanian: Regatul României) was a constitutional monarchy that existed from 25 March [O.S. 13 March] 1881 with the crowning of prince Karl of Hohenzollern-Sigmaringen as King Carol I (thus beginning the Romanian royal family), until 30 December 1947 with the abdication of King Michael I and the Romanian Parliament proclamation of the Romanian People's Republic.\n\nFrom 1859 to 1877, Romania evolved from a personal union of two principalities: (Moldavia and Wallachia) called the Unification of Moldavia and Wallachia also known as \"The Little Union\" under a single prince to an autonomous principality with a Hohenzollern monarchy. The country gained its independence from the Ottoman Empire during the 1877–1878 Russo-Turkish War (known locally as the Romanian War of Independence), after which it was forced to cede the southern part of Bessarabia in exchange for Northern Dobruja. The kingdom's territory during the reign of King Carol I, between 13 (O.S.) / 25 March 1881 and 27 September (O.S.) / 10 October 1914 is sometimes referred to as the Romanian Old Kingdom, to distinguish it from \"Greater Romania\", which included the provinces that became part of the state after World War I (Bessarabia, Banat, Bukovina, and Transylvania)."
     },
     {
       "id": "11-27-1940-2142ff39",
@@ -939,7 +996,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "11-27-1940-778b98e6",
@@ -960,7 +1019,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99
     },
     {
       "id": "11-27-1940-5146d386",
@@ -981,7 +1041,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Nicolae Iorga (17 January 1871 – 27 November 1940) was a Romanian historian, politician, literary critic, memoirist, albanologist, poet and playwright. Co-founder (in 1910) of the Democratic Nationalist Party (PND), he served as a member of Parliament, President of the Deputies' Assembly and Senate, cabinet minister and briefly (1931–32) as Prime Minister. A child prodigy, polymath and polyglot, Iorga produced an unusually large body of scholarly works, establishing his international reputation as a medievalist, Byzantinist, Latinist, Slavist, art historian and philosopher of history. Holding teaching positions at the University of Bucharest, the University of Paris and several other academic institutions, Iorga was founder of the International Congress of Byzantine Studies and the Institute of South-East European Studies (ISSEE). His activity also included the transformation of Vălenii de Munte town into a cultural and academic center.\n\nIn parallel with his academic contributions, Nicolae Iorga was a prominent right-of-centre activist, whose political theory bridged conservatism, Romanian nationalism, and agrarianism. From Marxist beginnings, he switched sides and became a maverick disciple of the Junimea movement."
     },
     {
       "id": "11-27-1939-d3a513a8",
@@ -1002,7 +1064,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Laurent-Désiré Kabila (27 November 1939 – 16 January 2001), usually known as Laurent Kabila or Kabila the Father (US:), was a Congolese rebel and politician who served as the third president of the Democratic Republic of the Congo from 1997 until his assassination in 2001. While serving as president, he was also the minister of defense.\n\nKabila initially gained prominence as an opponent of Mobutu Sese Seko during the Congo Crisis (1960–1965). He took part in the Simba rebellion and led the Communist-aligned Fizi rebel breakaway state in eastern Congo from 1967 to 1986 before disappearing from the public. In the 1990s, Kabila re-emerged as leader of the Alliance of Democratic Forces for the Liberation of Congo (ADFL), a Rwandan and Ugandan-sponsored rebel group that invaded Zaire and overthrew Mobutu during the First Congo War from 1996 to 1997. Following the war, Kabila became the new president of the country, whose name was changed back to the Democratic Republic of the Congo.\n\nThe following year, he ordered all foreign troops to leave the country following the Kasika massacre to prevent a potential coup, leading to the Second Congo War (1998–2003), in which his former Rwandan and Ugandan allies supported several rebel groups to overthrow him. In 2001, he was assassinated by one of his bodyguards, and was succeeded by his 29-year-old son Joseph."
     },
     {
       "id": "11-27-1938-5cf61808",
@@ -1023,7 +1087,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31
     },
     {
       "id": "11-27-1936-9f537cb6",
@@ -1044,7 +1109,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62
     },
     {
       "id": "11-27-1927-a474bcd6",
@@ -1065,7 +1131,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48
     },
     {
       "id": "11-27-1923-3afc66d7",
@@ -1086,7 +1153,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33
     },
     {
       "id": "11-27-1922-545c0513",
@@ -1107,7 +1175,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Nicholas Magallanes (May 31, 1919 – May 2, 1977) was a Mexican-born American principal dancer and charter member of the New York City Ballet. Along with Francisco Moncion, Maria Tallchief, and Tanaquil Le Clercq, Magallanes was among the core group of dancers with which George Balanchine and Lincoln Kirstein formed Ballet Society, the immediate predecessor of the New York City Ballet."
     },
     {
       "id": "11-27-1921-8bf05768",
@@ -1128,7 +1198,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Sir Douglas Colin Cameron KCMG (June 8, 1854 – November 27, 1921) was a Canadian politician. He served in the Ontario Legislature from 1902 to 1905, and was the eighth Lieutenant Governor of Manitoba from 1911 to 1916.\n\nCameron was born in Hawkesbury, Canada West (now Ontario), and was educated at Vankleek Hill High School. He did not attend college. Cameron moved to Manitoba in 1878, and worked as a contractor at Brandon.\n\nCameron then moved to Rat Portage (now Kenora), which was claimed by both Manitoba and Ontario at the time. He oversaw developments in the lumbering and mining trades, opened a saw mill, and was one of the founders of the Maple Leaf Flour Mills. In later years, he would become President of Rat Portage Lumber Company."
     },
     {
       "id": "11-27-1919-85db5e02",
@@ -1149,7 +1221,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Manuel Espinosa Batista (September 12, 1857 – November 27, 1919) was a Colombian pharmacist turned politician who campaigned for a separate Panama state and became one of \"Founders of the Republic\". He is known for his philanthropy."
     },
     {
       "id": "11-27-1917-c956a17e",
@@ -1170,7 +1244,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Pehr Evind Svinhufvud af Qvalstad (Finland Swedish: [ˈpæːr ˈeːʋin (d) ˈsviːnhʉːʋʉd ɑːv kʋɑːlstɑːd], 15 December 1861 – 29 February 1944) served as the president of Finland from 1931 to 1937. Before 1917, as a lawyer, judge, and politician in the Grand Duchy of Finland (at that time an autonomous state within the Russian Empire), Svinhufvud played a major role in the movement for Finnish independence, and he presented the Declaration of Independence to the Parliament on 15 December [O.S. 2 December] 1917.\n\nFrom December 1917 until May 1918, Svinhufvud operated as the first head of government of independent Finland as Chairman of the Senate. He led the White government during the Finnish Civil War of January to May 1918, while Mannerheim led the White Finnish armies. After the war, he served as Finland's first temporary head of state with the title of Regent (May to December 1918) during the project to establish a German-aligned monarchy in the country, prior to stepping down in favour of Mannerheim. He later served as Prime Minister from 1930 to 1931, before his election as national president in January 1931. During his presidency, Svinhufvud successfully called for an end to the Mäntsälä rebellion of 1932."
     },
     {
       "id": "11-27-1903-426698af",
@@ -1186,7 +1262,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Lars Onsager (27 November 1903 – 5 October 1976) was a Norwegian American physical chemist and theoretical physicist. He held the Gibbs Professorship of Theoretical Chemistry at Yale University. He was awarded the Nobel Prize in Chemistry in 1968."
     },
     {
       "id": "11-27-1901-98a024ce",
@@ -1207,7 +1285,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "11-27-1899-634f3a94",
@@ -1228,7 +1307,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "11-27-1895-9a8b8cad",
@@ -1249,7 +1329,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Alfred Bernhard Nobel (noh-BEL; 21 October 1833 – 10 December 1896) was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes. He worked on various important contributions and inventions to science, holding 355 patents during his life.\n\nBorn into the prominent Nobel family in Stockholm, Nobel displayed an early aptitude for science and learning, particularly in chemistry and languages; he became fluent in six languages and filed his first patent at the age of 24. He embarked on many business ventures with his family, most notably owning the company Bofors—which was an iron and steel producer that he had developed into a major manufacturer of cannons and other armaments. Nobel's most famous invention, dynamite, was an explosive made using nitroglycerin, which was patented in 1867. He further invented gelignite in 1875 and ballistite in 1887.\n\nUpon his death, Nobel donated his fortune to a foundation to fund the Nobel Prizes, which annually recognize those who have \"conferred the greatest benefit to mankind\". The synthetic element nobelium was named after him, and his name and legacy also survive in companies such as Dynamit Nobel and AkzoNobel, which descend from mergers with companies he founded."
     },
     {
       "id": "11-27-1888-81e01e29",
@@ -1270,7 +1352,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Ganesh Vasudev Mavalankar (27 November 1888 – 27 February 1956) popularly known as Dadasaheb, was an Indian politician and independence activist who served as the President (from 1946 to 1947) of the Central Legislative Assembly, then Speaker of the Constituent Assembly of India, and later the first Speaker of the Lok Sabha, the lower house of the Parliament of India. His son Purushottam Mavalankar was later elected to the Lok Sabha twice from Gujarat."
     },
     {
       "id": "11-27-1879-d65501dc",
@@ -1291,7 +1375,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The War of the Pacific (Spanish: Guerra del Pacífico), also known by multiple other names, was a war between Chile and a Bolivian–Peruvian alliance from 1879 to 1884. Fought over Chilean claims on coastal Bolivian territory in the Atacama Desert, the war ended with victory for Chile, which gained a significant amount of resource-rich territory from Peru and Bolivia. The war demonstrated Chile's military-technological superiority over its opponents at the time.\n\nThe direct cause of the war was a nitrate taxation dispute between Bolivia and Chile, with Peru being drawn in due to its secret alliance with Bolivia. Some historians have pointed to deeper origins of the war, such as the interest of Chile and Peru in the nitrate business, a long-standing rivalry between Chile and Peru for regional hegemony, as well as the political and economical disparities between the stability of Chile and the volatility of Peru and Bolivia.\n\nIn February 1878, Bolivia increased taxes on the Chilean mining company Compañía de Salitres y Ferrocarril de Antofagasta (CSFA), in violation of the Boundary Treaty of 1874 which established the border between both countries and prohibited tax increases for mining."
     },
     {
       "id": "11-27-1875-a5838649",
@@ -1312,7 +1398,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42
     },
     {
       "id": "11-27-1874-be0a40f6",
@@ -1333,7 +1420,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Chaim Azriel Weizmann (27 November 1874 – 9 November 1952) was a Russian-born British and Israeli Zionist leader, statesman, and biochemist who served as president of the Zionist Organization and later as the first president of Israel from 1949 until his death in 1952. As the foremost Zionist statesman after Theodor Herzl, Weizmann was instrumental in obtaining the Balfour Declaration of 1917 and convincing the United States government to recognize the newly formed State of Israel in 1948.\n\nAs a biochemist, Weizmann is considered to be the 'father' of industrial fermentation. He developed the acetone–butanol–ethanol fermentation process, which produces acetone, n-butanol and ethanol through bacterial fermentation. His acetone production method was of great importance in the manufacture of cordite explosive propellants for the British war industry during World War I. He founded the Sieff Research Institute in Rehovot (later renamed the Weizmann Institute of Science in his honor), and was instrumental in the establishment of the Hebrew University of Jerusalem."
     },
     {
       "id": "11-27-1874-1544f256",
@@ -1354,7 +1443,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54
     },
     {
       "id": "11-27-1870-d68ee19e",
@@ -1375,7 +1465,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Juho Kusti Paasikivi (27 November 1870 – 14 December 1956) was a Finnish politician who served as the president of Finland from 1946 to 1956. Representing the Finnish Party until its dissolution in 1918 and then the National Coalition Party, he previously served as senator, member of parliament (1907–1909, 1910–1914), envoy to Stockholm (1936–1939) and Moscow (1940–1941), and Prime Minister of Finland (1918 and 1944–1946). He also held several other positions of trust, and was an influential figure in Finnish economics and politics for over fifty years.\n\nPaasikivi has been remembered as a tenacious and temperamental character, but also as a realistic peace negotiator and a main architect of Finland's foreign policy after the Second World War; for example, the Paasikivi Society (Paasikivi-seura), founded in 1958 under the leadership of Jan-Magnus Jansson, sought to nurture Paasikivi's political legacy, especially during the Cold War, by promoting 'fact-based foreign policy thinking' in Finland and making Finland's policy of neutrality internationally known. Paasikivi was also the last Finnish president born in the 1800s and the \"lowest\" in terms of social origin."
     },
     {
       "id": "11-27-1868-b296acd7",
@@ -1396,7 +1488,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The American Indian Wars, also known as the American Frontier Wars, and the Indian Wars, were initially fought by European colonial empires, the United States, Confederate States, Mexico and Republic of Texas against various American Indian tribes in North America. These conflicts occurred from the time of the earliest European colonial settlements in the 17th century until the end of the 19th century. The various conflicts resulted from a wide variety of factors, the most common being the desire of settlers and governments for tribal lands. The European powers and their colonies enlisted allied American Indian tribes to help them conduct warfare against each other's colonial settlements. After the American Revolution, many conflicts were local to specific states or regions and frequently involved disputes over land use; many involved retaliatory violence.\n\nAs American settlement expanded westward after the American Revolution, conflicts between the United States and American Indian nations increased in scale and frequency. A major turning point came during the War of 1812, when American Indian confederacies in the Old Northwest and the Southern United States allied with the British against the United States."
     },
     {
       "id": "11-27-1863-91b85f6d",
@@ -1417,7 +1511,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33
     },
     {
       "id": "11-27-1863-13990586",
@@ -1438,7 +1533,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "11-27-1857-12e295c4",
@@ -1459,7 +1556,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Sir Charles Scott Sherrington (27 November 1857 – 4 March 1952) was a British neurophysiologist and academic. His experimental research established many aspects of contemporary neuroscience, including the concept of the spinal reflex as a system involving connected neurons (the \"neuron doctrine\"), and how signal transmission between neurons can be potentiated or depotentiated. Sherrington himself coined the word \"synapse\" to define the connection between two neurons. His book The Integrative Action of the Nervous System (1906) is a synthesis of this work, in recognition of which he was awarded the Nobel Prize in Physiology or Medicine in 1932 (along with Edgar Adrian).\n\nIn addition to his work in physiology, Sherrington did research in histology, bacteriology, and pathology. He was president of the Royal Society in the early 1920s."
     },
     {
       "id": "11-27-1856-6a54b32e",
@@ -1480,7 +1579,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8
     },
     {
       "id": "11-27-1840-2e7c49cb",
@@ -1501,7 +1601,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90
     },
     {
       "id": "11-27-1839-1dabc819",
@@ -1522,7 +1623,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Boston is the capital and most populous city of the U.S. state of Massachusetts. It serves as a cultural and financial center of New England, a region of the Northeastern United States. Boston has an area of 48.4 square miles (125 km2) and a population of 675,647 as of the 2020 census, making it the third-most populous city in the Northeastern United States after New York City and Philadelphia. The larger Greater Boston metropolitan statistical area had a population of 5 million in 2025, making it the largest metropolis in New England and the eleventh-largest in the United States.\n\nBoston was founded on Shawmut Peninsula in 1630 by English Puritan settlers, who named the city after the market town of Boston, Lincolnshire, England. During the American Revolution and Revolutionary War, Boston was home to several seminal events, including the Boston Massacre (1770), the Boston Tea Party (1773), the Battle of Bunker Hill (1775), and the Siege of Boston (1775–1776).\n\nFollowing American independence from Great Britain, Boston played an important national role as a port, manufacturing hub, and education and culture center, and the city expanded significantly beyond the original peninsula by filling in land and annexing neighboring towns."
     },
     {
       "id": "11-27-1835-782a2bbb",
@@ -1538,7 +1641,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41
     },
     {
       "id": "11-27-1823-93af1fa5",
@@ -1559,7 +1663,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6
     },
     {
       "id": "11-27-1820-14b61215",
@@ -1580,7 +1685,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4
     },
     {
       "id": "11-27-1819-0c82c4e8",
@@ -1601,7 +1707,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11
     },
     {
       "id": "11-27-1814-e0871f37",
@@ -1622,7 +1729,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Charles François Frédéric de Montholon-Sémonville (27 November 1814 – 20 April 1886) was a French senator, diplomat, and French ambassador to the United States from 1864 to 1866."
     },
     {
       "id": "11-27-1811-6cb0a6fd",
@@ -1643,7 +1752,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "11-27-1809-ce8379fe",
@@ -1664,7 +1774,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40
     },
     {
       "id": "11-27-1798-0a1d0990",
@@ -1685,7 +1796,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56
     },
     {
       "id": "11-27-1779-96198e73",
@@ -1706,7 +1818,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Aimé-Marie-Gaspard, comte de Clermont-Tonnerre (27 November 1779 – 8 January 1865) was a French general and statesman."
     },
     {
       "id": "11-27-1754-22e37702",
@@ -1727,7 +1841,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Abraham de Moivre (26 May 1667 – 27 November 1754) was a French mathematician known for de Moivre's formula, a formula that links complex numbers and trigonometry, and for his work on the normal distribution and probability theory.\n\nHe moved to England at a young age due to the religious persecution of Huguenots in France which reached a climax in 1685 with the Edict of Fontainebleau.\n\nHe was a friend of Isaac Newton, Edmond Halley, and James Stirling. Among his fellow Huguenot exiles in England, he was a colleague of the editor and translator Pierre des Maizeaux."
     },
     {
       "id": "11-27-1746-4a152531",
@@ -1748,7 +1864,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32
     },
     {
       "id": "11-27-1746-dc7ce084",
@@ -1769,7 +1886,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Robert Robert Livingston (November 27 [O.S. November 16] 1746 – February 26, 1813) was an American lawyer, politician, and diplomat from New York, as well as a Founding Father of the United States. He was known as \"The Chancellor\" after the high New York state legal office he held for 25 years. He was a member of the Committee of Five that drafted the Declaration of Independence, along with Thomas Jefferson, Benjamin Franklin, John Adams, and Roger Sherman, but was recalled by the state of New York before he could sign the document. Livingston administered the oath of office to George Washington when he assumed the presidency April 30, 1789. Livingston was also elected as a member of the American Philosophical Society in 1801."
     },
     {
       "id": "11-27-1635-65ce0411",
@@ -1790,7 +1909,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Françoise d'Aubigné (27 November 1635 – 15 April 1719), known first as Madame Scarron and subsequently as Madame de Maintenon (French: [madam də mɛ̃tnɔ̃] ), was a French noblewoman and the second wife of King Louis XIV from 1683 until his death in 1715. Although she was never considered queen of France, as the marriage was carried out in secret, Madame de Maintenon had considerable political influence as one of the King's closest advisers and the governess of the royal children.\n\nBorn into an impoverished Huguenot noble family, Françoise married the poet Paul Scarron in 1652, which allowed her access to the Parisian high society. She was widowed in 1660, but later saw her fortunes improve through her friendship with Louis XIV's mistress, Madame de Montespan, who tasked her with the upbringing of the king's extramarital children. She was made royal governess when the children were legitimised, and in 1675 Louis XIV granted her the title Marquise de Maintenon. By the late 1670s, she had essentially supplanted Montespan as the king's maîtresse-en-titre.\n\nAfter the death of Queen Maria Theresa in 1683, Madame de Maintenon married Louis in a private ceremony. She came to be regarded as the second most powerful person in France, and her piety had a strong influence on her husband, who became firmer in his Catholic faith and had no more known mistresses."
     },
     {
       "id": "11-27-1542-78884292",
@@ -1811,7 +1932,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35
     },
     {
       "id": "11-27-1382-b4466f9f",
@@ -1832,7 +1954,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "11-27-1237-abb57e3d",
@@ -1853,7 +1976,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Frederick II (Italian: Federico, Sicilian: Fidiricu, German: Friedrich, Latin: Fridericus; 26 December 1194 – 13 December 1250) was King of Sicily from 1198, King of Germany from 1212, King of Italy and Holy Roman Emperor from 1220, and King of Jerusalem from 1225 to 1228. He was the son of Emperor Henry VI, of the Hohenstaufen dynasty (the second son of Emperor Frederick Barbarossa), and Queen Constance I of Sicily, of the Hauteville dynasty.\n\nFrederick is considered to be one of the most brilliant and powerful figures of the Middle Ages and ruled a vast area, extending from Sicily in the south, through much of Italy, to Germany in the north. Viewing himself as a direct successor to the Roman emperors of antiquity, he was Emperor of the Romans from his papal coronation in 1220 until his death and also a claimant to the title of King of the Romans from 1212 and unopposed holder of that dignity from 1215. As such, he was King of Germany, Italy, and Burgundy. At the age of three, he was crowned King of Sicily as co-ruler with his mother, Constance, Queen of Sicily, the daughter of Roger II of Sicily. His other royal title was King of Jerusalem by virtue of marriage and his connection with the Sixth Crusade."
     },
     {
       "id": "11-27-602-0b1e05ab",
@@ -1874,7 +1999,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Byzantine Empire, also known as the Eastern Roman Empire, was the continuation of the Eastern part of the Roman Empire centred on Constantinople during late antiquity and the Middle Ages. Having survived the fall of the Western Roman Empire in the 5th century AD, it endured until the fall of Constantinople to the Ottoman Empire in 1453. The term 'Byzantine Empire' was coined only after its demise; its citizens used the term 'Roman Empire' and called themselves 'Romans'.\n\nDuring the early centuries of the Roman Empire, the western provinces were Latinised, but the eastern parts kept their Hellenistic culture. Constantine I (r. 324–337) legalised Christianity and founded the new Eastern capital of Constantinople. Theodosius I (r. 379–395) made Christianity the state religion and Greek gradually replaced Latin for official use. The empire adopted a defensive strategy and, throughout its remaining history, experienced recurring cycles of decline and recovery.\n\nThe Byzantine Empire reached its greatest extent under the reign of Justinian I (r. 527–565), who briefly reconquered much of Italy and the western Mediterranean coast. Around 541, the empire was hit by a plague, and prolonged wars with Persia placed fiscal and military strain on the empire, contributing to political and strategic challenges in the decades that followed."
     },
     {
       "id": "11-27-511-b8c5923f",
@@ -1895,7 +2022,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90
     },
     {
       "id": "11-27-399-f9271d60",
@@ -1916,7 +2044,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59
     },
     {
       "id": "11-27-25-a35cfdfa",
@@ -1937,7 +2066,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "The 20s decade ran from January 1, AD 20, to December 31, AD 29.\n\nIn Europe, the 20s saw revolts by the Aedui, Thracian tribesmen, and the Frisians against the Roman Empire. In North Africa, Tacfarinas, a Numidian Berber deserter, led the Musulamii tribe and a loose and changing coalition of other Berber tribes in revolt, before being defeated in AD 24. In China, the Xin dynasty collapsed and the Eastern Han dynasty was established. In Korea, Daemusin of Goguryeo annexed Dongbuyeo and killed its king Daeso.\n\nIn science, the 20s saw the manufacture of pens and metal writing tools in Rome. Major disasters of this decade include a fire in Rome, and the collapse of a poorly built amphitheatre in Fidenae, which killed 20,000 of the 50,000 spectators. In 27, Christianity originates from Judaea as a Jewish Christian sect of the Second Temple Judaism. Geographica, an encyclopedia of geographical knowledge created by Strabo, was finished no later than AD 23."
     },
     {
       "id": "11-27-0-9ac7c992",
@@ -1957,7 +2088,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "11-27-0-e8de262f",
@@ -1977,7 +2109,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "11-27-0-9795f946",
@@ -1997,7 +2130,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "11-27-0-ddfa32a5",
@@ -2017,7 +2152,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 13
     },
     {
       "id": "11-27-0-317748fe",
@@ -2037,7 +2173,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 12
     },
     {
       "id": "11-27-0-a998fa6f",
@@ -2057,7 +2194,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 26
     },
     {
       "id": "11-27-0-7b92fa77",
@@ -2077,7 +2215,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 71
     },
     {
       "id": "11-27-0-c7e195da",
@@ -2097,7 +2236,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 16
     },
     {
       "id": "11-27-0-a646da96",
@@ -2117,7 +2257,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "11-27-0-fb73cf52",
@@ -2137,7 +2278,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Teachers' Day is a special day for the appreciation of teachers. It may include celebrations to honor them for their special contributions in a particular field area, or the community tone in education. This is one of the most celebrated days and the primary reason why countries celebrate this day on different dates, unlike many other International Days. For example, Argentina has commemorated Domingo Faustino Sarmiento's death on 11 September as Teachers' Day since 1915. In India, the birthday of the second president Sarvepalli Radhakrishnan, 5 September, is celebrated as Teachers' Day since 1962.\n\nMany countries celebrate their Teachers' Day on 5 October in conjunction with World Teachers' Day, which was established by UNESCO in 1994."
     }
   ]
 }

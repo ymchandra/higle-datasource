@@ -1,7 +1,7 @@
 {
   "date": "09-11",
   "display_date": "September 11",
-  "last_updated": "2026-11-24T11:20:17Z",
+  "last_updated": "2026-12-01T12:45:04Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -131,7 +131,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Progress MS-32 (Russian: Прогресс МC-32), Russian production No. 462, identified by NASA as Progress 93, was a Progress cargo spacecraft launched by Roscosmos to resupply the International Space Station (ISS). It is the 185th flight of a Progress spacecraft and the 300th launch of an assembly, crew, or cargo mission to the ISS."
     },
     {
       "id": "09-11-2024-b8e4a63d",
@@ -152,7 +154,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Soyuz MS-26, Russian production No. 757 and identified by NASA as Soyuz 72S, was a Russian crewed Soyuz spaceflight launched from Site 31/6 at the Baikonur Cosmodrome on 11 September 2024 to the International Space Station. The mission transported three crew members, Roscosmos cosmonauts Aleksey Ovchinin and Ivan Vagner, along with NASA astronaut Donald Pettit.\n\nWhen the spacecraft crossed the Karman line shortly after launch, there was a record 19 people in outer space: the three astronauts on the MS-26 mission, three more on China's Tiangong space station, four people on the SpaceX Polaris Dawn mission, and nine more on board the International Space Station."
     },
     {
       "id": "09-11-2024-b7fcc796",
@@ -173,7 +177,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Alberto Kenya Fujimori Inomoto (26 July 1938 – 11 September 2024) was a Peruvian politician, professor and agriculture engineer who served as the president of Peru from 1990 to 2000. During Fujimori's tenure, the Peruvian Armed Forces severely weakened the far-left guerrilla group Shining Path, halting the group's actions while also killing thousands of civilians. Fujimori became known for his neoliberal political and economic ideology of Fujimorism, which pushed a free market economy and social conservatism. He also collaborated with the head of the National Intelligence Service (SIN), Vladimiro Montesinos, to consolidate power and eliminate political opponents. Fujimori's presidency was marked by authoritarian measures, excessive use of propaganda, entrenched political corruption, multiple cases of extrajudicial killings, and human rights violations.\n\nBorn in Lima, Fujimori was the country's first president of Japanese descent, and was an agronomist and university rector prior to entering politics. Fujimori emerged as a politician during the midst of the internal conflict in Peru, the Peruvian Lost Decade, and the ensuing violence caused by the Shining Path."
     },
     {
       "id": "09-11-2023-42c7c9ba",
@@ -194,7 +200,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Derna (Arabic: درنة Darnah) is a port city in eastern Libya. With a population of around 111,000, Derna was once the seat of one of the wealthiest provinces among the Barbary States. The city is now the administrative capital of Derna District, which covers a much smaller area than the old province. Among Libyan cities, Derna has a unique location and physical environment, as it lies between the Jebel Akhdar (also known as Green Mountain), the Mediterranean Sea, and the desert and is the fourth most important port in Cyrenaica's northern coast after Benghazi, Bayda and Tobruk.\n\nThe city was the location of the famous Battle of Derna (1805), the first victory achieved by the United States Military on foreign soil. Occurring during the First Barbary War, the battle was fought between a force of roughly 500 US Marines and Mediterranean mercenaries and 4,000 or 5,000 Barbary troops.\n\nParts of the city were taken over by Islamic State (IS) militants in October 2014. In June 2015, the Shura Council of Mujahideen in Derna defeated IS and took control of the town, before being expelled themselves by the Libyan National Army in the Battle of Derna (2018–2019)."
     },
     {
       "id": "09-11-2022-0b7757c5",
@@ -215,7 +223,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "John William O'Malley (June 11, 1927 – September 11, 2022) was an American academic, Catholic historian, and Jesuit priest. He was a university professor at Georgetown University, housed in the Department of Theology and Religious Studies. O'Malley was a widely published expert on the religious history of Early Modern Europe, with specialities on the Council of Trent, the Second Vatican Council, and the First Vatican Council."
     },
     {
       "id": "09-11-2020-0f9e8cae",
@@ -236,7 +246,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Swami Agnivesh (born Vepa Shyam Rao; 21 September 1939 – 11 September 2020), was an Indian social activist and the founder of Arya Sabha, a political party based on the principles of Arya Samaj. He also served as a cabinet minister in the state of Haryana. He is best known for his work against bonded labour through the Bonded Labour Liberation Front, which he founded in 1981.\n\nHe was a founder of the World Council of Arya Samaj, an organisation distinct from Dayanand's Arya Samaj, and served as its president from 2004 to 2014. He had also served as the chairperson of the United Nations Voluntary Trust Fund on Contemporary Forms of Slavery from 1994 to 2004."
     },
     {
       "id": "09-11-2013-2fa11bf4",
@@ -257,7 +269,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Francisco \"Frank\" Chavez (6 February 1947 – 11 September 2013) was a Filipino lawyer. He was the Solicitor General of the Philippines during the Aquino administration."
     },
     {
       "id": "09-11-2012-52850adb",
@@ -278,7 +292,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Central Intelligence Agency (CIA) is a civilian foreign intelligence service of the federal government of the United States tasked with advancing national security through collecting and analyzing intelligence from around the world and conducting covert operations. The agency is headquartered in the George Bush Center for Intelligence in Langley, Virginia, and is sometimes metonymously called \"Langley\". A major member of the United States Intelligence Community (IC), the CIA has reported to the director of national intelligence since 2004, and is focused on providing intelligence for the president and the Cabinet, though it also provides intelligence for a variety of other entities including the United States Armed Forces and foreign allies.\n\nThe CIA is headed by a director and is divided into various directorates, including a Directorate of Analysis and Directorate of Operations. Unlike the Federal Bureau of Investigation (FBI), the CIA has no law enforcement function and focuses on intelligence gathering overseas, with only limited domestic intelligence collection. The CIA is responsible for coordinating all human intelligence (HUMINT) activities in the IC. It has been instrumental in establishing intelligence services in many countries, and has provided support to many foreign organizations."
     },
     {
       "id": "09-11-2012-29fdda0c",
@@ -299,7 +315,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "John Christopher Stevens (April 18, 1960 – September 11, 2012) was an American career diplomat and lawyer who served as the U.S. ambassador to Libya from May 22, 2012, to September 11, 2012. Stevens was killed when the U.S. Special Mission in Benghazi, Libya, was attacked by members of Ansar al-Sharia on September 11–12, 2012., making Stevens the eighth and most recent U.S. ambassador to be killed while in office."
     },
     {
       "id": "09-11-2011-bdf0804f",
@@ -320,7 +338,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The National September 11 Memorial & Museum (also known as the 9/11 Memorial & Museum) is a memorial and museum that are part of the World Trade Center complex, in New York City, created for remembering the September 11, 2001, terrorist attacks which killed 2,977 people, as well as the February 26, 1993, World Trade Center bombing which killed six. The memorial is located at the World Trade Center site, the former location of the Twin Towers that were destroyed during the September 11 attacks. It is operated by a non-profit institution whose mission is to raise funds to program and operate the memorial and museum at the World Trade Center site.\n\nA memorial was planned in the immediate aftermath of the attacks and destruction of the World Trade Center for the victims and those involved in rescue and recovery operations. The winner of the World Trade Center Site Memorial Competition was Israeli-American architect Michael Arad of Handel Architects, a New York City and San Francisco–based firm. Arad worked with landscape-architecture firm Peter Walker and Partners on the design, creating a forest of swamp white oak trees with two square reflecting pools in the center marking where the Twin Towers stood.\n\nIn August 2006, the World Trade Center Memorial Foundation and the Port Authority of New York and New Jersey began heavy construction on the memorial and museum."
     },
     {
       "id": "09-11-2008-c0f0e3fb",
@@ -341,7 +361,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "On 11 September 2008, a France-bound Eurotunnel Shuttle train carrying heavy goods vehicles (HGVs) and their drivers caught fire while travelling through the Channel Tunnel. The fire lasted for sixteen hours and reached temperatures of up to 1,000 °C (1,830 °F).\n\nOf the 32 people aboard the train, 14 suffered minor injuries, including smoke inhalation, and were taken to the hospital. When the fire was reported, the tunnel was immediately shut to all services except emergency traffic. The undamaged south tunnel reopened on 13 September; a freight train entered the tunnel at Folkestone at 00:08 BST and limited service began, with trains travelling in turn in alternating directions in the south tunnel. By the end of September, two-thirds of the north tunnel had reopened. Full service resumed in February 2009, after the completion of repairs costing €60 million.\n\nThe fire was the third to force the tunnel's closure since its opening in 1994, the first being the 1996 Channel Tunnel fire, the second an August 2006 fire that broke out on a truck aboard a HGV Shuttle, shutting the tunnel down for several hours."
     },
     {
       "id": "09-11-2003-5d6af86b",
@@ -362,7 +384,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Ylva Anna Maria Lindh (19 June 1957 – 11 September 2003) was a Swedish politician, diplomat, and lawyer who served as Minister for Foreign Affairs from 1998 until her assassination in 2003. A leading figure of the Swedish Social Democratic Party, Lindh was a Member of the Riksdag representing Södermanland County from 1982 to 1985 and again from 1998 to 2003.\n\nOn 10 September 2003, four days before a referendum on replacing the Swedish krona with the euro as currency, Lindh was stabbed by Mijailo Mijailović at the NK department store in central Stockholm; she died the following morning at Karolinska University Hospital. She had been seen as a likely candidate to succeed Göran Persson as Social Democratic party leader.\n\nHer greatest commitment was to international cooperation and solidarity, as well as to environmental issues. She worked on these issues throughout her career, serving as Environment Minister from 1994 to 1998."
     },
     {
       "id": "09-11-2001-bb5d8a14",
@@ -383,7 +407,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Al-Qaeda is a transnational pan-Islamist militant organization led by Sunni Islamist jihadists who self-identify as a vanguard spearheading a global Islamist revolution to unite the Muslim world under a supra-national Islamic caliphate. Its core membership is primarily composed of Arabs, with additional representation from other ethnic groups. Al-Qaeda has mounted attacks on civilian and military targets of the U.S. and its allies; such as the 1998 U.S. embassy bombings, the USS Cole bombing, and the September 11 attacks. It has been designated a terrorist organization by the United Nations and over two dozen countries around the world.\n\nThe organization was founded in a series of meetings held in Peshawar, Pakistan during 1988, attended by Abdullah Yusuf Azzam, Osama bin Laden, Mohammed Atef, Ayman Al-Zawahiri and other veterans of the Soviet–Afghan War. Building upon the networks of Maktab Al-Khidamat, the founding members decided to create the organization to serve as a \"vanguard\" for jihad. When Iraqi forces invaded and occupied Kuwait in 1990, bin Laden offered to support Saudi Arabia by sending his mujahideen fighters. His offer was rebuffed by the Saudi government, which instead sought the aid of the United States."
     },
     {
       "id": "09-11-2001-cf7c31f1",
@@ -404,7 +430,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "The September 11 attacks were the deadliest terrorist attacks in human history, causing the deaths of 2,996 people, including 19 hijackers who committed murder–suicide and 2,977 victims. Thousands more were injured, and long-term health effects have arisen as a consequence of the attacks. New York City took the brunt of the death toll when the Twin Towers of the World Trade Center complex in Lower Manhattan were attacked, with an estimated 1,700 victims from the North Tower and around 1,000 from the South Tower. 200 mi (320 km) southwest in Arlington County, Virginia, another 125 were killed in the Pentagon. The remaining 265 fatalities included the 92 passengers and crew of American Airlines Flight 11, the 65 aboard United Airlines Flight 175, the 64 aboard American Airlines Flight 77 and the 44 aboard United Airlines Flight 93. The attack on the World Trade Center's North Tower alone made the September 11 attacks the deadliest act of terrorism in human history."
     },
     {
       "id": "09-11-2001-451bd652",
@@ -420,7 +448,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Henry George Reginald Molyneux Herbert, 7th Earl of Carnarvon, (19 January 1924 – 11 September 2001), was a British peer and racing manager to Queen Elizabeth II from 1969 until his death. From his birth until September 1987, he was known by the courtesy title Lord Porchester.\n\nA member of Hampshire County Council for 24 years, he was its chairman from 1973 to 1977 and also served on other public bodies, including the Sports Council and the Agricultural Research Council.\n\nHe owned the Highclere Castle estate and, through his mother, was a descendant of the Lee family of Virginia."
     },
     {
       "id": "09-11-1997-137e3e73",
@@ -441,7 +471,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "The Kurkse tragedy (Estonian: Kurkse tragöödia) occurred on 11 September 1997, when 14 Estonian soldiers of the Baltic Battalion drowned in the Kurkse Strait during a dangerous training maneuver. The Kurkse tragedy is the deadliest accident in the Estonian Defence Forces since the country regained independence in 1991."
     },
     {
       "id": "09-11-1995-1e2ed420",
@@ -462,7 +494,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "The Classical World Chess Championship 1995, known at the time as the PCA World Chess Championship 1995, was held from September 10, 1995, to October 16, 1995, on the 107th floor of the South Tower of the World Trade Center in New York City. Garry Kasparov, the defending champion, played Viswanathan Anand, the challenger, in a twenty-game match. Kasparov won the match after eighteen games with four wins, one loss, and thirteen draws."
     },
     {
       "id": "09-11-1991-3e5c7e1a",
@@ -483,7 +517,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Continental Express Flight 2574 was a scheduled domestic passenger airline flight operated by Britt Airways from Laredo International Airport in Laredo, Texas to Houston Intercontinental Airport (IAH) (now called George Bush Intercontinental Airport) in Houston, Texas. On September 11, 1991, the Embraer EMB 120 Brasilia turboprop, registered N33701, crashed while initiating its landing sequence, killing all 14 people on board. The aircraft wreckage hit an area near Eagle Lake, Texas, approximately 65 miles (105 km) west-southwest of the airport.\n\nThe media stated that there was initial speculation that a bomb had destroyed the aircraft; the National Transportation Safety Board (NTSB) subsequently discovered that missing screws on the horizontal stabilizer led to the breakup."
     },
     {
       "id": "09-11-1989-37a12497",
@@ -504,7 +540,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "East Germany, officially the German Democratic Republic (GDR), was a country in Central Europe from its formation on 7 October 1949 until its reunification with West Germany (Federal Republic of Germany) on 3 October 1990. Until 1989, it was generally viewed as a communist state and described itself as a socialist workers' and peasants' state.\n\nBefore its establishment, the country's territory was administered and occupied by Soviet forces following the Berlin Declaration abolishing German sovereignty in World War II. The Potsdam Agreement established the Soviet-occupied zone, bounded on the east by the Oder–Neiße line. The Socialist Unity Party of Germany (SED) was established in 1946 through a forced merger of the East German branches of the Communist Party of Germany and the Social Democratic Party of Germany. The SED dominated political life in the GDR following the country's establishment, before being democratized and liberalized amid the revolutions of 1989; this paved the way for East Germany's reunification with West Germany. Unlike the government of West Germany, the SED did not see its state as the successor to the German Reich (1871–1945). In 1974, it abolished the goal of unification in the constitution. The SED-ruled GDR was often described as a Soviet satellite state; historians describe it as an authoritarian regime."
     },
     {
       "id": "09-11-1986-358c6516",
@@ -525,7 +563,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Panagiotis Kanellopoulos or Panayotis Kanellopoulos (Greek: Παναγιώτης Κανελλόπουλος; 13 December 1902 – 11 September 1986) was a Greek writer, politician and Prime Minister of Greece. He was the Prime Minister of Greece deposed by the Greek military junta of 1967–1974."
     },
     {
       "id": "09-11-1981-0c3a9017",
@@ -541,7 +581,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Eric David Harris (April 9, 1981 – April 20, 1999) and Dylan Bennet Klebold (KLEE-bohld; September 11, 1981 – April 20, 1999) were an American mass murder duo who perpetrated the Columbine High School massacre, where they killed 13 students and one teacher, and wounded 23 others. After killing most of their victims in the school library, the two died from suicide by gunshot. At the time, the attack was the deadliest high school shooting in United States history. The ensuing media frenzy and moral panic turned \"Columbine\" into a byword for school shootings, and the event into one of the most infamous mass shootings.\n\nHarris and Klebold met while attending middle school and gradually became close. By their junior year of high school, they were described as best friends who were dependent on one another. Early reports characterized them as unpopular and frequent targets of bullying; however, many peers later stated that the two were not near the bottom of the school's social hierarchy, as both had numerous friends and active social lives. Columbine High School was alleged to have an intense \"jock culture\", in which popular students—primarily athletes—received preferential treatment from faculty and peers."
     },
     {
       "id": "09-11-1980-e98289d8",
@@ -562,7 +604,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The Political Constitution of the Republic of Chile of 1980 (Spanish: Constitución Política de la República de Chile) is the fundamental law in force in Chile. It was approved and promulgated under the military dictatorship headed by Augusto Pinochet, being ratified by the Chilean citizenry through a referendum on September 11, 1980, although being held under restrictions and without electoral registers. While 69% of the population was reported to have voted yes, the vote was questioned by hundreds of denunciations of irregularities and fraud. The constitutional text took effect, in a transitory regime, on March 11, 1981, and then entered into full force on March 11, 1990, with the return to electoral democracy. It was amended for the first time in 1989 (through a referendum), and afterward in 1991, 1994, 1997, each year from 1999 to 2001, 2003, each year from 2007 to 2015, and each year from 2017 to 2021, with the last three amendments concerning the constituent process of 2020–2022. In September 2005, under Ricardo Lagos's presidency, a large amendment of the Constitution was approved by parliamentarians, removing from the text some of the less democratic dispositions coming from Pinochet's regime, such as senators-for-life and appointed senators, as well as the armed forces' warranty of the democratic regime."
     },
     {
       "id": "09-11-1976-b8289c93",
@@ -583,7 +627,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Zvonko Bušić (23 January 1946 – 1 September 2013) was a Croatian responsible for hijacking TWA Flight 355 in September 1976. He was subsequently convicted of air piracy and spent 32 years in prison in the United States before being released on parole and deported in July 2008."
     },
     {
       "id": "09-11-1973-9fded324",
@@ -604,7 +650,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "On 11 September 1973, JAT Flight 769, carried out by a Sud Aviation SE-210 Caravelle VI-N (Registration: YU-AHD), was nearing its end completing a scheduled domestic flight from Skopje, SR Macedonia to Titograd (modern-day Podgorica), SR Montenegro when it crashed into Mount Maganik, in central Montenegro, killing all 41 passengers and crew. The aircraft was written off."
     },
     {
       "id": "09-11-1973-930e24ea",
@@ -625,7 +673,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Salvador Guillermo Allende Gossens (26 June 1908 – 11 September 1973) was a Chilean politician who served as the 29th president of Chile from 1970 until his suicide during the 1973 Chilean coup d'état. He has been described as the first Marxist to be elected president in a liberal democracy in Latin America. Due to his commitment to democracy in the pursuit of socialism, and the manner of his death and deposition, he is revered as a hero and martyr by many socialists worldwide, across many different strains of beliefs, to a degree unusual in socialist politics.\n\nAllende's involvement in Chilean politics spanned a period of nearly forty years, during which he held various positions including senator, deputy, and cabinet minister. As a life-long committed member of the Socialist Party of Chile, whose foundation he had actively contributed to, he unsuccessfully ran for the national presidency in the 1952, 1958, and 1964 elections. In 1970, he won the presidency as the candidate of the Popular Unity coalition in a close three-way race. He was elected in a run-off by Congress, as no candidate had gained a majority. In office, Allende pursued a policy he called \"The Chilean Path to Socialism\". The coalition government was far from unanimous."
     },
     {
       "id": "09-11-1971-016438d2",
@@ -646,7 +696,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "The Festival Rock y Ruedas de Avándaro (also known as the Festival de Avándaro or simply Avándaro) was a historic Mexican rock festival held on September 11–12, 1971, on the shores of Lake Avándaro near the Avándaro Golf Club, in a hamlet called Tenantongo, near the town of Valle de Bravo in the central State of Mexico. The festival, organized by brothers Eduardo and Alfonso Lopez Negrete's company Promotora Go, McCann Erickson executive and sports promoter Justino Compean and Telesistema Mexicano producer Luis de Llano Macedo, took place at the height of La Onda and celebrated life, youth, ecology, music, peace and free love, has been compared to the American Woodstock festival for its psychedelic music, counterculture imagery and artwork, and open drug use. A milestone in the history of Mexican rock music, the festival has drawn anywhere from an estimated 100,000 to 500,000 concertgoers.\n\nThe festival originally scheduled 12 bands booked by music impresarios Waldo Tena and Armando Molina Solis' agency, but a total of 18 acts performed outdoors during the first, sometimes rainy weekend, before a massive crowd. The event was captured in film by, among others, Cinematográfica Marco Polo, Telesistema Mexicano, Cablevision and Peliculas Candiani. Audio was captured by Polydor Records and a live radio broadcast was sponsored by The Coca-Cola Company."
     },
     {
       "id": "09-11-1970-ed241f21",
@@ -662,7 +714,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "In September 1970, members of the Popular Front for the Liberation of Palestine (PFLP) hijacked four airliners bound for New York City and one for London. Three aircraft were forced to land at Dawson Field, a remote desert airstrip near Zarqa, Jordan, formerly Royal Air Force Station Zarqa, which then became PFLP's \"Revolutionary Airport\". By the end of the incident, one hijacker had been killed and one injury reported. This was the second instance of mass aircraft hijacking, after three aircraft from communist Czechoslovakia were hijacked and taken to Munich, West Germany, in 1950.\n\nOn 6 September, TWA Flight 741 from Frankfurt (a Boeing 707) and Swissair Flight 100 from Zürich (a Douglas DC-8) were forced to land at Dawson's Field. On the same day, the hijacking of El Al Flight 219 from Amsterdam (another 707) was foiled: hijacker Patrick Argüello was shot and killed, and his partner Leila Khaled was subdued and handed over to British authorities in London. Two PFLP hijackers, who were prevented from boarding the El Al flight, hijacked instead Pan Am Flight 93, a Boeing 747, diverting the large aircraft first to Beirut and then to Cairo, rather than to the small Jordanian airstrip."
     },
     {
       "id": "09-11-1968-1e442176",
@@ -678,7 +732,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "The Vickers Viscount is a retired British medium-range turboprop airliner first flown in 1948 by Vickers-Armstrongs. A design requirement from the Brabazon Committee, it entered service in 1953 and was the first turboprop-powered airliner.\n\nThe Viscount was well received by the public for its cabin conditions, which included pressurisation, reductions in vibration and noise, and panoramic windows. It became one of the most successful and profitable of the first postwar transport aircraft; 445 Viscounts were built for a range of international customers, including in North America."
     },
     {
       "id": "09-11-1967-c7a17d1e",
@@ -699,7 +755,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The People's Liberation Army (PLA) is the military wing of the Chinese Communist Party (CCP) and the primary armed forces of the People's Republic of China (PRC). It consists of four services—Ground Force, Navy, Air Force, and Rocket Force—and four arms—Aerospace Force, Cyberspace Force, Information Support Force, and Joint Logistics Support Force. It operates under the CCP's absolute control and is led by the Central Military Commission (CMC) with its chairman as commander-in-chief. Alongside the paramilitary People's Armed Police (PAP) and the Militia, the PLA forms the bulk of the country's armed forces.\n\nThe PLA can trace its origins during the Republican era to the left-wing units of the National Revolutionary Army (NRA) of the Kuomintang (KMT), when they broke away in 1927 in an uprising against the nationalist government as the Chinese Red Army before being reintegrated into the NRA as units of New Fourth Army and Eighth Route Army during the Second Sino-Japanese War. The two NRA communist units were reconstituted as the PLA in 1947. Since 1949, the PLA has used nine different military strategies, which it calls \"strategic guidelines\". The most important came in 1956, 1980, and 1993."
     },
     {
       "id": "09-11-1967-6e7a3b0e",
@@ -720,7 +778,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Joseph Harry Fowler Connick Jr. (born September 11, 1967) is an American singer, pianist, composer, actor, and former television host. As of 2019, he has sold over 30 million albums worldwide. Connick is ranked among the top 60 best-selling male artists in the United States by the Recording Industry Association of America, with 16 million in certified sales. He has had seven top 20 U.S. albums, and ten number-one U.S. jazz albums, earning more number-one albums than any other artist in U.S. jazz chart history as of 2009.\n\nConnick's best-selling album in the United States is his Christmas album When My Heart Finds Christmas (1993). His highest-charting album is Only You (2004), which reached No. 5 in the U.S. and No. 6 in Britain. He has won three Grammy Awards and two Emmy Awards. He played Leo Markus, the husband of Grace Adler (played by Debra Messing) on the NBC sitcom Will & Grace from 2002 to 2006.\n\nConnick began his acting career playing a tail gunner in the World War II film Memphis Belle (1990). He played a serial killer in Copycat (1995) before being cast as a fighter pilot in the blockbuster Independence Day (1996). Connick's first role as a leading man was in Hope Floats (1998) with Sandra Bullock. He also lent his voice to the animated cult classic The Iron Giant (1999). His first thriller film since Copycat was Basic (2003) with John Travolta."
     },
     {
       "id": "09-11-1967-f49e01a5",
@@ -741,7 +801,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Maria Sara Bartiromo (born September 11, 1967) is an American conservative journalist and author who has also worked as a financial reporter and news anchor. She was the host of Mornings with Maria and Maria Bartiromo's Wall Street on the Fox Business channel, and Sunday Morning Futures With Maria Bartiromo on the Fox News channel until her firing in 2026.\n\nBartiromo worked at CNN as a producer for five years before joining CNBC in 1993, where she worked on-air for 20 years. With CNBC, she was the host of Closing Bell and On the Money with Maria Bartiromo. She was the first television journalist to deliver live television reports from the floor of the New York Stock Exchange. She has won several awards for her work on these programs, including two Emmy Awards. Nicknamed the \"Money Honey\", she garnered considerable attention within the financial industry in addition to the media. Her work for CNBC was largely non-political in its subject matter and approach.\n\nIn 2013, she left CNBC to host shows for Fox, starting in January 2014. During the first presidency of Donald Trump, she became an advocate for the Trump administration, giving him frequent unchallenging interviews. She is one of three Fox program hosts named in a $2.7 billion defamation lawsuit by Smartmatic relating to unproven conspiracy theories used in attempts to overturn the 2020 United States presidential election."
     },
     {
       "id": "09-11-1966-4ea4c2a2",
@@ -762,7 +824,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Collett Everman Woolman (October 8, 1889 – September 11, 1966), commonly known as \"C.E.\", was an American airline entrepreneur best known as the principal founder and first CEO of Delta Air Lines."
     },
     {
       "id": "09-11-1965-6c07f74b",
@@ -783,7 +847,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Ralph Chesnut Smedley (February 22, 1878 – September 11, 1965) was the founder of Toastmasters International, an international public speaking organization. He was also an official with the YMCA."
     },
     {
       "id": "09-11-1964-e379c9c8",
@@ -804,7 +870,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Victor Lemonte Wooten (born September 11, 1964) is an American bassist, songwriter, record producer, writer and teacher. He has been the bassist for Béla Fleck and the Flecktones since the group's formation in 1988 and a member of the bass supergroup SMV (2008–2009) with two other bassists, Stanley Clarke and Marcus Miller. From 2017 to 2019, he recorded as the bassist for the metal band Nitro.\n\nHe owns Vix Records which releases his albums. He wrote the novel The Music Lesson: A Spiritual Search for Growth Through Music, published on April 1, 2008. He later released the book's sequel, The Spirit of Music: The Lesson Continues, on February 2, 2021.\n\nWooten is the recipient of five Grammy Awards. He won the Bass Player of the Year award from Bass Player magazine three times and is the first person to win the award more than once. In 2011, he was ranked No. 10 in the Top 10 Bassists of All Time by readers of Rolling Stone magazine."
     },
     {
       "id": "09-11-1961-86b2d0b8",
@@ -825,7 +893,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Hurricane Carla was a powerful and destructive tropical cyclone that made landfall in Texas as a Category 4 on the Saffir–Simpson scale. Striking the middle Texas coast in September 1961, Carla was the second most intense hurricane on record in Texas, only behind the 1886 Indianola hurricane. The third named storm of the 1961 Atlantic hurricane season, Carla developed from an area of squally weather in the southwestern Caribbean Sea on September 3. The system was upgraded to a tropical storm on September 5 and reached hurricane intensity the next day. On September 7, Carla entered the Gulf of Mexico, passing northeast of the Yucatán Peninsula. Early on September 10, Carla became a Category 4 hurricane and peaked in intensity a day later with maximum sustained winds of 145 miles per hour (235 kilometres per hour) and a minimum central pressure of 927 millibars (27.4 inches of mercury). The hurricane made landfall in the afternoon of September 11 near Port O'Connor, Texas with the same wind speed and a slightly higher pressure. Traveling inland, Carla weakened to a tropical storm on September 12 and transitioned into an extratropical cyclone on September 13 while centered over southern Oklahoma. Carla's remnants reached the Labrador Sea, Canada and dissipated on September 18, 1961."
     },
     {
       "id": "09-11-1954-816ec7dc",
@@ -846,7 +916,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "Hurricane Edna was a deadly and destructive major hurricane that impacted the United States East Coast in September of the 1954 Atlantic hurricane season. It was one of two hurricanes to strike Massachusetts in that year, the other being Hurricane Carol. The fifth tropical cyclone and storm of the season, as well as the fourth hurricane and second major hurricane, Edna developed from a tropical wave on September 2. Moving towards the north-northwest, Edna skirted the northern Leeward Islands as a tropical depression before turning more towards the west. The depression attained tropical storm status to the east of Puerto Rico and strengthened further to reach hurricane status by September 7. The storm rapidly intensified and reached its peak intensity of 125 mph (205 km/h) north of the Bahamas before weakening to Category 2 status near landfall in Massachusetts on September 11. Edna transitioned into an extratropical cyclone in Atlantic Canada before its remnants dissipated in the northern Atlantic.\n\nEdna caused 29 fatalities throughout its lifetime as a tropical cyclone, as well as a moderate amount of damage. It first caused rainfall-induced flooding in Puerto Rico, and it later brushed the Bahamas. High waves affected the coastline of North Carolina."
     },
     {
       "id": "09-11-1950-0e6cba82",
@@ -867,7 +939,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Field Marshal Jan Christian Smuts (Afrikaans: [jan smœts]; baptismal name Jan Christiaan Smuts; 24 May 1870 – 11 September 1950) was a South African statesman, military officer and philosopher. In addition to holding various military and cabinet posts, he served as Prime Minister of the Union of South Africa from 1919 to 1924 and 1939 to 1948.\n\nSmuts was born to Afrikaner parents in the British Cape Colony. He was educated at Victoria College, Stellenbosch, before studying law at Christ's College, Cambridge, on a scholarship. He was called to the bar at the Middle Temple in 1894 but returned home the following year. In the leadup to the Second Boer War, Smuts practised law in Pretoria, the capital of the South African Republic. He led the republic's delegation to the Bloemfontein Conference and served as an officer in a commando unit following the outbreak of war in 1899. In 1902, he played a key role in negotiating the Treaty of Vereeniging, which ended the war and resulted in the annexation of the South African Republic and Orange Free State into the British Empire. He subsequently helped negotiate self-government for the Transvaal Colony, becoming a cabinet minister under Louis Botha.\n\nSmuts played a leading role in the creation of the Union of South Africa in 1910, helping shape its constitution."
     },
     {
       "id": "09-11-1948-81079e4b",
@@ -888,7 +962,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Iain David McGeachy (11 September 1948 – 29 January 2009), known professionally as John Martyn, was a British singer-songwriter and guitarist. Over a 40-year career, he released 23 studio albums and received frequent critical acclaim. The Times described him as \"an electrifying guitarist and singer whose music blurred the boundaries between folk, jazz, rock and blues\".\n\nMartyn began his career at age 17 as a key member of the Scottish folk music scene, drawing inspiration from American blues and English traditional music, and signed with Island Records. By the 1970s he had begun incorporating jazz and rock into his sound on albums such as Solid Air (1973) and One World (1977), as well as experimenting with guitar effects and tape delay machines like the Echoplex. Domestic and substance abuse problems marked his personal life throughout the 1970s and 1980s, though he continued to release albums while collaborating with figures such as Phil Collins and Lee \"Scratch\" Perry. He remained active until his death in 2009."
     },
     {
       "id": "09-11-1948-eacf9012",
@@ -909,7 +985,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Muhammad Ali Jinnah (born Mahomedali Jinnahbhai; 25 December 1876 – 11 September 1948) was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and then as the first Governor-General of Pakistan until his death a year later in 1948.\n\nBorn at Wazir Mansion in Karachi, Jinnah was trained as a barrister at Lincoln's Inn in London, England. Upon his return to India, he enrolled at the Bombay High Court, and took an interest in national politics, which eventually replaced his legal practice. Jinnah rose to prominence in the Indian National Congress in the first two decades of the 20th century. In these early years of his political career, Jinnah advocated for Hindu–Muslim unity, helping to shape the 1916 Lucknow Pact between the Congress and the All-India Muslim League, in which Jinnah had also become prominent. Jinnah became a key leader in the All-India Home Rule League, and proposed a fourteen-point constitutional reform plan to safeguard the political rights of Muslims in the Indian subcontinent. In 1920, however, Jinnah resigned from the Congress when it agreed to follow a campaign of satyagraha, which he regarded as political anarchy."
     },
     {
       "id": "09-11-1945-f042d714",
@@ -930,7 +1008,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The Imperial Japanese Army (IJA) was the principal ground force of the Empire of Japan from 1871 to 1945. It played a central role in Japan's rapid modernization during the Meiji period. It also fought in numerous conflicts including the First Sino-Japanese War, Russo-Japanese War, World War I, Second Sino-Japanese War, World War II, and became a dominant force in Japanese politics. Initially formed from samurai domain armies that overthrew the Tokugawa Shogunate, it evolved after the Meiji Restoration into a powerful modern military influenced by French and German models, supported by its own air arm, the Imperial Japanese Army Air Service.\n\nThe IJA was responsible for several successful overseas military campaigns that resulted in the imperialist expansion of the Japanese Empire, including the First Sino-Japanese War, the invasion of Taiwan, the Russo-Japanese War, the seizure of German territories in Asia in World War I and the invasion of Manchuria. By the 1930s, the Army and Navy had largely subordinated the civilian government and controlled Japan. In the Second Sino-Japanese War, the IJA invaded and occupied the most populous parts of China proper, but fought to a stalemate as its lines of communication stretched deep into the Chinese interior."
     },
     {
       "id": "09-11-1944-3e4d28fd",
@@ -951,7 +1031,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Freddy Thielemans (11 September 1944 – 29 January 2022) was a Belgian socialist politician who was the mayor of the City of Brussels from 2001 to 2013, and previously also for a period in 1994.\n\nFreddy Thielemans learnt to play rugby with Brussels Barbarians RFC during the late 1970s and early 1980s as a prop, took part in the Vancouver Tour in 1982 and also represented Belgium at Rugby Union."
     },
     {
       "id": "09-11-1941-9df4b247",
@@ -972,7 +1054,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Charles Augustus Lindbergh (February 4, 1902 – August 26, 1974) was an American aviator, military officer, author, political activist, conservationist, and inventor. On May 20–21, 1927, he made the first nonstop flight from New York to Paris, a distance of 3,600 miles (5,800 km), flying alone for over 33 hours. His aircraft, the Spirit of St. Louis, was built to compete for the $25,000 Orteig Prize for the first flight between the two cities. Although not the first transatlantic flight, it was the first solo crossing of the Atlantic and the longest at the time by nearly 2,000 miles (3,200 km), setting a new flight distance world record. The achievement garnered Lindbergh worldwide fame and stands as one of the most consequential flights in history, signalling a new era of international air transportation.\n\nLindbergh was the son of U.S. congressman Charles August Lindbergh. He became a U.S. Army Air Service cadet in 1924. The next year, he was hired as a U.S. Air Mail pilot in the Greater St. Louis area, where he began to prepare for crossing the Atlantic. For his 1927 flight, President Calvin Coolidge presented him both the Distinguished Flying Cross and Medal of Honor, the highest U.S. military award. He was promoted to colonel in the U.S. Army Air Corps Reserve and also earned the highest French order of merit, the Legion of Honor."
     },
     {
       "id": "09-11-1941-ab72d924",
@@ -993,7 +1077,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Minnijean Brown-Trickey (born September 11, 1941) is an American political figure who was a member of the Little Rock Nine, a group of nine African American teenagers who integrated Little Rock Central High School. The integration followed the Brown v. Board of Education decision which required public schools to be desegregated."
     },
     {
       "id": "09-11-1941-9f663df0",
@@ -1014,7 +1100,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Christian Georgiyevich Rakovsky (13 August [O.S. 1 August] 1873 – September 11, 1941), Bulgarian name Krastyo Georgiev Rakovski, born Krastyo Georgiev Stanchov, was a Bulgarian-born socialist revolutionary, a Bolshevik politician and Soviet diplomat and statesman; he was also noted as a journalist, physician, and essayist. Rakovsky's political career took him throughout the Balkans and into France and Imperial Russia; for part of his life, he was also a Romanian citizen.\n\nA lifelong collaborator of Leon Trotsky, he was a prominent activist of the Second International, involved in politics with the Bulgarian Workers' Social Democratic Party, Romanian Social Democratic Party, and the Russian Social Democratic Labour Party. Rakovsky was expelled at different times from various countries as a result of his activities, and, during World War I, became a founding member of the Revolutionary Balkan Social Democratic Labor Federation while helping to organize the Zimmerwald Conference. Imprisoned by Romanian authorities, he made his way to Russia, where he joined the Bolshevik Party after the October Revolution, and unsuccessfully attempted to generate a communist revolution in the Kingdom of Romania. Subsequently, he was a founding member of the Comintern, served as head of government in the Ukrainian SSR, and took part in negotiations at the Genoa Conference."
     },
     {
       "id": "09-11-1939-75eee5a7",
@@ -1035,7 +1123,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Charles Matthew \"Chuck\" Geschke (September 11, 1939 – April 16, 2021) was an American businessman and computer scientist best known for founding the graphics and publishing software company Adobe Inc. with John Warnock in 1982, with whom he also co-created the PDF document format."
     },
     {
       "id": "09-11-1932-f4e9897c",
@@ -1056,7 +1146,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Stanisław Wigura (9 April 1901 – 11 September 1932) was a Polish aircraft designer and aviator, co-founder of the RWD aircraft construction team and lecturer at the Warsaw University of Technology. Along with Franciszek Żwirko, he won the international air contest Challenge 1932."
     },
     {
       "id": "09-11-1929-b8cce2c1",
@@ -1077,7 +1169,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "David Salzer Broder (September 11, 1929 – March 9, 2011) was an American journalist, writing for The Washington Post for over 40 years. He was also an author, television news show pundit, and university lecturer.\n\nFor more than half a century, Broder reported on every presidential campaign, beginning with the 1956 United States presidential election between Dwight D. Eisenhower and Adlai Stevenson II. Known as the dean of the Washington, D.C. press corps, Broder made over 400 appearances on NBC's Meet the Press. The Forbes Media Guide Five Hundred, 1994 stated: \"Broder is the best of an almost extinct species, the daily news reporter who doubles as an op-ed page columnist....With his solid reporting and shrewd analysis, Broder remains one of the sager voices in Washington.\""
     },
     {
       "id": "09-11-1929-a4e2f3db",
@@ -1093,7 +1187,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Patrick Barnabas Burke Mayhew, Baron Mayhew of Twysden (11 September 1929 – 25 June 2016), was a British politician and barrister."
     },
     {
       "id": "09-11-1928-8a035941",
@@ -1114,7 +1210,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Reubin O'Donovan Askew (September 11, 1928 – March 13, 2014) was an American politician, who served as the 37th governor of Florida from 1971 to 1979. A member of the Democratic Party, he served as the 7th U.S. trade representative from 1979 to 1980 under President Jimmy Carter. He led on tax reform, civil rights, and financial transparency for public officials, maintaining an outstanding reputation for personal integrity.\n\nBorn in Muskogee, Oklahoma, Askew served as a military intelligence officer in the United States Air Force during the Korean War. He established a legal practice in Pensacola, Florida, after graduating from the University of Florida Levin College of Law in 1955. Askew won election to the Florida House of Representatives in 1958 and to the Florida Senate in 1962. He defeated incumbent Republican governor Claude R. Kirk Jr. in the 1970 gubernatorial election and won re-election in 1974.\n\nAs governor, Askew presided over the imposition of the state's first corporate tax. He was one of the first of the \"New South\" governors and supported school desegregation. Askew is widely thought to have been one of the state's best governors; the Harvard Kennedy School at Harvard University rated him one of the country's top ten governors of the 20th century."
     },
     {
       "id": "09-11-1917-6949fc10",
@@ -1135,7 +1233,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Ferdinand Emmanuel Edralin Marcos Sr. (September 11, 1917 – September 28, 1989) was a Filipino lawyer and politician who served as the tenth president of the Philippines from 1965 to 1986. From 1972 to 1981, Marcos ruled the Philippines under martial law, embracing a policy of \"constitutional authoritarianism.\" Following the lifting of martial law in 1981, a wide-ranging economic crisis, and the assassination of Ninoy Aquino, Marcos was deposed in 1986 by the People Power Revolution and was succeeded as president by Aquino's widow, Corazon Aquino. He was also the father of Bongbong Marcos, the incumbent president of the Philippines since 2022.\n\nMarcos was born in Ilocos Norte in 1917. His father, Mariano Marcos, was a lawyer and politician who was later executed by guerillas for collaboration with the Japanese Army during World War II. In 1940, Marcos and his father were convicted of assassinating a political rival, Julio Nalundasan, but the conviction was overturned on appeal. Marcos joined the United States Army after the attack on Pearl Harbor in 1941 and fought the Japanese, who held him as a prisoner of war in 1942. After the war, he practiced law and was elected to represent Ilocos Norte in the Philippines House of Representatives from 1949 to 1959. He was elected to the Senate of the Philippines from 1959 to 1965, and served as Senate president from 1963 to 1965."
     },
     {
       "id": "09-11-1916-0d775b0a",
@@ -1156,7 +1256,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "The Quebec Bridge (French: pont de Québec) is a road, rail, and pedestrian bridge across the lower Saint Lawrence River between Sainte-Foy (a former suburb that in 2002 became the arrondissement Sainte-Foy–Sillery–Cap-Rouge in Quebec City) and Lévis, in Quebec, Canada. The project failed twice during its construction, in 1907 and 1916, at the cost of 88 lives and additional people injured. The bridge eventually opened in 1919.\n\nThe Quebec Bridge is a riveted-steel truss structure and is 987 metres (3,238 feet) long, 29 metres (95 ft) wide, and 104 metres (341 ft) high. Cantilever arms 177 metres (581 ft) long support a 195-metre (640 ft) central structure, for a total span of 549 metres (1,801 ft), still the longest cantilever bridge span in the world. (It was the all-categories longest span in the world until the Ambassador Bridge was completed in 1929.) It is the easternmost (farthest downstream) complete crossing of the Saint Lawrence River.\n\nThe bridge accommodates three highway lanes (there were none until 1929, when one was added; another was added in 1949 and a third in 1993), one rail line (two until 1949), and a pedestrian walkway (originally two). At one time, it also carried a streetcar line. From 1993 until 2024, it was owned by the Canadian National Railway, before it was purchased by the Government of Canada for a symbolic $1."
     },
     {
       "id": "09-11-1915-c084cb22",
@@ -1177,7 +1279,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "William Sprague IV (September 12, 1830 – September 11, 1915) was an American politician who served as the 27th governor of Rhode Island from 1860 to 1863, and a U.S. senator from 1863 to 1875. He participated in the First Battle of Bull Run during the American Civil War while he was a sitting governor."
     },
     {
       "id": "09-11-1914-c8053082",
@@ -1198,7 +1302,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "The policy of Russification of Finland was a governmental policy of the Russian Empire aimed at limiting the special status of the Grand Duchy of Finland and possibly the termination of its political autonomy and cultural uniqueness in 1899–1905 and in 1908–1917, fully integrating Finland to the Russian Empire. It was a part of a larger policy of Russification pursued by late 19th–early 20th century Russian governments which tried to abolish cultural and administrative autonomy of non-Russian minorities within the empire.\n\nThe two Russification campaigns evoked widespread Finnish resistance, starting with petitions and escalating to strikes, passive resistance (including draft resistance) and eventually active resistance. Finnish opposition to Russification was one of the main factors that ultimately led to Finland's declaration of independence in 1917."
     },
     {
       "id": "09-11-1903-4a35cf37",
@@ -1214,7 +1320,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "The Milwaukee Mile is a 1.015 mi (1.633 km) oval race track at the Wisconsin State Fair Park in West Allis, Wisconsin, United States, a suburb west of Milwaukee. Opened in 1903 as a dirt track, it is the oldest operating motor speedway in the world. Inside the main track, the infield holds a 1.8 mi (2.9 km) road circuit. Its grandstand and bleachers seat about 37,000 spectators.\n\nThe Milwaukee Mile has hosted at least one auto race every year since its founding except during U.S. involvement in World War II. The track has held events sanctioned by major bodies, such as the AAA, USAC, NASCAR, CART/CCWS, and the IndyCar Series. There have also been many races in regional series such as ARTGO.\n\nFamous racers who have won at the track include: Barney Oldfield, Ralph DePalma, Rex Mays, Ted Horn, Johnny Mantz, Norm Nelson, Rodger Ward, Marshall Teague, Frank Mundy, Don White, Parnelli Jones, Paul Goldsmith, A. J. Foyt, Gordon Johncock, Mario Andretti, Al Unser, Jim Clark, Alan Kulwicki, Rick Mears, Tom Sneva, Michael Andretti, Nigel Mansell, Juan Pablo Montoya, Dario Franchitti, Kurt Busch, and Tony Kanaan."
     },
     {
       "id": "09-11-1899-9842cd19",
@@ -1235,7 +1343,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "James Houston Davis (September 11, 1899 – November 5, 2000) was an American singer, songwriter, and Democratic Party politician. After achieving fame for releasing both sacred and country songs, Davis served as the 47th governor of Louisiana from 1944 to 1948 and again from 1960 to 1964.\n\nDavis was a nationally popular country music and gospel singer from the 1930s into the 1960s, helping country music gain appeal beyond the rural southern U.S. and occasionally recording and performing as late as the early 1990s. His most popular song, a cover of \"You Are My Sunshine\", was released in 1940 and would become Louisiana's official state song. He appeared as himself in a number of Hollywood movies. He was inducted into six halls of fame, including the Country Music Hall of Fame, the Southern Gospel Music Association Hall of Fame, and the Louisiana Music Hall of Fame.\n\nFirst elected in 1944, Davis served two non-consecutive terms as governor of Louisiana, during which he implemented the first driver's licensing, public employee pension, and civil service systems in Louisiana and opposed desegregation. At the time of his death in 2000, he was the oldest living former governor as well as the last living governor to have been born in the 19th century. He is also the only U.S. governor to have lived in the 1800s, the 1900s, and the 2000s."
     },
     {
       "id": "09-11-1898-b257aaf5",
@@ -1256,7 +1366,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Field Marshal Sir Gerald Walter Robert Templer (11 September 1898 – 25 October 1979) was a senior British Army officer. He fought in both the world wars and was involved in the British response to the 1936–1939 Arab revolt in Palestine. As Chief of the Imperial General Staff, the professional head of the British Army between 1955 and 1958, Templer was Prime Minister Anthony Eden's chief military adviser during the Suez Crisis. He is also credited as a founder of the United Kingdom's National Army Museum.\n\nTempler is best known for implementing strategies that heavily contributed to the defeat of the Malayan National Liberation Army (MNLA) during the Malayan Emergency. Some historians have described his methods as a successful example of a \"hearts and minds\" campaign, while other scholars have dismissed this as a myth due to his over-reliance on population control and coercion. Templer also oversaw, ordered, and personally approved of many controversial policies and numerous atrocities committed by his troops."
     },
     {
       "id": "09-11-1895-c45bae62",
@@ -1277,7 +1389,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Vinayak Narahar Bhave, also known as Vinoba Bhave (11 September 1895 – 15 November 1982), was an Indian philosopher and an advocate of nonviolence and human rights. Often called Acharya (teacher in Sanskrit), he is best known for the Bhoodan land reform movement, and is considered as the spiritual successor of Mahatma Gandhi.\n\nBhave was born in Gagoji, and was the eldest of five children and was brought up by his grandfather. Influenced by his mother's religious values, he developed an early interest in spiritual texts such as the Bhagavad Gita. After being inspired by Gandhi, he abandoned formal education and joined Gandhi's Sabarmati Ashram in 1916. He actively participated in various programmes promoting khadi, village industries, and sanitation.\n\nBhave became involved in the Indian independence movement, engaging in civil disobedience against the British Raj. He was imprisoned several times, and he spent his time in prison writing books and studying various Indian languages. In 1940, Gandhi recognised him as the first individual Satyāgrahi. Beyond the independence movement, Bhave pioneered social reforms, most notably the Bhoodan movement in 1951, where he persuaded large landowners to donate their land to the poor. He also founded the Brahma Vidya Mandir in 1959, promoting self-sufficiency, non-violence, and sustainable agriculture."
     },
     {
       "id": "09-11-1888-4e79873f",
@@ -1298,7 +1412,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Domingo Faustino Sarmiento (15 February 1811 – 11 September 1888) was President of Argentina from 1868 to 1874. He was a member of a group of intellectuals, known as the Generation of 1837, who had a great influence on 19th-century Argentina.\n\nSarmiento grew up in a poor but politically active family that paved the way for many of his future accomplishments. Between 1843 and 1850, he was frequently in exile, and wrote in both Chile and in Argentina. His most famous work was Facundo, a critique of Juan Manuel de Rosas, that Sarmiento wrote while working for the newspaper El Progreso during his exile in Chile. The book brought him far more than just literary recognition; he expended his efforts and energy on the war against dictatorships, specifically that of Rosas, and contrasted enlightened Europe—a world where, in his eyes, democracy, social services, and intelligent thought were valued—with the barbarism of the gaucho and especially the caudillo, the ruthless strongmen of 19th-century Argentina.\n\nAs president, Sarmiento championed intelligent thought—including education for children and women—and democracy for Latin America. He also modernized and developed train systems, a postal system, and a comprehensive education system. He spent many years in ministerial roles on the federal and state levels where he travelled abroad and examined other education systems."
     },
     {
       "id": "09-11-1885-bb5cf103",
@@ -1319,7 +1435,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "David Herbert Lawrence (11 September 1885 – 2 March 1930) was an English novelist, short story writer, poet, playwright, literary critic, travel writer, essayist, and painter. His modernist works reflect on modernity, social alienation and industrialisation, while championing sexuality, vitality and instinct."
     },
     {
       "id": "09-11-1881-f279f1da",
@@ -1340,7 +1458,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Switzerland, officially the Swiss Confederation, is a landlocked country located at the intersection of Central, Western, and Southern Europe. It is bordered by Germany to the north, France to the west, Austria and Liechtenstein to the east, and Italy to the south. Switzerland is geographically divided among the Swiss Alps, the Swiss Plateau, and the Jura Mountains; the Alps cover most of the country's territory, whereas the majority of its 9 million people are concentrated on the plateau, which hosts many of the largest cities and economic centres, including Zurich, Geneva, Basel, Bern, Lausanne, Winterthur, and Lucerne.\n\nSwitzerland is a federal republic composed of 26 cantons, with Bern serving as the federal city and the seat of the national government. The country encompasses four principal linguistic and cultural regions—German, French, Italian, and Romansh—reflecting a long-standing tradition of multilingualism and cultural pluralism. Swiss national identity nonetheless remains fairly cohesive, rooted in a shared historical background, common values such as federalism and direct democracy, and Alpine symbolism. Swiss nationhood transcends language, ethnicity, and religion, leading to Switzerland being described as a Willensnation (\"nation of volition\") rather than a conventional nation state."
     },
     {
       "id": "09-11-1877-0f45b3c4",
@@ -1361,7 +1481,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Felix Edmundovich Dzerzhinsky (11 September [O.S. 30 August] 1877 – 20 July 1926), nicknamed Iron Felix (Russian: Железный Феликс), was a Bolshevik revolutionary and politician of Polish origin. From 1917 until his death in 1926, he led the first three Soviet secret police organizations—the Cheka, the GPU and the OGPU—establishing state security organs for the new Soviet government.\n\nBorn to a Polish family of noble descent in Ozhyemblovo estate (now Dzerzhinovo), in Russian Poland, Dzerzhinsky embraced revolutionary politics from a young age, and was active in the Social Democracy of the Kingdom of Poland and Lithuania party. Active in Kaunas and Warsaw, he was frequently arrested and underwent several exiles to Siberia, from which he escaped every time. He evaded the tsarist secret police, the Okhrana, whose work he took interest in. Dzerzhinsky participated in the failed 1905 Revolution, and pursued further revolutionary activities in Germany and Poland. After a final arrest in 1912, was imprisoned until the February Revolution of 1917. He then joined Vladimir Lenin's Bolshevik party, and played an active role in the October Revolution which brought them to power.\n\nIn December 1917, Lenin named Dzerzhinsky head of the newly established the All-Russian Extraordinary Commission (Cheka), tasking him with the suppression of counter-revolutionary activities in Soviet Russia."
     },
     {
       "id": "09-11-1877-340665a3",
@@ -1382,7 +1504,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Sir James Hopwood Jeans (11 September 1877 – 16 September 1946) was an English physicist, mathematician and an astronomer. He served as a secretary of the Royal Society from 1919 to 1929, and was the president of the Royal Astronomical Society from 1925 to 1927, and won its Gold Medal."
     },
     {
       "id": "09-11-1871-65ea844e",
@@ -1403,7 +1527,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Prince Luigi Marcantonio Francesco Rodolfo Scipione Borghese, commonly known as Scipione Borghese (11 September 1871 – 18 November 1927), was an Italian aristocrat, industrialist, politician, explorer, mountain climber and racing driver belonging to the House of Borghese.\n\nHe is best known for participating in (and winning) the Peking to Paris race in 1907, accompanied by the journalist Luigi Barzini Sr. and Ettore Guizzardi, the prince's chauffeur, who apparently did most of the driving. During the expedition, Borghese and his crew wore specialized motoring outerwear supplied by French tailoring house Ström Paris, including the firm's patented waterproof \"Parapluie du Chauffeur\" coat designed for open-top motoring. Before 1907 he had already become known internationally as a traveller, explorer, diplomat and mountain climber. In 1900 he had finished a journey in Asia from Beirut to the Pacific Ocean. His book In Asia: Siria, Eufrate, Babilonia (In Asia: Syria, Euphrates, Babylon), published in 1903 and which proved a success, describes his journey from Beirut to Basra and the head of the Persian Gulf. Subsequently, he also completed a journey across China, recounted in another book, Catching Fire.\n\nHe was a man of few words, cold, with calm and measured manners, and with self-control."
     },
     {
       "id": "09-11-1862-868e3dbe",
@@ -1424,7 +1550,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Field Marshal Julian Hedworth George Byng, 1st Viscount Byng of Vimy (11 September 1862 – 6 June 1935), was a British Army officer who served as Governor General of Canada, the 12th since the Canadian Confederation.\n\nKnown to friends as \"Bungo\", Byng was born to a noble family at Wrotham Park in Hertfordshire, England and educated at Eton College, along with his brothers. Upon graduation, he received a commission as a militia officer and saw service in Egypt and Sudan before enrolling in the Staff College, Camberley. There, he befriended individuals who would be his contemporaries when he attained senior rank in France. Following distinguished service during the First World War—specifically, with the British Expeditionary Force in France, in the Battle of Gallipoli, as commander of the Canadian Corps at Vimy Ridge, and as commander of the British Third Army—Byng was elevated to the peerage in 1919.\n\nIn 1921, King George V, on the recommendation of Prime Minister David Lloyd George, appointed him to replace Victor Cavendish, 9th Duke of Devonshire as Canada's governor general, a post he occupied until Freeman Freeman-Thomas, 1st Viscount Willingdon succeeded him in 1926."
     },
     {
       "id": "09-11-1857-27024b2f",
@@ -1445,7 +1573,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "The Nauvoo Legion was a state-authorized militia of Nauvoo, Illinois, United States from February 4, 1841, until January 29, 1845. Its main function was the defense of Nauvoo and surrounding Latter Day Saint settlements, but it was also occasionally used as local law enforcement and paraded at ceremonies such as the laying of the cornerstone for the Nauvoo Temple. The Nauvoo Legion was unique among contemporary militias for its chain of command structure, its expanded functions of the court martial, and for operating at a city level.\n\nThe Legion's presence was a significant factor in tensions between Nauvoo and its neighbors. The militia received criticism for its loyalty to Joseph Smith, founder of the Latter Day Saint movement and mayor of Nauvoo. In 1843, Legion members controversially helped Smith avoid extradition into Missouri. In 1844, Joseph Smith ordered the Nauvoo Legion to destroy the Nauvoo Expositor newspaper. Smith was charged with inciting a riot and placed in Carthage Jail where he was killed by a mob.\n\nIn 1845 the Legion lost its official sanction as an arm of the Illinois militia, though activities continued under command of Brigham Young until the expulsion of the Latter-day Saints from the state. The final conflict in Illinois involving remaining Legion members occurred in September 1846."
     },
     {
       "id": "09-11-1851-4dfd73ba",
@@ -1466,7 +1596,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "The Christiana Resistance, also known as Christiana incident, or Christiana riot, was the successful armed resistance by free Black people and escaped slaves to a raid led by a federal marshal to recover four escaped slaves owned by Edward Gorsuch of Maryland. The raid took place in the early morning of September 11, 1851, at the house in Christiana, Pennsylvania, of William Parker, himself an escaped slave. This took place after the federal Fugitive Slave Act of 1850 increased penalties for assisting escaped slaves and required state government officials, even in free states such as Pennsylvania, to assist in the recapture of slaves.\n\nThe confrontation resulted in an exchange of gunfire, the death of Edward Gorsuch, and the dispersal of the raiders. In the aftermath, many of the Black people involved quickly traveled to the safety of Canada. In total, 41 people, Black and White, were indicted by the federal government for treason. Castner Hanway, a white man from Christiana, was the first to be tried, beginning in November 1851. After only 15 minutes of deliberation by the jury, he was acquitted, and charges against the remaining defendants were dropped. The issue became a national lightning rod and aroused strong sectional sentiment. It was one of many events leading to the American Civil War."
     },
     {
       "id": "09-11-1851-a994021c",
@@ -1487,7 +1619,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Sylvester Graham (July 5, 1794 – September 11, 1851) was an American Presbyterian minister and dietary reformer. He was known for his emphasis on vegetarianism, the temperance movement, and eating whole-grain bread. His preaching inspired the graham flour, graham bread, and graham cracker products. Graham is often referred to as the \"Father of Vegetarianism\" in the United States of America. Graham's lectures caused riots on multiple occasions."
     },
     {
       "id": "09-11-1846-1d266e2e",
@@ -1508,7 +1642,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "José Núñez de Cáceres y Albor (March 14, 1772 – September 11, 1846) was a Dominican revolutionary and writer. Known for being the leader of the first Dominican independence movement against Spain in 1821, his actions preceded the Dominican War of Independence.\n\nBefore its independence, while Spain exercised a perfunctory rule over the east side of Hispaniola, Núñez de Cáceres pioneered the use of literature as a weapon for social protest and anti-colonial politics. He was also the first Dominican fabulist and one of the first criollo storytellers in Spanish America. Many of his works appeared in his own satirical newspaper, El Duende, the second newspaper created in Santo Domingo. He was only president of the short-lived Republic of Spanish Haiti, which existed from December 1, 1821, to February 9, 1822. This period was known as the ephemeral independence because it quickly ended with the Haitian Military Occupation of Santo Domingo."
     },
     {
       "id": "09-11-1836-73a720cb",
@@ -1529,7 +1665,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "The Riograndense Republic, often called the Piratini Republic (Portuguese: República Rio-Grandense or República do Piratini), was a de facto state that seceded from the Empire of Brazil and roughly coincided with the present state of Rio Grande do Sul. It was proclaimed on 11 September 1836 by general Antônio de Sousa Neto as a direct consequence of the victory obtained by gaúcho oligarchic forces at the Battle of Seival (1836) during the Ragamuffin War (1835–1845). It had a constitution adopted in 1843 and was recognised only by the United Kingdom, France, and Uruguay.\n\nIn 1839, the Riograndense Republic formed a confederation with the short-lived Juliana Republic (Portuguese: República Juliana) which proclaimed its independence in the same year. November 1839, however, saw the war result in the defeat and disappearance of the Juliana Republic. The Riograndense Republic had five capitals during its nearly nine years of existence: the cities of Piratini (for which it is often called Piratini Republic), Alegrete, Caçapava do Sul (official capitals), Bagé (for only two weeks), and São Borja. The war between the Gaúchos and the Brazilian Empire was ended by the Ponche Verde Treaty."
     },
     {
       "id": "09-11-1836-266ee3cb",
@@ -1550,7 +1688,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Fitz Hugh Ludlow, sometimes seen as Fitzhugh Ludlow (September 11, 1836 – September 12, 1870), was an American author, journalist, and explorer; best known for his autobiographical book The Hasheesh Eater (1857).\n\nLudlow also wrote about his travels across America on the overland stage to San Francisco, Yosemite and the forests of California and Oregon in his second book, The Heart of the Continent. An appendix to it provides his impressions of the recently founded Mormon settlement in Utah.\n\nHe was also the author of many works of short fiction, essays, science reporting and art criticism. He devoted many of the last years of his life to attempts to improve the treatment of opiate addicts, becoming a pioneer in both progressive approaches dealing with addiction and the public portrayal of its sufferers. Though of modest means, he was imprudently generous in aiding those unable to cope with drug-induced life struggles."
     },
     {
       "id": "09-11-1829-5b1bb2be",
@@ -1571,7 +1711,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Isidro Plácido Del Rosario Barrada y Valdés (Puerto de la Cruz, Tenerife, 6 October 1782 – Marseille, France, 14 August 1835) was a Spanish general sent to Mexico in 1829, eight years after Mexican independence in an ultimately unsuccessful attempt to reconquer the country for the Spanish Crown."
     },
     {
       "id": "09-11-1825-f07776f3",
@@ -1592,7 +1734,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Eduard Hanslick (11 September 1825 – 6 August 1904) was an Austrian music critic, aesthetician and historian. Among the leading critics of his time, he was the chief music critic of the Neue Freie Presse from 1864 until the end of his life. His best known work, the 1854 treatise Vom Musikalisch-Schönen (On the Musically Beautiful), was a landmark in the aesthetics of music and outlines much of his artistic and philosophical beliefs on music.\n\nHanslick was a conservative critic and championed absolute music over programmatic music for much of his career. As such, he sided with and promoted the faction of Robert Schumann and Johannes Brahms in the so-called \"War of the Romantics\", often deriding the works of composers such as Franz Liszt and Richard Wagner."
     },
     {
       "id": "09-11-1816-bea8fe0b",
@@ -1613,7 +1757,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Carl Zeiss (11 September 1816 – 3 December 1888) was a German scientific instrument maker, optician and businessman. In 1846 he founded his workshop, which is still in business as Zeiss. Zeiss gathered a group of gifted practical and theoretical opticians and glass makers to reshape most aspects of optical instrument production. His collaboration with Ernst Abbe revolutionized optical theory and practical design of microscopes. Their quest to extend these advances brought Otto Schott into the enterprises to revolutionize optical glass manufacture. The firm of Carl Zeiss grew to one of the largest and most respected optical firms in the world."
     },
     {
       "id": "09-11-1803-2660c133",
@@ -1634,7 +1780,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "The Battle of Delhi (also known as the Battle of Patparganj) was fought on 11 September 1803 near Delhi during the Second Anglo-Maratha War. It was fought between a British force of 4,500 troops under General Gerard Lake and a Maratha army of 19,000 men commanded by Daulat Rao Scindia. The British were victorious, defeating Scindia's army and inflicting around 3,000 casualties while suffering less than 500."
     },
     {
       "id": "09-11-1800-3da9ffa0",
@@ -1655,7 +1803,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Daniel Stevens Dickinson (September 11, 1800 – April 12, 1866) was an American politician and lawyer, most notable as a United States senator from 1844 to 1851."
     },
     {
       "id": "09-11-1792-5c132e77",
@@ -1676,7 +1826,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The Hope Diamond is a 45.52-carat (9.104 g; 0.3211 oz) blue diamond that has been famed for its great size and blue-violet color since the 17th century. It was extracted in the 17th century from the Kollur Mine in Andhra Pradesh, India. The gemstone's exceptional size has revealed new information about the formation of diamonds.\n\nThe Hope Diamond's recorded history begins in 1666, when the French gem merchant Jean-Baptiste Tavernier purchased the raw Golconda stone in India. After cutting the gem and renaming it \"the French Blue\" (French: le Bleu de France), Tavernier sold it to King Louis XIV of France in 1668. It was stolen in 1792, re-cut by persons unknown, and recovered after a lapse of years, appearing under the Hope name in an 1839 gem catalogue from the Hope banking family.\n\nThe Hope Diamond's last private owner was the American jeweler Harry Winston, who bought it in 1949 from the estate of the mining heiress and socialite Evalyn Walsh McLean. After exhibiting the diamond on tour for several years, Winston set it in a necklace and donated it in 1958 to the Smithsonian Institution's National Museum of Natural History in Washington, D.C., where it remains on permanent exhibition."
     },
     {
       "id": "09-11-1780-6bcd452d",
@@ -1697,7 +1849,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "09-11-1777-246a8364",
@@ -1718,7 +1872,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "The Battle of Brandywine, also known as the Battle of Brandywine Creek, was fought between the American Continental Army of General George Washington and the British Army of General Sir William Howe on September 11, 1777, as part of the American Revolutionary War (1775–1783). The forces met near Chadds Ford, Pennsylvania. More troops fought at Brandywine than at any other battle of the American Revolution. It was also the second longest single-day battle of the war, after the Battle of Monmouth, with continuous fighting for 11 hours. As Howe moved to take Philadelphia, then the American capital, the British forces routed the Continental Army and forced them to withdraw, first, to the City of Chester, Pennsylvania, and then northeast toward Philadelphia.\n\nHowe's army departed from Sandy Hook, New Jersey, across New York Bay from the occupied town of New York City on the southern tip of Manhattan Island, on July 23, 1777, and landed near present-day Elkton, Maryland, at the point of the \"Head of Elk\" by the Elk River at the northern end of the Chesapeake Bay. Marching north, the British Army brushed aside American light forces in a few skirmishes. General Washington offered battle with his army posted behind Brandywine Creek, off the Christina River."
     },
     {
       "id": "09-11-1776-ce4e077f",
@@ -1739,7 +1895,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "The Staten Island Peace Conference was a brief informal diplomatic conference held between representatives of the British Crown and the United States in the hope of bringing an end to the American Revolutionary War. The conference took place on September 11, 1776, a few days after British forces captured Long Island and less than three months after the United States Declaration of Independence. The conference was held at Billop Manor, the Staten Island residence of Loyalist Christopher Billop. The participants were British Vice-Admiral of the White Richard Howe, Viscount Howe and members of the Second Continental Congress John Adams, Benjamin Franklin, and Edward Rutledge.\n\nUpon being placed in command of British naval forces in North America, Howe had sought authority to resolve the conflict peacefully. However, his power to negotiate was by design extremely limited, which left the Congressional delegation pessimistic over a summary resolution. The American delegates insisted on recognition of their recently declared independence, which Howe was unable to grant. After just three hours, the delegates retired, and the British resumed their ultimately successful campaign to capture New York City."
     },
     {
       "id": "09-11-1775-b4b39d46",
@@ -1760,7 +1918,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "09-11-1714-3b048664",
@@ -1781,7 +1941,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "The siege of Barcelona was a 13-month battle at the end of the War of Spanish Succession, which pitted Archduke Charles of Austria (backed by Great Britain and the Netherlands, i.e. the Grand Alliance) against Philip V of Spain, backed by France in a contest for the Spanish crown. The capitulation of Barcelona represented the fall of the last pro-Habsburg stronghold in the Iberian Peninsula, as well as the end of the independent political status (within the framework of a composite monarchy) of the Principality of Catalonia."
     },
     {
       "id": "09-11-1708-aafe4717",
@@ -1802,7 +1964,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Charles XII, also known as Carolus Rex (from Latin: lit. 'King Charles') or Carl XII (Swedish: Karl XII; 17 June 1682 – 30 November 1718 O.S.), was King of Sweden from 1697 to 1718. He belonged to the House of Palatinate-Zweibrücken, a branch line of the House of Wittelsbach. Charles was the only surviving son of Charles XI and Ulrika Eleonora the Elder. He assumed power, after a seven-month caretaker government, at the age of fifteen.\n\nIn 1700, a triple alliance of Denmark–Norway, Saxony–Poland–Lithuania and Russia launched a threefold attack on the Swedish protectorate of Holstein-Gottorp and provinces of Livonia and Ingria, aiming to take advantage of the Swedish Empire being unaligned and ruled by a young and inexperienced king, thus initiating the Great Northern War. Leading the Swedish army against the alliance, Charles won multiple victories despite being significantly outnumbered. A major victory over a much larger Russian army in 1700, at the Battle of Narva, compelled Peter the Great to sue for peace, an offer that Charles subsequently rejected. By 1706, Charles, now 24 years old, had forced all of his foes into submission. That year, Swedish forces under general Carl Gustav Rehnskiöld won a decisive victory over a combined army of Saxony and Russia at the Battle of Fraustadt. Russia was now the sole remaining hostile power."
     },
     {
       "id": "09-11-1697-fe0579c7",
@@ -1823,7 +1987,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "The Battle of Zenta, also known as the Battle of Senta, took place on 11 September 1697 near Zenta, in the Kingdom of Hungary, then under Ottoman occupation (present-day Serbia). It was a decisive engagement of the Great Turkish War, fought between the forces of the Ottoman Empire and the Holy League. The battle resulted in a significant Ottoman defeat against a numerically inferior Habsburg force acting on behalf of Leopold I, Holy Roman Emperor.\n\nIn 1697, the Ottoman Empire launched a renewed campaign to reclaim Hungary, with Sultan Mustafa II personally leading the invasion force. While the Ottoman army was in the process of crossing the Tisza River near Zenta, it was engaged in a surprise attack by Habsburg Imperial forces commanded by Prince Eugene of Savoy. Exploiting the Ottomans' vulnerable position mid-crossing, the Habsburg army inflicted heavy casualties, including the death of the Grand Vizier, while dispersing the remaining Ottoman troops. The victors also captured the Ottoman treasury and symbolic regalia, including the Seal of the Empire, an unprecedented event in Ottoman military history. In contrast, the Holy League sustained minimal losses.\n\nThe immediate aftermath of the battle saw the Ottoman Empire lose control of the Banat, while Eugene of Savoy advanced further by conducting raids into Ottoman Bosnia."
     },
     {
       "id": "09-11-1683-c9b784d9",
@@ -1844,7 +2010,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "The Polish hussars, alternatively known as the winged hussars, were an elite heavy cavalry formation active in Poland and in the Polish–Lithuanian Commonwealth from 1503 to 1702. Their epithet is derived from large rear wings, which were intended to demoralize the enemy during a charge. The hussars ranked as the elite of Polish cavalry until their official disbanding in 1776.\n\nThe hussar dress was ostentatious and comprised plated body armour (cuirass, spaulders, bevors, and arm bracers) adorned by gold ornaments, a burgonet or lobster-tailed pot helmet and jackboots as well as versatile weaponry such as lances, long thrusting swords, sabres, pistols, carbines, maces, hatchets, war hammers, and horseman's picks. It was customary to maintain a red-and-white colour scheme, and to be girded with tanned animal hide. The wings were traditionally assembled from the feathers of raptors, and the angel-like frame was fastened onto the armour or saddle.\n\nThe early hussars were light cavalry units of exiled mixed mainly warriors from balkan and Hungary who came to Poland from Hungary as mercenaries in the early 16th century. Following the reforms of King Stephen Báthory (r. 1576–1586), the Polish military officially adopted the unit and transformed it into heavy shock cavalry, with troops recruited from the Polish nobility."
     },
     {
       "id": "09-11-1611-fe592b64",
@@ -1865,7 +2033,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Henri de La Tour d'Auvergne, vicomte de Turenne (11 September 1611 – 27 July 1675), commonly known as Turenne, was a French general and one of only six marshals to have been promoted Marshal General of France. The most illustrious member of the La Tour d'Auvergne family, his military exploits over his five-decade career earned him a reputation as one of the greatest military commanders in history.\n\nBorn to a Huguenot family, the son of a Marshal of France, he was introduced to the art of war at a young age. He first served as a volunteer in the Dutch States Army under the orders of his maternal uncles Maurice of Nassau and Frederick Henry before pursuing his career in the service of France, where his noble origins and proven qualities soon saw him rise to the top of the military hierarchy. He rose to prominence during the Thirty Years' War by capturing the fortress of Breisach in 1638. Promoted Marshal of France in 1643, he struck against Bavaria the following year, defeating the Bavarian army in three years of campaigning and forcing the Elector of Bavaria to make peace. The Elector soon broke the treaty and in 1648 Turenne invaded again with Swedish support, subduing the Imperial army at Zusmarshausen and pacifying Bavaria."
     },
     {
       "id": "09-11-1541-ddfcf536",
@@ -1886,7 +2056,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Santiago (SAN-tee-AH-goh, US also SAHN-), also known as Santiago de Chile, is the capital and largest city of Chile and one of the largest cities in the Americas. Located in the Chilean Central Valley within the Santiago Basin, between the Andes to the east and the Chilean Coastal Range to the west, it anchors the Santiago Metropolitan Region and its conurbation of Greater Santiago, which comprises more than forty communes and concentrates over a third of the national population and around 45% of Chile's GDP. Most of the city lies between 500 and 650 meters (1,640 and 2,130 ft) above sea level, with recent urban growth extending into the Andean foothills.\n\nThe basin that Santiago occupies has been inhabited since at least the 10th millennium BC, with early agricultural villages established along the Mapocho River and later incorporated into the Inca sphere of influence. During the Spanish invasion of the Americas, conquistador Pedro de Valdivia founded the colonial city of Santiago del Nuevo Extremo on 12 February 1541, laying out a grid plan around the Plaza Mayor (now Plaza de Armas). Despite early food shortages, Indigenous attacks, floods, and devastating earthquakes—notably in 1647—the city consolidated as the capital of the Captaincy General of Chile."
     },
     {
       "id": "09-11-1297-85472444",
@@ -1907,7 +2079,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "The First War of Scottish Independence was the first of a series of different wars between the Kingdom of England and the Kingdom of Scotland. It lasted from the English invasion of Scotland in 1296 until the de jure restoration of Scottish independence with the Treaty of Edinburgh–Northampton in 1328. De facto independence was established in 1314 AD following an English defeat at the Battle of Bannockburn. The wars were caused by the attempts of the English kings to seize territory by claiming sovereignty over Scotland, while the Scots fought to keep both English rule and authority out of Scotland.\n\nThe First War of Scottish Independence should not be viewed in isolation from the Gascon War and Franco-Flemish War since Philip IV of France and Edward I of England sought allies in Scotland and Flanders as part of their initial conflict. John Balliol of Scotland allied himself with Philip IV of France in 1295 (the Auld Alliance) while Guy, Count of Flanders allied himself with Edward I of England."
     },
     {
       "id": "09-11-1275-e10e64a8",
@@ -1928,7 +2102,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "On 11 September 1275, an earthquake struck the south of Great Britain. The epicentre is unknown, although it may have been in the Portsmouth/Chichester area on the south coast of England or in Glamorgan, Wales. The earthquake is known for causing the destruction of St Michael's Church on Glastonbury Tor in Somerset."
     },
     {
       "id": "09-11-1185-69be90b5",
@@ -1949,7 +2125,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Isaac II Komnenos Angelos or Angelus (Greek: Ἰσαάκιος Κομνηνός Ἄγγελος, romanized: Isaákios Komnēnós Ángelos; September 1156 – 28 January 1204) was Byzantine Emperor from 1185 to 1195, and co-Emperor with his son Alexios IV Angelos from 1203 to 1204. In an 1185 revolt against the Emperor Andronikos Komnenos, Isaac seized power and rose to the Byzantine throne, establishing the Angelos family as the new imperial dynasty.\n\nBorn into a powerful family related to the Comneni, he possessed a certain legitimacy to hold imperial power and relied on various groups within the Byzantine aristocracy to consolidate his authority. Nevertheless, he was immediately confronted with the significant challenges facing the Byzantine Empire at the time. Indeed, revolts and secessions multiplied on several fronts, in addition to external threats such as the Normans, whom he struggled to repel upon his accession to the throne. Forced to replenish the Empire's coffers, he increased taxes and provoked a serious rebellion by the Bulgarians and Wallachians, which led to the creation of the Second Bulgarian Empire, while he was unable to bring Cyprus back under imperial control."
     },
     {
       "id": "09-11-911-55bfb38f",
@@ -1970,7 +2148,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "911 (CMXI) was a common year starting on Tuesday of the Julian calendar."
     },
     {
       "id": "09-11-9-c69c497d",
@@ -1991,7 +2171,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "The 0s began on January 1, AD 1 and ended on December 31, AD 9, covering the first nine years of the Common Era.\n\nIn Europe, the 0s saw the continuation of conflict between the Roman Empire and Germanic tribes in the Early Imperial campaigns in Germania. Vinicius, Tiberius and Varus led Roman forces in multiple punitive campaigns, before sustaining a major defeat at the hands of Arminius in the Battle of the Teutoburg Forest. Concurrently, the Roman Empire fought the Bellum Batonianum against a rebelling alliance of native peoples led by Bato the Daesitiate in Illyricum, which was suppressed in AD 9. A conflict also took place in Korea, where Daeso, King of Dongbuyeo invaded Goguryeo with a 50,000-man army in AD 6. He was forced to retreat when heavy snow began to fall, stopping the conflict until the next decade. In China, the last ruler of the Chinese Western Han dynasty (Ruzi Ying) was deposed, allowing Wang Mang to establish the Xin dynasty.\n\nLiterary works from the 0s include works from the ancient Roman poet Ovid: the Ars Amatoria, an instructional elegy series in three books, Metamorphoses, a poem which chronicles the history of the world from its creation to the deification of Julius Caesar within a loose mythico-historical framework, and Ibis, a curse poem written during his years in exile across the Black Sea for an offense against Augustus."
     },
     {
       "id": "09-11-0-c100f13e",
@@ -2011,7 +2193,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "The Days of Military Honour (Russian: Дни воинской славы, dni voinskoy slavy) are special memorable dates in the Russian Armed Forces dedicated to the most outstanding victories won by Russia. Some of these dates are state holidays but the majority of them are celebrated purely in the armed forces, while 7 November is marked by parades in Moscow and Samara."
     },
     {
       "id": "09-11-0-720e43e8",
@@ -2031,7 +2215,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "09-11-0-a73646ff",
@@ -2051,7 +2237,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Muhammad Ali Jinnah (born Mahomedali Jinnahbhai; 25 December 1876 – 11 September 1948) was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and then as the first Governor-General of Pakistan until his death a year later in 1948.\n\nBorn at Wazir Mansion in Karachi, Jinnah was trained as a barrister at Lincoln's Inn in London, England. Upon his return to India, he enrolled at the Bombay High Court, and took an interest in national politics, which eventually replaced his legal practice. Jinnah rose to prominence in the Indian National Congress in the first two decades of the 20th century. In these early years of his political career, Jinnah advocated for Hindu–Muslim unity, helping to shape the 1916 Lucknow Pact between the Congress and the All-India Muslim League, in which Jinnah had also become prominent. Jinnah became a key leader in the All-India Home Rule League, and proposed a fourteen-point constitutional reform plan to safeguard the political rights of Muslims in the Indian subcontinent. In 1920, however, Jinnah resigned from the Congress when it agreed to follow a campaign of satyagraha, which he regarded as political anarchy."
     },
     {
       "id": "09-11-0-e4ecf8de",
@@ -2071,7 +2259,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "U.S. law provides for the declaration of selected public observances by the president of the United States as designated by Congress or by the discretion of the president. Generally the president will provide a statement about the purpose and significance of the observance, and call on the people of the United States to observe the day \"with appropriate ceremonies and activities\". These events are typically to honor or commemorate a public issue or social cause, ethnic group, historic event or noted individual. However, (with several exceptions) there is no requirement that government or business close on these days, and many members of the general public may not be aware that such holidays even exist. Holidays proclaimed in this way may be considered a U.S. \"national observance\", but it would be improper to refer to them as \"federal holidays\". Many of these observances designated by Congress are authorized under permanent law under Title 36, U.S. Code, in which cases the president is under obligation to issue an annual proclamation.\n\nIn addition to annual commemorative events, the president may proclaim a day or period designated for mourning or prayer after the death of noted officials including U.S. presidents and chief justices of the United States or after major tragic events or disasters with serious casualties."
     },
     {
       "id": "09-11-0-120b3987",
@@ -2091,7 +2281,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Enkutatash (Amharic: እንቁጣጣሽ) is the name given to the Ethiopian New Year, a holiday celebrated to usher in the new year in Ethiopia. It is celebrated on Meskerem 1 in Ethiopian calendar (which corresponds to September 11 in Gregorian calendar or falls on September 12 on each leap year)."
     },
     {
       "id": "09-11-0-f6d06a11",
@@ -2111,7 +2303,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "The National Day of Catalonia, also known as the Diada, is a day-long festival in Catalonia and one of its official national symbols, celebrated annually on 11 September. It is one of the public holidays in Catalonia.\n\nIt commemorates Catalan last stand at the siege and fall of Barcelona at the end of the War of the Spanish Succession in 1714 and the subsequent repression and loss of the Principality of Catalonia's institutions, legal system and, thus, its separate state status."
     },
     {
       "id": "09-11-0-6752d800",
@@ -2131,7 +2325,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Nayrouz (Arabic: النيروز, Coptic: ⲡⲓⲭⲗⲟⲙ ⲛ̀ⲧⲉ ϯⲣⲟⲙⲡⲓ, lit. 'the crown of the year') is a feast when martyrs and confessors are commemorated within the Coptic Orthodox Church. Celebrated on September 11, the day is both the start of the Coptic new year and its first month, Thout. Nayrouz is also commemorated by Ethiopian Christians who also call it Enkutatash. Children wear new clothes and give bouquets of flowers to people.\n\nDespite having religious connotations and being mainly celebrated by the Coptic Christian community today, the festival used to be much more widespread and celebrated by both Christian and Muslim Egyptians. However, due to repressions by the central government, it lost much of its significance as a popular festival. When it was popular, Muslim scholars such as Ibn Taymiyya and Ibn al-Hajj al-Abdari urged Muslim laity to not participate in Coptic festivals, especially this one. Ibn Taymiyya laid out a discussion of rituals, time, and place and stated none should be imitated."
     },
     {
       "id": "09-11-0-d779097b",
@@ -2151,7 +2347,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "The September 11 National Day of Service and Remembrance or 9/11 Day is a federally-recognized National Day of Service that happens in the United States on the anniversary of the September 11, 2001 terrorist attacks. Originally founded by the 9/11 nonprofit 9/11 Day, the September 11 National Day of Service and Remembrance later became federally recognized and authorized as a Day of Service under passage of the Edward M. Kennedy Serve America Act, which was adopted on a bipartisan basis by the U.S. Congress in 2009. Later that year, President Barack Obama amended the Patriot Day Presidential Proclamation, first established by President George W. Bush, officially designating September 11 as a National Day of Service and Remembrance. Surveys conducted by 9/11 Day claim that approximately 35 million Americans observe 9/11 Day by engaging in some form of charitable service, making 9/11 Day the largest annual day of charitable service in the United States. The September 11 National Day of Service and Remembrance and Martin Luther King, Jr.'s birthday, are the only Days of Service officially recognized and established under federal law and Presidential Proclamation."
     },
     {
       "id": "09-11-0-4fe0ae55",
@@ -2171,7 +2369,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Teachers' Day is a special day for the appreciation of teachers. It may include celebrations to honor them for their special contributions in a particular field area, or the community tone in education. This is one of the most celebrated days and the primary reason why countries celebrate this day on different dates, unlike many other International Days. For example, Argentina has commemorated Domingo Faustino Sarmiento's death on 11 September as Teachers' Day since 1915. In India, the birthday of the second president Sarvepalli Radhakrishnan, 5 September, is celebrated as Teachers' Day since 1962.\n\nMany countries celebrate their Teachers' Day on 5 October in conjunction with World Teachers' Day, which was established by UNESCO in 1994."
     }
   ]
 }

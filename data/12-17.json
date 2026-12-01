@@ -1,7 +1,7 @@
 {
   "date": "12-17",
   "display_date": "December 17",
-  "last_updated": "2026-11-24T11:20:42Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -139,7 +139,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12
     },
     {
       "id": "12-17-2014-f2920fcd",
@@ -160,7 +161,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64
     },
     {
       "id": "12-17-2014-f72464bf",
@@ -181,7 +183,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10
     },
     {
       "id": "12-17-2012-8ac72841",
@@ -202,7 +205,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Laurier L. LaPierre (21 November 1929 – 16 December 2012) was a Canadian Senator, professor, broadcaster, journalist and author. He was a member of the Liberal Party of Canada.\n\nFluently bilingual, LaPierre was best known for having been co-host with Patrick Watson of the CBC's influential public affairs show This Hour Has Seven Days in the 1960s. After the show's much publicized cancellation, LaPierre moved to politics as a \"star candidate\" for the New Democratic Party in the 1968 federal election. The party was hoping that he would help achieve an electoral breakthrough in Quebec, but he came second in the riding of Lachine with 19.5% of the vote.\n\nHe returned to teaching, broadcasting and writing until his appointment to the Senate in June 2001. As a member of the Liberal caucus, LaPierre was an outspoken supporter of Jean Chrétien against supporters of rival Paul Martin."
     },
     {
       "id": "12-17-2011-efcddbfd",
@@ -218,7 +223,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-17-2011-ca6aa991",
@@ -239,7 +245,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Kim Jong Il (16 February 1941 – 17 December 2011) was a North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011. Posthumously, Kim Jong Il was declared an eternal leader of the Workers' Party of Korea (WPK).\n\nKim was born in the far eastern region of the Soviet Union and moved to Pyongyang in 1945 following the end of Japanese rule. He joined the WPK in 1961 and rose through its ranks, joining the Propaganda and Agitation Department (PAD) in 1966. He was responsible for investigations following the Kapsan faction incident in 1967, and played a key role in the development of the Juche ideology, North Korean cult of personality and the Monolithic Ideological System. He became PAD director in 1973, and took an increasingly prominent role. He was formally designated as Kim Il Sung's successor in 1980 at the 6th Congress of the Workers' Party of Korea. Kim succeeded his father following his death in 1994. Kim was the General Secretary of the WPK, Member of WPK Presidium, Chairman of the WPK Central Military Commission, Chairman of the National Defence Commission (NDC) of North Korea and the Supreme Commander of the Korean People's Army (KPA), the fourth-largest standing army in the world.\n\nLike his father, Kim ruled North Korea as a repressive and totalitarian dictatorship."
     },
     {
       "id": "12-17-2010-337df357",
@@ -260,7 +268,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Arab Spring (Arabic: الربيع العربي, romanized: ar-rabīʻ al-ʻarabī) was a series of pro-democracy anti-government protests, uprisings, and armed rebellions that spread across much of the Arab world in the early 2010s. It began in Tunisia in response to the death of Mohamed Bouazizi by self-immolation. From Tunisia, the protests initially spread to five other countries: Libya, Egypt, Yemen, Syria and Bahrain. The rulers deposed include: Zine El Abidine Ben Ali of Tunisia, Muammar Gaddafi of Libya, and Hosni Mubarak of Egypt, all in 2011; and Ali Abdullah Saleh of Yemen in 2012. Major uprisings and social violence occurred, including riots, civil wars, or insurgencies. Sustained street demonstrations took place in Morocco, Iraq, Algeria, Lebanon, Jordan, Kuwait, Oman and Sudan. Minor protests took place in Djibouti, Mauritania, Palestine, Saudi Arabia and the Western Sahara. A major slogan of the demonstrators in the Arab world is ash-shaʻb yurīd isqāṭ an-niẓām! (Arabic: الشعب يريد إسقاط النظام, lit. 'the people want to bring down the regime').\n\nThe wave of initial revolutions and protests faded by mid- to late 2012, as many Arab Spring demonstrations were met with violent responses from authorities, pro-government militias, counterdemonstrators, and militaries. These attacks were answered with violence from protesters in some cases."
     },
     {
       "id": "12-17-2009-83f0c966",
@@ -276,7 +286,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11
     },
     {
       "id": "12-17-2008-050c6372",
@@ -297,7 +308,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16
     },
     {
       "id": "12-17-2003-426f3ed3",
@@ -318,7 +330,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18
     },
     {
       "id": "12-17-2003-56dd6bc5",
@@ -339,7 +352,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66
     },
     {
       "id": "12-17-2003-ee9474fb",
@@ -355,7 +369,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67
     },
     {
       "id": "12-17-2002-7598303e",
@@ -376,7 +391,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The Second Congo War, also known as Africa's World War or the Great War of Africa, was a major conflict that began on 2 August 1998 in the Democratic Republic of the Congo (DRC), just over a year after the First Congo War. The war initially erupted when Congolese president Laurent-Désiré Kabila turned against his former allies from Rwanda and Uganda, who had helped him seize power. The conflict expanded as Kabila rallied a coalition of other countries to his defense. The war drew in nine African nations and approximately 25 armed groups, making it one of the largest wars in African history.\n\nAmid rumors of a Rwandan-backed coup plot against Kabila, he ordered all Rwandan troops to leave the country on 27 July 1998. Banyamulenge Congolese Tutsi soldiers, feeling threatened by the move, declared a rebellion against Kabila on 2 August, which received Ugandan and Rwandan backing. During August, Rwandan troops and Congolese defectors made an attempt to seize Kinshasa and overthrow Kabila. It was stopped by the intervention of Zimbabwean and Angolan troops, and by the Kabila government's ethnic incitement campaign that pitted Kinshasans against Tutsis. The attackers then fought their way to UNITA territory in northeast Angola, from where they flew back to Rwanda.\n\nHaving failed in the air assault against Kinshasa, Rwanda turned to a conventional strategy."
     },
     {
       "id": "12-17-2002-6a11289f",
@@ -392,7 +409,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Deshamanya Kanapathipillai William \"Bill\" Devanayagam (26 March 1910 – 17 December 2002) was a Sri Lankan Tamil lawyer, politician, government minister and Member of Parliament."
     },
     {
       "id": "12-17-1999-b64500d9",
@@ -413,7 +432,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71
     },
     {
       "id": "12-17-1997-d20e3be5",
@@ -429,7 +449,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26
     },
     {
       "id": "12-17-1997-2744b8a4",
@@ -450,7 +471,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63
     },
     {
       "id": "12-17-1989-bb0a8351",
@@ -471,7 +493,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77
     },
     {
       "id": "12-17-1989-cab8fb25",
@@ -487,7 +510,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "12-17-1989-ac0c0f00",
@@ -508,7 +532,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99
     },
     {
       "id": "12-17-1983-9fa727f7",
@@ -529,7 +554,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Provisional Irish Republican Army (Provisional IRA), officially known as the Irish Republican Army (IRA; Irish: Óglaigh na hÉireann) and informally known as the Provos, was an Irish republican paramilitary force that sought to end British rule in Northern Ireland, facilitate Irish reunification and bring about an independent socialist republic, which would encompass all of Ireland. It was the most active republican paramilitary group during the Troubles. It argued that the all-island Irish Republic continued to exist, and it saw itself as that state's army, the sole legitimate successor to the original IRA from the Irish War of Independence. It was designated a terrorist organisation in the United Kingdom and an unlawful organisation in the Republic of Ireland, both of whose authority it rejected.\n\nThe Provisional IRA emerged in December 1969, due to a split within the previous incarnation of the IRA and the broader Irish republican movement. It was initially the minority faction in the split compared to the Official IRA but became the dominant faction by 1972. The Troubles had begun shortly before when a largely Catholic, nonviolent civil rights campaign was met with violence from both Ulster loyalists and the Royal Ulster Constabulary (RUC), culminating in the August 1969 riots and deployment of British soldiers."
     },
     {
       "id": "12-17-1981-bd029cf6",
@@ -550,7 +577,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38
     },
     {
       "id": "12-17-1978-a92c9afa",
@@ -571,7 +599,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47
     },
     {
       "id": "12-17-1973-9bb3559c",
@@ -592,7 +621,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38
     },
     {
       "id": "12-17-1970-2b1f5081",
@@ -613,7 +643,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38
     },
     {
       "id": "12-17-1969-4a292718",
@@ -634,7 +665,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71
     },
     {
       "id": "12-17-1967-c6465f05",
@@ -655,7 +687,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Harold Edward Holt (born 5 August 1908; disappeared 17 December 1967) was the 17th prime minister of Australia, serving from 1966 until his disappearance and presumed death in 1967. He held office as leader of the Liberal Party of Australia and held various ministerial positions from 1949 to 1966 in the governments of Robert Menzies and Arthur Fadden.\n\nHolt was born in Sydney and moved to Melbourne in childhood, studying law at the University of Melbourne. Before entering politics, he practised law and was a lobbyist for cinema operators. He was first elected to the House of Representatives at the 1935 Fawkner by-election, aged 27, as a member of the United Australia Party (UAP). Holt was made a minister without portfolio in 1939, when his mentor Robert Menzies became prime minister. His tenure in the ministry was interrupted by a brief stint in the Australian Army, which ended when he was recalled to cabinet following the deaths of three ministers in the 1940 Canberra air disaster. The government was defeated in 1941, sending the UAP into opposition, and he joined the new Liberal Party upon its creation in 1945.\n\nWhen the Liberals came to office in 1949, Holt became a senior figure in the new government. As Minister for Immigration (1949–1956), he expanded the post-war immigration scheme and relaxed the White Australia policy for the first time."
     },
     {
       "id": "12-17-1967-5904d65f",
@@ -676,7 +710,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Harold Edward Holt (born 5 August 1908; disappeared 17 December 1967) was the 17th prime minister of Australia, serving from 1966 until his disappearance and presumed death in 1967. He held office as leader of the Liberal Party of Australia and held various ministerial positions from 1949 to 1966 in the governments of Robert Menzies and Arthur Fadden.\n\nHolt was born in Sydney and moved to Melbourne in childhood, studying law at the University of Melbourne. Before entering politics, he practised law and was a lobbyist for cinema operators. He was first elected to the House of Representatives at the 1935 Fawkner by-election, aged 27, as a member of the United Australia Party (UAP). Holt was made a minister without portfolio in 1939, when his mentor Robert Menzies became prime minister. His tenure in the ministry was interrupted by a brief stint in the Australian Army, which ended when he was recalled to cabinet following the deaths of three ministers in the 1940 Canberra air disaster. The government was defeated in 1941, sending the UAP into opposition, and he joined the new Liberal Party upon its creation in 1945.\n\nWhen the Liberals came to office in 1949, Holt became a senior figure in the new government. As Minister for Immigration (1949–1956), he expanded the post-war immigration scheme and relaxed the White Australia policy for the first time."
     },
     {
       "id": "12-17-1966-4d14b441",
@@ -697,7 +733,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19
     },
     {
       "id": "12-17-1964-e4ed441e",
@@ -718,7 +755,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Victor Franz Hess (24 June 1883 – 17 December 1964) was an Austrian–American experimental physicist who shared the 1936 Nobel Prize in Physics with Carl David Anderson for his discovery of cosmic rays."
     },
     {
       "id": "12-17-1960-d5e3ac62",
@@ -739,7 +778,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21
     },
     {
       "id": "12-17-1960-82ef10ae",
@@ -760,7 +800,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Haile Selassie I (born Tafari Makonnen or Lij Tafari; 23 July 1892 – 27 August 1975) was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia (Enderase) under Empress Zewditu between 1916 and 1930.\n\nWidely considered to be a defining figure in modern Ethiopian history, he is accorded divine importance in Rastafari, an Abrahamic religion that emerged in the 1930s. A few years before he began his reign over the Ethiopian Empire, Selassie defeated Ethiopian army commander Ras Gugsa Welle Bitul, nephew of Empress Taytu Betul, at the Battle of Anchem. He belonged to the Solomonic dynasty, founded by Emperor Yekuno Amlak in 1270.\n\nSelassie, seeking to modernise Ethiopia, introduced political and social reforms including the 1931 constitution and the abolition of slavery in 1942. He led the empire during the Second Italo-Ethiopian War, and after its defeat was exiled to the United Kingdom. When the Italian occupation of East Africa began, he traveled to Anglo-Egyptian Sudan to coordinate the Ethiopian struggle against Fascist Italy; he returned home after the East African campaign of World War II. He dissolved the Federation of Ethiopia and Eritrea, established by the United Nations General Assembly in 1950, and annexed Eritrea as one of Ethiopia's provinces, while also fighting to prevent Eritrean secession."
     },
     {
       "id": "12-17-1948-0eae0316",
@@ -781,7 +823,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39
     },
     {
       "id": "12-17-1945-8c9f4c4c",
@@ -802,7 +845,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73
     },
     {
       "id": "12-17-1944-edc15984",
@@ -823,7 +867,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93
     },
     {
       "id": "12-17-1943-48a05aee",
@@ -844,7 +889,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70
     },
     {
       "id": "12-17-1942-21c330be",
@@ -865,7 +911,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Muhammadu Buhari (17 December 1942 – 13 July 2025) was a Nigerian general and politician who ruled as military dictator of Nigeria from 1983 to 1985, and later served as the democratically elected civilian president of Nigeria from 2015 to 2023.\n\nBuhari joined the Nigerian Army fighting in the Nigerian Civil War, before advancing in subsequent military governments. Buhari earned a taciturn reputation during the presidency of Shehu Shagari due to his leading troops in the Chadian–Nigerian War. Buhari was a main figure behind the 1983 Nigerian coup d'état which led to the overthrow of the Second Republic. Although not the ringleader, Buhari became head of the military junta amid a period of deep economic crisis and widespread corruption. Citing economic mismanagement and a lack of discipline under the civilian administration, Buhari adopted a strict and austere approach to governance, with a strong emphasis on discipline, anti-corruption, and economic recovery through what became known as the War Against Indiscipline (WAI). The authoritarian political system he created is known as Buharism. Ultimately, Buhari's rigid style of governance and strained economic measures led to growing dissatisfaction within the military. On 27 August 1985, he was overthrown in a palace coup led by General Ibrahim Babangida."
     },
     {
       "id": "12-17-1940-e178bd72",
@@ -886,7 +934,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "María Elena Velasco Fragoso (17 December 1940 – 1 May 2015) was a Mexican actress, comedian, singer-songwriter and dancer. She was known for creating and portraying La India María, a comical character based on indigenous Mexican women."
     },
     {
       "id": "12-17-1940-0ebc0ab2",
@@ -902,7 +952,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33
     },
     {
       "id": "12-17-1939-d8f32b84",
@@ -923,7 +974,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "12-17-1938-95aa7367",
@@ -944,7 +997,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Otto Hahn (8 March 1879 – 28 July 1968) was a German chemist who was a pioneer in the field of radiochemistry. He is referred to as the father of nuclear chemistry and discoverer of nuclear fission, the science behind nuclear reactors and nuclear weapons. Hahn and Lise Meitner discovered isotopes of the radioactive elements radium, thorium, protactinium and uranium. He also discovered the phenomena of atomic recoil and nuclear isomerism, and pioneered rubidium–strontium dating. In 1938, Hahn, Meitner, Otto Frisch and Fritz Strassmann discovered nuclear fission, for which Hahn alone was awarded the 1944 Nobel Prize in Chemistry.\n\nA graduate of Marburg University, which awarded him a doctorate in 1901, Hahn studied under Sir William Ramsay at University College London and at McGill University in Montreal, Canada, under Ernest Rutherford, where he discovered several new radioactive isotopes. He returned to Germany in 1906; Emil Fischer let him use a former woodworking shop in the basement of the Chemical Institute at the Friedrich Wilhelm University of Berlin as a laboratory. Hahn completed his habilitation in early 1907 and became a Privatdozent. In 1912, he became head of the Radioactivity Department of the newly founded Kaiser Wilhelm Institute for Chemistry (KWIC)."
     },
     {
       "id": "12-17-1937-08be1742",
@@ -960,7 +1015,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70
     },
     {
       "id": "12-17-1935-511964b2",
@@ -981,7 +1037,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Douglas DC-3 is a propeller-driven airliner that was manufactured by the Douglas Aircraft Company. It had a lasting effect on the airline industry from the 1930s through World War II.\n\nIt was developed as a larger, improved, 14-bed sleeper version of the Douglas DC-2.\n\nIt is a low-wing metal monoplane with conventional landing gear, powered by two radial piston engines of 1,000–1,200 hp (750–890 kW). Although the DC-3s originally built for civil service had the Wright R-1820 Cyclone, later civilian DC-3s used the Pratt & Whitney R-1830 Twin Wasp engine."
     },
     {
       "id": "12-17-1935-2e6c7edb",
@@ -1002,7 +1060,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Calvin Edwin Ripken (December 17, 1935 – March 25, 1999) was an American professional baseball player, scout, coach and manager who spent 36 years in the Baltimore Orioles organization. He played in the Orioles' farm system beginning in 1957, and later served as coach and manager of the parent club, on which his sons Cal Jr. and Billy played.\n\nBorn near Aberdeen, Maryland, which he called home throughout his life, Ripken joined the Baltimore Orioles in 1957 as a minor league player. He spent the next 36 years in the organization, mainly as a coach, with only one season and seven games coming as a manager. As a manager in the minor leagues for 13 years, Ripken won 964 games, and later compiled a 68–101 record managing the Orioles. Several of his students, including Jim Palmer, Eddie Murray, and most prominently his son Cal Jr., went on to Hall of Fame careers. He was credited for helping sculpt his team's tradition of excellence known as \"The Oriole Way\"."
     },
     {
       "id": "12-17-1933-192abe4d",
@@ -1023,7 +1083,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-17-1929-109b7ef6",
@@ -1044,7 +1105,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Manuel de Oliveira Gomes da Costa (14 January 1863 – 17 December 1929) was a Portuguese army officer and politician who served as president of Portugal in 1926. He was the second president of the Ditadura Nacional.\n\nGomes da Costa had a distinguished military career in the country's colonies, from 1893 to 1915, in India, Mozambique, Angola, and São Tomé, having served under the command of Mouzinho de Albuquerque. After World War I, in which he rose to greater prominence in the command of the 1st Division of the Portuguese Expeditionary Corps, he became actively engaged in politics, in staunch opposition to the dominant Democratic Party.\n\nIn 1926, he was involved in the military and political movement that resulted in the 28 May 1926 coup d'état that inaugurated a new conservative, authoritarian regime. Following the military coup, Gomes da Costa deposed moderate José Mendes Cabeçadas, who had received executive and presidential power from the removed Prime Minister António Maria da Silva and President Bernardino Machado, briefly holding the headship of government and of state in the summer of that year, until he was himself removed by another coup, to be replaced by Óscar Carmona."
     },
     {
       "id": "12-17-1928-a70043f4",
@@ -1065,7 +1128,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Bhagat Singh (27 September 1907 – 23 March 1931) was an Indian anti-colonial revolutionary who participated in the mistaken murder of a junior British police officer in December 1928 in what was intended to be retaliation for the death of an Indian nationalist. He later took part in a largely symbolic bombing of the Central Legislative Assembly in Delhi and a hunger strike in jail, which—on the back of sympathetic coverage in Indian-owned newspapers—turned him into a household name in the Punjab region, and, after his execution at age 23, a martyr and folk hero in Northern India. Borrowing ideas from Bolshevism and anarchism, the charismatic Bhagat Singh electrified a growing militancy in India in the 1930s and prompted urgent introspection within the Indian National Congress's nonviolent, and eventually successful, campaign for India's independence.\n\nIn December 1928, Bhagat Singh and an associate, Shivaram Rajguru, both members of a small revolutionary group, the Hindustan Socialist Republican Association (also Army, or HSRA), shot dead a 21-year-old British police officer, John P. Saunders, in Lahore, Punjab, in what is today Pakistan, mistaking Saunders, who was still on probation, for the British senior police superintendent, James Scott, whom they had intended to assassinate."
     },
     {
       "id": "12-17-1928-ad28e22c",
@@ -1086,7 +1151,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4
     },
     {
       "id": "12-17-1927-c399262c",
@@ -1107,7 +1173,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42
     },
     {
       "id": "12-17-1926-5953f0a1",
@@ -1128,7 +1195,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Antanas Smetona (10 August 1874 – 9 January 1944) was a Lithuanian intellectual, journalist, and politician. He served as the first president of Lithuania from 1919 to 1920 and later as the authoritarian head of state from 1926 until the Soviet occupation of Lithuania in 1940. Referred to as the \"Leader of the Nation\" during his presidency, Smetona is recognised as one of the most important Lithuanian political figures between World War I and World War II, and a prominent ideologist of Lithuanian nationalism and the movement for national revival.\n\nBorn into a farming family in the village of Užulėnis, Kovno Governorate, Smetona exhibited a strong interest in education and Lithuanian cultural identity from an early age. He attended Palanga Progymnasium and later graduated from Jelgava Gymnasium. He pursued higher education at the Saint Petersburg Imperial University, where he studied law and became involved in nationalist and cultural movements. During this time, he contributed to the Lithuanian press, advocating for national self-determination and the preservation of Lithuanian culture under Russian imperial rule. After completing his studies, he worked as a teacher and journalist, eventually becoming one of the key intellectual leaders of the Lithuanian National Revival."
     },
     {
       "id": "12-17-1926-5af860d8",
@@ -1144,7 +1213,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63
     },
     {
       "id": "12-17-1920-64b8ad18",
@@ -1165,7 +1235,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45
     },
     {
       "id": "12-17-1918-730ce784",
@@ -1186,7 +1257,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13
     },
     {
       "id": "12-17-1917-9094ae0d",
@@ -1207,7 +1279,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Elizabeth Garrett Anderson (9 June 1836 – 17 December 1917) was an English physician and suffragist. She is known for being the first woman to qualify in Britain as a physician and surgeon and as a co-founder and dean of the London School of Medicine for Women, which was the first medical school in Britain to train women as doctors. She was the first female dean of a British medical school, the first woman in Britain to be elected to a school board and, as mayor of Aldeburgh, the first female mayor in Britain."
     },
     {
       "id": "12-17-1913-3862a5aa",
@@ -1228,7 +1302,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41
     },
     {
       "id": "12-17-1912-bed4cb03",
@@ -1244,7 +1319,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29
     },
     {
       "id": "12-17-1908-e0002728",
@@ -1265,7 +1341,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Willard Frank Libby (December 17, 1908 – September 8, 1980) was an American physical chemist noted for his role in the 1949 development of radiocarbon dating, a process which revolutionized archaeology and palaeontology. For his contributions to the team that developed this process, Libby was awarded the Nobel Prize in Chemistry in 1960.\n\nA 1931 chemistry graduate of the University of California, Berkeley, from which he received his doctorate in 1933, he studied radioactive elements and developed sensitive Geiger counters to measure weak natural and artificial radioactivity. During World War II he worked in the Manhattan Project's Substitute Alloy Materials (SAM) Laboratories at Columbia University, developing the gaseous diffusion process for uranium enrichment.\n\nAfter the war, Libby accepted a professorship at the University of Chicago's Institute for Nuclear Studies, where he developed the technique for dating organic compounds using carbon-14. He also discovered that tritium similarly could be used for dating water, and therefore wine. In 1950, he became a member of the General Advisory Committee (GAC) of the Atomic Energy Commission (AEC). He was appointed a commissioner in 1954, becoming its sole scientist."
     },
     {
       "id": "12-17-1907-8af0ba75",
@@ -1286,7 +1364,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "William Thomson, 1st Baron Kelvin (26 June 1824 – 17 December 1907) was a British mathematician, mathematical physicist and engineer.\n\nBorn in Belfast, he was the professor of Natural Philosophy at the University of Glasgow for 53 years. There he undertook significant research on the mathematical analysis of electricity, and was instrumental in the formulation of the first and second laws of thermodynamics. He contributed significantly to unifying physics, which was then in its infancy of development as an emerging academic discipline. He received the Royal Society's Copley Medal in 1883 and served as its president from 1890 to 1895. In 1892 he became the first scientist to be elevated to the House of Lords.\n\nAbsolute temperatures are stated in units of kelvin in Lord Kelvin's honour. While the existence of a coldest possible temperature, absolute zero, was known before his work, Kelvin determined its correct value as approximately −273.15 degrees Celsius or −459.67 degrees Fahrenheit. The Joule–Thomson effect is also named in his honour."
     },
     {
       "id": "12-17-1905-9fdfc657",
@@ -1302,7 +1382,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Mohammad Hidayatullah, (17 December 1905 – 18 September 1992) was an Indian jurist and statesman who served as interim President of India in 1969. He concurrently served as Chief Justice of India from 1968 to 1970 and then as Vice President of India from 1979 to 1984."
     },
     {
       "id": "12-17-1904-74b5c4d5",
@@ -1323,7 +1405,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3
     },
     {
       "id": "12-17-1903-a4392311",
@@ -1344,7 +1427,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Wright brothers, Orville Wright (August 19, 1871 – January 30, 1948) and Wilbur Wright (April 16, 1867 – May 30, 1912), were American aviation pioneers who researched, invented, built, and flew the world's first successful airplane. They made the first controlled, sustained flight of an engine-powered, heavier-than-air aircraft with the Wright Flyer on December 17, 1903, four miles (6 km) south of Kitty Hawk, North Carolina, at what is now known as Kill Devil Hills. In 1904 the Wright brothers developed the Wright Flyer II, which made longer-duration flights including the first circle, followed in 1905 by the first truly practical fixed-wing aircraft, the Wright Flyer III.\n\nThe brothers' breakthrough invention was their creation of a three-axis control system, which enabled the pilot to steer the aircraft effectively and to maintain its equilibrium. Their system of aircraft controls made fixed-wing powered flight possible and remains standard on airplanes of all kinds. Their first U.S. patent, written in March 1903, before their first flight at Kitty Hawk, did not claim invention of a flying machine, but rather a system of aerodynamic control that manipulated a flying machine's surfaces. From the beginning of their aeronautical work, Wilbur and Orville focused on developing a reliable method of pilot control as the key to solving \"the flying problem\"."
     },
     {
       "id": "12-17-1903-c71af7b3",
@@ -1365,7 +1450,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Erskine Preston Caldwell (December 17, 1903 – April 11, 1987) was an American novelist and short story writer. His writings about poverty, racism and social problems in his native Southern United States, in novels such as Tobacco Road (1932) and God's Little Acre (1933), won him critical acclaim.\n\nWith cumulative sales of 10 million and 14 million copies, respectively, Tobacco Road and God's Little Acre rank as two of the best-selling American novels of all time, with the former being adapted into a 1933 play that set a Broadway record for consecutive performances, since surpassed."
     },
     {
       "id": "12-17-1900-97ad101c",
@@ -1386,7 +1473,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48
     },
     {
       "id": "12-17-1896-63e5d050",
@@ -1407,7 +1495,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Pittsburgh (PITS-burg) is a city in Allegheny County, Pennsylvania, United States, and its county seat. Located in southwestern Pennsylvania where the Allegheny and Monongahela Rivers meet to form the Ohio River, it had a population of 302,971 at the 2020 census, making it the second-most populous city in Pennsylvania after Philadelphia. The Pittsburgh metropolitan area has over 2.43 million people, making it the largest in the Ohio Valley and Appalachia, the second-largest in Pennsylvania, and the 28th-largest in the U.S. The greater Pittsburgh–Weirton–Steubenville combined statistical area includes parts of Ohio and West Virginia.\n\nPittsburgh is known as the Steel City for its dominant role in the history of the U.S. steel industry. It developed as a vital link of the Atlantic coast and Midwest, as the mineral-rich Allegheny Mountains led to the region being contested by the French and British empires, Virginians, Whiskey Rebels, and Civil War raiders. For part of the 20th century, Pittsburgh was behind only New York City and Chicago in corporate headquarters employment; it had the most U.S. stockholders per capita. Deindustrialization in the late 20th century resulted in massive layoffs among blue-collar workers as steel and other heavy industries declined, coinciding with several Pittsburgh-based corporations moving out of the city."
     },
     {
       "id": "12-17-1894-2c8ebc65",
@@ -1428,7 +1518,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32
     },
     {
       "id": "12-17-1891-4f004e1d",
@@ -1449,7 +1540,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43
     },
     {
       "id": "12-17-1881-80572678",
@@ -1470,7 +1562,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "12-17-1874-189000bd",
@@ -1491,7 +1584,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "William Lyon Mackenzie King (December 17, 1874 – July 22, 1950) was the tenth prime minister of Canada for three non-consecutive terms from 1921 to 1926, 1926 to 1930, and 1935 to 1948. A Liberal, he was the dominant politician in Canada from the early 1920s to the late 1940s. With a total of 21 years and 154 days in office, he remains the longest-serving prime minister in Canadian history.\n\nKing studied law and political economy in the 1890s and later obtained a PhD, the first Canadian prime minister to have done so. In 1900, he became deputy minister of the Canadian government's new Department of Labour. He entered the House of Commons in 1908 before becoming the first federal minister of labour in 1909 under Prime Minister Wilfrid Laurier. After losing his seat in the 1911 federal election, King worked for the Rockefeller Foundation before briefly working as an industrial consultant. Following the death of Laurier in 1919, King won the leadership of the Liberal Party. Taking the helm of a party torn apart by the Conscription Crisis of 1917, he unified both the pro-conscription and anti-conscription factions of the party, leading it to victory in the 1921 federal election.\n\nKing established a post-war agenda which lowered wartime taxes and tariffs."
     },
     {
       "id": "12-17-1866-9fd0013a",
@@ -1512,7 +1607,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41
     },
     {
       "id": "12-17-1862-621f3551",
@@ -1533,7 +1629,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "12-17-1858-dc2f4d80",
@@ -1554,7 +1652,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45
     },
     {
       "id": "12-17-1857-a841f6b2",
@@ -1575,7 +1674,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Sir Francis Beaufort (27 May 1774 – 17 December 1857) was an Irish hydrographer and naval officer who created the Beaufort cipher and the Beaufort scale."
     },
     {
       "id": "12-17-1853-0ab1cae8",
@@ -1596,7 +1697,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Pierre Paul Émile Roux FRS (17 December 1853 – 3 November 1933) was a French physician, bacteriologist and immunologist. Roux was one of the closest collaborators of Louis Pasteur (1822–1895), a co-founder of the Pasteur Institute, and responsible for the institute's production of the anti-diphtheria serum, the first effective therapy for this disease. Additionally, he investigated cholera, chicken-cholera, rabies, and tuberculosis. Roux is regarded as a founder of the field of immunology."
     },
     {
       "id": "12-17-1835-75d505bc",
@@ -1617,7 +1720,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50
     },
     {
       "id": "12-17-1835-5f060650",
@@ -1638,7 +1742,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Alexander Emmanuel Rodolphe Agassiz (December 17, 1835 – March 27, 1910), was an American scientist and engineer. He was the son of Louis Agassiz and stepson of Elizabeth Cabot Agassiz."
     },
     {
       "id": "12-17-1830-f937af33",
@@ -1659,7 +1765,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Simón José Antonio de la Santísima Trinidad Bolívar Palacios Ponte y Blanco (24 July 1783 – 17 December 1830) was a Venezuelan military officer and statesman who led what are currently the countries of Bolivia, Colombia, Ecuador, Panama, Peru, and Venezuela to independence from the Spanish Empire. He is known colloquially as El Libertador, \"the Liberator\", of America.\n\nBolívar was born in Caracas in the Captaincy General of Venezuela into a wealthy family of South American-born Spaniards (criollo) but lost both parents as a child. He was educated abroad and lived in Spain, as was common for men of upper-class families in his day. While living in Madrid from 1800 to 1802, he was introduced to Enlightenment philosophy and married María Teresa Rodríguez del Toro y Alaysa, who died in Venezuela from yellow fever in 1803. From 1803 to 1805, Bolívar embarked on a Grand Tour that ended in Rome, where he swore to end Spanish rule in the Americas. In 1807, Bolívar returned to Venezuela and promoted Venezuelan independence to other wealthy creoles. When Napoleon's Peninsular War weakened Spanish authority, Bolívar became a zealous combatant and politician in the Spanish American wars of independence."
     },
     {
       "id": "12-17-1827-ebc554df",
@@ -1680,7 +1788,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8
     },
     {
       "id": "12-17-1819-ee6c86de",
@@ -1701,7 +1810,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Simón José Antonio de la Santísima Trinidad Bolívar Palacios Ponte y Blanco (24 July 1783 – 17 December 1830) was a Venezuelan military officer and statesman who led what are currently the countries of Bolivia, Colombia, Ecuador, Panama, Peru, and Venezuela to independence from the Spanish Empire. He is known colloquially as El Libertador, \"the Liberator\", of America.\n\nBolívar was born in Caracas in the Captaincy General of Venezuela into a wealthy family of South American-born Spaniards (criollo) but lost both parents as a child. He was educated abroad and lived in Spain, as was common for men of upper-class families in his day. While living in Madrid from 1800 to 1802, he was introduced to Enlightenment philosophy and married María Teresa Rodríguez del Toro y Alaysa, who died in Venezuela from yellow fever in 1803. From 1803 to 1805, Bolívar embarked on a Grand Tour that ended in Rome, where he swore to end Spanish rule in the Americas. In 1807, Bolívar returned to Venezuela and promoted Venezuelan independence to other wealthy creoles. When Napoleon's Peninsular War weakened Spanish authority, Bolívar became a zealous combatant and politician in the Spanish American wars of independence."
     },
     {
       "id": "12-17-1812-6e60e8f3",
@@ -1722,7 +1833,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The United States declared war on Britain on 18 June 1812. Although peace terms were agreed upon in the December 1814 Treaty of Ghent, the war did not officially end until the peace treaty was ratified by the United States Senate on 17 February 1815.\n\nThe United States objected to British restrictions on American trade with Napoleonic France and to the Royal Navy's impressment of seamen from American vessels, including men the United States considered American citizens. Opinion in the US was split on how to respond, and although majorities in both the House and Senate voted for war in June 1812, they were divided along strict party lines, with the Democratic-Republican Party in favour and the Federalist Party against. News of British concessions made in an attempt to avoid war did not reach the US until late July, by which time the conflict was already underway. Britain, engaged in a series of conflicts against France, defended its maritime system as necessary to the defeat of Napoleon and treated many impressed sailors as British subjects. Tensions were also intensified by British relations with Indigenous confederacies resisting American expansion in the Old Northwest."
     },
     {
       "id": "12-17-1807-66c1bf11",
@@ -1743,7 +1856,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The Napoleonic Wars (1803–1815) were a global series of conflicts fought by shared European coalitions against the French First Republic (1803–1804) under the First Consul followed by the First French Empire (1804–1815) under the Emperor of the French, Napoleon I. The wars originated in political forces arising from the French Revolution (1789–1799) and French Revolutionary Wars (1792–1802) and produced a period of French domination over continental Europe. The wars are categorised as seven conflicts, five named after the coalitions that fought Napoleon, plus two named for their respective theatres (where they took place): the War of the Third Coalition, War of the Fourth Coalition, War of the Fifth Coalition, War of the Sixth Coalition, War of the Seventh Coalition, the Peninsular War, and the French invasion of Russia.\n\nThe first stage of the wars broke out when Britain declared war on France on 18 May 1803. After minor campaigns, Britain allied with Austria, Russia, and minor powers, to form the Third Coalition in April 1805. Napoleon defeated the allied Russo-Austrian armies in the subsequent war which climaxed in French victories at Ulm and at Austerlitz, leading to the absolute dissolution of the Holy Roman Empire and Austria being forced to make peace. Britain and Russia remained at war with France."
     },
     {
       "id": "12-17-1798-e6ebf46f",
@@ -1764,7 +1879,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 1
     },
     {
       "id": "12-17-1796-0a2581af",
@@ -1785,7 +1901,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "12-17-1721-6a05c06e",
@@ -1806,7 +1923,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "12-17-1665-13d206d8",
@@ -1827,7 +1945,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78
     },
     {
       "id": "12-17-1583-7cef7701",
@@ -1848,7 +1967,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42
     },
     {
       "id": "12-17-1574-7e4ba29c",
@@ -1869,7 +1989,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "12-17-1559-9b6b54e3",
@@ -1890,7 +2011,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "12-17-1354-1bfb757a",
@@ -1911,7 +2033,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31
     },
     {
       "id": "12-17-942-e0298264",
@@ -1932,7 +2055,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76
     },
     {
       "id": "12-17-920-4bc52f10",
@@ -1953,7 +2077,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Romanos I Lakapenos or Lekapenos (Greek: Ῥωμανός Λακαπηνός or Λεκαπηνός, romanized: Rōmanos Lakapēnos or Lekapēnos; c. 870 – 15 June 948), Latinized as Romanus I Lacapenus or Romanus I Lecapenus, was Byzantine emperor from 920 until his deposition in 944, serving as regent for and senior co-ruler of the young Constantine VII."
     },
     {
       "id": "12-17-546-0f771f9b",
@@ -1974,7 +2100,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41
     },
     {
       "id": "12-17-0-1f49d20f",
@@ -1989,7 +2116,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-17-0-ae09c680",
@@ -2009,7 +2137,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 87
     },
     {
       "id": "12-17-0-750696f4",
@@ -2029,7 +2158,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "12-17-0-8a5bbc58",
@@ -2049,7 +2179,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Lazarus of Bethany is a figure of the New Testament whose life is restored by Jesus four days after his death, as told in the Gospel of John. The resurrection is considered one of the miracles of Jesus. In the Eastern Orthodox Church, Lazarus is venerated as Righteous Lazarus, the Four-Days Dead. The Eastern Orthodox and Catholic traditions offer varying accounts of the later events of his life.\n\nIn the context of the seven signs in the Gospel of John, the raising of Lazarus at Bethany – today the town of Al-Eizariya in the West Bank, Palestine, which translates to \"the place of Lazarus\" – is the climactic narrative: exemplifying the power of Jesus \"over the last and most irresistible enemy of humanity; death. For this reason, it is given a prominent place in the gospel.\"\n\nThe name Lazarus is frequently used in science and popular culture in reference to apparent restoration to life; for example, the scientific term Lazarus taxon denotes organisms that reappear in the fossil record after a period of apparent extinction, and also the Lazarus sign and the Lazarus syndrome."
     },
     {
       "id": "12-17-0-546748f6",
@@ -2069,7 +2201,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 18
     },
     {
       "id": "12-17-0-79a33392",
@@ -2089,7 +2222,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 73
     },
     {
       "id": "12-17-0-a24937bb",
@@ -2104,7 +2238,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Public holidays in Bhutan consist of both national holidays and local festivals or tshechus. While national holidays are observed throughout Bhutan, tsechus are only observed in their areas. Bhutan uses its own calendar, a variant of the lunisolar Tibetan calendar. Because it is a lunisolar calendar, dates of some national holidays and most tshechus change from year to year. For example, the new year, Losar, generally falls between February and March."
     },
     {
       "id": "12-17-0-dd74db30",
@@ -2119,7 +2255,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3
     },
     {
       "id": "12-17-0-e4675cdc",
@@ -2134,7 +2271,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 12
     }
   ]
 }
