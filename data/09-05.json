@@ -1,7 +1,7 @@
 {
   "date": "09-05",
   "display_date": "September 5",
-  "last_updated": "2026-11-24T11:20:17Z",
+  "last_updated": "2026-12-01T12:43:10Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -137,7 +137,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "A Mw 6.7 (Ms 6.8) earthquake struck Luding County in Sichuan province, China on 5 September 2022 at 12:52:19 local time. The epicenter was located 226 km (140 mi) from Chengdu, or 43 km (27 mi) southeast of Kangding. Ninety-three people died and 424 were injured. More than 13,000 homes and other infrastructure were damaged or destroyed. It was the largest earthquake to strike the province since 2017."
     },
     {
       "id": "09-05-2022-d5276aba",
@@ -153,7 +155,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Mary Elizabeth Truss (born 26 July 1975) is a British politician who was Prime Minister of the United Kingdom and Leader of the Conservative Party from September to October 2022. On her fiftieth day in office, she stepped down amid a government crisis, making her the shortest-serving prime minister in British history. The member of Parliament (MP) for South West Norfolk from 2010 to 2024, Truss held various Cabinet positions under three prime ministers – David Cameron, Theresa May and Boris Johnson – lastly as foreign secretary from 2021 to 2022.\n\nTruss studied philosophy, politics and economics at Merton College, Oxford, and was the president of the Oxford University Liberal Democrats. In 1996 she joined the Conservative Party. She worked at Royal Dutch Shell and Cable & Wireless and was the deputy director of the think tank Reform. After two unsuccessful attempts to be elected to the House of Commons, she became the MP for South West Norfolk at the 2010 general election. As a backbencher, she called for reform in several policy areas including the economy, childcare and mathematics in education. Truss co-founded the Free Enterprise Group of Conservative MPs and wrote or co-wrote a number of papers and books, including After the Coalition and Britannia Unchained."
     },
     {
       "id": "09-05-2021-2659690b",
@@ -174,7 +178,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Alpha Condé (N'Ko: ߊߟߑߝߊ߫ ߞߐ߲ߘߍ߫; born 4 March 1938) is a Guinean politician who served as the fourth president of Guinea from 2010 to 2021. He spent decades in opposition to a succession of regimes in Guinea, unsuccessfully running against then-President Lansana Conté in the 1993 and 1998 presidential elections and leading the Rally of the Guinean People (RPG), an opposition party.\n\nStanding again in the 2010 presidential election, Condé was elected president in a second round of voting. Upon his election, he said he would strengthen Guinea as a democracy and fight corruption.\n\nWhen Condé took office in December 2010, he became the first freely elected president in the country's history. He was reelected in 2015 with about 58% of the vote, and again in 2020 with 59.5% after a constitutional referendum which allowed Condé to \"reset\" his term limit and seek two more terms. The move was controversial and sparked massive protests before and after the referendum, which were brutally repressed. Condé's critics have claimed there was fraud in the 2015 and 2020 elections. On 30 January 2017, Condé succeeded Chad's Idriss Déby as head of the African Union. He was succeeded by Rwandan president Paul Kagame on 28 January 2018. On 5 September 2021, the Guinea Armed Forces arrested Condé and overthrew him."
     },
     {
       "id": "09-05-2019-e0a8d222",
@@ -190,7 +196,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Francisco Benjamín López Toledo (17 July 1940 – 5 September 2019) was a Mexican painter, sculptor, and graphic artist. In a career that spanned seven decades, Toledo produced thousands of works of art and became widely regarded as one of Mexico's most important contemporary artists. An activist as well as an artist, he promoted the artistic culture and heritage of Oaxaca state. Toledo was considered part of the Breakaway Generation of Mexican art."
     },
     {
       "id": "09-05-2017-4f42de10",
@@ -211,7 +219,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Nicolaas Bloembergen (March 11, 1920 – September 5, 2017) was a Dutch–American physicist recognized for his work in developing driving principles behind nonlinear optics for laser spectroscopy. During his career, he was a professor at Harvard University and later at the University of Arizona and at Leiden University in 1973 (as Lorentz Professor).\n\nBloembergen shared the 1981 Nobel Prize in Physics along with Arthur Schawlow and Kai Siegbahn because their work \"has had a profound effect on our present knowledge of the constitution of matter\" through the use of laser spectroscopy. In particular, Bloembergen was singled out because he \"founded a new field of science we now call non-linear optics\" by mixing \"two or more beams of laser light... in order to produce laser light of a different wave length\" and thus significantly broaden the laser spectroscopy frequency band."
     },
     {
       "id": "09-05-2016-06390662",
@@ -232,7 +242,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Phyllis Stewart Schlafly (born Phyllis McAlpin Stewart; August 15, 1924 – September 5, 2016) was an American attorney and activist who was nationally prominent in conservatism. She opposed feminism, gay rights, and abortion, and campaigned against the ratification of the Equal Rights Amendment to the U.S. Constitution.\n\nMore than three million copies of her self-published book A Choice Not an Echo (1964), a polemic in support of Republican candidate Barry Goldwater and condemning more liberal East Coast Republicans personified by Nelson Rockefeller, were sold or distributed for free. Schlafly co-authored books on national defense, and was critical of arms control agreements with the Soviet Union.\n\nIn 1972, Schlafly founded the Eagle Forum, a conservative political interest group, and remained its chair and CEO until her death in 2016, while staying active in conservative causes."
     },
     {
       "id": "09-05-2012-1ca5f840",
@@ -253,7 +265,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "The 2012 Afyonkarahisar arsenal explosion occurred at 21:15 local time on 5 September 2012 in Afyonkarahisar, Turkey. According to Turkish Armed Forces, 25 servicemen died, four other soldiers and three civilians were injured by the accident.\n\nA fire at the locality followed the explosion. The remains of two noncommissioned officers, two special sergeants and 21 privates were recovered after the fire was extinguished.\n\nThe explosion occurred during classification works in the depot. Ammunition was transported from a depot of the 44th Ammunition Company in Susurluk, Balıkesir to Afyonkarahisar by train, and from the train station in the city to the facility by civilian trucks. The arsenal commander ordered the completion of tally and classification works before a scheduled official inspection in ten days time. For that reason, works in the depot continued in the night although any work in the arsenal depots is not allowed in the darkness due to lack of lighting in those facilities. During the accident time, the depot's inside was being illuminated by the light beam from the headlamps of a truck parked before the depot gate, by flashlights and possibly by lighters."
     },
     {
       "id": "09-05-2010-623dce80",
@@ -274,7 +288,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Corneille – Guillaume Cornelis van Beverloo (3 July 1922 – 5 September 2010), better known under his pseudonym Corneille, was a Dutch artist.\n\nCorneille was born in Liège, Belgium, although his parents were Dutch and moved back to the Netherlands when he was 12. He studied art at the Academy of Art in Amsterdam, in the Netherlands. He was one of the founders of the REFLEX movement in 1948 and in 1949 he was also one of the founders of the COBRA movement, which has had great influence on Scandinavian art.\n\nHe was active within the group from the beginning, not only painting but also publishing poetry in the Cobra magazine. He was a cofounder of the Experimentele Groep in Holland."
     },
     {
       "id": "09-05-2005-bb07aab8",
@@ -295,7 +311,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Mandala Airlines Flight 091 (RI091/MDL091) was a scheduled domestic passenger flight from Medan to Jakarta, operated by Mandala Airlines with a Boeing 737-200. On 5 September 2005 at 10:15 a.m. WIB (UTC+7), the aircraft stalled and crashed into a heavily populated residential area seconds after taking off from Polonia International Airport. Of the 117 passengers and crew on board, only 17 survived. An additional 49 civilians on the ground were killed, making a total of 149 fatalities.\n\nThe crash of Flight 091 was a shock to North Sumatrans as the leader of North Sumatra province, Governor Rizal Nurdin, and his predecessor, Raja Inal Siregar, were among the passengers and both were killed in the crash.\n\nThe Indonesian National Transportation Safety Committee (NTSC) concluded that the crash was caused by the actions of the flight crew, in that they did not configure the aircraft properly for take-off. The retracted flaps and slats resulted in the aircraft being unable to fly due to insufficient lift. The aircraft take-off warning was not heard and investigators stated that it was possible the pilots did not receive a warning about the improper configuration, and were therefore unaware of their erroneous actions."
     },
     {
       "id": "09-05-1999-aeb23e99",
@@ -316,7 +334,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Alan Kenneth Mackenzie Clark (13 April 1928 – 5 September 1999) was a British Conservative Member of Parliament (MP), author and diarist. He served as a junior minister in Margaret Thatcher's governments at the Departments of Employment, Trade and Defence. He became a member of the Privy Council of the United Kingdom in 1991.\n\nHe was the author of several books of military history, including his controversial work The Donkeys (1961).\n\nClark became known for his flamboyance, wit, irreverence and keen support of animal rights. Norman Lamont called him \"the most politically incorrect, outspoken, iconoclastic and reckless politician of our times\". His three-volume Alan Clark Diaries contains a candid account of political life under Thatcher and a description of the weeks preceding his death, which he continued to write until he could no longer focus on the page."
     },
     {
       "id": "09-05-1999-dd8d02b9",
@@ -332,7 +352,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Bryce Stuart Mackasey (August 25, 1921 – September 5, 1999) was a Canadian politician and diplomat. He served as a Member of Parliament, a Member of the National Assembly of Quebec, and as ambassador to Portugal."
     },
     {
       "id": "09-05-1998-bb24c55f",
@@ -353,7 +375,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Willem \"Wim\" Drees Jr. (24 December 1922 – 5 September 1998) was a Dutch politician of the Democratic Socialists '70 (DS'70) party and economist.\n\nSon of former Prime Minister of the Netherlands Willem Drees, he was a member of the Labour Party from 1946 until 1970. He served as Parliamentary leader of the Democratic Socialists '70 in the House of Representatives from 29 April 1971 and a Member of the House of Representatives from 11 May 1971. He became Minister of Transport and Water Management in the Cabinet Biesheuvel I serving from 6 July 1971 until 21 July 1972. He returned to the House of Representatives on 5 September 1972 and again became Parliamentary leader in the House of Representatives on 14 May 1973. He resigned his positions on 20 August 1977 and retired as Leader of the Democratic Socialists '70 the same day."
     },
     {
       "id": "09-05-1997-401bc3d7",
@@ -374,7 +398,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Anjezë Gonxhe Bojaxhiu (26 August 1910 – 5 September 1997), better known as Mother Teresa or Saint Mother Teresa of Calcutta, was an Albanian-Indian Catholic nun, founder of the Missionaries of Charity and a Catholic saint.\n\nBorn in Skopje, then part of the Ottoman Empire, she was raised in a devoutly Catholic family. At the age of 18, she moved to Ireland to join the Sisters of Loreto and later to India, where she lived most of her life and carried out her missionary work. On 4 September 2016, she was canonised by the Catholic Church as Saint Teresa of Calcutta. The anniversary of her death, 5 September, is now observed as her feast day.\n\nIn 1950, Mother Teresa established the Missionaries of Charity, a religious congregation that was initially dedicated to serving \"the poorest of the poor\" in the slums of Calcutta. Over the decades, the congregation grew to operate in over 133 countries, as of 2012, with more than 4,500 nuns managing homes for those dying from HIV/AIDS, leprosy, and tuberculosis, as well as running soup kitchens, dispensaries, mobile clinics, orphanages, and schools. Members of the order take vows of chastity, poverty, and obedience and also profess a fourth vow: to give \"wholehearted free service to the poorest of the poor.\""
     },
     {
       "id": "09-05-1996-ce6a1905",
@@ -395,7 +421,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Hurricane Fran caused extensive damage in the United States in early September 1996. The sixth named storm, fifth hurricane, and third major hurricane of the 1996 Atlantic hurricane season, Fran developed from a tropical wave near Cape Verde on August 23. Due to nearby Hurricane Edouard, the depression remained disorganized as it tracked westward, though it eventually intensified into Tropical Storm Fran on August 27. While heading west-northwestward, Fran steadily strengthened into a hurricane on August 29, but weakened back to a tropical storm on the following day. On August 31, Fran quickly re-intensified into a hurricane. By September 2, Fran began to parallel the islands of the Bahamas and slowly curved north-northwestward. Early on September 5, Fran peaked as a 120 mph (195 km/h) Category 3 hurricane. Thereafter, Fran weakened slightly, before it made landfall near Cape Fear, North Carolina during the evening of September 5. The storm rapidly weakened inland and was only a tropical depression the next morning. Eventually, Fran curved east-northeastward and transitioned into an extratropical cyclone over Ontario early on September 9.\n\nIn Florida, high tides capsized a boat with five people aboard, though all were rescued. No significant effects were reported in Georgia. The outer bands of Fran produced high winds and light to moderate rainfall in South Carolina."
     },
     {
       "id": "09-05-1990-57428960",
@@ -416,7 +444,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Sri Lankan civil war was fought from 1983 to 2009. Beginning on 23 July 1983, it was an intermittent insurgency against the government by the Liberation Tigers of Tamil Eelam (LTTE, also known as the Tamil Tigers) led by Velupillai Prabhakaran. The LTTE fought to create an independent Tamil state called Tamil Eelam in the north-east of the island in response to continuous discrimination and violent persecution against Sri Lankan Tamils by the predominantly Sinhalese government of Sri Lanka.\n\nViolent persecution erupted in the form of the 1956, 1958, 1977, 1981 and 1983 anti-Tamil pogroms, as well as the 1981 burning of the Jaffna Public Library. These were carried out by the majority Sinhalese mobs, often with state support, in the years following Sri Lanka's independence from the British Empire in 1948. Shortly after gaining independence, Sinhalese was recognised as the sole official language of the nation. After a 26-year military campaign, the Sri Lankan military defeated the Tamil Tigers in May 2009, bringing the civil war to an end.\n\nUp to 70,000 had been killed by 2007. Immediately following the end of war, on 20 May 2009, the UN estimated a total of 80,000–100,000 deaths."
     },
     {
       "id": "09-05-1990-f3b0bf61",
@@ -437,7 +467,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Samuel Maxwell \"Jerry\" Iger (August 22, 1903 – September 5, 1990) was an American cartoonist and art-studio entrepreneur. With business partner Will Eisner, he co-founded Eisner & Iger, a comic book packager that produced comics on demand for new publishers during the late-1930s and 1940s period known to fans and historians as the Golden Age of Comic Books.\n\nIger, no relation to comic-book publisher Fred Iger, was inducted into the Will Eisner Comic Book Hall of Fame in 2009."
     },
     {
       "id": "09-05-1986-f9d80a6e",
@@ -458,7 +490,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Pan Am Flight 73 was a scheduled passenger flight operated by Pan American World Airways from Bombay to New York City via Karachi and Frankfurt. On 5 September 1986, the Boeing 747-100 serving the flight, with 379 passengers and crew on board, was hijacked while on the ground at Karachi by four armed Palestinian militants affiliated with the Abu Nidal Organization. The cockpit crew escaped from the aircraft through an overhead hatch after being alerted to the situation by the flight attendants. Without the cockpit crew, the aircraft was grounded, foiling the hijackers' plan to fly the aircraft to Cyprus, where other members of their militant group were imprisoned.\n\nWhile the hijackers demanded that the pilots be sent back to operate the aircraft, they shot an Indian-American passenger. They tried to identify other American passengers, their primary targets, by examining the passengers' passports. The cabin crew concealed the passports under the seats and in the trash chute, preventing the hijackers from identifying the American passengers. After a 17-hour standoff, the cabin lights went out due to a loss of power after the Auxiliary power unit failed and the back up battery ran out. The hijackers threw grenades and opened fire using automatic rifles inside the darkened cabin. The passengers and the crew tried to escape through the two exit doors that had been opened."
     },
     {
       "id": "09-05-1986-f3536e94",
@@ -474,7 +508,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Neerja Bhanot (7 September 1963 – 5 September 1986) was an Indian flight attendant. On 5 September 1986, she saved a large number of passengers aboard Pan Am Flight 73, which had been hijacked by four Palestinian militants belonging to the Abu Nidal Organization during a stopover at Karachi Airport in Pakistan. Around 17 hours into the standoff, Neerja was shot and killed by the hijackers while helping the passengers escape from the aircraft.\n\nPosthumously, Neerja became the first female recipient, and the youngest recipient of the Ashoka Chakra — the highest peacetime gallantry award of India. She also received the Tamgha-e-Insaniyat, the fourth-highest civilian award of Pakistan, in addition to other accolades. The 2016 Indian Hindi-language biographical film Neerja, starring Sonam Kapoor, was based on Bhanot's life."
     },
     {
       "id": "09-05-1984-b4c5d375",
@@ -495,7 +531,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Western Australia (commonly abbreviated as WA) is the westernmost state of Australia. It is bounded by the Indian Ocean to the north and west, the Southern Ocean to the south, the Northern Territory to the north-east, and South Australia to the south-east. Western Australia is Australia's largest state, with a land area of 2,527,013 square kilometres (975,685 sq mi), and is also the second-largest subdivision of any country on Earth.\n\nThe state has a diverse range of climates, including tropical conditions in the Kimberley, deserts in the interior (including the Great Sandy Desert, Little Sandy Desert, Gibson Desert, and Great Victoria Desert) and a Mediterranean climate on the south-west and southern coastal areas. As of March 2026, the state has 3.1 million inhabitants—11 percent of the national total. Over 90 percent of the state's population live in the south-west corner and around 80 percent live in the state capital Perth, leaving the remainder of the state sparsely populated. The Trans-Australian Railway and the Eyre Highway traverse the Nullarbor Plain in the state's south-east, providing the principal connection between Western Australia and the population centres in the eastern states.\n\nWestern Australia's Indigenous peoples have been present for tens of thousands of years."
     },
     {
       "id": "09-05-1984-bc12dba7",
@@ -516,7 +554,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Adam Malik Batubara (22 July 1917 – 5 September 1984) was an Indonesian politician, diplomat, and journalist, who served as the third vice president of Indonesia from 1978 until 1983, under President Suharto. Previously, he served in a number of diplomatic and governmental positions, including Speaker of the People's Consultative Assembly from 1977 to 1978, Speaker of the People's Representative Council from 1977 to 1978, Foreign Minister of Indonesia from 1966 until 1977, and president of the United Nations General Assembly from 1971 until 1972.\n\nBorn in Pematangsiantar, North Sumatra, on 22 July 1917, he grew up relatively comfortably, and was educated at the Hollandsch-Inlandsche School (HIS). He pioneered the establishment of the Antara news agency in 1937, and was an active supporter of Indonesian independence, being put in prison for disobeying the Colonial Government's ban on political assemblies. Towards independence on 17 August 1945, he was involved in the Rengasdengklok incident and the Proclamation of Independence. Following independence, he served in a number of government positions, including as a member of the People's Representative Council (DPR) and as the Minister for Trade. He continued to serve in government, following the fall of Sukarno. Being appointed Foreign Minister in 1966."
     },
     {
       "id": "09-05-1981-48e029eb",
@@ -537,7 +577,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Greenham Common Women's Peace Camp was a series of protest camps established to protest against nuclear weapons being placed at RAF Greenham Common in Berkshire, England. The camp began on 5 September 1981 after a female activist group, Women for Life on Earth, arrived at Greenham to protest against the government's decision to allow American cruise missiles to be stored there. After realising that the march alone was not going to get them the attention they needed to have the missiles removed, women began to stay at Greenham to continue their protest. The first blockade of the base occurred in March 1982 with 250 women protesting, during which 34 arrests occurred.\n\nThe camp became the central focus of the British peace movement and a global symbol of the antinuclear struggle and the centrality of women to it. Despite the installation of cruise missiles at Greenham in 1983, the protests, historian Martin Shaw argues, contributed decisively to the 1987 INF treaty which led to their removal in 1988.\n\nThe camp was brought to a close in September 2000 to make way for the Commemorative and Historic Site on the land that housed the original Women's Peace Camp at Yellow Gate Greenham Common between the years 1981 and 2000."
     },
     {
       "id": "09-05-1980-c1d5ff84",
@@ -558,7 +600,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "The Gotthard Road Tunnel in Switzerland runs from Göschenen in the canton of Uri at its northern portal, to Airolo in Ticino to the south, and is 16.9 kilometres (10.5 mi) in length below the St Gotthard Pass, a major pass of the Alps. At time of construction, in 1980, it was the longest road tunnel in the world; it is currently the seventh-longest. Although it is a motorway tunnel, part of the A2 from Basel to Chiasso, it consists of only one bidirectional tube with two lanes. With a maximum elevation of 1,175 metres (3,855 ft) at the tunnel's highest point, the A2 motorway has the lowest maximum elevation of any direct north-south road through the Alps.\n\nThe tunnel rises from the northern portal at Göschenen (1,080 m (3,540 ft)) and the culminating point is reached after approximately 8 kilometres (5.0 mi). After 10.3 kilometres (6.4 mi) from the northern portal there is the border between the cantons of Uri and Ticino; after another 6.7 kilometres (4.2 mi), the tunnel ends at the southern portal near Airolo (1,146 m (3,760 ft)). The journey takes about 13 minutes by car, the maximum speed being 80 km/h (50 mph).\n\nThe Gotthard Road Tunnel is one of the three tunnels that connect the Swiss Plateau to southern Switzerland and run under the Gotthard Massif, the two other being railway tunnels, the Gotthard Tunnel (1882) and the Gotthard Base Tunnel (2016)."
     },
     {
       "id": "09-05-1978-ab63ca93",
@@ -579,7 +623,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "The Camp David Accords were a pair of political agreements signed by Egyptian president Anwar Sadat and Israeli prime minister Menachem Begin on 17 September 1978, following twelve days of secret negotiations at Camp David, the country retreat of the president of the United States in Maryland. The two framework agreements were signed at the White House and were witnessed by President Jimmy Carter. The second of these frameworks (A Framework for the Conclusion of a Peace Treaty Between Egypt and Israel) led directly to the 1979 Egypt–Israel peace treaty. Due to the agreement, Sadat and Begin received the shared 1978 Nobel Peace Prize. The first framework (A Framework for Peace in the Middle East), which dealt with the Palestinian territories, was written without participation of any Palestinians and was condemned by the United Nations.\n\nThe agreement sparked broad discontent throughout much of the Arab world, as it was perceived as a unilateral peace initiative that neglected the establishment of a Palestinian state, ultimately seen as weakening the cohesion of the Arab position."
     },
     {
       "id": "09-05-1975-7da6e81f",
@@ -600,7 +646,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Lynette Alice \"Squeaky\" Fromme (FROH-mee; born October 22, 1948) is an American former member of the Manson Family, a cult led by Charles Manson. Though not involved in the Tate–LaBianca murders for which the Manson family is best known, she attempted to assassinate U.S. president Gerald Ford in 1975. For that crime, she was sentenced to life in prison. She was paroled from prison on August 14, 2009, after serving approximately 34 years. She published a book about her life in 2018."
     },
     {
       "id": "09-05-1972-eeb4fff1",
@@ -621,7 +669,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Munich massacre was a terrorist attack during the 1972 Summer Olympics in Munich, West Germany, carried out by eight members of the Palestinian militant organisation Black September. The militants infiltrated the Olympic Village, killed two members of the Israeli Olympic team, and took nine other Israeli team members hostage. Those hostages were later also killed by the militants during a failed rescue attempt.\n\nBlack September commander and negotiator Luttif Afif named the operation \"Iqrit and Biram\", after two Palestinian Christian villages whose inhabitants were expelled by Israel during the 1948 Palestine war. Intelligence files suggest that some West German neo-Nazis may have assisted Black September in the 1972 Munich massacre, though the extent of their involvement remains debated. Shortly after the hostages were taken, Afif demanded the release of a significant number of Palestinians and non-Arab prisoners held in Israel, as well as one of the West German–imprisoned founders of the Red Army Faction, Ulrike Meinhof. The list included 328 detainees.\n\nWest German police from the Bavarian Police ambushed the terrorists, killing five of the eight Black September members, but the rescue attempt failed, resulting in the deaths of all the hostages. A West German police officer was also killed in the crossfire."
     },
     {
       "id": "09-05-1970-13e428b1",
@@ -642,7 +692,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "09-05-1969-45d58302",
@@ -663,7 +715,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The My Lai Massacre (MEE LY; Vietnamese: Thảm sát Mỹ Lai [t̺ʰâm ʂǎt mǐˀ lāj]) was a U.S. Army war crime committed on 16 March 1968, involving the mass murder of between 347 and 504 civilians, almost all women, children and elderly men, in Sơn Mỹ village, Quảng Ngãi province, South Vietnam, during the Vietnam War. Some of the female victims, including children as young as 12, were gang-raped and their bodies mutilated. The incident is the largest massacre by U.S. soldiers in the 20th century.\n\nOn the morning of the massacre, C Company, commanded by Captain Ernest Medina, entered the hamlet of Mỹ Lai 4 expecting to confront the Viet Cong's Local Force 48th Battalion, which was not there. The killings began as troops searched for guerillas and continued even after it became clear none were present. Soldiers rounded up villagers, held them in the open, and massacred them using automatic weapons, bayonets, and grenades; one large group was executed in an irrigation ditch. They also burned homes, poisoned wells, and slaughtered livestock. Warrant Officer Hugh Thompson Jr. and his helicopter crew attempted to intervene and halt the attack. In the nearby hamlet of Mỹ Khê 4, B Company killed an additional 60 to 155 villagers.\n\nThe massacre was originally reported as a victory against Viet Cong troops, and was covered up in initial investigations by the U.S. Army."
     },
     {
       "id": "09-05-1968-df26b5f5",
@@ -684,7 +738,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "The Congress of Carrara, held from 31 August to 5 September 1968, in the eponymous city, is one of the major anarchist congresses of the 20th century. Led by anarchist federations from 31 countries—primarily European—the congress aimed to coordinate anarchists on an international scale and founded the International of Anarchist Federations (IAF), one of the main anarchist organizations to this day.\n\n40 delegates and around 120 participants attended the congress, which took place shortly after the Prague Spring and May '68, events marking the rebirth of the anarchist movement. Numerous topics were debated and discussed, such as the economic systems favored by anarchists, how to carry out the revolution, relations between anarchists and Marxists, and the reception of the Cuban Revolution. The delegates decided that their new organization would act in concert with the Anarcho-Syndicalist International (IWA-AIT/ICT) and that their actions would be coordinated and complementary.\n\nAlthough the congress succeeded in founding the IAF as intended, it was also criticized by many anarchists for its legalistic, bureaucratic, and even reformist aspects—particularly because it only gave voice to delegates pre-selected by national anarchist federations and excluded more radical voices."
     },
     {
       "id": "09-05-1965-fdb9cbf8",
@@ -705,7 +761,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Thomas Johnston (2 November 1881 – 5 September 1965) was a prominent Scottish socialist journalist who became a politician of the early 20th century, a member of the Labour Party, a member of parliament (MP) and government minister – usually with Cabinet responsibility for Scottish affairs. He was also a notable figure in the Friendly society movement in Scotland."
     },
     {
       "id": "09-05-1960-04f52ff0",
@@ -726,7 +784,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Muhammad Ali (ah-LEE; born Cassius Marcellus Clay Jr.; January 17, 1942 – June 3, 2016) was an American professional boxer and activist. A global cultural icon, widely known by the nickname \"the Greatest\", he is often regarded as the greatest heavyweight boxer of all time. He held the Ring magazine heavyweight title from 1964 to 1970, was the undisputed champion from 1974 to 1978, and was the WBA and Ring heavyweight champion from 1978 to 1979. In 1999, he was named Sportsman of the Century by Sports Illustrated and the Sports Personality of the Century by the BBC.\n\nBorn in Louisville, Kentucky, he began training as an amateur boxer at age 12. At 18, he won a gold medal in the light heavyweight division at the 1960 Summer Olympics and turned professional later that year. He joined the Nation of Islam (NOI) in the early 1960s, but later transitioned to Sunni Islam in the mid-1970s after the death of NOI's longtime leader, Elijah Muhammad. He won the world heavyweight championship, defeating Sonny Liston in a major upset on February 25, 1964, at age 22. During that year, he denounced his birth name as a \"slave name\" and formally changed his name to Muhammad Ali. In 1967, Ali refused to be drafted into the military, owing to his religious beliefs and ethical opposition to the Vietnam War, and was found guilty of draft evasion and stripped of his boxing titles."
     },
     {
       "id": "09-05-1954-f64a6e59",
@@ -747,7 +807,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "KLM Flight 633 was a passenger flight from Amsterdam to New York City. On 5 September 1954, immediately after takeoff from Shannon Airport, the Super Constellation Triton ditched on a mudbank in the River Shannon. 28 people were killed in the accident. It was caused by an unexpected re-extension of the landing gear, possibly compounded by pilot error."
     },
     {
       "id": "09-05-1954-e480db8f",
@@ -768,7 +830,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Eugen Schiffer (14 February 1860 – 5 September 1954) was a German lawyer and liberal politician. He served as Minister of Finance and deputy head of government in the Weimar Republic from February to April 1919. From October 1919 to March 1920, he was again deputy head of government and Minister of Justice. In 1921, he once more became Minister of Justice. Schiffer was a founder-member of the liberal German Democratic Party (DDP) in 1918 and 1919 and co-founder in 1946 of its East German successor party, the Liberal Democratic Party of Germany (LDPD)."
     },
     {
       "id": "09-05-1953-c1d79636",
@@ -789,7 +853,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Eiki Nestor (born 5 September 1953 in Tallinn) is an Estonian politician, member of the Social Democratic Party. He was the leader of the party from 1994 to 1996. Nestor has been a member of the 7th, 8th, 9th, 10th, 11th and 12th Parliament of Estonia, being a Minister without Portfolio in charge of regional affairs from 1994 to 1995 and a Minister of Social Affairs from 1999 to 2002. He was elected Speaker of the Riigikogu in March 2014 and served until April 2019.\n\nNestor graduated from the Tallinn University of Technology in 1976 as a mechanical engineer specializing in motor transport. He is married and has two sons, Siim Nestor and Madis Nestor."
     },
     {
       "id": "09-05-1953-11ab340e",
@@ -810,7 +876,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Richard Walther Darré (born Ricardo Walther Óscar Darré; 14 July 1895 – 5 September 1953) was one of the leading Nazi \"blood and soil\" (Blut und Boden) ideologists and served as Reich Minister of Food and Agriculture. As the National leader (Reichsleiter) for agricultural policy, he was a high-ranking functionary in the Nazi Party and as a Senior group leader (Obergruppenführer) in the SS, he was the seventh most senior commander in that organisation.\n\nBorn in Belgrano, Buenos Aires, to German parents, Darré was schooled in Germany and saw active service in the Imperial German Army during the First World War. After the war, he pursued a degree in agriculture at the University of Halle and joined the agrarian and Völkisch Artaman League, where he began to develop the tendency which would become \"blood and soil\". His philosophy was a major influence on Heinrich Himmler, a fellow Artaman. In 1930, Darré joined the Nazi Party. Himmler appointed him chief of the SS Race and Settlement Main Office (RuSHA) in 1932, and a year later he was made Reich Minister of Food and Agriculture.\n\nDarré was gradually sidelined as both Hitler and Himmler came to regard him as excessively theoretical. Himmler asked him to step down as leader of RuSHA in 1938, and by 1942 he was effectively forced into retirement."
     },
     {
       "id": "09-05-1948-7571427d",
@@ -831,7 +899,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Jean-Baptiste Nicolas Robert Schuman (29 June 1886 – 4 September 1963) was a Luxembourg-born French statesman. Schuman was a Christian democratic (Popular Republican Movement) political thinker and activist. Twice Prime Minister of France, a reformist Minister of Finance and a Foreign Minister, he was instrumental in building postwar European and trans-Atlantic institutions and was one of the founders of the European Communities, the Council of Europe and NATO. He was the one who proposed the Schuman Declaration, which established the European Coal and Steel Community, ultimately a predecessor of the European Union. The 1964–1965 academic year at the College of Europe was named in his honour. In 2021, Schuman was declared venerable by Pope Francis in recognition of his acting on Christian principles."
     },
     {
       "id": "09-05-1948-2b01eb83",
@@ -852,7 +922,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Benita Ferrero-Waldner (born 5 September 1948) is an Austrian diplomat and politician, and a member of the conservative Austrian People's Party (ÖVP). Ferrero-Waldner served as Foreign Minister of Austria 2000–2004 and was the candidate of the Austrian People's Party in the 2004 Austrian presidential election, which she narrowly lost with 47.6% of the votes. She served as the European Commissioner for External Relations and European Neighbourhood Policy from 2004 to 2009, and as the European Commissioner for Trade and European Neighbourhood Policy from 2009 to 2010."
     },
     {
       "id": "09-05-1945-10253eec",
@@ -873,7 +945,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "09-05-1945-c2c716ef",
@@ -894,7 +968,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Iva Ikuko Toguri D'Aquino (Japanese: 戸栗郁子 アイバ; July 4, 1916 – September 26, 2006) was an American citizen visiting Japan when World War II began. Unable to return to the United States, she risked her life smuggling food to American service men held in prisoner of war camps.\n\nThe Japanese authorities forced Toguri to work as a disc jockey and radio personality on English-language radio broadcasts transmitted by Radio Tokyo to Allied troops in the South Pacific during World War II on the Zero Hour radio show. Toguri refused to broadcast anti-American propaganda, and tried to make a farce of the broadcasts. Toguri called herself \"Orphan Annie\", but she quickly became inaccurately identified with the name \"Tokyo Rose\", coined by Allied soldiers and which predated her broadcasts.\n\nAfter the surrender of Japan, Toguri was detained for one year by the United States military for possible wrongdoing against the U.S. but was released for lack of evidence and U.S. Department of Justice officials agreed that her broadcasts were \"innocuous\"."
     },
     {
       "id": "09-05-1944-ce5dadf0",
@@ -915,7 +991,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Gareth John Evans (born 5 September 1944) is an Australian politician, international policymaker, academic, and barrister. He represented the Labor Party in the Senate and House of Representatives from 1978 to 1999, serving as a Cabinet Minister in the Hawke and Keating governments from 1983 to 1996 as Attorney-General, Minister for Resources and Energy, Minister for Transport and Communications and most prominently, from 1988 to 1996, as Minister for Foreign Affairs. He was Leader of the Government in the Senate from 1993 to 1996, Deputy Leader of the Opposition from 1996 to 1998, and remains one of the two longest-serving federal Cabinet Ministers in Labor Party history.\n\nAfter leaving politics, he was president and chief executive officer of the Brussels-based International Crisis Group from 2000 to 2009. On returning to Australia he was appointed in 2009 honorary professorial fellow at the University of Melbourne. He has served on a number of major international commissions and panels, including as co-chair of the International Commission on Intervention and State Sovereignty (2000–01) and the International Commission on Nuclear Non-proliferation and Disarmament (2008–10)."
     },
     {
       "id": "09-05-1943-00a95799",
@@ -936,7 +1014,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "The Pacific War, sometimes called the Asia–Pacific War or the Pacific Theater, was the theater of World War II fought between the Empire of Japan and the Allies in East and Southeast Asia, the Pacific and Indian Oceans, and Oceania. It was geographically the largest theater of World War II, encompassing the Pacific Ocean theater, the South West Pacific theater, the Second Sino-Japanese War, and the brief Soviet–Japanese War. The Pacific War included some of the largest naval battles in history. War between the Empire of Japan and the Republic of China had begun in 1937, with hostilities dating back to Japan's invasion of Manchuria in 1931, but the Pacific War is more widely accepted to have begun in 1941, when the United States and United Kingdom were brought into the war.\n\nJapan invaded French Indochina in 1940, and extended its control over the entire territory in July 1941. On 7–8 December 1941, Japan launched multiple military campaigns across the Pacific: the attack the American naval base at Pearl Harbor in Hawaii; the U.S.-held Philippines, Guam, and Wake Island; and the British colonies of Malaya, Singapore, and Hong Kong; followed by a Japanese declaration of war."
     },
     {
       "id": "09-05-1943-c6e209d2",
@@ -957,7 +1037,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Dulce Maramba Quintans-Saguisag (September 5, 1944 – November 8, 2007) was a Filipino politician and former Secretary of the Department of Social Welfare and Development under the administration of former President Joseph Estrada. Saguisag was one of Estrada's eleven cabinet members who withdrew support for Estrada on January 19, 2001, following accusations of massive corruption by the president. Estrada was ousted from office the next day, which is now known in the Philippines as EDSA II.\n\nShe also served as the secretary-general of the Gymnastics Association of the Philippines.\n\nSaguisag was the wife of a former Filipino Senator Rene Saguisag, who was in office from 1987 to 1992."
     },
     {
       "id": "09-05-1942-0c771af3",
@@ -978,7 +1060,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "09-05-1938-e780049d",
@@ -999,7 +1083,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Chile, officially the Republic of Chile, is a country in the Southern Cone of southwestern South America. It is the southernmost country in the world and the closest to Antarctica, extending along a narrow strip of land between the Andes Mountains and the Pacific Ocean. According to the 2024 census, Chile had an enumerated population of 18.5 million. The country covers a territorial area of 756,102 square kilometers (291,933 sq mi), sharing borders with Peru to the north, Bolivia to the northeast, Argentina to the east, and the Drake Passage to the south. It also administers several Pacific islands, including Juan Fernández, Isla Salas y Gómez, Desventuradas, and Easter Island, and claims about 1,250,000 square kilometers (480,000 sq mi) of Antarctica as the Chilean Antarctic Territory. The capital and largest city is Santiago, and the official and national language is Spanish.\n\nSpain conquered and colonized the region in the mid-16th century, replacing Inca rule; however, they failed to conquer the autonomous tribal Mapuche people who inhabited what is now south-central Chile. Chile emerged as a relatively stable authoritarian republic in the 1830s after its 1818 declaration of independence from Spain."
     },
     {
       "id": "09-05-1938-9f0c6eb5",
@@ -1020,7 +1106,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "John Bowie \"Fergy\" Ferguson Sr. (September 5, 1938 – July 14, 2007) was a professional ice hockey player and executive. Ferguson played left wing for the Montreal Canadiens from 1963 to 1971. After retiring from active play, he became a coach, and later a general manager. He is the father of John Ferguson Jr."
     },
     {
       "id": "09-05-1937-4d3a9d3a",
@@ -1041,7 +1129,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Spanish Civil War (Spanish: guerra civil española) was fought in Spain from 1936 to 1939 between the Republicans and the Nationalist rebels. Republicans loyal to the left-leaning Popular Front government of the Second Spanish Republic included socialists, anarchists, communists, and separatists, supported by the Soviet Union. The opposing Nationalists were an alliance of Falangists, monarchists, conservatives, and traditionalists, who established the military-led Spanish State and were directly aided by an intervention from Fascist Italy and participation of Nazi Germany. Due to the international political climate at the time, the war was variously viewed as class struggle, religious struggle, or struggle between republican democracy and dictatorship, revolution and counterrevolution, or communism and fascism. The Nationalists won the war in early 1939, and ruled Spain until Franco's death in November 1975.\n\nThe war began after the partial failure of the coup d'état of July 1936 against the Popular Front government by a group of generals of the Spanish Republican Armed Forces. They were supported by right-wing groups including the Christian traditionalist party CEDA; monarchists, including both the opposing Alfonsists and the religious conservative Carlists; and the Falange Española de las JONS, a fascist political party."
     },
     {
       "id": "09-05-1936-e63915be",
@@ -1062,7 +1152,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "John Claggett Danforth (born September 5, 1936) is an American politician, attorney, diplomat, and Episcopal priest who served as the attorney general of Missouri from 1969 to 1976 and as a United States senator from 1976 to 1995. A member of the Republican Party, he later served as special counsel for the U.S. Department of Justice from 1999 to 2000 and as the United States Ambassador to the United Nations from 2004 to 2005.\n\nBorn in St. Louis, Missouri, Danforth graduated from Princeton University and Yale University. George H. W. Bush considered selecting him as a vice-presidential running mate in 1988, and Bush's son, George W. Bush, considered doing the same in 2000."
     },
     {
       "id": "09-05-1935-96ddef2d",
@@ -1083,7 +1175,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Werner Hans Erhard (born John Paul Rosenberg; September 5, 1935) is an American author and lecturer who founded Erhard Seminars Training (est), a course of personal and social transformation, which was offered from 1971 to 1984. In 1985, Erhard replaced est with a newly designed and updated program called the Forum. Since 1991, the Forum has been kept up to date and offered by Landmark Education.\n\nIn 1977, Erhard, with the support of Donella Meadows, John Denver, Robert W. Fuller, and others, founded The Hunger Project, an NGO accredited by the United Nations in which more than four million people have participated with the goal of establishing \"the end of hunger as an idea whose time has come\".\n\nIn 1991, Erhard retired from business and sold his existing intellectual property to his employees, who then adopted the name Landmark Education, renamed Landmark Worldwide in 2013."
     },
     {
       "id": "09-05-1934-2d53c891",
@@ -1099,7 +1193,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Joseph Kevin McNamara (5 September 1934 – 6 August 2017) was a British Labour politician who served as a Member of Parliament (MP) for almost 40 years."
     },
     {
       "id": "09-05-1934-a1c25554",
@@ -1120,7 +1216,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Sidney Myer (born Simcha Myer Baevski (Russian: Симха Майер Баевский, Belarusian: Сімха Маер Баеўскі); 8 February 1878 – 5 September 1934) was a Belarusian-born Australian businessman and philanthropist, best known for founding Myer, Australia's largest chain of department stores."
     },
     {
       "id": "09-05-1932-597583fb",
@@ -1136,7 +1234,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Upper Volta (French: Haute-Volta) was a colony of French West Africa established in 1919 in the territory occupied by present-day Burkina Faso. It was formed from territories that had been part of the colonies of Upper Senegal and Niger and the Côte d'Ivoire. The colony was dissolved on 5 September 1932, with parts being administered by the Côte d'Ivoire, French Sudan and the Colony of Niger.\n\nAfter World War II, on 4 September 1947, the colony was revived as a part of the French Union, with its previous boundaries. On 11 December 1958, it was reconstituted as the self-governing Republic of Upper Volta within the French Community, and two years later on 5 August 1960, it attained full independence. On 4 August 1984, the name was changed to Burkina Faso.\n\nThe name Upper Volta indicates that the country contains the upper part of the Volta River. The river is divided into three parts, called the Black Volta, White Volta and Red Volta."
     },
     {
       "id": "09-05-1932-6db4e329",
@@ -1157,7 +1257,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Paul Bern (né Levy; December 3, 1889 – September 5, 1932) was a German-born American film director, screenwriter and producer for Metro-Goldwyn-Mayer (MGM), where he became the assistant to producer Irving Thalberg. He helped launch the career of Jean Harlow, whom he married in July 1932; two months later, he was found dead of a gunshot wound, leaving what appeared to be a suicide note. Various alternative theories of his death have been proposed. MGM writer and film producer Samuel Marx believed that he was killed by his ex-common-law wife Dorothy Millette, who jumped to her death from a ferry two days afterward."
     },
     {
       "id": "09-05-1930-f6c08bca",
@@ -1178,7 +1280,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Robert Means Thompson (2 March 1849 – 5 September 1930) was a United States Navy officer, business magnate, philanthropist and a president of the American Olympic Association. He is the namesake of the destroyer USS Thompson (DD-627)."
     },
     {
       "id": "09-05-1926-791eb0a1",
@@ -1199,7 +1303,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Carmen Petra Basacopol (5 September 1926 – 15 October 2023) was a Romanian composer, pianist, musicologist and academic teacher. She taught at the National University of Music Bucharest, between 1962 and 2003, and at the Rabat Conservatoire in Morocco in the 1970s. As a musicologist, she achieved a PhD from the Sorbonne University in Paris in 1976, with a dissertation about three Romanian composers who had influenced her, George Enescu, Mihail Jora and Paul Constantinescu, composers representing essential features of Romanian music.\n\nShe composed music of many genres, with a focus on chamber music, including compositions with the harp; her works have been performed internationally. Her music has been described as stylistically diversified, \"defined by the freshness of inspiration, the elegance of construction and the ability to communicate directly with the listener through the simplicity of melodic and harmonic expression\"."
     },
     {
       "id": "09-05-1921-efcbf61d",
@@ -1220,7 +1326,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Jack Joseph Valenti (September 5, 1921 – April 26, 2007) was an American political advisor and lobbyist who served as a Special Assistant to U.S. President Lyndon B. Johnson. He was also the longtime president of the Motion Picture Association of America. During his 38-year tenure in the MPAA, he created the MPAA film rating system, and was generally regarded as one of the most influential pro-copyright lobbyists in the world."
     },
     {
       "id": "09-05-1920-cf51bbdc",
@@ -1241,7 +1349,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Alphonse Marie \"Fons\" Rademakers (5 September 1920 – 22 February 2007) was a Dutch actor, film director, film producer and screenwriter."
     },
     {
       "id": "09-05-1919-e57af3b7",
@@ -1262,7 +1372,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Elisabeth Volkenrath (née Mühlau; 5 September 1919 – 13 December 1945) was a German supervisor at several Nazi concentration camps during World War II.\n\nVolkenrath, née Mühlau, was an ungelernte Hilfskraft (unskilled worker) when she volunteered for service in a concentration camp. In October 1941 she began working at Ravensbrück concentration camp as a guard. In March 1942, she was sent to Auschwitz concentration camp where she worked in the same function as at Ravensbrück. At Auschwitz, she met SS-Rottenführer Heinz Volkenrath, who had worked there since 1941 as SS-Blockführer. The couple married in 1943. She participated in the selection of prisoners for the gas chambers and, in November 1944, was promoted to Oberaufseherin (supervising wardress) for all camp sections for female prisoners at Auschwitz.\n\nVolkenrath was transferred to Bergen-Belsen when Auschwitz was closed. From February 1945, she was Oberaufseherin at Bergen-Belsen."
     },
     {
       "id": "09-05-1914-b1b167d7",
@@ -1283,7 +1395,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "09-05-1912-4b9f7fa1",
@@ -1304,7 +1418,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Franklin Rosborough Thomas (September 5, 1912 – September 8, 2004) was an American animator and pianist. He was one of Walt Disney's leading team of animators known as the Nine Old Men."
     },
     {
       "id": "09-05-1912-a964ff6e",
@@ -1325,7 +1441,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Arthur MacArthur Jr. (June 2, 1845 – September 5, 1912) was a lieutenant general of the United States Army. He became the military Governor-General of the American-occupied Philippines in 1900; his term ended a year later due to clashes with the civilian governor, future-U.S. President William Howard Taft.\n\nHis son, Douglas MacArthur, was one of only five men promoted to the five-star rank of General of the Army during World War II. In addition to their both being promoted to the rank of general officer, Arthur MacArthur Jr. and Douglas MacArthur also share the distinction of having been the first father and son to each be awarded a Medal of Honor."
     },
     {
       "id": "09-05-1908-a33e1bad",
@@ -1346,7 +1464,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Josué de Castro, born Josué Apolônio de Castro (5 September 1908 – 24 September 1973), was a Brazilian physician, nutritionist, geographer, writer, public administrator, and activist against world hunger.\n\nHis book Geopolitics of Hunger was granted The Franklin D. Roosevelt Foundation Award in 1952 and the 1954 International Peace Prize. He was chairman of the United Nations' Food and Agriculture Organization (FAO). His disappointing experiences at FAO pushed him to become involved in the movement for world government, seeing it as the only viable solution to world hunger."
     },
     {
       "id": "09-05-1906-8d931a68",
@@ -1362,7 +1482,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Ralston Crawford (1906–1978) was a Canadian-born American painter, lithographer, photographer, and teacher. He is best known for his abstract representations of urban life and industry. He taught at the Cincinnati Art Academy (now Art Academy of Cincinnati) for many years."
     },
     {
       "id": "09-05-1905-9a771035",
@@ -1383,7 +1505,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Theodore Roosevelt Jr. (October 27, 1858 – January 6, 1919) was the 26th president of the United States, serving from 1901 to 1909. A member of the Republican Party and the 25th vice president, he assumed the presidency after President William McKinley was assassinated. Roosevelt was the youngest person to be president, at 42 years old.\n\nA sickly child with debilitating asthma, Roosevelt overcame health problems through a regime of vigorous exercise, which he called \"the strenuous life\". He was homeschooled and began a lifelong naturalist avocation before attending Harvard University. His book The Naval War of 1812 established his reputation as a historian and popular writer. Roosevelt became leader of the reform faction of Republicans in the New York State Legislature. After the simultaneous deaths of his first wife Alice Hathaway Lee Roosevelt and mother Martha Bulloch Roosevelt, he recuperated by buying and operating a cattle ranch in the Dakotas. Roosevelt served as the assistant secretary of the Navy under McKinley, and in 1898 helped plan the successful naval war against Spain. He resigned to help form and lead the Rough Riders, a unit that fought the Spanish Army in Cuba to great publicity. Returning a war hero, Roosevelt was elected New York's governor in 1898."
     },
     {
       "id": "09-05-1902-87073616",
@@ -1404,7 +1528,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Darryl Francis Zanuck (September 5, 1902 – December 22, 1979) was an American film producer and studio executive; he earlier contributed stories for films starting in the silent era. Best known as a co-founder of 20th Century Fox, he played a major part in the Hollywood studio system as one of its longest survivors (the length of his career was rivaled only by that of Adolph Zukor). Zanuck produced three films that won the Academy Award for Best Picture and won the Irving G. Thalberg Memorial Award three times, the only person to receive more than one."
     },
     {
       "id": "09-05-1902-c36b25f6",
@@ -1420,7 +1546,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Jean Van Kirk Dalrymple (September 2, 1902 – November 15, 1998) was an American theater producer, manager, publicist, and playwright. She was instrumental in the founding of New York City Center, and is best known for her productions there."
     },
     {
       "id": "09-05-1902-f0256bb4",
@@ -1441,7 +1569,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Rudolf Ludwig Carl Virchow (VEER-koh, FEER-khoh; 13 October 1821 – 5 September 1902) was a German physician, anthropologist, pathologist, prehistorian, biologist, writer, editor and politician. He is known as \"the father of modern pathology\" and as the founder of social medicine, and to his colleagues, the \"Pope of medicine\".\n\nVirchow studied medicine at the Friedrich Wilhelm University under Johannes Peter Müller. While working at the Charité hospital, his investigation of the 1847–1848 typhus epidemic in Upper Silesia laid the foundation for public health in Germany, and paved the way for his political and social careers. From it, he coined a well known aphorism: \"Medicine is a social science, and politics is nothing else but medicine on a large scale\". His participation in the Revolution of 1848 led to his expulsion from Charité the next year. He then published a newspaper Die Medizinische Reform (The Medical Reform). He took the first Chair of Pathological Anatomy at the University of Würzburg in 1849. After seven years, in 1856, Charité reinstated him to its new Institute for Pathology. He co-founded the political party Deutsche Fortschrittspartei, and was elected to the Prussian House of Representatives and won a seat in the Reichstag. His opposition to Otto von Bismarck's financial policy resulted in a duel challenge by the latter."
     },
     {
       "id": "09-05-1901-646d4b95",
@@ -1462,7 +1592,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Mario Scelba (5 September 1901 – 29 October 1991) was an Italian politician and statesman who was the 33rd prime minister of Italy from February 1954 to July 1955. A founder of Christian Democracy (DC), Scelba was one of the longest-serving Minister of the Interior in the history of the republic, having served at the Viminale Palace in three distinct terms from 1947 to 1962.\n\nA fervent pro-Europeanist, Scelba was President of the European Parliament from March 1969 to March 1971. Known for his law and order policies, he was a key figure in Italy's post-war reconstruction, thanks to his drastic reorganization of the Italian police, which came out heavily disorganised from the war."
     },
     {
       "id": "09-05-1888-5758d766",
@@ -1483,7 +1615,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Sarvepalli Radhakrishnan (5 September 1888 – 17 April 1975) was an Indian academic, philosopher and statesman who served as the Vice President of India from 1952 to 1962 and President of India from 1962 to 1967. He was the ambassador of India to the Soviet Union from 1949 to 1952. He was also the vice-chancellor of Banaras Hindu University from 1939 to 1948 and the vice-chancellor of Andhra University from 1931 to 1936. Radhakrishnan is considered one of the most influential and distinguished 20th century scholars of comparative religion and philosophy, he held the King George V Chair of Mental and Moral Science at the University of Calcutta from 1921 to 1932 and Spalding Chair of Eastern Religion and Ethics at University of Oxford from 1936 to 1952.\n\nRadhakrishnan's philosophy was grounded in Advaita Vedanta, reinterpreting this tradition for a contemporary understanding. He defended Hinduism against what he called \"uninformed Western criticism\", contributing to the formation of contemporary Hindu identity. He has been influential in shaping the understanding of Hinduism, in both India and the west, and earned a reputation as a bridge-builder between India and the West."
     },
     {
       "id": "09-05-1887-8226ed87",
@@ -1504,7 +1638,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "On 5 September 1887, a fire broke out in the backstage area of the Theatre Royal in Exeter, England, during the production of The Romany Rye. The fire caused panic throughout the theatre, with 186 people dying from a combination of the direct effects of smoke and flame, crushing and trampling, and trauma injuries from falling or jumping from the roof and balconies.\n\nThe death toll makes it the worst theatre disaster, the worst single-building fire, and the third worst fire-related disaster in UK history.\n\nMost of the dead were in the gallery of the theatre, which had only a single exit with several design flaws, and quickly became clogged with people trying to escape."
     },
     {
       "id": "09-05-1881-b029c935",
@@ -1525,7 +1661,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Field Marshal Henry Maitland Wilson, 1st Baron Wilson (5 September 1881 – 31 December 1964), also known as Jumbo Wilson, was a senior British Army officer of the 20th century. He saw active service in the Second Boer War and then during the First World War on the Somme and at Passchendaele. During the Second World War he served as general officer commanding-in-chief (GOC-in-C) British Troops in Egypt, in which role he launched Operation Compass, attacking Italian forces with considerable success, in December 1940. He went on to be Military Governor of Cyrenaica in February 1941, commanding a Commonwealth expeditionary force to Greece in April 1941 and general officer commanding (GOC) British Forces in Palestine and Trans-Jordan in May 1941.\n\nWilson became GOC Ninth Army in Syria and Palestine in October 1941, GOC Persia and Iraq Command in August 1942 and GOC Middle East Command in February 1943. He was Supreme Allied Commander in the Mediterranean from January 1944 and Chief of the British Joint Staff Mission in Washington D. C. from January 1945 until 1947."
     },
     {
       "id": "09-05-1881-6742119b",
@@ -1546,7 +1684,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Otto Bauer (5 September 1881 – 4 July 1938) was an Austrian politician who was one of the founders and leading thinkers of the Austromarxists who sought a middle ground between social democracy and revolutionary socialism. He was a member of the Austrian Parliament from 1907 to 1934, deputy party leader of the Social Democratic Workers' Party (SDAP) from 1918 to 1934, and Foreign Minister of the Republic of German-Austria in 1918 and 1919. In the latter position, he worked unsuccessfully to bring about the unification of Austria and the Weimar Republic. His opposition to the SDAP joining coalition governments after it lost its leading position in Parliament in 1920 and his practice of advising the party to wait for the proper historical circumstances before taking action were criticized by some for facilitating Austria's move from democracy to fascism in the 1930s. When the SDAP was outlawed by Chancellor Kurt Schuschnigg in 1934, Bauer went into exile, where he continued to work for Austrian socialism until his death."
     },
     {
       "id": "09-05-1877-363f230c",
@@ -1567,7 +1707,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The American Indian Wars, also known as the American Frontier Wars, and the Indian Wars, were initially fought by European colonial empires, the United States, Confederate States, Mexico and Republic of Texas against various American Indian tribes in North America. These conflicts occurred from the time of the earliest European colonial settlements in the 17th century until the end of the 19th century. The various conflicts resulted from a wide variety of factors, the most common being the desire of settlers and governments for tribal lands. The European powers and their colonies enlisted allied American Indian tribes to help them conduct warfare against each other's colonial settlements. After the American Revolution, many conflicts were local to specific states or regions and frequently involved disputes over land use; many involved retaliatory violence.\n\nAs American settlement expanded westward after the American Revolution, conflicts between the United States and American Indian nations increased in scale and frequency. A major turning point came during the War of 1812, when American Indian confederacies in the Old Northwest and the Southern United States allied with the British against the United States."
     },
     {
       "id": "09-05-1876-c7b333de",
@@ -1588,7 +1730,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Manuel José Blanco y Calvo de Encalada (April 21, 1790 – September 5, 1876) was a vice-admiral in the Chilean Navy, a political figure, and Chile's first President (Provisional) (1826)."
     },
     {
       "id": "09-05-1871-78504f1c",
@@ -1609,7 +1753,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Friedrich Karl Akel (5 September [O.S. 24 August] 1871 in Kaubi (now Pornuse) village, Mulgi Parish – 3 July 1941 in Tallinn) was an Estonian diplomat and politician who served as State Elder of Estonia in 1924."
     },
     {
       "id": "09-05-1862-72b4f55c",
@@ -1630,7 +1776,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "09-05-1836-03da0cfb",
@@ -1651,7 +1799,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Justiniano Borgoño Castañeda (5 September 1836 – 27 January 1921) was a Peruvian brigadier general and politician who served as the President of Peru, an office he held for four months in 1894. The son of a brigadier general in the Peruvian Army, Borgoño left behind agricultural administration to join the Army following the outbreak of the Peruvian Civil War of 1856–1858. He returned to military service nearly twenty years later to serve in the War of the Pacific, during which he survived a leg wound and being taken as a prisoner of war for three months.\n\nDuring the War of the Pacific, Borgoño declared loyalty to General Andrés Avelino Cáceres, who later appointed him as his Minister of War and Navy. He went on to become President Remigio Morales Bermúdez's Second Vice President. As a result of military intervention, as well as the influence of Cáceres, Borgoño supplanted the First Vice President, Pedro Alejandrino del Solar, and became the President of Peru in April 1894. Borgoño quickly called for general elections, allowing Cáceres' reelection in August of that year. After his presidency, Borgoño retired to Ancón, Lima, where he died in 1921."
     },
     {
       "id": "09-05-1817-250e57dc",
@@ -1672,7 +1822,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Count Aleksey Konstantinovich Tolstoy (Russian: Граф Алексей Константинович Толстой; 5 September [O.S. 24 August] 1817 – 10 October [O.S. 28 September] 1875), often referred to as A. K. Tolstoy, was a Russian poet, novelist, and playwright. He is considered to be the most important nineteenth-century Russian historical dramatist, primarily on account of the strength of his dramatic trilogy The Death of Ivan the Terrible (1866), Tsar Fyodor Ioannovich (1868), and Tsar Boris (1870). He also gained fame for his satirical works, published under his own name (History of the Russian State from Gostomysl to Timashev, The Dream of Councillor Popov) and under the collaborational pen name of Kozma Prutkov. His fictional works include the novella The Family of the Vourdalak, The Vampire (1841), and the historical novel Prince Serebrenni (1862).\n\nAleksey was a member of the Tolstoy family, and a second cousin of Leo Tolstoy. Due to his mother's closeness with the court of the Tsar, Aleksey was admitted to the future Alexander II's childhood entourage and became \"a comrade in games\" for the young Crown Prince. As a young man Tolstoy traveled widely, including trips to Italy and Germany, where he met Johann Wolfgang von Goethe."
     },
     {
       "id": "09-05-1816-2cb0a6ff",
@@ -1693,7 +1845,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Louis XVIII (Louis Stanislas Xavier; 17 November 1755 – 16 September 1824), known as the Desired (French: le Désiré), was King of France from 1814 to 1824, except for a brief interruption during the Hundred Days in 1815. Before his reign, he spent 23 years in exile from France beginning in 1791, during the French Revolution and the First French Empire.\n\nUntil his accession to the throne of France, he held the title of Count of Provence as brother of King Louis XVI, the last king of the Ancien Régime. On 21 September 1792, the National Convention abolished the monarchy and deposed Louis XVI, who was later executed by guillotine. When his young nephew Louis XVII died in prison in June 1795, the Count of Provence claimed the throne as Louis XVIII.\n\nFollowing the French Revolution and during the Napoleonic era, Louis XVIII lived in exile in Prussia, Great Britain, and Russia. When the Sixth Coalition first defeated Napoleon in 1814, Louis XVIII was placed in what he, and the French royalists, considered his rightful position. However, Napoleon escaped from his exile in Elba and restored the Napoleonic Empire. Louis XVIII fled, and a Seventh Coalition declared war on the French Empire, defeated Napoleon again, and again restored Louis XVIII to the French throne."
     },
     {
       "id": "09-05-1812-c0025968",
@@ -1714,7 +1868,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The United States declared war on Britain on 18 June 1812. Although peace terms were agreed upon in the December 1814 Treaty of Ghent, the war did not officially end until the peace treaty was ratified by the United States Senate on 17 February 1815.\n\nThe United States objected to British restrictions on American trade with Napoleonic France and to the Royal Navy's impressment of seamen from American vessels, including men the United States considered American citizens. Opinion in the US was split on how to respond, and although majorities in both the House and Senate voted for war in June 1812, they were divided along strict party lines, with the Democratic-Republican Party in favour and the Federalist Party against. News of British concessions made in an attempt to avoid war did not reach the US until late July, by which time the conflict was already underway. Britain, engaged in a series of conflicts against France, defended its maritime system as necessary to the defeat of Napoleon and treated many impressed sailors as British subjects. Tensions were also intensified by British relations with Indigenous confederacies resisting American expansion in the Old Northwest."
     },
     {
       "id": "09-05-1806-c8a2e298",
@@ -1735,7 +1891,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Christophe Léon Louis Juchault de Lamoricière (5 September 1806 – 11 September 1865) was a 19th-century French general."
     },
     {
       "id": "09-05-1793-71a807ee",
@@ -1756,7 +1914,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The French Revolution was a period resulting in the political and societal changes in France that began with the Estates General of 1789 and ended with the Coup of 18 Brumaire on 9 November 1799. Many of the revolution's ideas are considered fundamental principles of liberal democracy, and its values remain central to modern French political discourse. It was caused by a combination of social, political, and economic factors which the existing regime proved unable to manage.\n\nFinancial crisis and widespread social distress led to the convocation of the Estates General in May 1789, its first meeting since February 1614. The representatives of the Third Estate broke away and re-constituted themselves as a National Assembly in June. The Storming of the Bastille in Paris on 14 July led to a series of radical measures by the Assembly, including the abolition of feudalism, state control over the Catholic Church in France, and issuing the Declaration of the Rights of Man and of the Citizen.\n\nThe next three years were dominated by a struggle for political control. King Louis XVI's attempted flight to Varennes in June 1791 further discredited the French monarchy, and military defeats after the outbreak of the French Revolutionary Wars in April 1792 led to the insurrection of 10 August 1792."
     },
     {
       "id": "09-05-1792-935f818c",
@@ -1777,7 +1937,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Ours-Pierre-Armand Petit-Dufrénoy (5 September 1792 – 20 March 1857) was a French geologist and mineralogist."
     },
     {
       "id": "09-05-1791-50b5d136",
@@ -1798,7 +1960,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Olympe de Gouges (born Marie Gouze; 7 May 1748 – 3 November 1793) was a French playwright and political activist. She is best known for her Declaration of the Rights of Woman and of the Female Citizen and other writings on women's rights and abolitionism.\n\nBorn in southwestern France, de Gouges began her prolific career as a playwright in Paris in the 1780s. A passionate advocate of human rights, she was one of France's earliest public opponents of slavery. Her plays and pamphlets spanned a wide variety of issues including divorce and marriage, children's rights, unemployment and social security. In addition to her being a playwright and political activist, she was also a small time actress prior to the Revolution. De Gouges welcomed the outbreak of the French Revolution but soon became disenchanted when equal rights were not extended to women. In 1791, in response to the 1789 Declaration of the Rights of Man and of the Citizen, de Gouges published her Declaration of the Rights of Woman and of the Female Citizen, in which she challenged the practice of male authority and advocated for equal rights for women.\n\nDe Gouges was associated with the moderate Girondins and opposed the execution of Louis XVI."
     },
     {
       "id": "09-05-1781-413c8d7e",
@@ -1819,7 +1983,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "The Battle of the Chesapeake, also known as the Battle of the Virginia Capes or simply the Battle of the Capes, was a fleet action which took place near the mouth of the Chesapeake Bay on 5 September 1781 during the American Revolutionary War. It was fought between a British fleet led by Rear-Admiral of the Red Sir Thomas Graves and a French fleet under Lieutenant général des armées navales François Joseph Paul de Grasse. The strategically decisive battle prevented the Royal Navy from reinforcing or evacuating the besieged British army of Lieutenant-general Lord Cornwallis at Yorktown, Virginia. With its victory, the French navy was able to gain control over local sea lanes and provided the Franco-American besiegers with siege artillery and troops reinforcements. These proved decisive in securing Cornwallis' surrender, which led to British acknowledgement of American independence.\n\nDe Grasse had the option to attack British forces in either New York or Virginia; he opted for Virginia, arriving at the Chesapeake at the end of August. Graves learned that de Grasse had sailed from the West Indies for North America and that French Admiral de Barras had also sailed from Newport, Rhode Island. He concluded that they were going to join forces at the Chesapeake."
     },
     {
       "id": "09-05-1774-0af0a862",
@@ -1840,7 +2006,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Parliament of the United Kingdom of Great Britain and Northern Ireland is the supreme legislative body of the United Kingdom. It meets at the Palace of Westminster in London. It is bicameral, consisting of the House of Commons and the House of Lords, with the sovereign forming a third constitutional element. Acting together to legislate, these constitute the King-in-Parliament. Legislative authority has been devolved to the Scottish Parliament, Welsh Parliament, and Northern Ireland Assembly to differing degrees, while the UK Parliament retains authority to legislate in reserved matters and the power to legislate in devolved areas.\n\nThe House of Commons is the elected lower chamber, comprising 650 members elected from single-member constituencies using first-past-the-post voting. The House of Lords is the upper chamber and consists of the Lords Temporal, principally life peers, and the Lords Spiritual, bishops of the Church of England. The Commons has legislative primacy: under the Parliament Acts 1911 and 1949, the Lords can generally delay, rather than permanently block, legislation passed by the Commons. The government must retain the confidence of the House of Commons, and ministers are accountable to Parliament through debates, questions, and parliamentary committees."
     },
     {
       "id": "09-05-1735-6eff98b2",
@@ -1861,7 +2029,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Johann Christian Bach (5 September 1735 – 1 January 1782) was a German composer of the Classical era and the youngest son of Johann Sebastian Bach.\n\nBach received his early musical training from his father, and later from his half-brother, Carl Philipp Emanuel Bach in Berlin. After his time in Berlin he made his way to Italy to study with the famous Padre Martini in Bologna. While in Italy, J.C. Bach was appointed as an organist at the Milan Cathedral. In 1762 he became a composer to the King’s Theatre in London where he wrote a number of successful Italian operas and became known as \"The English Bach,\" as well as \"John Bach.\"\n\nBach is responsible for the development of the sinfonia concertante form. He became one of the most influential figures of the classical period, influencing compositional styles of prolific composers like Joseph Haydn and Wolfgang Amadeus Mozart. There are two others named Johann Christian Bach in the Bach family tree, but neither was a composer."
     },
     {
       "id": "09-05-1698-4a15fa72",
@@ -1882,7 +2052,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Tsar, also spelled czar, tzar, or csar, is a Slavic title derived from the Latin word caesar. It was intended to mean \"emperor\" in the European medieval sense of the term—a ruler with the same rank as a Roman emperor, holding it by the approval of another emperor or a supreme ecclesiastical official—but was usually considered by Western Europeans to be equivalent to \"king\".\n\nTsar and its variants were the official titles in the First Bulgarian Empire (681–1018), the Second Bulgarian Empire (1185–1396), the Kingdom of Bulgaria (1908–1946), the Serbian Empire (1346–1371), and the Tsardom of Russia (1547–1721). The first monarch to adopt the title of tsar was Simeon I of Bulgaria. Simeon II, the last tsar of Bulgaria, is the last person (and only living person as of 2026) to have held this title."
     },
     {
       "id": "09-05-1697-c5b18799",
@@ -1903,7 +2075,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "The Nine Years' War was a European great power conflict from 1688 to 1697 between France and the Grand Alliance. Fought primarily in Europe, related conflicts include the Williamite War in Ireland, and King William's War in North America.\n\nThe 1678 Treaty of Nijmegen that ended the Franco-Dutch War was the highpoint of the French expansionist policies pursued by Louis XIV. Over the next few years, he continued attempts to strengthen France's frontiers, culminating in the 1683 to 1684 War of the Reunions. The Truce of Ratisbon guaranteed these new borders for twenty years, but concerns among European Protestant states over French expansion and anti-Protestant policies led to the creation of the Grand Alliance, headed by William of Orange.\n\nIn September 1688 Louis led an army across the Rhine to seize additional territories beyond it. This move was designed to extend his influence and pressure the Holy Roman Empire into accepting his territorial and dynastic claims. However, Holy Roman Emperor Leopold I and German princes supported the Dutch in opposing French aims, while the Glorious Revolution of November 1688 secured English resources and support for the Alliance. Over the next few years, fighting focused around the Spanish Netherlands, the Rhineland, the Duchy of Savoy, and Catalonia."
     },
     {
       "id": "09-05-1667-d93188a7",
@@ -1924,7 +2098,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Giovanni Girolamo Saccheri (5 September 1667 – 25 October 1733) was an Italian Jesuit priest, scholastic philosopher, and mathematician. He is considered the forerunner of non-Euclidean geometry."
     },
     {
       "id": "09-05-1661-7e30fb4a",
@@ -1945,7 +2121,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Nicolas Fouquet, marquis de Belle-Île, vicomte de Melun et Vaux (27 January 1615 – 23 March 1680) was the Superintendent of Finances in France from 1653 until 1661 under King Louis XIV. He had a glittering career, and acquired enormous wealth. He fell out of favor, accused of peculation (maladministration of the state's funds) and lèse-majesté (disrespect to the monarch). The king had him imprisoned from 1661 until his death in 1680."
     },
     {
       "id": "09-05-1590-3fb923b3",
@@ -1966,7 +2144,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Alexander Farnese (Italian: Alessandro Farnese, Spanish: Alejandro Farnesio; 27 August 1545 – 3 December 1592) was an Italian noble and military leader, who was Duke of Parma, Piacenza and Castro from 1586 to 1592, as well as Governor of the Spanish Netherlands from 1578 to 1592. Nephew to King Philip II of Spain, he served in the Battle of Lepanto and the subsequent campaigns of the Holy League against the Ottoman Empire. He was later appointed general of the Spanish army during the Dutch revolt and its ramifications, serving in Netherlands, France and the Holy Roman Empire until his death in 1592.\n\nFarnese was regarded by contemporaries and historians as the greatest general of his age, as well as one of the best in history, for his talents as a commander, strategist and diplomat. He held a high leadership over the soldiers and mercenaries of varied nationalities which composed the Spanish tercios, including Spaniards, Italians, Germans and Walloons. His campaigns marked Spain's greatest successes in the Eighty Years' War, giving the Spanish crown permanent control of the southern provinces, in the process establishing the cultural and religious separation which would eventually become the nation of Belgium.\n\nDuring the French Wars of Religion, he decisively relieved Paris for the Catholic League, and also intervened in the Cologne War, granting victory to Ernest of Bavaria."
     },
     {
       "id": "09-05-1548-cd04da74",
@@ -1987,7 +2167,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Catherine Parr (c. July or August 1512 – 5 September 1548) was Queen of England and Ireland as the last of the six wives of King Henry VIII from their marriage on 12 July 1543 until Henry's death on 28 January 1547. Catherine was the final queen consort of the House of Tudor, and outlived Henry by a year and eight months. With four husbands, she is the most-married English queen. She was the first woman in England to publish in print an original work under her own name in the English language.\n\nCatherine had a close relationship with Henry's three children, Mary, Elizabeth, and Edward. She was personally involved in the education of Elizabeth and Edward. She was influential in persuading Henry to pass the Third Succession Act in 1543 which restored Mary and Elizabeth to the line of succession. Catherine was appointed regent from July to September 1544 while Henry was on a military campaign in France; in the event that he lost his life, she was to rule as regent until Edward came of age. However, he did not give her any function in government in his will.\n\nOn account of her Protestant sympathies, she provoked the enmity of anti-Protestant officials, who sought to turn the King against her; a warrant for her arrest was drawn up, probably in the spring of 1546. However, she and the king soon reconciled."
     },
     {
       "id": "09-05-1234-849d42e0",
@@ -2008,7 +2190,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "The Decretals of Gregory IX (Latin: Decretales Gregorii IX), also collectively called the Liber extra, are a source of medieval Catholic canon law. In 1230, Pope Gregory IX ordered his chaplain and confessor, Raymond of Penyafort, a Dominican, to form a new canonical collection destined to replace the Decretum Gratiani, which was the chief collection of legal writings for the church for over 90 years. It has been said that the pope used these letters to emphasize his power over the Universal Church."
     },
     {
       "id": "09-05-917-e7a131f5",
@@ -2024,7 +2208,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Liu Yan (traditional Chinese: 劉龑; simplified Chinese: 刘䶮; pinyin: Liú Yǎn; Jyutping: Lau4 Jim2; 889 – 10 June 942), né Liu Yan (劉巖), also named Liu Zhi (劉陟) (from c. 896 to 911) and briefly as Liu Gong (劉龔), also known by his temple name as the Emperor Gaozu of Southern Han (南漢高祖), was the first emperor of the Chinese Southern Han dynasty, one of the Ten Kingdoms during the Five Dynasties and Ten Kingdoms period."
     },
     {
       "id": "09-05-394-ebd91e82",
@@ -2045,7 +2231,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "The Battle of the Frigidus, also called the Battle of the Frigid River, was fought on 5 and 6 September 394 between the armies of the Roman emperor Theodosius the Great and the rebel augustus Eugenius (r. 392–394), in the eastern border of Roman Italy. Theodosius won the battle and defeated the usurpation of Eugenius and Arbogast, restoring unity to the Roman Empire. The battlefield, in the Claustra Alpium Iuliarum near the Julian Alps through which Theodosius's army had passed, was probably in the Vipava Valley – with the Frigidus River being the modern Vipava – or possibly in the valley of the Isonzo.\n\nTimasius, the magister militum, commanded the Theodosian army with help from the magister utriusque militiae Stilicho. Arbogast, previously the magister militum under Theodosius's brother-in-law and senior co-emperor Valentinian II (r. 375–392), commanded Eugenius's forces. It was Arbogast who had engineered Eugenius's acclamation after Valentinian's mysterious death. With reinforcements from Theodosius's allies among the Goths led by Alaric and Gainas, and from Bacurius the Iberian, Theodosius's army defeated Eugenius's, and Eugenius was captured and executed. Arbogast killed himself after the battle. The fighting ended the third civil war of Theodosius's reign, after the two fought against Magnus Maximus (r. 383–388)."
     },
     {
       "id": "09-05-0-b9cdcb34",
@@ -2065,7 +2253,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Bertin (Latin: Bertinus; c. 615 – c. 709 AD), also known as Saint Bertin the Great, was the Frankish abbot of a monastery in Saint-Omer later named the Abbey of Saint Bertin after him. He is venerated as a saint by the Catholic and Orthodox Churches. The fame of Bertin's learning and sanctity was so great that in a short time more than 150 monks lived under his rule. Among them were St. Winnoc and his three companions who had come from Brittany to join Bertin's community and assist in the conversions. Nearly the whole Morini region was Christianized."
     },
     {
       "id": "09-05-0-34c58d3e",
@@ -2085,7 +2275,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Jeûne genevois (meaning Geneva fast) is a public holiday in the canton of Geneva, Switzerland which occurs on the Thursday following the first Sunday of September. It dates back to the 16th century."
     },
     {
       "id": "09-05-0-16d677cb",
@@ -2105,7 +2297,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "An academic year, or school year, is a period that schools, colleges and universities use to measure the duration of the studies for the given the educational level. Academic years are often divided into academic terms. Students attend classes and do relevant exams and homework during this time, which comprises school days (days when there is education) and school holidays (when there is a break from education). The duration of school days, holidays and school year varies across the world. The days in the school year depend on the state or country. For example, in most of the US states, there are 180 days in a school year, but in the US state of Minnesota there are 165 days in the year."
     },
     {
       "id": "09-05-0-0c9c8e94",
@@ -2125,7 +2319,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "The International Day of Charity is an international day observed annually on 5 September. It was declared by the United Nations General Assembly in 2012. The prime purpose of the International Day of Charity is to raise awareness and provide a common platform for charity related activities all over the world for individuals, charitable, philanthropic and volunteer organizations for their own purposes on the local, national, regional and international level."
     },
     {
       "id": "09-05-0-a78ca6a2",
@@ -2145,7 +2341,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Teachers' Day is a special day for the appreciation of teachers. It may include celebrations to honor them for their special contributions in a particular field area, or the community tone in education. This is one of the most celebrated days and the primary reason why countries celebrate this day on different dates, unlike many other International Days. For example, Argentina has commemorated Domingo Faustino Sarmiento's death on 11 September as Teachers' Day since 1915. In India, the birthday of the second president Sarvepalli Radhakrishnan, 5 September, is celebrated as Teachers' Day since 1962.\n\nMany countries celebrate their Teachers' Day on 5 October in conjunction with World Teachers' Day, which was established by UNESCO in 1994."
     },
     {
       "id": "09-05-0-fcb70aa4",
@@ -2160,7 +2358,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "A flag day is a flag-related holiday, a day designated for flying a certain flag (such as a national flag) or a day set aside to celebrate a historical event such as a nation's adoption of its flag.\n\nFlag days are usually codified in national statutes passed by legislative bodies or parliaments; however, in some countries a decree or proclamation by the head of state or chief executive can also order a flag day. The statute, or the proclamation or decree, may specify locations where flags are to be flown and how (for example, at full- or half-staff); alternatively, custom may prevail. The flag day is naturally a flag-flying day."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "date": "02-25",
   "display_date": "February 25",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:32:20Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -136,7 +136,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Cuba, officially the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays. Situated at the convergence of the Caribbean Sea, Gulf of Mexico, and Atlantic Ocean, Cuba is located east of the Yucatán Peninsula, south of both Florida and the Bahamas, west of Hispaniola, and north of Jamaica and the Cayman Islands. Cuba is the largest country in the Caribbean by area and the third-largest by population, after Haiti and the Dominican Republic. Culturally, Cuba is considered to be part of Latin America. Its capital and largest city is Havana.\n\nCuba was inhabited as early as the 4th millennium BC, with the Guanahatabey and Taíno peoples present at the time of Spanish colonization in the 15th century. Cuba's population descends primarily from three groups: pre-Columbian indigenous peoples, chiefly the Taíno and Ciboney, Spanish settlers and immigrants (mainly from Andalusia, the Canary Islands, Galicia, and Asturias), and sub-Saharan Africans brought through the transatlantic slave trade. The territory remained part of the Spanish Empire until the Spanish–American War of 1898, after which it was occupied by the United States and gained independence in 1902."
     },
     {
       "id": "02-25-2025-b27d7127",
@@ -157,7 +159,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Patrick Henry Kelly (17 April 1946 – 25 February 2025), better known as Henry Kelly, was an Irish radio and television broadcaster and journalist who was based in the United Kingdom."
     },
     {
       "id": "02-25-2020-a5d264db",
@@ -172,7 +176,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Gui Minhai (Chinese: 桂民海; pinyin: Guì Mínhǎi; Jyutping: gwai3 man4 hoi2; born 5 May 1964), also known as Michael Gui, is a Hong Kong-Swedish book publisher and writer. He is an author of many books related to Chinese politics and Chinese political figures; Gui authored around 200 books during his ten-year career under the pen-name Ah Hai (阿海) and was one of three shareholders of Causeway Bay Books in Hong Kong.\n\nGui went missing in Thailand in late 2015, one of five men who vanished in a string of incidents known as the Causeway Bay Books disappearances. The case ignited fears locally and in Britain over the collapse of \"one country, two systems\", over the possibility that people could be subject to rendition from Hong Kong and from other countries by Chinese law enforcement. The Chinese government had been silent about holding him in custody for three months, at which point a controversial video confession was broadcast on mainland media. In it, Gui said that he had returned to mainland China and surrendered to the authorities of his own volition; he appeared to indicate that he was prepared to follow the course of justice in China, while waiving protection as a Swedish citizen. Gui's case has severely strained the relations between Sweden and China.\n\nMany observers expressed doubts about the sincerity and credibility of Gui's confession."
     },
     {
       "id": "02-25-2016-3173c3f1",
@@ -188,7 +194,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "On February 25, 2016, three people were killed and fourteen others injured in a series of shootings in Newton and Hesston, Kansas, including in and outside an Excel Industries building. The shooter, identified as Excel employee Cedric Larry Ford, was then killed by a responding police officer."
     },
     {
       "id": "02-25-2015-42e0c082",
@@ -209,7 +217,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "The 2015 Afghanistan avalanches were a series of devastating snow avalanches that occurred in late February 2015 across northeastern Afghanistan, primarily affecting four provinces. The hardest hit was Panjshir Province, where entire villages were buried under the snow. The disaster claimed the lives of up to 308 people, making it one of the deadliest avalanches in Afghanistan's history. The avalanches also impacted Parwan Province, causing widespread destruction and further complicating rescue efforts in the remote, mountainous regions."
     },
     {
       "id": "02-25-2015-8b99f394",
@@ -230,7 +240,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Eugenie Clark (May 4, 1922 – February 25, 2015), popularly known as The Shark Lady, was an American ichthyologist known for both her research on shark behavior and her study of fish in the order Tetraodontiformes. Clark was a pioneer in the field of scuba diving for research purposes. In addition to being regarded as an authority in marine biology, Clark was popularly recognized and used her fame to promote marine conservation."
     },
     {
       "id": "02-25-2009-8bb3f880",
@@ -251,7 +263,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Pilkhana (Bengali: পিলখানা) is a para-military cantonment in Dhaka. It is the headquarters of Border Guard Bangladesh, located to the south of Dhanmondi in Dhaka of Bangladesh."
     },
     {
       "id": "02-25-2009-16bc4046",
@@ -272,7 +286,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Turkish Airlines Flight 1951 (also known as the Poldercrash or the Schiphol Polderbaan incident) was a passenger flight that crashed during landing at Amsterdam Schiphol Airport, the Netherlands, on 25 February 2009, resulting in the deaths of nine passengers and crew, including all three pilots.\n\nThe aircraft, a Turkish Airlines Boeing 737-800, crashed into a field about 1.5 km (0.9 mi) north of the Polderbaan runway (18R), prior to crossing the A9 motorway inbound, at 09:26 UTC (10:26 CET), having flown from Istanbul, Turkey. The aircraft broke into three pieces on impact. The wreckage did not catch fire.\n\nThe crash was caused primarily by the aircraft's automated reaction, which was triggered by a faulty radio altimeter. This caused the autothrottle to decrease the engine power to idle during approach. The crew noticed this too late to take appropriate action to increase thrust and recover the aircraft before it stalled and crashed. Boeing has since issued a bulletin to remind pilots of all 737 series and BBJ aircraft of the importance of monitoring airspeed and altitude, advising against the use of autopilot or autothrottle while landing in cases of radio altimeter discrepancies."
     },
     {
       "id": "02-25-2008-fd1bed61",
@@ -288,7 +304,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Hans Raj Khanna (3 July 1912 – 25 February 2008) was an Indian judge, jurist and advocate who propounded the basic structure doctrine in 1973 and attempted to uphold civil liberties during the time of Emergency in India in a lone dissenting judgement in 1976. He entered the Indian judiciary in 1952 as an Additional District and Sessions Judge and subsequently was elevated as a judge to the Supreme Court of India in 1971 where he continued till his resignation in 1977.\n\nHe is most notably remembered for his minority judgment in the highly publicized ADM Jabalpur v. Shiv Kant Shukla habeas corpus case during the 1975 - 1977 Indian Emergency, in which the remaining four judges of the five-member bench, Chief Justice A. N. Ray, Justice M. H. Beg, Justice Y. V. Chandrachud and Justice P. N. Bhagwati, agreed with the government's view that even the fundamental rights enshrined in the Constitution of India like the right to life and liberty stood abrogated during a period of national emergency. Khanna was the lone dissenting vote; his opinion, claimed that Article 21 (on protection of life and personal liberty) of the Constitution could not possibly be the sole repository of the fundamental rights to life and liberty as these predate the Constitution itself."
     },
     {
       "id": "02-25-2005-f0e1374d",
@@ -309,7 +327,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Peter Benenson (born Peter James Henry Solomon; 31 July 1921 – 25 February 2005) was a British barrister, human rights activist and the founder of the human rights group Amnesty International (AI); a global movement that claims to have more than 10 million members in over 150 countries and territories, who campaign to end abuses on human rights and to secure the release of political prisoners.\n\nHe refused all honours for most of his life, but in his 80s, largely to please his family, he accepted the Pride of Britain Award for Lifetime Achievement in 2001. In the 1980s, he became the chairman of Association of Christians Against Torture. Also, in the 1990s Peter Benenson organized aid for Romanian orphans. He also founded a group to aid victims of celiac disease which he had."
     },
     {
       "id": "02-25-2001-ccd99971",
@@ -330,7 +350,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Sir Donald George Bradman (27 August 1908 – 25 February 2001), nicknamed \"the Don\", was an Australian international cricketer, widely acknowledged as the greatest batsman of all time. His cricketing successes have been claimed by Shane Warne, among others, to make Bradman the \"greatest sportsperson\" in history. Bradman's career Test batting average of 99.94 is considered by some to be the greatest achievement by any sportsman in any major sport.\n\nThe story that the young Bradman practised alone with a cricket stump and a golf ball is part of Australian folklore. His meteoric rise from bush cricket to the Australian Test team took just over two years. Before his 22nd birthday, he had set many records for top-scoring, some of which still stand, and became Australia's sporting idol at the height of the Great Depression. This hero status grew and continued through the Second World War.\n\nDuring a 20-year playing career, Bradman consistently scored at a level that made him, in the words of former Australia captain Bill Woodfull, \"worth three batsmen to Australia\". A controversial set of tactics, known as Bodyline, was specially devised by the England team to curb his scoring. As a captain and administrator, Bradman was committed to attacking, entertaining cricket; he drew spectators in record numbers. He hated the constant adulation, however, and it affected how he dealt with others."
     },
     {
       "id": "02-25-1999-3140e74f",
@@ -351,7 +373,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Minerva Airlines Flight 1553, was a regularly scheduled commercial passenger flight from Cagliari to Genoa operated by Minerva Airlines under the Alitalia Express brand via a codeshare agreement with Alitalia. On 25 February 1999, the Dornier 328 serving the flight lost control and overran the runway while landing at Genoa Cristoforo Colombo Airport. Of the 31 occupants on board, three died, including the flight attendant; another passenger later died in hospital. The aircraft was damaged beyond repair."
     },
     {
       "id": "02-25-1999-5bb48897",
@@ -372,7 +396,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Glenn Theodore Seaborg (SEE-borg; April 19, 1912 – February 25, 1999) was an American chemist whose involvement in the synthesis, discovery and investigation of ten transuranium elements earned him a share of the 1951 Nobel Prize in Chemistry. His work in this area also led to his development of the actinide concept and the arrangement of the actinide series in the periodic table of the elements.\n\nSeaborg spent most of his career as an educator and research scientist at the University of California, Berkeley, serving as a professor, and, between 1958 and 1961, as the university's second chancellor. He advised ten US presidents—from Harry S. Truman to Bill Clinton—on nuclear policy and was Chairman of the United States Atomic Energy Commission from 1961 to 1971, where he pushed for commercial nuclear energy and the peaceful applications of nuclear science. Throughout his career, Seaborg worked for arms control. He was a signatory to the Franck Report and contributed to the Limited Test Ban Treaty, the Nuclear Non-Proliferation Treaty and the Comprehensive Test Ban Treaty. He was a well-known advocate of science education and federal funding for pure research."
     },
     {
       "id": "02-25-1994-6555b39c",
@@ -388,7 +414,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Baruch Kopel Goldstein (Hebrew: ברוך קאפל גולדשטיין; born Benjamin Carl Goldstein; December 9, 1956 – February 25, 1994) was an American-Israeli physician and religious extremist who, in 1994, murdered 29 Palestinians in Hebron in the Israeli-occupied West Bank, an incident of Jewish terrorism. Goldstein was a supporter of Kach, a religious Zionist party that the United States, the European Union and other countries designate as a terrorist organization. Kach was banned less than a month after Goldstein's attacks on account of statements made in support of his actions.\n\nBorn in 1956 in Brooklyn, New York City, to an Orthodox Jewish family, Goldstein received his education there, starting with Jewish scripture studies, and eventually studying medicine at Yeshiva University. In the United States, he was a member of the Jewish Defense League (JDL), a militant Jewish organization founded by his boyhood acquaintance Meir Kahane. In 1983, Goldstein immigrated to Israel, and served as a physician in the Israeli military, during which he refused to treat Arabs, including those serving as soldiers. Later, he worked as a physician, and lived in the Israeli settlement of Kiryat Arba near Hebron in the Israeli-occupied West Bank. Goldstein was active in Kahane's Kach party, and was third on the party list for the Knesset during the 1984 elections."
     },
     {
       "id": "02-25-1994-6c693b0e",
@@ -403,7 +431,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Baruch Kopel Goldstein (Hebrew: ברוך קאפל גולדשטיין; born Benjamin Carl Goldstein; December 9, 1956 – February 25, 1994) was an American-Israeli physician and religious extremist who, in 1994, murdered 29 Palestinians in Hebron in the Israeli-occupied West Bank, an incident of Jewish terrorism. Goldstein was a supporter of Kach, a religious Zionist party that the United States, the European Union and other countries designate as a terrorist organization. Kach was banned less than a month after Goldstein's attacks on account of statements made in support of his actions.\n\nBorn in 1956 in Brooklyn, New York City, to an Orthodox Jewish family, Goldstein received his education there, starting with Jewish scripture studies, and eventually studying medicine at Yeshiva University. In the United States, he was a member of the Jewish Defense League (JDL), a militant Jewish organization founded by his boyhood acquaintance Meir Kahane. In 1983, Goldstein immigrated to Israel, and served as a physician in the Israeli military, during which he refused to treat Arabs, including those serving as soldiers. Later, he worked as a physician, and lived in the Israeli settlement of Kiryat Arba near Hebron in the Israeli-occupied West Bank. Goldstein was active in Kahane's Kach party, and was third on the party list for the Knesset during the 1984 elections."
     },
     {
       "id": "02-25-1991-2aae07d8",
@@ -424,7 +454,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Warsaw Pact (WP), formally the Treaty of Friendship, Cooperation and Mutual Assistance (TFCMA), was a collective defence treaty signed in Warsaw, Poland, between the Soviet Union and seven other Eastern Bloc socialist republics in Central and Eastern Europe in May 1955, during the Cold War. The term \"Warsaw Pact\" commonly refers to both the treaty itself and its resultant military alliance, the Warsaw Pact Organisation (WPO; also known as the Warsaw Treaty Organization, WTO). The Warsaw Pact was the military complement to the Council for Mutual Economic Assistance (Comecon), the economic organization for the Eastern Bloc states.\n\nDominated by the Soviet Union, the Warsaw Pact was established as a balance of power or counterweight to the North Atlantic Treaty Organization (NATO) and the Western Bloc. There was no direct military confrontation between the two organizations; instead, the conflict was fought on an ideological basis and through proxy wars. Both NATO and the Warsaw Pact led to the expansion of military forces and their integration into the respective blocs. The Warsaw Pact's largest military engagement was the Warsaw Pact invasion of Czechoslovakia, one of its own member states, in August 1968. All member states participated except for Albania and Romania, resulting in Albania's withdrawal from the pact less than one month later."
     },
     {
       "id": "02-25-1986-720fcbf8",
@@ -440,7 +472,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The People Power Revolution, also known as the EDSA Revolution, the Bloodless Revolution, or the February Revolution, was a series of popular demonstrations in the Philippines, mostly in Metro Manila, from February 22 to 25, 1986. There was a sustained campaign of civil resistance against regime violence and electoral fraud. The nonviolent revolution led to the departure of Ferdinand Marcos, the end of his 20-year dictatorship, and restoration of democracy in the Philippines.\n\nIt is also referred to as the Yellow Revolution due to the presence of yellow ribbons during demonstrations (in reference to the Tony Orlando and Dawn song \"Tie a Yellow Ribbon Round the Ole Oak Tree\") as a symbol of protest following the assassination of Filipino senator Benigno \"Ninoy\" Aquino Jr. in August 1983 upon his return to the Philippines from exile. It was widely seen as a victory of the people against two decades of presidential rule by President Marcos, and made news headlines as \"the revolution that surprised the world\".\n\nThe majority of the demonstrations took place on a long stretch of highway known as the EDSA (Epifanio de los Santos Avenue) in Metro Manila from February 22 to 25, 1986."
     },
     {
       "id": "02-25-1986-e8dab6e8",
@@ -460,7 +494,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Ferdinand Emmanuel Edralin Marcos Sr. (September 11, 1917 – September 28, 1989) was a Filipino lawyer and politician who served as the tenth president of the Philippines from 1965 to 1986. From 1972 to 1981, Marcos ruled the Philippines under martial law, embracing a policy of \"constitutional authoritarianism.\" Following the lifting of martial law in 1981, a wide-ranging economic crisis, and the assassination of Ninoy Aquino, Marcos was deposed in 1986 by the People Power Revolution and was succeeded as president by Aquino's widow, Corazon Aquino. He was also the father of Bongbong Marcos, the incumbent president of the Philippines since 2022.\n\nMarcos was born in Ilocos Norte in 1917. His father, Mariano Marcos, was a lawyer and politician who was later executed by guerillas for collaboration with the Japanese Army during World War II. In 1940, Marcos and his father were convicted of assassinating a political rival, Julio Nalundasan, but the conviction was overturned on appeal. Marcos joined the United States Army after the attack on Pearl Harbor in 1941 and fought the Japanese, who held him as a prisoner of war in 1942. After the war, he practiced law and was elected to represent Ilocos Norte in the Philippines House of Representatives from 1949 to 1959. He was elected to the Senate of the Philippines from 1959 to 1965, and served as Senate president from 1963 to 1965."
     },
     {
       "id": "02-25-1980-1a296beb",
@@ -481,7 +517,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Henck Alphonsus Eugène Arron (25 April 1936 – 4 December 2000) was a Surinamese politician who served as the first Prime Minister of Suriname after it gained independence in 1975. A member of the National Party of Suriname, he served from 24 December 1973 with the transition government, to 25 February 1980. He was overthrown in a coup d'état by the military, led by Dési Bouterse. Released in 1981 after charges of corruption were dropped, he returned to banking, his previous career. In 1987, Arron was elected as Vice President of Suriname and served until another coup in 1990 overthrew the government."
     },
     {
       "id": "02-25-1975-a212ac7b",
@@ -502,7 +540,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Chelsea Joy Handler (born February 25, 1975) is an American stand-up comedian, actress, writer, television host, and producer. She hosted the late-night talk show Chelsea Lately on the E! network from 2007 to 2014 and released a documentary series, Chelsea Does, on Netflix in January 2016. From 2016 to 2017, Handler hosted the talk show Chelsea on Netflix.\n\nIn 2012, Time named Handler one of the 100 most influential people in the world on its annual Time 100 list."
     },
     {
       "id": "02-25-1974-305c1139",
@@ -523,7 +563,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Dominic Rennie Raab (RAHB; born 25 February 1974) is a British politician, businessman and solicitor who served as British Deputy Prime Minister, Justice Secretary and Lord Chancellor from September 2021 to September 2022 and again from October 2022 to April 2023. He previously served as First Secretary of State and Foreign Secretary from 2019 to 2021. A member of the Conservative Party, Raab was Member of Parliament (MP) for Esher and Walton from 2010 to 2024.\n\nBorn in Buckinghamshire, Raab attended Dr Challoner's Grammar School. He studied law at Lady Margaret Hall, Oxford and went on to study for a master's degree at Jesus College, Cambridge. He began his career as a solicitor at Linklaters, before working at the Foreign and Commonwealth Office and as a political aide. He was elected for Esher and Walton at the 2010 general election. As a backbencher, Raab co-wrote a number of papers and books, including After the Coalition (2011) and Britannia Unchained (2012). He served as Parliamentary Under-Secretary of State for Justice in the second government of David Cameron from 2015 to 2016. Following Theresa May's appointment as Prime Minister, Raab returned to the backbenches but was appointed to the second May government as Minister of State for Courts and Justice following the 2017 general election."
     },
     {
       "id": "02-25-1971-e762affc",
@@ -544,7 +586,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Theodor Svedberg (30 August 1884 – 25 February 1971) was a Swedish chemist and Nobel laureate for his research on colloids and proteins using the ultracentrifuge. Svedberg was active at Uppsala University from the mid-1900s to late 1940s. While at Uppsala, Svedberg started as a docent before becoming the university's physical chemistry head in 1912. After leaving Uppsala in 1949, Svedberg was in charge of the Gustaf Werner Institute until 1967. Apart from his 1926 Nobel Prize, Svedberg was named a Foreign Member of the Royal Society in 1944 and became part of the National Academy of Sciences in 1945."
     },
     {
       "id": "02-25-1963-78a9602b",
@@ -560,7 +604,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Melville Jean Herskovits (September 10, 1895 – February 25, 1963) was an American anthropologist who helped to first establish African and African Diaspora studies in American academia. He is known for exploring the cultural continuity from African cultures as expressed in African-American communities. He worked with his wife, Frances (Shapiro) Herskovits (also an anthropologist) in the field in South America, the Caribbean and Africa. They jointly wrote several books and monographs."
     },
     {
       "id": "02-25-1957-5a605031",
@@ -581,7 +627,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Tharman Shanmugaratnam (born 25 February 1957) is a Singaporean politician and economist who has served as the ninth president of Singapore since 2023. A former member of the People's Action Party (PAP), he served as Member of Parliament (MP) for Taman Jurong of Jurong Group Representation Constituency (GRC) from 2001 to 2023.\n\nBorn in Singapore during British colonial rule, Tharman was elected as MP for Taman Jurong in the 2001 general election and was re-elected at the next subsequent four general elections in 2006, 2011, 2015, and 2020. Prior to his presidency, Tharman served as Senior Minister of Singapore between 2019 and 2023, Chairman of the Monetary Authority of Singapore between 2011 and 2023, and Deputy Prime Minister between 2011 and 2019. He also served as Coordinating Minister for Economic and Social Policies between 2011 and 2015, Minister for Finance between 2007 and 2015, Minister for Education between 2003 and 2008, and Minister for Manpower in 2011 and 2012.\n\nIn June 2023, Tharman announced his intention to run for the upcoming presidential election. On 7 June 2023, Tharman resigned from both the PAP and Parliament as the presidency is a non-partisan office. On 2 September, Tharman was announced as the winner after receiving 70.4% of the vote in a landslide victory and was elected as the ninth president of Singapore."
     },
     {
       "id": "02-25-1956-85f1db86",
@@ -597,7 +645,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "\"On the Cult of Personality and Its Consequences\" (Russian: «О культе личности и его последствиях», romanized: \"O kul'te lichnosti i yego posledstviyakh\") was a speech given by Nikita Khrushchev, the leader of the Soviet Union, on February 25, 1956. It was formally a report by the First Secretary of the Communist Party of the Soviet Union (a position held by Khrushchev) to the 20th Congress of the Communist Party of the Soviet Union.\n\nIt is popularly known as the Secret Speech (Russian: секретный доклад Хрущёва, romanized: sekretnyi doklad Khrushchyova) because the session was not open to journalists or non-party members, and the Central Committee classified it as \"not for publication\". Copies of the speech were read out at thousands of local meetings of the Communist Party of the Soviet Union (CPSU) and Komsomol organizations across the USSR, so its general content was widely known. The full text circulated informally and was published in the West within weeks, but was not published in the Soviet Union until 1989.\n\nKhrushchev's speech sharply criticized the rule of Joseph Stalin, the previous Soviet leader who had died in March 1953. Khrushchev condemned Stalin's purges, particularly the Great Purge of the late 1930s. He also charged Stalin with having fostered a cult of personality in himself as national leader, while ostensibly supporting communist ideals."
     },
     {
       "id": "02-25-1953-f596304d",
@@ -618,7 +668,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "José María Aznar López (born 25 February 1953) is a Spanish politician who served as Prime Minister of Spain from 1996 to 2004. He led the People's Party (PP), the dominant centre-right political party in Spain.\n\nIn his teens, he joined the Frente de Estudiantes Sindicalistas, a dissident Falangist student organisation. He studied law at the Complutense University of Madrid and first worked in the public sector as an Inspector of the Finances of the State (Spanish: Inspector de las Finanzas del Estado). He joined the People's Alliance, which was re-founded as the People's Party in 1989. He led the Junta of Castile and León from 1987 to 1989 and was Leader of the Opposition at the national level from 1989 to 1996. In 1995, he survived an assassination attempt from the Basque separatist group ETA.\n\nThe People's Party, led by Aznar, won the most parliamentary seats at the 1996 general election, but he failed to obtain a majority in the Congress of Deputies, which forced the PP to seek the support of Basque (EAJ-PNV), Catalan (CiU) and Canarian (CC) regionalists. He was finally sworn in as prime minister on 5 May 1996, and his first term was marked by market liberalization, deregulation of the economy, cutting of state expenses and privatization of several state-owned companies."
     },
     {
       "id": "02-25-1953-7aed5333",
@@ -639,7 +691,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Sergei Nikolaevich Winogradsky (Russian: Сергей Николаевич Виноградский; Ukrainian: Сергій Миколайович Виноградський; 13 September [O.S. 1 September] 1856 – 24 February 1953), also published under the name Sergius Winogradsky, was a Ukrainian and Russian microbiologist, ecologist and soil scientist who pioneered the cycle-of-life concept. Winogradsky discovered the first known form of lithotrophy during his research with Beggiatoa in 1887. He reported that Beggiatoa oxidized hydrogen sulfide (H2S) as an energy source and formed intracellular sulfur droplets. This research provided the first example of lithotrophy, but not autotrophy. Born in the capital of present-day Ukraine, his legacy is also celebrated by this nation.\n\nHis research on nitrifying bacteria would report the first known form of chemoautotrophy, showing how a lithotroph fixes carbon dioxide (CO2) to make organic compounds.\n\nHe is best known in school science as the inventor of the Winogradsky column technique for the study of sediment microbes."
     },
     {
       "id": "02-25-1951-136fce8b",
@@ -659,7 +713,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The 1951 Pan American Games, officially known as I Pan American Games (Spanish: I Juegos Panamericanos) and commonly known as Buenos Aires 1951, were held in Buenos Aires, Argentina between February 25 and March 9, 1951. The Pan American Games' origins were at the Games of the X Olympiad in Los Angeles, United States, where officials representing the National Olympic Committees of the Americas discussed the staging of an Olympic-style regional athletic competition for the athletes of the Americas.\n\nDuring the Pan-American Exposition at Dallas, United States, in 1937, a limited sports program was staged. These included athletics, boxing and wrestling, among others. This program was considered a success and a meeting of Olympic officials from the Americas was held.\n\nAt the Pan American Sports Conference held in 1940, it was decided to hold the 1st Pan American Games at Buenos Aires, Argentina, in 1942. The Pan American Sports Committee was formed to govern the games. Avery Brundage was elected as the first President. However, the Japanese attack on Pearl Harbor brought much of the Americas into World War II, thus forcing the cancellation of the 1942 games."
     },
     {
       "id": "02-25-1951-b227e6c9",
@@ -675,7 +731,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "The Pan American Games, known as the Pan Am Games, is a continental multi-sport event in the Americas first held in 1951. It features thousands of athletes participating in competitions to win different summer sports. It is held among athletes from nations across the Americas, every four years, the year before Summer Olympics. It is the second-oldest continental games in the world. The only Winter Pan American Games were held in 1990. In 2021, the Junior Pan American Games was held for the first time specifically for young athletes. The Pan American Sports Organization is the governing body of the Pan American Games movement, whose structure and actions are defined by the Olympic Charter.\n\nThe most recent event was the XIX Pan American Games, held in Santiago from 20 October to 5 November 2023. The XX Pan American Games will be held in 2027. Since the XV Pan American Games in 2007, host cities are contracted to manage both the Pan American and Parapan American Games, in which athletes with physical disabilities compete with one another. As the Paralympic Games, the Parapan American Games are held immediately following the Pan American Games.\n\nThe Pan American Games Movement consists of international sports federations, National Olympic Committees recognized by PASO, and organizing committees for each specific Pan American Games."
     },
     {
       "id": "02-25-1950-91206ccf",
@@ -696,7 +754,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Néstor Carlos Kirchner (25 February 1950 – 27 October 2010) was an Argentine lawyer and politician who served as the president of Argentina from 2003 to 2007. A member of the Justicialist Party, he previously served as Governor of Santa Cruz Province from 1991 to 2003, and mayor of Río Gallegos from 1987 to 1991. He later served as first gentleman of Argentina during the early tenure of his wife, Cristina Fernández de Kirchner, the first person to serve in this role. Ideologically, he identified himself as a Peronist and a progressive, with his political approach called Kirchnerism.\n\nBorn in Río Gallegos, Santa Cruz, Kirchner studied law at the National University of La Plata. He met and married Cristina Fernández at this time, returned with her to Río Gallegos at graduation, and opened a law firm. Commentators have criticized him for a lack of legal activism during the Dirty War, an issue he would involve himself in as president. Kirchner ran for mayor of Río Gallegos in 1987 and for governor of Santa Cruz in 1991. He was reelected governor in 1995 and 1999 due to an amendment of the provincial constitution. Kirchner sided with Buenos Aires provincial governor Eduardo Duhalde against President Carlos Menem."
     },
     {
       "id": "02-25-1950-b6536079",
@@ -717,7 +777,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "George Richards Minot (MY-not; December 2, 1885 – February 25, 1950) was an American medical researcher who shared the 1934 Nobel Prize in Physiology or Medicine with George Hoyt Whipple and William P. Murphy for their pioneering work on pernicious anemia."
     },
     {
       "id": "02-25-1948-a99298c9",
@@ -737,7 +799,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Edvard Beneš (28 May 1884 – 3 September 1948) was a Czech politician and statesman who served as the president of Czechoslovakia from 1935 to 1938, and again from 1939 to 1948. During the first six years of his second stint, he led the Czechoslovak government-in-exile during World War II.\n\nAs president, Beneš faced two major crises, which both resulted in his resignation. His first resignation came after the Munich Agreement and subsequent German occupation of Czechoslovakia in 1938, which resulted in his government's exile in the United Kingdom. The second came about with the 1948 Communist coup, which created a Communist regime in Czechoslovakia. Before his time as president, Beneš was also the first foreign affairs minister (1918–1935) and the fourth prime minister (1921–1922) of Czechoslovakia. The de facto leader of the Czech National Social Party, he was known as a skilled diplomat."
     },
     {
       "id": "02-25-1948-e84e8de7",
@@ -753,7 +817,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "In late February 1948, the Communist Party of Czechoslovakia (KSČ), with Soviet backing, assumed undisputed control over the government of Czechoslovakia through a coup d'état. It marked the beginning of four decades of the party's rule in the country.\n\nThe KSČ enjoyed a period of popularity following the reestablishment of pre-war Czechoslovakia. After a successful performance during the 1946 parliamentary election, party leader Klement Gottwald became prime minister of a coalition government at the behest of President Edvard Beneš. By summer 1947, however, the KSČ's popularity had significantly dwindled, and the party was expected to be soundly defeated in the May 1948 elections. This, along with the electoral failures of the French and Italian communist parties, prompted Joseph Stalin to harden his approach and order Gottwald to seize power.\n\nOn 21 February 1948, twelve non-Communist ministers resigned in protest. They objected to Gottwald's refusal to stop packing the police with Communists, and believed that Gottwald would give way. Instead, he threatened a general strike unless Beneš appointed a Communist-dominated government. Armed Communist militia and police took over Prague and mass demonstrations were mounted. On 25 February, Beneš, fearing civil war and Soviet intervention, capitulated and allowed the formation of a new government in accordance with KSČ demands."
     },
     {
       "id": "02-25-1947-8f8018a8",
@@ -774,7 +840,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The People's Commissariat for Internal Affairs, abbreviated as NKVD (Russian: НКВД), was both the interior ministry and the secret police of the Soviet Union from 1934 to 1946. The agency was formed to succeed the Joint State Political Directorate (OGPU) secret police organization, and thus had a monopoly on intelligence and state security functions. The NKVD is known for carrying out political repression and the Great Purge under Joseph Stalin, as well as counterintelligence and other operations on the Eastern Front of World War II. The head of the NKVD was Genrikh Yagoda from 1934 to 1936, Nikolai Yezhov from 1936 to 1938, Lavrentiy Beria from 1938 to 1946, and Sergei Kruglov in 1946.\n\nFirst established in 1917 as the NKVD of the Russian SFSR, the ministry was tasked with regular police work and overseeing the country's prisons and labor camps. It was disbanded in 1930, and its functions dispersed among other agencies before being reinstated as a commissariat of the Soviet Union in 1934. During the Great Purge in 1936–1938, on Stalin's orders, the NKVD conducted mass arrests, imprisonment, torture, and executions of hundreds of thousands of Soviet citizens."
     },
     {
       "id": "02-25-1947-ea4c0f3a",
@@ -790,7 +858,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "The abolition of Prussia occurred on 25 February 1947 by decree of the Allied Control Council, the governing authority of post-World War II occupied Germany and Austria, through Control Council Law No. 46. The decision was grounded in the view that Prussia had long embodied the most reactionary and militaristic elements within German political life. As the engine of German militarism and a key promoter of authoritarianism and expansionist policies, Prussia was seen as fundamentally incompatible with efforts to rebuild Germany as a peaceful and democratic state. Its dominance in German affairs was deemed to have contributed directly to the wars of aggression that had devastated Europe. By dismantling Prussia, the Allies aimed to eradicate the institutional structures most responsible for German aggression."
     },
     {
       "id": "02-25-1943-e18aed0e",
@@ -811,7 +881,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "George Harrison (25 February 1943 – 29 November 2001) was an English musician who achieved international fame with the Beatles, in which he initially played lead guitar and later adopted rhythm and bass guitar, organ, and non-Western instruments. Known as \"the quiet Beatle\", Harrison played a significant role in shaping the band's musical direction and established a successful solo career, particularly through his interest in Eastern musical influences.\n\nAlthough most of the band's songs were written by John Lennon and Paul McCartney, most Beatles albums contained at least one Harrison composition. These included \"Taxman\", \"Within You Without You\", \"While My Guitar Gently Weeps\", \"Something\" and \"Here Comes the Sun\". Harrison's earliest musical influences included George Formby and Django Reinhardt; subsequent influences were Carl Perkins, Chet Atkins and Chuck Berry. By 1965, he had begun to lead the Beatles into folk rock through his interest in Bob Dylan and the Byrds, and towards Indian classical music, which he had become acquainted with on the set of the film Help! He played sitar on numerous Beatles songs, starting with \"Norwegian Wood (This Bird Has Flown)\". Having initiated the band's embrace of Transcendental Meditation in 1967, he subsequently developed an association with the Hare Krishna movement."
     },
     {
       "id": "02-25-1941-006a5355",
@@ -832,7 +904,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "The Communist Party of the Netherlands was a Eurocommunist party in the Netherlands. The party was founded in 1909 as the Social Democratic Party (SDP) and merged with the Pacifist Socialist Party, the Political Party of Radicals and the Evangelical People's Party in 1991, forming GroenLinks. Members opposed to the merger founded the New Communist Party–NCPN."
     },
     {
       "id": "02-25-1939-24ecd1a8",
@@ -853,7 +927,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Air Raid Precautions (ARP) refers to a number of organisations and guidelines in the United Kingdom dedicated to the protection of civilians from the danger of air raids. Government consideration for air raid precautions increased in the 1920s and 30s, with the Air Raid Wardens' Service set up in 1937 to report on bombing incidents. Every local council was responsible for organising ARP wardens, messengers, ambulance drivers, rescue parties, and liaison with police and fire brigades.\n\nFrom 1 September 1939, ARP wardens enforced the \"blackout\". Heavy curtains and shutters were required on all private residences, commercial premises, and factories to prevent light escaping and so making them a possible marker for enemy bombers to locate their targets.\n\nWith increased enemy bombing during the Blitz, the ARP services were central in reporting and dealing with bombing incidents. They managed the air raid sirens and ensured people were directed to shelters. Women were involved in ARP services, working as Wardens and through the Women's Voluntary Service."
     },
     {
       "id": "02-25-1937-962648a3",
@@ -874,7 +950,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Bob Lloyd Schieffer (born February 25, 1937) is an American television journalist. He is known for his moderation of presidential debates, where he has been praised for his capability. Schieffer is one of the few journalists to have covered all four of the major Washington national assignments: the White House, the Pentagon, United States Department of State, and United States Congress. His career with CBS has almost exclusively dealt with national politics. He has interviewed every United States President since Richard Nixon, as well as most of those who sought the office.\n\nSchieffer has been with CBS News since 1969, serving as the anchor on the Saturday edition of CBS Evening News for 20 years, from 1976 to 1996, as well as the Chief Washington Correspondent from 1982 until 2015, and moderator of the Sunday public affairs show Face the Nation from 1991 until May 31, 2015. From March 10, 2005, to August 31, 2006, Schieffer was interim weekday anchor of CBS Evening News, and was one of the primary substitutes for Dan Rather, Katie Couric, and Scott Pelley.\n\nFollowing his retirement from Face the Nation, Schieffer has continued to work for CBS as a contributor, making many appearances on air, giving political commentary covering the 2016 presidential election. Schieffer is currently releasing episodes of a new podcast, \"Bob Schieffer's 'About the News' with H. Andrew Schwartz\"."
     },
     {
       "id": "02-25-1933-197a2e6b",
@@ -895,7 +973,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "USS Ranger (CV-4) was an interwar United States Navy aircraft carrier, the only ship of its class. A Treaty ship, Ranger was the first U.S. vessel to be designed and built from the keel up as a carrier. She was relatively small, just 730 ft (220 m) long and under 15,000 tons, closer in size and displacement to the first US carrier—Langley—than later ships. An island superstructure was not included in the original design, but was added after completion.\n\nDeemed too slow for use with the Pacific Fleet's carrier task forces against Japan, she spent most of World War II in the Atlantic Ocean, where the German fleet, the Kriegsmarine, was a weaker opponent. Ranger saw combat in that theater and provided air support for Operation Torch. In October 1943, she fought in Operation Leader, air attacks on German shipping off Norway. She was sold for scrap in 1947."
     },
     {
       "id": "02-25-1932-9ed0c040",
@@ -916,7 +996,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Adolf Hitler (20 April 1889 – 30 April 1945) was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945. He rose to power as the leader of the Nazi Party, becoming the chancellor of Germany in 1933 and then taking the title of Führer und Reichskanzler in 1934. Germany's invasion of Poland on 1 September 1939 under his leadership marked the outbreak of the Second World War. Throughout the ensuing conflict, Hitler was closely involved in the direction of German military operations and was central to the perpetration of the genocide of about six million Jews in the Holocaust as well as the deaths of millions of other victims.\n\nHitler was born in Braunau am Inn in Austria-Hungary and moved to Germany in 1913. He was decorated during his service in the German Army in the First World War, receiving the Iron Cross. In 1919, he joined the German Workers' Party (DAP), the precursor of the Nazi Party, and in 1921, was appointed the leader of the Nazi Party. In 1923, he attempted to seize governmental power in a failed coup in Munich and was sentenced to five years in prison, serving just over a year. While there, he dictated the first volume of his autobiography and political manifesto Mein Kampf ('my struggle')."
     },
     {
       "id": "02-25-1932-ef3bf234",
@@ -937,7 +1019,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Faron Young (February 25, 1932 – December 10, 1996) was an American country singer, musician, and songwriter from the early 1950s into the mid-1980s. His hits including \"If You Ain't Lovin' (You Ain't Livin')\" and \"Live Fast, Love Hard, Die Young\" marked him as a honky-tonk singer in sound and personal style; and his chart-topping singles \"Hello Walls\" and \"It's Four in the Morning\" showed his versatility as a vocalist.\n\nKnown as the \"Hillbilly Heartthrob\", and following a singing cowboy film role as the \"Young Sheriff\", Young's singles charted for more than 30 years.\n\nIn failing health, he died by suicide at the age of 64 in 1996. Young is a member of the Country Music Hall of Fame."
     },
     {
       "id": "02-25-1928-92fcefea",
@@ -958,7 +1042,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Aloyisus Leon Higginbotham Jr. (February 25, 1928 – December 14, 1998) was an American civil rights advocate, historian, presidential adviser, and federal court judge. From 1990 to 1991, he served as chief judge of the United States Court of Appeals for the Third Circuit. Originally nominated to the bench by President Kennedy in 1963, Higginbotham was the seventh African-American Article III judge appointed in the United States, and the first African-American United States district judge of the United States District Court for the Eastern District of Pennsylvania. He was elevated to the Third Circuit in 1977, serving as a federal judge for nearly 30 years in all. In 1995, President Bill Clinton awarded him the Presidential Medal of Freedom. Higginbotham used the name \"Leon\" informally."
     },
     {
       "id": "02-25-1926-cdcb733e",
@@ -979,7 +1065,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Masatoşi Gündüz İkeda (25 February 1926 – 9 February 2003), was a Japanese-born Turkish mathematician known for his contributions to the field of algebraic number theory."
     },
     {
       "id": "02-25-1925-f02e74b4",
@@ -1000,7 +1088,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Shehu Usman Aliyu Shagari (25 February 1925 – 28 December 2018) was a Nigerian politician who was the first democratically elected president of Nigeria, after the transfer of power by military head of state General Olusegun Obasanjo in 1979, which gave rise to the Second Nigerian Republic.\n\nHe briefly worked as a teacher before entering politics in 1951; and was elected into the House of Representatives in 1954. At various times between 1958 through independence of Nigeria in 1960 and 1975, he held a cabinet post as a federal commissioner. During these periods, Shagari made significant contributions to various sectors of the Nigerian economy. As Minister of Works, he played a key role in infrastructure development. As Minister of Economic Development, he was instrumental in formulating Nigeria's post-independence National Economic Plan, and as Federal Commissioner (now Minister) for Finance, he oversaw the launch of the Naira. As president, he prioritized economic development, infrastructure expansion, and industrialization, commissioning the Ajaokuta Steel Mill, the largest steel project in Africa, to lay the foundation for Nigeria's industrial growth. His administration faced challenges, including economic downturns and political instability. His tenure ended with a military coup in 1983."
     },
     {
       "id": "02-25-1921-83493b8c",
@@ -1021,7 +1111,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "The Democratic Republic of Georgia (DRG; Georgian: საქართველოს დემოკრატიული რესპუბლიკა, romanized: sakartvelos demok'rat'iuli resp'ublik'a) was the first modern establishment of a republic of Georgia, which existed from May 1918 to March 1921. Recognized by all major European powers of the time, DRG was created in the wake of the Russian Revolution of 1917, which led to the collapse of the Russian Empire and allowed territories formerly under Russia's rule to assert independence. In contrast to Bolshevik Russia, DRG was governed by a moderate, multi-party political system led by the Georgian Social Democratic Party (Mensheviks).\n\nInitially, DRG was a protectorate of the German Empire. However, after the German defeat in World War I, the country was partially occupied by British troops, who were sent there to counter a proposed Bolshevik invasion. The British had to leave in 1920 because of the Treaty of Moscow, in which Russia recognized Georgia's independence in exchange for DRG not hosting forces hostile to Russia's interests. Now that Western European powers were no longer present in Georgia, in February 1921 the Bolshevik Red Army proceeded to invade the country, leading to DRG's defeat and collapse by March of that year, with Georgia becoming a Soviet republic."
     },
     {
       "id": "02-25-1921-3163cfe2",
@@ -1037,7 +1129,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Pierre Laporte (25 February 1921 – 17 October 1970) was a Canadian lawyer, journalist and politician. He was deputy premier of the province of Quebec when he was kidnapped and murdered by members of the Front de libération du Québec (FLQ) during the October Crisis."
     },
     {
       "id": "02-25-1920-a34613a9",
@@ -1058,7 +1152,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Philip Charles Habib (February 25, 1920 – May 25, 1992) was an American career diplomat active from 1949 to 1987.\n\nDuring his 30-year career as a Foreign Service Officer, he had mostly specialized in Asia. In 1968, he was working to prevent the escalation of U.S. involvement in Vietnam.\n\nHabib later became known for his work as Ronald Reagan's special envoy to the Middle East from 1981 to 1983. In that role, he negotiated numerous cease-fire agreements between the various parties involved in the Lebanese Civil War."
     },
     {
       "id": "02-25-1918-2294305a",
@@ -1079,7 +1175,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Tallinn is the capital and largest city of Estonia. Located on a bay in northern Estonia, on the shore of the Gulf of Finland of the Baltic Sea, it has a population of 452,563 as of 2026, making it the third most-populous city in the Baltics. As of 2025, the population of the Tallinn metropolitan area is estimated at 647,024. Tallinn is the main governmental, financial, industrial, and cultural centre of Estonia. From the 13th century until the first half of the 20th century, Tallinn was known in most of the world by variants of its other historical name, Reval.\n\nReval (Tallinn) received Lübeck city rights in 1248. The earliest evidence of human settlement in the area dates back almost 5,000 years. The medieval indigenous inhabitants of present-day Tallinn and northern Estonia were among the last pagan peoples in Europe to be Christianised during the papal-sanctioned Northern Crusades in the 13th century.\n\nThe first recorded claim to the area was made by Denmark after the Battle of Lyndanisse in 1219, followed by a period of alternating Scandinavian and Teutonic rulers. Due to the strategic location by the sea, the Port of Tallinn became a significant trade hub, especially in the 14th to 16th centuries, when Tallinn grew in importance as the northernmost member city of the Hanseatic League."
     },
     {
       "id": "02-25-1916-38ccfd45",
@@ -1100,7 +1198,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "02-25-1915-ce46ab97",
@@ -1121,7 +1221,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Sinnathamby Rajaratnam (25 February 1915 – 22 February 2006) was a Singaporean statesman, journalist and diplomat. He served as the first Minister for Foreign Affairs from 1965 until 1980, and subsequently as the 2nd Deputy Prime Minister of Singapore from 1980 to 1985. Rajaratnam was pivotal in shaping Singapore's foreign policy framework during its formative years of sovereignty, helping secure the nation's position on the global stage. Alongside his foreign affairs portfolio, he also served as Minister for Culture from 1959 to 1965, Minister for Labour from 1968 to 1971, Deputy Prime Minister from 1980 to 1985 and Senior Minister from 1985 to 1988. Throughout his entire political career, he represented the constituency of Kampong Glam. Rajaratnam is remembered for authoring the Singapore National Pledge in 1966. Rajaratnam is widely recognised as one of the founding fathers of modern Singapore and a key architect of ASEAN.\n\nA founding member of the People's Action Party (PAP), which has governed Singapore continuously since independence, Rajaratnam was deeply involved in the country's political transformation. He was among the pioneering leaders responsible for securing self-governance of Singapore from the British Empire in 1959 and navigating the complex process leading to the independence of Singapore from Malaysia in 1965."
     },
     {
       "id": "02-25-1915-c191b4f6",
@@ -1142,7 +1244,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Charles Edwin Bessey (21 May 1845 – 25 February 1915) was an American botanist."
     },
     {
       "id": "02-25-1912-fadcaf96",
@@ -1163,7 +1267,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Marie-Adélaïde (French: Marie-Adélaïde Thérèse Hilda Wilhelmine, Luxembourgish: Marie-Adelheid; 14 June 1894 – 24 January 1924), was Grand Duchess of Luxembourg from 1912 until her abdication in 1919. She was the first Grand Duchess regnant of Luxembourg (after five grand dukes), its first female monarch since Duchess Maria Theresa (1740–1780, who was also an Austrian archduchess and Holy Roman Empress) and the first Luxembourgish monarch to be born within the territory since Count John the Blind (1296–1346).\n\nNamed as heiress presumptive by her father Grand Duke William IV in 1907 to prevent a succession crisis due to his lack of a son, Marie-Adélaïde became Grand Duchess aged 17 upon his death in 1912. She ruled through the First World War, and her perceived support for the German occupation forces led to great unpopularity in Luxembourg as well as neighbouring France and Belgium. On the advice of Parliament and under enormous pressure from the Luxembourgish people, she abdicated on 14 January 1919 in favour of her younger sister Charlotte, who managed to save the monarchy and the dynasty in a national referendum later that year.\n\nFollowing her abdication, Marie-Adélaïde retired to a convent in Italy, before leaving due to ill health. She died of influenza in Germany on 24 January 1924, at the age of 29."
     },
     {
       "id": "02-25-1911-c9a30e83",
@@ -1184,7 +1290,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Friedrich Spielhagen (24 February 1829 – 25 February 1911) was a German novelist, literary theorist and translator. He tried a number of careers in his early 20s, but at 25 began writing and translating. His best known novel is Sturmflut and his novel In Reih' und Glied was quite successful in Russia."
     },
     {
       "id": "02-25-1903-98ee754c",
@@ -1205,7 +1313,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Francis Michael \"King\" Clancy (February 25, 1902 – November 8, 1986) was a Canadian professional ice hockey player, referee, coach and executive. Clancy played 16 seasons in the National Hockey League (NHL) for the Ottawa Senators and Toronto Maple Leafs. He was a member of three Stanley Cup championship teams and won All-Star honours. After he retired in 1937, he remained in hockey, becoming a coach for the Montreal Maroons. Clancy next worked for 11 seasons as a referee in the NHL.\n\nHe joined the Toronto Maple Leafs organization and worked as a coach and team executive from that point until his death in 1986.\n\nIn 2017 Clancy was named one of the '100 Greatest NHL Players' in history."
     },
     {
       "id": "02-25-1901-6deb2ad5",
@@ -1226,7 +1336,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Vincent Clair Gair (25 February 1901 – 11 November 1980) was an Australian politician. He served as Premier of Queensland from 1952 until 1957, when his stormy relations with the trade union movement saw him expelled from the Labor Party. He was elected to the Australian Senate and led the Democratic Labor Party from 1965 to 1973. In 1974 he was appointed Australian Ambassador to Ireland by the Whitlam government, which caused his expulsion from the DLP."
     },
     {
       "id": "02-25-1899-58f43908",
@@ -1247,7 +1359,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Paul Julius Reuter (born Israel Beer Josaphat; 21 July 1816 – 25 February 1899), later ennobled as Freiherr von Reuter (Baron von Reuter), was a German-born British entrepreneur who was a pioneer of telegraphy and news reporting. He was a reporter, media owner, and the founder of the Reuters news agency, which became part of the Thomson Reuters conglomerate in 2008."
     },
     {
       "id": "02-25-1888-7648763b",
@@ -1268,7 +1382,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "John Foster Dulles (February 25, 1888 – May 24, 1959) was an American politician, lawyer, and diplomat who served as United States secretary of state under President Dwight D. Eisenhower from 1953 until his resignation in 1959. A member of the Republican Party, he was briefly a U.S. senator from New York in 1949. Dulles was a significant figure in the early Cold War era who pushed for an aggressive rollback campaign against communist regimes and their allies throughout the world.\n\nBorn in Washington, D.C., Dulles joined the leading New York law firm of Sullivan & Cromwell after graduating from George Washington University Law School. His grandfather, John W. Foster, and his uncle, Robert Lansing, both served as U.S. secretary of state, while his brother, Allen Dulles, served as the director of central intelligence from 1953 to 1961. Dulles served on the War Trade Board during World War I and he was a U.S. legal counsel at the 1919 Paris Peace Conference. He became a member of the League of Free Nations Association, which supported American membership in the League of Nations. Dulles also helped design the Dawes Plan, which sought to stabilize Europe by reducing German war reparations. During World War II, Dulles was deeply involved in post-war planning with the Federal Council of Churches Commission on a Just and Durable Peace."
     },
     {
       "id": "02-25-1885-1be73c89",
@@ -1289,7 +1405,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Princess Alice of Battenberg (Victoria Alice Elizabeth Julia Marie; 25 February 1885 – 5 December 1969) was the mother of Prince Philip, Duke of Edinburgh, mother-in-law of Queen Elizabeth II, and paternal grandmother of King Charles III. After marrying Prince Andrew of Greece and Denmark in 1903, she adopted the style of her husband, becoming Princess Andrew of Greece and Denmark.\n\nA great-granddaughter of Queen Victoria, Alice was born at Windsor Castle and grew up in the United Kingdom, Germany and Malta. A Hessian princess by birth, she was a member of the Battenberg family, a morganatic branch of the House of Hesse-Darmstadt. She was congenitally deaf. She lived in Greece until the exile of most of the Greek royal family in 1917. On returning to Greece a few years later, her husband was blamed in part for the country's defeat in the Greco-Turkish War (1919–1922), and the family was once again forced into exile until the restoration of the Greek monarchy in 1935.\n\nIn 1930, Alice was diagnosed with schizophrenia and committed to a sanatorium in Switzerland; thereafter, she lived separately from her husband. After her recovery, she devoted most of her remaining years to charity work in Greece."
     },
     {
       "id": "02-25-1878-1b2d9d2e",
@@ -1310,7 +1428,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Townsend Harris (October 4, 1804 – February 25, 1878) was an American merchant and politician who served as the first United States Consul General to Japan. He negotiated the Harris Treaty between the US and Japan and is credited as the diplomat who first opened Shogunate Japan to foreign trade and culture in the Edo period."
     },
     {
       "id": "02-25-1875-114c3257",
@@ -1331,7 +1451,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Guangxu Emperor (14 August 1871 – 14 November 1908), also known by his temple name Emperor Dezong of Qing, personal name Zaitian, was the tenth and penultimate emperor of the Qing dynasty, and the ninth Qing emperor to rule over China proper. His succession was endorsed by dowager empresses Ci'an and Cixi for political reasons, after the Tongzhi Emperor died without an heir. Cixi held political power for much of Guangxu's reign as regent, except for the period between his assumption of ruling powers in 1889 and the Hundred Days' Reform in 1898.\n\nThe Qing Empire's prestige and sovereignty continued to erode during Guangxu's reign with defeats in the Sino-French War, the First Sino-Japanese War, and the Boxer Rebellion. Guangxu engaged intellectuals like Kang Youwei and Liang Qichao to develop the Hundred Days' Reform program of 1898 to reverse the decline. Among the goals was removing Cixi from power; however, the program was too radical for the conservative ruling elite, and it failed to secure the support of the army. Cixi rallied the program's opponents to launch a coup in late 1898 that suppressed the reforms and secured her power. Guangxu lost ruling powers and was placed under virtual house arrest at the Yingtai Pavilion of Zhongnanhai until his death.\n\nGuangxu died without children in 1908 of arsenic poisoning. He was buried in the Chongling at the Western Qing tombs."
     },
     {
       "id": "02-25-1873-44b7fa75",
@@ -1352,7 +1474,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Enrico Caruso (25 February 1873 – 2 August 1921) was an Italian operatic tenor, who sang to great acclaim at the major opera houses of Europe and the Americas, appearing in a wide variety of roles that ranged from the lyric to the dramatic. Generally recognized as the preeminent tenor of the 20th century and the first international recording star, Caruso made around 250 commercially released recordings between 1902 and 1920."
     },
     {
       "id": "02-25-1870-20133016",
@@ -1373,7 +1497,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The United States Senate is a chamber of the bicameral United States Congress; it is the upper house, and the U.S. House of Representatives is the lower house. Together, the Senate and House have the authority under Article One of the Constitution to make and pass or defeat federal legislation.\n\nThe Senate has exclusive power to confirm U.S. presidential appointments, to approve or reject treaties, and to convict or exonerate impeachment cases brought by the House. The Senate and the House provide a check and balance on the powers of the executive and judicial branches of government. The composition and powers of the Senate are established by Article One of the U.S. Constitution, which has been in effect since March 4, 1789. Each of the 50 states is represented by two senators who serve staggered six-year terms, for a total of 100 members.\n\nFrom the Senate's inception in 1789 until 1913, senators were appointed by the state legislatures of their respective states. Since 1913, however, following ratification of the Seventeenth Amendment, senators have been elected by statewide popular vote."
     },
     {
       "id": "02-25-1866-eec3e81b",
@@ -1393,7 +1519,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Calaveras County (Calaveras, Spanish for \"Skulls\"), officially the County of Calaveras, is a county in both the Gold Country and High Sierra regions of the U.S. state of California. As of the 2020 census, the population was 45,292. The county seat is San Andreas. Angels Camp is the county's only incorporated city. The county was reportedly named for the remains of Native Americans discovered by the Spanish explorer Captain Gabriel Moraga in 1806.\n\nCalaveras Big Trees State Park, a preserve of giant sequoia trees, is in the county several miles east of the town of Arnold on State Highway 4. Credit for the discovery of giant sequoias there is given to Augustus T. Dowd, a trapper who made the discovery in 1852 while tracking a bear. When the bark from the \"Discovery Tree\" was removed and taken on tour around the world, the trees became a worldwide sensation and one of the county's first tourist attractions. The uncommon gold telluride mineral calaverite was discovered in the county in 1861 and is named for it.\n\nMark Twain set his story \"The Celebrated Jumping Frog of Calaveras County\" in the county. The county hosts an annual fair and Jumping Frog Jubilee, featuring a frog-jumping contest, to celebrate the association with Twain's story."
     },
     {
       "id": "02-25-1857-d761e76d",
@@ -1409,7 +1537,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Sir Robert Bond (25 February 1857 – 16 March 1927) was a Newfoundlander politician who was the last Premier of Newfoundland Colony from 1900 to 1907 and the first prime minister of the Dominion of Newfoundland from 1907 to 1909 after the 1907 Imperial Conference conferred dominion status on the colony."
     },
     {
       "id": "02-25-1856-3baf194f",
@@ -1430,7 +1560,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Mathias Zdarsky (Czech: Matyáš Žďárský; 25 February 1856 – 20 June 1940) was an early ski pioneer and founder of modern Alpine skiing technique: Arnold Lunn described him as the \"father of alpine skiing\". He was the first ski instructor in the world. He was also a teacher, painter and sculptor."
     },
     {
       "id": "02-25-1845-623e971b",
@@ -1451,7 +1583,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Sir George Houston Reid (25 February 1845 – 12 September 1918) was the fourth prime minister of Australia, serving from 1904 to 1905. He held office as the leader of the Free Trade Party, previously serving as the 12th premier of New South Wales from 1894 to 1899, and later as the high commissioner of Australia to the United Kingdom from 1910 to 1916.\n\nReid was born in Johnstone, Renfrewshire, Scotland. He and his family emigrated to Australia when he was young. They initially settled in Melbourne, but moved to Sydney when Reid was 13, at which point he left school and began working as a clerk. He later joined the New South Wales civil service, and rose through the ranks to become secretary of the Attorney-General's Department. Reid was also something of a public intellectual, publishing several works in defence of liberalism and free trade. He began studying law in 1876 and was admitted to the bar in 1879. In 1880, he resigned from the civil service to run for parliament, winning election to the New South Wales Legislative Assembly.\n\nFrom 1883 to 1884, Reid was Minister of Public Instruction in the government of Alexander Stuart. He joined the Free Trade Party of Henry Parkes in 1887, but refused to serve in Parkes' governments due to personal enmity. When Parkes resigned as party leader in 1891, Reid was elected in his place."
     },
     {
       "id": "02-25-1843-c62e423d",
@@ -1472,7 +1606,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Lord George Paulet CB (12 August 1803 – 22 November 1879) was a British officer of the Royal Navy.\n\nHe entered the navy shortly after the end of the Napoleonic Wars and after some years obtained his own command. He served off the Iberian Peninsula during the Portuguese Liberal Wars and the Spanish First Carlist War. While serving on the Pacific Station he obtained a brief measure of infamy when he occupied the Hawaiian Islands for five months in 1843, in an incident known as the Paulet affair. The occupation was later reversed by his commanding officer. Paulet went on to serve during the Crimean War, commanding a ship during the heavy fighting around the siege of Sevastopol in 1854 and the Battle of Kinburn in 1855. He received a number of awards after the war, and was promoted through the ranks, until his death in 1879 at the rank of full admiral."
     },
     {
       "id": "02-25-1843-3d3e2e25",
@@ -1487,7 +1623,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The Royal Navy (RN) is the naval warfare force of the United Kingdom, responsible for defending the country, the Crown Dependencies, and the Overseas Territories from naval attack or invasion. It is a component of His Majesty's Naval Service, and its officers hold their commissions from the King. Although warships were used by English and Scottish kings from the early medieval period, the first major maritime engagements were fought in the Hundred Years' War against France. The modern Royal Navy traces its origins to the English Navy of the early 16th century, making it the oldest of the United Kingdom's armed services. It is consequently known as the Senior Service.\n\nFrom the early 18th century until the Second World War, it was the world's most powerful navy. The Royal Navy played a key part in establishing and defending the British Empire, and four Imperial fortress colonies and a string of imperial bases and coaling stations secured the Royal Navy's ability to assert naval superiority. Following World War I, it was significantly reduced in size. During the Cold War, the Royal Navy transformed into a primarily anti-submarine force, hunting for Soviet submarines and mostly active in the GIUK gap. Following the collapse of the Soviet Union, its focus returned to expeditionary operations."
     },
     {
       "id": "02-25-1841-41ff09f3",
@@ -1508,7 +1646,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Philip Pendleton Barbour (May 25, 1783 – February 25, 1841) was the tenth speaker of the United States House of Representatives and an associate justice of the Supreme Court of the United States. He is the only individual to serve in both positions.\n\nBorn in Gordonsville, Virginia, Barbour established a legal career in Gordonsville after studying at the College of William & Mary. Several members of Barbour's family, including his brother, James Barbour, went on to hold prominent political office. Barbour won election to the House of Representatives in 1814 as a member of the Democratic-Republican Party. He served a single term as Speaker from 1821 to 1823 and declined to seek re-election to Congress in 1824. Barbour returned to Congress in 1827 as an ally of Andrew Jackson.\n\nBarbour served in Congress until 1830, when he accepted appointment as a judge of the United States District Court for the Eastern District of Virginia. President Jackson appointed Barbour to the Supreme Court in 1835 to fill a vacancy caused by the resignation in 1835 of Gabriel Duvall. Barbour served on the Court until his death in 1841. On the Court, Barbour generally supported Jacksonian principles and states' rights."
     },
     {
       "id": "02-25-1836-5ab93275",
@@ -1529,7 +1669,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Samuel Colt (July 19, 1814 – January 10, 1862) was an American inventor, industrialist, and businessman who established Colt's Patent Fire-Arms Manufacturing Company and made the mass production of revolvers commercially viable.\n\nColt's first two business ventures were producing firearms in Paterson, New Jersey, and making underwater mines. His business expanded rapidly after 1847, when the Texas Rangers ordered 1,000 revolvers during the American war with Mexico. During the American Civil War, his factory in Hartford supplied firearms both to the North and the South. Later, his firearms were used widely during the settling of the western frontier. When Colt died in 1862, he was one of the wealthiest men in the United States.\n\nColt's manufacturing methods were at the forefront of the Industrial Revolution. His use of interchangeable parts helped him become one of the first to make efficient use of the assembly line manufacturing process. Moreover, his innovative use of art, celebrity endorsements, and corporate gifts to promote his wares made him a pioneer in advertising, product placement, and mass marketing."
     },
     {
       "id": "02-25-1833-3a2c2595",
@@ -1550,7 +1692,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "John Pierce St. John (February 25, 1833 – August 31, 1916) was an American politician who served as the eighth governor of Kansas. A Republican, St. John was a staunch supporter of Prohibition and later served as the Prohibition Party's nominee in the 1884 presidential election. Under his tenure as governor, Kansas became the third state to enact a statewide prohibition of alcohol which would last until 1948 and remain in some form until 1987. After leaving elected office he maintained his position in the Prohibition Party and remained active in the party's presidential politics and was a major figure in the party schism during the 1896 presidential election."
     },
     {
       "id": "02-25-1822-e4764cb9",
@@ -1571,7 +1715,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "William Pinkney (March 17, 1764 – February 25, 1822) was an American statesman and diplomat, and was appointed the seventh U.S. attorney general by President James Madison."
     },
     {
       "id": "02-25-1819-368950ea",
@@ -1592,7 +1738,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Francisco Manoel de Nascimento (21 December 1734 – 25 February 1819), better known by the literary name of Filinto Elísio (in the old orthography Filinto Elysio), bestowed on him by the Marquise of Alorna, was a Portuguese poet and the reputed son of a Lisbon boat-owner."
     },
     {
       "id": "02-25-1812-39ea75fd",
@@ -1613,7 +1761,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Carl Christian Hall (25 February 1812 – 14 August 1888) was a Danish statesman. Hall served as the Council President of Denmark (Prime Minister), first from 1857 to 1859 and again from 1860 to 1863."
     },
     {
       "id": "02-25-1809-add8a0c3",
@@ -1634,7 +1784,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Captain John Hart CMG (25 February 1809 – 28 January 1873) was a South Australian politician and a Premier of South Australia."
     },
     {
       "id": "02-25-1805-6c516020",
@@ -1655,7 +1807,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Thomas Pownall (bapt. 4 September 1722 N.S. – 25 February 1805) was a British colonial administrator and politician. He was governor of the Province of Massachusetts Bay from 1757 to 1760, and afterwards sat in the House of Commons from 1767 to 1780. He travelled widely in British North America prior to the American Revolutionary War, opposed Parliamentary attempts to tax the colonies, and was a minority advocate of colonial positions until the Revolution.\n\nClassically educated and well-connected to the colonial administration in London, Pownall first travelled to North America in 1753. He spent two years exploring the American colonies before being appointed as the lieutenant governor of New Jersey in 1755. He became governor of Massachusetts in 1757 after helping engineer the recall of longtime Governor William Shirley. His administration was dominated by the French and Indian War, in which Pownall was instrumental in raising the provincial militia for the war effort. He pursued a policy of compromise regarding the quartering of regular troops in private homes, and had a generally positive relationship with the colonial assembly.\n\nReturning to England in 1760, Pownall continued to be interested in colonial affairs, publishing widely read materials on conditions in the colonies, including several editions of The Administration of the Colonies."
     },
     {
       "id": "02-25-1778-6cfcca12",
@@ -1676,7 +1830,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "José Francisco de San Martín y Matorras (25 February 1778 – 17 August 1850), nicknamed \"the Liberator of Argentina, Chile, and Peru\", was an Argentine general and the primary leader of the southern and central parts of South America's successful struggle for independence from the Spanish Empire who served as the Protector of Peru. Born in Yapeyú, Corrientes, in modern-day Argentina, he left the Viceroyalty of the Río de la Plata at the early age of seven to study in Málaga, Spain.\n\nIn 1808, after taking part in the Peninsular War against France, San Martín contacted South American supporters of independence from Spain in London. In 1812, he set sail for Buenos Aires and offered his services to the United Provinces of the Río de la Plata, present-day Argentina and other countries. After the Battle of San Lorenzo and time commanding the Army of the North during 1814, he organized a plan to defeat the Spanish forces that menaced the United Provinces from the north, using an alternative path to the Viceroyalty of Peru. This objective first involved the establishment of a new army, the Army of the Andes, in Cuyo Province, Argentina. From there, he led the Crossing of the Andes to Chile, and triumphed at the Battle of Chacabuco and the Battle of Maipú (1818), thus liberating Chile from royalist rule. Then he sailed to attack the Spanish stronghold of Lima, Peru."
     },
     {
       "id": "02-25-1752-132723ae",
@@ -1697,7 +1853,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Lieutenant-General John Graves Simcoe (25 February 1752 – 26 October 1806) was a British army officer, politician, and colonial administrator who served as the lieutenant governor of Upper Canada from 1791 to 1796. Born in Cotterstock, he was educated at Exeter Grammar School and Eton College before joining the British army as an ensign in the 35th Regiment of Foot in 1770. Simcoe was promoted to lieutenant in 1774 and was sent with his regiment to Massachusetts in 1775 to serve in the American War of Independence, serving in the siege of Boston before transferring to the 40th Regiment of Foot at the rank of captain and commanding his new regiment's grenadier company in the New York and New Jersey and Philadelphia campaigns.\n\nIn 1777 Simcoe became the commanding officer of the Loyalist Queen's Rangers regiment at the rank of major. He commanded the regiment for the remainder of the Philadelphia campaign before carrying out several raids in New Jersey and New York. Simcoe was promoted to lieutenant colonel of the regiment in 1778 and captured by American forces in 1779. Released at the end of that year he rejoined his regiment in Virginia and participated in the 1781 Yorktown campaign, where Simcoe was captured at the siege of Yorktown. He was invalided back to England in December 1781."
     },
     {
       "id": "02-25-1728-623a411b",
@@ -1718,7 +1876,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "John Wood, the Younger (25 February 1728 – 18 June 1782) was an English architect, working principally in the city of Bath, Somerset. He was the son of the architect John Wood, the Elder. His designs were highly influential during the 18th century and the Royal Crescent is considered to be one of the best examples of Georgian Neo-Classical architecture in Britain."
     },
     {
       "id": "02-25-1723-77cf1d76",
@@ -1739,7 +1899,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Sir Christopher Wren (30 October 1632 [O.S. 20 October] – 8 March 1723 [O.S. 25 February]) was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England. Known for his work in the English Baroque style, he was accorded responsibility for rebuilding 52 churches in the City of London after the Great Fire in 1666, including what is regarded as his masterpiece, St Paul's Cathedral, on Ludgate Hill, completed in 1710.\n\nThe principal creative responsibility for a number of the churches is now more commonly attributed to others in his office, especially Nicholas Hawksmoor. Other notable buildings by Wren include the Royal Hospital Chelsea, the Old Royal Naval College, Greenwich, and the south front of Hampton Court Palace. Educated in Latin and Aristotelian physics at the University of Oxford, Wren was a founder of the Royal Society and served as its president from 1680 to 1682. His scientific work was highly regarded by Isaac Newton and Blaise Pascal."
     },
     {
       "id": "02-25-1714-4d6ec294",
@@ -1760,7 +1922,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "René Nicolas Charles Augustin de Maupeou, marquis de Morangles (25 February 1714 – 29 July 1792) was a French lawyer, politician, and chancellor of France, whose attempts at reform signalled the failure of enlightened despotism in France. He is best known for his effort to destroy the system of parlements, which were powerful regional courts, in 1770–74. When King Louis XV died in 1774, the parlements were restored and Maupeou lost power."
     },
     {
       "id": "02-25-1705-533ec4ca",
@@ -1781,7 +1945,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "George Frideric (or Frederick) Handel (5 March 1685 [O.S. 23 February 1684] – 14 April 1759) was a German-British Baroque composer well-known for his operas, oratorios, anthems, concerti grossi, and organ concerti.\n\nBorn in Halle, Handel spent his early life in Hamburg and Italy before settling in London in 1712, where he spent the bulk of his career and became a naturalised British subject in 1727. He was strongly influenced both by the middle-German polyphonic choral tradition and by composers of the Italian Baroque. In turn, Handel's music forms one of the peaks of the \"high baroque\" style, bringing Italian opera to its highest development, creating the genres of English oratorio and organ concerto, and introducing a new style into English church music. He is consistently recognised as one of the greatest composers of his age.\n\nHandel started three commercial opera companies to supply the English nobility with Italian opera. In 1737 he had a physical breakdown, changed direction creatively, addressed the middle class and made a transition to English choral works. After his success with Messiah (1742), he never composed an Italian opera again. His orchestral Water Music and Music for the Royal Fireworks remain steadfastly popular. One of his four coronation anthems, Zadok the Priest, has been performed at every British coronation since 1727."
     },
     {
       "id": "02-25-1682-47a9aacf",
@@ -1802,7 +1968,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Giovanni Battista Morgagni (25 February 1682 – 6 December 1771) was an Italian anatomist, generally regarded as the father of modern anatomical pathology, who taught thousands of medical students from many countries during his 56 years as Professor of Anatomy at the University of Padua.\n\nHis most significant literary contribution, the monumental five-volume On the Seats and Causes of Disease, embodied a lifetime of experience in anatomical dissection and observation, and established the fundamental principle that most diseases are not vaguely dispersed throughout the body, but originate locally, in specific organs and tissues."
     },
     {
       "id": "02-25-1601-7f17dbc9",
@@ -1823,7 +1991,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Robert Devereux, 2nd Earl of Essex (10 November 1565 – 25 February 1601) was an English nobleman, courtier and army officer who was a favourite of Queen Elizabeth I. A prominent figure in late Elizabethan politics, he participated in military campaigns against Spain and Ireland.\n\nA charismatic and ambitious youth, Robert Devereux grew up in a family of courtiers with strong ties to the Queen, who was his first-cousin-twice-removed. Following his father's death in 1576, he succeeded as 2nd Earl of Essex and became a royal ward. He entered court in 1585 as a member of his stepfather Robert Dudley, 1st Earl of Leicester's entourage. Essex rose quickly at court and developed a close personal relationship with the Queen. He played a prominent role in England's military campaigns during the Anglo-Spanish War and Eighty Years' War, including expeditions to Portugal and the Azores, particularly a victory at Cádiz, which gave him celebrity status among the London elite.\n\nTowards the end of the 1590s, Essex's position at court was threatened by Robert Cecil. Essex was appointed Lord Lieutenant of Ireland during the Nine Years' War. Despite considerable resources, his 1599 campaign against the Irish confederacy was a military disaster, ruining his reputation and straining his relationship with the Queen."
     },
     {
       "id": "02-25-1540-7720706a",
@@ -1844,7 +2014,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Henry Howard, 1st Earl of Northampton (25 February 1540 – 15 June 1614) was an English aristocrat and courtier. He was suspected throughout his life of being Roman Catholic, and went through periods of royal disfavour, in which his reputation suffered greatly. He was distinguished for learning, artistic culture and his public charities. He built Northumberland House in London and superintended the construction of the fine house of Audley End. He founded and planned several hospitals. Francis Bacon included three of his sayings in his Apophthegms, and chose him as \"the learnedest councillor in the kingdom to present to the king his Advancement of Learning.\" After his death, it was discovered that he had been involved in the murder of Sir Thomas Overbury."
     },
     {
       "id": "02-25-1475-dd0b18f5",
@@ -1865,7 +2037,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Edward Plantagenet, 17th Earl of Warwick (25 February 1475 – 28 November 1499) was the son of Isabel Neville and George Plantagenet, Duke of Clarence, and a potential claimant to the English throne during the reigns of both his uncle, Richard III (1483–1485), and Richard's successor, Henry VII (1485–1509). He was also a younger brother of Margaret Pole, 8th Countess of Salisbury. Edward was tried and executed for treason in 1499."
     },
     {
       "id": "02-25-1259-647c3eff",
@@ -1886,7 +2060,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Blanche of Portugal (25 February 1259 in Santarém, – 17 April 1321 in Burgos), was an infanta and nun, the firstborn child of King Afonso III of Portugal and his second wife Beatrice of Castile. Named after her great-aunt Blanche of Castile, queen of France, Blanche was the Lady of Las Huelgas, Montemor-o-Velho, Alcocer and Briviesca, the city which she founded."
     },
     {
       "id": "02-25-628-4a8c2124",
@@ -1907,7 +2083,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Khosrow II (spelled Chosroes II in classical sources; Middle Persian: 𐭧𐭥𐭮𐭫𐭥𐭣𐭩, romanized: Xusrōγ/Xusrōw and Khosrau), commonly known as Khosrow Parviz (New Persian خسرو پرویز, \"Khosrow the Victorious\"), is considered to be the last great monarch of pre-Islamic Iran, ruling the Sasanian Empire from 590 to 628, including an interruption of one year.\n\nKhosrow II was the son of Hormizd IV (reigned 579–590), and the grandson of Khosrow I (reigned 531–579). He was the last emperor of Iran to have a lengthy reign before the Muslim conquest of Iran, which began five years after his execution. He lost his throne, then regained it with the help of the Eastern Roman emperor Maurice, and, a decade later, went on to emulate the feats of the Achaemenids, conquering the rich Roman provinces of the Middle East; much of his reign was spent in wars with the Eastern Roman Empire and struggling against usurpers such as Bahram Chobin and Vistahm.\n\nKhosrow II began a war against the Eastern Roman Empire in 602, allegedly to avenge the murder of his ally, Maurice. Persian forces captured much of the Roman territory, earning Khosrow II the epithet \"the Victorious\". The Siege of Constantinople (626) was unsuccessful, and Heraclius, now allied with Turks, started a risky but successful counterattack deep into the Persian heartland."
     },
     {
       "id": "02-25-138-f94db04b",
@@ -1923,7 +2101,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Year 138 (CXXXVIII) was a common year starting on Tuesday of the Julian calendar. At the time, it was known as the Year of the Consulship of Niger and Camerinus (or, less frequently, year 891 Ab urbe condita). The denomination 138 for this year has been used since the early medieval period, when the Anno Domini calendar era became the prevalent method in Europe for naming years."
     },
     {
       "id": "02-25-0-b4923af3",
@@ -1943,7 +2123,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "02-25-0-88e8b5d1",
@@ -1963,7 +2145,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Maria Adeodata Pisani, OSB (29 December 1806 – 25 February 1855) was a Maltese Benedictine nun at St Peter's Monastery in Mdina, Malta. Pope John Paul II beatified her on 9 May 2001. A number of bishops also released a pastoral letter stating that Pisani had a difficult childhood, renounced her wealth, and willingly lived as a cloistered nun."
     },
     {
       "id": "02-25-0-458bec7f",
@@ -1983,7 +2167,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Robert of Arbrissel (c. 1045 – 1116) was an itinerant preacher, and founder of Fontevraud Abbey. He was born at Arbrissel (near Retiers, Brittany) and died at Orsan Priory in the present department of Cher."
     },
     {
       "id": "02-25-0-96ca6e55",
@@ -2003,7 +2189,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "February 25 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective February 25 are broadly the same, no matter which calendar is used."
     },
     {
       "id": "02-25-0-06f2f3a3",
@@ -2023,7 +2211,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Hamburg, officially the Free and Hanseatic City of Hamburg, is the second-largest city in Germany after Berlin and sixth-largest city in the European Union, with a population of over 1.9 million. The Hamburg Metropolitan Region has a population of over 5.1 million and is the tenth-largest metropolitan region by GDP in the European Union. At the base of the Jutland Peninsula, the 110 km (68 mi)-long Elbe estuary begins in Hamburg, at the confluence of the Alster and Bille. Hamburg is one of Germany's three city-states alongside Berlin and Bremen, and is surrounded by Schleswig-Holstein to the north and Lower Saxony to the south. The Port of Hamburg is Germany's largest and Europe's third-largest, after Rotterdam and Antwerp. The local dialect is a variant of Low Saxon.\n\nThe official name reflects Hamburg's history as a member of the medieval Hanseatic League and a free imperial city of the Holy Roman Empire. Before the 1871 unification of Germany, it was a fully sovereign city state, and before 1919 formed a civic republic headed constitutionally by a class of hereditary Grand Burghers, or Hanseaten. Beset by disasters such as the Great Fire of Hamburg in 1842, the Allied fire-bombing of the city in 1943, and North Sea flood of 1962, the city has managed to recover and emerge wealthier after each catastrophe."
     },
     {
       "id": "02-25-0-a38ea51d",
@@ -2043,7 +2233,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "John Roberts (31 March 1853 – 22 January 1949) was a Welsh Anglican priest, writer and missionary in the Bahamas and Wyoming.\n\nRoberts was born in 1853 at Llewerllyd, a farm near the village of Dyserth, which was then in Flintshire but was later placed in Denbighshire, in north Wales. Educated at Ruthin grammar school and St David's College, Lampeter (then affiliated with Oxford University), Roberts graduated in 1878. He was ordained a deacon by the Right Rev. George Augustus Selwyn in Lichfield Cathedral, and briefly served as a curate at Dawley Magna in Shropshire. However, Roberts yearned to become a missionary, possibly because of Selwyn's work in New Zealand. By year's end, Roberts had sailed to Nassau, Bahamas, where he was ordained a priest and made chaplain of St. Matthew's Anglican Church. Roberts concentrated his ministry among \"coloured people\" and lepers. However, those were already Christian, and the priest wanted greater challenges, particularly among American Indians.\n\nTwo years later, Roberts sailed to New York and applied for the mission he always wanted, among American Indians. He met Bishop John Spalding of Wyoming and Colorado, and asked for missionary work in the diocese's most difficult field. He was told that was at the Shoshone and Bannock Indian Agency in Wyoming Territory (in what later became the Wind River Indian Reservation)."
     },
     {
       "id": "02-25-0-e2d388bc",
@@ -2063,7 +2255,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Walpurga or Walburga (Old English: Wealdburg; Latin: Valpurga, Walpurga, Walpurgis; Swedish: Valborg; c. 710 – 25 February 777 or 779) was an Anglo-Saxon missionary to the Frankish Empire. She was canonized on 1 May c. 870 by Pope Adrian II. Saint Walpurgis Night (or \"Sankt Walpurgisnacht\") is the name for the eve of her feast day in the Medieval period, which coincided with May Day; her feast is no longer celebrated on that day (even though the celebration of Valborg, is on the last of April) but the name is still used for May Eve."
     },
     {
       "id": "02-25-0-47cd43bb",
@@ -2083,7 +2277,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Æthelberht (c. 550 – 24 February 616) was King of Kent from about 589 until his death. The eighth-century monk Bede, in his Ecclesiastical History of the English People, lists him as the third king to hold imperium over other Anglo-Saxon kingdoms. In the late-ninth-century Anglo-Saxon Chronicle, he is referred to as a bretwalda, or \"Britain-ruler\". He was the first Anglo-Saxon king to convert to Christianity.\n\nÆthelberht was the son of Eormenric, succeeding him as king, according to the Chronicle. He married Bertha, the Christian daughter of Charibert I, king of the Franks, thus building an alliance with the most powerful state in contemporary Western Europe; the marriage probably took place before he came to the throne. Bertha's influence may have led to Pope Gregory I's decision to send Augustine as a missionary from Rome. Augustine landed on the Isle of Thanet in east Kent in 597. Shortly thereafter, Æthelberht converted to Christianity, churches were established, and wider-scale conversion to Christianity began in the kingdom. He provided the new church with land in Canterbury, thus helping to establish one of the foundation stones of English Christianity.\n\nÆthelberht's law for Kent, the earliest written code in any Germanic language, instituted a complex system of fines; the law code is preserved in the Textus Roffensis."
     },
     {
       "id": "02-25-0-4c274000",
@@ -2103,7 +2299,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Kitano Tenmangū (北野天満宮, Kitano-Tenmangu) is a Shinto shrine in Kamigyō-ku, Kyoto, Japan."
     },
     {
       "id": "02-25-0-cdeef092",
@@ -2123,7 +2321,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Soviet Occupation Day (Georgian: საბჭოთა ოკუპაციის დღე, sabch'ot'a okupats'iis dge) is a day of remembrance in the country of Georgia. It is observed annually on 25 February to commemorate the Red Army invasion of Georgia in 1921. The holiday was established in 2010, and its first observance was in 2011.\n\nIn February 1921, the Red Army entered Georgia, which was then the Menshevik-controlled Democratic Republic of Georgia following the post-1917 turmoil in Transcaucasia. The Georgian Menshevik army was defeated and the government fled the country. On 25 February 1921, the Red Army entered the capital Tbilisi and installed a communist government, led by Georgian Bolshevik Filipp Makharadze. The Georgian Soviet Socialist Republic was established on 25 February 1921. For the next 68 years, 25 February was celebrated as an official holiday, the Day of Establishment of Soviet Power in Georgia.\n\nOn 21 July 2010, Georgia declared 25 February Soviet Occupation Day to recall the invasion of Georgia in 1921. The Georgian parliament voted in favor of the government's initiative."
     }
   ]
 }

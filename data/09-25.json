@@ -1,7 +1,7 @@
 {
   "date": "09-25",
   "display_date": "September 25",
-  "last_updated": "2026-11-24T11:20:18Z",
+  "last_updated": "2026-12-01T12:47:24Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -120,7 +120,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "William Henry Cosby Jr. (KOZ-bee; born July 12, 1937) is an American former comedian, actor, and media personality. Often deemed a trailblazer for African Americans in the entertainment industry, Cosby was well known in the United States for his stand-up comedy routines and television career before achieving global recognition for his portrayal of Cliff Huxtable in the sitcom The Cosby Show (1984–1992).\n\nCosby began his career as a stand-up comic at the Hungry I nightclub in San Francisco in 1961, and primarily performed observational comedy in a conversational style. He released LP records of numerous standup specials starting with Bill Cosby Is a Very Funny Fellow...Right! (1963) and starred in the comedy film Bill Cosby: Himself (1983). Cosby still holds the record for winning the most Grammy Awards for Best Comedy Album, with seven wins. His acting career began with a starring role in the NBC secret-agent show I Spy (1965–1968), which broke new ground for African Americans when he made history by winning three Primetime Emmy Awards for Best Actor in a Drama Series, becoming the first black actor to do so.\n\nCosby made his film debut starring in Man and Boy (1971) followed by Hickey & Boggs (1972), Uptown Saturday Night (1974), Let's Do It Again (1975), A Piece of the Action (1977), Leonard Part 6 (1987), and Ghost Dad (1990)."
     },
     {
       "id": "09-25-2013-584c93fa",
@@ -141,7 +143,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Bennet Randall Wong (July 16, 1930 – September 25, 2013), was a Canadian psychiatrist, author and lecturer who co-founded the Haven Institute (Gabriola Island, Canada), a residential experiential learning centre on the west coast of Canada, with Jock McKeen. His writings focused on mental illness, group psychotherapy, humanistic psychology and personal growth."
     },
     {
       "id": "09-25-2011-3f1e0a03",
@@ -162,7 +166,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Wangarĩ Maathai (1 April 1940 – 25 September 2011) was a Kenyan social, environmental, and political activist who founded the Green Belt Movement, an environmental non-governmental organization focused on planting trees, environmental conservation, and women's rights. In 2004, she became the first African woman to win the Nobel Peace Prize.\n\nAs a beneficiary of the Kennedy Airlift, she studied in the United States, earning a bachelor's degree from Mount St. Scholastica College in Atchison, Kansas, and a masters degree from the University of Pittsburgh in Pittsburgh. She then became the first woman in East and Central Africa to become a Doctor of Philosophy, receiving her Ph.D. from the University of Nairobi in Nairobi, Kenya. In 1984, she received the Right Livelihood Award for \"converting the Kenyan ecological debate into mass action for reforestation.\"\n\nWangari Maathai was an elected member of the parliament of Kenya, and served as the assistant minister for environment and natural resources in the government of President Mwai Kibaki between January 2003 and November 2005. She was an Honorary Councillor in the World Future Council. As an academic and the author of several books, Maathai was not only an activist but also an intellectual who made significant contributions to thinking about ecology, development and gender in addition to African cultures and religions."
     },
     {
       "id": "09-25-2005-8217fc47",
@@ -183,7 +189,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Madeline-Ann Aksich, (1956 – September 25, 2005) was a Canadian businesswoman, philanthropist, artist and founder of the International Children's Institute. On May 1, 2001 she was appointed to the Order of Canada for her humanitarian work. After her death, she was remembered in the House of Commons by MP Francis Scarpaleggia. The Madeline-Ann Aksich Visual Arts Studio at Marianopolis College is named in her honour."
     },
     {
       "id": "09-25-2003-e51f2449",
@@ -204,7 +212,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "The 2003 Tokachi earthquake, known in Japanese as the 2003 Tokachi-Oki earthquake (平成15年十勝沖地震, Heisei jūgo-nen Tokachi-Oki jishin), occurred off the coast of Hokkaido, Japan on 26 September at 04:50 local time (19:50 UTC 25 September). At a focal depth of 27 km (17 mi), this great undersea earthquake measured 8.3 on the moment magnitude scale, making it the most powerful earthquake of 2003, as well as one of the most intense earthquakes to hit Japan since modern record-keeping began in 1900.\n\nThe Hokkaido earthquake caused extensive damage, damaging roads all around Hokkaidō, and triggered power outages and extensive landslides. Over 800 people were injured. The earthquake also caused a tsunami reaching 4.4 metres (14 ft) in height."
     },
     {
       "id": "09-25-2003-b5d5cee0",
@@ -225,7 +235,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Franco Modigliani (US: MOH-deel-YAH-nee; 18 June 1918 – 25 September 2003) was an Italian-American economist and the recipient of the 1985 Nobel Memorial Prize in Economics. He was a professor at University of Illinois at Urbana–Champaign, Carnegie Mellon University, and MIT Sloan School of Management."
     },
     {
       "id": "09-25-1998-87d6dc63",
@@ -246,7 +258,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "PauknAir Flight 4101 was a British Aerospace 146 that crashed on a flight from Málaga, Spain, to the Spanish North African exclave of Melilla on 25 September 1998. All 38 passengers and crew on board the aircraft were killed in the accident."
     },
     {
       "id": "09-25-1997-d0dec8ad",
@@ -267,7 +281,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Space Shuttle Atlantis (Orbiter Vehicle designation: OV‑104) is a retired Space Shuttle orbiter vehicle which belongs to NASA, the spaceflight and space exploration agency of the United States. Atlantis was manufactured by the Rockwell International company in Southern California and was delivered to the Kennedy Space Center in Eastern Florida in April 1985. Atlantis is the fourth operational and the second-to-last Space Shuttle built. Its maiden flight was STS-51-J made from October 3 to 7, 1985. It was, along with Challenger, one of only two orbiters equipped to carry the Shuttle-Centaur booster.\n\nAtlantis embarked on its 33rd and final mission, and the final mission of the Space Shuttle program, STS-135, on July 8, 2011. STS-134 by Endeavour was expected to be the final flight before STS-135 was authorized in October 2010. STS-135 took advantage of the processing for the STS-335 Launch on Need mission that would have been necessary if STS-134's crew became stranded in orbit. Atlantis landed for the final time at the Kennedy Space Center on July 21, 2011.\n\nBy the end of its final mission, Atlantis had orbited the Earth a total of 4,848 times, traveling nearly 126,000,000 mi (203,000,000 km), which is more than 525 times the distance from the Earth to the Moon."
     },
     {
       "id": "09-25-1992-db825b2f",
@@ -288,7 +304,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The National Aeronautics and Space Administration (NASA) is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space. Headquartered in Washington, D.C., NASA operates ten field centers across the US and is organized into three mission directorates: Human Spaceflight, Research and Technology, and Science. Established in 1958 amid the Space Race, NASA succeeded the National Advisory Committee for Aeronautics (NACA) to give the US space program a distinct civilian orientation focused on peaceful applications. Since then, it has led most American spaceflight programs, including Project Mercury, Project Gemini, the Apollo program, Skylab, the Space Shuttle, the International Space Station (ISS), and the ongoing multinational Artemis program.\n\nNASA maintains extensive ground and communications infrastructure, including the Deep Space Network and the Near Earth Network. Its science programs focus on Earth observation through the Earth Observing System, heliophysics research, Solar System exploration with robotic missions such as New Horizons and the Perseverance rover, and astrophysics investigations using space-based observatories including the James Webb Space Telescope and the Hubble Space Telescope. The Launch Services Program oversees operations for uncrewed launches."
     },
     {
       "id": "09-25-1991-01198672",
@@ -309,7 +327,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "Nikolaus \"Klaus\" Barbie (25 October 1913 – 25 September 1991) was a German officer of the Schutzstaffel and Sicherheitsdienst and a convicted war criminal. He worked in Vichy France during World War II. He became known as the \"Butcher of Lyon\" for having personally tortured prisoners—primarily Jews and members of the French Resistance—as the head of the Gestapo in Lyon.\n\nAfter the war, United States intelligence services employed him for his anti-communist efforts and aided his escape to Bolivia, where he advised the dictatorial regime on how to repress opposition through torture. In 1983, the United States apologised to France for the U.S. Counterintelligence Corps helping him escape to Bolivia to avoid an outstanding arrest warrant.\n\nIn 1951, he immigrated to Bolivia. While he was in Bolivia, the West German Intelligence Service recruited him. Barbie is suspected of having had a role in the Bolivian coup d'état orchestrated by Luis García Meza in 1980. After the fall of the dictatorship, Barbie lost the protection of the government in La Paz."
     },
     {
       "id": "09-25-1990-634b9bdf",
@@ -325,7 +345,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Prafulla Chandra Sen (10 April 1897 – 25 September 1990) was an Indian politician and independence activist who was Chief Minister of West Bengal from 1962 to 1967."
     },
     {
       "id": "09-25-1987-7b43e129",
@@ -346,7 +368,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Ratu Sir Penaia Kanatabatu Ganilau (28 July 1918 – 15 December 1993) was a Fijian politician who served as the first President of Fiji, serving from 8 December 1987 until his death in 1993. He had previously served as Governor-General of Fiji, representing Elizabeth II, Queen of Fiji, from 12 February 1983 to 15 October 1987."
     },
     {
       "id": "09-25-1986-8084f83a",
@@ -362,7 +386,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Darshan Singh Canadian (born Darshan A. Sangha in 1917 – 25 September 1986) was a Sikh trade union activist and communist organizer in Canada and India."
     },
     {
       "id": "09-25-1986-38fc1886",
@@ -383,7 +409,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Nikolay Nikolayevich Semyonov, sometimes Semenov, Semionov or Semenoff (Russian: Никола́й Никола́евич Семёнов; 15 April [O.S. 3 April] 1896 – 25 September 1986) was a Soviet physicist and chemist. Semyonov was awarded the 1956 Nobel Prize in Chemistry for his work on the mechanism of chemical transformation. He made a significant contribution to the development of chemical kinetics.\n\nHe was the first Soviet Nobel prize winner and the only Soviet Nobel laureate in Chemistry (1956). Semenov was an academician of the Academy of Sciences of the Soviet Union (1932, corresponding member since 1929). He had been awarded the title of Hero of Socialist Labour twice (1966 and 1976)."
     },
     {
       "id": "09-25-1985-c3d62362",
@@ -404,7 +432,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "The Palestine Liberation Organization (PLO; Arabic: منظمة التحرير الفلسطينية, romanized:) is a Palestinian nationalist coalition that is internationally recognized as the official representative of the Palestinian people in the occupied Palestinian territories. It is currently represented by the Palestinian Authority based in the West Bank city of Al-Bireh.\n\nFounded in 1964, it initially sought to establish an Arab state over the entire territory of the former Mandatory Palestine, advocating the elimination of Israel. Mediated talks between the Israeli government and the PLO in 1993 (the Oslo I Accord) resulted in the PLO recognizing Israel's legitimacy and accepting United Nations Security Council Resolution 242, which mandated Israel's withdrawal from occupied territories, while Israel recognized the PLO as a legitimate authority representing the Palestinian people. Despite the Israel–PLO Letters of Mutual Recognition (1993), in which PLO leader Yasser Arafat renounced violence against Israel, the PLO engaged in militant activities during the Second Intifada (2000–2005). On 29 October 2018, the PLO Central Council suspended the Palestinian recognition of Israel.\n\nAs the officially recognized government of the State of Palestine, it has enjoyed United Nations observer status since 1974."
     },
     {
       "id": "09-25-1983-d76d7abd",
@@ -420,7 +450,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "The Maze Prison escape (known to Irish republicans as the Great Escape) took place on 25 September 1983 in County Antrim, Northern Ireland. HM Prison Maze (also known as Long Kesh) was a maximum security prison considered to be one of the most escape-proof prisons in Europe. It held prisoners suspected of taking part in armed paramilitary campaigns during the Troubles, with separate wings for loyalists and for republicans. In the biggest prison escape in UK peacetime history, 38 Provisional Irish Republican Army (IRA) prisoners escaped from H-Block 7 (H7) of the prison. One prison officer died of a heart attack during the escape and twenty others were injured, including two who were shot with guns that had been smuggled into the prison.\n\nThe escape was a propaganda coup for the IRA, and a British government minister faced calls to resign. The official inquiry into the escape placed most of the blame onto prison staff, who in turn blamed the escape on political interference in the running of the prison."
     },
     {
       "id": "09-25-1983-920153d2",
@@ -441,7 +473,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Donald McKinley Glover Jr. (born September 25, 1983), also known by his musical stage name Childish Gambino, is an American actor, rapper, singer, comedian, and filmmaker. While studying at New York University and after working with the comedy group Derrick Comedy, Glover was hired by Tina Fey at age 23 to write for the NBC sitcom 30 Rock. He gained fame for portraying college student Troy Barnes on the NBC sitcom Community from 2009 to 2014. He created the FX series Atlanta (2016–2022), which he starred in and occasionally directed. For his work on Atlanta, he won various accolades including two Primetime Emmy Awards, as well as two Golden Globe Awards.\n\nGlover has appeared in several films, including the supernatural horror The Lazarus Effect (2015), the comedy-drama Magic Mike XXL (2015), and the science fiction film The Martian (2015). He played Aaron Davis in the superhero film Spider-Man: Homecoming (2017), as well as Lando Calrissian in the space western Solo: A Star Wars Story (2018). He provided the voice of adult Simba in The Lion King (2019), and produced the short film Guava Island (2019), in which he starred. He co-created the comedy thriller television series Swarm (2023)."
     },
     {
       "id": "09-25-1981-565747dc",
@@ -462,7 +496,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Belize is a country on the north-eastern coast of Central America. It is bordered by Mexico to the north, the Caribbean Sea to the east, and Guatemala to the west and south. It also shares a maritime boundary with Honduras to the southeast. Part of the Caribbean region, Belize is a member of the Caribbean Community (CARICOM) and the Commonwealth Caribbean, the historical British West Indies.\n\nThe Maya civilization spread into the area of Belize between 1500 BC and 300 AD and flourished until about 1200. European contact began in 1502–1504 when Christopher Columbus sailed along the Gulf of Honduras. European exploration was begun by English settlers in 1638. Spain and Britain both laid claim to the land until the British victory over the Spanish in the Battle of St. George's Caye (1798). It became a British colony in 1840 and a Crown colony in 1862. From then until 1973 it was known as British Honduras. Belize achieved its independence from the United Kingdom on 21 September 1981. It is the only mainland Central American country which is a Commonwealth realm, with King Charles III as its monarch and head of state, represented by a governor-general.\n\nBelize's abundance of terrestrial and marine plants and animals and its diversity of ecosystems, including extensive coral reefs, give it a key place in the globally significant Mesoamerican Biological Corridor."
     },
     {
       "id": "09-25-1980-71ab0ede",
@@ -483,7 +519,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Lewis Milestone (born Leib Mendelevich Milstein; September 30, 1895 – September 25, 1980) was a Russian-American film director, screenwriter, and producer active during the Golden Age of Hollywood. He twice won the Academy Award for Best Director, for Two Arabian Knights (1927) and All Quiet on the Western Front (1930), with a third nomination for The Front Page (1931).\n\nMilestone's other notable directing credits included The General Died at Dawn (1936), Of Mice and Men (1939), The North Star (1943), A Walk in the Sun (1945), The Strange Love of Martha Ivers (1946), Pork Chop Hill (1959), Ocean's 11 (1960), and his final film Mutiny on the Bounty (1962)."
     },
     {
       "id": "09-25-1978-d1795c64",
@@ -499,7 +537,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Pacific Southwest Airlines Flight 182 was a Pacific Southwest Airlines (PSA) flight from Sacramento to San Diego, California with a stopover in Los Angeles. On September 25, 1978, the Boeing 727-214 serving the flight (registration: N533PS) and a private Cessna 172 (light aircraft; N7711G) collided mid-air over San Diego. It was PSA's first fatal accident and it remains the deadliest air disaster in California history. It was the deadliest air crash to occur in the United States until the crash of American Airlines Flight 191 in May 1979. It currently stands as the seventh-deadliest non-intentional crash to occur on American soil.\n\nFollowing their collision, both the Boeing and the Cessna crashed into North Park, a residential but urban uptown neighborhood located roughly three miles northeast of downtown San Diego. PSA 182 crashed just north of the intersection of Dwight and Nile Streets, killing all 135 people aboard the aircraft along with seven bystanders on the ground or residents in their homes, including two children. The Cessna struck Polk Avenue between 32nd and Iowa Streets, killing the two pilots on board. Nine others on the ground were injured and a total of 22 homes were either destroyed or damaged by the impact and debris."
     },
     {
       "id": "09-25-1977-51d9b67e",
@@ -515,7 +555,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "The Chicago Marathon is a road marathon held in October in Chicago, Illinois, United States. It is one of the eight World Marathon Majors. Thus, it is also a World Athletics Label Road Race. The Chicago Marathon is one of the largest races by number of finishers worldwide. The race was awarded the World Athletics Heritage Plaque in 2024, for \"outstanding contribution to the history and development of road running.\"\n\nAnnual Chicago marathons were held from 1905 to the 1920s, but the first race in the present series occurred on September 25, 1977, under the original name the Mayor Daley Marathon, and drew a field of 4,200 runners. The race has been held every year since, except in 1987 when only a half-marathon was run, and in 2020 as a result of the COVID-19 pandemic. It became among the fastest-growing modern-marathon road races in the world, due in part to its largely fast and flat course which facilitates the pursuit of personal records and world record performances. It generally begins and ends in Grant Park, and travels streets of the North Side, West Side and South Side, before returning to the Loop. The race has achieved its elite status among marathons by developing relationships with sponsors who provide prize money to lure elite runners who have produced American and world record performances."
     },
     {
       "id": "09-25-1974-203f79e8",
@@ -531,7 +573,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Frank Wilson Jobe (July 16, 1925 – March 6, 2014) was an American orthopedic surgeon and co-founder of the Kerlan-Jobe Orthopaedic Clinic. Jobe pioneered both elbow ligament replacement and major reconstructive shoulder surgery for baseball players.\n\nIn 1974, Jobe performed the first \"Tommy John surgery\" on then-Los Angeles Dodgers pitcher Tommy John. The procedure has become so prevalent an estimated one-third of all major league pitchers have undergone it. Jobe also performed the first major reconstructive shoulder surgery on a big league player in 1990, which allowed Dodger star Orel Hershiser to continue his career. Jobe served as a special medical adviser to the Dodgers until his death."
     },
     {
       "id": "09-25-1971-268ddf4b",
@@ -552,7 +596,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Hugo Lafayette Black (February 27, 1886 – September 25, 1971) was an American lawyer, politician, and jurist who served as a U.S. Senator from Alabama from 1927 to 1937 and as an associate justice of the U.S. Supreme Court from 1937 to 1971. A member of the Democratic Party and a devoted New Dealer, Black endorsed Franklin D. Roosevelt in both the 1932 and 1936 presidential elections.\n\nEarly in his life, Black was a member of the revived Ku Klux Klan in the 1920s, espousing the group's largely anti-Catholic views. An article from the Pittsburgh Post-Gazette reported that he temporarily resigned from the Klan in 1925 to bolster his senatorial campaign, before quietly rejoining in 1926. In 1937, upon being appointed to the Supreme Court, Black said: \"Before becoming a Senator I dropped the Klan. I have had nothing to do with it since that time. I abandoned it. I completely discontinued any association with the organization.\"\n\nBlack served as the secretary of the Senate Democratic Conference and the chair of the Senate Education Committee during his decade in the Senate. Having gained a reputation in the Senate as a reformer, Black was nominated to the Supreme Court by President Roosevelt and confirmed by the Senate by a vote of 63 to 16 (six Democratic Senators and ten Republican Senators voted against him)."
     },
     {
       "id": "09-25-1969-108392e8",
@@ -573,7 +619,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The Organisation of Islamic Cooperation (OIC; Arabic: منظمة التعاون الإسلامي, romanised: Munaẓẓamat at-Taʿāwun al-ʾIslāmī; French: Organisation de la coopération islamique), formerly the Organisation of the Islamic Conference, is an intergovernmental organisation founded in 1969. It consists of 57 member states, 48 of which are Muslim-majority. The organisation claims to be \"the collective voice of the Muslim world\" and works to \"safeguard and protect the interests of the Muslim world in the spirit of promoting international peace and harmony\".\n\nOIC has permanent delegations to the United Nations and the European Union. Its official languages are Arabic, English, and French. It operates affiliated, specialised, and subsidiary organs within the framework of OIC Charter.\n\nMember states had a collective population of over 1.8 billion as of 2015, accounting for just under a quarter of the world's population. The collective area is 31.66M km2."
     },
     {
       "id": "09-25-1964-1d4bfe90",
@@ -594,7 +642,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "The Mozambican War of Independence was an armed conflict between the guerrilla forces of the Mozambique Liberation Front (FRELIMO) and Portugal. The war officially started on 25 September 1964, and ended with a ceasefire on 8 September 1974, resulting in a negotiated independence in 1975.\n\nPortugal's wars against guerrilla fighters seeking independence in its 400-year-old African territories began in 1961 with Angola. In Mozambique, the conflict erupted in 1964 as a result of unrest and frustration amongst many indigenous Mozambican populations, who perceived foreign rule as exploitation and mistreatment, which served only to further Portuguese economic interests in the region. Many Mozambicans also resented Portugal's policies towards indigenous people, which resulted in discrimination and limited access to Portuguese-style education and skilled employment.\n\nAs self-determination movements spread throughout Africa after World War II, many Mozambicans became progressively more nationalistic in outlook, and increasingly frustrated by the nation's continued subservience to foreign rule. On the other side, many enculturated indigenous Africans who were fully integrated into the social organization of Portuguese Mozambique, in particular those from urban centres, reacted to claims of independence with a mixture of discomfort and suspicion."
     },
     {
       "id": "09-25-1963-dc840e06",
@@ -615,7 +665,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Alfred Thompson Denning, Baron Denning, (23 January 1899 – 5 March 1999), was an English barrister and judge. He was called to the Bar of England and Wales in 1923 and became a King's Counsel in 1938. Denning became a judge in 1944 when he was appointed to the Probate, Divorce and Admiralty Division of the High Court of Justice, and transferred to the King's Bench Division in 1945. He was made a Lord Justice of Appeal in 1948 after less than five years in the High Court. He became a Lord of Appeal in Ordinary in 1957 and after five years in the House of Lords returned to the Court of Appeal as Master of the Rolls in 1962, a position he held for 20 years. In retirement he wrote several books and continued to offer opinions on the state of the common law through his writing and his position in the House of Lords.\n\nMargaret Thatcher said that Denning was \"probably the greatest English judge of modern times\". One of Lord Denning's successors as Master of the Rolls, Lord Bingham of Cornhill, called him \"the best known and best loved judge in our history\". Denning's appellate work in the Court of Appeal did not concern criminal law."
     },
     {
       "id": "09-25-1962-96c112b7",
@@ -636,7 +688,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "The North Yemen civil war, also known in Yemen as the 26 September Revolution, was a civil war fought in North Yemen from 1962 to 1970 between partisans of the Mutawakkilite Kingdom and supporters of the Yemen Arab Republic. The war began with a coup d'état carried out in 1962 by revolutionary republicans led by the army under the command of Abdullah al-Sallal. He dethroned the newly crowned King and Imam Muhammad al-Badr and declared Yemen a republic under his presidency. His government abolished slavery in Yemen. The Imam escaped to the Saudi Arabian border where he rallied popular support from northern Zaydi tribes to retake power, and the conflict rapidly escalated to a full-scale civil war.\n\nOn the royalist side, Jordan, Saudi Arabia, and Israel supplied military aid, and Britain offered covert support. The republicans were supported by Egypt (then formally known as the United Arab Republic or UAR) and were supplied warplanes from the Soviet Union. Both foreign irregular and conventional forces were also involved. Egyptian President Gamal Abdel Nasser supported the republicans with as many as 70,000 Egyptian troops and weapons. Despite several military actions and peace conferences, the war sank into a stalemate by the mid-1960s. Egypt's commitment to the war is considered to have been detrimental to its performance in the June 1967 Six-Day War against Israel."
     },
     {
       "id": "09-25-1962-c7f5cfef",
@@ -657,7 +711,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Algeria, officially the People's Democratic Republic of Algeria, is a country in the Maghreb region of North Africa. It is bordered to the northeast by Tunisia; to the east by Libya; to the southeast by Niger; to the southwest by Mali, Mauritania, and Western Sahara; to the west by Morocco; and to the north by the Mediterranean Sea. Its capital and largest city is Algiers.\n\nAlgeria was shaped first by indigenous Amazigh societies, including the Numidians, whose kingdom became one of the earliest major states in the region, as well as by Phoenician, Roman, Vandal, and Byzantine influences. From the 7th century onward, the spread of Islam and arrival of Arab tribes gradually transformed the region, contributing to the development of a distinct Algerian identity rooted in both Arab, Islamic and Amazigh heritage. Between the 8th and 15th centuries, Algeria was ruled by a succession of local Islamic dynasties. In 1516, the Regency of Algiers was established, gradually emerging as a largely autonomous state owing nominal allegiance to the Ottoman Empire. After nearly three centuries as a major power in the Mediterranean, the country was invaded by France in 1830 and formally annexed in 1848, though it was not fully conquered and pacified until 1903."
     },
     {
       "id": "09-25-1959-030178d1",
@@ -678,7 +734,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Solomon West Ridgeway Dias Bandaranaike (8 January 1899 – 26 September 1959), also known as \"The Silver Bell of Asia\", was a Ceylonese statesman who served as the fourth Prime Minister of the Dominion of Ceylon from 1956 until his assassination in 1959. The founder of the left-wing and Sinhalese nationalist Sri Lanka Freedom Party (SLFP), he was elected as Prime Minister after creating a powerful coalition called the Mahajana Eksath Peramuna and contesting on the lines of Sinhalese nationalism and democratic socialism. He achieved a landslide victory over the ruling United National Party in the general elections in 1956.\n\nHis tenure saw some of the first left wing reforms instituted by the Freedom Party in Sri Lanka such as nationalizing the bus services and introducing legislation to prohibit caste based discrimination. Bandaranaike further consolidated Sri Lanka's newly gained independence by formally abrogating the 1947 United Kingdom–Ceylon Defence Agreement and establishing diplomatic missions with a number of communist states. He implemented a new language policy, the Sinhala Only Act, making Sinhala the sole official language of the country, creating much controversy.\n\nOn 25 September 1959, Bandaranaike was shot at his town house in Colombo and died of his wounds the day after."
     },
     {
       "id": "09-25-1957-d2b8717d",
@@ -699,7 +757,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The United States Army (U.S. Army) is the land service branch of the United States Armed Forces. It is designated as the army of the United States in the United States Constitution. As a part of the United States Department of Defense, it is one of the six armed forces of the United States and one of the eight uniformed services of the United States. Founded in 1784, it succeeded the Continental Army, formed in 1775 during the American Revolutionary War.\n\nThe U.S. Army is part of the Department of the Army, which is one of the three military departments of the Department of Defense. The Army is headed by the civilian secretary of the Army, and by the military chief of staff of the Army, a member of the Joint Chiefs of Staff. It is the largest military branch, and for FY2022, the projected headcount of the Army was 1,005,725 soldiers: the Regular Army 480,893 soldiers; the Army National Guard 336,129 soldiers, and the U.S. Army Reserve 188,703 soldiers. Major branches include Air Defense Artillery, Armor, Aviation, Field Artillery, Infantry, and Special Forces. With the world's highest vehicle-to-soldier ratio, the Army operates tens of thousands of combat vehicles, including the M1 Abrams main battle tank, Bradley armored fighting vehicle, and UH-60 Black Hawk helicopters."
     },
     {
       "id": "09-25-1956-e3ade00a",
@@ -715,7 +775,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "TAT-1 (Transatlantic No. 1) was the first submarine transatlantic telephone cable system. It was laid between Kerrera, Oban, Scotland, and Clarenville, Newfoundland. Two cables were laid between 1955 and 1956 with one cable for each direction. It was inaugurated on September 25, 1956. The cable was able to carry 35 simultaneous telephone calls. A 36th channel was used to carry up to 22 telegraph lines."
     },
     {
       "id": "09-25-1956-b121c4b6",
@@ -736,7 +798,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "James Franklin Hyneman (born September 25, 1956) is an American special effects expert who was co-host of the television series MythBusters alongside Adam Savage, where he became known for his distinctive beret, rimless glasses and walrus moustache. He is also the owner of M5 Industries, the special effects workshop where MythBusters was filmed.\n\nHe was an early competitor in Robot Wars, but his robot Blendo was deemed too dangerous for competition. He is the inventor of the Sentry, an unmanned firefighting robotic vehicle. He is also one of the designers of the aerial cable robotic camera system Wavecam used in sports and entertainment events."
     },
     {
       "id": "09-25-1956-1a8b2283",
@@ -757,7 +821,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "William Daniel Hillis (born September 25, 1956) is an American inventor, entrepreneur, and computer scientist, who pioneered parallel computers and their use in artificial intelligence. He founded Thinking Machines Corporation, a parallel supercomputer manufacturer, and subsequently was Vice President of Research and Disney Fellow at Walt Disney Imagineering.\n\nHillis was elected a member of the National Academy of Engineering in 2001 for advances in parallel computers, parallel software, and parallel storage.\n\nMore recently, Hillis co-founded Applied Minds, and Applied Invention, an interdisciplinary group of engineers, scientists, and artists."
     },
     {
       "id": "09-25-1955-c77737d2",
@@ -773,7 +839,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "The Royal Jordanian Air Force (RJAF; Arabic: سلاح الجو الملكي الأردني, Silāḥ al-Jaww al-Malakī al-ʾUrdunī) is the aerial warfare branch of the Jordanian Armed Forces. Founded in 1955, the RJAF serves as the primary air defense organization in Jordan, with the mission of defending the nation's airspace, providing ground support, and contributing to the broader national security strategy. Its role has expanded over the years from purely defensive operations to include peacekeeping, humanitarian support, and active participation in regional coalitions.\n\nHeadquartered in Amman, the RJAF operates a variety of advanced fighter aircraft, helicopters, and transport aircraft, with bases strategically positioned across Jordan. Since its establishment, the RJAF has undergone significant modernization efforts, enhancing its capabilities to address evolving security challenges. The force also collaborates closely with international allies, including the United States and several NATO countries, engaging in joint training exercises and defense partnerships.\n\nThe RJAF has earned a respected position within the Middle East due to its skilled personnel and its contributions to stability and security in the region."
     },
     {
       "id": "09-25-1948-6f3505e6",
@@ -789,7 +857,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Kathryn Marie \"Kathi\" McDonald (September 25, 1948 – October 3, 2012) was an American blues and rock singer and songwriter. As a teenager she sang with different bands around the Pacific Northwest before she was discovered by Ike Turner. She sang as an Ikette with Ike & Tina Turner and eventually replaced Janis Joplin as the front woman of Big Brother and Holding Company. McDonald became a background vocalist for various artists, including Leon Russell, Joe Cocker, The Rolling Stones, Freddie King, and Long John Baldry. She also recorded as a solo artist and fronted her own band Kathi McDonald & Friends."
     },
     {
       "id": "09-25-1946-665d96fb",
@@ -810,7 +880,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Bryan Andrew MacLean (September 25, 1946 — December 25, 1998) was an American singer, guitarist and songwriter, best known for his work with the influential rock band Love. His famous compositions for Love include \"Alone Again Or\", \"Old Man\" and \"Orange Skies\"."
     },
     {
       "id": "09-25-1945-d106abfb",
@@ -831,7 +903,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Kathleen Lynn Brown (born September 25, 1945) is an American attorney and politician who served as the 29th treasurer of California from 1991 to 1995. Brown unsuccessfully ran for governor of California in the 1994 election."
     },
     {
       "id": "09-25-1944-61768790",
@@ -852,7 +926,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "09-25-1943-9be42176",
@@ -873,7 +949,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Robert Michael Gates (born September 25, 1943) is an American intelligence analyst who served as the 22nd United States secretary of defense from 2006 to 2011 and as the 15th director of central intelligence from 1991 to 1993 as a member of the Republican Party. He has been the 24th chancellor of the College of William and Mary since 2012.\n\nGates began his career serving as an officer in the United States Air Force but was quickly recruited by the Central Intelligence Agency (CIA). Gates served for twenty-six years in the CIA and at the National Security Council, and was director of central intelligence under President George H. W. Bush. After leaving the CIA, Gates became president of Texas A&M University and was a member of several corporate boards. Gates served as a member of the Iraq Study Group, the bipartisan commission co-chaired by James A. Baker III and Lee H. Hamilton that studied the lessons of the Iraq War.\n\nGates was nominated by President George W. Bush as secretary of defense in 2006, replacing Donald Rumsfeld. He was confirmed with bipartisan support. He continued to serve as secretary of defense under President Barack Obama and retired in 2011. In 2007, Time named Gates one of the year's most influential people, and in 2008 he was named one of America's Best Leaders by U.S. News & World Report."
     },
     {
       "id": "09-25-1941-5a984ff5",
@@ -894,7 +972,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Foxhall Parker Keene (December 18, 1867 – September 25, 1941) was an American thoroughbred race horse owner and breeder, a world and Olympic gold medallist in polo, and an amateur tennis player. He was rated the best all-around polo player in the United States for eight consecutive years, a golfer who competed in the U.S. Open, and a pioneer racecar driver who vied for the Gordon Bennett Cup. In addition to his substantial involvement in flat racing, he was also a founding member of the National Steeplechase Association."
     },
     {
       "id": "09-25-1939-43a12c10",
@@ -915,7 +995,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Leon Brittan, Baron Brittan of Spennithorne, (25 September 1939 – 21 January 2015) was a British Conservative politician and barrister who served as a European Commissioner from 1989 to 1999. As a member of Parliament from 1974 to 1988, he served several ministerial roles in Margaret Thatcher's government, including Home Secretary from 1983 to 1985."
     },
     {
       "id": "09-25-1938-42cdf47d",
@@ -931,7 +1013,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Jonathan Jakob Jørgen Otto Motzfeldt (25 September 1938 – 28 October 2010) was a Greenlandic priest and politician. He is considered one of the leading figures in the establishment of Greenland Home Rule. Jonathan Motzfeldt was the first prime minister of Greenland. He was Greenland's prime minister from 1979 until 1991 and 1997 until 2002. He is Greenland's longest-serving prime minister and won the most elections of any Greenlandic prime minister. He is considered a centre-left politician and Greenland became a recognized country during his tenure."
     },
     {
       "id": "09-25-1937-e440e88c",
@@ -952,7 +1036,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The Second Sino-Japanese War was fought between the Republic of China and the Empire of Japan and its puppet states between 1937 and 1945, following a period of conflict that started in 1931. It is often regarded as the beginning of World War II in Asia, as the wars became heavily intertwined after Japan attacked the United States. It was the largest Asian war in the 20th century.\n\nOn 18 September 1931, the Japanese staged the Mukden incident, a false flag event fabricated to justify their invasion of Manchuria and establishment of the puppet state of Manchukuo. This is sometimes marked as the beginning of the war. From 1931 to 1937, China and Japan engaged in skirmishes, including in Shanghai and in Northern China. Nationalist and Chinese Communist Party (CCP) forces, respectively led by Chiang Kai-shek and Mao Zedong, had fought each other in the Chinese Civil War since 1927. In late 1933, Chiang Kai-shek encircled the Chinese Communists in an attempt to finally destroy them, forcing the Communists into the Long March, resulting in the Communists losing around 90% of their men. As a Japanese invasion became imminent, Chiang eventually formed a United Front with the Communists in 1936, a process that was hastened by the Xi'an Incident."
     },
     {
       "id": "09-25-1936-86bf056c",
@@ -973,7 +1059,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Juliet Anne Prowse (25 September 1936 – 14 September 1996) was a British-American dancer and actress whose four-decade career included stage, television, and film. She was born in Bombay (today's Mumbai) then part of British India, and raised in South Africa. Known for her attractive legs, she was described after her death as having \"arguably the best legs since Betty Grable\"."
     },
     {
       "id": "09-25-1936-2ce75ace",
@@ -989,7 +1077,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Moussa Traoré (25 September 1936 – 15 September 2020) was a Malian military officer, politician, and dictator who served as the second President of Mali from 1968 to 1991. As a lieutenant, he led the military ousting of President Modibo Keïta in 1968. Thereafter he served as head of state until March 1991, when he was overthrown by popular protests and a military coup.\n\nDuring his tenure, political activity was banned, marking a shift to authoritarian control. His right-hand man Tiécoro Bagayoko oversaw a regime of surveillance with the help of informants. He dismantled the socialist economic policies of his predecessor, Modibo Keïta. He was twice condemned to death in the 1990s, but eventually pardoned on both occasions and freed in 2002. He retired from public life and died in 2020."
     },
     {
       "id": "09-25-1934-79ade9f9",
@@ -1005,7 +1095,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Struther Arnott (25 September 1934 – 20 April 2013) was a Scottish molecular biologist and chemist who specialised in cancer research. He was a principal and vice-chancellor of the University of St Andrews."
     },
     {
       "id": "09-25-1932-933a24b4",
@@ -1026,7 +1118,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Adolfo Suárez González, 1st Duke of Suárez (25 September 1932 – 23 March 2014), was a Spanish lawyer and politician who was Prime Minister of Spain from 1976 to 1981. He was the country's first democratically elected prime minister since Juan Negrín of the Second Spanish Republic and a key figure in the country's transition to democracy after the dictatorship of Francisco Franco.\n\nWhen Spain was still an autocratic regime, he was appointed prime minister by King Juan Carlos in 1976. At the time of his appointment, he was not a well-known figure, making many political forces skeptical of his government. However, he oversaw the end of the Francoist Cortes, and the legalisation of all political parties (including the Communist Party of Spain, a particularly difficult move). He led the Union of the Democratic Centre and won the 1977 general election. In 1981, he resigned and founded the party Democratic and Social Centre (CDS), which was elected to the Cortes numerous times. He retired from politics in 1991 and from public life in 2003, due to Alzheimer's disease."
     },
     {
       "id": "09-25-1930-e6634912",
@@ -1047,7 +1141,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Sheldon Allan Silverstein (September 25, 1930 – May 10, 1999) was an American writer, cartoonist, songwriter, and musician. Born and raised in Chicago, Illinois, Silverstein briefly attended college before being drafted into the United States Army. During his rise to prominence in the 1950s, his illustrations were published in various newspapers and magazines, including the adult-oriented Playboy. He also wrote a satirical, adult-oriented alphabet coloring book, Uncle Shelby's ABZ Book.\n\nAs a children's author, some of his most acclaimed works include The Giving Tree, Where the Sidewalk Ends, and A Light in the Attic. His works have been translated into more than 47 languages and have sold more than 20 million copies. As a songwriter, Silverstein wrote the 1969 Johnny Cash track \"A Boy Named Sue\", which peaked at number 2 on the U.S. Billboard Hot 100. His songs have been recorded and popularized by a wide range of other acts including Tompall Glaser, The Irish Rovers, Dr. Hook & the Medicine Show, and Marianne Faithfull. He was the recipient of two Grammy Awards, as well as nominations for both a Golden Globe Award and an Academy Award.\n\nHis book A Light in the Attic is dedicated to his daughter, who died at age 11. Silverstein died at home in Key West, Florida, of a heart attack on May 10, 1999, at age 68."
     },
     {
       "id": "09-25-1928-0ed1ed8e",
@@ -1068,7 +1164,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Richard Felton Outcault (January 14, 1863 – September 25, 1928) was an American cartoonist. He was the creator of the series The Yellow Kid and Buster Brown and is considered a key pioneer of the modern comic strip."
     },
     {
       "id": "09-25-1925-b876ddb6",
@@ -1089,7 +1187,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Silvana Pampanini (25 September 1925 – 6 January 2016) was an Italian film actress, director and singer. She was also the niece of the soprano of the golden era of opera, Dame Rosetta Pampanini. Silvana Pampanini caused a sensation when she took part in the 1946 Miss Italia contest and the following year she started her movie career. Madame Pampanini was born into a well-off family, she was educated, and studied opera and ballet since her childhood. According to interviews, Pampanini was a contralto with notable voice extension. However, she also said many times over the years that she preferred to pursue a career in cinema as it required less training and it was much less demanding than a career as an opera singer."
     },
     {
       "id": "09-25-1922-9b713c4d",
@@ -1110,7 +1210,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Hammer DeRoburt (25 September 1922 – 15 July 1992) was a Nauruan politician and independence leader. He led negotiations for independence from Australia and the end of the country's status as a United Nations trust territory. He was subsequently elected as the inaugural president of Nauru, serving four terms in office (1968–1976, 1978–1986, 1986, 1986–1989). Prior to independence he was head chief of Nauru and chair of the Nauru Local Government Council."
     },
     {
       "id": "09-25-1921-efd3d96a",
@@ -1131,7 +1233,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Sir Robert David Muldoon (25 September 1921 – 5 August 1992) was a New Zealand politician who served as the 31st prime minister of New Zealand, from 1975 to 1984, while leader of the National Party. Departing from National Party convention, Muldoon was a right-wing populist and economic nationalist, with a distinctive public persona described as reactionary, aggressive, and abrasive.\n\nAfter a troubled childhood, Muldoon served as a corporal and sergeant in the army in the Second World War. After a career as a cost accountant, he was elected to the House of Representatives at the 1960 general election as the Member of Parliament (MP) for Tamaki, representing the National Party. Muldoon rose in the Second National Government to serve successively as Minister of Tourism (1967), Minister of Finance (1967–1972), and Deputy Prime Minister (1972). Over this time he built up an informal but solid backing amongst National's mostly rural right faction, which he called \"Rob's Mob\". After National lost the 1972 general election to the Labour Party, Muldoon used his connections to oust moderate party leader Jack Marshall and take his place, becoming Leader of the Opposition in 1974."
     },
     {
       "id": "09-25-1920-8e4c16ac",
@@ -1152,7 +1256,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Sergei Fyodorovich Bondarchuk (25 September 1920 – 20 October 1994) was a Soviet and Russian actor and filmmaker, born in Ukraine, who was one of the leading figures of Soviet cinema in the 1950s, 1960s and 1970s. He is known for his sweeping period dramas, including War and Peace (1966-67), his internationally acclaimed four-part film adaptation of Leo Tolstoy's novel, and for Waterloo (1970), a Napoleonic War epic.\n\nBondarchuk's work won him numerous international accolades. War and Peace won Bondarchuk, who both directed and acted in the leading role of Pierre Bezukhov, the Golden Globe Award for Best Foreign Language Film (1968), and the Academy Award for Best Foreign Language Film in 1968. He was made both a Hero of Socialist Labour and a People's Artist of the USSR."
     },
     {
       "id": "09-25-1918-baa4dd99",
@@ -1173,7 +1279,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "The Battle of Megiddo was fought between 19 and 25 September 1918, on the Plain of Sharon, in front of Tulkarm, Tabsor and Arara in the Judean Hills as well as on the Esdralon Plain at Nazareth, Afulah, Beisan, Jenin and Samakh. Its name, which has been described as \"perhaps misleading\" since very limited fighting took place near Tel Megiddo, was chosen by British commander Edmund Allenby for its biblical and symbolic resonance.\n\nThe battle was the final Allied offensive of the Sinai and Palestine Campaign of World War I. The contending forces were the Allied Egyptian Expeditionary Force, of three corps including one of mounted troops, and the Ottoman Yildirim Army Group which numbered three armies, each the strength of barely an Allied corps. The series of battles took place in what was then the central and northern parts of Ottoman Palestine and parts of present-day Israel, Syria and Jordan. After forces of the Arab Revolt attacked the Ottoman lines of communication, distracting the Ottomans, British and Indian infantry divisions attacked and broke through the Ottoman defensive lines in the sector adjacent to the coast in the set-piece Battle of Sharon. The Desert Mounted Corps rode through the breach and almost encircled the Ottoman Seventh and Eighth armies still fighting in the Judean Hills."
     },
     {
       "id": "09-25-1917-4e6b9a1d",
@@ -1189,7 +1297,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Thomas Patrick Ashe (Irish: Tomás Pádraig Ághas; 12 January 1885 – 25 September 1917) was an Irish revolutionary and politician. He was a member of the Gaelic League, the Gaelic Athletic Association, the Irish Republican Brotherhood (IRB) and a founding member of the Irish Volunteers.\n\nHe was a senior commander in the Easter Rising of 1916. After release from prison just over a year later he was soon re-arrested on separate charges of sedition, and died as a result of forcible feeding whilst on hunger strike in prison."
     },
     {
       "id": "09-25-1916-acd72cdd",
@@ -1205,7 +1315,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Deendayal Upadhyaya (25 September 1916 – 11 February 1968), was an Indian politician, a proponent of integral humanism ideology and leader of the political party Bharatiya Jana Sangh (BJS), the forerunner of Bharatiya Janata Party (BJP). Upadhyaya started the monthly publication Rashtra Dharma, broadly meaning 'National Duties', in the 1940s to spread the ideals of Hindutva revival. Upadhyaya is known for drafting Jan Sangh's official political doctrine, Integral humanism, by including some cultural-nationalism values and his agreement with several Gandhian socialist principles such as sarvodaya (progress of all) and swadeshi (self-sufficiency)."
     },
     {
       "id": "09-25-1915-332a7eac",
@@ -1226,7 +1338,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "09-25-1911-e20fd855",
@@ -1247,7 +1361,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "A propellant (or propellent) is a mass that is expelled or expanded in such a way as to create a thrust or another motive force in accordance with Newton's third law of motion, and \"propel\" a vehicle, projectile, or fluid payload. In vehicles, the engine that expels the propellant is called a reaction engine. Although technically a propellant is the reaction mass used to create thrust, the term \"propellant\" is often used to describe a substance which contains both the reaction mass and the fuel that holds the energy used to accelerate the reaction mass. For example, the term \"propellant\" is often used in chemical rocket design to describe a combined fuel/propellant, although the propellants should not be confused with the fuel that is used by an engine to produce the energy that expels the propellant. Even though the byproducts of substances used as fuel are also often used as a reaction mass to create the thrust, such as with a chemical rocket engine, propellant and fuel are two distinct concepts.\n\nVehicles can use propellants to move by ejecting a propellant backwards which creates an opposite force that moves the vehicle forward. Projectiles can use propellants that are expanding gases which provide the motive force to set the projectile in motion."
     },
     {
       "id": "09-25-1911-aa8ceafa",
@@ -1268,7 +1384,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Eric Eustace Williams (25 September 1911 – 29 March 1981) was a Trinidadian statesman, who has been dubbed the \"Father of the Nation\" having led the then-British Colony of Trinidad and Tobago to majority rule on 28 October 1956, to independence on 31 August 1962, and republic status, on 1 August 1976, leading an unbroken string of general election victories with his political party, the People's National Movement, until his death in 1981. He represented Port of Spain South in the Parliament of Trinidad and Tobago.\n\nHe was the first Prime Minister of Trinidad and Tobago and also a Caribbean historian, most noted for his Capitalism and Slavery."
     },
     {
       "id": "09-25-1906-b115d8a5",
@@ -1289,7 +1407,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Leonardo Torres Quevedo (28 December 1852 – 18 December 1936) was a Spanish civil engineer, mathematician, and inventor who developed numerous engineering innovations related to aerial trams, airships, catamarans, and remote control. He was also a pioneer in the fields of computing and robotics, while maintaining an active role in several scientific and cultural institutions. He held prominent positions, such as Seat N of the Real Academia Española (1920–1936) and the presidency of the Spanish Royal Academy of Sciences (1928–1934). In 1927, he became a foreign associate member of the French Academy of Sciences.\n\nHis first innovative design was a cableway system patented in 1887 for the safe transport of passengers, an endeavor that led to the Mount Ulia aerial ropeway in 1907 and culminated in 1916 with the opening of the Whirlpool Aero Car at Niagara Falls. In the 1890s, Torres focused his efforts on analog computation. He published Sur les machines algébriques (1895) and Machines à calculer (1901), technical studies that earned him recognition in France for his construction of machines capable of solving real and complex roots of polynomials."
     },
     {
       "id": "09-25-1905-e5796bd5",
@@ -1310,7 +1430,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Jacques Marie Eugène Godefroy Cavaignac (May 21, 1853 – September 25, 1905), known as Godefroy Cavaignac, was a French politician."
     },
     {
       "id": "09-25-1901-ba83caba",
@@ -1331,7 +1453,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "General Sir Arthur James Lyon Fremantle (11 November 1835 – 25 September 1901) was a British Army officer best known for his travels through the United States during the American Civil War. Whilst holding the rank of \"Captain and Lieutenant Colonel\" he spent three months, from 2 April to 16 July 1863, in a tour of North America, travelling through parts of the Confederate and Union territories. Contrary to popular belief, Fremantle was not an official representative of the British government, instead being merely a war tourist."
     },
     {
       "id": "09-25-1900-06020533",
@@ -1352,7 +1476,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Félix-Gabriel Marchand (January 9, 1832 – September 25, 1900) was a journalist, author, notary and politician in Quebec, Canada. He was the 11th premier of Quebec from May 24, 1897, to September 25, 1900.\n\nBorn in what is Saint-Jean-sur-Richelieu, Quebec today, he was the son of Lt.-Colonel Gabriel Marchand (1780–1852) J.P., and Mary MacNider, a woman of the Anglican faith, daughter of John MacNider, 2nd Seigneur of Metis, Quebec. As a child, Marchand attended English schools and was taught in French at the age of 11. Fluently bilingual, Marchand became a journalist and writer. He became a notary and practised this profession for 45 years, but continued journalism and writing as well.\n\nHe was elected to the Legislative Assembly of Quebec in the 1867 Quebec provincial election for the district of Saint-Jean and retained his seat for 33 years until his death. He was the Leader of the Opposition from 1892 to 1897, and then won the 1897 election as leader of the Liberal Party."
     },
     {
       "id": "09-25-1900-2edc260c",
@@ -1373,7 +1499,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "John McAuley Palmer (September 13, 1817 – September 25, 1900) was an American politician. He was an Illinois resident, a general who fought for the Union during the American Civil War, the 15th governor of Illinois, and presidential candidate of the National Democratic Party in the 1896 election on a platform to defend the gold standard, free trade, and limited government.\n\nPalmer switched political parties throughout his life, starting a Democrat. He became in turn an anti-Nebraska Democrat (an anti-slavery opponent of the Kansas-Nebraska Act), a Republican, a Liberal Republican, returned to being a Democrat, then ended as a Bourbon Democrat. He said, \"I had my own views. I was not a slave of any party,\" and added, \"I thought for myself and [have] spoken my own words on all occasions.\""
     },
     {
       "id": "09-25-1897-bc482fc4",
@@ -1394,7 +1522,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "William Cuthbert Faulkner (né Falkner; September 25, 1897 – July 6, 1962) was an American writer. He is best known for his novels and short stories set in the fictional Yoknapatawpha County, Mississippi, a stand-in for Lafayette County where he spent most of his life. Winner of the 1949 Nobel Prize in Literature, Faulkner is one of the most celebrated writers of American literature, often considered the greatest writer of Southern literature and one of the most influential and important writers of the 20th century.\n\nFaulkner was born in New Albany, Mississippi, and raised in Oxford, Mississippi. During World War I, he joined the Royal Canadian Air Force, but did not serve in combat. Returning to Oxford, he attended the University of Mississippi for three semesters before dropping out. He moved to New Orleans, where he wrote his first novel Soldiers' Pay (1925). He went back to Oxford and wrote Sartoris (1927), his first work set in Yoknapatawpha County. In 1929, he published The Sound and the Fury. The following year, he wrote As I Lay Dying. Later that decade, he wrote Light in August; Absalom, Absalom!; and The Wild Palms. He also worked as a screenwriter, contributing to Howard Hawks's To Have and Have Not and The Big Sleep, adapted from Raymond Chandler's novel."
     },
     {
       "id": "09-25-1896-d9dbb0e1",
@@ -1410,7 +1540,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72
     },
     {
       "id": "09-25-1890-c54cf567",
@@ -1431,7 +1562,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Sequoia National Park is a national park of the United States in the southern Sierra Nevada east of Visalia, California. The park was established on September 25, 1890, and today protects 404,064 acres (631 sq mi; 163,519 ha; 1,635 km2) of forested mountainous terrain. Encompassing a vertical relief of nearly 13,000 feet (4,000 m), the park contains the highest point in the contiguous United States, Mount Whitney, at 14,505 feet (4,421 m) above sea level. The park is south of, and contiguous with, Kings Canyon National Park; both parks are administered by the National Park Service together as Sequoia and Kings Canyon National Parks. UNESCO designated the areas as Sequoia-Kings Canyon Biosphere Reserve in 1976.\n\nThe park is notable for its giant sequoia trees, including the General Sherman Tree, the largest tree on Earth by volume. The General Sherman Tree grows in the Giant Forest, which contains five of the ten largest trees in the world. The Giant Forest is connected by the Generals Highway to Kings Canyon National Park's General Grant Grove, home of the General Grant Tree among other giant sequoias. The park's giant sequoia forests are part of 202,430 acres (316 sq mi; 81,921 ha; 819 km2) of old-growth forests shared by Sequoia and Kings Canyon National Parks."
     },
     {
       "id": "09-25-1879-0b952552",
@@ -1452,7 +1585,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Lope K. Santos (born Lope Santos y Canseco, September 25, 1879 – May 1, 1963) was a Filipino Tagalog-language writer and former senator of the Philippines. He is best known for his 1906 socialist novel, Banaag at Sikat and for his contributions to the development of Filipino grammar and Tagalog orthography."
     },
     {
       "id": "09-25-1868-f8a76840",
@@ -1473,7 +1608,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Alexander Nevsky (Russian: Александр Невский) was a large screw frigate of the Russian Imperial Navy. The ship was designed as part of a challenge being offered by the Russian Empire to the Royal Navy, but was lost in a shipwreck in 1868 while Grand Duke Alexei, son of Tsar Alexander II, was aboard."
     },
     {
       "id": "09-25-1867-6ad02814",
@@ -1494,7 +1631,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Oliver Loving (December 4, 1812 – September 25, 1867) was an American rancher and cattle driver. Together with Charles Goodnight, he developed the Goodnight–Loving Trail. He was mortally wounded by Comanches while on a cattle drive.\n\nLoving County, Texas, the least-populous county in the United States, is named in his honor."
     },
     {
       "id": "09-25-1866-2f0b9481",
@@ -1515,7 +1654,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Thomas Hunt Morgan (September 25, 1866 – December 4, 1945) was an American evolutionary biologist, geneticist, and embryologist. In 1933, he won the Nobel Prize in Physiology or Medicine for discoveries on the role of chromosomes in heredity.\n\nMorgan received his Ph.D. from Johns Hopkins University in zoology in 1890 and researched embryology during his tenure at Bryn Mawr. Following the rediscovery of Mendelian inheritance in 1900, Morgan began to study the genetic characteristics of the fruit fly Drosophila melanogaster. In his famous Fly Room at Columbia University's Schermerhorn Hall, Morgan demonstrated that genes are carried on chromosomes and are the mechanical basis of heredity. These discoveries formed the basis of the modern science of genetics.\n\nDuring his distinguished career, Morgan wrote 22 books and 370 scientific papers. As a result of his work, Drosophila became a major model organism in contemporary genetics. The Division of Biology which he established at the California Institute of Technology has produced seven Nobel Prize winners."
     },
     {
       "id": "09-25-1862-efbeb4b5",
@@ -1536,7 +1677,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "William Morris Hughes (25 September 1862 – 28 October 1952) was the seventh prime minister of Australia, serving from 1915 to 1923. He led the nation during World War I, and his influence on national politics spanned several decades. He was a member of the federal parliament from the Federation of Australia in 1901 until his death in 1952, and is the only person to have served as a parliamentarian for more than 50 years. He represented six political parties during his career, leading five, outlasting four, and being expelled from three.\n\nHughes was born in London to Welsh parents. He emigrated to Australia at the age of 22, and became involved in the fledgling Australian labour movement. He was elected to the New South Wales Legislative Assembly in 1894, as a member of the New South Wales Labor Party, and then transferred to the new federal parliament in 1901. Hughes combined his early political career with part-time legal studies, and was called to the bar in 1903. He first entered cabinet in 1904, in the short-lived Watson government, and was later the attorney-general of Australia in each of Andrew Fisher's governments. He was elected deputy leader of the Australian Labor Party in 1914.\n\nHughes became prime minister in October 1915, when Fisher retired due to ill health."
     },
     {
       "id": "09-25-1825-6518fa70",
@@ -1557,7 +1700,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Joachim Heer (25 September 1825 – 1 March 1879) was a Swiss politician and member of the Swiss Federal Council (1875–1878).\n\nHe was elected to the Swiss Federal Council on 10 December 1875 and handed over office on 31 December 1878. He was affiliated to the Liberal Centre, which later evolved into the Liberal Party of Switzerland."
     },
     {
       "id": "09-25-1816-6b393a8a",
@@ -1578,7 +1723,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "Georg August Rudolph (25 September 1816 in Kassel – 13 December 1893 in Marburg) was a German politician and from 4 December 1856 until 2 August 1884 mayor of Marburg."
     },
     {
       "id": "09-25-1804-714c2acb",
@@ -1599,7 +1746,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Lewis and Clark Expedition, also known as the Corps of Discovery Expedition, was the United States expedition to cross the newly acquired western portion of the country after the Louisiana Purchase. The Corps of Discovery was a select group of U.S. Army and civilian volunteers under the command of Captain Meriwether Lewis and his close friend Second Lieutenant William Clark. Clark, along with 30 others, set out from Camp Dubois (Camp Wood), Illinois, on May 14, 1804, met Lewis and ten other members of the group in St. Charles, Missouri, then went up the Missouri River. The expedition crossed the Continental Divide of the Americas near the Lemhi Pass, eventually coming to the Columbia River, and the Pacific Ocean in 1805. The return voyage began on March 23, 1806, at Fort Clatsop, Oregon, ending six months later on September 23.\n\nPresident Thomas Jefferson commissioned the expedition, shortly after the Louisiana Purchase of 1803, to explore and detail as much of the new territory as possible. Furthermore, he wished to find a practical travel route across the western half of the continent—directly avoiding the hot and desolate desert southwest—and to establish an American presence in the new lands before European powers attempted to establish claims of their own."
     },
     {
       "id": "09-25-1790-900f6171",
@@ -1620,7 +1769,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Peking opera, or Beijing opera, Jingju (simplified Chinese: 京剧; traditional Chinese: 京劇; pinyin: Jīngjù), is the dominant form of Chinese opera, which combines instrumental music, vocal performance, miming, martial arts, dance and acrobatics. It arose in Beijing in the mid-Qing dynasty (1644–1912) and became fully developed and recognized by the mid-19th century. The form was extremely popular in the Qing court and has come to be regarded as one of the cultural treasures of China. Major performance troupes are based in Beijing, Tianjin and Shanghai. The art form is also preserved in Taiwan, where it is also known as Guójù (Chinese: 國劇; lit. 'National opera'). It has also spread to other regions such as the United States and Japan.\n\nPeking opera features four main role types: shēng (生; 'gentlemen'), dàn (旦; 'women'), jìng (淨/净; 'rough men'), and chǒu (丑; 'clowns'). Performing troupes often have several of each variety, as well as numerous secondary and tertiary performers. With their elaborate and colorful costumes, performers are the only focal points on Peking opera's characteristically sparse stage. They use the skills of speech, song, dance and combat in movements that are symbolic and suggestive, rather than realistic. Above all else, the skill of performers is evaluated according to the beauty of their movements."
     },
     {
       "id": "09-25-1789-ff9d9d95",
@@ -1641,7 +1792,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The United States Bill of Rights comprises the first ten amendments to the United States Constitution. It was proposed following the often bitter 1787–88 debate over the ratification of the Constitution and written to address the objections raised by Anti-Federalists. The amendments of the Bill of Rights add to the Constitution specific guarantees of personal freedoms, such as freedom of speech, the right to publish, practice religion, possess firearms, to assemble, and other natural and legal rights, along with substantially regulating criminal procedure. Its clear limitations on the government's power in judicial and other proceedings include explicit declarations that all powers not specifically granted to the federal government by the Constitution are reserved to the states or the people. The concepts codified in these amendments are built upon those in earlier documents, especially the Virginia Declaration of Rights (1776), as well as the Northwest Ordinance (1787), the English Bill of Rights (1689), and Magna Carta (1215).\n\nLargely because of the efforts of Representative James Madison, who studied the deficiencies of the Constitution pointed out by Anti-Federalists and then crafted a series of corrective proposals, Congress approved twelve articles of amendment on September 25, 1789, and submitted them to the states for ratification."
     },
     {
       "id": "09-25-1786-facfa0a3",
@@ -1662,7 +1815,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Huancavelica or Wankawillka in Quechua is a city in Peru. It is the capital of the department of Huancavelica and according to the 2017 census had a population of 49,570 people. The city was established on August 5, 1572 by the Viceroy of Peru Francisco de Toledo. Indigenous peoples represent a major percentage of the population. It has an approximate altitude of 3,676 metres (12,060 ft); the climate is cold and dry between the months of February and August with a rainy season between September and January. It is considered one of the poorest cities in Peru."
     },
     {
       "id": "09-25-1777-66517323",
@@ -1683,7 +1838,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Johann Heinrich Lambert (French: Jean-Henri Lambert; 26 or 28 August 1728 – 25 September 1777) was an Alsatian polymath from the Republic of Mulhouse—then an associate of the Swiss Confederacy—who made fundamental contributions to mathematics, physics (particularly optics), philosophy, astronomy, and map projections."
     },
     {
       "id": "09-25-1775-2a3d8942",
@@ -1704,7 +1861,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "Benedict Arnold (January 14, 1741 [O.S. January 3, 1740] – June 14, 1801) was an American-born British military officer who served during the American Revolutionary War. He fought with distinction for the American Continental Army and rose to the rank of major general before defecting to the British in 1780. General George Washington had given him his fullest trust and had placed him in command of West Point in New York. Arnold was planning to surrender the fort to British forces, but the plot was discovered in September 1780, whereupon he fled to the British lines. In the later part of the war, Arnold was commissioned as a brigadier general in the British Army and placed in command of the American Legion. He led British forces in battle against the army which he had once commanded, and his name became synonymous with treason and betrayal in the United States.\n\nBorn in Connecticut, Arnold was a merchant operating ships in the Atlantic when the war began. He joined the growing American army outside of Boston and distinguished himself by acts that demonstrated intelligence and bravery: In 1775, he captured Fort Ticonderoga. In 1776, he employed defensive and delaying tactics at the Battle of Valcour Island on Lake Champlain that gave American forces time to prepare New York's defenses."
     },
     {
       "id": "09-25-1775-9c466343",
@@ -1725,7 +1884,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "09-25-1768-40e3342b",
@@ -1746,7 +1907,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "The Unification of Nepal (Nepali: नेपालको एकीकरण, romanized: Nēpālakō ēkīkaraṇa) was the historical process of military conquest, strategic diplomacy, and state-building through which the Hill Kingdom of Gorkha unified dozens of fragmented kingdoms into the sovereign state of modern Nepal. Initiated in 1743 CE (1799 BS) by King Prithvi Narayan Shah upon his ascension to the Gorkha throne, the unification campaign spanned over seven decades, concluding after the Anglo-Nepalese War with the Treaty of Sugauli in 1816 CE (1872 BS), which established the nation's formal international boundaries.\n\nPrior to the campaign, the Himalayan region was divided among scores of warring kingdoms. These included the prosperous Malla kingdoms of the Kathmandu Valley, the Chaubisi Rajya (24 kingdoms) of the Gandaki basin, the Baise Rajya (22 kingdoms) of the Karnali region, and various chiefdoms in the east. Motivated by economic objectives, control over lucrative trans-Himalayan trade routes to Tibet, and a strategic desire to prevent European colonialism, Gorkhali forces captured Nuwakot in 1744 CE and annexed the Kathmandu Valley between 1768 CE and 1769 CE. Upon conquering the valley, Prithvi Narayan Shah relocated his capital from Gorkha to Kathmandu and formally adopted the name \"Nepal\"—a term that had previously referred only to the Kathmandu Valley—for his entire unified empire."
     },
     {
       "id": "09-25-1766-d01a5581",
@@ -1767,7 +1930,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Armand Emmanuel Sophie Septimanie de Vignerot du Plessis, 5th Duke of Richelieu and Fronsac (25 September 1766 – 17 May 1822), was a French statesman during the Bourbon Restoration. He was known by the courtesy title of Count of Chinon until 1788, then Duke of Fronsac until 1791, when he succeeded his father as Duke of Richelieu.\n\nAs a royalist, during the French Revolutionary Wars and Napoleonic Wars, he served as a senior officer in the Imperial Russian Army, achieving the grade of major general. Following the Bourbon Restoration, he returned to his homeland and reentered politics. A prominent member of the centre-right Doctrinaire faction of constitutional monarchists, he was twice Prime Minister of France."
     },
     {
       "id": "09-25-1694-a83b36c5",
@@ -1788,7 +1953,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Henry Pelham (25 September 1694 – 6 March 1754) was a British Whig statesman who served as Prime Minister of Great Britain from 1743 until his death in 1754. He was the younger brother of Thomas Pelham-Holles, 1st Duke of Newcastle, who served in Pelham's government and succeeded him as prime minister. Pelham is generally considered to have been Britain's third prime minister, after Robert Walpole and the Earl of Wilmington.\n\nPelham's premiership was relatively uneventful in terms of domestic affairs, although it was during his premiership that Great Britain experienced the tumult of the 1745 Jacobite uprising. In foreign affairs, Britain fought in several wars. Two of Pelham's final acts were the Jewish Naturalization Act 1753, which allowed Jews to become naturalized by application to Parliament, and the Marriage Act 1753, which enumerated the minimum age of consent for marriage. On Pelham's death, his brother Newcastle took full control of the British government."
     },
     {
       "id": "09-25-1690-5f319c57",
@@ -1809,7 +1976,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Publick Occurrences Both Forreign and Domestick was the first multi-page newspaper published in British America. After its first issue, which carried an account that offended the colonial governor, the newspaper was promptly closed down by British colonial authorities, only days later. No other newspaper appeared in the colonies until fourteen years later."
     },
     {
       "id": "09-25-1643-98625a23",
@@ -1830,7 +1999,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "The House of Commons of England was the lower house of the Parliament of England (which incorporated Wales) from its development in the 14th century to the union of England and Scotland in 1707, when it was replaced by the House of Commons of Great Britain after the 1707 Act of Union was passed in both the English and Scottish parliaments at the time. In 1801, with the union of Great Britain and Ireland, that house was in turn replaced by the House of Commons of the United Kingdom."
     },
     {
       "id": "09-25-1630-94a0c3dd",
@@ -1851,7 +2022,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Ambrogio Spinola, 1st Marquess of Los Balbases and 1st Duke of Sesto (1569 – 25 September 1630) was an Italian nobleman and military leader from the Republic of Genoa in the service of the Spanish Empire. He distinguished himself in several key engagements during the Eighty Years' War and the Thirty Years' War, and is regarded as one of the greatest military commanders of his time and in the history of the Spanish army.\n\nBorn into a prominent family in the Republic of Genoa, Spinola entered Spanish service in 1602, raised 9,000 men at his own expense and conducted a successful siege at Ostend. His early victories led to his appointment as commander-in-chief in Flanders by King Philip II. Demonstrating his mastery of siege warfare, he led a one-year campaign that resulted in the capture of a string of cities along the Rhine from Maurice of Nassau, but also brought about his own financial ruin.\n\nEarly in the Thirty Years' War, Spinola conducted the Palatinate campaign. Following the end of the Twelve Years' Truce in the Low Countries, Spinola achieved the most famous victory of his career by capturing Breda in 1624. Political intrigues, in particular his rivalry with the royal favourite Olivares, hindered his military efforts, and he left Flanders in 1628. Spinola died in 1630 while conducting the siege of Casale during the War of the Mantuan Succession."
     },
     {
       "id": "09-25-1599-3dc9f61b",
@@ -1872,7 +2045,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Francesco Borromini, byname of Francesco Castelli (25 September 1599 – 2 August 1667), was an Italian architect born in the modern Swiss canton of Ticino who, with his contemporaries Gian Lorenzo Bernini and Pietro da Cortona, was a leading figure in the emergence of Roman Baroque architecture.\n\nA keen student of the architecture of Michelangelo and the ruins of Antiquity, Borromini developed an inventive and distinctive, if somewhat idiosyncratic, architecture employing manipulations of Classical architectural forms, geometrical rationales in his plans, and symbolic meanings in his buildings. His soft lead drawings are particularly distinctive. He seems to have had a sound understanding of structures that perhaps Bernini and Cortona lacked, as they were principally trained in other areas of the visual arts. He appears to have been a self-taught scholar, amassing a large library by the end of his life.\n\nHis career was constrained by his personality. Unlike Bernini who easily adopted the mantle of the charming courtier in his pursuit of important commissions, Borromini was both melancholic and quick in temper, which resulted in his withdrawing from certain jobs. His conflicted character led him to a death by suicide in 1667."
     },
     {
       "id": "09-25-1555-97465843",
@@ -1893,7 +2068,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "The Peace of Augsburg (German: Augsburger Frieden), also called the Augsburg Settlement, was a treaty between Charles V, Holy Roman Emperor and the Schmalkaldic League, signed on 25 September 1555 in the German city of Augsburg. It officially ended the religious struggle between the two groups and made the legal division of Christianity permanent within the Holy Roman Empire, allowing rulers to choose either Lutheranism or Roman Catholicism as the official confession of their state. Calvinism was not allowed until the Peace of Westphalia.\n\nThe Peace of Augsburg has been described as \"the first step on the road toward a European system of sovereign states.\" The system, created based on the Augsburg Peace, collapsed at the beginning of the 17th century, which was one of the reasons for the Thirty Years' War."
     },
     {
       "id": "09-25-1513-8c12e9a6",
@@ -1914,7 +2091,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Vasco Núñez de Balboa (c. 1475 – around January 12–21, 1519) was a Spanish explorer, governor, conquistador, adelantado, and a pirate. He is best known for being the first European to discover the Pacific Ocean while crossing the Isthmus of Panama in 1513.\n\nHe traveled to the New World in 1500 and, after some exploration, settled on the island of Hispaniola. He founded the settlement of Santa María la Antigua del Darién in present-day Colombia in 1510, which was the first permanent European settlement on the mainland of the Americas (a settlement by Alonso de Ojeda the previous year at San Sebastián de Urabá had already been abandoned)."
     },
     {
       "id": "09-25-1396-1d5d0632",
@@ -1935,7 +2114,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The Battle of Nicopolis took place on 25 September 1396 and resulted in the rout of an allied Crusader army, assisted by the Venetian navy, at the hands of an Ottoman force, raising the siege of the Danubian fortress of Nicopolis and leading to the end of the Second Bulgarian Empire. It is often referred to as the Crusade of Nicopolis, as it was one of the last major Crusades of the Middle Ages, together with the Crusade of Varna in 1443–1444. By their victory at Nicopolis, the Turks discouraged the formation of European coalitions against them. They maintained their pressure on Constantinople, tightened their control over the Balkans, and became a greater threat to Central Europe."
     },
     {
       "id": "09-25-1237-7d049ec0",
@@ -1956,7 +2137,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Henry III (1 October 1207 – 16 November 1272), also known as Henry of Winchester, was King of England, Lord of Ireland and Duke of Aquitaine from 1216 until his death in 1272.\n\nThe son of John, King of England, and Isabella of Angoulême, Henry acceded to the throne in the middle of the First Barons' War; he was only nine years old. Cardinal Guala Bicchieri declared the war against the rebel barons to be a religious crusade and Henry's forces, led by William Marshal, defeated the rebels at the battles of Lincoln and Sandwich in 1217. Henry promised to abide by the Great Charter of 1225, a later version of Magna Carta (1215), which limited royal power and protected the rights of the major barons. Henry's early reign was dominated first by William Marshal, and after his death in 1219 by the magnate Hubert de Burgh, Earl of Kent. In 1230 the King attempted to reconquer the provinces of France that had once belonged to his father, but the invasion was a debacle. A revolt led by William Marshal's son Richard broke out in 1232, ending in a peace settlement negotiated by the Catholic Church.\n\nFollowing the revolt, Henry ruled England personally, rather than governing through senior ministers. He travelled less than previous monarchs, investing heavily in a handful of his favourite palaces and castles. He married Eleanor of Provence, with whom he had five children."
     },
     {
       "id": "09-25-1066-70008baa",
@@ -1977,7 +2160,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Harold Godwinson (c. 1022/23 – 14 October 1066), also called Harold II, was the last crowned Anglo-Saxon king of England. Harold reigned from 6 January 1066 until his death at the Battle of Hastings on 14 October 1066, the decisive battle of the Norman Conquest. He was succeeded by William the Conqueror, the victor at Hastings.\n\nHarold Godwinson was a member of one of the most powerful noble families in England, his father Godwin having been made Earl of Wessex by King Cnut the Great. Harold, who served previously as Earl of East Anglia, was appointed to his father's earldom on Godwin's death. After his brother-in-law, King Edward the Confessor, died childless on 5 January 1066, the Witenagemot convened and chose Harold to succeed him; he was probably the first English monarch to be crowned in Westminster Abbey. In late September, he defeated an invasion by rival claimant Harald Hardrada of Norway in the Battle of Stamford Bridge near York before marching his army back south to meet William at Hastings two weeks later, where he was killed in battle."
     },
     {
       "id": "09-25-867-baff207a",
@@ -1998,7 +2183,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Basil I, nicknamed \"the Macedonian\" (Greek: Βασίλειος ὁ Μακεδών, romanized: Basíleios ho Makedṓn; 811 – 29 August 886), was Byzantine emperor from 867 to 886. Born to a peasant family in the theme of Macedonia, he rose to prominence in the imperial court after gaining the favour of Emperor Michael III, whose mistress he married on his emperor's orders. In 866, Michael proclaimed him co-emperor. Fearing a loss of influence, Basil orchestrated Michael's assassination the next year and installed himself as sole ruler of the empire. He was the first ruler of the Macedonian dynasty.\n\nDespite his humble origins, Basil was an effective and respected monarch. He initiated a complete overhaul of Byzantine law, an effort continued by his successor that ultimately became the Basilika. On the foreign front, he achieved military success against the heretical Paulicians, whom he subjugated in 872. He also pursued an active policy in the west, allying with Carolingian emperor Louis II against the Arabs, which led to a new period of Byzantine domination in Italy. Upon his death in a hunting accident in 886, he was succeeded by his son Leo VI, also rumoured to have been the son of Michael III."
     },
     {
       "id": "09-25-275-2ca975b0",
@@ -2019,7 +2206,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Marcus Claudius Tacitus (died June 276) was Roman emperor from 275 to 276. During his short reign he campaigned against the Goths and the Heruli, for which he received the title Gothicus Maximus."
     },
     {
       "id": "09-25-0-47e9df10",
@@ -2039,7 +2228,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "An Armed Forces Day, alongside its branch-specific variants often referred to as Army or Soldier's Day, Navy or Sailor's Day, and Air Force or Aviator's Day, is a holiday dedicated to honoring the armed forces, or one of their branches, of a sovereign state, including their personnel, history, achievements, and sacrifices. It's often patriotic or nationalistic in nature, carrying information value outside of the conventional boundaries of a military's subculture and into the wider civilian society. Many nations around the world observe this day. It is usually distinct from a Veterans or Memorial Day, as the former is dedicated to those who previously served and the latter is dedicated to those who perished in the fulfillment of their duties."
     },
     {
       "id": "09-25-0-3e17277e",
@@ -2059,7 +2250,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "On 25 September 1974, Bangladeshi Prime Minister Sheikh Mujibur Rahman delivered a speech at the United Nations General Assembly Hall in New York City to the member states' representatives at the General Assembly session. It was the first speech at the United Nations to be given in Bengali, and took place during a period of depression and famine in Bangladesh. The anniversary of the speech has been observed in the U.S. state of New York as Bangladeshi Immigration Day since 2019."
     },
     {
       "id": "09-25-0-79bc9937",
@@ -2079,7 +2272,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Abadir and Iraja are saints in the Coptic Church and the Roman Catholic Church."
     },
     {
       "id": "09-25-0-bea32685",
@@ -2099,7 +2294,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Anathalon (Latin: Anatalius, Anatolius, Italian: Anatalone, Anatalo, Anatolio, Byzantine Greek: Ανατόλιος) was the first recorded Bishop of Milan and lived at the end 2nd-century or early 3rd-century. A later tradition made him the also the first bishop of Brescia. He is honoured as a saint in the Catholic and Eastern Orthodox churches, which celebrate his feast day on 24 September. In Milan, however, this is commemorated on 25 September."
     },
     {
       "id": "09-25-0-157de374",
@@ -2114,7 +2311,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Saint Aunarius (Aunacharius) (French: Aunaire, Aunachaire, Anachaire) (c.540 – c. 603 AD) was bishop of Auxerre during the 6th century."
     }
   ]
 }

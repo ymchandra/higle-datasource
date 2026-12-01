@@ -1,7 +1,7 @@
 {
   "date": "12-19",
   "display_date": "December 19",
-  "last_updated": "2026-11-24T11:20:42Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -121,7 +121,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66
     },
     {
       "id": "12-19-2016-958f90c1",
@@ -142,7 +143,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54
     },
     {
       "id": "12-19-2015-0ef7b2d5",
@@ -163,7 +165,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31
     },
     {
       "id": "12-19-2015-8eb5e3e5",
@@ -184,7 +187,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "James William Thomas Hill, OBE (22 July 1928 – 19 December 2015) was an English footballer and later a television personality. His career included almost every role in the sport, including player, trade union leader, coach, manager, director, chairman, television executive, presenter, pundit, analyst and assistant referee.\n\nHill began his playing career at Brentford in 1949 and moved to Fulham three years later. As chairman of the Professional Footballers' Association, he successfully campaigned for the abolition of the Football League's maximum wage in 1961. After retiring as a player, he took over as manager of Coventry City, modernising the team's image and guiding them from the Third Division to the First. In 1967, he began a career in football broadcasting, and from 1973 to 1988 was host of the BBC's Match of the Day."
     },
     {
       "id": "12-19-2015-7ad78834",
@@ -205,7 +210,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21
     },
     {
       "id": "12-19-2014-801e0ebb",
@@ -226,7 +232,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31
     },
     {
       "id": "12-19-2014-8e2bbb5f",
@@ -242,7 +249,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18
     },
     {
       "id": "12-19-2013-0a0e5a7f",
@@ -258,7 +266,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The European Space Agency is a 23-member international organisation devoted to space exploration. It has its headquarters in Paris and a staff of around 3,000 people globally as of 2025. ESA was founded in 1975 in the context of European integration. Its 2026 annual budget was around €8.3 billion.\n\nThe ESA human spaceflight programme includes participation in the International Space Station (ISS) and collaboration with NASA on the Artemis programme, especially manufacturing of the Orion spacecraft's European Service Module (ESM). ESA launches and operates uncrewed missions to the Moon, Mars, Jupiter, Venus, Mercury, the Sun, and various comets and asteroids. Other activities include space telescopes, Earth observation satellites, asteroid impact avoidance, telecommunication and navigation satellites, designing launch vehicles (e.g. Ariane 6 is operated through Arianespace with ESA sharing in the costs), and maintaining Europe's spaceport (the Guiana Space Centre in Kourou, French Guiana), as well as space safety and commercialisation."
     },
     {
       "id": "12-19-2012-5917797c",
@@ -274,7 +284,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88
     },
     {
       "id": "12-19-2012-23b88981",
@@ -295,7 +306,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Amnon Lipkin-Shahak (Hebrew: אמנון ליפקין-שחק; March 18, 1944 – December 19, 2012) was an Israeli military officer and politician. He served as Chief of Staff of the Israel Defense Forces, as a Member of the Knesset, and as Minister of Transportation and Minister of Tourism."
     },
     {
       "id": "12-19-2012-e5d74043",
@@ -316,7 +329,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Peter Struck (24 January 1943 – 19 December 2012) was the German Minister of Defence under chancellor Gerhard Schröder from 2002 to 2005. A lawyer, Struck was a member of the Social Democratic Party."
     },
     {
       "id": "12-19-2012-f2303dda",
@@ -337,7 +352,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Robert Heron Bork (March 1, 1927 – December 19, 2012) was an American legal scholar who served as solicitor general of the United States from 1973 until 1977. A law professor, he was acting United States Attorney General from 1973 to 1974 and a judge on the U.S. Court of Appeals for the D.C. Circuit from 1982 to 1988. In 1987, President Ronald Reagan nominated Bork to the U.S. Supreme Court, but the Senate rejected his nomination after a contentious and highly publicized confirmation hearing.\n\nBork was born in Pittsburgh, Pennsylvania, and received both his undergraduate and legal education at the University of Chicago. After working at the law firms of Kirkland & Ellis and Willkie Farr & Gallagher, he served as a professor at Yale Law School. He became a prominent advocate of originalism, calling for judges to adhere to the original understanding of the United States Constitution, and an influential antitrust scholar, arguing that consumers often benefited from corporate mergers and that antitrust law should focus on consumer welfare rather than on ensuring competition. Bork wrote several books, including a scholarly work titled The Antitrust Paradox and a work of cultural criticism titled Slouching Towards Gomorrah.\n\nFrom 1973 to 1977, he served as Solicitor General under Presidents Richard Nixon and Gerald Ford, successfully arguing several cases before the Supreme Court."
     },
     {
       "id": "12-19-2005-baa2b1e1",
@@ -358,7 +375,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45
     },
     {
       "id": "12-19-2005-0516916c",
@@ -379,7 +397,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52
     },
     {
       "id": "12-19-2004-5d218fac",
@@ -395,7 +414,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Herbert Charles Brown (22 May 1912 – 19 December 2004) was an American chemist and recipient of the 1979 Nobel Prize in Chemistry for his work with organoboranes."
     },
     {
       "id": "12-19-2001-f1bd5127",
@@ -416,7 +437,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51
     },
     {
       "id": "12-19-2000-19eae251",
@@ -437,7 +459,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "John Vliet Lindsay (November 24, 1921 – December 19, 2000) was an American politician and lawyer. During his political career, Lindsay was a U.S. congressman, the mayor of New York City, and a candidate for U.S. president. He was also a regular guest host of Good Morning America. Lindsay served as a member of the U.S. House of Representatives from January 1959 to December 1965 and as mayor of New York from January 1966 to December 1973.\n\nIn 1971, during his second term as mayor, Lindsay switched from the Republican to the Democratic Party. That same year, he launched a brief and unsuccessful bid for the 1972 Democratic presidential nomination. He made an unsuccessful bid for the Democratic nomination in the 1980 U.S. Senate election in New York."
     },
     {
       "id": "12-19-1999-6a594cae",
@@ -458,7 +482,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Space Shuttle Discovery (Orbiter Vehicle Designation: OV-103) is a retired American Space Shuttle orbiter. The spaceplane was one of the orbiters from NASA's Space Shuttle program and the third of five fully operational orbiters to be built. Its first mission, STS-41-D, flew from August 30 to September 5, 1984. Over 27 years of service it launched and landed 39 times, aggregating more spaceflights than any other spacecraft as of December 2024. The Space Shuttle launch vehicle had three main components: the Space Shuttle orbiter, a single-use central fuel tank, and two reusable solid rocket boosters. Nearly 25,000 heat-resistant tiles cover the orbiter to protect it from high temperatures on re-entry.\n\nDiscovery became the third operational orbiter to enter service, preceded by Columbia and Challenger. After the Challenger and Columbia accidents, Discovery became the oldest surviving orbiter. It embarked on its final mission, STS-133, on February 24, 2011, and touched down for the last time at Kennedy Space Center on March 9, having spent a cumulative total of nearly a full year in space. Discovery performed both research and International Space Station (ISS) assembly missions, and also carried the Hubble Space Telescope into orbit among other satellites.\n\nDiscovery was the first operational shuttle to be retired, followed by Endeavour and then Atlantis."
     },
     {
       "id": "12-19-1998-2dee6809",
@@ -479,7 +505,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "William Jefferson Clinton (né Blythe III; born August 19, 1946) is an American retired politician and lawyer who served as the 42nd president of the United States from 1993 to 2001. A member of the Democratic Party, he previously served as the attorney general of Arkansas from 1977 to 1979, the governor of Arkansas from 1979 to 1981, and governor again from 1983 to 1992. His centrist Third Way political philosophy became known as Clintonism, which defined his presidency and the succeeding decades of the Democratic Party into the 21st century.\n\nBorn and raised in Arkansas, Clinton graduated from Georgetown University in 1968, and later from Yale Law School, where he met his future wife, Hillary Rodham. After graduating from law school, Clinton returned to Arkansas and won election as state attorney general, followed by two non-consecutive tenures as Arkansas governor. As governor, he overhauled the state's education system and served as chairman of the National Governors Association. Running as a \"New Democrat\", Clinton was elected president in the 1992 election, defeating the incumbent Republican president George H. W. Bush, and the independent businessman Ross Perot. He became the first president to be born in the Baby Boomer generation and the youngest to serve two full terms.\n\nClinton presided over the longest American period of peacetime economic expansion at the time."
     },
     {
       "id": "12-19-1997-45b017b5",
@@ -500,7 +528,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71
     },
     {
       "id": "12-19-1989-dcb7fc45",
@@ -521,7 +550,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70
     },
     {
       "id": "12-19-1986-c8d3e7e8",
@@ -542,7 +572,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Mikhail Sergeyevich Gorbachev (2 March 1931 – 30 August 2022) was a Soviet and Russian politician who was the last leader of the Soviet Union from 1985 until the country's dissolution in 1991. He served as General Secretary of the Communist Party from 1985, and additionally as head of state from 1988. Ideologically, he initially adhered to Marxism–Leninism, but moved towards social democracy by the early 1990s.\n\nBorn in Privolnoye, North Caucasus Krai, into a peasant family of Russian and Ukrainian heritage, Gorbachev grew up under the rule of Joseph Stalin. In his youth, Gorbachev operated combine harvesters on a collective farm, before joining the Communist Party, which then governed the Soviet Union as a one-party state. Studying at Moscow State University, he married fellow student Raisa Titarenko in 1953 and received his law degree in 1955. Moving to Stavropol, he worked for the Komsomol youth organization and, after Stalin's death, became a keen proponent of the de-Stalinization reforms of Soviet leader Nikita Khrushchev. Gorbachev was appointed the first party secretary of the Stavropol Regional Committee in 1970, overseeing the construction of the Great Stavropol Canal. In 1978, Gorbachev returned to Moscow to become a secretary of the party's Central Committee."
     },
     {
       "id": "12-19-1985-eeb78c6f",
@@ -558,7 +590,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "12-19-1984-fe9c0632",
@@ -579,7 +612,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60
     },
     {
       "id": "12-19-1983-8a0cecd7",
@@ -600,7 +634,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80
     },
     {
       "id": "12-19-1981-7c4e59aa",
@@ -621,7 +656,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46
     },
     {
       "id": "12-19-1977-1015c451",
@@ -642,7 +678,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55
     },
     {
       "id": "12-19-1974-283035ee",
@@ -663,7 +700,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Nelson Aldrich Rockefeller (July 8, 1908 – January 26, 1979) was the 41st vice president of the United States, serving from 1974 to 1977 under President Gerald Ford. A member of the Republican Party and the wealthy Rockefeller family, he was the 49th governor of New York from 1959 to 1973. He was the leader of the moderate faction of his party, known as the Rockefeller Republicans.\n\nAfter graduating from Dartmouth College in 1930, Rockefeller worked at various businesses connected to his family. He served as Assistant Secretary of State for American Republic Affairs for presidents Franklin D. Roosevelt and Harry S. Truman (1944–1945), and as Undersecretary of Health, Education and Welfare (HEW) under Dwight D. Eisenhower from 1953 to 1954. He was first elected governor of New York in 1958, and was re-elected in 1962, 1966, and 1970. As governor of New York, Rockefeller's achievements included the expansion of the State University of New York (SUNY), efforts to protect the environment, the construction of the Empire State Plaza in Albany, increased facilities and personnel for medical care, and the creation of the New York State Council on the Arts. Rockefeller was often considered to be liberal, progressive, or moderate."
     },
     {
       "id": "12-19-1974-a0c5bcf1",
@@ -684,7 +723,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43
     },
     {
       "id": "12-19-1972-d8a1f956",
@@ -705,7 +745,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The Apollo program, also known as Project Apollo, was a United States human spaceflight program led by NASA that landed the first humans on the Moon in 1969. Conceived in 1960 during the presidency of Dwight D. Eisenhower, alongside Project Mercury, the program was carried out following Project Gemini. It was later dedicated to achieving President John F. Kennedy's national goal, announced in his address to the U.S. Congress on May 25, 1961, of \"landing a man on the Moon and returning him safely to the Earth\" before the end of the decade.\n\nKennedy's goal was accomplished on the Apollo 11 mission, when astronauts Neil Armstrong and Buzz Aldrin landed their Apollo Lunar Module (LM) on July 20, 1969, and walked on the lunar surface, while Michael Collins remained in lunar orbit in the command and service module (CSM), and all three landed safely on Earth in the Pacific Ocean on July 24. Approximately 650 million people worldwide watched this first landing on television. Five subsequent Apollo missions also landed astronauts on the Moon, the last, Apollo 17, in December 1972. In these six spaceflights, twelve people walked on the Moon.\n\nApollo ran from 1961 to 1972, with the first crewed flight in 1968. It encountered a major setback in 1967 when the Apollo 1 cabin fire killed the entire crew during a ground test."
     },
     {
       "id": "12-19-1972-8dd59fad",
@@ -726,7 +768,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "12-19-1972-7fb51622",
@@ -747,7 +790,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19
     },
     {
       "id": "12-19-1968-f23ac78d",
@@ -768,7 +812,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48
     },
     {
       "id": "12-19-1967-0f271045",
@@ -789,7 +834,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Harold Edward Holt (born 5 August 1908; disappeared 17 December 1967) was the 17th prime minister of Australia, serving from 1966 until his disappearance and presumed death in 1967. He held office as leader of the Liberal Party of Australia and held various ministerial positions from 1949 to 1966 in the governments of Robert Menzies and Arthur Fadden.\n\nHolt was born in Sydney and moved to Melbourne in childhood, studying law at the University of Melbourne. Before entering politics, he practised law and was a lobbyist for cinema operators. He was first elected to the House of Representatives at the 1935 Fawkner by-election, aged 27, as a member of the United Australia Party (UAP). Holt was made a minister without portfolio in 1939, when his mentor Robert Menzies became prime minister. His tenure in the ministry was interrupted by a brief stint in the Australian Army, which ended when he was recalled to cabinet following the deaths of three ministers in the 1940 Canberra air disaster. The government was defeated in 1941, sending the UAP into opposition, and he joined the new Liberal Party upon its creation in 1945.\n\nWhen the Liberals came to office in 1949, Holt became a senior figure in the new government. As Minister for Immigration (1949–1956), he expanded the post-war immigration scheme and relaxed the White Australia policy for the first time."
     },
     {
       "id": "12-19-1961-c49db4b0",
@@ -810,7 +857,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70
     },
     {
       "id": "12-19-1961-d3174008",
@@ -831,7 +879,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61
     },
     {
       "id": "12-19-1956-ebc68139",
@@ -847,7 +896,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70
     },
     {
       "id": "12-19-1956-8bd7c4b9",
@@ -863,7 +913,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32
     },
     {
       "id": "12-19-1953-305c9eec",
@@ -884,7 +935,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Robert Andrews Millikan (March 22, 1868 – December 19, 1953) was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"\n\nAs Chairman of the Executive Council of Caltech (the school's governing body at the time) from 1921 to 1945, Millikan helped to turn the school into one of the leading research institutions in the United States. He also served on the board of trustees for Science Service, now known as Society for Science & the Public, from 1921 to 1953."
     },
     {
       "id": "12-19-1951-ab68870e",
@@ -905,7 +958,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66
     },
     {
       "id": "12-19-1945-424ebc02",
@@ -926,7 +980,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59
     },
     {
       "id": "12-19-1944-64f91ee9",
@@ -947,7 +1002,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42
     },
     {
       "id": "12-19-1943-c03b9b0b",
@@ -968,7 +1024,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56
     },
     {
       "id": "12-19-1943-4c4ee12f",
@@ -989,7 +1046,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5
     },
     {
       "id": "12-19-1941-6c81e47e",
@@ -1010,7 +1068,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "12-19-1941-d2355671",
@@ -1026,7 +1086,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78
     },
     {
       "id": "12-19-1940-9c2aa3f0",
@@ -1047,7 +1108,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Risto Heikki Ryti (3 February 1889 – 25 October 1956) was a Finnish politician who served as the president of Finland from 1940 to 1944. Ryti started his career as a politician in the field of economics and as a political background figure during the interwar period. He made a wide range of international contacts in the world of banking and within the framework of the League of Nations. Ryti served as prime minister during the Winter War and the Interim Peace, and as president during the Continuation War.\n\nRyti penned the 1944 Ryti–Ribbentrop Agreement – named after himself and Joachim von Ribbentrop – a personal letter to Nazi German Führer Adolf Hitler whereby Ryti agreed not to reach a separate peace in the Continuation War against the Soviet Union without approval from Nazi Germany, in order to secure German military aid to stop the Soviet Vyborg–Petrozavodsk Offensive against Finland. His resignation soon afterwards allowed his successor, Carl Gustaf Emil Mannerheim, to bypass the agreement and make peace with the Soviet Union once the offensive had been stopped.\n\nAfter the war, Ryti was the main defendant in the Finnish war-responsibility trials (1945–1946), which resulted in his conviction for crimes against peace. He was sentenced to ten years' imprisonment but was pardoned by decision of President Juho Kusti Paasikivi in 1949."
     },
     {
       "id": "12-19-1940-b0e52e5b",
@@ -1068,7 +1131,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Kyösti Kallio was a Finnish politician who served as the president of Finland from 1937 to 1940. His presidency included leading the country through the Winter War; while he relinquished the post of commander-in-chief to Carl Gustaf Emil Mannerheim, he played a role as a spiritual leader. After the war, he became both the first president of Finland to resign and the only one to die in office, dying of a heart attack while returning home after submitting his resignation.\n\nBefore his career in state-wide politics, Kallio was a landowner and a local politician at his home in Nivala. He attended the Diet of Finland since 1904 and was a candidate at the 1907 Finnish parliamentary election, where he was elected as a representative of the Young Finnish Party. In the next year, he changed his party to the Agrarian League, where he rose to a leadership position along with Santeri Alkio.\n\nKallio was the only president of Finland who did not have an academic or similar degree. He was a prominent leader of the Agrarian League party, and served as Prime Minister four times and Speaker of the Parliament six times."
     },
     {
       "id": "12-19-1938-e763c19a",
@@ -1089,7 +1154,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Stephen Warfield Gambrill (October 2, 1873 – December 19, 1938) was an American politician."
     },
     {
       "id": "12-19-1934-e8f3ebe2",
@@ -1105,7 +1172,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89
     },
     {
       "id": "12-19-1932-8be68d13",
@@ -1126,7 +1194,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "12-19-1932-7773cfac",
@@ -1142,7 +1211,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19
     },
     {
       "id": "12-19-1931-07403ae4",
@@ -1163,7 +1233,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26
     },
     {
       "id": "12-19-1929-216fa22b",
@@ -1184,7 +1255,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Indian National Congress (INC), also known as the Congress Party, or simply the Congress, is a political party in India with widespread roots. Founded on 28 December 1885, it was the first modern nationalist movement to emerge in the non-European British Empire. From the late 19th century, and especially after 1920, under the leadership of Mahatma Gandhi, the Congress became the principal leader of the Indian independence movement. The Congress led India to independence from the United Kingdom, and significantly influenced other anti-colonial nationalist movements in the British Empire.\n\nThe INC is a \"big tent\" party that has been described as sitting in the centre of the Indian political spectrum. The party held its first session in 1885 in Bombay where W.C. Bonnerjee presided over it. After Indian independence in 1947, Congress emerged as a catch-all, Indian nationalist and secular party, dominating Indian politics for the next 50 years. The party's first prime minister, Jawaharlal Nehru, led the Congress to support socialist policies by creating the Planning Commission, introducing Five-Year Plans, implementing a mixed economy, and establishing a secular state. After Nehru's death and the short tenure of Lal Bahadur Shastri, Indira Gandhi became the leader of the party."
     },
     {
       "id": "12-19-1929-f2155891",
@@ -1205,7 +1278,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40
     },
     {
       "id": "12-19-1927-74c24e9c",
@@ -1226,7 +1300,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Ram Prasad Bismil (11 June 1897 – 19 December 1927) was an Indian poet, writer, and revolutionary who fought against British Raj, participating in the Mainpuri Conspiracy of 1918, and the Kakori Conspiracy of 1925. He composed in Urdu and Hindi under pen names Ram, Agyat (anonymous) and Bismil (wounded), becoming widely known under the latter. \"Bismil\" was not his real surname; it was his pen name. Pandit was an honorific title rather than a family surname conferred to him due to his specialised knowledge on several subjects. He was also a translator.\n\nBismil was associated with Arya Samaj and was one of the founding members of the revolutionary organisation Hindustan Republican Association.\n\nHe was hanged on 19 December 1927 for his revolutionary activities."
     },
     {
       "id": "12-19-1925-908e58e0",
@@ -1247,7 +1323,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57
     },
     {
       "id": "12-19-1924-e79a07be",
@@ -1268,7 +1345,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70
     },
     {
       "id": "12-19-1924-434377dd",
@@ -1289,7 +1367,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61
     },
     {
       "id": "12-19-1920-819d37b9",
@@ -1310,7 +1389,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Constantine I (Greek: Κωνσταντίνος Αʹ, romanized: Konstantínos I; 2 August [O.S. 21 July] 1868 – 11 January 1923) was King of Greece from 18 March 1913 to 11 June 1917 and again from 19 December 1920 to 27 September 1922. The eldest son of George I of Greece, he succeeded to the throne following his father's assassination in 1913.\n\nEducated in Greece and later in Germany, Constantine was an admirer of Prussian militarism. As the crown prince, he was commander-in-chief of the Hellenic Army during the unsuccessful Greco-Turkish War of 1897. Later and under the leadership of Prime Minister Eleftherios Venizelos, he led successfully the Greek forces in the Balkan Wars of 1912–1913, in which Greece expanded, doubling in area and population.\n\nHe was married to Sophia of Prussia, a younger sister of Wilhelm II, the Emperor of Germany. During his reign, Constantine's pro-German aligned interests led him to twice refuse Venizelos' popular elected mandates for Greece to join World War I on the side of the Allies. Constantine unconstitutionally dismissed his Prime Minister, causing the National Schism. The country was split between the pro-Venizelos New Greece (lands of recently liberated in the Balkan Wars) and the royalist Old Greece, driving deep social cleavages and brought Greece to the brink of civil war."
     },
     {
       "id": "12-19-1920-e3c369ef",
@@ -1331,7 +1412,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62
     },
     {
       "id": "12-19-1918-273fac5a",
@@ -1352,7 +1434,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Henry Roeland Byrd (December 19, 1918 – January 30, 1980), better known as Professor Longhair or Fess for short, was an American singer and pianist who performed New Orleans blues. He was active in two distinct periods, first in the heyday of early rhythm and blues and later in the resurgence of interest in traditional jazz after the founding of the New Orleans Jazz and Heritage Festival in 1970. His piano style has been described as \"instantly recognizable, combining rumba, mambo, and calypso\".\n\nMusic journalist Tony Russell (in his book The Blues: From Robert Johnson to Robert Cray) wrote that \"The vivacious rhumba-rhythmed piano blues and choked singing typical of Fess were too weird to sell millions of records; he had to be content with siring musical offspring who were simple enough to manage that, like Fats Domino or Huey \"Piano\" Smith. But he is also acknowledged as a father figure by subtler players like Allen Toussaint and Dr. John.\""
     },
     {
       "id": "12-19-1916-970cdd64",
@@ -1373,7 +1457,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50
     },
     {
       "id": "12-19-1915-0c3429cd",
@@ -1394,7 +1479,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "12-19-1915-2a55f55c",
@@ -1415,7 +1501,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76
     },
     {
       "id": "12-19-1912-4b7286ab",
@@ -1436,7 +1523,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75
     },
     {
       "id": "12-19-1907-ae59920a",
@@ -1457,7 +1545,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19
     },
     {
       "id": "12-19-1906-2dca5e31",
@@ -1478,7 +1567,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Leonid Ilyich Brezhnev (19 December 1906 – 10 November 1982) was a Soviet politician who served as General Secretary of the Communist Party of the Soviet Union from 1964 until his death in 1982. He also held office as Chairman of the Presidium of the Supreme Soviet (head of state) from 1960 to 1964 and later from 1977 to 1982. His tenure as General Secretary was second only to Joseph Stalin's in duration.\n\nBrezhnev was born to a working-class family in Kamenskoye within the Yekaterinoslav Governorate of the Russian Empire. After the October Revolution created the Soviet Union, he joined the ruling Communist party's youth league in 1923 before becoming an official party member in 1929. When Nazi Germany invaded the Soviet Union in June 1941, he joined the Red Army as a commissar and rose rapidly through the ranks to become a major general during World War II. After the war ended, Brezhnev was promoted to the party's Central Committee in 1952 and became a full member of the Politburo by 1957. In 1964, he took part in the removal of Nikita Khrushchev as leader of the Soviet Union and replaced him as First Secretary of the CPSU. When Khrushchev was ousted, Brezhnev formed a triumvirate alongside Premier Alexei Kosygin and CC Secretary Nikolai Podgorny that initially led the country in Khrushchev's place."
     },
     {
       "id": "12-19-1905-6711bd4e",
@@ -1499,7 +1590,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9
     },
     {
       "id": "12-19-1901-6fea3d77",
@@ -1520,7 +1612,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23
     },
     {
       "id": "12-19-1900-cb6e9700",
@@ -1541,7 +1634,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Dreyfus affair was a political scandal that divided the Third French Republic from 1894 until its resolution in 1906. The scandal began in December 1894 when Captain Alfred Dreyfus, a 35-year-old Alsatian French artillery officer of Jewish descent, was wrongfully convicted of treason for communicating French military secrets to the German Embassy in Paris. He was sentenced to life imprisonment and sent overseas to the penal colony on Devil's Island in French Guiana, where he spent the following five years imprisoned in very harsh conditions.\n\nIn 1896, evidence came to light—primarily through the investigations of Lieutenant Colonel Georges Picquart, head of counter-espionage—that identified the real culprit as a French Army major named Ferdinand Walsin Esterhazy. High-ranking military officials suppressed the new evidence, and a military court unanimously acquitted Esterhazy after a trial lasting two days. The Army laid additional charges against Dreyfus, based on forged documents. Subsequently, writer Émile Zola's open letter \"J'Accuse...!\" in the newspaper L'Aurore stoked a growing movement of political support for Dreyfus, putting pressure on the government to reopen the case.\n\nIn 1899, Dreyfus was returned to France for another trial."
     },
     {
       "id": "12-19-1899-f1a100fd",
@@ -1562,7 +1657,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Martin Luther King Sr. (born Michael King Sr.; December 19, 1899 – November 11, 1984), was an American Baptist pastor, missionary, and civil rights activist who was an early figure in the civil rights movement. He served as the senior pastor of Atlanta's Ebenezer Baptist Church from 1931 to 1975, and was also the father of the civil rights leader Martin Luther King Jr., and grandfather of a former head of the Southern Christian Leadership Conference Martin Luther King III."
     },
     {
       "id": "12-19-1891-b68d258a",
@@ -1583,7 +1680,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38
     },
     {
       "id": "12-19-1884-e06e4708",
@@ -1604,7 +1702,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46
     },
     {
       "id": "12-19-1875-dfcc4e59",
@@ -1625,7 +1724,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Carter Godwin Woodson (December 19, 1875 – April 3, 1950) was an American historian, author, journalist, and the founder of the Association for the Study of African American Life and History (ASALH). He was one of the first scholars to study the history of the Black African diaspora in the United States. A founder of The Journal of Negro History in 1916, Woodson has been called the \"father of Black history\". In February 1926, he launched the celebration of \"Negro History Week\", the precursor of Black History Month. Woodson was an important figure to the movement of Afrocentrism, due to his perspective of placing people of Sub-Saharan African descent at the center of the study of history and the human experience.\n\nBorn in Virginia, the son of former slaves, Woodson had to put off schooling while he worked in the coal mines of West Virginia. He graduated from Berea College, and became a teacher and school administrator. Earning graduate degrees at the University of Chicago, Woodson then became the second African American, after W. E. B. Du Bois, to obtain a PhD degree from Harvard University. Woodson is the only person whose parents were enslaved in the United States to obtain a PhD in history. Largely excluded from the uniformly-white academic history profession, Woodson realized the need to make the structures which support scholarship in black history, and black historians."
     },
     {
       "id": "12-19-1853-bf4ee968",
@@ -1646,7 +1747,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Sir Charles Fitzpatrick, (December 19, 1851 – June 17, 1942) was a Canadian lawyer and politician who served as Minister of Justice of Canada, as Chief Justice of Canada and then as Lieutenant Governor of Quebec."
     },
     {
       "id": "12-19-1852-5dd68222",
@@ -1667,7 +1770,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Albert Abraham Michelson (December 19, 1852 – May 9, 1931) was an American experimental physicist known for his work on measuring the speed of light and especially for the Michelson–Morley experiment. In 1907, he received the Nobel Prize in Physics, becoming the first American to win the Nobel Prize in a science. He was the founder and the first head of the physics departments of the Case School of Applied Science and the University of Chicago."
     },
     {
       "id": "12-19-1828-3e70a503",
@@ -1688,7 +1793,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57
     },
     {
       "id": "12-19-1825-37f50bc9",
@@ -1709,7 +1815,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16
     },
     {
       "id": "12-19-1813-05d67e77",
@@ -1730,7 +1837,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "James McGill (6 October 1744 – 19 December 1813) was a Scottish-born businessman, politician, slaveholder, and philanthropist best known for being the founder of McGill University in Montreal, Quebec. He was elected to the Legislative Assembly of Lower Canada for Montreal West and appointed to the Executive Council of Lower Canada in 1792. He was an honorary lieutenant colonel of the 1st Battalion, Montreal Militia, a predecessor unit of The Canadian Grenadier Guards. He was also a prominent member of the Château Clique and one of the original founding members of the Beaver Club. His summer home stood within the Golden Square Mile.\n\nMcGill was a highly influential and record breaking trader within Canada, specifically in furs. Along with a group of four other merchants, he sent 12 canoes to a port in modern-day Minnesota which \"appeared to mark the beginning of large-scale trade\" both in the north-west territory of North America and \"of the North West Company in Canada\". McGill was the largest investor of the fur trade within Lower Canada and Montreal in 1782, with some 26,000 Pound Sterling invested (not adjusted for inflation). It was said by his contemporaries that McGill was \"the richest man in Montreal\" at the time of his death."
     },
     {
       "id": "12-19-1807-4d5fe379",
@@ -1751,7 +1860,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36
     },
     {
       "id": "12-19-1796-0e99d412",
@@ -1772,7 +1882,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The French Revolutionary Wars (French: Guerres de la Révolution française) were a series of sweeping military conflicts resulting from the French Revolution that lasted from 1792 until 1802. They pitted France against Great Britain, Austria, Prussia, Russia, and several other countries. The wars are divided into two periods: the War of the First Coalition (1792–1797) and the War of the Second Coalition (1798–1802). Initially confined to Europe, the fighting gradually assumed a global dimension. After a decade of constant warfare and aggressive diplomacy, France had conquered territories in the Italian peninsula, the Low Countries, and the Rhineland with its very large and powerful military which had been totally mobilized for war against most of Europe with mass conscription of the vast French population. French success in these conflicts ensured military occupation and the spread of revolutionary principles over much of Europe.\n\nAs early as 1791, the other monarchies of Europe looked with outrage at the revolution and its upheavals; and they considered whether they should intervene, either in support of King Louis XVI to prevent the spread of revolution, or to take advantage of the chaos in France."
     },
     {
       "id": "12-19-1796-08de2794",
@@ -1793,7 +1905,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Manuel Bretón de los Herreros (19 December 1796 – 8 November 1873) was a Spanish dramatist."
     },
     {
       "id": "12-19-1793-77017c57",
@@ -1814,7 +1928,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The War of the First Coalition (French: Guerre de la première coalition) was a set of wars between a coalition of several European powers and France fought from 1792 to 1797. The coalition was only loosely allied and fought without much coordination; each power wanted to annex a different part of France should they defeat the French, something that never occurred.\n\nRelations between the French revolutionaries and neighbouring monarchies had deteriorated following the Declaration of Pillnitz in August 1791. Eight months later, following a vote by the revolutionary-led Legislative Assembly, France declared war on Austria on 20 April 1792; Prussia, having allied with Austria in February, declared war on France in June 1792. In July 1792, an army under the Duke of Brunswick and composed mostly of Prussians joined the Austrian side and invaded France. The capture of Verdun (2 September 1792) triggered the September massacres in Paris. France counterattacked with victory at Valmy (20 September) and two days later the National Convention, which had replaced the Legislative Assembly, proclaimed the French Republic.\n\nSubsequently, the coalition invaded France by land and sea, in association with Prussia and Austria attacking from the Austrian Netherlands and the Rhine, and Great Britain supporting revolts in provincial France and laying siege to Toulon in October 1793."
     },
     {
       "id": "12-19-1783-f8e2b32d",
@@ -1835,7 +1951,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "William Pitt (28 May 1759 – 23 January 1806) was a British statesman who served as the last prime minister of Great Britain from 1783 until the Acts of Union 1800, and the first official prime minister of the United Kingdom from January 1801. He left office in March 1801, but served as prime minister again from 1804 until his death in 1806. He was also Chancellor of the Exchequer for all his time as prime minister. He is known as \"Pitt the Younger\" to distinguish him from his father, William Pitt the Elder, who had also previously served as prime minister from 1766–1768.\n\nPitt's premierships, which came during the reign of King George III, were dominated by major political events in Europe, including the French Revolution and the Napoleonic Wars. Pitt, although often referred to by historians as a Tory, or \"new Tory\", called himself an \"independent Whig\" and was generally opposed to the development of a strict partisan political system.\n\nPitt was regarded as an outstanding administrator who worked for efficiency and reform, bringing in a new generation of competent administrators. He increased taxes to pay for the great war against France and cracked down on radicalism. To counter the threat of Irish support for France, he engineered the Acts of Union 1800 and tried (but failed) to secure Catholic emancipation as part of the Union."
     },
     {
       "id": "12-19-1777-b61badca",
@@ -1856,7 +1974,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "12-19-1776-8d831a92",
@@ -1877,7 +1997,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Thomas Paine (born Thomas Pain, February 9, 1737 [O.S. January 29, 1736] – June 8, 1809) was an English-born American Founding Father, inventor, political philosopher, and statesman. He authored Common Sense (1776) and The American Crisis (1776–1783), two of the most influential pamphlets at the start of the American Revolution, and he helped to inspire the colonial era patriots in 1776 to declare independence from Great Britain. His ideas reflected Enlightenment-era ideals of human rights.\n\nPaine was born in Thetford, Norfolk, and immigrated to the British American colonies in 1774 with the help of Benjamin Franklin, arriving in time to participate in the American Revolution. Virtually every American Patriot read his 47-page pamphlet Common Sense, which catalyzed the call for independence from Great Britain. He then wrote The American Crisis, a pro-independence pamphlet series. He returned to Great Britain in 1787, where he wrote Rights of Man (1791), in part a defense of the French Revolution against its critics, particularly the Anglo-Irish conservative writer Edmund Burke. His authorship of the tract led to a trial and conviction in absentia in England in 1792 for the crime of seditious libel."
     },
     {
       "id": "12-19-1749-acb42f5a",
@@ -1898,7 +2020,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "12-19-1688-4caba2d8",
@@ -1919,7 +2042,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Glorious Revolution was the deposition of King James II of England in November 1688. He was replaced by his daughter Mary II and her Dutch husband, James's nephew William III of Orange. The two reigned as joint monarchs of England, Scotland, and Ireland until Mary's death in 1694, after which William continued to reign alone. Jacobitism, the political movement that aimed to restore the exiled James or his descendants of the House of Stuart to the throne, persisted into the late 18th century. William's invasion has been described as the last successful invasion of England.\n\nDespite being a Roman Catholic, James had become king in February 1685 with widespread backing from the Protestant majorities in England and Scotland, as well as largely Catholic Ireland, but his policies quickly eroded support. The prospect of a Catholic dynasty following the birth of his son James Francis Edward Stuart on 10 June 1688 led some of his domestic opponents to issue the Invitation to William, seeking Dutch support to remove him.\n\nThe Dutch States General and William of Orange were concerned that James might support France in the Nine Years' War. Exploiting unrest in England and claiming to be responding to the invitation, William landed with an army in Devon on 5 November 1688. As William advanced on London, James's army disintegrated and he went into exile in France on 23 December."
     },
     {
       "id": "12-19-1675-9e67e61e",
@@ -1940,7 +2065,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40
     },
     {
       "id": "12-19-1637-4dae1497",
@@ -1961,7 +2087,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50
     },
     {
       "id": "12-19-1606-66677896",
@@ -1982,7 +2109,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37
     },
     {
       "id": "12-19-1562-c18fe77c",
@@ -2003,7 +2131,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29
     },
     {
       "id": "12-19-1490-2b99cc4c",
@@ -2024,7 +2153,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Anne of Brittany (Breton: Anna; 25/26 January 1477 – 9 January 1514) was suo jure Duchess of Brittany from 1488 until her death, and Queen of France from 1491 to 1498 and again from 1499 to her death. She was the only woman to have been queen consort of France twice.\n\nAnne was raised in Nantes during a series of conflicts in which the King of France sought to assert his suzerainty over Brittany. Her father, Francis II, Duke of Brittany, was the last male heir of the House of Montfort. Upon his death in 1488, Anne became duchess of Brittany, countess of Nantes, Montfort, and Richmond, and viscountess of Limoges. She was only 11 at that time, but she was already considered a desirable prospect for marriage because of Brittany's strategic position. The next year, she married Maximilian I of Austria by proxy, but Charles VIII of France saw this as a threat since his realm was located between Brittany and Austria. He started a military campaign which eventually forced the duchess to renounce her marriage.\n\nAnne eventually married Charles VIII in 1491. None of their children survived early childhood, and when the king died in 1498, the throne went to his cousin, Louis XII. Following an agreement made to secure the annexation of Brittany, Anne had to marry the new king."
     },
     {
       "id": "12-19-1154-5b09ec2c",
@@ -2045,7 +2176,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Henry II ( (1133-March-05) (1189-July-06)5 March 1133 – 6 July 1189) was King of England from 1154 until his death in 1189. During his reign, he controlled England, limited parts of Wales and Ireland, and much of France (including Normandy, Anjou, and Aquitaine), an area that was later called the Angevin Empire, and also held power over Scotland for a time and the Duchy of Brittany.\n\nHenry was the eldest son of Geoffrey Plantagenet, Count of Anjou, and Matilda, daughter of Henry I of England. By the age of 14, he became politically and militarily involved in his mother's efforts to claim the English throne, at that time held by her cousin Stephen of Blois. Henry's father made him Duke of Normandy in 1150, and upon his father's death in 1151, Henry inherited Anjou, Maine and Touraine. His marriage to Eleanor of Aquitaine brought him control of the Duchy of Aquitaine. Thus, he controlled most of France. Henry's military expedition to England in 1153 resulted in King Stephen agreeing, by the Treaty of Wallingford, to leave England to Henry; he inherited the kingdom at Stephen's death a year later.\n\nHenry was an energetic and ruthless ruler, driven by a desire to restore the royal lands and prerogatives of his grandfather Henry I. During the early years of his reign, he restored the royal administration in England and led invasions of Wales in 1157."
     },
     {
       "id": "12-19-1111-28a1a1c8",
@@ -2066,7 +2199,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89
     },
     {
       "id": "12-19-653-b3499e13",
@@ -2087,7 +2221,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Pope Martin I (Latin: Martinus I, Greek: Πάπας Μαρτῖνος; between 590 and 600 – 16 September 655), also known as Martin the Confessor, was the bishop of Rome from 21 July 649 to 653 or 654. He had served as Pope Theodore I's ambassador to Constantinople, and was elected to succeed him as pope. He was the only pope when Constantinople controlled the papacy whose election had not awaited imperial mandate. For his strong opposition to Monothelitism, Pope Martin I was arrested by Emperor Constans II, carried off to Constantinople, and ultimately banished to Cherson. He is considered a saint by both the Catholic Church and the Eastern Orthodox Church, as well as the last pope recognised as a martyr."
     },
     {
       "id": "12-19-0-7cc4f9d3",
@@ -2102,7 +2238,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-19-0-c4c6d9c8",
@@ -2117,7 +2254,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 28
     },
     {
       "id": "12-19-0-e77818bb",
@@ -2132,7 +2270,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "Holidays in Anguilla are predominantly religious holidays, with a number of additional national holidays. The most important holiday in the Territory is Separation day, which celebrates the separation of the island from Saint Kitts and Nevis.\n\nWhere fixed date holidays (such as Christmas Day and Boxing Day) fall on a weekend, the holiday is taken in lieu on the next succeeding working day."
     }
   ]
 }

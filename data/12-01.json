@@ -1,7 +1,7 @@
 {
   "date": "12-01",
   "display_date": "December 1",
-  "last_updated": "2026-11-30T05:57:32Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs",
@@ -12,7 +12,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -39,7 +39,7 @@
       "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -131,7 +131,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Sandra Day O'Connor (March 26, 1930 – December 1, 2023) was an American attorney, politician, and jurist who served as an associate justice of the Supreme Court of the United States from 1981 to 2006. Nominated by President Ronald Reagan, O'Connor was the first woman to serve as a U.S. Supreme Court justice. A moderate conservative, she was considered a swing vote. Before O'Connor's tenure on the Court, she was an Arizona state judge and earlier an elected legislator in Arizona, serving as the first female majority leader of a state senate as the Republican leader in the Arizona Senate. Upon her nomination to the Court, O'Connor was confirmed unanimously by the United States Senate.\n\nO'Connor usually sided with the Court's conservative bloc but on occasion sided with the Court's liberal members. She often wrote concurring opinions that sought to limit the reach of the majority holding. Her majority opinions in landmark cases include Grutter v. Bollinger and Hamdi v. Rumsfeld. In 2000, she wrote in part the per curiam majority opinion in Bush v. Gore and in 1992 was one of three co-authors of the lead opinion in Planned Parenthood v. Casey that preserved legal access to abortion in the United States. On July 1, 2005, O'Connor announced her retirement, effective upon the confirmation of a successor."
     },
     {
       "id": "12-01-2019-0b3a6b11",
@@ -152,7 +154,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75
     },
     {
       "id": "12-01-2018-8fdeadfa",
@@ -173,7 +176,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30
     },
     {
       "id": "12-01-2014-d15e0cca",
@@ -194,7 +198,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "12-01-2012-b680630c",
@@ -210,7 +215,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Arthur Chaskalson SCOB, (24 November 1931 – 1 December 2012) was President of the Constitutional Court of South Africa from 1994 to 2001 and Chief Justice of South Africa from 2001 to 2005. Chaskalson was a member of the defence team in the Rivonia Trial of 1963."
     },
     {
       "id": "12-01-2008-bbd64733",
@@ -226,7 +233,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-01-2007-44a2965a",
@@ -242,7 +250,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Ivo Rojnica (20 August 1915 – 1 December 2007) was a Croatian Ustaše official and intelligence agent who was active in the World War II Axis puppet state known as the Independent State of Croatia (NDH) from 1941 to 1945. After the war, he escaped to Argentina, where he reinvented himself as a businessman and diplomat.\n\nHaving joined the fascist, Croatian nationalist Ustaše movement in 1939, Rojnica was appointed as the commissioner (Croatian: Stožernik) of Dubrovnik shortly after the establishment of the NDH in April 1941. In this capacity, he oversaw the implementation of the Ustaše movement's repressive anti-Serb and anti-Semitic measures there. In June 1941, he issued a decree limiting the freedom of movement of Dubrovnik's Jewish and Serb inhabitants. At least 58 individuals were executed on Rojnica's orders between May and December 1941. Upon completing his tenure, he engaged in intelligence work for the rest of the war, and received a decoration from Ustaše leader Ante Pavelić. In May 1945, Rojnica fled to Italy, and was arrested by the British Army the following year. Fearing extradition to Yugoslavia, he feigned a mental breakdown and was transferred to a poorly guarded psychiatric hospital from which he escaped.\n\nRojnica emigrated to Argentina under a pseudonym in 1947 and was granted Argentine citizenship in 1951."
     },
     {
       "id": "12-01-2006-7bd1d67c",
@@ -258,7 +268,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Bruce Graham Trigger (June 18, 1937 – December 1, 2006) was a Canadian archaeologist, anthropologist, and ethnohistorian. He was appointed the James McGill Professor at McGill University in 2001."
     },
     {
       "id": "12-01-2005-eebb763b",
@@ -279,7 +291,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40
     },
     {
       "id": "12-01-2005-69c7773c",
@@ -300,7 +313,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6
     },
     {
       "id": "12-01-2000-3469a877",
@@ -321,7 +335,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Vicente Fox Quesada (born 2 July 1942) is a Mexican businessman and politician who served as the 62nd president of Mexico from 2000 to 2006. After campaigning as a right-wing populist, Fox was elected president on the National Action Party (PAN) ticket in the 2000 election. He became the first president not from the Institutional Revolutionary Party (PRI) since 1929, and the first elected from an opposition party since Francisco I. Madero in 1911. Fox won the election with 43 percent of the vote. Considered a social-welfare promoter, along with Julio Frenk Mora, he formulated, signed and implemented the Seguro Popular which helped circa 55 million independent workers.\n\nAs president, Fox continued the neoliberal economic policies his predecessors from the PRI had adopted since the 1980s. The first half of his administration saw a further shift of the federal government to the right, strong relations with the United States and George W. Bush, unsuccessful attempts to introduce a value-added tax to medicines and build an airport in Texcoco, and a diplomatic conflict with Cuban leader Fidel Castro. The murder of human rights lawyer Digna Ochoa in 2001 called into question the Fox administration's commitment to breaking with the authoritarian past of the PRI era."
     },
     {
       "id": "12-01-1997-6546cf07",
@@ -342,7 +358,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "12-01-1997-b5395cba",
@@ -363,7 +380,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Endicott Howard Peabody (February 15, 1920 – December 2, 1997) was an American politician from Massachusetts. A Democrat, he served a single two-year term as the 62nd governor of Massachusetts, from 1963 to 1965. His tenure is probably best known for his categorical opposition to the death penalty and for signing into law the bill establishing the University of Massachusetts Boston. After losing the 1964 Democratic gubernatorial primary, Peabody made several more failed bids for office in Massachusetts and New Hampshire, including failed campaigns for the U.S. Senate in 1966 and 1986.\n\nBorn in Lawrence, Massachusetts to a family with deep colonial roots, Peabody played college football at Harvard University, where he earned honors as an All-American lineman. He served in the United States Navy in World War II before embarking on a political career noted more for its failures than its successes. He made multiple unsuccessful attempts to win the position of Massachusetts Attorney General, and for the United States Senate representing both Massachusetts and New Hampshire, and ran for United States Vice President in 1972."
     },
     {
       "id": "12-01-1991-73cb8740",
@@ -384,7 +403,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99
     },
     {
       "id": "12-01-1991-0904d583",
@@ -400,7 +420,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65
     },
     {
       "id": "12-01-1990-e7114ffa",
@@ -421,7 +442,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "12-01-1989-5bb477af",
@@ -442,7 +464,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "12-01-1988-e5cb7490",
@@ -463,7 +487,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95
     },
     {
       "id": "12-01-1987-88024ac3",
@@ -484,7 +509,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32
     },
     {
       "id": "12-01-1984-0ed940b2",
@@ -505,7 +531,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The National Aeronautics and Space Administration (NASA) is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space. Headquartered in Washington, D.C., NASA operates ten field centers across the US and is organized into three mission directorates: Human Spaceflight, Research and Technology, and Science. Established in 1958 amid the Space Race, NASA succeeded the National Advisory Committee for Aeronautics (NACA) to give the US space program a distinct civilian orientation focused on peaceful applications. Since then, it has led most American spaceflight programs, including Project Mercury, Project Gemini, the Apollo program, Skylab, the Space Shuttle, the International Space Station (ISS), and the ongoing multinational Artemis program.\n\nNASA maintains extensive ground and communications infrastructure, including the Deep Space Network and the Near Earth Network. Its science programs focus on Earth observation through the Earth Observing System, heliophysics research, Solar System exploration with robotic missions such as New Horizons and the Perseverance rover, and astrophysics investigations using space-based observatories including the James Webb Space Telescope and the Hubble Space Telescope. The Launch Services Program oversees operations for uncrewed launches."
     },
     {
       "id": "12-01-1981-b8814bc2",
@@ -521,7 +549,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47
     },
     {
       "id": "12-01-1974-f471b2a5",
@@ -542,7 +571,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51
     },
     {
       "id": "12-01-1974-3e771078",
@@ -563,7 +593,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Boeing 727 is an American narrow-body trijet that was developed and produced by Boeing Commercial Airplanes. After the heavier 707 quadjet was introduced in 1958, Boeing addressed the demand for shorter flight lengths from smaller airports. On December 5, 1960, the 727 was launched with 40 orders each from United Airlines and Eastern Air Lines. The first 727-100 rolled out on November 27, 1962, first flew on February 9, 1963, and entered service with Eastern on February 1, 1964.\n\nThe only trijet aircraft to be produced by Boeing, the 727 is powered by three Pratt & Whitney JT8D low-bypass turbofans below a T-tail, one on each side of the rear fuselage and a center one fed through an S-duct below the tail. It shares its six-abreast upper fuselage cross-section and cockpit with the 707. These features were also later used on the 737. The 133-foot-long (41 m) 727-100 typically carries 106 passengers in two classes over 2,250 nautical miles [nmi] (4,170 km; 2,590 mi), or 129 in a single class. Launched in 1965, the stretched 727-200 flew in July 1967 and entered service with Northeast Airlines that December. The 20 ft (6.1 m) longer variant typically carries 134 passengers in two classes over 2,550 nmi (4,720 km; 2,930 mi), or 155 in a single class. A freighter and a \"Quick Change\" convertible version were also offered."
     },
     {
       "id": "12-01-1973-7698269d",
@@ -584,7 +616,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "David Ben-Gurion (born David Grün; 16 October 1886 – 1 December 1973) was the primary national founder and first prime minister of the State of Israel. As head of the Jewish Agency from 1935, and later president of the Jewish Agency Executive, he was the de facto leader of the Jewish community in Palestine, and largely led the movement for an independent Jewish state in Mandatory Palestine.\n\nBorn in Płońsk, then part of Congress Poland, to Polish Jewish parents, he immigrated to the Palestine region of the Ottoman Empire in 1906. Adopting the name of Ben-Gurion in 1909, he rose to become the preeminent leader of the Jewish community in British-ruled Mandatory Palestine from 1935 until the establishment of the State of Israel in 1948, which he led until 1963 with a short break in 1954–55. Ben-Gurion's interest for Zionism developed early in his life, leading him to become a major Zionist leader, and the executive head of the World Zionist Organization in 1946.\n\nOn 14 May 1948, he formally proclaimed the establishment of Israel, and was the first to sign the Israeli Declaration of Independence, which he had helped to write."
     },
     {
       "id": "12-01-1971-9f42563d",
@@ -605,7 +639,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The Cambodian Civil War (Khmer: សង្គ្រាមស៊ីវិលកម្ពុជា, UNGEGN: Sângkréam Sĭvĭl Kâmpŭchéa) was a civil war in Cambodia fought by the Khmer Rouge against the government of the Kingdom of Cambodia. Following the March 1970 coup, the conflict shifted as the Khmer Rouge and forces loyal to Norodom Sihanouk, now supported by North Vietnam and China, fought against the Khmer Republic, which was supported by the United States and South Vietnam.\n\nThe conflict was part of the Vietnam War. The North Vietnamese People's Army of Vietnam (PAVN) was involved to protect its bases in eastern Cambodia, which were crucial to its military effort in South Vietnam. This presence was initially tolerated by Prince Norodom Sihanouk, the Cambodian head of state, but domestic resistance combined with China and North Vietnam aiding the anti-government Khmer Rouge caused him to request help from the Soviet Union to stop this.\n\nIn March 1970, Sihanouk was deposed by the Cambodian National Assembly, following wide scale protests in the capital against the PAVN presence in the country. He was replaced by a pro-American government which demanded that the PAVN leave Cambodia. They refused and, at the request of the Khmer Rouge, invaded Cambodia, capturing most of the northeastern third of the country from the Khmer National Armed Forces (FANK) between March and June 1970."
     },
     {
       "id": "12-01-1971-3bc48b8d",
@@ -626,7 +662,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53
     },
     {
       "id": "12-01-1969-6d03d7cb",
@@ -647,7 +684,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58
     },
     {
       "id": "12-01-1968-fc6aa099",
@@ -668,7 +706,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38
     },
     {
       "id": "12-01-1968-332fb9f7",
@@ -689,7 +728,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10
     },
     {
       "id": "12-01-1964-d5756222",
@@ -710,7 +750,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "12-01-1964-fc3a6728",
@@ -731,7 +773,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71
     },
     {
       "id": "12-01-1960-12b9e97e",
@@ -752,7 +795,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Patrice Émery Lumumba (born Isaïe Tasumbu Tawosa; 2 July 1925 – 17 January 1961) was a Congolese politician, independence leader, and revolutionary who served as the first prime minister of the First Congolese Republic (modern day Democratic Republic of the Congo) from June until September 1960, following his party's success in the May 1960 election. Lumumba was the leader of the Congolese National Movement (MNC) from 1958 until his assassination in 1961. Ideologically an African nationalist and pan-Africanist, he played a significant role in the transformation of the Congo from a colony of Belgium into an independent republic.\n\nShortly after Congolese independence in June 1960, an army mutiny marked the beginning of the Congo Crisis. Both Katanga and South Kasai declared independence, which Lumumba responded to by sending the Congolese army to put down the secessions. This created a political crisis that resulted in then President Joseph Kasa-Vubu dismissing Lumumba and his government. This was followed by a coup led by Mobutu Sese Seko. Lumumba attempted to escape to Stanleyville to join his supporters who had established a new anti-Mobutu state called the Free Republic of the Congo, but he was captured by state authorities under Mobutu, and sent to Elisabethville in Katanga."
     },
     {
       "id": "12-01-1959-6262a552",
@@ -773,7 +818,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Antarctic Treaty and related agreements, collectively known as the Antarctic Treaty System (ATS), regulate international relations with respect to Antarctica, Earth's only continent without a native human population. It was the first arms control agreement established during the Cold War, designating the continent as a scientific preserve, establishing freedom of scientific investigation, and banning military activity; for the purposes of the treaty system, Antarctica is defined as all the land and ice shelves south of 60°S latitude. Since September 2004, the Antarctic Treaty Secretariat, which implements the treaty system, is headquartered in Buenos Aires, Argentina.\n\nThe main treaty was opened for signature on 1 December 1959, and officially entered into force on 23 June 1961. The original signatories were the 12 countries active in Antarctica during the International Geophysical Year (IGY) of 1957–58: Argentina, Australia, Belgium, Chile, France, Japan, New Zealand, Norway, South Africa, the Soviet Union, the United Kingdom, and the United States. These countries had established over 55 Antarctic research stations for the IGY, and the subsequent promulgation of the treaty was seen as a diplomatic expression of the operational and scientific cooperation that had been achieved. As of 2024, the treaty has 58 parties."
     },
     {
       "id": "12-01-1955-682d7830",
@@ -794,7 +841,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97
     },
     {
       "id": "12-01-1952-5133144d",
@@ -810,7 +858,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68
     },
     {
       "id": "12-01-1950-a51956b7",
@@ -831,7 +880,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "12-01-1949-a7241b7f",
@@ -852,7 +902,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Miguel Juan Sebastián Piñera Echenique (1 December 1949 – 6 February 2024) was a Chilean businessman and politician who served as 34th and 36th president of Chile from 2010 to 2014 and from 2018 to 2022. The son of a Christian Democratic politician and diplomat, he studied business administration at the Pontifical Catholic University of Chile and economics at Harvard University. At the time of his death, he had an estimated net worth of US$2.7 billion, according to Forbes, making him the third richest person in Chile.\n\nA member of the liberal-conservative National Renewal party, he served as a senator for the East Santiago district from 1990 to 1998, running for the presidency in the 2005 election, which he lost to Michelle Bachelet, and again, successfully, in 2010. As a result, he became Chile's first conservative president to be democratically elected since 1958, and the first to hold the office since the departure of Augusto Pinochet in 1990.\n\nThe legacy of Piñera's two administrations include the reconstruction following the 2010 Chile earthquake, the rescue of 33 trapped miners in 2010, a rapid response to the COVID-19 pandemic, and the legalization of same-sex marriage in Chile in 2021–2022."
     },
     {
       "id": "12-01-1948-8292fec7",
@@ -873,7 +925,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25
     },
     {
       "id": "12-01-1942-5a7d1d39",
@@ -894,7 +947,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "12-01-1941-26dad537",
@@ -915,7 +969,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Hirohito (29 April 1901 – 7 January 1989), also known by his posthumous name Emperor Shōwa, was Emperor of Japan from 25 December 1926 until his death in 1989. He is the longest-reigning non-legendary emperor in Japanese history and one of the longest-reigning monarchs in the world. The Shōwa era that corresponded to his reign was initially characterized by heightened Japanese nationalism and militarism, developments which culminated in Japan's entry into World War II as an Axis power. After Japan's defeat in the war and under pressure from the victorious Allied powers, he renounced his divinity as Emperor via the Humanity Declaration and sanctioned a new Constitution for Japan based on parliamentary government and pacifism.\n\nHirohito was born during the reign of his paternal grandfather, Emperor Meiji, as the first child of Crown Prince Yoshihito and Crown Princess Sadako (later Emperor Taishō and Empress Teimei). When Emperor Meiji died in 1912, Hirohito's father ascended the Chrysanthemum Throne, and Hirohito was proclaimed Crown Prince of Japan in 1916, making him the heir apparent. In 1921, he made an official visit to six European countries, marking the first time a Japanese crown prince had traveled abroad. Due to his father's ill health, Hirohito became Sesshō of Japan (regent) that same year."
     },
     {
       "id": "12-01-1941-fabfa9d4",
@@ -936,7 +992,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Fiorello Henry La Guardia (born Fiorello Raffaele Enrico La Guardia; December 11, 1882 – September 20, 1947) was an American attorney and politician who served as the 100th mayor of New York City from 1934 to 1946. He previously represented New York in the U.S. House of Representatives from 1917 to 1919 and again from 1923 to 1933. He was known for his irascible, energetic, and charismatic personality and diminutive, rotund stature. A progressive member of the Republican Party, La Guardia was frequently cross-endorsed by parties other than his own, especially parties on the left under New York's electoral fusion laws. A panel of 69 scholars in 1993 ranked him as the best big city mayor in American history.\n\nBorn to a family of Italian immigrants in New York City, La Guardia quickly became interested in politics at a young age. Before his mayoralty, La Guardia represented Manhattan in the U.S. House of Representatives and later served in the New York City Board of Aldermen. Amidst the Great Depression, La Guardia campaigned on his support for Franklin D. Roosevelt and his New Deal programs and won the 1933 election."
     },
     {
       "id": "12-01-1940-126aa1de",
@@ -957,7 +1015,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92
     },
     {
       "id": "12-01-1939-5415c1e4",
@@ -978,7 +1037,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67
     },
     {
       "id": "12-01-1939-b4a8d48c",
@@ -999,7 +1059,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "12-01-1937-04766d2a",
@@ -1020,7 +1082,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55
     },
     {
       "id": "12-01-1936-801e0ebb",
@@ -1041,7 +1104,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31
     },
     {
       "id": "12-01-1935-88a17154",
@@ -1062,7 +1126,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Bernhard Woldemar Schmidt was an Estonian optician. In 1930 he invented the Schmidt telescope, which corrected for the optical errors of spherical aberration, coma, and astigmatism, making possible for the first time the construction of very large, wide-angled reflective cameras of short exposure time for astronomical research."
     },
     {
       "id": "12-01-1934-77581346",
@@ -1083,7 +1149,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81
     },
     {
       "id": "12-01-1931-f7836aeb",
@@ -1104,7 +1171,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42
     },
     {
       "id": "12-01-1930-c488d53b",
@@ -1120,7 +1188,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46
     },
     {
       "id": "12-01-1926-8be147c1",
@@ -1141,7 +1210,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61
     },
     {
       "id": "12-01-1925-e360426e",
@@ -1162,7 +1232,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43
     },
     {
       "id": "12-01-1924-c21470a3",
@@ -1178,7 +1249,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The National Hockey League (NHL) is a professional ice hockey league in North America composed of 32 teams, 25 in the United States and 7 in Canada. The NHL is one of the major professional sports leagues in the United States and Canada and is considered the premier ice hockey league in the world. The Stanley Cup, the oldest professional sports trophy in North America, is awarded annually to the league playoff champion at the end of each season. The International Ice Hockey Federation (IIHF) views the Stanley Cup as one of the \"most important championships available to the sport\". The league's headquarters have been in New York City since 1989, when it moved from Montreal; the league also has offices in Toronto and Montreal.\n\nThe NHL was organized at the Windsor Hotel in Montreal on November 26, 1917, after the suspension of operations of its predecessor organization, the National Hockey Association (NHA), which had been founded in 1909 at Renfrew, Ontario. The NHL immediately took the NHA's place as one of the leagues that contested for the Stanley Cup in an annual interleague competition, before a series of league mergers and foldings left the NHL as the only league competing for the Stanley Cup in 1926.\n\nAt its inception, the NHL had four teams, all in Canada, thus the adjective \"National\" in the league's name."
     },
     {
       "id": "12-01-1923-6b01da1a",
@@ -1199,7 +1272,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51
     },
     {
       "id": "12-01-1922-b04fb352",
@@ -1220,7 +1294,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39
     },
     {
       "id": "12-01-1919-53ffbc25",
@@ -1241,7 +1316,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Nancy Witcher Langhorne Astor, Viscountess Astor (19 May 1879 – 2 May 1964) was an American-born British politician who was the first woman seated as a Member of Parliament (MP), serving from 1919 to 1945. Astor was born in Danville, Virginia, and raised in Greenwood, Virginia. Her first marriage, to socialite Robert Gould Shaw II, was unhappy and ended in divorce. She then moved to England and married American-born Englishman Waldorf Astor in 1906.\n\nAfter her second husband succeeded to his father's peerage and entered the House of Lords, she entered politics as a member of the Unionist Party (now the Conservative Party) and, at the by-election caused by his elevation, won his former seat of Plymouth Sutton in 1919, becoming the first woman to sit as an MP in the House of Commons. During her time in Parliament, Astor was an advocate for temperance, welfare, education reform and women's rights. She was also an ardent anti-Catholic and anti-communist, and received criticism for her antisemitism and sympathetic view of Nazism.\n\nAstor served in Parliament until 1945 when she was persuaded to step down, as her outspokenness had made her a political liability in the final years of the Second World War. She retired from politics and largely withdrew from public life following the death of her husband."
     },
     {
       "id": "12-01-1918-ca0362f3",
@@ -1262,7 +1339,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Kingdom of Yugoslavia was a country in Southeast and Central Europe that existed from 1918 until 1941. From 1918 to 1929, it was officially called the Kingdom of Serbs, Croats, and Slovenes and was colloquially known as Yugoslavia (lit. 'Land of the South Slavs') due to its origins.\n\nThe preliminary kingdom was formed in late 1918 by the unification of the Kingdom of Serbia, which was previously independent, with the Kingdom of Montenegro, and the territories of the former Austro-Hungarian Empire, mainly the provisional State of Slovenes, Croats and Serbs (encompassing what is now Bosnia and Herzegovina and most of what are now the states of Croatia and Slovenia) as well as Banat, Bačka and Baranja. The regions of Kosovo and what is today North Macedonia had become parts of Serbia prior to the unification.\n\nThe state was ruled by the Serbian dynasty of Karađorđević, which previously ruled the Kingdom of Serbia under Peter I, who became the first king of Yugoslavia, reigning until his death in 1921. He was succeeded by his son Alexander I, who had been regent for his father. In 1929, he established the 6 January Dictatorship, and soon renamed the kingdom Yugoslavia. In 1934, the king was assassinated in Marseille by Vlado Chernozemski, a member of the Internal Macedonian Revolutionary Organization (IMRO), during his visit to France."
     },
     {
       "id": "12-01-1918-52523926",
@@ -1283,7 +1362,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "12-01-1916-d9ed4d3c",
@@ -1304,7 +1384,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69
     },
     {
       "id": "12-01-1916-4ceba562",
@@ -1320,7 +1401,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Wan Li (December 1916 – 15 July 2015) was a Chinese Communist revolutionary and politician who served as First Vice Premier of the People's Republic of China from 1980 to 1988, acting Premier of the People's Republic of China once in 1982–1983 and once again in 1985 and as the 5th Chairman of the Standing Committee of the National People's Congress from 1988 to 1993.\n\nWan joined the Chinese Communist Party in 1936 and led revolutionary and wartime resistance activities in his native Shandong province. After the founding of the communist state in 1949, Wan served in a series of government ministries, then worked as a member of the municipal leadership in Beijing. He was purged during the Cultural Revolution, but was eventually rehabilitated and returned to work as party chief of Anhui province, where he led the implementation of successful agrarian reforms centered on the household-responsibility system. In the 1980s, Wan became one of the leading moderate reformers in China's top leadership, advocating for constitutional reforms, the strengthening of legislative institutions, and the abolition of 'lifelong-terms' of top political leaders. He was named head of the national legislature (i.e., the NPC) in 1988. He retired in 1993. Wan Li was a proponent of Socialism with Chinese characteristics and even influenced it with his policies."
     },
     {
       "id": "12-01-1913-cea8d3b9",
@@ -1341,7 +1424,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96
     },
     {
       "id": "12-01-1913-adeb3425",
@@ -1362,7 +1446,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63
     },
     {
       "id": "12-01-1912-98c6d0a4",
@@ -1383,7 +1468,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Minoru Yamasaki (Japanese: 山崎 實, Hepburn: Yamasaki Minoru; December 1, 1912 – February 6, 1986) was an American architect, best known for designing the original World Trade Center in New York City and several other large-scale projects. He and fellow architect Edward Durell Stone are generally considered to be the two master practitioners of \"New Formalism\".\n\nDuring his three-decade career, he and his firm designed over 250 buildings. His firm, Yamasaki & Associates, closed on December 31, 2009."
     },
     {
       "id": "12-01-1903-5e4aaf9e",
@@ -1404,7 +1491,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52
     },
     {
       "id": "12-01-1900-c4938769",
@@ -1425,7 +1513,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 1
     },
     {
       "id": "12-01-1898-f3941151",
@@ -1446,7 +1535,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8
     },
     {
       "id": "12-01-1896-7fed32e6",
@@ -1467,7 +1557,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Georgy Konstantinovich Zhukov (1 December [O.S. 19 November] 1896 – 18 June 1974) was a Soviet military leader who served as a top commander during World War II and achieved the rank of Marshal of the Soviet Union. During World War II, Zhukov served as deputy commander-in-chief of the armed forces under leader Joseph Stalin, and oversaw some of the Red Army's most decisive victories. He also served at various points as Chief of the General Staff, Minister of Defence, and a member of the Presidium of the Central Committee of the Communist Party (Politburo).\n\nBorn to a poor peasant family near Moscow, Zhukov was conscripted into the Imperial Russian Army and fought in World War I. He served in the Red Army during the Russian Civil War, after which he quickly rose through the ranks. In summer 1939, Zhukov commanded a Soviet army group to a decisive victory over Japanese forces at the Battles of Khalkhin Gol, for which he won the first of his four Hero of the Soviet Union awards. In February 1941, Stalin appointed Zhukov as chief of the General Staff of the Red Army.\n\nFollowing the German invasion of the Soviet Union in June 1941, Zhukov lost his post as chief of staff after disagreeing with Stalin over the defense of Kiev. Zhukov, often in collaboration with Aleksandr Vasilevsky, was subsequently involved in the Soviet actions at Leningrad, Moscow, Stalingrad, and Kursk."
     },
     {
       "id": "12-01-1886-0d9fb0ce",
@@ -1488,7 +1580,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Zhu De (1 December 1886 – 6 July 1976) was a Chinese general, military strategist, politician and revolutionary in the Chinese Communist Party (CCP).\n\nZhu was born into poverty and was adopted by a wealthy uncle at age nine and received a superior early education that led to his admission into a military academy. After graduating, he joined a rebel army and became a warlord. After that, he joined the CCP (Chinese Communist Party). He commanded the Eighth Route Army during the Second Sino-Japanese War and the Chinese Civil War. By the end of the civil war, he was also a high-ranking party official.\n\nZhu is regarded as one of the principal founders of the People's Republic of China, and was a prominent political figure until dying in 1976. In 1955, he was ranked first among the ten marshals. He was chairman of the Standing Committee of the National People's Congress from 1959 to 1976."
     },
     {
       "id": "12-01-1884-653fe25e",
@@ -1509,7 +1603,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5
     },
     {
       "id": "12-01-1865-0e90ca13",
@@ -1525,7 +1620,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Shaw University is a private historically Black university in Raleigh, North Carolina. Founded on December 1, 1865, Shaw University is the oldest HBCU to begin offering courses in the Southern United States. The school had its origin in the formation of a theological class of freedmen in the Guion Hotel. The following year it moved to a large wooden building, at the corner of Blount and Cabarrus Streets in Raleigh, where it continued as the Raleigh Institute until 1870. In 1870, the school moved to its current location on the former property of Confederate General Barringer and changed its name to the Shaw Collegiate Institute, in honor of Elijah Shaw. In 1875, the school was officially chartered with the State of North Carolina as Shaw University.\n\nThe main campus resides on 24 acres in the East Raleigh-South Park Historic District in downtown Raleigh. Shaw also owns and operates a 35-acre farm located on Rock Quarry Rd. Historical buildings, which either currently (Estey Hall) or previously (Shaw Hall) reside on campus, were designed by the famed Raleigh architect George S. H. Appleget and feature a Second Empire and Italianate architectural styles. Other architectural styles present on campus are Leonard Hall, a twin-turret Romanesque Revival style building, and several buildings featuring Brutalist style architectures."
     },
     {
       "id": "12-01-1865-34fcb541",
@@ -1546,7 +1643,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Abraham Emanuel Fröhlich (1 February 1796, Brugg, Aargau – 1 December 1865) was a Swiss poet."
     },
     {
       "id": "12-01-1862-42fbe8e8",
@@ -1567,7 +1666,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "12-01-1855-6a6a1769",
@@ -1588,7 +1689,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Sir John William Evans, CMG (1 December 1855 – 2 October 1943) was an Australian politician, sea captain and businessman. He was premier of Tasmania from 1904 to 1909 and served in the Tasmanian House of Assembly from 1897 to 1937, including as speaker of the House on several occasions."
     },
     {
       "id": "12-01-1844-de1f15ae",
@@ -1609,7 +1712,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Alexandra of Denmark (Alexandra Caroline Marie Charlotte Louise Julia; 1 December 1844 – 20 November 1925) was Queen of the United Kingdom and the British Dominions, and Empress of India, from 22 January 1901 to 6 May 1910 as the wife of King Edward VII.\n\nAlexandra's family had been relatively obscure until 1852, when her father, Prince Christian of Schleswig-Holstein-Sonderburg-Glücksburg, was chosen (with the consent of the major European powers) to succeed his second cousin Frederick VII as King of Denmark. At the age of 16, she was chosen as the future wife of Albert Edward, Prince of Wales, the son and heir apparent of Queen Victoria. The couple married 18 months later in 1863, the year in which her father became king of Denmark as Christian IX and her brother William was appointed king of Greece as George I.\n\nAlexandra was Princess of Wales from 1863 to 1901, the longest anyone has ever held that title, and became generally popular; fashion-conscious women copied her style of dress and bearing. Largely excluded from wielding any political power, she unsuccessfully attempted to sway the opinion of British ministers and her husband's family to favour Greek and Danish interests. Her public duties were restricted to uncontroversial involvement in charitable work."
     },
     {
       "id": "12-01-1834-054f8355",
@@ -1630,7 +1735,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78
     },
     {
       "id": "12-01-1828-1ed95262",
@@ -1651,7 +1757,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33
     },
     {
       "id": "12-01-1824-c12ec743",
@@ -1672,7 +1779,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79
     },
     {
       "id": "12-01-1822-dc366e99",
@@ -1693,7 +1801,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Dom Pedro I (12 October 1798 – 24 September 1834), known in Brazil and in Portugal as \"the Liberator\" (Portuguese: o Libertador) or \"the Soldier King\" (o Rei Soldado) in Portugal, was the founder and first ruler of the Empire of Brazil from 1822 to 1831 (under the name of Pedro I) and King of Portugal in 1826 (under the name of Pedro IV).\n\nBorn in Lisbon, Pedro was the fourth child of King Dom John VI of Portugal and Queen Carlota Joaquina, and thus a member of the House of Braganza. When the country was invaded by French troops in 1807, he and his family fled to Portugal's largest and wealthiest colony, Brazil. The outbreak of the Liberal Revolution of 1820 in Lisbon compelled Pedro I's father to return to Portugal in April 1821, leaving him to rule Brazil as regent. He had to deal with challenges from revolutionaries and insubordination by Portuguese troops, all of which he subdued. The Portuguese government's threat to revoke the political autonomy that Brazil had enjoyed since 1808 was met with widespread discontent in Brazil. Pedro I chose the Brazilian side and declared Brazil's independence from Portugal on 7 September 1822. On 12 October, he was acclaimed Emperor and by March 1824 had defeated all armies loyal to Portugal."
     },
     {
       "id": "12-01-1821-732a2ec6",
@@ -1714,7 +1824,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "José Núñez de Cáceres y Albor (March 14, 1772 – September 11, 1846) was a Dominican revolutionary and writer. Known for being the leader of the first Dominican independence movement against Spain in 1821, his actions preceded the Dominican War of Independence.\n\nBefore its independence, while Spain exercised a perfunctory rule over the east side of Hispaniola, Núñez de Cáceres pioneered the use of literature as a weapon for social protest and anti-colonial politics. He was also the first Dominican fabulist and one of the first criollo storytellers in Spanish America. Many of his works appeared in his own satirical newspaper, El Duende, the second newspaper created in Santo Domingo. He was only president of the short-lived Republic of Spanish Haiti, which existed from December 1, 1821, to February 9, 1822. This period was known as the ephemeral independence because it quickly ended with the Haitian Military Occupation of Santo Domingo."
     },
     {
       "id": "12-01-1761-53ae05a2",
@@ -1735,7 +1847,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Anna Maria \"Marie\" Tussaud (French pronunciation: [maʁi tyso]; née Grosholtz; 1 December 1761 – 16 April 1850), commonly known as Madame Tussaud, was a French artist known for her wax sculptures and Madame Tussauds, the wax museum she founded in London."
     },
     {
       "id": "12-01-1750-7a5de8d6",
@@ -1756,7 +1870,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "12-01-1690-39541edf",
@@ -1777,7 +1892,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Philip Yorke, 1st Earl of Hardwicke, (1 December 1690 – 6 March 1764) was an English lawyer and politician who served as Lord High Chancellor of Great Britain. He was a close confidant of the Duke of Newcastle, Prime Minister between 1754 and 1756 and 1757 until 1762."
     },
     {
       "id": "12-01-1662-cc45cfe0",
@@ -1798,7 +1915,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56
     },
     {
       "id": "12-01-1640-2a3ab508",
@@ -1819,7 +1937,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78
     },
     {
       "id": "12-01-1640-19f06864",
@@ -1840,7 +1959,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18
     },
     {
       "id": "12-01-1581-b593454f",
@@ -1861,7 +1981,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "12-01-1577-35881800",
@@ -1882,7 +2003,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Sir Christopher Hatton (12 December 1540 – 20 November 1591) was an English politician, Lord Chancellor of England and a favourite of Elizabeth I of England. He was one of the judges who found Mary, Queen of Scots guilty of treason."
     },
     {
       "id": "12-01-1561-401929ff",
@@ -1903,7 +2026,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "12-01-1420-c5d1a185",
@@ -1924,7 +2048,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Henry V (16 September 1386 – 31 August 1422), also called Henry of Monmouth, was King of England, Lord of Ireland, and Duke of Aquitaine from 1413 until his death in 1422. His victory at Agincourt in 1415 and his conquest of Normandy gave England the upper hand in the Hundred Years' War and led, by the Treaty of Troyes in 1420, to his recognition as heir and regent of France. This was the high-water mark of the English cause in the war. Celebrated in William Shakespeare's Henriad as one of the greatest warrior-kings of medieval England, Henry was also a forceful ruler at home, restoring public order, working closely with Parliament, and enforcing a strict religious orthodoxy.\n\nHenry of Monmouth was the eldest son of Henry IV, and became heir apparent and Prince of Wales after his father seized the throne from Richard II in 1399. During his father's reign, he gained military experience in Wales against the Glyndŵr rebellion and in fighting the powerful Percy family of Northumberland, and played an important part at the Battle of Shrewsbury when only 16. As his father's health declined, Henry took an increasingly central role in government, though disagreements between the two men led to political conflict. Henry succeeded to the throne after his father's death in March 1413 and revived the long-standing English claim to the French throne."
     },
     {
       "id": "12-01-800-e60a1d25",
@@ -1945,7 +2071,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83
     },
     {
       "id": "12-01-0-f9af321f",
@@ -1965,7 +2092,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "The Days of Military Honour (Russian: Дни воинской славы, dni voinskoy slavy) are special memorable dates in the Russian Armed Forces dedicated to the most outstanding victories won by Russia. Some of these dates are state holidays but the majority of them are celebrated purely in the armed forces, while 7 November is marked by parades in Moscow and Samara."
     },
     {
       "id": "12-01-0-c0b88089",
@@ -1985,7 +2114,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "12-01-0-ec2ad3b8",
@@ -2005,7 +2135,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4
     },
     {
       "id": "12-01-0-00c8bb9d",
@@ -2025,7 +2156,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 32
     },
     {
       "id": "12-01-0-e961e50d",
@@ -2040,7 +2172,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 51
     },
     {
       "id": "12-01-0-2a27b6a3",
@@ -2055,7 +2188,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 48
     },
     {
       "id": "12-01-0-1cf43291",
@@ -2075,7 +2209,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Rosa Parks Day is a holiday in honor of the civil rights leader Rosa Parks, celebrated in the U.S. states of Massachusetts and Missouri on her birthday, February 4; in California and Michigan on the first Monday after her birthday; and in Alabama, Ohio, Oregon, Tennessee, Texas and several cities and counties on the day she was arrested, December 1.\n\nRosa Parks Day was created by the Michigan State Legislature and first celebrated in 1998. The California State Legislature followed suit in 2000. The holiday was first designated in the U.S. state of Ohio championed by Joyce Beatty, advocate who helped Ohio's legislation pass to honor the late leader. It is also celebrated by the Columbus Ohio bus system (COTA) with a special tribute to the late civil rights leader.\n\nAs of 2014, Missouri Governor Jay Nixon proclaimed Rosa Parks Day official in the state. In 2014, Oregon governor John Kitzhaber declared that Oregon would celebrate its first Rosa Parks Day. In 2021, the Texas Legislature passed HB 3481, recognizing December 1 as Rosa Parks Day in the state. On January 8, 2025, championed by Rev. Wil Darcangelo, Minister at First Church of Christ, Unitarian, Massachusetts Gov. Maura Healey Signed Bill H.3075 setting aside February 4 as an annual recognition for the Commonwealth of Massachusetts."
     },
     {
       "id": "12-01-0-da223086",
@@ -2090,7 +2226,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 24
     },
     {
       "id": "12-01-0-9c454257",
@@ -2110,7 +2247,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Teachers' Day is a special day for the appreciation of teachers. It may include celebrations to honor them for their special contributions in a particular field area, or the community tone in education. This is one of the most celebrated days and the primary reason why countries celebrate this day on different dates, unlike many other International Days. For example, Argentina has commemorated Domingo Faustino Sarmiento's death on 11 September as Teachers' Day since 1915. In India, the birthday of the second president Sarvepalli Radhakrishnan, 5 September, is celebrated as Teachers' Day since 1962.\n\nMany countries celebrate their Teachers' Day on 5 October in conjunction with World Teachers' Day, which was established by UNESCO in 1994."
     },
     {
       "id": "12-01-0-71517bf7",
@@ -2125,7 +2264,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 10
     }
   ]
 }

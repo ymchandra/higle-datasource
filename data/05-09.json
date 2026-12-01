@@ -1,7 +1,7 @@
 {
   "date": "05-09",
   "display_date": "May 9",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:58:09Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -127,7 +127,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "The 2023 Pakistan protests occurred after the Punjab Police attempted to arrest the former prime minister of Pakistan, Imran Khan, nearly one year after his removal from office. This came after Khan failed to appear before a court in relation to the Toshakhana case, leading to a non-bailable arrest warrant being issued. According to Khan, he had requested that the case be transferred to a court with \"adequate\" security, citing that the Interior Minister had stated his life was in danger. The climax of a series of events — including, but not limited to, Khan being charged under anti-terror laws after accusing government officials of unlawfully torturing an aide, his removal from office, and an attempt on his life five months prior — the attempted arrest led to Pakistan Tehreek-e-Insaf (PTI) party workers and supporters clashing with police outside Khan's residence in Lahore, despite the arrest being called off. The clashes, described in international media as \"pitched battles\" persisted for several days, led to the arrests of party workers, supporters being suppressed with tear gas and water cannons, as well as 54 police officers being seriously injured."
     },
     {
       "id": "05-09-2022-3543f2c6",
@@ -148,7 +150,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Russo-Ukrainian war began in February 2014 and is ongoing. Following Ukraine's Revolution of Dignity, Russia occupied Crimea and annexed it from Ukraine. It then supported Russian separatist armed groups who started a war in the eastern Donbas region against Ukraine's military. In 2018, Ukraine declared the region to be occupied by Russia. The first eight years of conflict also involved naval incidents and cyberwarfare. In February 2022, Russia launched a full-scale invasion of Ukraine and began occupying more of the country, starting the current phase of the war, the largest conflict in Europe since World War II. The war has resulted in a refugee crisis and hundreds of thousands of deaths.\n\nIn early 2014, the Euromaidan protests led to the Revolution of Dignity and the flight of Ukraine's pro-Russian president Viktor Yanukovych. Immediately after, unmarked Russian troops occupied Crimea. In March 2014, Russia annexed Crimea after an illegitimate referendum. Meanwhile, pro-Russian protests began in parts of southeastern Ukraine. In April 2014, Russian-backed militants seized towns and cities in Ukraine's eastern Donbas region and proclaimed the Donetsk People's Republic (DPR) and the Luhansk People's Republic (LPR) as independent states, starting the Donbas war."
     },
     {
       "id": "05-09-2020-2f0f71d8",
@@ -169,7 +173,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "The COVID-19 recession was a global economic recession caused by COVID-19 lockdowns. The recession began in most countries in February 2020. After a year of global economic slowdown that saw stagnation of economic growth and consumer activity, the COVID-19 lockdowns and other precautions taken in early 2020 drove the global economy into crisis. Within seven months, every advanced economy had fallen into recession.\n\nThe first major sign of recession was the 2020 stock market crash, which saw major indices drop 20 to 30% in late February and March. Recovery began in early April 2020; by April 2022, the GDP for most major economies had either returned to or exceeded pre-pandemic levels and many market indices recovered or even set new records by late 2020.\n\nThe recession saw unusually high and rapid increases in unemployment in many countries. By September–October 2020, where every advanced & emerging economy had already fallen into a recession or depression more than 10 million unemployment cases had been filed in just the United States alone swamping state-funded unemployment insurance computer systems and processes. The United Nations (UN) in April 2020 had also predicted that global unemployment would wipe out 6.7% of working hours globally in the second quarter of 2020—equivalent to 195 million full-time workers."
     },
     {
       "id": "05-09-2019-d171a002",
@@ -190,7 +196,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Freddie Starr (born Frederick Leslie Fowell; 9 January 1943 – 9 May 2019) was an English stand-up comedian, impressionist, singer and actor. Starr was the lead singer of Merseybeat rock and roll group the Midniters during the early 1960s, and came to prominence in the early 1970s after appearing on Opportunity Knocks and the Royal Variety Performance. In the 1990s, he starred in several television shows, including Freddie Starr (1993–1994), The Freddie Starr Show (1996–1998) and two episodes of An Audience with... in 1996 and 1997. In 1999, he presented the game show Beat the Crusher."
     },
     {
       "id": "05-09-2018-0b8ebe3e",
@@ -211,7 +219,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Barisan Nasional (BN; English: National Front) is a political coalition in Malaysia. It was founded in 1974 as a coalition of centre-right and right-wing ethnic political parties to succeed the Alliance Party, and had first competed in the general election that year. It is currently the third largest political coalition with 30 seats in the Dewan Rakyat, the lower house of the Parliament of Malaysia, after Pakatan Harapan (PH) with 82 seats. The coalition is dominated by the United Malays National Organisation (UMNO), the Malaysian Chinese Association (MCA) and the Malaysian Indian Congress (MIC), as well as more minor parties such as the United Sabah People's Party (PBRS) and the People's Progressive Party (PPP), the latter of which has no representation in the Dewan Rakyat.\n\nBN employs the same inter-communal governing model as its predecessor but on a significantly larger scale. In the aftermath of the 13 May incident, the coalition expanded its reach to absorb former opposition parties, eventually growing to include as many as 14 communal political parties at its peak. BN would almost single-handedly dominate Malaysian politics with a supermajority for about 34 years after it was founded."
     },
     {
       "id": "05-09-2017-c055900d",
@@ -232,7 +242,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Roberto Concina (3 November 1969 – 9 May 2017), known professionally as Robert Miles, was an Italian record producer, composer, musician, and DJ. His 1995 composition \"Children\" topped the charts worldwide."
     },
     {
       "id": "05-09-2015-57d70c30",
@@ -253,7 +265,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Ahmet Kenan Evren (17 July 1917 – 9 May 2015) was a Turkish military officer who served as the 7th president of Turkey from 1982 to 1989. He assumed the post by leading the 1980 military coup.\n\nOn 18 June 2014, a Turkish court sentenced him to life imprisonment and demotion of his military rank, (down to private from army general) for leading the military coup in 1980. He was found guilty of obstructing democracy by deposing the prime minister Süleyman Demirel and of abolishing the parliament, senate and the constitution. This sentence was under appeal at the time of his death."
     },
     {
       "id": "05-09-2014-be89128b",
@@ -269,7 +283,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Nedurumalli Janardhana Reddy (20 February 1935 – 9 May 2014) was an Indian politician from Andhra Pradesh. A member of the Indian National Congress, he represented the Visakhapatnam constituency in the Lok Sabha, the lower house of the Indian legislature. From 1990 to 1992, he served as 12th chief minister of Andhra Pradesh. His wife, Nedurumalli Rajyalakshmi, was a minister in the Government of Andhra Pradesh between 2004 and 2014.\n\nIn September 2007, members of the militant Naxal group attempted to assassinate Reddy and his wife; both escaped unharmed."
     },
     {
       "id": "05-09-2013-8c84f61c",
@@ -290,7 +306,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "George Michael Leader (January 17, 1918 – May 9, 2013) was an American politician. He served as the 36th governor of Pennsylvania from January 18, 1955, until January 20, 1959. He was a member of the Democratic Party, and a native of York County, Pennsylvania. He was the only person from that county ever to be elected governor of the state until the election of Tom Wolf in 2014."
     },
     {
       "id": "05-09-2013-35545b55",
@@ -311,7 +329,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Count Ottavio Missoni (11 February 1921 – 9 May 2013) was an Italian businessman, clothing and resortwear designer, founder of the Italian fashion house Missoni and an Olympic hurdler who competed in the 1948 Summer Olympics. Along with his wife Rosita, he was part of the group of designers who launched Italian ready-to-wear in the 1950s, thereby ensuring the global success of Italian fashion."
     },
     {
       "id": "05-09-2012-2cb5436c",
@@ -332,7 +352,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Sir Geoffrey Arama Henry (16 November 1940 – 9 May 2012) was a Cook Island politician who was twice the Prime Minister of the Cook Islands. He was leader of the Cook Islands Party (CIP) from 1979 to 2006."
     },
     {
       "id": "05-09-2004-03e9d0c0",
@@ -353,7 +375,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Akhmat-Khadzhi Abdulkhamidovich Kadyrov (23 August 1951 – 9 May 2004) was a Chechen politician and revolutionary who served as Chief Mufti of the Chechen Republic of Ichkeria in the 1990s during and after the First Chechen War. At the outbreak of the Second Chechen War, he switched sides, offering his service to the Russian government, and later became the President of the Chechen Republic from 5 October 2003, having acted as head of administration from July 2000.\n\nOn 9 May 2004, he was assassinated by Chechen Islamists in Grozny, by a bomb blast during a Victory Day memorial parade. His son, Ramzan Kadyrov, who led his father's militia, became his successor in March 2007 as the President of the Chechen Republic."
     },
     {
       "id": "05-09-2003-e5530a72",
@@ -374,7 +398,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Russell Billiu Long (November 3, 1918 – May 9, 2003) was an American Democratic politician and United States senator from Louisiana from 1948 until 1987. The chairman of the Senate Finance Committee from 1966 to 1981, Long was instrumental in the implementation of President Lyndon Johnson's Great Society and War on Poverty programs. Long also served as Assistant Majority Leader (Senate Majority Whip) from 1965 to 1969, he was referred to as the 'Father of the Earned Income Tax Credit'.\n\nThe son of Senators Huey Long and Rose McConnell Long, Russell Long served during the administrations of eight US presidents, from Truman to Reagan. Long quietly wielded enormous power in the Senate and shaped some of the most significant tax legislation of the twentieth century.\n\nAs chairman of the Senate Finance Committee, Long held jurisdiction over 100 percent of all federal revenue and 40 percent of all government spending, including Social Security, Medicare, Medicaid, unemployment insurance, welfare and food assistance programs, foreign trade, and tariffs. In 1980 he was voted the most effective chairman and most effective debater by his colleagues in a U.S. News & World Report survey. In a 1982 survey, Long was voted the most influential Democrat by his Senate colleagues. The Wall Street Journal once called him \"the fourth branch of government.\""
     },
     {
       "id": "05-09-2002-79adaee4",
@@ -395,7 +421,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "From 2 April to 10 May 2002, the Church of the Nativity in Bethlehem in the West Bank was besieged by the Israel Defense Forces (IDF), targeting suspected Palestinian militants who had taken shelter in the church.\n\nAs part of Operation Defensive Shield, the IDF occupied Bethlehem and attempted to capture suspected Palestinian militants. Dozens of them fled into the Church of the Nativity and sought refuge. IDF surrounded the site and besieged the suspected militants and non-militants at the site, which included approximately 200 monks resident in the church and other Palestinians who had arrived at the site for other reasons. The Franciscan Order maintained no hostages were held, while Israeli sources claimed the monks and others were being held hostage by gunmen.\n\nAfter 39 days, an agreement was reached, according to which the militants turned themselves in to Israel and were exiled to Europe and the Gaza Strip."
     },
     {
       "id": "05-09-2001-c784df05",
@@ -416,7 +444,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Ghana, officially the Republic of Ghana, is a country in West Africa. It is situated with the Gulf of Guinea and the Atlantic Ocean to the south, and shares borders with Ivory Coast to the west, Burkina Faso to the north, and Togo to the east. Ghana covers an area of 239,567 km2 (92,497 sq mi), spanning various ecologies, from coastal savannas to tropical rainforests. With over 35 million inhabitants, Ghana is the thirteenth-most populous country in Africa, and the second-most populous country in West Africa. The capital and most populous city is Accra.\n\nThe earliest kingdoms to emerge in Ghana were Bonoman in the south and the Kingdom of Dagbon in the north, with Bonoman existing in the area during the 11th century. The Asante Empire and other Akan kingdoms in the south emerged over the centuries. Beginning in the 15th century, the Portuguese Empire, followed by other European powers, contested the area for trading rights, until the British ultimately established control of the coast by the 19th century. Following more than a century of colonial resistance, the later borders of the country took shape, encompassing four separate British colonial territories: Gold Coast, Ashanti, the Northern Territories, and British Togoland. These were unified as an independent dominion within the Commonwealth of Nations."
     },
     {
       "id": "05-09-1999-fc71848b",
@@ -437,7 +467,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "The Mother's Day bus crash occurred on May 9, 1999, on Interstate 610 (I-610) in New Orleans, Louisiana, United States, when a charter bus carrying 43 passengers veered off the roadway and collided with a dirt embankment. Of the 44 people on the bus (including the driver), there were 22 fatalities in the crash.\n\nThe National Transportation Safety Board determined that the driver experienced a medical incapacitation resulting from severe, undiagnosed heart and kidney conditions. Investigators further identified that the medical certification process failed to detect these life-threatening conditions or remove the driver from service. Contributing factors included driver fatigue, as well as the presence of marijuana and a sedating antihistamine in the driver's system at the time of the crash.\n\nThe incident remains the deadliest bus crash in Louisiana history and ranks among the most severe commercial motor vehicle disasters in modern United States history."
     },
     {
       "id": "05-09-1992-6644e078",
@@ -458,7 +490,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Armenia, officially the Republic of Armenia, is a landlocked country in the Armenian highlands of West Asia. It is a part of the Caucasus region and is bordered by Turkey to the west, Georgia to the north, Azerbaijan to the east, and Iran and the Azerbaijani exclave of Nakhchivan to the south. Yerevan is the capital, largest city and financial center.\n\nThe Armenian highlands have been home to the Hayasa-Azzi, Shupria, and Nairi peoples. By at least 600 BC, an archaic form of Proto-Armenian, an Indo-European language, had diffused into the Armenian highlands. The first Armenian state of Urartu was established in 860 BC, and by the 6th century BC it was replaced by the Satrapy of Armenia. The Kingdom of Armenia reached its height under Tigranes the Great in the 1st century BC and in AD 301 became the first state in the world to adopt Christianity as its official religion. Armenia still recognises the Armenian Apostolic Church, the world's oldest national church, as the country's primary religious establishment. The ancient Armenian kingdom was split between the Byzantine and Sasanian Empires around the early 5th century. Under the Bagratuni dynasty, the Bagratid Kingdom of Armenia was restored in the 9th century before falling in 1045."
     },
     {
       "id": "05-09-1988-c126d8ae",
@@ -479,7 +513,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Parliament House is the meeting place of the Parliament of Australia, the legislative branch of Australia's federal tier of government. The building also houses the core of the executive (the Australian Government), containing the cabinet room and offices of the prime minister and other federal ministers.\n\nLocated in Canberra, Parliament House is situated at the southern apex of the National Triangle atop and beneath Capital Hill at the intersection of Commonwealth, Adelaide, Canberra and Kings Avenues, and enclosed by the State Circle.\n\nParliament House was designed by Mitchell/Giurgola & Thorp Architects and constructed by a joint venture comprising Concrete Constructions and John Holland. The building replaced Old Parliament House, where the Federal Parliament sat from 1927 until 1988, when members and their staff moved \"up the hill\" to the so-named New Parliament House. The current Parliament House was officially opened on 9 May 1988 by Elizabeth II, Queen of Australia. It cost more than $1.1 billion (equivalent to about $2.6 billion in 2022) to build."
     },
     {
       "id": "05-09-1987-9f0e65ff",
@@ -495,7 +531,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "LOT Polish Airlines Flight 5055 was a scheduled international passenger flight from Warsaw to New York City. In the late-morning hours of 9 May 1987, the Ilyushin Il-62 operating the flight crashed in the Kabaty Woods nature reserve on the outskirts of Warsaw around 54 minutes after departure. All 183 passengers and crew on board were killed in the crash, making it the deadliest accident involving an Ilyushin Il-62, and the deadliest aviation disaster in Polish history.\n\nThe accident was determined to have been caused by the disintegration of an engine shaft due to faulty bearings. This led to a catastrophic failure of the two left engines and then an onboard fire, both of which eventually destroyed all flight-control systems."
     },
     {
       "id": "05-09-1980-a4f3b830",
@@ -516,7 +554,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98
     },
     {
       "id": "05-09-1980-d4050a27",
@@ -537,7 +576,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Norco is a city in the Inland Empire region of northwestern Riverside County, California, United States. Located roughly 40 miles (64 km) inland from the Pacific Ocean, Norco is known as \"Horsetown, USA\" and prides itself on being a \"horse community\". The area is dotted with corrals, farms, hitching posts, ranches, riding trails, and tack-and-feed supply stores; there are also city ordinances in-place requiring new construction to have a \"traditional, rustic ... Western flavor\".\n\nAs of the 2020 census, the city population was 26,316, down from 27,063 at the 2010 census."
     },
     {
       "id": "05-09-1979-1c86e531",
@@ -558,7 +599,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Iranian Jews, also known as Persian Jews, constitute one of the oldest communities of the Jewish diaspora. Dating back to the biblical era, they originate from the Jews who arrived in Iran as Babylonian captives. Books of the Hebrew Bible (i.e., Esther, Isaiah, Daniel, Ezra, and Nehemiah) bring together an extensive narrative shedding light on contemporary Jewish life experiences in ancient Iran; there has been a continuous Jewish presence in Iran since at least the time of Cyrus the Great (the 6th century BCE), who led the Achaemenid army's conquest of the Neo-Babylonian Empire and subsequently freed the Judahites from the Babylonian captivity.\n\nAfter 1979, Jewish emigration from Iran increased dramatically in light of the country's Islamic Revolution and fall of Mohammad Reza Pahlavi, the last Shah of Iran. Today, the vast majority of Iranian Jews reside in Israel and the United States."
     },
     {
       "id": "05-09-1979-22db19da",
@@ -579,7 +622,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Cyrus Stephen Eaton Sr. (December 27, 1883 – May 9, 1979) was a Canadian-American investment banker, businessman and philanthropist, with a career that spanned 70 years.\n\nFor decades Eaton was one of the most powerful financiers in the American Midwest, and he was a colourful and often-controversial figure. He was chiefly known for his longevity in business, for his opposition to the dominance of eastern financiers in the America of his day, for his occasionally ruthless financial manipulations, for his passion for world peace and for his outspoken criticism of United States Cold War policy. He funded and helped organize the first Pugwash Conferences on World Peace, in 1957. He wrote numerous articles and essays on political and economic subjects—\"Investment Banking: Competition or Decadence?\", \"Rationalism Versus Rockefeller\", and \"A Capitalist Looks at Labour\" being some of the best known."
     },
     {
       "id": "05-09-1978-d1a7dbfc",
@@ -600,7 +645,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Aldo Moro (23 September 1916 – 9 May 1978) was an Italian statesman and prominent member of Christian Democracy (DC) and its centre-left wing. He served as prime minister of Italy for five terms from December 1963 to June 1968 and from November 1974 to July 1976.\n\nMoro served as Italian Minister of Foreign Affairs from May 1969 to July 1972 and again from July 1973 to November 1974. During his ministry, he implemented a pro-Arab policy. He was Italy's Minister of Justice and of Public Education during the 1950s. From March 1959 until January 1964, he served as secretary of the DC. On 16 March 1978, he was kidnapped by the far-left terrorist group Red Brigades; he was killed after 55 days of captivity.\n\nMoro was one of Italy's longest-serving post-war prime ministers, leading the country for more than six years. Moro implemented a series of social and economic reforms that modernized the country. Due to his accommodation with the Italian Communist Party leader Enrico Berlinguer, known as the Historic Compromise, Moro is widely considered to be one of the most prominent fathers of the modern Italian centre-left."
     },
     {
       "id": "05-09-1976-742a9f8a",
@@ -616,7 +663,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Ulrike Marie Meinhof (7 October 1934 – 9 May 1976) was a German left-wing militant, journalist, author and founding member of the Red Army Faction (RAF) in West Germany, commonly referred to in the press as the \"Baader-Meinhof gang\". She is the reputed author of The Urban Guerilla Concept (1971). The manifesto acknowledges the RAF's \"roots in the history of the student movement\"; condemns \"reformism\" as \"a brake on the anti-capitalist struggle\"; and invokes Mao Zedong to define \"armed struggle\" as \"the highest form of Marxism-Leninism\".\n\nMeinhof, who took part in the RAF's \"May Offensive\" in 1972, was arrested that June and spent the rest of her life in custody, largely isolated from outside contact. In November 1974, she was sentenced to 8 years in prison for complicity in a near-fatal shooting in what had been her first RAF operation, the successful jailbreak of Andreas Baader in 1970.\n\nFrom 1975, with Baader and two other RAF leaders, Gudrun Ensslin and Jan-Carl Raspe, she stood trial on further charges of murder and attempted murder. Before the end of the trial, she was found hanged in her cell in the Stammheim Prison. The official finding of suicide sparked controversy, with her sister, Wienke Zitzlaff, stating that Meinhof had told her only days before her death: \"You can stand up and fight only while you are alive."
     },
     {
       "id": "05-09-1974-6ea06696",
@@ -637,7 +686,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Watergate scandal, also simply called Watergate, was a political scandal in the United States involving the administration of President Richard Nixon. On June 17, 1972, operatives associated with Nixon's 1972 re-election campaign were caught burglarizing and planting listening devices in the Democratic National Committee headquarters at Washington, D.C.'s Watergate complex. Nixon's efforts to conceal his administration's involvement led to an impeachment process and ultimately to his resignation in August 1974.\n\nEmerging from the White House's efforts to stop leaks, the break-in was an implementation of Operation Gemstone, enacted by mostly Cuban burglars led by former intelligence agents E. Howard Hunt and G. Gordon Liddy. After the arrests, investigators and reporters like The Washington Post's Bob Woodward and Carl Bernstein—guided by the source \"Deep Throat\"—exposed a White House political espionage program illegally funded by donor contributions. Nixon denied involvement but his administration destroyed evidence, obstructed investigators, and bribed the burglars. This cover-up initially worked, helping Nixon win a landslide re-election, until revelations from the burglars' 1973 trial led to a Senate investigation.\n\nMounting pressure led Attorney General Elliot Richardson to appoint Archibald Cox as Watergate special prosecutor."
     },
     {
       "id": "05-09-1969-e9d09ad9",
@@ -658,7 +709,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Carlos Lamarca (October 27, 1937 – September 17, 1971) was a Brazilian Army Captain who deserted to join the armed struggle against the Brazilian military dictatorship. He was part of the Popular Revolutionary Vanguard (Vanguarda Popular Revolucionária – VPR) and became, along with Carlos Marighella, one of the leaders of the armed struggle. Such groups were armed chiefly for self-protection from the right-wing dictatorship that unleashed state terrorism against any who opposed their regime, including students, the clergy, and the children of those who called for democracy. The kidnappings by a few armed groups were conducted to free comrades suffering extremely brutal torture in Brazil's prisons."
     },
     {
       "id": "05-09-1968-ce3c0b97",
@@ -674,7 +727,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Ruth Maria Kelly (born 9 May 1968) is a Northern Irish lobbyist and former politician and government minister currently serving as the chair of Water UK, the trade association representing all of the water and wastewater companies of the United Kingdom.\n\nShe was previously a British Labour Party politician who served as the Member of Parliament (MP) for Bolton West from 1997 to 2010. During her time in post, she served in Tony Blair and Gordon Brown's governments as the Secretary of State for Transport, Secretary of State for Communities and Local Government, Minister for Women and Equality and Secretary of State for Education and Skills."
     },
     {
       "id": "05-09-1968-b0b61abf",
@@ -690,7 +745,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Harold Lincoln Gray (January 20, 1894 – May 9, 1968) was an American cartoonist, best known as the creator of the newspaper comic strip Little Orphan Annie."
     },
     {
       "id": "05-09-1965-07051b10",
@@ -711,7 +768,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Leopold Figl (2 October 1902 – 9 May 1965) was an Austrian politician of the Austrian People's Party (ÖVP) and the first Chancellor after World War II. As foreign minister, he subsequently took part in the negotiations on the Austrian State Treaty, which he signed in 1955."
     },
     {
       "id": "05-09-1960-871bdb49",
@@ -732,7 +791,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The Food and Drug Administration (FDA) is a federal agency of the United States Department of Health and Human Services (HHS). The FDA is responsible for protecting and promoting public health through the control and supervision of food safety, tobacco products, caffeine products, dietary supplements, prescription and over-the-counter pharmaceutical drugs (medications), vaccines, biopharmaceuticals, blood transfusions, medical devices, electromagnetic radiation emitting devices (ERED), cosmetics, animal foods & feed, and veterinary products.\n\nThe FDA's primary focus is enforcing the Federal Food, Drug, and Cosmetic Act (FD&C). However, the agency also enforces other laws, notably Section 361 of the Public Health Service Act as well as associated regulations. Much of this regulatory-enforcement work is not directly related to food or drugs but involves other regulated products like lasers, cellular phones, and condoms. In addition, the FDA uses its authority to mitigate diseases in a variety of contexts, from household pets to human sperm for use in assisted reproduction.\n\nThe FDA is led by the commissioner of food and drugs, who is appointed by the president with the advice and consent of the Senate. The commissioner reports to the secretary of health and human services. Marty Makary is the current commissioner."
     },
     {
       "id": "05-09-1958-53a07525",
@@ -753,7 +814,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Charles Raymond Russell (May 9, 1952 – July 22, 2026) was an American film director, screenwriter and producer. He was best known for directing the films A Nightmare on Elm Street 3: Dream Warriors (1987), The Blob (1988), The Mask (1994), Eraser (1996), and The Scorpion King (2002)."
     },
     {
       "id": "05-09-1955-b91b1719",
@@ -774,7 +837,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "05-09-1951-13831975",
@@ -795,7 +860,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Joy Harjo (HAR-joh; born May 9, 1951) is an American poet, musician, playwright, and author. She served as the 23rd United States poet laureate from 2019 to 2022, the first Native American to hold that honor. She was also only the second Poet Laureate Consultant in Poetry to have served three terms (after Robert Pinsky).\n\nHarjo is a seventh-generation descendant of Monahwee (also known as Menawa) of the Muscogee people. Additionally, Harjo is a citizen of the Muscogee Nation (Este Mvskokvlke) and belongs to Oce Vpofv (Hickory Ground). She is a major figure in the second wave of the Native American literary renaissance of the late 20th century. She studied at the Institute of American Indian Arts, completed her undergraduate degree at University of New Mexico in 1976, and earned an MFA degree at the University of Iowa in its creative writing program.\n\nHarjo is the author of twelve books of poetry, including her most recent, Cloud Runner (2026), Weaving Sundown in a Scarlet Light, which won the Yale Bollingen Prize, An American Sunrise, which won a 2020 Oklahoma Book Award, and Conflict Resolution for Holy Beings, which was shortlisted for the Griffin Prize and named a Notable Book of the Year by the American Library Association."
     },
     {
       "id": "05-09-1950-9cc01959",
@@ -816,7 +883,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Jean-Baptiste Nicolas Robert Schuman (29 June 1886 – 4 September 1963) was a Luxembourg-born French statesman. Schuman was a Christian democratic (Popular Republican Movement) political thinker and activist. Twice Prime Minister of France, a reformist Minister of Finance and a Foreign Minister, he was instrumental in building postwar European and trans-Atlantic institutions and was one of the founders of the European Communities, the Council of Europe and NATO. He was the one who proposed the Schuman Declaration, which established the European Coal and Steel Community, ultimately a predecessor of the European Union. The 1964–1965 academic year at the College of Europe was named in his honour. In 2021, Schuman was declared venerable by Pope Francis in recognition of his acting on Christian principles."
     },
     {
       "id": "05-09-1948-eaa77add",
@@ -837,7 +906,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Czechoslovakia (Czech: Československo) was a country in Central Europe. The country was bordered by Austria and Hungary to the south, Germany to the west and northwest, Poland to the northeast, and Soviet Union to its southeast. To the southeast Czechoslovakia had a hilly and mostly mountainous landscape that covered an area of 127,906 square kilometers (49,385 sq mi) with a mostly temperate continental and oceanic climate. The capital and largest city was Prague; other major cities and urban areas include Brno, Ostrava, Plzeň, Liberec, Bratislava and Košice.\n\nChampioned by nationalists and first presidents Tomáš Masaryk and Edvard Beneš, Czechoslovakia declared independence in 1918 amid the dissolution of Austria-Hungary and had its sovereignty affirmed in the Treaty of Saint-Germain-en-Laye. Following the Munich Agreement in 1938, the Sudetenland was annexed by Nazi Germany while the Second Czechoslovak Republic was formed as a client state. In 1939, the German Protectorate of Bohemia and Moravia was proclaimed while the Slovak Republic was administered separately and Carpathian Ruthenia was annexed by Hungary. Although the state thus ceased to exist, following the outbreak of World War II, Beneš formed a government-in-exile that was recognised by the Allies."
     },
     {
       "id": "05-09-1946-d0e1f420",
@@ -858,7 +929,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Victor Emmanuel III (Italian: Vittorio Emanuele Ferdinando Maria Gennaro di Savoia; 11 November 1869 – 28 December 1947) was King of Italy from 29 July 1900 until his abdication on 9 May 1946. A member of the House of Savoy, he was also King-Emperor of Italian East Africa from 1936 to 1941 following the Second Italo-Ethiopian War and King of the Albanians from 1939 to 1943 following the Italian invasion of Albania. During his reign of nearly 46 years, which began after the assassination of his father Umberto I, the Kingdom of Italy became involved in World War I and in World War II. His reign also encompassed the birth, rise, and fall of the Fascist regime.\n\nThe first fourteen years of Victor Emmanuel's reign were dominated by prime minister Giovanni Giolitti, who focused on industrialization and passed several democratic reforms, such as the introduction of universal male suffrage. In foreign policy, Giolitti's Italy distanced itself from the fellow members of the Triple Alliance (the German Empire and Austria-Hungary) and colonized Libya following the Italo-Turkish War. Giolitti was succeeded by Antonio Salandra, Paolo Boselli, and Vittorio Emanuele Orlando."
     },
     {
       "id": "05-09-1945-66d73806",
@@ -879,7 +952,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "05-09-1943-650d5d34",
@@ -900,7 +975,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Colin Trevor Pillinger, (9 May 1943 – 7 May 2014) was an English planetary scientist. He was a founding member of the Planetary and Space Sciences Research Institute at The Open University in Milton Keynes; he was also the principal investigator for the British Beagle 2 Mars lander project, and worked on a group of Martian meteorites."
     },
     {
       "id": "05-09-1943-9348d1a4",
@@ -921,7 +998,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Sir John Vincent Cable (born 9 May 1943) is a British politician who was Leader of the Liberal Democrats from 2017 to 2019. He was Member of Parliament (MP) for Twickenham from 1997 to 2015 and from 2017 to 2019. He also served in the Cabinet as Secretary of State for Business, Innovation and Skills and President of the Board of Trade from 2010 to 2015.\n\nCable studied natural science and economics at Cambridge, and after graduation was an Overseas Development Institute (ODI) Fellow working as a finance officer in the Kenya Treasury under President Jomo Kenyatta. He then lectured in economics at Glasgow University and obtained a PhD studying part-time. He worked in the Diplomatic Service; directed research at the ODI; was a Special Adviser to the Commonwealth Secretary-General; headed the international economics programme at Chatham House; and worked for Shell Group Planning, becoming Chief Economist.\n\nPolitically, Cable was initially active in the Labour Party and served as a Glasgow City councillor in the early 1970s. He later served as special adviser to then-Trade Secretary John Smith. In 1982, he defected to the newly formed Social Democratic Party, which later merged with the Liberal Party to become the Liberal Democrats. After standing unsuccessfully for Parliament four times in Glasgow, York (twice) and Twickenham, he was elected for Twickenham in 1997."
     },
     {
       "id": "05-09-1942-018e9513",
@@ -942,7 +1021,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "The Holocaust saw the systematic mass murder of Jews in the Reichskommissariat Ukraine, the General Government, the Crimean General Government and some areas which were located to the east of Reichskommissariat Ukraine (all of those areas were under the military control of Nazi Germany), in the Transnistria Governorate and Bessarabia, Northern Bukovina and the Hertsa region (all of those areas were then part of Romania, with the latter three areas being re-annexed) and Carpathian Ruthenia (then part of Hungary) during World War II. The listed areas are currently parts of Ukraine (except modern-day Transnistria).\n\nBefore the German invasion of the Soviet Union in June 1941, Ukraine was home to one of Europe's largest Jewish populations. During the Holocaust, at least 1.5 million Jews were murdered within the borders of present-day Ukraine. Most were shot near their homes by German forces and local collaborators rather than deported to extermination camps. The chances of survival varied depending on which occupying authority controlled an area and whether residents had been able to evacuate before the German advance.\n\nBetween 1941 and 1945, between 850,000 and 1,600,000 Jews were killed in Ukraine, which included assistance of local collaborators."
     },
     {
       "id": "05-09-1942-35a17bb1",
@@ -963,7 +1044,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "John David Ashcroft (born May 9, 1942) is an American lawyer, lobbyist, and former politician who served as the 79th United States attorney general under President George W. Bush from 2001 to 2005. A Republican from Missouri, Ashcroft represented the state in the United States Senate from 1995 to 2001, and held statewide office as the 29th auditor (1973–1975), 38th attorney general (1976–1985), and 50th governor of Missouri (1985–1993). He later founded The Ashcroft Group, a Washington D.C. lobbying firm.\n\nAshcroft graduated from Hillcrest High School in 1960 before receiving a Bachelor of Arts from Yale College and a J.D. from the University of Chicago Law School. After unsuccessfully running for the U.S. House of Representatives, he was appointed Missouri State Auditor in 1973, before being defeated for re-election in 1974. He then served two consecutive terms as Missouri Attorney General and as Missouri Governor (a historical first for a Republican candidate in the state). He is the only Republican to serve two full consecutive terms as governor to date. He also served one term as a U.S. Senator from Missouri until losing a race for a second term in 2000. Ashcroft had early appointments in Missouri state government, and was mentored by John Danforth. He has written several books about politics and ethics."
     },
     {
       "id": "05-09-1941-ab8fc071",
@@ -984,7 +1067,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "05-09-1936-4984197e",
@@ -1005,7 +1090,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Ethiopian Empire, historically known as Abyssinia or simply Ethiopia, was a country that encompassed the present-day territories of Ethiopia and Eritrea. It existed from the establishment of the Solomonic dynasty by Yekuno Amlak around 1270 until the 1974 coup d'état by the Derg, which ended the reign of the final Emperor, Haile Selassie. In the late 19th century, under Emperor Menelik II, the empire expanded significantly to the south, and in 1952, Eritrea was federated under Selassie's rule. Despite being surrounded by hostile forces throughout much of its history, the empire maintained a kingdom centered on its ancient Christian heritage.\n\nFounded in 1270 by Yekuno Amlak, who claimed to descend from the last Aksumite king and ultimately King Solomon and the Queen of Sheba, it replaced the Agaw kingdom of the Zagwe. While initially a rather small and politically unstable entity, the Empire managed to expand significantly under the crusades of Amda Seyon I (1314–1344) and Dawit I (1382–1413), temporarily becoming the dominant force in the Horn of Africa. The Ethiopian Empire would reach its peak during the long reign of Emperor Zara Yaqob (1434–1468)."
     },
     {
       "id": "05-09-1931-5dd68222",
@@ -1026,7 +1113,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Albert Abraham Michelson (December 19, 1852 – May 9, 1931) was an American experimental physicist known for his work on measuring the speed of light and especially for the Michelson–Morley experiment. In 1907, he received the Nobel Prize in Physics, becoming the first American to win the Nobel Prize in a science. He was the founder and the first head of the physics departments of the Case School of Applied Science and the University of Chicago."
     },
     {
       "id": "05-09-1927-e41941bc",
@@ -1047,7 +1136,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Old Parliament House, formerly known as the Provisional Parliament House, was the seat of the Parliament of Australia from 1927 to 1988. The building began operation on 9 May 1927 after Parliament's relocation from Melbourne to the new capital, Canberra. In 1988, the Commonwealth Parliament transferred to the new Parliament House on Capital Hill. Since 2009, Old Parliament House has become a museum about the building and Australian democracy more broadly, named the Museum of Australian Democracy at Old Parliament House (MoAD). It also serves as a venue for temporary exhibitions, lectures, functions and conferences.\n\nOld Parliament House is, looking across Lake Burley Griffin, situated in front of Parliament House and in line with the Australian War Memorial. It was designed by John Smith Murdoch and a team of assistants from the Department of Works and Railways and was intended to be neither temporary nor permanent—only to be a \"provisional\" building that would serve the needs of Parliament for a maximum of 50 years. The design extended from the building itself to include its gardens, décor and furnishings. The building is in the Simplified or \"Stripped\" Classical Style, commonly used for Australian government buildings constructed in Canberra during the 1920s and 1930s."
     },
     {
       "id": "05-09-1927-1af6f949",
@@ -1068,7 +1159,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Manfred Eigen (9 May 1927 – 6 February 2019) was a German biophysical chemist who won the 1967 Nobel Prize in Chemistry for work on measuring fast chemical reactions.\n\nEigen's research helped solve major problems in physical chemistry and aided in the understanding of chemical processes that occur in living organisms.\n\nIn later years, he explored the biochemical roots of life and evolution. He worked to install a multidisciplinary program at the Max Planck Institute to study the underpinnings of life at the molecular level. His work was hailed for creating a new scientific and technological discipline: evolutionary biotechnology."
     },
     {
       "id": "05-09-1926-d6f4f7d2",
@@ -1089,7 +1182,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Richard Evelyn Byrd Jr. (October 25, 1888 – March 11, 1957) was an American naval officer, and pioneering aviator, polar explorer, and organizer of polar logistics. Aircraft flights in which he served as a navigator and expedition leader crossed the Atlantic Ocean, a segment of the Arctic Ocean, and a segment of the Antarctic Plateau. He is also known for discovering Mount Sidley, the largest dormant volcano in Antarctica.\n\nByrd claimed to be the first to reach both the North and South Poles by air. However, there is some controversy as to whether he was actually the first person to reach the North Pole. It is generally believed that the distance he claimed to have flown was longer than the possible fuel range of his airplane.\n\nHe was a recipient of the Medal of Honor, the United States Armed Forces' highest military decoration, and the Navy Cross, the second highest honor for valor given by the U.S. Navy."
     },
     {
       "id": "05-09-1921-1ddec024",
@@ -1110,7 +1205,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Daniel Joseph Berrigan (May 9, 1921 – April 30, 2016) was an American Jesuit priest, anti-war activist, Christian pacifist, playwright, poet, and author.\n\nBerrigan's protests against the Vietnam War earned him both scorn and admiration, especially regarding his association with the Catonsville Nine. He was arrested multiple times and sentenced to prison for destruction of government property, and was listed on the Federal Bureau of Investigation's \"most wanted list\" after flight to avoid imprisonment (the first-ever priest on the list).\n\nFor the rest of his life, Berrigan remained one of the United States' leading anti-war activists. In 1980, he co-founded the Plowshares movement, an anti-nuclear protest group, that put him back into the national spotlight. Berrigan was an author of some 50 books, a teacher, and a university educator."
     },
     {
       "id": "05-09-1920-e2c8150f",
@@ -1131,7 +1228,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Polish–Soviet War (14 February 1919 – 18 March 1921) was fought primarily between the Second Polish Republic and the Russian Soviet Federative Socialist Republic, following World War I and the Russian Revolution.\n\nAfter the collapse of the Central Powers and the Armistice of 11 November 1918, Vladimir Lenin's Soviet Russia annulled the Treaty of Brest-Litovsk and moved forces westward to reclaim the Ober Ost regions abandoned by the Germans. Lenin viewed the newly independent Poland as a critical route for spreading communist revolutions into Europe. Meanwhile, Polish leaders, including Józef Piłsudski, aimed to restore Poland's pre-1772 borders and secure the country's position in the region. Throughout 1919, Polish forces occupied much of present-day Lithuania and Belarus, emerging victorious in the Polish–Ukrainian War. However, Soviet forces regained strength after their victories in the Russian Civil War, and Symon Petliura, leader of the Ukrainian People's Republic, was forced to ally with Piłsudski in 1920 to resist the advancing Bolsheviks.\n\nIn April 1920, Piłsudski launched the Kiev offensive with the goal of securing favorable borders for Poland. On 7 May, Polish and allied Ukrainian forces captured Kiev, though Soviet armies in the area were not decisively defeated."
     },
     {
       "id": "05-09-1918-24138b27",
@@ -1152,7 +1251,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "05-09-1915-472edb8f",
@@ -1173,7 +1274,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "05-09-1914-a92ec0f7",
@@ -1194,7 +1297,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Carlo Maria Giulini (9 May 1914 – 14 June 2005) was an Italian conductor.\n\nFrom the age of five, when he began to play the violin, Giulini's musical education was expanded when he began to study at Italy's foremost conservatory, the Conservatorio Santa Cecilia in Rome at the age of 16. Initially, he studied the viola and conducting; then, following an audition, he won a place in the Orchestra dell'Accademia Nazionale di Santa Cecilia.\n\nAlthough he won a conducting competition two years later, he was unable to take advantage of the prize, which was the opportunity to conduct, because he was forced to join the army during World War II despite being a pacifist. As the war was ending, he hid until the liberation to avoid continuing to fight alongside the Germans. While in hiding, he married his girlfriend, Marcella, and they remained together until her death in 1995. Together, they had three children."
     },
     {
       "id": "05-09-1914-f947df92",
@@ -1215,7 +1320,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Clarence Eugene \"Hank\" Snow (May 9, 1914 – December 20, 1999) was a Canadian-American country music guitarist, singer, and songwriter. He recorded 140 albums and charted more than 85 singles on the Billboard country charts between 1950 and 1980. Snow had success on country music record charts with his songs including: \"I'm Moving On\", \"The Golden Rocket\", \"The Rhumba Boogie\", \"I Don't Hurt Anymore\", \"Let Me Go, Lover!\", \"I've Been Everywhere\", and \"Hello Love\".\n\nHank Snow wrote songs about a wide range of topics, including joy, freedom, travel, anguish, and love. His work was often inspired by his personal experiences, such as his childhood in a small town in rural Nova Scotia. He experienced extreme poverty, abuse, and physically punishing labor during the Great Depression. His mother encouraged him to pursue his dream of becoming an entertainer like his idol, country star Jimmie Rodgers.\n\nSnow received various music awards and is a member of the Country Music Hall of Fame, the Canadian Country Music Hall of Fame, and the Canadian Music Hall of Fame. The Hank Snow Home Town Museum in Liverpool, Nova Scotia, is dedicated to his life and work."
     },
     {
       "id": "05-09-1901-7063af63",
@@ -1236,7 +1343,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "The Parliament of Australia (officially the Parliament of the Commonwealth and also known as the Federal Parliament) is the federal legislature of Australia. It consists of three elements: the monarch of Australia (represented by the governor-general), the Senate (the upper house), and the House of Representatives (the lower house). The Parliament combines elements from the British Westminster system, in which the party or coalition with a majority in the lower house is entitled to form a government, and the United States Senate, which affords equal representation to each of the states, and scrutinises legislation before it can be signed into law.\n\nThe upper house, the Senate, consists of 76 members: 12 for each state, and two for each of the two self-governing territories. Senators are elected using the single transferable vote; as a result the chamber features a multitude of parties vying for legislative control. No party or coalition has held a majority in the Senate since 2007, and this usually necessitates negotiation with either the opposition or crossbench to pass legislation.\n\nThe lower house, the House of Representatives, consists of 150 members, each elected via full preferential voting from single-member electorates (also known as divisions or seats)."
     },
     {
       "id": "05-09-1895-b0019c84",
@@ -1257,7 +1366,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Lucian Blaga (9 May 1895 – 6 May 1961) was a Romanian philosopher, poet, playwright, poetry translator and novelist. He is one of the most important philosophers and poets of Romania, and a prominent philosopher of the interwar period in Eastern Europe who, due to the unfortunate circumstances surrounding his career, is barely known to the outside world."
     },
     {
       "id": "05-09-1894-4932174a",
@@ -1278,7 +1389,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Benjamin Graham (né Grossbaum; May 9, 1894 – September 21, 1976) was an English-American financial analyst, economist, accountant, investor and professor. He is widely known as the \"father of value investing\", and wrote two of the discipline's founding texts: Security Analysis (1934) with David Dodd, and The Intelligent Investor (1949). His investment philosophy stressed independent thinking, emotional detachment, and careful security analysis, emphasizing the importance of distinguishing the price of a stock from the value of its underlying business.\n\nAfter graduating from Columbia University at age 20, Graham started his career on Wall Street, eventually founding Graham–Newman Corp., a successful mutual fund. He also taught investing for many years at Columbia Business School, where one of his students was Warren Buffett. Graham later taught at the Anderson School of Management at the University of California, Los Angeles.\n\nGraham laid the groundwork for value investing at mutual funds, hedge funds, diversified holding companies, and other investment vehicles. He was the driving force behind the establishment of the profession of security analysis and the Chartered Financial Analyst designation. He also advocated the creation of index funds decades before they were introduced."
     },
     {
       "id": "05-09-1893-2caf36be",
@@ -1299,7 +1412,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "William Moulton Marston (May 9, 1893 – May 2, 1947), also known by the pen name Charles Moulton, was an American psychologist who, with his wife Elizabeth Holloway, invented an early prototype of the polygraph. He was also known as a self-help author and comic book writer who created the character Wonder Woman.\n\nTwo women, his wife Elizabeth Holloway Marston and their polyamorous partner, Olive Byrne, greatly influenced Wonder Woman's creation.\n\nHe was inducted into the Comic Book Hall of Fame in 2006."
     },
     {
       "id": "05-09-1892-99c97b87",
@@ -1320,7 +1435,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Zita of Bourbon-Parma (Zita Maria delle Grazie Adelgonda Micaela Raffaela Gabriella Giuseppina Antonia Luisa Agnese; 9 May 1892 – 14 March 1989) was the last Empress of Austria and Queen of Hungary, in addition to other titles. She ascended to these titles when her husband, Charles I, became the last monarch of Austria-Hungary. She was declared Servant of God by Pope Benedict XVI.\n\nBorn as the seventeenth child of the dispossessed Robert I, Duke of Parma, by his second wife, Infanta Maria Antonia of Portugal, Zita married Archduke Charles of Austria in 1911. Charles became heir presumptive to Emperor Franz Joseph I in 1914 after the assassination of his uncle Archduke Franz Ferdinand of Austria, and acceded to the throne in 1916 after the elderly emperor's death.\n\nAfter the end of World War I in 1918, the Habsburgs were deposed and the former empire became home to the states of Austria, Hungary, and Czechoslovakia, while other parts were annexed to or joined the Kingdom of the Serbs, Croats and Slovenes, Italy, Romania, and a reconstituted independent Poland. Charles and Zita left for exile in Switzerland and, after the failure of attempts to restore royal rule in Hungary, were subsequently removed from that country by the Allies to Madeira, where Charles died in 1922. After her husband's death, Zita and her son Otto served as symbols of unity for the exiled dynasty."
     },
     {
       "id": "05-09-1883-2e971f96",
@@ -1341,7 +1458,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "José Ortega y Gasset (9 May 1883 – 18 October 1955) was a Spanish philosopher and essayist. He worked during the first half of the 20th century while Spain oscillated between monarchy, republicanism and dictatorship. His philosophy has been characterized as a \"philosophy of life\" (Lebensphilosophie) that comprised \"a long-hidden beginning in a pragmatist metaphysics\" inspired by William James and with a general method from a realist phenomenology imitating Edmund Husserl, which served both his proto-existentialism (prior to Martin Heidegger's), and his realist historicism, which has been compared to both Wilhelm Dilthey and Benedetto Croce."
     },
     {
       "id": "05-09-1882-9f804862",
@@ -1362,7 +1481,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Henry John Kaiser (May 9, 1882 – August 24, 1967) was an American industrialist who became known for his shipbuilding and construction projects, then later for his involvement in fostering modern American health care. Prior to World War II, Kaiser was involved in the construction industry; his company was one of those that built the Hoover Dam. He established the Kaiser Shipyards, which built Liberty ships during World War II, after which he formed Kaiser Aluminum and Kaiser Steel. Kaiser organized Kaiser Permanente health care for his workers and their families. He led Kaiser-Frazer followed by Kaiser Motors, automobile companies known for the safety of their designs. Kaiser was involved in large construction projects such as civic centers and dams, and invested in real estate, later moving into television broadcasting with Kaiser Broadcasting."
     },
     {
       "id": "05-09-1877-4f35c07b",
@@ -1383,7 +1504,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Mihail Kogălniceanu (also known as Mihail Cogâlniceanu, Michel de Kogalnitchan; September 6, 1817 – July 1, 1891) was a Romanian liberal statesman, lawyer, historian and publicist; he became Prime Minister of Romania on October 11, 1863, after the 1859 union of the Danubian Principalities under Domnitor Alexandru Ioan Cuza, and later served as Foreign Minister under Carol I. He was several times Interior Minister under Cuza and Carol. A polymath, Kogălniceanu was one of the most influential Romanian intellectuals of his generation. Siding with the moderate liberal current for most of his lifetime, he began his political career as a collaborator of Prince Mihail Sturdza, while serving as head of the Iași Theater and issuing several publications together with the poet Vasile Alecsandri and the activist Ion Ghica. After editing the highly influential magazine Dacia Literară and serving as a professor at Academia Mihăileană, Kogălniceanu came into conflict with the authorities over his Romantic nationalist inaugural speech of 1843. He was the ideologue of the abortive 1848 Moldavian Revolution, authoring its main document, Dorințele partidei naționale din Moldova.\n\nFollowing the Crimean War (1853–1856), with Prince Grigore Alexandru Ghica, Kogălniceanu was responsible for drafting legislation to abolish Roma slavery."
     },
     {
       "id": "05-09-1873-19e423b6",
@@ -1404,7 +1527,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The Panic of 1873 was a financial crisis that triggered an economic depression in Europe and North America that lasted from 1873 to 1877, continuing until 1879 in France and Britain. In Britain, the panic started two decades of economic stagnation known as the \"Long Depression\" that weakened the country's economic leadership. In the United States, the period of economic stagnation was known as the \"Great Depression\" until the events of 1929 and the early 1930s set a new standard.\n\nThe Panic of 1873 and the subsequent depression had several underlying causes, of which economic historians debate the relative importance. American inflation, rampant speculative investments (overwhelmingly in railroads), the demonetization of silver in Germany and the United States, ripples from economic dislocation in Europe resulting from the Franco-Prussian War (1870–1871), and major property losses in the Great Chicago Fire (1871) and the Great Boston Fire (1872) all contributed to a massive strain on bank reserves, which in New York City plummeted from $50 million to $17 million between September and October 1873. The first symptoms of the crisis were financial failures in Vienna, the capital of Austria-Hungary, which spread to most of Europe and to North America by 1873."
     },
     {
       "id": "05-09-1873-09f89072",
@@ -1425,7 +1550,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Anton Joseph Cermak (May 9, 1873 – March 6, 1933) was an American politician who served as the 44th Mayor of Chicago from 1931 until he was fatally wounded in 1933 by Giuseppe Zangara, who was trying to assassinate President-elect Franklin D. Roosevelt.\n\nA 1994 survey of experts on Chicago politics assessed Cermak as one of the ten best mayors in the city's history."
     },
     {
       "id": "05-09-1866-98771cfe",
@@ -1446,7 +1573,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Gopal Krishna Gokhale was an Indian political leader and a social reformer during the Indian independence movement, and political guru of Indian freedom fighter Mahatma Gandhi. Gokhale was a senior leader of the Indian National Congress and the founder of the Servants of India Society. Through the Society as well as the Congress and other legislative bodies he served in, Gokhale campaigned for Indian self-rule and social reforms. He was the leader of the moderate faction of the Congress that advocated reforms by working with existing government institutions, and a major member of the Poona Association or the Poona Sarvajanik Sabha."
     },
     {
       "id": "05-09-1865-d3bf487a",
@@ -1467,7 +1596,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "05-09-1865-93deb7a1",
@@ -1488,7 +1619,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Andrew Johnson (December 29, 1808 – July 31, 1875) was the 17th president of the United States, serving from 1865 to 1869. The 16th vice president, he assumed the presidency following the assassination of Abraham Lincoln. Johnson was a War Democrat who ran with Lincoln on the National Union Party ticket in the 1864 presidential election, coming to office as the American Civil War concluded. Johnson favored quick restoration of the seceded states to the Union without protection for the newly freed people who were formerly enslaved, as well as pardoning ex-Confederates. This led to conflict with the Republican Party-dominated U.S. Congress, culminating in his impeachment by the House of Representatives in 1868. He was acquitted in the Senate by one vote.\n\nJohnson was born into poverty and never attended school. He was apprenticed as a tailor and worked in several frontier towns before settling in Greeneville, Tennessee, serving as an alderman and mayor before being elected to the Tennessee House of Representatives in 1835. After briefly serving in the Tennessee Senate, Johnson was elected to the U.S. House of Representatives in 1843, where he served five two-year terms. He was the governor of Tennessee for four years, and was elected by the legislature to the U.S. Senate in 1857."
     },
     {
       "id": "05-09-1864-06112066",
@@ -1509,7 +1642,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The Second Schleswig War or German-Danish War, also sometimes known as the Prusso-Danish War or Dano-Prussian War, was the second military conflict over the Schleswig–Holstein question of the 19th century. The war began on 1 February 1864, when Prussian and Austrian forces crossed the border into the Danish fief Schleswig. Denmark fought troops of the Kingdom of Prussia and the Austrian Empire representing the German Confederation.\n\nLike the First Schleswig War (1848–1852), it was fought for control of the duchies of Schleswig, Holstein, and Lauenburg. Succession disputes concerning the duchies arose when Frederick VII, King of Denmark died without an heir acceptable to the German Confederation. The war started after the passing of the November Constitution of 1863, which tied the Duchy of Schleswig more closely to the Danish kingdom, which was viewed by the German side as a violation of the London Protocol.\n\nThe war ended on 30 October 1864, with the Treaty of Vienna and Denmark's cession of the Duchies of Schleswig, Holstein and Saxe-Lauenburg to Prussia and Austria."
     },
     {
       "id": "05-09-1837-f77d39de",
@@ -1530,7 +1665,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Adam Opel (9 May 1837 – 8 September 1895) was a German entrepreneur who founded the company Adam Opel AG, then a manufacturer of bicycles and sewing machines."
     },
     {
       "id": "05-09-1836-9ac91366",
@@ -1551,7 +1688,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Ferdinand Monoyer (9 May 1836 – 11 July 1912) was a French ophthalmologist, known for introducing the dioptre in 1872.\n\nHe invented the Monoyer chart, used to test visual acuity. He inserted his name in the random letters of the chart. It appears when one reads vertically from bottom to top on each side."
     },
     {
       "id": "05-09-1823-127f6a47",
@@ -1572,7 +1711,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Sir Frederick Aloysius Weld (9 May 1823 – 20 July 1891), was an English-born New Zealand politician and colonial administrator of various British colonies and territories located in Oceania and Southeast Asia. He was the sixth Prime Minister of New Zealand, and later served as Governor of Western Australia, Governor of Tasmania, and Governor of the Straits Settlements."
     },
     {
       "id": "05-09-1801-7bedd051",
@@ -1593,7 +1734,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Sir Peter Hesketh-Fleetwood, 1st Baronet, (9 May 1801 – 12 April 1866) was an English landowner, developer and Member of Parliament who founded the town of Fleetwood, in Lancashire, England.\n\nBorn Peter Hesketh, he changed his name by Royal assent to Hesketh-Fleetwood, incorporating the name of his ancestors, and was later created Baronet Fleetwood. Predeceased by an older brother, he inherited estates in west Lancashire in 1824. Inspired by the transport developments of the early 19th century, he decided to bring the railway to the Lancashire coast and develop a holiday resort and port. He hired architect Decimus Burton to design his new town, which he named Fleetwood; construction began in 1836. Hesketh-Fleetwood was instrumental in the formation of the Preston and Wyre Railway Company and with his financial support, a railway line was built between Preston and Fleetwood which opened in 1840.\n\nHesketh-Fleetwood married twice and had several children, most of whom died in infancy. His new town flourished, but the expense of building it left him close to bankruptcy and forced him to sell most of his estates including Rossall Hall, which had been his family home. He left Lancashire and died in London, succeeded by his son Louis."
     },
     {
       "id": "05-09-1789-a394e3a9",
@@ -1614,7 +1757,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Lieutenant General Jean-Baptiste Vaquette de Gribeauval (15 September 1715 – 9 May 1789) was a French artillery officer and engineer who revolutionised the French cannon, creating a new production system that allowed for lighter, more uniform guns without sacrificing range.\n\nHis Gribeauval system superseded the de Vallière system. These guns proved essential to French military victories during the Napoleonic Wars. Gribeauval is credited as the earliest known advocate for the interchangeability of gun parts. He is thus one of the principal influences on the later development (over many decades by many people) of interchangeable manufacture."
     },
     {
       "id": "05-09-1761-c9334a69",
@@ -1635,7 +1780,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 1,
+      "extract": "The Exhibition of 1761 was the inaugural art exhibition staged by the Society of Artists of Great Britain (SAGB), a group of painters, architects and sculptors. The exhibition opened on 9 May 1761 and was held at Spring Gardens in Westminster, London."
     },
     {
       "id": "05-09-1747-6bc1eacb",
@@ -1656,7 +1803,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Field Marshal John Dalrymple, 2nd Earl of Stair, (20 July 1673 – 9 May 1747) was a British army officer and diplomat who served as the British ambassador to France from 1714 to 1720. He served in the Nine Years' War, War of the Spanish Succession and War of the Austrian Succession."
     },
     {
       "id": "05-09-1740-9861aeb5",
@@ -1677,7 +1826,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Giovanni Paisiello (or Paesiello; 9 May 1740 – 5 June 1816) was an Italian composer of the Classical era, and was the most popular opera composer of the late 1700s. His operatic style influenced Mozart and Rossini."
     },
     {
       "id": "05-09-1736-594f939b",
@@ -1698,7 +1849,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Diogo de Mendonça Corte-Real (17 June 1658 – 9 May 1736) was an accomplished Portuguese diplomat and statesman, and Secretary of State to King Peter II and John V."
     },
     {
       "id": "05-09-1726-942e5f2b",
@@ -1714,7 +1867,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "Margaret Clap (died c. 1726), better known as Mother Clap, ran a coffee house from 1724 to 1726 in Field Lane, Holborn, Middlesex, a short distance from the City of London. As well as running a molly house (an inn or tavern primarily frequented by homosexual men), she was heavily involved in the ensuing legal battles after her premises were raided and shut down. While not much is known about her life, she was an important part of the gay subculture of early 18th-century England. At the time sodomy in England was a crime under the Buggery Act 1533, punishable by a fine, imprisonment, or the death penalty. Despite this, particularly in larger cities, private homosexual activity took place. To service these actions there existed locations where men from all classes could find partners or just socialize, called molly houses, \"molly\" being slang for a gay man at the time. One of the most famous of these was Clap's molly house."
     },
     {
       "id": "05-09-1671-53796ce4",
@@ -1735,7 +1890,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Thomas Allen Blood (19 March 1618 – 24 August 1680) was an Anglo-Irish army officer and self-styled colonel best known for his attempt to steal the Crown Jewels of England from the Tower of London in 1671. Described in an American source as a \"noted bravo and desperado,\" he was also known for his attempt to kidnap and, later, to kill his enemy, the 1st Duke of Ormond."
     },
     {
       "id": "05-09-1662-44144207",
@@ -1756,7 +1913,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Punch and Judy is a traditional English puppet show featuring Mr Punch and his wife Judy. The performance consists of a sequence of short scenes, each depicting an interaction between two characters, most typically the anarchic Mr Punch and one other character who usually falls victim to the intentional violence of Punch's slapstick. First appearing in England in 1662, Punch and Judy was called by The Daily Telegraph \"a staple of the British seaside scene\". The various episodes of Punch comedy—often provoking shocked laughter—are dominated by the clowning of Mr Punch.\n\nThe show is performed by a single puppeteer inside the booth, known since Victorian times as a \"professor\" or \"punchman\", and assisted sometimes by a \"bottler\" who corrals the audience outside the booth, introduces the performance, and collects the money (\"the bottle\"). The bottler might also play accompanying music or sound effects on a drum or guitar, and engage in back chat with the puppets, sometimes repeating lines that may have been difficult for the audience to understand. In the Victorian era, the drum and pan pipes were the instruments of choice. Today, most professors work solo, since the need for a bottler became less important when street performing gave way to paid engagements at private parties or public events."
     },
     {
       "id": "05-09-1657-3995e198",
@@ -1777,7 +1936,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "William Bradford (c. 19 March 1590 – 9 May 1657) was an English Pilgrim Separatist and Governor of Plymouth Colony, originally from the West Riding of Yorkshire in Northern England. He moved to Leiden in the Dutch Republic in order to escape persecution from King James I of England, and then emigrated to the Plymouth Colony on the Mayflower in 1620. He was a signatory to the Mayflower Compact and went on to serve as Governor of Plymouth Colony intermittently for about 30 years between 1621 and 1657. He served as a commissioner of the United Colonies of New England on multiple occasions and served twice as president. His journal Of Plymouth Plantation covered the years from 1620 to 1646 in Plymouth."
     },
     {
       "id": "05-09-1645-d67de618",
@@ -1798,7 +1959,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The term Cavalier was first used to describe cavalrymen, and later by Roundheads as a term of abuse for the wealthier royalist supporters of Charles I of England and his son Charles II during the English Civil War, the Interregnum, and the Restoration (1642 – c. 1679). It was later adopted by the Royalists themselves. Although it referred originally to political and social attitudes and behaviour, of which clothing was a very small part, it has subsequently become strongly identified with the fashionable clothing of the court at the time. Prince Rupert, commander of much of Charles I's cavalry, is often considered to be an archetypal Cavalier."
     },
     {
       "id": "05-09-1594-a61771b7",
@@ -1819,7 +1982,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Louis Henry of Nassau-Dillenburg (9 May 1594 in Saarbrücken – 12 July 1662 in Dillenburg), was Count, and from 1654 Prince of Nassau-Dillenburg. During the Thirty Years' War, he was a senior officer. He climbed to the rank of Major General. Before 1635, he served on the Protestant side; after 1635, he served in the imperial army."
     },
     {
       "id": "05-09-1590-9d32129a",
@@ -1840,7 +2005,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Charles de Bourbon (22 September 1523 – 9 May 1590), known as the Cardinal de Bourbon, was a French noble and prelate. He was the Archbishop of Rouen from 1550 (as Charles I) and the Catholic Ligue candidate for King of France as Charles X from 1589.\n\nBorn the third son of Charles of Bourbon, Duke of Vendôme and Françoise d'Alençon he was destined for a career in the church. As a member of the House of Bourbon-Vendôme, he was a prince du sang. Already having secured several sees, he was made a cardinal by Pope Paul III in January 1548. In 1550 he received the office of Archbishop of Rouen making him the Primate of Normandy. The following year the promotion of Bourbon to Patriarch of the French church was threatened by King Henry II to secure concessions from the Pope. During the Italian Wars which resumed that year, Bourbon played a role by supporting Catherine de Medici's regency governments in France and briefly holding a lieutenant-generalship in Picardy. In 1557 the Pope appointed the Cardinals Bourbon, Lorraine and Châtillon as the leaders of an inquisition in France to root out heresy. The effectiveness of their inquisition would be obstructed by both the king and the Parlements and by July 1558 their appointments were voided by the Parlement of Paris."
     },
     {
       "id": "05-09-1555-6bb88adf",
@@ -1861,7 +2028,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Jerónima de la Asunción, O.S.C. (Spanish: Jerónima de la Asunción García Yánez y De La Fuente; 9 May 1555 – 22 October 1630) was a Spanish Catholic nun and abbess who founded the Real Monasterio de Santa Clara (Royal Monastery of Saint Clare) in Intramuros, Manila, Philippines.\n\nFor her efforts in establishing the first Catholic monastery in Manila and the Far East, the Vatican issued an apostolic decree for her beatification in 1734. This monastery was immortalized in the novel Noli Me Tángere, penned by the national hero, José Rizal."
     },
     {
       "id": "05-09-1540-186cd192",
@@ -1877,7 +2046,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Hernando de Alarcón (born c. 1500) was a Spanish explorer and navigator of the 16th century, noted for having led a 1540 expedition to the Colorado River Delta, during which he became one of the first Europeans to ascend the Colorado River from its mouth and became the first European to see Alta California.\n\nLittle is known about Alarcón's life outside of his exploits in New Spain. He was probably born in the town of Trujillo, in present-day Extremadura, Spain, around 1500 and travelled to the Americas as a young man. In New Spain he served Viceroy Antonio de Mendoza for a time as chamberlain."
     },
     {
       "id": "05-09-1502-bbba385d",
@@ -1898,7 +2069,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Christopher Columbus (between 25 August and 31 October 1451 – 20 May 1506) was an Italian explorer and navigator from the Republic of Genoa who completed four transatlantic voyages in the name of the Spanish Catholic Monarchs, opening the way for the widespread European exploration and colonization of the Americas. His expeditions were the first known European contact with the Caribbean and Central and South America.\n\nGrowing up on the coast of Liguria, he went to sea at a young age and traveled widely, as far north as the British Isles and as far south as what is now Ghana. He married a Portuguese noblewoman Filipa Moniz Perestrelo, who bore their son, Diego, and was based in Lisbon, for several years. He later took a Castilian mistress, Beatriz Enríquez de Arana, who bore their son, Ferdinand.\n\nLargely self-educated, Columbus was knowledgeable in geography, astronomy, and history. He developed a plan to seek a western sea passage to the East Indies, hoping to profit from the lucrative spice trade. After the Granada War, and Columbus's persistent lobbying in multiple kingdoms, the Catholic Monarchs of Spain, Queen Isabella I and King Ferdinand II, agreed to sponsor a journey west."
     },
     {
       "id": "05-09-1386-7d327aa9",
@@ -1914,7 +2087,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "England is a country that is part of the United Kingdom. It is located on the island of Great Britain, of which it covers about 62%, and more than 100 smaller adjacent islands. England shares a land border with Scotland to the north and another land border with Wales to the west, and is surrounded by the North Sea to the east, the English Channel to the south, the Celtic Sea to the south-west, and the Irish Sea to the west. Continental Europe lies to the south-east, and Ireland to the west. The population was 56,490,048 according to the 2021 census, with nine million inhabitants in its largest city, London.\n\nThe area now called England was first inhabited by modern humans during the Upper Paleolithic. It takes its name from the Angles, a Germanic tribe who settled during the 5th and 6th centuries. England became a unified state in the 10th century and has had extensive cultural and legal impact on the wider world since the Age of Discovery, which began during the 15th century. The Kingdom of England, which included Wales after 1535, ceased to be a separate sovereign state on 1 May 1707, when the Acts of Union brought into effect a political union with the Kingdom of Scotland, forming the Kingdom of Great Britain."
     },
     {
       "id": "05-09-1009-7052400c",
@@ -1935,7 +2110,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The Norman conquest of southern Italy lasted from 999 to 1194, involving many battles and independent conquerors. In 1130, the territories in southern Italy united as the Kingdom of Sicily, which included the island of Sicily, the southern third of the Italian Peninsula (including Benevento, which was briefly held twice), the archipelago of Malta, and parts of North Africa.\n\nItinerant Norman forces arrived in southern Italy as mercenaries in the service of Lombard and Byzantine factions, communicating swiftly back home news about opportunities in the Mediterranean. These groups gathered in several places, establishing fiefdoms and states of their own, uniting and elevating their status to de facto independence within 50 years of their arrival.\n\nUnlike the Norman Conquest of England (1066), which took a few years after one decisive battle, the conquest of southern Italy was the product of decades and a number of battles, few decisive. Many territories were conquered independently, and only later were unified into a single state. Compared to the conquest of England, it was unplanned and disorganised, but equally complete. On the mainland, however, later unification did not erase the political importance of counties, lordships, and negotiated aristocratic relationships, which remained central to military and territorial administration in the twelfth-century kingdom."
     },
     {
       "id": "05-09-328-506de137",
@@ -1956,7 +2133,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Athanasius I of Alexandria (c. 296–298 – 2 May 373), also called Athanasius the Great, Athanasius the Confessor, or, among Coptic Christians, Athanasius the Apostolic, was an Egyptian Christian theologian and the 20th Patriarch of Alexandria. His intermittent episcopacy spanned 45 years (328 – 373).\n\nConflict with Arius and Arianism, as well as with successive Roman emperors, shaped Athanasius' career. In 325, at age 27, Athanasius began his leading role against the Arians as a deacon and assistant to Bishop Alexander of Alexandria during the First Council of Nicaea. Three years after that council, Athanasius succeeded his mentor as Patriarch of Alexandria.\n\nDuring his reign as Patriarch, he faced repeated conflict with the Arians (including powerful and influential Arian churchmen led by Eusebius of Nicomedia), in addition to the Emperors Constantine, Constantius II, Julian the Apostate, and Valens, resulting in five exiles over a total period of 17 years. In addition to his anti-Arian polemical works, his other notable writings include On the Incarnation and his biography of St. Anthony the Great."
     },
     {
       "id": "05-09-0-e642ca6e",
@@ -1976,7 +2155,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Saint Bienheuré (Bié, Beatus) is a semi-legendary saint of Vendôme. Tradition states that he lived in a cave near the town. Like Saint George, he is said to have fought a dragon. His legend was conflated with that of Beatus of Lungern."
     },
     {
       "id": "05-09-0-07b1b586",
@@ -1996,7 +2177,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "05-09-0-41650b5c",
@@ -2016,7 +2199,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Saint Christopher (Greek: Ἅγιος Χριστόφορος, romanized: Hágios Christóphoros, lit. 'Christ-bearer'; Latin: Sanctus Christophorus), also called Christopher of Lycia (Lycea), is a legendary figure venerated by several Christian denominations as a martyr and saint. The various legends regarding the saint do not agree on the time and place of his activity. His legendary birthplace is variously placed in Marmarica (west of Egypt), Asia Minor, or Barbaria. The legendary accounts may situate the saint's legendary martyrdom during the reign of the 3rd-century Roman emperors Decius (r. 249–251), Diocletian (r. 284–305) or Maximinus Daza (r. 308–313). A martyrium of a Saint Christopher consecrated near Chalcedon (near present-day Istanbul) in 452 is the earliest evidence of a cult of a Saint Christopher. The saint's veneration spread in both the Eastern and Western churches.\n\nBroadly, two hagiographic traditions developed mainly distinguished by the level in which they emphasize or downplay the wild animal, monster-like nature of the saint: the older Eastern tradition describes the pre-conversion Christopher as having a ferocious nature and animal features (in particular, the head of a dog) while the younger Western tradition does not dwell as much on these animal-like mental and physical features but rather emphasizes the lack of culture, the giant size and the ugliness of the saint."
     },
     {
       "id": "05-09-0-10b7ade9",
@@ -2036,7 +2221,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Gerontius of Cervia (Gerontius of Ficocle) (died 501 AD) was an Italian bishop of Cervia who is venerated as a saint."
     },
     {
       "id": "05-09-0-453e1151",
@@ -2051,7 +2238,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Gregory of Nazianzus (c. 329 – 25 January 390), also known as Saint Gregory the Theologian or Gregory Nazianzen, was an early Roman Christian theologian and prelate who served as Archbishop of Constantinople from 380 to 381. He is widely considered the most accomplished rhetorical stylist of the patristic age. As a classically trained orator and philosopher, he infused Hellenism into the early Church, establishing the paradigm of Byzantine theologians and church officials.\n\nGregory made a significant impact on the shape of Trinitarian theology among both Greek and Latin-speaking theologians, and he is remembered as the \"Trinitarian Theologian\". Much of his theological work continues to influence modern theologians, especially in regard to the relationship among the three Persons of the Trinity. Along with the brothers Basil of Caesarea and Gregory of Nyssa, he is known as one of the Cappadocian Fathers.\n\nGregory of Nazianzus is a saint in both Eastern and Western Christianity. In the Catholic Church he is numbered among the Doctors of the Church; in the Eastern Orthodox Church and the Eastern Catholic Churches he is revered as one of the Three Holy Hierarchs, along with Basil of Caesarea and John Chrysostom. Along with them and Athanasius of Alexandria he is also regarded by the Catholic Church as one of the four Great Greek Church Fathers."
     },
     {
       "id": "05-09-0-fb98e571",
@@ -2071,7 +2260,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Nikolaus Ludwig, Reichsgraf von Zinzendorf und Pottendorf (26 May 1700 – 9 May 1760) was a German religious and social reformer, bishop of the Moravian Church, founder of the Herrnhuter Brüdergemeine, Christian mission pioneer and a major figure of 18th-century Protestantism. Born in Dresden, Zinzendorf was called Ludwig or Brother Ludwig by his intimates. He was notable for providing shelter for German-speaking Moravian exiles at Herrnhut, an effort that was influenced by Pietist ideas from the Lutheran faith he was brought up in.\n\nZinzendorf was critical of slavery, and played a role in starting the Protestant mission movement by supporting two determined Moravian missionaries Johann Leonhard Dober and David Nitschmann to go (via Copenhagen) to the Danish colony of Saint Thomas to minister to the enslaved population there (see Moravian slaves). In spite of having Danish royal support from Charlotte Amalie of Denmark, these missionaries faced discouragement in several forms, including by some Moravians at Herrnhut (including Christian David), by the Danish West India Company, by planters in Saint Thomas, by the risk of getting malaria, and by the slaves themselves.\n\nHis projects were often misunderstood."
     },
     {
       "id": "05-09-0-d719e1e9",
@@ -2091,7 +2282,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Liberation Day (Jèrriais: Jour d'la Libéthâtion; Guernésiais: Lé Jour dé la Libératiaon) is the national day of both Guernsey and Jersey, the two largest of the Channel Islands, which takes place on 9 May each year. It commemorates the liberation of the Channel Islands on 9 May 1945, which marked the end of the islands' occupation by Nazi Germany during World War II. It falls on the same day as the European Union's Europe Day, which celebrates post-World War II peace and European unity. 9 May is a public holiday in both islands and each has different celebrations and commemorative events; the centrepiece of Jersey's is the Liberation Day re-enactment in the Liberation Square, while Guernsey's is an islandwide cavalcade of classic vehicles."
     },
     {
       "id": "05-09-0-134719c6",
@@ -2111,7 +2304,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Europe Day is a day celebrating \"peace and unity in Europe\" celebrated on 5 May by the Council of Europe and on 9 May by the European Union.\n\nThe first recognition of Europe Day was by the Council of Europe, introduced in 1964. The European Union later started to celebrate its own European Day in commemoration of the 1950 Schuman Declaration which first proposed the European Coal and Steel Community, leading it to be referred to by some as \"Schuman Day\" or \"Day of the united Europe\". Both days are celebrated by displaying the flag of Europe."
     },
     {
       "id": "05-09-0-4a805054",
@@ -2126,7 +2321,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan, the Sea of Okhotsk in the north, and the East China Sea in the south. The Japanese archipelago consists of four major islands alongside over 14,000 smaller islands. Japan is divided into 47 administrative prefectures and eight traditional regions. Around 75% of its terrain is mountainous and heavily forested, concentrating its agriculture and highly urbanized population along its eastern coastal plains. With a population of almost 123 million as of 2026, it is the world's 11th most populous country. Tokyo is the country's capital and largest city.\n\nThe first known habitation of the archipelago dates to the Upper Paleolithic, with the beginning of the Japanese Paleolithic dating to c. 36,000 BC. Between the 4th and 6th centuries, its kingdoms were united under an emperor in Nara and later in Heian-kyō. From the 12th century, actual power was held by military aristocrats known as shōgun and feudal lords called daimyō, enforced by warrior nobility named samurai. After rule by the Kamakura and Ashikaga shogunates and a century of warring states, Japan was unified in 1600 by the Tokugawa shogunate, which implemented an isolationist foreign policy."
     },
     {
       "id": "05-09-0-663bcad3",
@@ -2146,7 +2343,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Victory Day is a holiday that commemorates the victory of the Soviet Union over Nazi Germany in 1945. It was first inaugurated in the 15 republics of the Soviet Union following the signing of the German Instrument of Surrender late in the evening on 8 May 1945 (9 May Moscow Time). The Soviet government announced the victory early on 9 May after the signing ceremony in Berlin. Although the official inauguration occurred in 1945, the holiday became a non-labor day only in 1965.\n\nIn East Germany, 8 May was observed as Liberation Day from 1950 to 1966, and was celebrated again on the 40th anniversary in 1985. In 1967, a Soviet-style \"Victory Day\" was celebrated on 8 May.\n\nThe Russian Federation has officially recognized 9 May since its formation in 1991 and considers it a non-working holiday even if it falls on a weekend (in which case any following Monday will be a non-working holiday). The holiday was similarly celebrated while the country was part of the Soviet Union. Most other countries in Europe observe Victory in Europe Day (often abbreviated to VE Day, or V-E Day) on 8 May, and Europe Day on 9 May as national remembrance or victory days."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "date": "03-30",
   "display_date": "March 30",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:45:13Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -139,7 +139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\n\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics. He became the president of his family's real estate business in 1971, renamed it the Trump Organization, and began acquiring and building skyscrapers, hotels, casinos, and golf courses. He launched side ventures, many licensing the Trump name, and filed for six business bankruptcies in the 1990s and 2000s. From 2004 to 2015, he hosted the reality television show The Apprentice, bolstering his reputation as a wealthy tycoon. Presenting himself as a political outsider, Trump won the 2016 presidential election against Democratic Party nominee Hillary Clinton.\n\nDuring his first presidency, Trump imposed a travel ban on seven Muslim-majority countries, expanded the Mexico–United States border wall, and enforced a family separation policy on the border. He rolled back environmental and business regulations, signed the Tax Cuts and Jobs Act, and appointed three Supreme Court justices. He withdrew the U.S. from agreements on climate and trade and started a trade war with China."
     },
     {
       "id": "03-30-2020-ba29aa33",
@@ -155,7 +157,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Manolis Glezos (Greek: Μανώλης Γλέζος; 9 September 1922 – 30 March 2020) was a Greek left-wing politician, journalist, author, and guerrilla fighter most famous for his role in the Greek Resistance during World War II. After the end of the war, Glezos became a journalist and edited the left-wing newspapers Rizospastis and I Avgi. As a politician, he was elected to the European Parliament twice (1984 and 2014) and served as a Member of the Greek Parliament (MP) at various points from 1951 to 2014, representing three constituencies. He also published six books.\n\nDuring the Axis occupation of Greece, he and Lakis Santas took down the flag of Nazi Germany from the Acropolis. After the end of Axis occupation, his left-wing political beliefs and activism in the Greek People's Liberation Army (ELAS) led to him being sentenced to death three times; his imprisonments and legal troubles were often the topic of international interest, until his permanent release in 1971 ended over 15 years of non-continuous imprisonment and exile."
     },
     {
       "id": "03-30-2019-1e37f5e5",
@@ -176,7 +180,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Pope Francis (born Jorge Mario Bergoglio; 17 December 1936 – 21 April 2025) was the head of the Catholic Church and sovereign of Vatican City from his election in 2013 until his death in 2025. He was the first Jesuit pope, the first Latin American, and the first pope born or raised outside Europe since the 8th-century Syrian pope Gregory III.\n\nBorn and raised in Buenos Aires, Argentina, to a family of Italian origin, Bergoglio was inspired to join the Jesuits in 1958 after recovering from a severe illness. He was ordained a Catholic priest in 1969, and from 1973 to 1979 he was the Jesuit provincial superior in Argentina. He became the archbishop of Buenos Aires in 1998 and was created a cardinal in 2001 by Pope John Paul II. Following the resignation of Pope Benedict XVI, the 2013 papal conclave elected Bergoglio as pope on 13 March. He chose Francis as his papal name in honor of Francis of Assisi.\n\nThroughout his papacy, Francis was noted for his humility, emphasis on God's mercy, international visibility, commitment to interreligious dialogue, and concern for the poor, migrants, and refugees. He made women and laymen full members of dicasteries in the Roman Curia. He believed the Catholic Church should demonstrate more inclusivity to LGBTQ people, and permitted non-liturgical blessings of individuals in same-sex relationships in the Latin Church."
     },
     {
       "id": "03-30-2018-31a39a0f",
@@ -197,7 +203,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Israel Defense Forces (IDF; Hebrew: צְבָא הֲגָנָה לְיִשְׂרָאֵל, romanized:, lit. 'Army for the Defense of Israel'), alternatively referred to by the Hebrew-language acronym Tzahal (צה״ל), is the national military of the State of Israel. It consists of three service branches: the Israeli Ground Forces, the Israeli Air Force, and the Israeli Navy. It is the sole military wing of the Israeli security apparatus. The IDF is headed by the chief of the general staff, who is subordinate to the defense minister.\n\nOn the orders of first prime minister David Ben-Gurion, the IDF was formed on 26 May 1948 and began to operate as a conscript military, drawing its initial recruits from the already existing paramilitaries of the Yishuv—namely Haganah, the Irgun, and Lehi. It was formed shortly after the Israeli Declaration of Independence and has participated in every armed conflict involving Israel. In the wake of the 1979 Egypt–Israel peace treaty and the 1994 Israel–Jordan peace treaty, the IDF underwent a significant strategic realignment. Previously spread across various fronts—Lebanon and Syria in the north, Jordan and Iraq in the east, and Egypt in the south—the IDF redirected its focus toward southern Lebanon and the Palestinian territories. In 2000, the IDF withdrew from Southern Lebanon and in 2005 from Gaza."
     },
     {
       "id": "03-30-2017-07abadd9",
@@ -218,7 +226,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Space Exploration Technologies Corp., doing business as SpaceX, is an American conglomerate which is a aerospace manufacturer and provider of space transportation, telecommunications, infrastructure, and artificial intelligence (AI) services, headquartered at the Starbase development site in Starbase, Texas. The company operates three primary segments: Space, which develops and flies the Falcon 9, Falcon Heavy, and Starship launch vehicles, as well as the Dragon spacecraft, and conducts more orbital launches annually than any other launch provider (including national programs); Connectivity, which operates the Starlink satellite constellation and satellite-based high-speed broadband internet service; and AI, conducted through its wholly owned subsidiary SpaceX Super Intelligence, which develops the Grok family of large language models (LLMs) and related products, operates the social network X (formerly Twitter), and builds and runs large-scale data centers.\n\nThe company is credited with advances in rocket propulsion, reusable launch vehicles, human spaceflight, and satellite constellation technology. The company's largest customer is Anthropic, which rents computing capacity at its Colossus data centers and accounted for about 34.5% of revenue in the third quarter of 2026, other customers include NASA, the National Reconnaissance Office, Axiom Space, SES, Eutelsat, and OneWeb."
     },
     {
       "id": "03-30-2015-ef2f25a9",
@@ -234,7 +244,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Roger Allen Slifer (November 11, 1954 – March 30, 2015) was an American comic book writer, screenwriter, and television producer who co-created the character Lobo for DC Comics. Among the many comic-book series for which he wrote was DC's Omega Men for a run in the 1980s.\n\nSlifer was the victim of a hit-and-run collision in 2012 that left him in institutional care until his death."
     },
     {
       "id": "03-30-2013-c60fb823",
@@ -255,7 +267,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Philip Rabinowitz (January 5, 1934 – March 30, 2013), better known as Phil Ramone, was a South African-born American recording engineer, record producer, violinist and composer, and co-founder of A & R recording studio. Its success led to expansion into several studios and a record production company. He was described by Billboard as \"legendary\", and the BBC as a \"CD pioneer\"."
     },
     {
       "id": "03-30-2011-8f7accdc",
@@ -276,7 +290,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Min Aung Hlaing (born 3 July 1956) is a politician and retired Myanmar Army officer who has been the 11th President of Myanmar since April 2026, having ruled the country continuously since seizing power in February 2021 through a military coup d'état against the elected government. Prior to the start of his nominally civilian presidency, he was a military dictator under various titles. He was appointed the Commander-in-Chief of Defence Services—the leader of the Tatmadaw—in 2011 and remained in that post through the period of military rule, until stepping down in 2026 to become the President.\n\nBorn in Minbu, Min Aung Hlaing studied law at the University of Yangon, then known as Rangoon Arts and Science University, before joining the military. Rising through its ranks, he became Commander-in-Chief of Defence Services by 2011 and a Senior General by 2013. After the 2015 general election saw the National League for Democracy (NLD) assume power, he worked to ensure the military's continued role in politics and forestalled the peace process with ethnic armed organizations. A United Nations fact-finding mission found he orchestrated the Rohingya genocide, for which the International Criminal Court is formally considering issuing an arrest warrant against him."
     },
     {
       "id": "03-30-2009-042e1276",
@@ -297,7 +313,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Lahore is the capital and largest city of the Pakistani province of Punjab. It is the second-largest city in Pakistan, after Karachi, and 27th largest in the world, with a population of over 14 million. Lahore is one of the country's major industrial, educational and economic hubs, and is considered the historic capital and cultural centre of the wider Punjab region.\n\nThe site of the city has been inhabited for over two millennia, although Lahore itself rose to prominence in the late 10th century. At times Lahore has served as the capital of several empires, including the Odi Shahi dynasty, Ghaznavid Empire and Delhi Sultanate. It was one of the principal cities in the Mughal Empire, being its capital city during the reign of Akbar. During this period, it was one of the largest cities in the world. In the 18th century Lahore fell into a period of decay while being contested among the Durranis and the Sikhs; it regained some of its former grandeur when it became capital of the Sikh Kingdom of Lahore in the early 19th century. It was annexed by the East India Company in 1849 and became the capital of Punjab Province. Lahore was central to the independence movements of British India, with the city being the site of both the Declaration of Indian Independence and the resolution for the establishment of Pakistan. It suffered rioting during the partition of British India in 1947."
     },
     {
       "id": "03-30-2008-092e53a1",
@@ -313,7 +331,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "Drolma Kyi is a Tibetan singer. She was arrested on March 30, 2008 by the Chinese authorities, during the 2008 Tibetan unrest.\n\nAt the end of May, she was released after almost two months of detention on conditions of silence on her arrest and of not more to do representations during some times."
     },
     {
       "id": "03-30-2006-673b01d4",
@@ -334,7 +354,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Severe Tropical Cyclone Glenda was among the strongest tropical cyclones to threaten Western Australia, though it weakened considerably before landfall and moved ashore in a lightly populated region. It began as a tropical low on 15 March in the Gulf of Carpentaria. The precursor disturbance drifted over Top End and later across the northeastern portion of Western Australia, and after emerging into the Indian Ocean it strengthened into a tropical storm. Aided by favourable environmental conditions, Glenda rapidly intensified to reach Category 5 status on the Australian cyclone scale, and with a peak intensity of 910 mbar it was among the strongest cyclones on record within the Australia region. On 30 March it moved ashore near Onslow as a Category 3 cyclone, and the next day it degenerated into a remnant tropical low over land.\n\nThe precursor disturbance produced heavy rainfall in the Kimberley region of Western Australia, causing record flooding and some road damage. Minor damage was reported at the final landfall of Glenda. Due to the sparse population and preparations made, the cyclone was not responsible for any deaths or injuries. However, its name was later retired from the list of tropical cyclone names.\n\nGlenda is also tied with Yagi which became the most intense tropical cyclone in worldwide in 2006."
     },
     {
       "id": "03-30-2003-ca9b6cba",
@@ -355,7 +377,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Valentin Sergeyevich Pavlov (Russian: Валентин Сергеевич Павлов; 26 September 1937 – 30 March 2003) was a Soviet and Russian politician, later banker following the Dissolution of the Soviet Union. Born in the city of Moscow, then part of the Russian Soviet Federative Socialist Republic, Pavlov began his political career in the Ministry of Finance in 1959. Later, during the Brezhnev Era, he became head of the Financial Department of the State Planning Committee. Pavlov was appointed to the post of Chairman of the State Committee on Prices during the Gorbachev Era, and later became Minister of Finance in Nikolai Ryzhkov's second government. He went on to succeed Ryzhkov as head of government in the newly established post of Prime Minister of the Soviet Union.\n\nAs Prime Minister Pavlov initiated the 1991 Soviet monetary reform, commonly referred to as the Pavlov reform, in early 1991. Early on he told the media that the reform was initiated to halt the flow of Soviet rubles transported to the Soviet Union from abroad. Although ridiculed at the time, the statement was later proven to be true. In June the same year, Pavlov called for a transfer of power from the President of the Soviet Union to the Prime Minister and the Cabinet of Ministers. When that failed, he joined a plot to oust Gorbachev."
     },
     {
       "id": "03-30-2002-8f9e10e4",
@@ -371,7 +395,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "On 30 March 2002, a group of masked men rammed two cars through the courtyard gates of a synagogue in the La Duchere neighbourhood of Lyon, France, then rammed one of the cars into the prayer hall before setting the vehicles on fire and causing severe damage to the synagogue."
     },
     {
       "id": "03-30-2002-c7919c4d",
@@ -392,7 +418,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Elizabeth Angela Marguerite Bowes-Lyon (4 August 1900 – 30 March 2002) was Queen of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 to 6 February 1952 as the wife of King George VI. She was also the last Empress of India from 1936 until the British Raj was dissolved on 15 August 1947. After her husband died, she was officially known as Queen Elizabeth the Queen Mother to avoid confusion with her daughter Queen Elizabeth II.\n\nBorn into a family of British nobility, Elizabeth came to prominence in 1923 when she married Prince Albert, Duke of York, the second son of King George V and Queen Mary. The couple and their daughters, Elizabeth and Margaret, embodied traditional ideas of family and public service. As Duchess of York, Elizabeth undertook a variety of public engagements and became known for her consistently cheerful countenance.\n\nIn 1936, Elizabeth's husband unexpectedly ascended the throne as George VI when his older brother, Edward VIII, abdicated in order to marry American divorcée Wallis Simpson. Elizabeth then became queen consort. She accompanied her husband on diplomatic tours to France and North America before the start of the Second World War. During the war, her seemingly indomitable spirit provided moral support to the British public. After the war, her husband's health deteriorated, and she was widowed at the age of 51."
     },
     {
       "id": "03-30-2000-bc41ac8b",
@@ -413,7 +441,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Rudolf Kirchschläger (20 March 1915 – 30 March 2000) was an Austrian diplomat, politician and judge. From 1974 to 1986, he served as the president of Austria."
     },
     {
       "id": "03-30-1990-21181a3e",
@@ -434,7 +464,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Harry Bridges (28 July 1901 – 30 March 1990) was an Australian-born American union leader, first with the International Longshoremen's Association (ILA). In 1937, he led several Pacific Coast chapters of the ILA to form a new union, the International Longshore and Warehouse Union (ILWU), expanding its ranks to include thousands of additional warehouse workers. He served as ILWU president for the next 40 years.\n\nBridges rose to national fame as a key figure in the 1934 West Coast waterfront strike. He was designated a subversive alien by the U.S. government, with the goal of deporting him, but it was never achieved. He became an American citizen in 1945. He was then convicted by a federal jury for having lied about his Communist Party membership when applying for naturalization; however, the perjury conviction was overturned in 1953 by the Supreme Court because the original indictment against Bridges occurred outside the statute of limitations.\n\nHis power as a union president was diminished in 1950 when the CIO expelled the ILWU as part of a purge of alleged Communist influence, but Bridges continued to be re-elected by ILWU membership and remained influential until his retirement in 1977."
     },
     {
       "id": "03-30-1988-a7b9e4af",
@@ -455,7 +487,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Edgar Jean Faure (18 August 1908 – 30 March 1988) was a French politician, lawyer, essayist, historian and memoirist who served as Prime Minister of France in 1952 and again between 1955 and 1956. Prior to his election to the National Assembly for Jura under the Fourth Republic in 1946, he was a member of the French Committee of National Liberation (CFLN) in Algiers (1943–1944). A Radical, Faure was married to writer Lucie Meyer. In 1978, he was elected to the Académie Française."
     },
     {
       "id": "03-30-1982-d8950937",
@@ -476,7 +510,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Space Shuttle program was the fourth human spaceflight program carried out by the U.S. National Aeronautics and Space Administration (NASA), which accomplished routine transportation for Earth-to-orbit crew and cargo from 1981 to 2011. Its official program name was carried over from the 1969 plan for the Space Transportation System (STS) of reusable spacecraft. Only the shuttle and supporting rockets were funded for development; a proposed nuclear lunar shuttle in the plan was canceled in 1972. It flew 135 missions and carried 355 astronauts from 16 countries, many on multiple trips.\n\nThe Space Shuttle, composed of an orbiter launched with two reusable solid rocket boosters and a disposable external fuel tank, carried up to eight astronauts and up to 50,000 lb (23,000 kg) of payload into low Earth orbit (LEO). When its mission was complete, the orbiter would reenter the Earth's atmosphere and land like a glider at either the Kennedy Space Center or Edwards Air Force Base.\n\nThe Shuttle is the only winged crewed spacecraft to have achieved orbit and landing, and the first reusable crewed space vehicle that made multiple flights into orbit. Its missions involved carrying large payloads to various orbits including the International Space Station (ISS), providing crew rotation for the space station, and performing service missions on the Hubble Space Telescope."
     },
     {
       "id": "03-30-1981-d2b02159",
@@ -497,7 +533,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Ronald Wilson Reagan (February 6, 1911 – June 5, 2004) was an American politician and actor who served as the 40th president of the United States from 1981 to 1989. A member of the Republican Party, he became an important figure in the American conservative movement. The period encompassing his presidency is known as the Reagan era.\n\nBorn in Tampico, Illinois, Reagan graduated from Eureka College in 1932 and was hired the next year as a sports broadcaster in Iowa. In 1937, he moved to California where he became a well-known film actor. During his acting career, Reagan was president of the Screen Actors Guild twice from 1947 to 1952 and from 1959 to 1960. In the 1950s, he hosted General Electric Theater and worked as a motivational speaker for General Electric. During the 1964 presidential election, Reagan's \"A Time for Choosing\" speech launched his rise as a leading conservative figure. After being elected governor of California in 1966, he raised state taxes, turned the state budget deficit into a surplus, and implemented crackdowns on university protests. Following his loss to Gerald Ford in the 1976 Republican Party presidential primaries, Reagan won the Republican Party's nomination and then obtained a landslide victory over President Jimmy Carter in the 1980 presidential election."
     },
     {
       "id": "03-30-1979-4f6d6af4",
@@ -518,7 +556,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Lieutenant Colonel Airey Middleton Sheffield Neave (23 January 1916 – 30 March 1979) was a British soldier, lawyer and Member of Parliament (MP) from 1953 until his assassination in 1979.\n\nDuring the Second World War, Neave was the first British prisoner-of-war to succeed in escaping from Oflag IV-C at Colditz Castle. On his return to England he worked with MI9 (Room 900) assisting escape and evasion lines in occupied Europe to help downed airmen evade German capture and return to Britain. The escape lines helped about 7,000 British and American airmen and soldiers escape occupied Europe. After the war he served with the International Military Tribunal at the Nuremberg trials. He later became Conservative MP for Abingdon.\n\nNeave was assassinated in a car bomb attack at the House of Commons; the Irish National Liberation Army claimed responsibility."
     },
     {
       "id": "03-30-1979-a0967ba6",
@@ -539,7 +579,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Lieutenant Colonel Airey Middleton Sheffield Neave (23 January 1916 – 30 March 1979) was a British soldier, lawyer and Member of Parliament (MP) from 1953 until his assassination in 1979.\n\nDuring the Second World War, Neave was the first British prisoner-of-war to succeed in escaping from Oflag IV-C at Colditz Castle. On his return to England he worked with MI9 (Room 900) assisting escape and evasion lines in occupied Europe to help downed airmen evade German capture and return to Britain. The escape lines helped about 7,000 British and American airmen and soldiers escape occupied Europe. After the war he served with the International Military Tribunal at the Nuremberg trials. He later became Conservative MP for Abingdon.\n\nNeave was assassinated in a car bomb attack at the House of Commons; the Irish National Liberation Army claimed responsibility."
     },
     {
       "id": "03-30-1976-d632b302",
@@ -560,7 +602,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Israelis and the Palestinians are engaged in an ongoing military and political conflict about land and self-determination within the former territory of Mandatory Palestine. Key aspects of the conflict have included Palestinian refugees, the Israeli occupation of the West Bank and Gaza Strip, the status of Jerusalem, Israeli settlements, borders, security, water rights, the permit regime in the West Bank and in the Gaza Strip, Palestinian freedom of movement, and the Palestinian right of return.\n\nThe conflict has its origins in the rise of Zionism in the late 19th century in Europe, a movement which aimed to establish a Jewish state through colonization in the region of Palestine. The Zionist movement garnered the support of an imperial power in the 1917 Balfour Declaration issued by Britain, which promised to support the creation of a \"Jewish homeland\" in Palestine. Following British occupation of the formerly Ottoman region during World War I, Mandatory Palestine was established as a British mandate. Increasing Jewish immigration led to the rapid growth of the Yishuv, or Jewish population in Palestine, heightening tensions and conflict between Jews and Arabs over land and economic issues."
     },
     {
       "id": "03-30-1976-b2e70787",
@@ -581,7 +625,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Troels Lund Poulsen (born 30 March 1976) is a Danish politician who has served as leader of Venstre since November 2023. He has been a member of the Folketing since 2001 and has held several ministerial offices in Danish governments.\n\nIn November 2007 he joined the Rasmussen III Cabinet, as Minister for the Environment and later served as Minister for Taxation from 2010 to 2011, Minister of Education in 2011, Minister of Commerce, Business and Growth from 2015 to 2016, and Minister for Employment from 2016 to 2019.\n\nHe rejoined government in December 2022, serving in the Frederiksen II Cabinet. He was initially appointed Minister for Economic Affairs and later became Minister of Defence in August 2023. Poulsen additionally assumed the role of Deputy Prime Minister in October 2023 and left in June 2026."
     },
     {
       "id": "03-30-1973-1e537651",
@@ -597,7 +643,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Air Commodore Douglas Douglas-Hamilton, 14th Duke of Hamilton and 11th Duke of Brandon (3 February 1903 – 30 March 1973), was a Scottish aristocrat, politician and aviator. He was the first man to fly over Mount Everest. A member of the Unionist Party, he sat in the House of Commons and later in the House of Lords.\n\nDuring World War II, Hamilton was involved in the 1941 aborted peace mission of Rudolf Hess, the Deputy Führer of the Nazi Party. After making a surprise landing in Scotland, Hess demanded to speak to Hamilton whom he believed was an opinion leader favouring peace with Germany. Hamilton then met with Hess and transmitted his message to Winston Churchill. It was speculated that Hess and Hamilton had been in contact beforehand, but Hamilton was declared in Parliament to be innocent of any breach of security."
     },
     {
       "id": "03-30-1972-abc7cbc9",
@@ -618,7 +666,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "03-30-1970-32b1790d",
@@ -639,7 +689,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Heinrich Aloysius Maria Elisabeth Brüning (26 November 1885 – 30 March 1970) was a German Centre Party politician and academic, who served as the chancellor of Germany during the Weimar Republic from 1930 to 1932. His use of deflation in an attempt to combat the effects of the Great Depression in Germany increased unemployment and poverty and earned him the nickname of the “Hunger Chancellor\".\n\nA political scientist and Christian social activist, he entered politics in the 1920s and was elected to the Reichstag in 1924. In 1930, he was appointed interim chancellor, just as the Great Depression took hold. His austerity policies in response were unpopular, with most of the Reichstag opposed, so he governed by emergency decrees issued by President Paul von Hindenburg, overriding the Reichstag. This lasted until May 1932, when his land distribution policy offended Hindenburg, who refused to issue any more decrees. Brüning resigned in response to the refusal.\n\nAfter Hitler took power, Brüning fled Germany in 1934. He eventually settled in the United States. From 1937 to 1952, he was a professor at Harvard University. He returned to Germany in 1951 to teach at the University of Cologne but again moved to the United States in 1955 and lived out his days in retirement in Vermont."
     },
     {
       "id": "03-30-1967-ae2408cb",
@@ -660,7 +712,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Delta Air Lines Flight 9877 was a scheduled training flight of a Douglas DC-8-51 that crashed on approach to New Orleans International Airport in Kenner, Louisiana, on March 30, 1967. The aircraft, registered N802E, struck a residential area while conducting a simulated two-engine-out landing, killing all six people on board—including five crewmembers and a FAA observer. Thirteen people were killed on the ground. Several homes, part of a motel complex, and the aircraft were destroyed. The National Transportation Safety Board (NTSB) determined the accident was caused by improper supervision by the instructor and improper use of flight and power controls by both the instructor and the captain-trainee, resulting in loss of control."
     },
     {
       "id": "03-30-1965-91ee437b",
@@ -681,7 +735,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "03-30-1965-9497c605",
@@ -697,7 +753,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Philip Showalter Hench (February 28, 1896 – March 30, 1965) was an American physician. Hench, along with his Mayo Clinic co-worker Edward Calvin Kendall and Swiss chemist Tadeus Reichstein was awarded the Nobel Prize for Physiology or Medicine in 1950 for the discovery of the hormone cortisone, and its application for the treatment of rheumatoid arthritis. The Nobel Committee bestowed the award for the trio's \"discoveries relating to the hormones of the adrenal cortex, their structure and biological effects.\"\n\nHench received his undergraduate education at Lafayette College in Easton, Pennsylvania, and received his medical training at the United States Army Medical Corps and the University of Pittsburgh. He began working at Mayo Clinic in 1923, later serving as the head of the Department of Rheumatology. In addition to the Nobel Prize, Hench received many other awards and honors throughout his career. He also had a lifelong interest in the history and discovery of yellow fever."
     },
     {
       "id": "03-30-1963-7ddec1ef",
@@ -718,7 +776,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Tsakhiagiin Elbegdorj (Mongolian: Цахиагийн Элбэгдорж; born 8 March 1963), known internationally as Elbegdorj Tsakhia, is a Mongolian politician and journalist who served as the president of Mongolia from 2009 to 2017. He previously served as prime minister in 1998 and again from 2004 to 2006.\n\nElbegdorj was one of the key leaders of the 1990 Mongolian democratic revolution that ended 70 years of communist rule in Mongolia, and co-drafted the country's 1992 constitution that guaranteed democracy and a free market economy. Elbegdorj has been labeled by his supporters as a \"freedom fighter\" and the \"Golden Sparrow of Democracy\", alluding to a bird that comes with spring sunshine after a long, harsh winter.\n\nCurrently, Elbegdorj is a member of The Elders – established by Nelson Mandela in 2007 – that works for peace, justice, human rights and a sustainable planet. Moreover, he is a member of Club de Madrid which commits to advancing democracy worldwide. In addition, Elbegdorj is a commissioner of International Commission Against Death Penalty. Furthermore, he is a vice chairman of International Democracy Union, the international alliance of centre-right political parties. Elbegdorj is a patron of World Sustainable Development Forum. He is the Bernard and Susan Liautaud visiting fellow at Stanford University's Freeman Spogli Institute for International Studies."
     },
     {
       "id": "03-30-1961-2b9d6c18",
@@ -739,7 +799,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "The Single Convention on Narcotic Drugs, 1961 (also called the Single Convention, 1961 Convention, or C61) is an international treaty that controls activities (cultivation, production, supply, trade, transport) involving specific narcotic drugs and lays down a system of regulations (licenses, measures for treatment, research, etc.) for their medical and scientific uses, concluded under the auspices of the United Nations. The convention also establishes the International Narcotics Control Board.\n\nThe Single Convention was adopted in 1961 and amended in 1972. As of 2022, the Single Convention as amended has been ratified by 186 countries. The convention has since been supplemented by the 1971 Convention on Psychotropic Substances, which controls LSD, MDMA, and other psychoactive pharmaceuticals, and the 1988 United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances; the three conventions establish the legal framework for international drug control."
     },
     {
       "id": "03-30-1959-5e008532",
@@ -760,7 +822,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The 14th Dalai Lama (born Lhamo Thondup, 6 July 1935; full spiritual name: Jetsun Jamphel Ngawang Lobsang Yeshe Tenzin Gyatso, shortened as Tenzin Gyatso) is the current Dalai Lama, the highest spiritual leader and head of Tibetan Buddhism. He served as the resident spiritual and temporal leader of Tibet before 1959, and subsequently led the Tibetan government in exile represented by the Central Tibetan Administration in Dharamshala, India. The 14th Dalai Lama is also known to Tibetans as Gyalwa Rinpoche (\"The Precious Jewel-like Buddha-Master\"), Kundun (\"The Presence\"), and Yizhin Norbu (\"The Wish-Fulfilling Gem\"). His devotees, as well as much of the Western world, often call him His Holiness the Dalai Lama. The Mongolic word dalai means ocean. He is the leader and a monk of the newest Gelug school of Tibetan Buddhism.\n\nThe 14th Dalai Lama was born to a farming family in Taktser (Hongya village), in the traditional Tibetan region of Amdo, at the time a Chinese frontier district. He was selected as the tulku of the 13th Dalai Lama in 1937, and formally recognised as the 14th Dalai Lama in 1939. As with the recognition process for his predecessor, a Golden Urn selection process was waived and approved by the Nationalist government of China. His enthronement ceremony was held in Lhasa on 22 February 1940."
     },
     {
       "id": "03-30-1950-197362c1",
@@ -781,7 +845,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "André Léon Blum (9 April 1872 – 30 March 1950) was a French socialist politician and three-time Prime Minister of France. As a Jew, he was heavily influenced by the Dreyfus affair of the late 19th century.\n\nBlum was a disciple of socialist leader Jean Jaurès and became his successor after Jaurès' assassination in 1914. Despite Blum's relatively short tenures, his time in office was very influential. As prime minister in the left-wing Popular Front government in 1936–1937, he provided a series of major economic and social reforms. Blum declared neutrality in the Spanish Civil War (1936–1939) to avoid the civil conflict spilling over into France itself. Once out of office in 1938, he denounced the appeasement of Germany.\n\nWhen Germany defeated France in 1940, Blum became a staunch opponent of Vichy France and was tried (but never judged) by its government on charges of treason. He was imprisoned in the Buchenwald concentration camp and after the war resumed a transitional leadership role in French politics, helping to bring about the French Fourth Republic, until his death in 1950."
     },
     {
       "id": "03-30-1949-42f27b37",
@@ -802,7 +868,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "03-30-1949-a3e3f2b1",
@@ -823,7 +891,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Friedrich Karl Rudolf Bergius was a German chemist known for the Bergius process for producing synthetic fuel from coal, Nobel Prize in Chemistry (1931, together with Carl Bosch) in recognition of contributions to the invention and development of chemical high-pressure methods. Having worked with IG Farben during World War II, his citizenship came into question following the war, causing him to ultimately flee to Argentina, where he acted as adviser to the Ministry of Industry."
     },
     {
       "id": "03-30-1948-faaf1e28",
@@ -844,7 +914,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Edmund Patrick Jordan (30 March 1948 – 20 March 2025) was an Irish motorsport executive, broadcaster, racing driver and businessman. From 1991 to 2005, Jordan served as founder and team principal of Jordan in Formula One.\n\nBorn in Dublin, Jordan initially worked at the Bank of Ireland before he began kart racing aged 22, winning the Irish championship the following year and progressing to lower formulae. Between 1974 and 1979, he competed in Irish Formula Ford, Formula Three, Formula Atlantic and Formula Two. In 1979, he founded the eponymous Eddie Jordan Racing, who competed in International Formula 3000 from 1985 to 1991.\n\nJordan then founded Jordan Grand Prix as a Formula One constructor in 1991, winning four Grands Prix across 15 seasons and finishing third in the 1999 World Constructors' Championship. He sold the team to Midland at the end of 2005. He worked as an analyst for the BBC from 2009 to 2015, before joining Channel 4 in 2016. Jordan was also a co-owner of rugby club London Irish and association football club Celtic."
     },
     {
       "id": "03-30-1948-3da52b46",
@@ -865,7 +937,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Nigel David Jones, Baron Jones of Cheltenham (30 March 1948 – 7 November 2022) was a British Liberal Democrat politician who served as a Member of Parliament (MP) from the 1992 general election until the 2005 general election, and as a member of the House of Lords from 2005 until his death in 2022."
     },
     {
       "id": "03-30-1945-889ec2aa",
@@ -886,7 +960,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Workers' and Peasants' Red Army, often referred by its shortened name as the Red Army, was the army and air force of the Russian Soviet Republic and, from 1922, the Soviet Union. The army was established in January 1918 by a decree of the Council of People's Commissars to oppose the military forces of the new nation's adversaries during the Russian Civil War, especially the various groups collectively known as the White Army. In February 1946, the Red Army (which embodied the main component of the Soviet Armed Forces alongside the Soviet Navy) was renamed the \"Soviet Army\". Following the dissolution of the Soviet Union, it was split between the post-Soviet states, with its bulk becoming the Russian Ground Forces, commonly considered to be the successor of the Soviet Army.\n\nAlthough the Red Army's performance in the Polish-Soviet War, the Winter War, and the opening stages of Operation Barbarossa was mixed and often poor, it ultimately emerged as a highly effective fighting force that was capable of shattering the Axis frontline. The Red Army provided the largest ground force in the Allied victory in the European theatre of World War II, and its invasion of Manchuria assisted the unconditional surrender of Japan."
     },
     {
       "id": "03-30-1944-b74d89a9",
@@ -907,7 +983,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "03-30-1944-8c25240d",
@@ -928,7 +1006,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "The bombing of Nuremberg was a series of air raids carried out by allied forces of the Royal Air Force (RAF) and the United States Army Air Forces (USAAF). It caused heavy damage throughout the city from 1940 through 1945. Nuremberg was a favored point of attack for allied bombers because it was a strong economic and infrastructural hub. It also had symbolic importance as the \"City of the Nuremberg Rally\".\n\nThe greatest damage was inflicted on 2 January 1945 when 521 RAF bombers dropped 6,000 high-explosive bombs and one million incendiary devices. More than 1,800 died and 100,000 people lost their homes. Nuremberg's old town was almost completely destroyed, and the city as a whole was badly damaged. After Würzburg, Nuremberg was one of Bavaria's cities that suffered the most damage in the war and was one of the most devastated cities in Germany.\n\nThe eastern half of the city (north of the Pegnitz river) was known as the steppe after the destruction and during the clearing of the rubble. The air raids ceased on 11 April 1945. On 20 April, after the Battle of Nuremberg, the city was occupied by units of the 7th US Army."
     },
     {
       "id": "03-30-1943-1d51e78f",
@@ -949,7 +1029,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Maciej Aleksy Dawidowski codenames: Alek, Glizda, Kopernicki, Koziorożec (3 November 1920, in Drohobycz, Second Polish Republic – 30 March 1943, in Warschau, General Government) was a Polish scoutmaster (podharcmistrz), Polish Scouting resistance activist and Second Lieutenant of the Armia Krajowa during the Second World War. Dawidowski is a main character in the books Kamienie na Szaniec by Aleksander Kamiński, and Rudy, Alek, Zośka by Barbara Wachowicz."
     },
     {
       "id": "03-30-1940-69e437f3",
@@ -970,7 +1052,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The Second Sino-Japanese War was fought between the Republic of China and the Empire of Japan and its puppet states between 1937 and 1945, following a period of conflict that started in 1931. It is often regarded as the beginning of World War II in Asia, as the wars became heavily intertwined after Japan attacked the United States. It was the largest Asian war in the 20th century.\n\nOn 18 September 1931, the Japanese staged the Mukden incident, a false flag event fabricated to justify their invasion of Manchuria and establishment of the puppet state of Manchukuo. This is sometimes marked as the beginning of the war. From 1931 to 1937, China and Japan engaged in skirmishes, including in Shanghai and in Northern China. Nationalist and Chinese Communist Party (CCP) forces, respectively led by Chiang Kai-shek and Mao Zedong, had fought each other in the Chinese Civil War since 1927. In late 1933, Chiang Kai-shek encircled the Chinese Communists in an attempt to finally destroy them, forcing the Communists into the Long March, resulting in the Communists losing around 90% of their men. As a Japanese invasion became imminent, Chiang eventually formed a United Front with the Communists in 1936, a process that was hastened by the Xi'an Incident."
     },
     {
       "id": "03-30-1940-48f3d666",
@@ -991,7 +1075,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Lieutenant-Colonel Sir John Gilmour, 2nd Baronet (27 May 1876 – 30 March 1940) was a Scottish Unionist politician. He notably served as Home Secretary from 1932 to 1935."
     },
     {
       "id": "03-30-1939-c927f81c",
@@ -1012,7 +1098,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "The Heinkel He 100 was a German pre-World War II fighter aircraft design from Heinkel. Although it proved to be one of the fastest fighter aircraft in the world at the time of its development, the design was not ordered into series production. Approximately 19 prototypes and pre-production examples were built. None are known to have survived the war.\n\nThe reason for the He 100 failing to reach production status is mostly unknown. Officially, the Luftwaffe rejected the He 100 to concentrate single-seat fighter development on the Messerschmitt Bf 109. Following the adoption of the Bf 109 and Messerschmitt Bf 110 as the Luftwaffe's standard fighter types, the Ministry of Aviation (the Reichsluftfahrtministerium or RLM) announced a \"rationalization\" policy that placed fighter development at Messerschmitt and bomber development at Heinkel.\n\nBecause there are no surviving examples, and since many factory documents - including all blueprints for the He 100 - were destroyed during a bombing raid, there is limited specific information about the design and its unique systems."
     },
     {
       "id": "03-30-1938-4ae31d8d",
@@ -1033,7 +1121,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Klaus Martin Schwab (born 30 March 1938) is a German mechanical engineer, economist, and founder of the World Economic Forum (WEF). He was the WEF's chairman from January 1971 until his resignation in April 2025."
     },
     {
       "id": "03-30-1934-4a8227a5",
@@ -1054,7 +1144,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Hans Hollein (30 March 1934 – 24 April 2014) was an Austrian architect and designer and key figure of postmodern architecture. Some of his most notable works are the Haas House and the Albertina extension in the inner city of Vienna."
     },
     {
       "id": "03-30-1934-6f0f33a0",
@@ -1070,7 +1162,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Paul Franklin Crouch (; (March 30, 1934 – November 30, 2013) was an American televangelist and the co-founder of the Trinity Broadcasting Network (TBN). Founded in 1973 with his wife, Jan Crouch, TBN grew to become the world's largest religious television network. Crouch was a prominent figure in the prosperity gospel movement, a theology that drew both a massive global following and significant criticism regarding the network's fundraising tactics and the family's lavish lifestyle."
     },
     {
       "id": "03-30-1928-bfda112b",
@@ -1086,7 +1180,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Robert Badinter (30 March 1928 – 9 February 2024) was a French lawyer, politician, and author who enacted the abolition of capital punishment in France in 1981, while serving as Minister of Justice under François Mitterrand. He also served in high-level appointed positions with national and international bodies working for justice and the rule of law."
     },
     {
       "id": "03-30-1919-5a3bd225",
@@ -1107,7 +1203,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "McGeorge \"Mac\" Bundy (March 30, 1919 – September 16, 1996) was an American academic who served as the U.S. National Security Advisor to Presidents John F. Kennedy and Lyndon B. Johnson from 1961 through 1966. He is primarily remembered as one of the chief architects of the United States' escalation of the Vietnam War. He was president of the Ford Foundation from 1966 through 1979.\n\nAfter World War II, during which Bundy served as an intelligence officer, he was selected in 1949 to work for the Council on Foreign Relations. He worked with a study team on the implementation of the Marshall Plan. He was appointed a professor of government at Harvard University, and, in 1953, became its youngest dean for the Faculty of Arts and Sciences, working to develop Harvard as a merit-based university. In 1979, he returned to academia as professor of history at New York University, and later as scholar in residence at the Carnegie Corporation."
     },
     {
       "id": "03-30-1918-0713d305",
@@ -1128,7 +1226,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "The March Days or March Events was a period of inter-ethnic strife and clashes which took place between 30 March – 2 April 1918 in the city of Baku and adjacent areas of the Baku Governorate of the Transcaucasian Commissariat.\n\nFacilitated by a political power struggle between Bolsheviks with the support of the Armenian Revolutionary Federation on one side and the Azerbaijani Musavat Party on another, the events led to rumours of a possible Muslim revolt on the part of Bolshevik and Dashnak forces and the establishment of the short-lived Baku Commune in April 1918.\n\nThe majority of historic sources and accounts interpret the March Days in the context of civil war unrest. The clashes resulted in \"interethnic bloodletting\", according to Ronald Grigor Suny, with massacres and atrocities being committed by both sides."
     },
     {
       "id": "03-30-1917-1be07c8e",
@@ -1144,7 +1244,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Elze Janovna Paemurru (30 March 1917 – 14 June 1995), pseudonymously known as Els Aarne, was an Estonian composer, pianist and pedagogue, primarily during the Soviet Union. She taught at Tallinn Conservatory, her alma mater, from 1944 to 1974."
     },
     {
       "id": "03-30-1914-c28d30e1",
@@ -1160,7 +1262,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "John Lee Curtis \"Sonny Boy\" Williamson (March 30, 1914 – June 1, 1948) was an American blues harmonica player and singer-songwriter. He is often regarded as the pioneer of the blues harp as a solo instrument. He played on hundreds of recordings by many pre–World War II blues artists. Under his own name, he was one of the most recorded blues musicians of the 1930s and 1940s and is closely associated with Chicago producer Lester Melrose and Bluebird Records. His popular songs, original or adapted, include \"Good Morning, School Girl\", \"Sugar Mama\", \"Early in the Morning\", and \"Stop Breaking Down\".\n\nWilliamson's harmonica style was a great influence on postwar performers. Later in his career, he was a mentor to many up-and-coming blues musicians who moved to Chicago, including Muddy Waters. In an attempt to capitalize on Williamson's fame, Aleck \"Rice\" Miller began recording and performing as Sonny Boy Williamson in the early 1940s, and later, to distinguish the two, John Lee Williamson came to be known as Sonny Boy Williamson I or \"the original Sonny Boy\"."
     },
     {
       "id": "03-30-1913-99ffafa3",
@@ -1181,7 +1285,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Richard McGarrah Helms (March 30, 1913 – October 23, 2002) was an American government official, intelligence officer, and diplomat who served as Director of Central Intelligence (DCI) from 1966 to 1973 as well as United States Ambassador to Iran from 1973 to 1976.\n\nHelms served in the Office of Strategic Services, a wartime predecessor to the CIA, in Europe during World War II. After the war, he returned to Washington, DC, to become one of the founding officers of the CIA.\n\nFollowing the 1947 creation of the Central Intelligence Agency (CIA), Helms rose in its ranks during the presidencies of Truman, Eisenhower and Kennedy. Then, Helms was DCI under Presidents Johnson and Nixon, yielding to James R. Schlesinger in early 1973."
     },
     {
       "id": "03-30-1913-beb72dba",
@@ -1202,7 +1308,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Vincent \"Ċensu\" Tabone, (30 March 1913 – 14 March 2012) was the fourth president of Malta who also served as Minister and Nationalist MP."
     },
     {
       "id": "03-30-1912-e5872489",
@@ -1223,7 +1331,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Abd al-Hafid ibn al-Hasan (between 1875 and 1880 – 4 April 1937) was the Sultan of Morocco from 1908 to 1912 and a member of the Alaouite Dynasty. His younger brother, Abdelaziz of Morocco, preceded him. While Abd al-Hafid initially opposed his brother, finally deposing him in a coup, for giving some concessions to foreign powers, he himself became increasingly backed by the French and finally signed the protectorate treaty giving de facto control of the country to France."
     },
     {
       "id": "03-30-1912-097929ab",
@@ -1244,7 +1354,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Francis Alvin George Hamilton (March 30, 1912 – June 29, 2004) was a Canadian politician. Hamilton led the Progressive Conservative Party of Saskatchewan from 1949 until he was elected to the House of Commons of Canada in the 1957 general election. That election brought the federal Progressive Conservative Party of Canada to power under John Diefenbaker. He served as Minister of Northern Affairs and National Resources, 1957 to 1960. He promoted a new vision of northern development. He was Minister of Agriculture, 1960 to 1963, where he promoted wheat sales to China."
     },
     {
       "id": "03-30-1910-79c8c22d",
@@ -1265,7 +1377,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Józef Marcinkiewicz (30 March 1910 in Cimoszka, near Białystok, Poland – 1940 in Kharkiv, USSR) was a Polish mathematician who worked at the Stefan Batory University in Vilnius. He is considered one of the most prominent Polish mathematicians of the Interwar period. Despite his short career, he made substantial contributions to real analysis, Fourier analysis, interpolation theory, orthogonal series, complex analysis, and probability theory.\n\nConcepts named after Marcinkiewicz include the Marcinkiewicz multiplier theorem, Marcinkiewicz interpolation theorem, and Marcinkiewicz–Zygmund inequality. Following the outbreak of World War II, Marcinkiewicz enlisted in the Polish Army and, in 1940, he fell victim to the Soviet-perpetrated Katyn massacre."
     },
     {
       "id": "03-30-1900-80ee1436",
@@ -1286,7 +1400,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Archaeology or archeology is the study of human activity through the recovery and analysis of material culture. The archaeological record consists of artifacts, architecture, biofacts or ecofacts, sites, and cultural landscapes. Archaeology can be considered both a social science and a branch of the humanities. It is usually considered a rigorous specialized sub academic discipline of anthropology (in North America – the four-field approach), but may also be classified as part history or geography. The discipline involves surveying, excavation and eventually analysis of data collected, to learn more about the past. In broad scope, archaeology relies on cross-disciplinary research.\n\nArchaeologists study human prehistory and history from the development of the first stone tools at Lomekwi in East Africa 3.3 million years ago up until recent decades. Archaeology is distinct from palaeontology, which is the study of fossil remains. Archaeology is particularly important for learning about prehistoric societies, for which, by definition, there are no written records. Prehistory includes over 99% of the human past, from the Paleolithic until the advent of literacy in societies around the world. Archaeology has various goals, ranging from understanding culture history to reconstructing past lifeways to documenting and explaining changes in human societies over time."
     },
     {
       "id": "03-30-1899-0acf8dc4",
@@ -1302,7 +1418,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "The Commission on Isotopic Abundances and Atomic Weights (CIAAW) is an international scientific committee of the International Union of Pure and Applied Chemistry (IUPAC) under its Division of Inorganic Chemistry. Since 1899, it is entrusted with periodic critical evaluation of atomic weights of chemical elements and other cognate data, such as the isotopic composition of elements. The biennial CIAAW Standard Atomic Weights are accepted as the authoritative source in science and appear worldwide on the periodic table wall charts.\n\nThe use of CIAAW Standard Atomic Weights is also required legally, for example, in calculation of calorific value of natural gas (ISO 6976:1995), or in gravimetric preparation of primary reference standards in gas analysis (ISO 6142:2006). In addition, until 2019 the definition of the Kelvin, the SI unit for thermodynamic temperature, made direct reference to the isotopic composition of oxygen and hydrogen as recommended by CIAAW. The latest CIAAW report was published in May 2022."
     },
     {
       "id": "03-30-1899-a6c393da",
@@ -1318,7 +1436,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Sharadindu Bandyopadhyay (30 March 1899 – 22 September 1970) was an Indian Bengali-language writer. He was actively involved with Bengali cinema as well as Bollywood. The creator of the Bengali detective Byomkesh Bakshi, Sharadindu composed stories of a wide array of varieties including: novels, short stories, crime and detective stories, plays and screenplays. He wrote historical fiction like Kaler Mandira, Gourmollar (initially named as Mouri Nodir Teere), Tumi Sandhyar Megh, Tungabhadrar Teere, Chuya-Chandan, Maru O Sangha (later made into a Hindi film named Trishagni), Sadashib series and stories of the unnatural with the recurring character Baroda. Besides, he composed many songs and poems."
     },
     {
       "id": "03-30-1896-94ae09c8",
@@ -1339,7 +1459,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Charilaos Trikoupis (Greek: Χαρίλαος Τρικούπης; 11 July 1832 – 30 March 1896) was a Greek politician who served as a Prime Minister of Greece seven times from 1875 until 1895.\n\nHe is best remembered for introducing the vote of confidence in the Greek constitution, proposing and funding such ambitious and modern projects as the construction of the Corinth Canal, but also eventually leading the country to bankruptcy. Nowadays, he is considered the founder of modern Greece."
     },
     {
       "id": "03-30-1895-af99164c",
@@ -1360,7 +1482,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Carl Robert Lutz (30 March 1895 – 12 February 1975) was a Swiss diplomat who most notably served as the Swiss Vice Consul to Hungary in Budapest from 1942 until the end of World War II. He is credited with saving over 62,000 Jews during the Second World War in possibly the largest rescue operation of the Holocaust.\n\nDue to his actions, half of the Jewish population of Budapest survived and were not deported to Nazi extermination camps during the Holocaust. He was awarded the title of Righteous Among the Nations by Yad Vashem."
     },
     {
       "id": "03-30-1894-97400e5d",
@@ -1381,7 +1505,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Sergey Vladimirovich Ilyushin (Russian: Сергей Владимирович Ильюшин; 30 March [O.S. 18 March] 1894 – 9 February 1977) was a Soviet aircraft designer who founded the Ilyushin aircraft design bureau. He designed the Il-2 Shturmovik, which made its maiden flight in 1939. It is the most produced warplane, and remains the second most-produced aircraft in history, with some 36,000+ built, behind the US Cessna 172."
     },
     {
       "id": "03-30-1886-5cfa7076",
@@ -1402,7 +1528,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Joseph-Alfred Mousseau (July 17, 1837 – March 30, 1886), was a Canadian lawyer and politician, who served in the federal Cabinet and also as the sixth premier of Quebec."
     },
     {
       "id": "03-30-1885-c58574b7",
@@ -1423,7 +1551,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "The Panjdeh incident (spelled Penjdeh in older accounts, and known in Russian historiography as the Battle of the Kushka) was an armed engagement between the Emirate of Afghanistan and the Russian Empire in 1885 that led to a diplomatic crisis between the United Kingdom and the Russian Empire regarding the Russian expansion south-eastwards towards the Emirate of Afghanistan and the British Raj (India). After nearly completing the Russian conquest of Central Asia (Russian Turkestan), the Russians captured an Afghan border fort, threatening British interests in the area. Seeing this as a threat to their rule in India, Britain prepared for war but both sides backed down and the matter was settled diplomatically, with the Russians and Afghans exchanging territories. The incident halted further Russian expansion in Asia, except for the Pamir Mountains, and resulted in the definition of the north-western border of Afghanistan."
     },
     {
       "id": "03-30-1874-d585a2eb",
@@ -1444,7 +1574,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Nicolae Rădescu (30 March 1874 – 16 May 1953) was a Romanian army officer and political figure. He was the last pre-communist rule Prime Minister of Romania, serving from 7 December 1944 to 1 March 1945."
     },
     {
       "id": "03-30-1870-d337b227",
@@ -1465,7 +1597,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Texas is a state in the United States. Located in the south-central part of the country, it borders Louisiana, Arkansas, Oklahoma, and New Mexico. It also borders Mexico along the Rio Grande, and has a coastline on the Gulf of Mexico. Covering 268,596 square miles (695,660 km2) and with an estimated population of over 31.7 million residents in 2025, it is the second-largest state by both area and population. Texas is nicknamed the \"Lone Star State\" for the single star depicted on the Republic of Texas flag in 1836 during the Texas war for independence from Mexico, symbolizing Texans' enduring independent spirit and distinct national identity. The lone star design was originally flown in 1819 during the Long Expedition, an early attempt to liberate Texas from Spanish imperial rule.\n\nSpain was the first European country to claim and control Texas, followed by brief French colonization. The territory became part of Mexico after its independence from Spain in 1821. Increasing tensions between settlers and the Mexican government culminated in the Texas Revolution, which included the Battle of the Alamo, and led to the establishment of the independent Republic of Texas in 1836. In 1845, Texas joined the United States as the 28th state, which helped spark the Mexican–American War."
     },
     {
       "id": "03-30-1867-36c9134a",
@@ -1486,7 +1620,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "William Henry Seward (May 16, 1801 – October 10, 1872) was an American politician who served as United States Secretary of State from 1861 to 1869 and earlier served as governor of New York and as a United States senator. A determined opponent of the spread of slavery in the years leading up to the American Civil War, he was prominent in the Republican Party in its formative years and was praised for his work on behalf of the Union as Secretary of State during the Civil War. He also negotiated the treaty for the United States to purchase the Alaska Territory.\n\nSeward was born in 1801 in the village of Florida, in Orange County, New York, where his father was a farmer and owned slaves. He was educated as a lawyer and moved to the Central New York town of Auburn. Seward was elected to the New York State Senate in 1830 as an Anti-Mason. Four years later, he became the gubernatorial nominee of the Whig Party. Though he lost that race, Seward was elected governor in 1838 and won a second two-year term in 1840. During this period, he signed several laws that advanced the rights of and opportunities for black residents, as well as guaranteeing jury trials for fugitive slaves in the state. The legislation protected abolitionists, and he used his position to intervene in cases of freed black people who were enslaved in the South."
     },
     {
       "id": "03-30-1864-da9d29c2",
@@ -1502,7 +1638,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Franz Oppenheimer (March 30, 1864 – September 30, 1943) was a German-American sociologist and political economist, who published also in the area of the fundamental sociology of the state."
     },
     {
       "id": "03-30-1864-bdaa6006",
@@ -1523,7 +1661,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Louis (Ludwig) Alexander Balthasar Schindelmeisser (8 December 1811 - 30 March 1864) was a nineteenth-century German clarinetist, conductor and composer. He was born Königsberg, Prussia, and studied in Berlin and Leipzig. He was an early and enthusiastic partisan of Richard Wagner, arranging his first performances in Wiesbaden and Darmstadt of Tannhäuser, of which he conducted the premiere, Rienzi and Lohengrin."
     },
     {
       "id": "03-30-1863-233ec430",
@@ -1544,7 +1684,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "George I (born Prince William of Schleswig-Holstein-Sonderburg-Glücksburg; 24 December 1845 – 18 March 1913) was King of Greece from 30 March 1863 until his assassination on 18 March 1913. He was the first monarch of a Greek dynasty that ruled, with a few breaks, until the monarchy was abolished in 1973.\n\nOriginally a Danish prince, George was born in Copenhagen, and seemed destined for a career in the Royal Danish Navy. He was only 17 years old when he was elected king by the Greek National Assembly, which had deposed the unpopular King Otto. His nomination was both suggested and supported by the great powers: the United Kingdom of Great Britain and Ireland, the Second French Empire and the Russian Empire. He married Grand Duchess Olga Constantinovna of Russia in 1867. Two of his sisters, Alexandra and Dagmar, married into the British and Russian royal families. Edward VII of the United Kingdom and Alexander III of Russia were his brothers-in-law, and George V of the United Kingdom, Christian X of Denmark, Haakon VII of Norway, and Nicholas II of Russia were his nephews.\n\nGeorge's reign of almost 50 years (the longest in modern Greek history) was characterized by territorial gains as Greece established its place in pre-World War I Europe."
     },
     {
       "id": "03-30-1861-d6ac26a2",
@@ -1565,7 +1707,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "The discoveries of the 118 chemical elements known to exist as of 2026 are presented here in chronological order. The elements are listed generally in the order in which each was first defined as the pure element, as the exact date of discovery of most elements cannot be accurately determined. There are plans to synthesize more elements, and it is not known how many elements are possible.\n\nEach element's name, atomic number, year of first report, name of the discoverer, and notes related to the discovery are listed."
     },
     {
       "id": "03-30-1856-a44d00ab",
@@ -1586,7 +1730,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "The Treaty of Paris of 1856, signed on 30 March 1856 at the Congress of Paris, brought an end to the Crimean War (1853–1856) between the Russian Empire and an alliance of the Ottoman Empire, the United Kingdom, the Second French Empire and the Kingdom of Sardinia.\n\nThe treaty diminished Russian influence in the region. It returned Sevastopol and other towns and cities in the south of Crimea to Russia, but prohibited Russia from establishing naval or military arsenal on the coast of the Black Sea, which was made neutral territory, closing it to all warships and prohibiting fortifications and the presence of armaments on its shores. In 1871, these prohibitions were renounced in the Treaty of London.\n\nThe treaty also had Russia return to Moldavia part of its territory it had annexed in 1812 (to the mouth of the Danube, in southern Bessarabia). Russia lost any claim to influence the Danubian principalities and the Principality of Serbia, or to protect Christians in the Ottoman Empire."
     },
     {
       "id": "03-30-1855-efaee3c6",
@@ -1607,7 +1753,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "The origins of the American Civil War were rooted in the desire of the Southern states to preserve and expand the institution of slavery. Historians in the 21st century overwhelmingly agree on the centrality of slavery in the conflict, but they disagree on the North's reasons for refusing to allow the Southern states to secede. The negationist Lost Cause ideology denies that slavery was the principal cause of the secession, a view disproven by historical evidence, including the seceding states' own secession documents. After leaving the Union, Mississippi issued a declaration stating, \"Our position is thoroughly identified with the institution of slavery—the greatest material interest of the world.\"\n\nBackground factors in the run up to the Civil War were partisan politics, abolitionism, nullification versus secession, Southern and Northern nationalism, expansionism, economics, and modernization in the antebellum period. As a panel of historians emphasized in 2011, \"while slavery and its various and multifaceted discontents were the primary cause of disunion, it was disunion itself that sparked the war.\"\n\nAbraham Lincoln won the 1860 presidential election as an opponent of the extension of slavery into the U.S. territories."
     },
     {
       "id": "03-30-1844-2165e260",
@@ -1628,7 +1776,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "The Battle of Santiago (Spanish: Batalla de Santiago de 1844) was the second major battle of the Dominican War of Independence and was fought on the 30 March 1844, at Santiago de los Caballeros, Santiago Province. Although outnumbered, Dominican troops, part of the Army of The North and led by General José María Imbert, defeated Haitian Army troops led by General Jean-Louis Pierrot."
     },
     {
       "id": "03-30-1842-54bef4ff",
@@ -1649,7 +1799,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Diethyl ether, or simply ether (abbreviated as eth. or Et2O) is an organic compound with the chemical formula (CH3CH2)2O, belonging to the ether class. It is a colourless, highly volatile, sweet-smelling (termed \"ethereal odour\"), and extremely flammable liquid. It is a common solvent and was formerly used as a general anesthetic."
     },
     {
       "id": "03-30-1841-9d17071b",
@@ -1670,7 +1822,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "The National Bank of Greece (NBG) is a banking and financial services company with its headquarters in Athens, Greece. Founded in 1841 as the newly independent country's first financial institution, it has long been the largest Greek bank, a position it still held in the early 21st century. Following the financial turmoil of the Greek government-debt crisis in the 2010s, it remains one of Greece's four dominant banks together with Alpha Bank, Eurobank Ergasias, and Piraeus Bank. It has been designated as a Significant Institution since the entry into force of European Banking Supervision in 2014, and as a consequence is directly supervised by the European Central Bank. NBG offers financial products and services for corporate and institutional clients along with private and business customers. Services include banking services, brokerage, insurance, asset management, shipping finance, leasing and factoring markets.\n\nThe National Bank of Greece was Greece's dominant bank of issue from 1842 to 1928. As a consequence of Greece's territorial expansion, it shared the issuance privilege on a local basis with the Ionian Bank in the Ionian Islands between 1864 and 1920, with the Privileged Bank of Epirothessaly in those regions between 1882 and 1899, and with the Bank of Crete in Crete between 1899 and 1919."
     },
     {
       "id": "03-30-1822-f9880f46",
@@ -1691,7 +1845,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "East Florida (Spanish: Florida Oriental) was a colony of Great Britain from 1763 to 1783 and a province of the Spanish Empire from 1783 to 1821. The British gained control over Spanish Florida in 1763 as part of the Treaty of Paris that ended the Seven Years' War. Deciding that the colony was too large to administer as a single unit, British officials divided Florida into two colonies separated by the Apalachicola River: the colony of East Florida, with its capital located in St. Augustine; and West Florida, with its capital located in Pensacola. East Florida was much larger and comprised the bulk of the former Spanish colony and most of the current state of Florida. It had also been the most populated region of Spanish Florida, but before control was transferred to Britain, most residents – including virtually everyone in St. Augustine – left the territory, with most migrating to Cuba.\n\nBritain tried to attract settlers to the two Floridas without much success. The sparsely populated colonies were invited to send representatives to the Continental Congress but chose not to do so, and they remained loyal to Great Britain during the American Revolutionary War. However, as part of the 1783 treaty that ended the American Revolutionary War and marked Britain's defeat, Britain ceded both Floridas to Spain."
     },
     {
       "id": "03-30-1820-5f210120",
@@ -1712,7 +1868,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "James Whyte (30 March 1820 – 20 August 1882) was a Scottish-born Australian politician who served as the sixth Premier of Tasmania, from 20 January 1863 to 24 November 1866. Before moving to Tasmania, Whyte was a pioneering sheep-farmer in western Victoria. He and his brothers perpetrated the Fighting Hills massacre of 40–80 Aboriginal people in Victoria while recovering stolen sheep."
     },
     {
       "id": "03-30-1818-fcab9d85",
@@ -1733,7 +1891,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Augustin-Jean Fresnel (10 May 1788 – 14 July 1827) was a French civil engineer and physicist whose research in optics led to the almost unanimous acceptance of the wave theory of light, fully supplanting Newton's corpuscular theory, from the late 1830s until the end of the 19th century. He is perhaps better known for inventing the catadioptric (reflective/refractive) Fresnel lens and for pioneering the use of \"stepped\" lenses to extend the visibility of lighthouses, saving countless lives at sea. The simpler dioptric (purely refractive) stepped lens, first proposed by Count Buffon and independently reinvented by Fresnel, is used in screen magnifiers and in condenser lenses for overhead projectors.\n\nFresnel gave the first satisfactory explanation of diffraction by straight edges, including the first satisfactory wave-based explanation of rectilinear propagation. By further supposing that light waves are purely transverse, Fresnel explained the nature of polarization. He then worked on double refraction.\n\nFresnel had a lifelong battle with tuberculosis, to which he succumbed at the age of 39. He lived just long enough to receive recognition from his peers, including (on his deathbed) the Rumford Medal of the Royal Society, and his name is ubiquitous in the modern terminology of optics and waves."
     },
     {
       "id": "03-30-1815-f27ccf41",
@@ -1754,7 +1914,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Joachim Murat (25 March 1767 – 13 October 1815) was a Marshal of the Empire, regarded as the foremost cavalry commander of the Napoleonic Wars, who reigned as King of Naples as Joachim-Napoleon (Italian: Gioacchino Napoleone) from 1808 to 1815. A brother-in-law of Napoleon, he was also Admiral of France, the first Prince Murat, and Grand Duke of Berg from 1806 to 1808. He was known as the Dandy King and First Horseman of Europe.\n\nBorn in Labastide-Fortunière in southwestern France, Murat briefly pursued a vocation in the clergy before enlisting in a cavalry regiment upon the outbreak of the French Revolution. Murat distinguished himself under the command of General Napoleon Bonaparte on 13 Vendémiaire (1795), when he seized a group of large cannons and was instrumental in suppressing the royalist insurrection in Paris. He became Napoleon's aide-de-camp and commanded the cavalry during the French campaigns in Italy and Egypt. Murat played a pivotal role in the Coup of 18 Brumaire (1799), which brought Napoleon to political power. In 1800 he married Caroline Bonaparte, thus becoming a brother-in-law to Napoleon.\n\nMurat was named a Marshal of the Empire on the proclamation of the French Empire. He took part in various battles including those of Ulm, Austerlitz, Jena and Eylau, where he led a famous massed cavalry charge against the Russians."
     },
     {
       "id": "03-30-1805-0a319929",
@@ -1775,7 +1937,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Ferdinand Johann Wiedemann (30 March [O.S. 18 March] 1805 in Hapsal (now Haapsalu) – 29 December [O.S. 17 December] 1887 in Saint Petersburg) was a linguist who researched Uralic languages, mostly Estonian. Wiedemann was also a botanist.\n\nWiedemann was of German-Swedish origin. In 1869 he published an Estonian-German dictionary (Ehstnisch-deutsches Wörterbuch), which was the richest dictionary of Estonian words for a long time."
     },
     {
       "id": "03-30-1804-3756b23c",
@@ -1796,7 +1960,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Victor François de Broglie, 2nd Duke of Broglie (19 October 1718 – 30 March 1804) was an officer of the French Army. He became a Marshal of France in 1759."
     },
     {
       "id": "03-30-1793-9e5d05b0",
@@ -1817,7 +1983,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Juan Manuel José Domingo Ortiz de Rozas y López de Osornio (30 March 1793 – 14 March 1877), nicknamed \"Restorer of the Laws\", was an Argentine politician and army officer who ruled Buenos Aires Province and briefly the Argentine Confederation. Born into a wealthy family, Rosas independently amassed a personal fortune, acquiring large tracts of land in the process. Rosas enlisted his workers in a private militia, as was common for rural proprietors, and took part in the disputes that led to numerous civil wars in his country. Victorious in warfare, personally influential, and with vast landholdings and a loyal private army, Rosas became a caudillo, as provincial warlords in the region were known. He eventually reached the rank of brigadier general, the highest in the Argentine Army, and became the undisputed leader of the Federalist Party.\n\nIn December 1829, Rosas became governor of the province of Buenos Aires and established a dictatorship backed by state terrorism. In 1831, he signed the Federal Pact, recognising provincial autonomy and creating the Argentine Confederation. When his term of office ended in 1832, Rosas departed to the frontier to wage war on the indigenous peoples. After his supporters launched a coup in Buenos Aires, Rosas was asked to return and once again took office as governor."
     },
     {
       "id": "03-30-1699-f604201b",
@@ -1838,7 +2006,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Guru Gobind Singh (born Gobind Das; 22 December 1666 – 7 October 1708) was the tenth and last human Sikh Guru. He was a warrior, poet, and philosopher. In 1675, at the age of nine, he was formally made the leader of the Sikhs after his father Guru Tegh Bahadur—the ninth Sikh Guru—was executed by the emperor Aurangzeb. His four biological sons died during his lifetime—two in battle and two executed by the Mughal administrator Wazir Khan.\n\nAmong his notable contributions to Sikhism are founding the Sikh warrior community called Khalsa in 1699 and introducing the Five Ks, the five articles of faith that Khalsa Sikhs wear at all times. Guru Gobind Singh is credited with the Dasam Granth whose hymns are a sacred part of Sikh prayers and Khalsa rituals. He is also credited as the one who finalized and enshrined the Guru Granth Sahib as Sikhism's primary holy religious scripture and the eternal Guru. He also established the concept of Guru Panth as his spiritual successor, however this manner of guruship is seldom evoked today. Guru Gobind Singh is remembered as being the founder of Paonta Sahib (in 1685) and Damdama Sahib (in 1705)."
     },
     {
       "id": "03-30-1640-a616524a",
@@ -1859,7 +2029,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Sir John Trenchard (30 March 1649 – 27 April 1695) was an English politician and landowner."
     },
     {
       "id": "03-30-1296-c153c098",
@@ -1880,7 +2052,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Edward I (17/18 June 1239 – 7 July 1307), also known as Edward Longshanks and the Hammer of the Scots (Latin: Malleus Scotorum), was King of England from 1272 to 1307. Concurrently, he was Lord of Ireland, and from 1254 to 1306 ruled Gascony as Duke of Aquitaine in his capacity as a vassal of the French king. Before his accession to the throne, he was commonly referred to as the Lord Edward.\n\nThe eldest son of Henry III, Edward was involved from an early age in the political intrigues of his father's reign. In 1259, he briefly sided with a baronial reform movement, supporting the Provisions of Oxford. After reconciling with his father, he remained loyal throughout the subsequent armed conflict, known as the Second Barons' War. After the Battle of Lewes, Edward was held hostage by the rebellious barons, but escaped after a few months and defeated the baronial leader Simon de Montfort at the Battle of Evesham in 1265. Within two years, the rebellion was extinguished and, with England pacified, Edward left to join the Ninth Crusade to the Holy Land in 1270. He was on his way home in 1272 when he was informed of his father's death. Making a slow return, he reached England in 1274 and was crowned at Westminster Abbey.\n\nEdward spent much of his reign reforming royal administration and common law."
     },
     {
       "id": "03-30-1282-bd4838f3",
@@ -1901,7 +2075,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "The Sicilian Vespers (Italian: Vespri siciliani; Sicilian: Vespiri siciliani) was a successful rebellion on the island of Sicily that broke out at Easter 1282 against the rule of the French-born king Charles I of Anjou. Since taking control of the Kingdom of Sicily in 1266, the Angevin government had made itself unpopular with its exploitative policies and exclusion of native Sicilians from power.\n\nSparked by an incident in Palermo, the revolt quickly spread to the majority of Sicily. Within six weeks, approximately 13,000 French men and women were slain or expelled by the rebels, and the government of Charles lost control of the island. Seeking support for the rebellion, the Sicilians offered the throne to Peter III of Aragon, who claimed the crown on behalf of his wife, Constance of Sicily. The Aragonese intervention in the rebellion led to an expansion of the conflict into the War of the Sicilian Vespers."
     },
     {
       "id": "03-30-1135-3bb12507",
@@ -1922,7 +2098,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Moses ben Maimon (died 12 December 1204), commonly known as Maimonides and also referred to by the Hebrew acronym Rambam, was a Sephardic Jewish rabbi who is widely acknowledged as one of the most prolific and influential Torah scholars of the Middle Ages.\n\nOriginally from Córdoba, where he was born on Passover Eve of 1135 or 1138, his family was exiled from Muslim-ruled Spain shortly after the Almohad Caliphate conquered the Almoravid dynasty in 1148. Over the next two decades, Maimonides resided in Fez, Acre, Jerusalem, Alexandria, and Cairo before settling in Fustat between 1168 and 1171. During this period, he advanced his vocations and became renowned for his achievements as an astronomer, philosopher, and physician—even being appointed to serve as personal physician to Saladin of the Ayyubid Sultanate.\n\nMost contemporary Jews as far as Iraq and Yemen acclaimed Maimonides' writings on halakha and Jewish ethics. While he rose to lead the Jewish community in Egypt, he also had many loud critics, particularly in Spain. He continued to live in Fustat until his death in 1204 and is said to have been buried in Tiberias. The Tomb of Maimonides in Tiberias holds importance as a Jewish pilgrimage site."
     },
     {
       "id": "03-30-598-33b73187",
@@ -1938,7 +2116,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Maurice's Balkan campaigns were a series of military expeditions conducted by Roman Emperor Maurice (reigned 582–602) in an attempt to defend the Balkan provinces of the Roman Empire from the Avars and the South Slavs. Maurice was the only East Roman emperor, other than Anastasius I, who did his best to implement determined Balkan policies during Late Antiquity by paying adequate attention to the safety of the northern frontier against barbarian incursions. During the second half of his reign, the Balkan campaigns were the main focus of Maurice's foreign policies, as a favourable peace treaty with the Persian Empire in 591 enabled him to shift his experienced troops from the Persian front to the region. The refocusing of Roman efforts soon paid off: the frequent Roman failures before 591 were succeeded by a string of successes afterwards.\n\nAlthough it is widely believed that his campaigns were only a token measure and that Roman rule over the Balkans collapsed immediately after his overthrow in 602, Maurice was actually well on his way to forestalling the Slavic landfall on the Balkans and nearly preserved the order of Late Antiquity there. His success was undone only over ten years after his overthrow."
     },
     {
       "id": "03-30-0-26e713ae",
@@ -1958,7 +2138,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Amadeus IX (1 February 1435 – 30 March 1472), nicknamed the Happy, was the Duke of Savoy from 1465 to 1472. Known for his piety, charity, and gentle nature, he is venerated by the Catholic Church with a liturgical feast on 30 March. He was beatified by Pope Innocent XI in 1677."
     },
     {
       "id": "03-30-0-0ef0659c",
@@ -1978,7 +2160,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Maria Restituta Kafka (1 May 1894 – 30 March 1943) was an Austrian nurse of Czech descent and religious sister of the Franciscan Sisters of Christian Charity (Sorores Franciscanae a Caritate Christiana). Executed by the government in Nazi-run Austria, she is honoured as a virgin and martyr in the Catholic Church. Pope John Paul II beatified her in 1998."
     },
     {
       "id": "03-30-0-a5a39378",
@@ -1998,7 +2182,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "John Climacus (Ancient Greek: Ἰωάννης τῆς Κλίμακος; Latin: Ioannes Climacus; Arabic: يوحنا السلمي, romanized: Yuḥana al-Sêlmi; c. 579 – 649), also known as John of the Ladder, John Scholasticus and John Sinaites, was a 6th–7th century Christian monk at the monastery on Mount Sinai. He is revered as a saint by the Eastern Orthodox Church and Catholic Church."
     },
     {
       "id": "03-30-0-0f8bc538",
@@ -2018,7 +2204,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 1,
+      "extract": "Saint Mamertinus of Auxerre (French: Saint Mamert) (d. ~462 AD) was a monk and abbot. He was converted by Germanus of Auxerre and became a monk at the Abbey of Saints Cosmas and Damian, Auxerre (later rededicated to Saint Marianus of Auxerre). He later served as its abbot."
     },
     {
       "id": "03-30-0-806669ea",
@@ -2038,7 +2226,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 1,
+      "extract": "March 30 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective March 30 are broadly the same, no matter which calendar is used."
     },
     {
       "id": "03-30-0-9a3b3072",
@@ -2053,7 +2243,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Thomas Son Chasuhn (1838–1866) was one of the Korean Martyrs canonised by the Roman Catholic church in 1984. His feast day is March 30, and he is also venerated along with the rest of the 103 Korean martyrs on September 20.\n\nThomas was a devout Catholic. When Bishop Daveluy was arrested, an authority commissioned anybody to claim the confiscated objects. Everyone was too afraid to go and claim the Church property, and Thomas accepted commission to claim them. But, instead of holding its promise, the officials questioned his religion. Thomas confessed it boldly, and was thrown in prison.\n\nIt was the time of Lent, and Thomas observed with a scrupulous exactitude the fasts and the abstinences of the Church, fasts and abstinences whose rigour was doubled both by his other sufferings and the insufficient food given to the prisoners. In the same way, nothing could make him omit any of his ordinary practices of piety."
     },
     {
       "id": "03-30-0-9f360b22",
@@ -2068,7 +2260,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Land Day (Arabic: يَوْم اَلْأَرْض, romanized: Yawm al-ʾArḍ; Hebrew: יוֹם הַאֲדָמָה, romanized: Yom HaAdama), recurring on March 30, is a day of commemoration for Palestinians, both Arab citizens of Israel and those in the Israeli-occupied territories of the events of that date in 1976 in Israel.\n\nIn 1976, the Israeli government announced a plan to confiscate some 20,000 dunams (20 km2; 7.7 sq mi) of land for state purposes between the Arab villages of Sakhnin and Arraba, of which 6,300 dunams (6.3 km2; 2.4 sq mi) was Arab-owned. It formed part of the Israeli government's strategy aimed at the Judaization of the Galilee. In response, Arab towns declared a general strike and marches were organized from the Galilee to the Negev. The Israeli military and police killed six unarmed Arab demonstrators, half of whom were women; injured one hundred more; and arrested hundreds of others.\n\nScholarship on the Israeli–Palestinian conflict recognizes Land Day as a pivotal event in the struggle over land and in the relationship of Arab citizens to the Israeli state and body politic. It is significant in that it was the first time since 1948 that Arabs in Israel organized a response to Israeli policies as a Palestinian national collective."
     },
     {
       "id": "03-30-0-7a3d1824",
@@ -2088,7 +2282,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "National Doctors' Day is a day celebrated to recognize the contributions of physicians to individual lives and communities. The date varies from nation to nation depending on the event of commemoration used to mark the day. In some nations the day is marked as a holiday. Although supposed to be celebrated by patients in and benefactors of the healthcare industry, it is usually celebrated by health care organizations. Staff may organize a lunch for doctors during which physicians are presented with tokens of recognition. Historically, a card or red carnation may be sent to physicians and their spouses, along with a flower being placed on the graves of deceased physicians."
     },
     {
       "id": "03-30-0-9ffb49f2",
@@ -2108,7 +2304,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "The School Day of Non-violence and Peace (or DENIP, acronym from Catalan: Dia Escolar de la No-violència i la Pau) is an observance founded by the Spanish poet Llorenç Vidal Vidal in Mallorca in 1964 as a starting point and support for a pacifying and non-violent education of a permanent character. Different as the first proposed by the UNESCO \"Armistice Day\" in 1948, DENIP is observed on January 30 or thereabouts every year, on the anniversary of the death of Mahatma Gandhi, in schools all over the world. In countries with a Southern Hemisphere school calendar, it can be observed on 30 March. Its basic and permanent message is: \"Universal love, non-violence and peace. Universal love is better than egoism, non-violence is better than violence, and peace is better than war\". In Navarra the slogan for the 2009 was \"above all, we are friends\" (Spanish:\"Por encima de todo, somos amigos\").\n\nDENIP and World Association of Early Childhood Educators (AMEI-WAECE) collaborate to celebrate this event in the schools of the latter worldwide.\n\nFormer Director-General of UNESCO Federico Mayor Zaragoza has been promoting during decades the School Day of Non-violence and Peace, saying in Global Education Magazine: \"We can not achieve a sustainable development without a culture of peace\"."
     },
     {
       "id": "03-30-0-bb99b73f",
@@ -2123,7 +2321,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Spiritual Shouter Baptist Liberation Day is an annual public holiday celebrated in Trinidad and Tobago on 30 March. The holiday commemorates the repeal on 30 March 1951 of the 1917 Shouter Prohibition Ordinance that prohibited the activities of the Shouter or Spiritual Baptist faith.\n\nTrinidad and Tobago is the only country in the world that celebrates a public holiday for the Spiritual Baptist faith.\n\nIt is a very important event for the Spiritual Baptists in Trinidad."
     }
   ]
 }

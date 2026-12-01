@@ -6,6 +6,9 @@ Usage:
     python scripts/pipeline.py --mode full [--start-month 1] [--end-month 12] [--force]
     python scripts/pipeline.py --mode annotate   # re-apply licence blocks + image policy to existing files
     python scripts/pipeline.py --mode dyk        # add/refresh did_you_know in existing files (no event refetch)
+    python scripts/pipeline.py --mode popularity [--refresh] [--date MM-DD]
+                                                 # add popularity + extract to existing files; --refresh rebuilds
+                                                 # cache/popularity.json (monthly) and then rescoring every day
 """
 
 from __future__ import annotations
@@ -31,7 +34,9 @@ import deduplicator
 import legal
 from adapters import BaseAdapter, load_adapter
 from http_client import FetchError, RateLimitedError, get_json
+from extracts import ExtractFetcher, adds_information
 from image_licenses import ImageLicenseResolver, apply_image_policy
+from popularity import PopularityStore, article_title
 
 log = logging.getLogger("pipeline")
 
@@ -90,6 +95,9 @@ class Pipeline:
     config: dict[str, Any] = field(default_factory=dict)
     image_resolver: ImageLicenseResolver | None = None
     dyk: SourceRuntime | None = None
+    popularity: PopularityStore | None = None
+    extractor: ExtractFetcher | None = None
+    enrichment: dict[str, Any] = field(default_factory=dict)
     today: date = field(default_factory=lambda: datetime.now(timezone.utc).date())
     sleep: Any = time.sleep
     results: dict[str, str] = field(default_factory=dict)
@@ -265,6 +273,7 @@ class Pipeline:
         if previous:
             deduplicator.stabilize_ids(items, previous.get("items", []), out.get("similarity_threshold", 75))
         self.finalize_items(month, day, items, (previous or {}).get("items", []))
+        self.enrich_items(items, (previous or {}).get("items", []))
         facts = self.compute_did_you_know(month, day, items, previous)
         return self.assemble(month, day, [s.id for s in self.sources if s.id in by_source], items, facts)
 
@@ -278,6 +287,39 @@ class Pipeline:
         stats = apply_image_policy(items, self.image_resolver, previous_items)
         self.image_stats.update(stats)
         return stats
+
+    def enrich_items(
+        self, items: list[dict[str, Any]], previous_items: list[dict[str, Any]], *, refresh_extracts: bool = False
+    ) -> None:
+        """Set ``popularity`` (0-100, from the cached article statistics) and ``extract`` (every item with an article).
+
+        Unknown articles are looked up once and cached; items without a resolvable article get neither field.
+        Extracts of items that already had one are reused, so existing days are not refetched.
+        """
+        store = self.popularity
+        if store is None:
+            return
+        for item in items:
+            item.pop("popularity", None)
+            item.pop("extract", None)
+        titles = {id(item): article_title(item.get("source_url")) for item in items}
+        store.ensure(t for t in titles.values() if t)
+        old_popularity = {p["id"]: p.get("popularity") for p in previous_items}
+        for item in items:
+            title = titles[id(item)]
+            score = store.score(title)
+            if score is None and title and not store.known(title):  # lookup failed this run: keep what we had
+                score = old_popularity.get(item["id"])
+            item["popularity"] = score
+        previous = {p["id"]: p.get("extract") for p in previous_items if p.get("extract")}
+        scored = [i for i in items if i.get("popularity") is not None]
+        todo = [i for i in scored if (refresh_extracts or i["id"] not in previous) and self.extractor]
+        fetched = self.extractor.fetch_many(store.canonical(titles[id(i)]) for i in todo) if todo else {}
+        for item in scored:
+            fresh = fetched.get(store.canonical(titles[id(item)]))
+            extract = fresh or previous.get(item["id"])  # a failed refresh keeps the old text
+            if extract and adds_information(extract, item.get("summary", "")):
+                item["extract"] = extract
 
     def assemble(
         self,
@@ -303,8 +345,30 @@ class Pipeline:
                 {k: fact.get(k) for k in FACT_KEYS if k in FACT_REQUIRED or fact.get(k) is not None}
                 for fact in did_you_know
             ]
-        document["items"] = [{k: item.get(k) for k in EVENT_KEYS} for item in items]
+        document["items"] = [
+            {k: item.get(k) for k in EVENT_KEYS if k not in EVENT_OPTIONAL or item.get(k) is not None} for item in items
+        ]
         return document
+
+    def popularity_day(self, month: int, day: int, *, refresh_extracts: bool = False) -> str:
+        """Add/refresh popularity and extract in an existing file without refetching the event sources."""
+        key = f"{month:02d}-{day:02d}"
+        previous = self._read_existing(self.data_dir / f"{key}.json")
+        if not previous or not previous.get("items"):
+            return self._done(key, "popularity-skipped-no-file")
+        items = [dict(item) for item in previous["items"]]
+        self.enrich_items(items, previous["items"], refresh_extracts=refresh_extracts)
+        document = self.assemble(month, day, previous.get("sources_used", []), items, previous.get("did_you_know"))
+        try:
+            self.schema_validator.validate(document)
+        except ValidationError as exc:
+            log.error("%s: document with popularity is invalid, not writing: %s", key, exc.message[:200])
+            return self._done(key, "invalid-not-written")
+        if _comparable(previous) == _comparable(document):
+            return self._done(key, "unchanged")
+        write_json(self.data_dir / f"{key}.json", document)
+        self.wrote_any = True
+        return self._done(key, "popularity-updated")
 
     def annotate_day(self, month: int, day: int, *, force: bool = False) -> str:
         """Re-apply licence/attribution blocks and the image policy to an existing file without refetching."""
@@ -384,8 +448,9 @@ class Pipeline:
 
 EVENT_KEYS = (
     "id", "year", "year_display", "category", "title", "summary",
-    "image_url", "image_credit", "source_url", "is_featured", "providers",
+    "image_url", "image_credit", "source_url", "is_featured", "providers", "popularity", "extract",
 )
+EVENT_OPTIONAL = ("popularity", "extract")  # omitted when there is no value
 
 
 FACT_KEYS = ("id", "fact", "tag", "image_url", "image_credit", "source_url", "providers")
@@ -409,6 +474,8 @@ def update_manifest(
                 "last_updated": doc["last_updated"],
                 "event_count": len(doc["items"]),
                 "did_you_know_count": len(doc.get("did_you_know") or []),
+                "popularity_count": sum(1 for i in doc["items"] if i.get("popularity") is not None),
+                "extract_count": sum(1 for i in doc["items"] if i.get("extract")),
             }
         except (OSError, ValueError, KeyError, TypeError):
             log.warning("manifest: skipping unreadable %s", path.name)
@@ -471,7 +538,34 @@ def build_pipeline(
         config=config,
         dyk=dyk,
         image_resolver=ImageLicenseResolver(user_agent=config["user_agent"]) if resolve_images else None,
+        **enrichment_components(config, root, resolve_images),
     )
+
+
+def enrichment_components(config: dict[str, Any], root: Path, enabled: bool) -> dict[str, Any]:
+    """popularity store + extract fetcher from the ``popularity`` block of sources.json (none when disabled)."""
+    settings = config.get("popularity") or {}
+    if not enabled or not settings.get("enabled", True) or not settings:
+        return {}
+    store = PopularityStore(root / settings.get("cache_path", "cache/popularity.json"), user_agent=config["user_agent"], settings=settings)
+    extractor = ExtractFetcher(
+        user_agent=config["user_agent"],
+        settings=settings,
+    )
+    return {"popularity": store, "extractor": extractor, "enrichment": settings}
+
+
+def refresh_popularity(pipeline: Pipeline) -> None:
+    """Refetch statistics for every article linked from the existing day files and recompute the breakpoints."""
+    store = pipeline.popularity
+    titles: list[str] = []
+    for path in sorted(pipeline.data_dir.glob("[0-1][0-9]-[0-3][0-9].json")):
+        doc = pipeline._read_existing(path) or {}
+        titles.extend(t for t in (article_title(i.get("source_url")) for i in doc.get("items", [])) if t)
+    unique = sorted(set(titles))
+    log.info("popularity refresh: %d articles", len(unique))
+    store.refresh(unique)
+    store.save()
 
 
 def parse_month_day(value: str) -> tuple[int, int]:
@@ -499,11 +593,12 @@ def full_days(start_month: int = 1, end_month: int = 12) -> list[tuple[int, int]
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--mode", choices=["rolling", "full", "annotate", "dyk"], default="rolling")
+    ap.add_argument("--mode", choices=["rolling", "full", "annotate", "dyk", "popularity"], default="rolling")
     ap.add_argument("--date", help="rolling mode (or dyk mode, to limit it to those 3 days): centre date MM-DD (default: today UTC)")
     ap.add_argument("--start-month", type=int, default=1)
     ap.add_argument("--end-month", type=int, default=12)
     ap.add_argument("--force", action="store_true", help="overwrite existing files (full mode skips populated days otherwise)")
+    ap.add_argument("--refresh", action="store_true", help="popularity mode: refetch every article's statistics and recompute the score breakpoints (monthly)")
     ap.add_argument("--sources", help="comma separated source ids to use (default: all enabled)")
     ap.add_argument("--data-dir", type=Path)
     ap.add_argument("-v", "--verbose", action="store_true")
@@ -519,16 +614,24 @@ def main(argv: list[str] | None = None) -> int:
         log.error("no enabled sources")
         return 1
 
-    if args.mode == "rolling" or (args.mode == "dyk" and args.date):
+    if args.mode == "rolling" or (args.mode in ("dyk", "popularity") and args.date):
         days = rolling_days(parse_month_day(args.date) if args.date else None)
         log.info("rolling update for %s", ", ".join(f"{m:02d}-{d:02d}" for m, d in days))
     else:
         days = full_days(args.start_month, args.end_month)
         pipeline.skip_existing = not args.force
-        log.info("%s of %d days (force=%s)", {"full": "full backfill", "annotate": "annotation", "dyk": "did_you_know update"}[args.mode], len(days), args.force)
+        log.info("%s of %d days (force=%s)", {"full": "full backfill", "annotate": "annotation", "dyk": "did_you_know update", "popularity": "popularity update"}[args.mode], len(days), args.force)
 
+    if args.mode == "popularity":
+        if pipeline.popularity is None:
+            log.error("popularity is disabled in sources/sources.json")
+            return 1
+        if args.refresh:
+            refresh_popularity(pipeline)
     for month, day in days:
-        if args.mode == "annotate":
+        if args.mode == "popularity":
+            pipeline.popularity_day(month, day, refresh_extracts=args.refresh)
+        elif args.mode == "annotate":
             pipeline.annotate_day(month, day, force=args.force)
         elif args.mode == "dyk":
             pipeline.dyk_day(month, day, force=args.force)
@@ -548,12 +651,14 @@ def main(argv: list[str] | None = None) -> int:
         log.info("images: %s", ", ".join(f"{k}={v}" for k, v in sorted(pipeline.image_stats.items())))
     if pipeline.dyk_image_stats:
         log.info("did_you_know images: %s", ", ".join(f"{k}={v}" for k, v in sorted(pipeline.dyk_image_stats.items())))
+    if pipeline.popularity is not None:
+        pipeline.popularity.save()
     for source in pipeline.sources + ([pipeline.dyk] if pipeline.dyk else []):
         if source.disabled_reason:
             log.warning("source %s was disabled during the run: %s", source.id, source.disabled_reason)
 
     healthy = {"written", "unchanged", "skipped-existing", "degraded-kept-existing", "annotated", "already-annotated",
-               "dyk-added", "dyk-updated", "dyk-present"}
+               "dyk-added", "dyk-updated", "dyk-present", "popularity-updated"}
     return 0 if any(s in healthy for s in pipeline.results.values()) else 1
 
 

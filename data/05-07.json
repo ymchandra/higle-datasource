@@ -1,7 +1,7 @@
 {
   "date": "05-07",
   "display_date": "May 7",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:57:16Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -134,7 +134,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Indian Army (IA) (ISO: Bhāratīya Sēnā) is the land-based branch and largest component of the Indian Armed Forces. The president of India is the Supreme Commander of the Indian Army, and its professional head is the Chief of the Army Staff (COAS). The Indian Army was established on 1 April 1895 alongside the long established presidency armies of the East India Company, which too were absorbed into it in 1903. Some princely states maintained their own armies which formed the Imperial Service Troops which, along with the Indian Army formed the land component of the Armed Forces of the Crown of India, responsible for the defence of the Indian Empire. The Imperial Service Troops were merged into the Indian Army after independence. The units and regiments of the Indian Army have diverse histories and have participated in several battles and campaigns around the world, earning many battle and theatre honours before and after Independence.\n\nThe primary mission of the Indian Army is to ensure national security and national unity, to defend the nation from external aggression and internal threats, and to maintain peace and security within its borders. It conducts humanitarian rescue operations during natural calamities and other disturbances, such as Operation Surya Hope, and can also be requisitioned by the government to cope with internal threats."
     },
     {
       "id": "05-07-2024-2c5360f2",
@@ -155,7 +157,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Steven Frank Albini (al-BEE-nee; July 22, 1962 – May 7, 2024) was an American musician and audio engineer. He founded and fronted the influential post-hardcore and noise rock bands Big Black (1981–1987), Rapeman (1987–1989), and Shellac (1992–2024), and engineered acclaimed albums such as the Pixies' Surfer Rosa (1988), PJ Harvey's Rid of Me, Nirvana's In Utero (both 1993), and Manic Street Preachers' Journal for Plague Lovers (2009).\n\nAlbini was born in Pasadena, California, and raised in Missoula, Montana. After discovering the Ramones as a teenager, he immersed himself in punk rock and underground culture. He earned a degree in journalism at Northwestern University, Illinois, and wrote for local zines in Chicago. He formed Big Black in 1981 and recruited Santiago Durango and Dave Riley. Big Black attracted a following, releasing two albums and four EPs. In 1987 he formed Rapeman with David Wm. Sims and Rey Washam, releasing one album and one EP in 1988. He formed Shellac with Bob Weston and Todd Trainer in 1992, with whom he released several albums, including At Action Park (1994) and 1000 Hurts (2000); To All Trains was released ten days after his death.\n\nAfter Big Black's dissolution, Albini became a sought-after recording engineer, rejecting the term \"record producer\". He advocated analog recording, seeking a natural sound and preserving dynamics."
     },
     {
       "id": "05-07-2014-650d5d34",
@@ -176,7 +180,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Colin Trevor Pillinger, (9 May 1943 – 7 May 2014) was an English planetary scientist. He was a founding member of the Planetary and Space Sciences Research Institute at The Open University in Milton Keynes; he was also the principal investigator for the British Beagle 2 Mars lander project, and worked on a group of Martian meteorites."
     },
     {
       "id": "05-07-2011-e9842e68",
@@ -197,7 +203,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Willard Sterling Boyle (August 19, 1924 – May 7, 2011) was a Canadian applied physicist who shared one half of the 2009 Nobel Prize in Physics with George E. Smith for their invention of the charge-coupled device."
     },
     {
       "id": "05-07-2010-9dbf01bc",
@@ -218,7 +226,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Walter Joseph Hickel (August 18, 1919 – May 7, 2010) was an American businessman, real estate developer, and politician who served as the second governor of Alaska from 1966 to 1969 and 1990 to 1994, as well as U.S. Secretary of the Interior from 1969 to 1970. He worked as a construction worker and eventually became a construction company operator during Alaska's territorial days. Following World War II, Hickel became heavily involved with real estate development, building residential subdivisions, shopping centers and hotels. Hickel entered politics in the 1950s during Alaska's battle for statehood and remained politically active for the rest of his life.\n\nHickel served as the second governor of Alaska, defeating incumbent and first governor William A. Egan in 1966. He served as governor until 1969, ending with his resignation upon his appointment to the position of United States Secretary of the Interior in the cabinet of President Richard Nixon. Hickel later served a full term as governor from 1990 to 1994 under the banner of the Alaskan Independence Party."
     },
     {
       "id": "05-07-2009-28651fa9",
@@ -234,7 +244,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Daniel Leonard Ozark (born Orzechowski; November 26, 1923 – May 7, 2009) was an American professional coach and manager in Major League Baseball (MLB).\n\nAs manager of the Philadelphia Phillies, Ozark led the team to three consecutive National League East Division championships (1976–1978), but each year his team fell in the National League Championship Series. He was the fourth manager to reach the Championship Series (National League or American League) in three straight seasons and the first to lose all of them (Whitey Herzog would join him on the same day).\n\nAs a coach, he was a member of the World Series championship teams of the 1965 and 1981 Los Angeles Dodgers, under Hall of Fame managers Walter Alston and Tommy Lasorda."
     },
     {
       "id": "05-07-2004-638cc67c",
@@ -250,7 +262,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Nicholas Evan Berg (April 2, 1978 – May 7, 2004) was an American freelance radio-tower repairman who went to Iraq after the United States' invasion of Iraq. He was abducted and beheaded according to a video released in May 2004 by Islamist militants in response to the Abu Ghraib torture and prisoner abuse involving the United States Army and Iraqi prisoners. The CIA claimed Berg was murdered by Abu Musab al-Zarqawi. The decapitation video was released on the internet, reportedly from London to a Malaysian-hosted homepage by the Islamist organization Jama'at al-Tawhid wal-Jihad."
     },
     {
       "id": "05-07-2002-b96587ff",
@@ -271,7 +285,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "China Northern Airlines Flight 6136 (CBF6136/CJ6136) was a Chinese domestic passenger flight from Beijing Capital International Airport to Dalian Zhoushuizi International Airport. On 7 May 2002, the McDonnell Douglas MD-80 operating the flight crashed into the bay near Dalian shortly after the pilot reported fire on board, killing all 103 passengers and 9 crew members. The cause of the fire was later determined to be arson."
     },
     {
       "id": "05-07-2002-4825de69",
@@ -292,7 +308,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "EgyptAir Flight 843 was a flight from Cairo International Airport to Tunis–Carthage International Airport. On 7 May 2002, the Boeing 737-566 on the route crashed into a hill near Tunis–Carthage International Airport. Of the 6 crew members and 56 passengers, 3 crew members and 11 passengers died, making a total of 14 fatalities."
     },
     {
       "id": "05-07-2000-c4491170",
@@ -313,7 +331,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Douglas Elton Fairbanks Jr. (December 9, 1909 – May 7, 2000) was an American actor, producer, and United States Navy officer. He was a leading man during the Golden Age of Hollywood, notably in adventure and swashbuckling roles like in The Prisoner of Zenda (1937), Gunga Din (1939), and The Corsican Brothers (1941). He was the son of Douglas Fairbanks and the stepson of Mary Pickford. Fairbanks, Jr. \"picked up his father's swashbuckling style and later cut a dash in high society and royal circles.\" His first marriage was to actress Joan Crawford.\n\nFairbanks was a decorated Naval officer during the Second World War, overseeing the Beach Jumpers special warfare unit. For his war service, he received several military accolades including the Silver Star, the Legion of Merit, the French Legion of Honour and Croix de Guerre, and the British Distinguished Service Cross."
     },
     {
       "id": "05-07-1999-760f767f",
@@ -334,7 +354,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Guinea-Bissau, officially the Republic of Guinea-Bissau, is a country in West Africa that covers 36,125 square kilometres (13,948 sq mi) with an estimated population of 2,080,000. It borders Senegal to its north and Guinea to its southeast.\n\nGuinea-Bissau was once part of the kingdom of Kaabu, as well as part of the Mali Empire. Parts of this kingdom persisted until the 18th century, while a few others had been under some rule by the Portuguese Empire since the 16th century. In the 19th century, it was colonised as Portuguese Guinea. Upon independence, declared in 1973 and recognised in 1974, the name of its capital, Bissau, was added to the country's name to prevent confusion with Guinea (formerly French Guinea).\n\nGuinea-Bissau has had a history of political instability: following the bloody but ultimately successful war of independence, the winning PAIGC established a one-party socialist state, which was under military control from 1984 to 1994, when free multiparty elections were held. Several successful military coups have since interrupted peaceful transfer of power, most recently the 2025 coup, which installed the currently ruling military junta, headed by the transitional president Horta Inta-A Na Man."
     },
     {
       "id": "05-07-1999-f454ae75",
@@ -350,7 +372,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The Kosovo War (Albanian: Lufta e Kosovës; Serbian: Косовски рат, Kosovski rat) was an armed conflict in Kosovo that lasted from 28 February 1998 until 11 June 1999. It was fought between the forces of the Federal Republic of Yugoslavia (FRY), which controlled Kosovo before the war, and the Kosovo Albanian separatist militia known as the Kosovo Liberation Army (KLA). The conflict ended when the North Atlantic Treaty Organization (NATO) intervened by beginning air strikes in March 1999, which resulted in Yugoslav forces withdrawing from Kosovo.\n\nThe KLA was formed in the early 1990s to fight against the discrimination of ethnic Albanians and the repression of political dissent by the Serbian authorities, which started after the suppression of Kosovo's autonomy and other discriminatory policies against Albanians by Serbian leader Slobodan Milošević in 1989. The KLA initiated its first campaign in 1995, after Kosovo's case was left out of the Dayton Agreement and it had become clear that President Rugova's strategy of peaceful resistance had failed to bring Kosovo onto the international agenda. In June 1996, the group claimed responsibility for acts of sabotage targeting Kosovo police stations, during the Kosovo Insurgency."
     },
     {
       "id": "05-07-1999-f8fd442e",
@@ -371,7 +395,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Pope John Paul II (born Karol Józef Wojtyła; 18 May 1920 – 2 April 2005) was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005. He was the first non-Italian pope since Adrian VI in the 16th century, as well as the third longest-serving pope in history, after St. Peter and Pius IX. In addition to this, he was an important philosopher and theologian of the 20th century.\n\nIn his youth, Wojtyła worked occasionally as a stage actor. He graduated from an all-boys high school in Wadowice, Poland in 1938, shortly before World War II broke out. During the war, to avoid being kidnapped and sent to a German forced labour camp, he signed up for work in harsh conditions in a quarry. Wojtyła eventually took up acting and developed a love for the profession and participated at a local theatre. The linguistically skilled Wojtyła wanted to study Polish in university. During his studies, he was encouraged by a conversation with Adam Stefan Sapieha to study theology and become a priest. Eventually, Wojtyła rose to the position of Archbishop of Kraków and then to cardinal, both positions held by his mentor. Wojtyła was elected pope on the third day of the October 1978 conclave, becoming one of the youngest popes in more than a century. The conclave was called after the death of John Paul I, who served only 33 days as pope."
     },
     {
       "id": "05-07-1998-a159106e",
@@ -392,7 +418,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Mercedes-Benz, commonly referred to simply as Mercedes and occasionally as Benz, is a German luxury automotive brand that was founded in 1926. Mercedes-Benz AG (a subsidiary of the Mercedes-Benz Group, established in 2019) is based in Stuttgart, Baden-Württemberg, Germany. Mercedes-Benz AG manufactures luxury vehicles and light commercial vehicles, all branded under the Mercedes-Benz name. From November 2019 onwards, the production of Mercedes-Benz-branded heavy commercial vehicles (trucks and buses) has been managed by Daimler Truck, which separated from the Mercedes-Benz Group to form an independent entity at the end of 2021.\n\nIn 2018, Mercedes-Benz became the world's largest premium vehicle brand, with a sales volume of 2.31 million passenger cars.\n\nThe roots of the brand trace back to the 1901 Mercedes by Daimler-Motoren-Gesellschaft and the 1886 Benz Patent-Motorwagen and 1894 Benz Velo by Carl Benz, which is widely recognised as the first automobile powered by an internal combustion engine. The brand’s slogan is \"The Best or Nothing\"."
     },
     {
       "id": "05-07-1998-71784b7e",
@@ -413,7 +441,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Allan MacLeod Cormack (February 23, 1924 – May 7, 1998) was a South African and American physicist, academic, and Nobel Laureate. He was Professor of Physics at Tufts University and won the 1979 Nobel Prize in Physiology or Medicine (along with Godfrey Hounsfield) for his work on X-ray computed tomography (CT), a significant and unusual achievement since Cormack did not hold a doctoral degree in any scientific field."
     },
     {
       "id": "05-07-1995-f6d4e8f2",
@@ -434,7 +464,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Ray McKinley (June 18, 1910 – May 7, 1995) was an American jazz drummer, singer, and bandleader. He played drums and later led the Major Glenn Miller Army Air Forces Orchestra in Europe. He also led the new Glenn Miller Orchestra in 1956."
     },
     {
       "id": "05-07-1994-3aab6bdb",
@@ -455,7 +487,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Edvard Munch (MUUNK; 12 December 1863 – 23 January 1944) was a Norwegian painter. His 1893 work The Scream has become one of the most iconic and acclaimed images in all of Western art.\n\nMunch's childhood was overshadowed by illness, bereavement and the dread of inheriting a mental condition that ran in the family. Studying at the Royal School of Art and Design in Kristiania (Oslo), Munch began to live a bohemian life under the influence of the nihilist Hans Jæger, who urged him to paint his own emotional and psychological state ('soul painting'); from this emerged his distinctive style.\n\nTravel brought new influences and outlets. In Paris, he learned much from Paul Gauguin, Vincent van Gogh and Henri de Toulouse-Lautrec, especially their use of color. In Berlin, he met the Swedish dramatist August Strindberg, whom he painted, as he embarked on a major series of paintings he later called The Frieze of Life, depicting a series of deeply felt themes such as love, anxiety, jealousy and betrayal, steeped in atmosphere."
     },
     {
       "id": "05-07-1992-b33adab0",
@@ -476,7 +510,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Michigan is a peninsular state in the Great Lakes and Upper Midwest regions of the United States. It shares water and land boundaries with Minnesota to the northwest, Wisconsin to the west, Indiana and Illinois to the southwest, Ohio to the southeast, and the Canadian province of Ontario to the east, northeast and north. With a population of 10.13 million and an area of 96,716 sq mi (250,490 km2), Michigan is the tenth-most populous state and the 11th-largest state by area. The state capital is Lansing, while its most populous city is Detroit. Other important metropolitan centers include Grand Rapids, Flint, Ann Arbor, Kalamazoo, the Tri-Cities, and Muskegon.\n\nMichigan consists of two peninsulas: the more populated Lower Peninsula and the heavily forested Upper Peninsula, separated by the Straits of Mackinac. Bordering four of the five Great Lakes and Lake St. Clair, Michigan has the longest freshwater coastline of any U.S. political subdivision, measuring 3,288 miles. The state ranks second behind Alaska in water coverage by square miles and first in percentage, with approximately 42%, and it also contains 64,980 inland lakes and ponds. It is the largest state by total area east of the Mississippi River.\n\nThe Great Lakes region has largely been inhabited for thousands of years by Indigenous peoples such as the Ojibwe, Odawa, Potawatomi, and Wendat."
     },
     {
       "id": "05-07-1992-0d2562c9",
@@ -497,7 +533,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Space Shuttle program was the fourth human spaceflight program carried out by the U.S. National Aeronautics and Space Administration (NASA), which accomplished routine transportation for Earth-to-orbit crew and cargo from 1981 to 2011. Its official program name was carried over from the 1969 plan for the Space Transportation System (STS) of reusable spacecraft. Only the shuttle and supporting rockets were funded for development; a proposed nuclear lunar shuttle in the plan was canceled in 1972. It flew 135 missions and carried 355 astronauts from 16 countries, many on multiple trips.\n\nThe Space Shuttle, composed of an orbiter launched with two reusable solid rocket boosters and a disposable external fuel tank, carried up to eight astronauts and up to 50,000 lb (23,000 kg) of payload into low Earth orbit (LEO). When its mission was complete, the orbiter would reenter the Earth's atmosphere and land like a glider at either the Kennedy Space Center or Edwards Air Force Base.\n\nThe Shuttle is the only winged crewed spacecraft to have achieved orbit and landing, and the first reusable crewed space vehicle that made multiple flights into orbit. Its missions involved carrying large payloads to various orbits including the International Space Station (ISS), providing crew rotation for the space station, and performing service missions on the Hubble Space Telescope."
     },
     {
       "id": "05-07-1992-73663b9d",
@@ -518,7 +556,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "McDonald's Corporation is an American multinational fast food restaurant chain. Founded in 1940 as a restaurant operated by brothers Richard and Maurice McDonald in San Bernardino, California, the company has grown into one of the world's largest restaurant chains. At the end of 2025, the McDonald's system comprised 45,356 restaurants in more than 100 countries, approximately 95% of which were operated by franchisees.\n\nThe McDonald brothers introduced their streamlined food-production system, later known as the Speedee Service System, during the 1940s. The Golden Arches design was introduced in 1953. Businessman Ray Kroc became a McDonald's franchise agent in 1955 and opened a restaurant in Des Plaines, Illinois. He purchased the brothers' ownership stake in the company in 1961 and oversaw its domestic and international global expansion.\n\nMcDonald's generates revenue from sales at company-operated restaurants and from rent, royalties, and fees paid by franchisees. At the end of 2025, the company owned approximately 56% of the land and 80% of the restaurant buildings within its consolidated markets. McDonald's directly employed more than 150,000 people, while more than two million additional people worked at independently operated franchised restaurants."
     },
     {
       "id": "05-07-1976-dd1fa790",
@@ -539,7 +579,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Michael Patrick Murphy (May 7, 1976 – June 28, 2005) was a United States Navy SEAL officer who was awarded the U.S. military's highest decoration, the Medal of Honor, for his actions during the War in Afghanistan. He was the first member of the United States Navy (USN) to receive the award since the Vietnam War. His other posthumous awards include the Silver Star Medal and the Purple Heart.\n\nMichael Murphy was born and raised in Suffolk County, New York. He graduated from Pennsylvania State University with honors and dual degrees in political science and psychology. After college he accepted a commission in the USN and became a United States Navy SEAL in July 2002. After participating in several war on terrorism missions, he was killed on June 28, 2005, after his team was compromised and surrounded by Taliban forces near Asadabad, Afghanistan.\n\nThe USN ship USS Michael Murphy and several civilian and military buildings have been named in his honor."
     },
     {
       "id": "05-07-1975-1c16ee6c",
@@ -560,7 +602,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Martina Gillian Topley-Bird (née Topley; born 7 May 1975) is an English singer, songwriter, and multi-instrumentalist who first gained fame as the featured female vocalist on trip hop pioneer Tricky's debut album, Maxinquaye (1995). She also worked with him on his subsequent albums, Nearly God and Pre-Millennium Tension (both in 1996). In 2003, Topley-Bird released her debut solo album, Quixotic, which was critically praised and earned her a Mercury Prize nomination.\n\nThis was followed by Anything (2004), The Blue God (2008), and Some Place Simple (2010). She has also collaborated with Gorillaz, appearing on their album Demon Days (2005), as well as with Mark Lanegan, Diplo, and Massive Attack on Heligoland (2010), which she followed by a world tour with the group. Her song \"Sandpaper Kisses\" was covered by Stephen Marley and sampled by artists such as Berry Weight and The Weeknd and used in the video game Fahrenheit."
     },
     {
       "id": "05-07-1968-e112fb0a",
@@ -581,7 +625,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Lisa Sarah MacCormack Raitt (born May 7, 1968) is a former Canadian politician who served as a federal Cabinet minister and member of Parliament (MP) from 2008 to 2019. A member of the Conservative Party, Raitt was elected to the House of Commons in the 2008 election, representing Halton. Shortly after her election, Prime Minister Stephen Harper named her minister of natural resources, holding the role until 2010, when she became minister of labour. In 2013, she became minister of transport, remaining in the role until the Conservatives were defeated by the Liberal Party in the 2015 election. Raitt was re-elected in the newly formed riding of Milton. She contested the Conservative leadership in 2017, losing to Andrew Scheer, who made her deputy party leader and deputy opposition leader, a role she would hold until she was defeated in the 2019 election. Since leaving politics, she has been the vice chair of Global Investment Banking at the Canadian Imperial Bank of Commerce (CIBC)."
     },
     {
       "id": "05-07-1964-e9b13112",
@@ -597,7 +643,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Pacific Air Lines Flight 773 was a Fairchild F27A Friendship airliner that crashed on May 7, 1964, near San Ramon, California, a suburb in the East Bay, east of Oakland. The crash was most likely the first instance in the United States of an airliner's pilots being shot by a passenger as part of a murder–suicide. Francisco Paula Gonzales, 27, shot both pilots before turning the gun on himself, causing the plane to crash, killing all 44 aboard.\n\nThe crash of Flight 773 remains the deadliest act of mass murder in California history, one death more than the subsequent Pacific Southwest Airlines Flight 1771 hijacking in 1987."
     },
     {
       "id": "05-07-1960-8489f898",
@@ -618,7 +666,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "05-07-1956-46317ca3",
@@ -639,7 +689,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Jan Pieter Balkenende Jr. (born 7 May 1956), commonly known as Jan Peter Balkenende, is a Dutch jurist and politician of the Christian Democratic Appeal (CDA) who served as Prime Minister of the Netherlands from 22 July 2002 to 14 October 2010.\n\nBalkenende studied History and Law at the Free University Amsterdam obtaining Master of Arts and law degrees and worked as a legal counsel for the academic council of his alma mater before finishing his thesis and graduated as a PhD in governmental studies and worked as a professor of Christian theology at his alma mater from April 1993 until May 2002. After the election of 1998, Balkenende was elected as a Member of the House of Representatives on 19 May 1998 and served as a frontbencher and spokesperson for Finances and as deputy parliamentary leader. After Party Leader and Parliamentary leader, Jaap de Hoop Scheffer stepped down before an upcoming election Balkenende announced his candidacy and was selected as his successor on 1 October 2001. For the election of 2002, Balkenende served as lead candidate and after a cabinet formation with the Pim Fortuyn List and the People's Party for Freedom and Democracy formed the Cabinet Balkenende I and became Prime Minister of the Netherlands taking office 22 July 2002.\n\nThe cabinet of Balkenende I fell just 87 days into its term."
     },
     {
       "id": "05-07-1954-92e0d425",
@@ -660,7 +712,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The First Indochina War, known alternatively as the French Indochina War, was fought in French Indochina between the French Union and the Viet Minh and their respective allies, from 19 December 1946 until 11 August 1954. Most of the engagements of this conflict occurred in Vietnam.\n\nAt the Potsdam Conference in July 1945, the Allied Combined Chiefs of Staff decided that Indochina south of latitude 16° north was to be included in the South East Asia Command under British Admiral Mountbatten. On 25 August 1945, Vietnamese Emperor Bảo Đại abdicated, handing power over to the Viet Minh. On 2 September, Ho Chi Minh proclaimed the establishment of the Democratic Republic of Vietnam (DRV). Also in September 1945, Chinese forces entered Hanoi, and Japanese forces north of the 16th parallel surrendered to Generalissimo Chiang Kai-shek. At the same time, British forces landed in Saigon, and Japanese forces in the south surrendered to the British. The Chinese Nationalists acknowledged the DRV and the communist-led Viet Minh, then in power in Hanoi. The British refused to do that in Saigon, in deference to the French.\n\nOn 23 September 1945, French forces overthrew the Viet Minh administration in Saigon and declared French authority restored south of the 16th parallel. Guerrilla warfare began around Saigon immediately."
     },
     {
       "id": "05-07-1952-e9bc2c87",
@@ -681,7 +735,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "An integrated circuit (IC), also known as a microchip or simply chip, is a compact assembly of electronic circuits formed from various electronic components, such as transistors, resistors, and capacitors, and their interconnections. These components are fabricated onto a thin, flat piece (\"chip\") of semiconductor material, most commonly silicon.\n\nIntegrated circuits are integral to a wide variety of electronic devices, including computers, smartphones, and televisions, and perform functions such as data processing, control, memory, mass storage and power management. They have transformed the field of electronics by enabling device miniaturization, improving performance and reducing cost.\n\nCompared to assemblies built from discrete components, integrated circuits are orders of magnitude smaller, faster, more energy-efficient, and less expensive, allowing for a very high transistor count. Its capability for mass production, its high reliability, and the standardized, modular approach of integrated circuit design facilitated rapid replacement of designs using discrete transistors. Today, ICs are present in virtually all electronic devices and have revolutionized modern technology."
     },
     {
       "id": "05-07-1950-3924edfb",
@@ -702,7 +758,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "John Dowling Coates (born 7 May 1950) is an Australian lawyer, sports administrator and businessman. He is a member of the International Olympic Committee (IOC) having been a vice president from 2013 to 2017 and again since 2020, and is the former president of the Australian Olympic Committee and chair of the Australian Olympic Foundation. Alongside these roles Coates is also the president of the Court of Arbitration for Sport and the International Council of Arbitration for Sport."
     },
     {
       "id": "05-07-1946-b74a4a63",
@@ -723,7 +781,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Masaru Ibuka (井深 大 Ibuka Masaru; April 11, 1908 – December 19, 1997) was a Japanese electronics industrialist and co-founder of Sony, along with Akio Morita."
     },
     {
       "id": "05-07-1945-19fe4c8c",
@@ -744,7 +804,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "U-boats are naval submarines operated by Germany, especially during World War I and World War II. The term is an anglicized form of the German word U-Boot [ˈuːboːt], a shortening of Unterseeboot (lit. 'under-sea boat'). Austro-Hungarian Navy submarines were also known as U-boats.\n\nU-boats are especially known for their use in unrestricted submarine warfare in both world wars, attempting to disrupt merchant traffic towards the United Kingdom to force them out of the war. In World War I, Germany intermittently waged unrestricted submarine warfare against the UK: a first campaign in 1915 was abandoned after strong protests from the United States but in February 1917 the Germans, facing deadlock on the continent, saw no other option than to resume the campaign. The renewed campaign failed to achieve its goal mainly because of the introduction of convoys. Instead the campaign ensured final defeat as the campaign was a contributing factor to the entry of the US in World War I.\n\nIn World War II, Karl Dönitz, supreme commander of the Kriegsmarine's U-boat arm (Befehlshaber der Unterseeboote), was convinced the UK and its convoys could be defeated by new tactics, and tried to focus on convoy battles."
     },
     {
       "id": "05-07-1943-cc01f8eb",
@@ -765,7 +827,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "John Charles Bannon (7 May 1943 – 13 December 2015) was an Australian politician and academic. He was the 39th Premier of South Australia, leading the South Australian Branch of the Australian Labor Party from a single term in opposition back to government at the 1982 election.\n\nAt the 1985 election Bannon's government was re-elected with an increased majority, but it was reduced to minority government status at the 1989 election. In 1992 Bannon became Labor's longest-serving and South Australia's second longest-serving Premier. As a result of the State Bank collapse, he resigned as Premier in 1992, and from parliament at the 1993 election landslide. He was also an academic and the Head of St Mark's College."
     },
     {
       "id": "05-07-1943-de2ab1e3",
@@ -786,7 +850,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Ali Fethi Okyar (29 April 1880 – 7 May 1943) was a Turkish diplomat and politician, who also served as a military officer and diplomat during the last decade of the Ottoman Empire. He was also the second Prime Minister of Turkey (1924–1925) and the second Speaker of the Turkish Parliament after Mustafa Kemal Atatürk."
     },
     {
       "id": "05-07-1942-1b0f2afe",
@@ -807,7 +873,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "The Battle of the Coral Sea, from 4 to 8 May 1942, was a major naval battle between the Imperial Japanese Navy (IJN) and naval and air forces of the United States and Australia. Taking place in the Pacific Theatre of World War II, the battle was the first naval action in which the opposing fleets neither sighted nor fired upon one another, attacking over the horizon from aircraft carriers instead. It was also the first military battle between aircraft carriers.\n\nTo strengthen their defensive position in the South Pacific, the Japanese decided to invade and occupy Port Moresby (in the Territory of Papua) and Tulagi (in the southeastern Solomon Islands). The plan, Operation Mo, involved several major units of Japan's Combined Fleet. Two fleet carriers and a light carrier were assigned to provide air cover for the invasion forces, under the overall command of Admiral Shigeyoshi Inoue. The US learned of the Japanese plan through signals intelligence and sent two US Navy carrier task forces and a joint Australian-American cruiser force to oppose the offensive, under the overall command of US Admiral Frank J. Fletcher.\n\nOn 3–4 May, Japanese forces invaded and occupied Tulagi, although several supporting warships were sunk or damaged in a surprise attack by the US carrier Yorktown."
     },
     {
       "id": "05-07-1942-bb987f54",
@@ -828,7 +896,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Paul Felix Weingartner, Edler von Münzberg (2 June 1863 – 7 May 1942) was an Austrian conductor, composer and pianist."
     },
     {
       "id": "05-07-1941-e4c2d7a7",
@@ -849,7 +919,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Sir James George Frazer (1 January 1854 – 7 May 1941) was a Scottish social anthropologist and folklorist influential in the early stages of the modern studies of mythology and comparative religion."
     },
     {
       "id": "05-07-1940-73b756b9",
@@ -870,7 +942,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "The Norway Debate, sometimes called the Narvik Debate, was a momentous debate in the British House of Commons from 7 to 9 May 1940, during the Second World War. The official title of the debate, as held in the Hansard parliamentary archive, is Conduct of the War. Scheduled in advance, it was initiated by an adjournment motion enabling the Commons to freely discuss the progress of the Norwegian campaign. The debate quickly brought to a head widespread dissatisfaction with the overall conduct of the war by Neville Chamberlain's government.\n\nChamberlain's government was criticised not only by the Opposition but also by respected members of his own Conservative Party. At the end of the second day, there was a division of the House for the members (MPs) to hold a no confidence motion. Over a quarter of Conservative members voted with the Opposition or abstained, despite a three-line whip. The vote was won by the government but by a drastically reduced majority.\n\nThere were calls for national unity to be established by formation of an all-party coalition, but it was not possible for Chamberlain to reach agreement with the opposition Labour and Liberal parties. They refused to serve under him, although they were willing to accept another Conservative as prime minister."
     },
     {
       "id": "05-07-1939-b809f87c",
@@ -891,7 +965,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Ruggero Deodato (7 May 1939 – 29 December 2022) was an Italian film and television director, screenwriter, and occasional actor.\n\nHis career spanned a wide-range of genres including peplum, comedy, drama, poliziottesco, and science fiction, yet he is perhaps best known for directing violent and gory horror films with strong elements of realism. His most notable film is Cannibal Holocaust, considered one of the most controversial and brutal in the history of cinema, which was seized, banned or heavily censored in many countries, and which contained special effects so realistic that they led to Deodato being arrested on suspicion of murder. Cannibal Holocaust is also cited as a precursor of found footage films such as The Blair Witch Project and The Last Broadcast. The film strengthened Deodato's fame as an \"extreme\" director and earned him the nickname \"Monsieur Cannibal\" in France.\n\nDeodato was an influence on film directors like Oliver Stone, Quentin Tarantino, Eli Roth and Nicolas Winding Refn."
     },
     {
       "id": "05-07-1939-adc44e9c",
@@ -912,7 +988,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Rudolphus Franciscus Marie \"Ruud\" Lubbers (7 May 1939 – 14 February 2018) was a Dutch politician, diplomat and businessman who served as prime minister of the Netherlands from 1982 to 1994, and as United Nations High Commissioner for Refugees from 2001 to 2005. He was a member of the Catholic People's Party (KVP), which later merged to become the Christian Democratic Appeal (CDA) party.\n\nLubbers studied Economics at the Erasmus School of Economics obtaining a Master of Science degree and worked as a corporate director for the manufacturing company Hollandia in Rotterdam from April 1963 until May 1973 and as trade association executive for the Christian Employers' Association (NCW) from January 1965 until May 1973. After the election of 1972 Lubbers was appointed as Minister of Economic Affairs in the Den Uyl cabinet taking office on 11 May 1973. Lubbers was elected as a Member of the House of Representatives after the election of 1977 serving from 8 June 1977 until 8 September 1977. Following the cabinet formation of 1977 Lubbers was asked to become Minister of Housing and Spatial Planning in the new cabinet but declined and returned as a Member of the House of Representatives on 22 December 1977, serving as a frontbencher and spokesperson for Economic Affairs."
     },
     {
       "id": "05-07-1939-ad5cc61a",
@@ -933,7 +1011,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Sidney Altman (May 7, 1939 – April 5, 2022) was a Canadian-American molecular biologist, who was the Sterling Professor of Molecular, Cellular, and Developmental Biology and Chemistry at Yale University. In 1989, he shared the Nobel Prize in Chemistry with Thomas R. Cech for their work on the catalytic properties of RNA."
     },
     {
       "id": "05-07-1937-119a996c",
@@ -954,7 +1034,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Spanish Civil War (Spanish: guerra civil española) was fought in Spain from 1936 to 1939 between the Republicans and the Nationalist rebels. Republicans loyal to the left-leaning Popular Front government of the Second Spanish Republic included socialists, anarchists, communists, and separatists, supported by the Soviet Union. The opposing Nationalists were an alliance of Falangists, monarchists, conservatives, and traditionalists, who established the military-led Spanish State and were directly aided by an intervention from Fascist Italy and participation of Nazi Germany. Due to the international political climate at the time, the war was variously viewed as class struggle, religious struggle, or struggle between republican democracy and dictatorship, revolution and counterrevolution, or communism and fascism. The Nationalists won the war in early 1939, and ruled Spain until Franco's death in November 1975.\n\nThe war began after the partial failure of the coup d'état of July 1936 against the Popular Front government by a group of generals of the Spanish Republican Armed Forces. They were supported by right-wing groups including the Christian traditionalist party CEDA; monarchists, including both the opposing Alfonsists and the religious conservative Carlists; and the Falange Española de las JONS, a fascist political party."
     },
     {
       "id": "05-07-1932-01889f25",
@@ -975,7 +1057,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Pietro Vichi \"Pete\" Domenici (doh-MEN-ih-chee; May 7, 1932 – September 13, 2017) was an American attorney and politician who served as a United States senator from New Mexico from 1973 to 2009. A member of the Republican Party, he served six terms in the Senate, making him the longest-tenured U.S. Senator in the state's history. To date, Domenici is the last Republican to be elected to the Senate from New Mexico. He was succeeded by Democratic U.S. Representative Tom Udall.\n\nDuring Domenici's tenure in the Senate, he advocated waterway usage fees, nuclear power and related causes. He received criticism for his environmental record and extramarital affair. Domenici chaired several key committees including the Senate Budget Committee and Senate Energy Committee."
     },
     {
       "id": "05-07-1931-1b7b1922",
@@ -991,7 +1075,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Francis \"Two Gun\" Crowley (October 31, 1912 – January 21, 1932) was an American murderer. His crime spree lasted nearly three months, ending in a two-hour shootout with the New York City Police Department on May 7, 1931 that was witnessed by 15,000 bystanders and received national attention. In 1932, he was executed on the electric chair of Sing Sing Prison. His story was referenced in Dale Carnegie's How to Win Friends and Influence People."
     },
     {
       "id": "05-07-1930-c89f7152",
@@ -1007,7 +1093,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "The 1930 Salmas earthquake occurred on 7 May at 01:34:26 IRST in West Azerbaijan province, Iran. The earthquake, which was among Iran's largest, measured 7.1 on the moment magnitude scale and had a maximum Mercalli intensity of IX (Violent). Prior to the earthquake a strong foreshock was felt fifteen hours earlier. Reports from seismologists and seismological organizations indicate that up to 3,000 fatalities may have occurred in northwest Iran and southeast Turkey.\n\nSixty villages (including the large settlement of Dilman, which was relocated and rebuilt as Salmas) were destroyed in the Salmas Plain and in the surrounding mountainous regions. A sequence of aftershocks affected many villages, inflicting damage on some that had escaped devastation during the mainshock. An inspection of the region was undertaken, but not until decades later, at which time substantial surface faulting and other ground effects were documented."
     },
     {
       "id": "05-07-1929-2680757c",
@@ -1028,7 +1116,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Richard Hirschfeld Williams (May 7, 1929 – July 7, 2011) was an American left fielder, third baseman, manager, coach and front-office consultant in Major League Baseball (MLB). Known especially as a hard-driving, sharp-tongued manager from 1967 to 1969 and from 1971 to 1988, he led teams to three American League pennants, one National League pennant, and two World Series triumphs. He is one of nine managers to win pennants in both major leagues, and joined Bill McKechnie in becoming only the second manager to lead three franchises to the Series (Bruce Bochy, in 2023, became the third). He and Lou Piniella are the only managers in history to lead four teams to seasons of 90 or more wins. Williams was inducted into the National Baseball Hall of Fame in 2008 following his election by the Veterans Committee."
     },
     {
       "id": "05-07-1927-e5e118ba",
@@ -1049,7 +1139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Ruth Prawer Jhabvala (née Prawer; 7 May 1927 – 3 April 2013) was a British and American novelist and screenwriter. She is best known for her collaboration with Merchant Ivory Productions, made up of film director James Ivory and producer Ismail Merchant.\n\nAfter marrying Indian architect Cyrus Jhabvala in 1951 and moving from England to New Delhi, she began to write novels and tales on Indian subjects. She wrote a dozen novels, 23 screenplays, and eight collections of short stories. After moving to the United States, she started writing screenplays for Merchant Ivory films. She is the only person to have won both a Booker Prize and an Oscar."
     },
     {
       "id": "05-07-1925-e498a9b6",
@@ -1070,7 +1162,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "William Hesketh Lever, 1st Viscount Leverhulme (19 September 1851 – 7 May 1925) was an English industrialist, philanthropist, and politician. Educated at a small private school until the age of nine, then at church schools, he joined his father's wholesale grocery business in Bolton at the age of fifteen. Following an apprenticeship and a series of appointments in the family business, which he successfully expanded, he began manufacturing Sunlight Soap, building a substantial business empire with many well-known brands such as Lux and Lifebuoy. In 1886, together with his brother, James, he established Lever Brothers, which was one of the first companies to manufacture soap from vegetable oils, and which is now part of the British multinational Unilever. In politics, Lever briefly sat as a Liberal MP for Wirral and later, as Lord Leverhulme, in the House of Lords as a peer. He was an advocate for expansion of the British Empire, particularly in Africa and Asia, which supplied palm oil, a key ingredient in Lever's product line. His firm had become associated with activities in the Belgian Congo by 1911.\n\nA patron of the arts, Lever began collecting artworks in 1893 when he bought a painting by Edmund Leighton."
     },
     {
       "id": "05-07-1920-c225c51d",
@@ -1091,7 +1185,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Polish–Soviet War (14 February 1919 – 18 March 1921) was fought primarily between the Second Polish Republic and the Russian Soviet Federative Socialist Republic, following World War I and the Russian Revolution.\n\nAfter the collapse of the Central Powers and the Armistice of 11 November 1918, Vladimir Lenin's Soviet Russia annulled the Treaty of Brest-Litovsk and moved forces westward to reclaim the Ober Ost regions abandoned by the Germans. Lenin viewed the newly independent Poland as a critical route for spreading communist revolutions into Europe. Meanwhile, Polish leaders, including Józef Piłsudski, aimed to restore Poland's pre-1772 borders and secure the country's position in the region. Throughout 1919, Polish forces occupied much of present-day Lithuania and Belarus, emerging victorious in the Polish–Ukrainian War. However, Soviet forces regained strength after their victories in the Russian Civil War, and Symon Petliura, leader of the Ukrainian People's Republic, was forced to ally with Piłsudski in 1920 to resist the advancing Bolsheviks.\n\nIn April 1920, Piłsudski launched the Kiev offensive with the goal of securing favorable borders for Poland. On 7 May, Polish and allied Ukrainian forces captured Kiev, though Soviet armies in the area were not decisively defeated."
     },
     {
       "id": "05-07-1920-d8d20474",
@@ -1112,7 +1208,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "The Treaty of Moscow (Russian: Московский договор, Moskovskiy dogovor; Georgian: მოსკოვის ხელშეკრულება, moskovis khelshekruleba), signed between Soviet Russia (RSFSR) and the Democratic Republic of Georgia (DRG) in Moscow on 7 May 1920, granted de jure recognition of Georgian independence in exchange for promising not to grant asylum on Georgian soil to troops of powers hostile to Bolshevik Russia."
     },
     {
       "id": "05-07-1919-1859d474",
@@ -1133,7 +1231,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "María Eva Duarte de Perón (née Duarte; 7 May 1919 – 26 July 1952), better known as Eva \"Evita\" Perón, was an Argentine politician, activist, and actress who served as First Lady of Argentina from June 1946 until her death in July 1952, as the wife of Argentine President Juan Perón. She was born into poverty in the rural village of Los Toldos, in the Pampas, as the youngest of five children. In 1934, at age 15, she moved to Buenos Aires to pursue a career as a stage, radio, and film actress. She married Perón in 1945, when he was still an army colonel, and was propelled onto the political stage when he became President of Argentina. She became a central figure of Peronism and Argentine culture because of the Eva Perón Foundation, a charitable organization perceived by many Argentinians as highly impactful.\n\nShe met Colonel Juan Perón on 22 January 1944 during a charity event at the Luna Park Stadium to benefit the victims of an earthquake in San Juan, Argentina. The two were married the following year. When Perón became president, Eva Perón became powerful within the pro-Peronist trade unions, primarily for speaking on behalf of labor rights. She ran the Ministries of Labor and Health, founded and ran the Eva Perón Foundation, championed women's suffrage in Argentina, and founded and ran the nation's first large-scale female political party, the Female Peronist Party."
     },
     {
       "id": "05-07-1915-8f02b6af",
@@ -1154,7 +1254,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "05-07-1911-66b08ccc",
@@ -1175,7 +1277,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Ishirō Honda (Japanese: 本多 猪（い）四（し）郎（ろう）, Hepburn: Honda Ishirō; 7 May 1911 – 28 February 1993) was a Japanese filmmaker who directed 46 feature films in a career spanning five decades. He is acknowledged as the most internationally successful Japanese filmmaker prior to Hayao Miyazaki and one of the founders of modern disaster film, with his films having a significant influence on the film industry. Despite directing many drama, war, documentary, and comedy films, Honda is best remembered for directing and co-creating the kaiju genre with special effects director Eiji Tsuburaya.\n\nHonda entered the Japanese film industry in 1934, initially working as a third assistant director. After 15 years of working on numerous films as an assistant director, he made his directorial debut with the short documentary film Ise-Shima (1949). Honda's first feature film, The Blue Pearl (1952), was a critical success in Japan at the time and would lead him to direct three subsequent drama films.\n\nIn 1954, Honda directed and co-wrote Godzilla, which became a box-office success in Japan and earned two Japanese Movie Association nominations. Because of the film's commercial success in Japan, it spawned a multimedia franchise, recognized by Guinness World Records as the longest-running film franchise in history, that established the kaiju and tokusatsu genres."
     },
     {
       "id": "05-07-1909-5ede214b",
@@ -1196,7 +1300,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Edwin Herbert Land, ForMemRS, FRPS, Hon.MRI (May 7, 1909 – March 1, 1991) was an American scientist and inventor, best known as the co-founder of the Polaroid Corporation. He invented inexpensive filters for polarizing light, a practical system of in-camera instant photography, and the retinex theory of color vision. His Polaroid instant camera went on sale in 1948 and made it possible for a picture to be taken and developed in one minute or less.\n\nLand received the Presidential Medal of Freedom in 1963, the IRI Medal in 1965, the Perkin Medal in 1974, the Harold Pender Award in 1979, and the National Medal of Technology in 1988. He was also renowned outside of his home country, being a member of England's Royal Photographic Society, Royal Institution, and Royal Society (receiving Fellowship of the latter)."
     },
     {
       "id": "05-07-1896-916b9b17",
@@ -1217,7 +1323,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Kathleen \"Kitty\" McKane Godfree (née McKane; 7 May 1896 – 19 June 1992) was a British tennis and badminton player and the second most decorated female British Olympian, joint with Katherine Grainger."
     },
     {
       "id": "05-07-1895-246f8ec7",
@@ -1233,7 +1341,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Saint Petersburg, formerly known as Petrograd and then Leningrad, is the second-largest city in Russia, after Moscow, the nation's capital. St. Petersburg is situated on the Neva River at the head of the Gulf of Finland on the Baltic Sea. Its area of 1,439 km2 (556 sq mi) makes it the smallest administrative division of Russia. In the 2021 census, the city had 5,601,911 residents (and its metropolitan area had more than 6.4 million), making it the fourth-most-populous city in Europe, the most populous city on the Baltic Sea, and the world's northernmost city with a population of more than one million. As the former capital of the Russian Empire and a historically strategic Baltic port, St Petersburg is governed as a federal city.\n\nThe city was founded by Tsar Peter the Great on 27 May 1703 on the site of a captured Swedish fortress, and was named after the apostle Saint Peter. In Russia, it is historically and culturally associated with the birth of the Russian Empire and Russia's entry into modern history as a European great power. It served as the capital of the Tsardom of Russia, and then subsequently the Russian Empire, from 1712 to 1918 (except c. 1728–1730, when it was briefly replaced by Moscow). After the October Revolution in 1917, the Bolsheviks moved their government to Moscow. The city was renamed Leningrad after Lenin's death in 1924."
     },
     {
       "id": "05-07-1892-b5c2bdc1",
@@ -1254,7 +1364,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Josip Broz (7 May 1892 – 4 May 1980), commonly known as Tito, was a Yugoslav communist revolutionary and politician who led Yugoslavia as prime minister from 1943 to 1963 and as president from 1953 until his death in 1980. He was the longtime leader of the League of Communists of Yugoslavia, supreme commander of the Yugoslav Partisans during World War II, and one of the founders of the Non-Aligned Movement. The political ideology and policies associated with his rule are known as Titoism.\n\nTito was born in Kumrovec in present-day Croatia, then part of the Austro-Hungarian Empire. Drafted into military service, he distinguished himself, becoming the youngest sergeant major in the Austro-Hungarian Army. After being wounded and captured by the Russians during World War I, he was sent to a work camp in the Ural Mountains. Tito participated in the Russian Revolution in 1917 and the Russian Civil War. Upon his return to the Balkans in 1920, he entered the newly established Kingdom of Yugoslavia, where he joined the Communist Party of Yugoslavia. Tito assumed control of the party by 1937, became its general secretary in 1939 and led it until his death. During World War II, after the Axis invasion of Yugoslavia, he led the Yugoslav guerrilla movement, the Partisans (1941–1945), often regarded as the most effective resistance movement in German-occupied Europe."
     },
     {
       "id": "05-07-1887-f189d68e",
@@ -1275,7 +1387,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Carl Ferdinand Wilhelm Walther (October 25, 1811 – May 7, 1887) was a German-American Lutheran minister. He was the first president of the Lutheran Church – Missouri Synod (LCMS) and one of its most influential theologians. He is commemorated by that church on its Calendar of Saints on May 7. He has been described as a man who gave up his homeland for the freedom to speak freely, to believe freely, and to live freely, by emigrating from Germany to the United States."
     },
     {
       "id": "05-07-1880-488252d4",
@@ -1291,7 +1405,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Pandurang Vaman Kane (7 May 1880 – 18 April 1972) was an Indian academic, historian, lawyer, Indologist, and Sanskrit scholar. He was awarded the Bharat Ratna, India's highest civilian award in 1963.\n\nKane's academic career spanned more than four decades, and included a tenure as the vice-chancellor of the University of Bombay, from 1947 to 1949. He is known for his magnum opus, History of Dharmaśāstra (1930–62), a five-volume treatise on law in ancient and medieval India. He was nominated to the Rajya Sabha, upper house of the Indian parliament from 1953 to 1964.\n\nKane initially studied and taught Sanskrit, but later obtained degrees in law and practiced before the Bombay High Court. He taught Sanskrit at Wilson College and Elphinstone College and law at Government Law College. Kane was a member of the Bombay Asiatic Society."
     },
     {
       "id": "05-07-1880-c13c2fa6",
@@ -1312,7 +1428,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Luís Alves de Lima e Silva, Duke of Caxias (25 August 1803 – 7 May 1880), nicknamed \"o Pacificador\" (\"the Peacemaker\") and \"o Duque de Ferro\" (\"the Iron Duke\"), was an army officer, politician and monarchist of the Empire of Brazil. Like his father and uncles, Caxias pursued a military career. In 1823 he fought as a young officer in the Brazilian War of Independence against Portugal, then spent three years in Brazil's southernmost province, Cisplatina, as the government unsuccessfully resisted that province's secession in the Cisplatine War. Though his own father and uncles renounced Emperor Dom Pedro I during the protests of 1831, Caxias remained loyal. Pedro I abdicated in favor of his young son Dom Pedro II, whom Caxias instructed in swordsmanship and horsemanship and eventually befriended.\n\nDuring Pedro II's minority the governing regency faced countless rebellions throughout the country. Again breaking with his father and other relatives sympathetic to the rebels, from 1839 to 1845 Caxias commanded loyalist forces suppressing such uprisings as the Balaiada, the Liberal rebellions of 1842 and the Ragamuffin War. In 1851, under his command, the Brazilian army prevailed against the Argentine Confederation in the Platine War; a decade later Caxias, as army marshal (the army's highest rank), led Brazilian forces to victory in the Paraguayan War."
     },
     {
       "id": "05-07-1876-bf2f5ff7",
@@ -1333,7 +1451,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "William Buell Sprague (October 16, 1795 – May 7, 1876) was an American Congregational and Presbyterian clergyman and compiler of Annals of the American Pulpit (nine volumes, 1857–1869), a comprehensive biographical dictionary of the leading American Protestant Christian ministers who died before 1850."
     },
     {
       "id": "05-07-1872-356f29b2",
@@ -1354,7 +1474,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Alexander Loyd (also Alexander Lloyd) (August 19, 1805 – May 7, 1872) served one term as mayor of Chicago, Illinois from 1840 until 1841 for the Democratic Party."
     },
     {
       "id": "05-07-1868-c3355016",
@@ -1375,7 +1497,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Henry Peter Brougham, 1st Baron Brougham and Vaux, (19 September 1778 – 7 May 1868) was a British statesman who became Lord High Chancellor of Great Britain and played a prominent role in passing the Reform Act 1832 and Slavery Abolition Act 1833.\n\nBorn in Edinburgh, Brougham helped found the Edinburgh Review in 1802 before moving to London, where he qualified as a barrister in 1808. Elected to the House of Commons in 1810 as a Whig, he was Member of Parliament for various constituencies until becoming a peer in 1830.\n\nBrougham won popular renown for helping defeat the 1820 Pains and Penalties Bill, an attempt by the widely disliked George IV to annul his marriage to Caroline of Brunswick. He became an advocate of liberal causes including abolition of the slave trade, free trade and parliamentary reform. Appointed Lord Chancellor in 1830, he made a number of reforms intended to speed up legal cases and established the Central Criminal Court. He never regained government office after 1834 and although he played an active role in the House of Lords, he often did so in opposition to his former colleagues."
     },
     {
       "id": "05-07-1864-88df5faa",
@@ -1396,7 +1520,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "05-07-1864-5822472d",
@@ -1417,7 +1543,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "A clipper was a type of mid-19th-century merchant sailing vessel, designed for speed. The term was also retrospectively applied to the Baltimore clipper, which originated in the late 18th century.\n\nClippers were generally narrow for their length, small by later 19th-century standards, could carry limited bulk freight, and had a large total sail area. \"Clipper\" does not refer to a specific sailplan; clippers may be schooners, brigs, brigantines, etc., as well as full-rigged ships. Clippers were mostly constructed in British and American shipyards, although France, Brazil, the Netherlands, and other nations also produced some. Clippers sailed all over the world, primarily on the trade routes between the United Kingdom and China, in transatlantic trade, and on the New York-to-San Francisco route around Cape Horn during the California gold rush. Dutch clippers were built beginning in the 1850s for the tea trade and passenger service to Java.\n\nThe boom years of the clipper era began in 1843 in response to a growing demand for faster delivery of tea from China and continued with the demand for swift passage to gold fields in California and Australia beginning in 1848 and 1851, respectively. The era ended with the opening of the Panama Railroad in 1855 and the Suez Canal in 1869."
     },
     {
       "id": "05-07-1861-b88f31f2",
@@ -1438,7 +1566,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Rabindranath Tagore (7 May 1861 – 7 August 1941) was a Bengali polymath - who worked as a poet, author, playwright, musician, composer, philosopher, social reformer, painter, and was one of the foremost figures of the Bengal Renaissance. In 1913, Tagore became the first Indian and non-European to win a Nobel Prize in any category, and also the first lyricist to win the Nobel Prize in Literature. A significant moulder of culture within Bengal and the Indian subcontinent, he wrote and composed the national anthems of India and Bangladesh.\n\nHe reshaped Bengali literature and music as well as Indian art with Contextual Modernism in the late 19th and early 20th centuries. He was the author of the \"profoundly sensitive, fresh and beautiful\" poetry of Gitanjali. Tagore's poetic songs were viewed as spiritual and mercurial; his elegant prose and magical poetry were widely popular in the Indian subcontinent. He was a fellow of the Royal Asiatic Society. Referred to as \"the Bard of Bengal\", Tagore was known by the sobriquets Gurudeb, Kobiguru, and Bishwokobi.\n\nA Bengali Brahmin from Calcutta with ancestral gentry roots in Jessore and Bardhaman districts, Tagore wrote poetry as an eight-year-old. At the age of sixteen, he released his first substantial poems under the pseudonym Bhānusiṃha (\"Sun Lion\"), which were seized upon by literary authorities as long-lost classics."
     },
     {
       "id": "05-07-1857-b9953241",
@@ -1459,7 +1589,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "William Alexander MacCorkle (May 7, 1857 – September 24, 1930), was an American teacher, lawyer, prosecutor, the ninth governor of West Virginia and state legislator of West Virginia, and financier. His residence in Charleston, known as Sunrise, is listed on the National Register of Historic Places."
     },
     {
       "id": "05-07-1847-7ae82b12",
@@ -1480,7 +1612,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Archibald Philip Primrose, 5th Earl of Rosebery, 1st Earl of Midlothian (7 May 1847 – 21 May 1929), was a British Liberal Party politician who served as Prime Minister of the United Kingdom from March 1894 to June 1895. Between the death of his father in 1851, and the death of his grandfather, the 4th Earl of Rosebery, in 1868, he was known by the courtesy title of Lord Dalmeny.\n\nRosebery first came to national attention in 1879 by sponsoring the successful Midlothian campaign of William Ewart Gladstone. His most successful performance in office came as chairman of the London County Council in 1889. He entered the Cabinet in 1885 and was twice Foreign Secretary, paying special attention to French and German affairs. He succeeded Gladstone as prime minister and leader of the Liberal Party in 1894; the Liberals lost the 1895 election. He resigned the party leadership in 1896 and never again held political office.\n\nRosebery was widely known as a brilliant orator, an outstanding sportsman and marksman, a writer and historian, connoisseur and collector. All of these activities attracted him more than politics, which became for him both boring and unattractive. He drifted to the right of the Liberal Party and became a bitter critic of its policies."
     },
     {
       "id": "05-07-1840-78019025",
@@ -1501,7 +1635,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "The Great Natchez Tornado was a deadly tornado that hit Natchez, Mississippi, on Thursday, May 7, 1840. The tornado, while officially unrated, was the second-deadliest tornado in United States history; at least 317 people were killed and at least 109 were injured. Its 35-mile-long (56 km), 1,000-yard-wide (910 m; 3,000 ft; 0.57 mi; 0.91 km) path was marked by severe damage and uncertain estimates of casualties, though many enslaved Africans—possibly numbering in the hundreds—reportedly died on plantations in Louisiana. Tornado expert Thomas P. Grazulis retroactively rated the tornado F4 on the Fujita scale, while another report ranked it F5."
     },
     {
       "id": "05-07-1836-d82597d2",
@@ -1522,7 +1658,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Joseph Gurney Cannon (May 7, 1836 – November 12, 1926) was an American politician from Illinois and a leader of the Republican Party. Cannon represented parts of Illinois in the United States House of Representatives for twenty-three non-consecutive terms between 1873 and 1923; upon his retirement, he was the longest serving member of the United States Congress ever. From 1903 to 1911, he presided as Speaker of the House, becoming one of the most powerful speakers in United States history.\n\nAs the Speaker during most of the presidencies of Theodore Roosevelt and William Howard Taft, Cannon was an obstacle to the progressive policies advanced by Roosevelt and later abandoned by Taft. A revolt against Cannon's authority as Speaker, led by George W. Norris, was a contributing factor to the Republican Party split in the elections of 1910 and 1912 and led to significant reforms to the House rules.\n\nThe Cannon House Office Building, the oldest congressional office building, was named for him in 1962."
     },
     {
       "id": "05-07-1824-28bd1cc7",
@@ -1543,7 +1681,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Ludwig van Beethoven (baptised 17 December 1770 – 26 March 1827) was a German composer and pianist. A seminal figure in the history of music, his personal style was a key driver of the transition from Classical to Romantic music. He expanded instrumental forms such as the symphony, the piano sonata, and the string quartet. Beethoven is widely revered as one of the greatest composers of all time, and his compositions are among the most performed in the world.\n\nBorn in Bonn, Beethoven was a musical prodigy. He was initially taught intensively by his father, Johann van Beethoven, and later by Christian Gottlob Neefe. He found relief from a dysfunctional home life with the family of Helene von Breuning, whose children he loved, befriended, and taught piano. At age 21, he moved to Vienna, which became his base, and studied composition with Joseph Haydn. Beethoven gained a reputation as a virtuoso pianist, and was soon patronized by Karl Alois, Prince Lichnowsky for compositions, which resulted in his three Piano Trios, Op. 1, the earliest works to which he accorded an opus number, in 1795. His Pathétique Sonata was composed in 1798. Around this time, Beethoven began experiencing symptoms of hearing loss.\n\nHis career is divided into three periods. In the first, he composed in the classical style of Haydn and Wolfgang Amadeus Mozart."
     },
     {
       "id": "05-07-1815-e2d24a8a",
@@ -1564,7 +1704,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Jabez Bowen Sr. (June 2, 1739 – May 7, 1815) was an American shipper, slave trader and politician. He was a militia colonel during the American Revolutionary War, and served as Deputy Governor of Rhode Island and chief justice of the Rhode Island Supreme Court."
     },
     {
       "id": "05-07-1805-b0505aed",
@@ -1585,7 +1727,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "William Petty Fitzmaurice, 1st Marquess of Lansdowne (2 May 1737 – 7 May 1805), known as the Earl of Shelburne between 1761 and 1784, by which title he is generally known to history, was an Anglo-Irish Whig statesman who was the first home secretary in 1782 and then prime minister in 1782–83 during the final months of the American War of Independence. He succeeded in securing peace with America and this feat remains his most notable legacy.\n\nLord Shelburne was born in Dublin and spent his formative years in Ireland. After attending Oxford University, he served in the British Army during the Seven Years' War. As a reward for his conduct at the Battle of Kloster Kampen, Shelburne was appointed an aide-de-camp to George III. He became involved in politics, becoming a member of parliament in 1760. After his father's death in 1761, he inherited his title and entered the House of Lords.\n\nIn 1766, Shelburne was appointed as Southern Secretary, a position which he held for two years. He departed office during the Corsican Crisis and joined the Opposition. Following the fall of the North government, Shelburne joined its replacement under Lord Rockingham. Shelburne was made prime minister in 1782 following Rockingham's death, with the American War still being fought."
     },
     {
       "id": "05-07-1798-207ca06a",
@@ -1606,7 +1750,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The French Revolutionary Wars (French: Guerres de la Révolution française) were a series of sweeping military conflicts resulting from the French Revolution that lasted from 1792 until 1802. They pitted France against Great Britain, Austria, Prussia, Russia, and several other countries. The wars are divided into two periods: the War of the First Coalition (1792–1797) and the War of the Second Coalition (1798–1802). Initially confined to Europe, the fighting gradually assumed a global dimension. After a decade of constant warfare and aggressive diplomacy, France had conquered territories in the Italian peninsula, the Low Countries, and the Rhineland with its very large and powerful military which had been totally mobilized for war against most of Europe with mass conscription of the vast French population. French success in these conflicts ensured military occupation and the spread of revolutionary principles over much of Europe.\n\nAs early as 1791, the other monarchies of Europe looked with outrage at the revolution and its upheavals; and they considered whether they should intervene, either in support of King Louis XVI to prevent the spread of revolution, or to take advantage of the chaos in France."
     },
     {
       "id": "05-07-1794-66bae18c",
@@ -1627,7 +1773,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The French Revolution was a period resulting in the political and societal changes in France that began with the Estates General of 1789 and ended with the Coup of 18 Brumaire on 9 November 1799. Many of the revolution's ideas are considered fundamental principles of liberal democracy, and its values remain central to modern French political discourse. It was caused by a combination of social, political, and economic factors which the existing regime proved unable to manage.\n\nFinancial crisis and widespread social distress led to the convocation of the Estates General in May 1789, its first meeting since February 1614. The representatives of the Third Estate broke away and re-constituted themselves as a National Assembly in June. The Storming of the Bastille in Paris on 14 July led to a series of radical measures by the Assembly, including the abolition of feudalism, state control over the Catholic Church in France, and issuing the Declaration of the Rights of Man and of the Citizen.\n\nThe next three years were dominated by a struggle for political control. King Louis XVI's attempted flight to Varennes in June 1791 further discredited the French monarchy, and military defeats after the outbreak of the French Revolutionary Wars in April 1792 led to the insurrection of 10 August 1792."
     },
     {
       "id": "05-07-1787-233e659f",
@@ -1648,7 +1796,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Jacques Viger (May 7, 1787 – December 12, 1858) was an antiquarian, archaeologist, and the first mayor of Montreal, Quebec, Canada."
     },
     {
       "id": "05-07-1765-73edbae4",
@@ -1669,7 +1819,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "HMS Victory is a 104-gun first-rate wooden sailing ship of the line, best known for her role as Admiral Horatio Nelson's flagship during the Battle of Trafalgar in 1805. With 248 years of service as of 2026, she is the world's oldest naval vessel still in commission.\n\nShe was ordered for the Royal Navy in 1758, during the Seven Years' War, and laid down in 1759. A series of British naval victories meant there was no urgency to complete the ship and the signing of the Treaty of Paris in February 1763 meant that when Victory was finally floated out in 1765, she was placed in ordinary. Victory was first commissioned in March 1778 during the American Revolutionary War, seeing action at the First Battle of Ushant in 1778, shortly after France had openly declared her support for Britain's rebel colonies in North America, and the Second Battle of Ushant in 1781. The following year, Victory took part in the relief of Gibraltar and the Battle of Cape Spartel before hostilities ended in 1783 and she was placed in ordinary once more.\n\nIn 1787, Victory was ordered to be fitted for sea following a revolt in the Netherlands but the threat had subsided before the work had been completed. She was ready for the Nootka Crisis and Russian Armament in 1790 but both events were settled before she was called into action."
     },
     {
       "id": "05-07-1763-ef5903ee",
@@ -1690,7 +1842,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Pontiac's War (also known as Pontiac's Conspiracy or Pontiac's Rebellion) was launched in 1763 by a confederation of Native Americans who were dissatisfied with British rule in the Great Lakes region following the French and Indian War (1754–1763). Warriors from numerous nations joined in an effort to drive British soldiers and settlers out of the region. The war is named after Odawa leader Pontiac, the most prominent of many Indigenous leaders in the conflict.\n\nThe war began in May 1763 when Native Americans, alarmed by policies imposed by British General Jeffery Amherst, attacked a number of British forts and settlements. Nine forts were destroyed, and hundreds of colonists were killed or captured, with many more fleeing the region. Hostilities came to an end after successful British Army expeditions in 1764 led to peace negotiations over the next two years. The Natives were unable to drive away the British, but the uprising prompted the British government to modify the policies that had provoked the conflict.\n\nWarfare on the North American frontier was brutal; the killing of prisoners, the targeting of civilians, and other atrocities were widespread. The ruthlessness of the conflict was a reflection of a growing racial divide between indigenous peoples and British colonists."
     },
     {
       "id": "05-07-1724-879a54a3",
@@ -1711,7 +1865,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Dagobert Sigmund, Count von Wurmser (7 May 1724 – 22 August 1797) was an Austrian field marshal during the French Revolutionary Wars. Although he fought in the Seven Years' War, the War of the Bavarian Succession, and mounted several successful campaigns in the Rhineland in the initial years of the French Revolutionary Wars, he is probably most remembered for his unsuccessful operations against Napoleon Bonaparte during the 1796 campaign in Italy.\n\nAlthough initially in the Army of France during the Seven Years' War, Wurmser left France after Louis reached a peace agreement with Britain, and joined the military of the House of Habsburg. He later took part in the short-lived War of the Bavarian Succession, also called the so-called Kartoffelkrieg (Potato War). During the French Revolutionary Wars, Wurmser commanded several imperial Habsburg armies on in the Rhine River valley between 1793 and 1795, and perhaps his most conspicuous achievement was the taking of the lines of Lauterburg and Weissenburg in October 1793.\n\nIn 1796, Francis II, Holy Roman Emperor sent him to northern Italy, where the Habsburg military defended Austria's southern territories."
     },
     {
       "id": "05-07-1718-729e5993",
@@ -1732,7 +1888,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "New Orleans (commonly known as NOLA or The Big Easy, among other nicknames) is a consolidated city-parish located along the Mississippi River in the U.S. state of Louisiana. With a population of 383,997 at the 2020 census, New Orleans is the most populous city in Louisiana, the second-most populous in the Deep South (after Atlanta), and the twelfth-most populous in the Southeastern United States; the New Orleans metropolitan area, with about 1 million residents, is the 59th-most populous metropolitan area in the United States. New Orleans serves as a major port and commercial hub for the broader Gulf Coast region. The city is coextensive with Orleans Parish.\n\nNew Orleans is renowned for its distinctive music, Creole cuisine, unique dialects, and its annual celebrations and festivals, most notably Mardi Gras. The historic heart of the city is the French Quarter, known for its French and Spanish Creole architecture and vibrant nightlife along Bourbon Street.\n\nFounded in 1718 by French colonists, New Orleans was once the territorial capital of French Louisiana before becoming part of the United States in the Louisiana Purchase of 1803. New Orleans in 1840 was the third most populous city in the United States, and it was the largest city in the American South from the Antebellum era until after World War II."
     },
     {
       "id": "05-07-1718-d600352f",
@@ -1753,7 +1911,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Mary of Modena (Italian: Maria Beatrice Eleonora Anna Margherita Isabella d'Este; 5 October [O.S. 25 September] 1658 – 7 May [O.S. 26 April] 1718) was Queen of England, Scotland and Ireland as the second wife of James VII and II. A devout Roman Catholic, Mary married the widower James, who was then the younger brother and heir presumptive of Charles II. She was devoted to James and their children, two of whom survived to adulthood: the Jacobite claimant to the thrones, James Francis Edward Stuart, and Louisa Maria Stuart.\n\nBorn a princess of the northwestern Italian Duchy of Modena, Mary is primarily remembered for the controversial birth of Prince James Francis Edward, her only surviving son. It was widely rumoured that he was smuggled into the birth chamber in a warming pan in order to perpetuate her husband's Roman Catholic Stuart dynasty. James Francis Edward's birth was a contributing factor to the \"Glorious Revolution\", the revolution which deposed James VII and II, and replaced him with Mary II, a Protestant, the elder of James II's daughters from his first marriage to Anne Hyde (1637–1671). Mary II and her husband, William III of Orange, would reign jointly over all three kingdoms.\n\nMary went into exile in France, being known as the \"Queen over the Water\" among the Jacobites."
     },
     {
       "id": "05-07-1697-bdd0f05f",
@@ -1774,7 +1934,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Stockholm (; Swedish: [ˈstɔ̂kː (h)ɔlm] ) is the capital and most populous city of Sweden, as well as the largest urban area in the Nordic countries. Approximately 1 million people live in the municipality, with 1.6 million in the urban area, and 2.5 million in the metropolitan area. The city stretches across fourteen islands where Lake Mälaren flows into the Baltic Sea. Outside the city to the east, and along the coast, is the island chain of the Stockholm archipelago. The area has been settled since the Stone Age, in the 6th millennium BC, and was founded as a city in 1252 by Swedish statesman Birger Jarl. The city serves as the county seat of Stockholm County.\n\nStockholm is the cultural, media, political, and economic centre of Sweden. The Stockholm region alone accounts for over a third of the country's GDP, and is among the top 10 regions in Europe by GDP per capita.\n\nStockholm is classified by the GaWC as an Alpha− world city and it is the largest in Scandinavia and the main centre for corporate headquarters in the Nordic region. The city is home to some of Europe's top-ranking universities, such as the Karolinska Institute (medicine), KTH Royal Institute of Technology, Stockholm School of Economics and Stockholm University. It hosts the annual Nobel Prize ceremonies and banquet at the Stockholm Concert Hall and Stockholm City Hall."
     },
     {
       "id": "05-07-1664-b40ce22f",
@@ -1795,7 +1957,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Louis XIV (Louis-Dieudonné; 5 September 1638 – 1 September 1715), known as the \"Sun King\", was King of France from 14 May 1643 until his death in 1715. He is the longest-reigning monarch in history, reigning for 72 years and 110 days. His reign brought about a golden age in French history, marked by a great expansion of the French colonial empire and a flourishing of French culture throughout Europe. As an absolute monarch, Louis expanded monarchical rule and diminished the power of the nobility, developing a strong centralised state ruled from the Palace of Versailles that persisted until the French Revolution.\n\nLouis became king upon his father Louis XIII's death in 1643. Since he was too young to rule independently, he required a chief minister to rule in his place. His mother and regent, Anne of Austria, thus picked Cardinal Mazarin, who trained him in diplomacy and statecraft. Upon Mazarin's death in 1661, Louis had grown up and decided not to appoint a new chief minister. A believer in the divine right of kings, he sought to eliminate the remnants of feudalism persisting in parts of France by compelling many members of the nobility to reside at his lavish Palace of Versailles. In doing so, he succeeded in pacifying the aristocracy, many of whom had participated in the Fronde rebellions during his minority. Louis enforced uniformity of religion under the Catholic Church."
     },
     {
       "id": "05-07-1643-71448608",
@@ -1816,7 +1980,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Stephanus van Cortlandt (May 7, 1643 – November 25, 1700) was the first native-born mayor of New York City, a position which he held from 1677 to 1678 and from 1686 to 1688. He was the patroon of van Cortlandt Manor and was on the governor's executive council from 1691 to 1700. He was the first resident of Sagtikos Manor in West Bay Shore on Long Island, which was built around 1697. A number of his descendants married English military leaders and Loyalists active in the American Revolution, and their descendants became prominent members of English society."
     },
     {
       "id": "05-07-1625-28dd0af5",
@@ -1837,7 +2003,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "James VI and I (1566–1625), King of England, Scotland, and Ireland, died on 27 March 1625 at Theobalds, and was buried at Westminster Abbey on 7 May 1625."
     },
     {
       "id": "05-07-1544-09f9e60d",
@@ -1858,7 +2026,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "The Eight Years’ War (December 1543 – March 1551) was the final major Anglo-Scottish war of the 16th century. It is commonly but misleadingly known as the “Rough Wooing,” a later euphemism that obscures the English campaign’s destruction and coercion. Following the English Reformation, the break from the Catholic Church, England attacked Scotland, partly to break the Auld Alliance and prevent Scotland being used as a springboard for a future invasion by France, partly to weaken Scotland, and partly to force the Scottish Parliament to confirm the existing marriage alliance between Mary, Queen of Scots (born 8 December 1542), and the English heir apparent Edward (born 12 October 1537), son of King Henry VIII, under the terms of the Treaty of Greenwich of July 1543. An invasion of France was also contemplated.\n\nHenry declared war to force the Scottish Parliament to agree to the planned marriage between Edward, who was six years old at the start of the war, and the infant queen, thereby creating a new alliance between Scotland and England. Upon Edward's accession to the throne in 1547 at the age of nine, the war continued for a time under the direction of the Lord High Treasurer, the Duke of Somerset, before Somerset's removal from power in 1549 and replacement by the Duke of Northumberland, who wished for a less costly foreign policy than his predecessor."
     },
     {
       "id": "05-07-1487-bc7268b2",
@@ -1879,7 +2049,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "The 1487 siege of Málaga was an action during the Reconquest of Spain in which the Catholic Monarchs of Spain conquered the city of Mālaqa from the Emirate of Granada. The siege lasted about four months.\n\nIt was the first conflict in which ambulances, or dedicated vehicles for the purpose of carrying injured persons, were used. Geopolitically, the loss of the emirate's second largest city—after Granada itself—and its most important port was a major loss for Granada. Most of the surviving population of the city were enslaved or put to death by the conquerors."
     },
     {
       "id": "05-07-1342-df83e03b",
@@ -1900,7 +2072,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Avignon (, US also ; French: [aviɲɔ̃] ; Provençal: Avinhon (Classical norm) or Avignoun (Mistralian norm), IPA: [aviˈɲun]; Latin: Avenio) is the prefecture of the Vaucluse department in the Provence-Alpes-Côte d'Azur region of southern France. Located on the left bank of the river Rhône, the commune has a population of 92,188 (2023), with about 16,000 (estimate from Avignon's municipal services) living in the ancient town centre enclosed by its medieval walls.\n\nBetween 1309 and 1377, during the Avignon Papacy, seven successive popes resided in Avignon and in 1348 Pope Clement VI bought the town from Joanna I of Naples. Papal control persisted until 1791 when during the French Revolution it became part of France. This is why Avignon is also known as La Cité des Papes ('The City of the Popes').\n\nThe city is the capital of the Vaucluse department and is one of the constituent municipalities in the Vaucluse and the Gard of the urban agglomeration of Grand Avignon with a combined population of 199,932 (2023)."
     },
     {
       "id": "05-07-1190-b80c2f82",
@@ -1921,7 +2095,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Frederick Barbarossa (December 1122 – 10 June 1190), also known as Frederick I (German: Friedrich; Italian: Federico), was the Holy Roman Emperor from 1155 until his death in 1190. He was elected King of Germany in Frankfurt on 4 March 1152 and crowned in Aachen on 9 March 1152. He was crowned King of Italy on 24 April 1155 in Pavia and emperor by Pope Adrian IV on 18 June 1155 in Rome. Two years later, the term sacrum (\"holy\") first appeared in a document in connection with his empire. He was later formally crowned King of Burgundy, at Arles on 30 June 1178. His nickname of Barbarossa (meaning \"Red Beard\" in Italian) \"was first used by the Florentines only in 1298 to differentiate the emperor from his grandson, Frederick II ... and was never employed in medieval Germany\" (the colour red was \"also associated in the Middle Ages with malice and a hot temper\"; in reality, Frederick's hair was \"blond\", although his beard was described by a contemporary as \"reddish\"). In German, he was known as Kaiser Rotbart, which in English means \"Emperor Redbeard\". The prevalence of the Italian nickname, even in later German usage, reflects the centrality of the Italian campaigns under his reign, and \"remains to this day one of the [most] powerful historical monikers.\"\n\nFrederick was by inheritance Duke of Swabia (1147–1152, as Frederick III) before his imperial election in 1152."
     },
     {
       "id": "05-07-558-6406640e",
@@ -1942,7 +2118,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Constantinople, the modern Istanbul, was the capital of the Roman Empire and Byzantine Empire from 330 until its takeover by the Ottoman Empire in 1453. After this, it continued to function as the Ottoman capital until the abolition of the Ottoman sultanate in 1922. It was located at the core of the modern city of Istanbul, on a peninsula at the southeastern tip of Thrace in Europe; with the Bosporus strait and the ancient cities of Chalcedon and Chrysopolis in Bithynia, Anatolia (Asia Minor) to the east; the Golden Horn and the citadel of Galata (Pera) to the north; the Sea of Marmara to the south; and the Princes' Islands to the southeast.\n\nConstantinople was founded on the site of the existing city of Byzantium in 324, during the reign of Constantine the Great, initially as Nova Roma (\"New Rome\"). In 330 it became the new eastern capital of the Roman Empire, and remained as the sole capital of the empire after the western parts were lost in the 5th century. The ascendancy of Constantinople marks the empire's \"Byzantine\" era.\n\nFrom the mid-5th century to the early 13th century, Constantinople was the largest and wealthiest city in Europe. The city became famous for its architectural masterpieces, such as Hagia Sophia (a cathedral), the Imperial Palace of the emperors, the Hippodrome, the Golden Gate of the Land Walls, and opulent aristocratic palaces."
     },
     {
       "id": "05-07-351-15c5732c",
@@ -1958,7 +2136,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "In 351–352, the Jews of the Roman province of Syria Palaestina revolted against the rule of Constantius Gallus, brother-in-law of Emperor Constantius II and caesar of the eastern part of the Roman Empire. The revolt, which occurred during the Roman civil war of 350–353, was crushed by Gallus' general Ursicinus.\n\nThe rebellion was led by Isaac of Diocaesarea (also known as Isaac of Sepphoris), aided by a certain Patricius and had its epicentre in the town of Diocaesarea (the Greco-Roman referent for Sepphoris). Jerome records that the revolt began with a night attack on the Roman garrison, which was destroyed, and allowed the Jews to procure the necessary weapons. According to the 9th-century author Theophanes the Confessor, the rebels subsequently killed the people of different ethnicities, pagan Greek Hellenes and Samaritans."
     },
     {
       "id": "05-07-0-ac1ae68d",
@@ -1978,7 +2158,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Agathius of Byzantium (Greek: Ἅγιος Ἀκάκιος; died 303), also known as Agathonas, Achatius, or Saint Acacius according to Christian tradition, was a Cappadocian Greek centurion of the imperial army, martyred around 304. A church existed in Constantinople associated with Acacius and possibly named after him: the Church of St Acacius."
     },
     {
       "id": "05-07-0-6d3c5aef",
@@ -1998,7 +2180,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Agostino Roscelli (27 July 1818 – 7 May 1902), also known as Augustine Roscelli, and Augustin Roscelli, was an Italian priest who inspired social change in Genoa, Italy for children and disadvantaged women. He was canonized a saint in the Catholic Church in 2001 by Pope John Paul II."
     },
     {
       "id": "05-07-0-47628a61",
@@ -2018,7 +2202,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Anthony of Kiev, also called Anthony of the Caves (Russian: Антоний Печерский, Ukrainian: Антоній Печерський; c. 983 – 1073), was a monk and the founder of the monastic tradition in Kievan Rus'. Together with Theodosius of Kiev, he co-founded the Kiev Pechersk Lavra (Kiev Monastery of the Caves)."
     },
     {
       "id": "05-07-0-8ae6728e",
@@ -2038,7 +2224,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Gisela of Hungary (or Gisele, Gizella and of Bavaria; c. 985 – 7 May 1065) was the first queen consort of Hungary by marriage to Stephen I of Hungary, and the sister of Henry II, Holy Roman Emperor. She has been beatified by the Catholic Church."
     },
     {
       "id": "05-07-0-3934b439",
@@ -2058,7 +2246,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Harriet Starr Cannon (May 7, 1823 – April 5, 1896) was a nun who founded the Sisterhood of St. Mary, one of the first orders of Augustinian nuns in the Anglican Communion and which remains dedicated to social service."
     },
     {
       "id": "05-07-0-154152a8",
@@ -2078,7 +2268,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "John of Beverley (died 7 May 721) was an English bishop active in the kingdom of Northumbria. He was the bishop of Hexham and then the bishop of York, which was the most important religious designation in the area. He went on to found the town of Beverley by building the first structure there, a monastery. John was associated with miracles during and after his lifetime and was canonised a saint by the Catholic Church in 1037. As this is prior to the Great East–West Schism of 1054, he is also recognised as a saint by the Eastern Orthodox Church. A pilgrimage cult developed in his name following his death."
     },
     {
       "id": "05-07-0-7500691d",
@@ -2098,7 +2290,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "May 7 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective May 7 are broadly the same, no matter which calendar is used."
     },
     {
       "id": "05-07-0-bebfd4d7",
@@ -2113,7 +2307,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Pope Benedict II (Latin: Benedictus II) was the bishop of Rome from 26 June 684 to his death on 8 May 685. Pope Benedict II's feast day is 7 May."
     },
     {
       "id": "05-07-0-49de1a6e",
@@ -2133,7 +2329,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Defender of the Fatherland Day (Kazakh: Отан Қорғаушы күні, Otan Qorğauşy künı; Russian: День защитника Отечества, Den' zashchitnika Otechestva) is a national holiday celebrated annually on 7 May, commemorating the founding of the Armed Forces of Kazakhstan. The event is marked by military parades, fireworks and ceremonies all around the country. The holiday is perceived in society as \"a men's day\" and is considered to be the Kazakh analogue to the International Women’s Day.\n\nOn 7 May 1992, then-President of Kazakhstan Nursultan Nazarbayev signed a decree on the establishment of the Armed Forces of the Republic of Kazakhstan. In October 2012, President Nazarbayev signed a further decree giving the holiday a status as a national holiday and enshrining it into law. National celebrations are usually led by the President of Kazakhstan, the Minister of Defense and the Chief of the General Staff."
     },
     {
       "id": "05-07-0-4d1a0f26",
@@ -2153,7 +2351,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Radio Day (Russian: День радио, Den' Radio), Communications Workers' Day (as it is officially known in Russia) or Radio and Television Day (Bulgarian: Ден на радиото и телевизията, as it is known in Bulgaria) is a commemoration of the development of radio in Russia. It takes place on 7 May, the day in 1895 on which Alexander Stepanovich Popov demonstrated a radio based lightning detector."
     }
   ]
 }

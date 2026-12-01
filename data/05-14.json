@@ -1,7 +1,7 @@
 {
   "date": "05-14",
   "display_date": "May 14",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T12:00:05Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -138,7 +138,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Johannes Cornelis \"Hans\" van Houwelingen (25 March 1945 – 14 May 2026) was a Dutch mathematician and a professor of medical statistics at Leiden University."
     },
     {
       "id": "05-14-2022-f99a83c5",
@@ -159,7 +161,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "On May 14, 2022, a mass shooting occurred in Buffalo, New York, United States, at a Tops Friendly Markets supermarket in the East Side neighborhood. Ten people, all of whom were black, were murdered, and three people were injured. The perpetrator, 18-year-old Payton Gendron, livestreamed part of the attack on Twitch until the livestream was shut down by the service in under two minutes.\n\nGendron was inspired to carry out the attack after learning about numerous white supremacist mass murderers through 4chan during isolation caused by the COVID-19 pandemic. His main inspiration was the perpetrator of the Christchurch mosque shootings, who also livestreamed his attack online. After reading the shooter's manifesto, Gendron came to believe that his \"sole purpose in life\" was to commit a similar attack to prevent an \"uprising\" against white people. He was taken into custody and charged with over 25 counts, including first-degree murder and terrorism. He pled not guilty to all of the charges on May 19.\n\nOn November 28, 2022, Gendron pleaded guilty to all state charges in the shooting, including murder, domestic terrorism, and hate crimes in an attempt to avoid the death penalty. On February 15, 2023, Gendron was sentenced to 11 concurrent life sentences without the possibility of parole."
     },
     {
       "id": "05-14-2021-e2751e06",
@@ -180,7 +184,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Zhurong (Chinese: 祝融; pinyin: Zhùróng) is a Chinese rover on Mars, the country's first to land on another planet after it previously landed two rovers on the Moon. The rover is part of the Tianwen-1 mission to Mars conducted by the China National Space Administration (CNSA).\n\nThe spacecraft was launched on 23 July 2020 and inserted into Martian orbit on 10 February 2021. The lander, carrying the rover, performed a soft landing on Mars on 14 May 2021, making China the third country to successfully soft-land a spacecraft on Mars and the second one to deploy a rover on Mars that is transmitting, after the United States. Zhurong was deployed on 22 May 2021, 02:40 UTC.\n\nDesigned for a lifespan of 90 sols (93 Earth days), Zhurong was active for more than 347 sols (358 days) after its deployment on Mars's surface. The rover entered a planned hibernation on 18 May 2022 due to approaching sandstorms and Martian winter."
     },
     {
       "id": "05-14-2012-6bbb605c",
@@ -201,7 +207,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "On 14 May 2012, a Dornier 228 passenger aircraft of Agni Air operating Flight CHT, crashed near Jomsom Airport, Nepal, killing 15 of the 21 people on board, including both pilots and Indian child actress Taruni Sachdev and her mother."
     },
     {
       "id": "05-14-2010-bc0350ac",
@@ -222,7 +230,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Space Shuttle Atlantis (Orbiter Vehicle designation: OV‑104) is a retired Space Shuttle orbiter vehicle which belongs to NASA, the spaceflight and space exploration agency of the United States. Atlantis was manufactured by the Rockwell International company in Southern California and was delivered to the Kennedy Space Center in Eastern Florida in April 1985. Atlantis is the fourth operational and the second-to-last Space Shuttle built. Its maiden flight was STS-51-J made from October 3 to 7, 1985. It was, along with Challenger, one of only two orbiters equipped to carry the Shuttle-Centaur booster.\n\nAtlantis embarked on its 33rd and final mission, and the final mission of the Space Shuttle program, STS-135, on July 8, 2011. STS-134 by Endeavour was expected to be the final flight before STS-135 was authorized in October 2010. STS-135 took advantage of the processing for the STS-335 Launch on Need mission that would have been necessary if STS-134's crew became stranded in orbit. Atlantis landed for the final time at the Kennedy Space Center on July 21, 2011.\n\nBy the end of its final mission, Atlantis had orbited the Earth a total of 4,848 times, traveling nearly 126,000,000 mi (203,000,000 km), which is more than 525 times the distance from the Earth to the Moon."
     },
     {
       "id": "05-14-2010-5e94dfa5",
@@ -243,7 +253,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Goh Keng Swee (born Robert Goh Keng Swee; 6 October 1918 – 14 May 2010) was a Singaporean statesman and economist who served as the second Deputy Prime Minister of Singapore between 1973 and 1985. Goh is widely recognised as one of the founding fathers of modern Singapore.\n\nGoh was a member of the People's Action Party (PAP), which has governed the country continuously since independence. He was also a prominent member of the first generation of political leaders following Singapore's independence in 1965. He served as Minister for Finance from 1959 to 1965 and again from 1967 to 1970. He was Minister for Interior and Defence between 1965 and 1967, Minister for Defence from 1970 to 1979 and Minister for Education from 1979 to 1985. Throughout his entire political career, he represented the constituency of Kreta Ayer.\n\nAs Minister for Interior and Defence, Goh's main objective was to strengthen the country's military and domestic security capabilities after the British had withdrawn its troops from Singapore, which made the newly independent nation vulnerable. A key policy was the creation of National Service (NS), a mandatory conscription system for able-bodied young males. Prime Minister Lee Kuan Yew had mentioned that he had wanted conscription of both men and women, similar to Israel."
     },
     {
       "id": "05-14-2008-529b5e6d",
@@ -264,7 +276,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Riots took place in Manchester, England, on the day of the 2008 UEFA Cup final between FC Zenit Saint Petersburg and Rangers FC. Serious disorder was allegedly sparked by the failure of a big screen erected in Piccadilly Gardens to transmit the match to thousands of Rangers fans who had travelled to the city without tickets. In addition to property damage, fifteen policemen were injured and ambulance crews attended 52 cases of assault. A Manchester City Council inquiry into the events estimated that over 200,000 Rangers fans visited Manchester for the match, with 39 fans arrested for a range of offences across the city, while 38 complaints were received about the conduct of Greater Manchester Police officers."
     },
     {
       "id": "05-14-2004-ec0690ba",
@@ -285,7 +299,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Frederik X (born 26 May 1968) is King of Denmark, reigning since 14 January 2024.\n\nFrederik is the elder son of Queen Margrethe II and Prince Henrik. He was born during the reign of his maternal grandfather, King Frederik IX, and became Crown Prince of Denmark following his mother's accession in 1972. He received his early education privately at home and later attended Krebs School, École des Roches, and Øregård Gymnasium. He earned a Master of Science degree in political science from Aarhus University. After university, he served in diplomatic posts at the United Nations and in Paris, and he has trained in all three branches of the Danish Armed Forces.\n\nFrederik met Australian marketing consultant Mary Donaldson while attending the 2000 Summer Olympics in Sydney. They married on 14 May 2004 at Copenhagen Cathedral and have four children: Christian, Isabella, Vincent, and Josephine."
     },
     {
       "id": "05-14-2004-476f6df8",
@@ -306,7 +322,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Rico Linhas Aéreas Flight 4815 was a domestic scheduled passenger flight from São Paulo de Olivença, via Tefé, to Manaus, the capital of Amazonas state, northwest Brazil. On 14 May 2004, the aircraft operating the flight, an Embraer EMB 120 Brasilia, crashed into the dense Amazon rainforest while on approach to Manaus. All 33 people on board were killed."
     },
     {
       "id": "05-14-2004-6a713145",
@@ -322,7 +340,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "The Constitutional Court of Korea (Korean: 헌법재판소; Hanja: 憲法裁判所) is the constitutional court of the Republic of Korea (South Korea), seated in Jongno, Seoul. Exercising constitutional review, it is one of the two highest courts in South Korea's judiciary, along with the Supreme Court. Composed of nine justices, the Constitutional Court has the power to nullify unconstitutional laws, remove impeached officials from office, dissolve antidemocratic political parties, oversee disputes on powers of public authorities, and handle constitutional complaints."
     },
     {
       "id": "05-14-2001-cdeded5c",
@@ -343,7 +363,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Paul Bénichou (19 September 1908 – 14 May 2001) was a French/Algerian writer, intellectual, critic, and literary historian.\n\nBénichou first achieved prominence in 1948 with Morales du grand siècle, his work on the social context of the French seventeenth-century classics. Later Bénichou undertook a prodigious research program, seeking to understand the radical pessimism and disappointment expressed by mid-nineteenth writers. This project resulted in a series of major works, beginning with Le Sacre de l’écrivain, 1750-1830 (1973; Eng. trans. 1999 [The Consecration of the Writer, 1750-1830]). A 1995 volume, Selon Mallarmé, may be considered an extension of this series. Together, these works amount to an important reinterpretation of French romanticism. Critic Tzvetan Todorov described Bénichou’s special interest as “the thought of poets.” More generally, though, Paul Bénichou’s work contributed to the understanding of the creative writer's place in modernity, and illuminated the role of writers in legitimating the institutions and values of modern society."
     },
     {
       "id": "05-14-1998-e7884d9a",
@@ -364,7 +386,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Marjory Stoneman Douglas (April 7, 1890 – May 14, 1998) was an American journalist, author, women's suffrage advocate, and conservationist known for her staunch defense of the Everglades against efforts to drain it and reclaim land for development. Moving to Miami as a young woman to work for The Miami Herald, she became a freelance writer, producing over one hundred short stories that were published in popular magazines. Her most influential work was the book The Everglades: River of Grass (1947), which redefined the popular conception of the Everglades as a treasured river instead of a worthless swamp. Its impact has been compared to that of Rachel Carson's influential book Silent Spring (1962). Her books, stories, and journalism career brought her influence in Miami, enabling her to advance her causes.\n\nAs a young woman, Douglas was outspoken and politically conscious of the women's suffrage and civil rights movements. She was called upon to take a central role in the protection of the Everglades when she was 79 years old. For the remaining 29 years of her life she was \"a relentless reporter and fearless crusader\" for the natural preservation and restoration of South Florida."
     },
     {
       "id": "05-14-1995-d96b396a",
@@ -385,7 +409,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Christian Boehmer Anfinsen Jr. (March 26, 1916 – May 14, 1995) was an American biochemist. He shared the 1972 Nobel Prize in Chemistry with Stanford Moore and William Howard Stein for work on ribonuclease, especially concerning the connection between the amino acid sequence and the biologically active conformation (see Anfinsen's dogma)."
     },
     {
       "id": "05-14-1994-0fe4b0da",
@@ -406,7 +432,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "William Graham Claytor Jr. (March 14, 1912 – May 14, 1994) was an American attorney, United States Navy officer, railroad executive, and administrator of railroad, transportation, and defense affairs for the United States government, working under the administrations of three US presidents.\n\nHe is remembered for his actions as the commanding officer of the destroyer escort USS Cecil J. Doyle during World War II, which helped to save 316 lives during the USS Indianapolis tragedy. Over 30 years later, Claytor's moderate actions on behalf of the rights of female and gay service personnel as Secretary of the Navy were considered progressive for the time. His transportation career included ten years as president of the Southern Railway and 11 years as the head of Amtrak, guiding the passenger railroad through a particularly difficult period. He was named the Virginian of the Year in 1977."
     },
     {
       "id": "05-14-1991-3596e4d4",
@@ -427,7 +455,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Jiang Qing (March 1914 (1914-03) – 14 May 1991 (1991-05-15); also spelled as Chiang Ch'ing) was a Chinese revolutionary, actress, and political figure. The fourth wife of Mao Zedong, she played a major role in the Cultural Revolution and led the Gang of Four.\n\nBorn to an abusive father and a mother who worked as a domestic servant and sometimes a prostitute, Jiang joined the Chinese Communist Party (CCP) in 1933. She pursued an acting career in Shanghai before going to Yan'an, where she married Mao in 1938. After the founding of the People's Republic of China in 1949, despite maintaining a low profile throughout the 1950s, she wielded considerable influence over the arts while engaging in party power struggles beginning in the early 1960s, orchestrating campaigns against the film The Life of Wu Xun and the Peking opera Hai Rui Dismissed from Office, and promoting revolutionary operas.\n\nJiang reached the height of her power in the late 1960s, having consolidated and led the radical Gang of Four. A Politburo member at the Ninth and Tenth Central Committees and de facto leader of the Cultural Revolution Group, she was arrested following Mao's death and expelled from the party. Blamed for the upheavals of the Cultural Revolution, she was sentenced to death with a two-year reprieve in a televised trial, before her sentence was commuted to life imprisonment."
     },
     {
       "id": "05-14-1988-bb24c55f",
@@ -448,7 +478,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Willem Drees Sr. (5 July 1886 – 14 May 1988) was a Dutch politician of the Social Democratic Workers' Party (SDAP) and later co-founder of the Labour Party (PvdA) and historian who served as Prime Minister of the Netherlands from 7 August 1948 to 22 December 1958.\n\nDrees was elected to the House of Representatives for the SDAP in the 1933 general election. He succeeded Willem Albarda as party leader in 1940 and, following the end of World War II, was appointed Deputy Prime Minister and Minister of Social Affairs in the national unity Schermerhorn–Drees cabinet. In February 1946, Drees was one of the co-founders of the Labour Party and became its first leader. After the 1948 general election, Drees became Prime Minister of the Drees–Van Schaik cabinet.\n\nThe Drees-Van Schaik cabinet fell on 24 January 1951 and after a short cabinet formation was replaced by the first Drees cabinet, with Drees continuing as Prime Minister. For the 1952 general election, Drees served again as lead candidate and following a successful cabinet formation formed the second Drees cabinet and continued as Prime Minister for a second term. For the 1956 general election Drees once again served as lead candidate and following another cabinet formation formed the third Drees cabinet and continued as Prime Minister for a third term."
     },
     {
       "id": "05-14-1987-6ad35fa6",
@@ -469,7 +501,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Timoci Uluivada Bavadra (22 September 1934 – 3 November 1989) was a Fijian medical doctor who founded the Fiji Labour Party and served as the prime minister of Fiji for one month in 1987."
     },
     {
       "id": "05-14-1984-b0cb97c8",
@@ -490,7 +524,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Mark Elliot Zuckerberg (born May 14, 1984) is an American businessman, webmaster, and programmer who co-founded the social media service Facebook and its parent company Meta Platforms. He is its chairman, chief executive officer (CEO), and controlling shareholder.\n\nZuckerberg briefly attended Harvard College, and launched Facebook there in February 2004 with his roommates Eduardo Saverin, Andrew McCollum, Dustin Moskovitz and Chris Hughes. Zuckerberg took the company public in May 2012 with majority shares. He became the world's youngest self-made billionaire in 2008 at age 23 and has consistently ranked among the world's wealthiest people. According to Forbes, Zuckerberg's estimated net worth stood at US$258 billion as of September 2026.\n\nHe has used his funds to organize multiple large donations, including the establishment of the Chan Zuckerberg Initiative. A film based on Zuckerberg's early career, legal troubles and initial success with Facebook, The Social Network, was released in 2010. His prominence and fast rise in the technology industry has prompted political and legal attention. He has been the subject of multiple lawsuits regarding the creation and ownership of the website as well as issues such as user privacy."
     },
     {
       "id": "05-14-1983-8a5c5aeb",
@@ -511,7 +547,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Miguel Alemán Valdés (29 September 1900 – 14 May 1983) was a Mexican politician who served a full term as the President of Mexico from 1946 to 1952. He was the first civilian president after a string of revolutionary generals.\n\nHis administration was characterized by the country's rapid industrialization, often called the Mexican Miracle, but also for a high level of personal enrichment for himself and his associates. His presidency was the first of a new generation of leaders who had not directly participated in the Mexican Revolution, and many in his cabinet were also young, university-educated civilians, close friends from his days at university."
     },
     {
       "id": "05-14-1983-2fc5f666",
@@ -532,7 +570,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Roger John Traynor (February 12, 1900 – May 14, 1983) was an American lawyer who served as Chief Justice of California from 1964 to 1970 and was an associate justice of the Supreme Court of California from 1940 to 1964. Traynor had served as a deputy attorney general of California under Earl Warren, and an acting dean and professor at the UC Berkeley School of Law.\n\nA jurist noted for liberalism and activism, Traynor's 30-year career as California's 77th Justice coincided with demographic, social, and governmental growth in California and in the United States. Traynor believed (in the words of his biographer, G. Edward White) that \"the increased presence of government in American life was a necessary and beneficial phenomenon.\" After his retirement from the California Supreme Court, Traynor spent the last years of his life as a professor at the UC Hastings College of Law."
     },
     {
       "id": "05-14-1980-c9c7709b",
@@ -553,7 +593,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "The Salvadoran Civil War (Spanish: guerra civil de El Salvador) was a twelve-year civil war in El Salvador between the US-backed Salvadoran government and the Farabundo Martí National Liberation Front (FMLN), a coalition of left-wing guerrilla groups supported by Cuba under Fidel Castro, Daniel Ortega's Nicaragua and the Soviet Union. The 15 October 1979 coup d’état, followed by government killings of anti-coup demonstrators, is widely regarded as the war's starting point. The conflict formally ended with the signing of the Chapultepec Peace Accords in Mexico City on 16 January 1992, following the collapse of the Soviet Union.\n\nThe United Nations (UN) reported that the war killed more than 75,000 people between 1979 and 1992, with approximately 8,000 others disappeared. Human rights violations were widespread, particularly the kidnapping, torture and murder of suspected FMLN sympathizers by state security forces and paramilitary death squads.\n\nThe Salvadoran government was considered an ally of the United States in the context of the Cold War. Under the Carter and Reagan administrations, the US provided economic aid, as well as substantial military training and equipment. By May 1983, reports indicated that US military officers were working within the Salvadoran High Command and helping to make strategic and tactical decisions."
     },
     {
       "id": "05-14-1977-a5bec065",
@@ -574,7 +616,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Dan-Air (legally Dan Air Services Limited) was an airline based in the United Kingdom and a wholly owned subsidiary of London-based shipbroking firm Davies and Newman. It was started in 1953 with a single aircraft. Initially, it operated cargo and passenger charter flights from Southend (1953–1955) and Blackbushe airports (1955–1960) using a variety of piston-engined aircraft before moving to a new base at Gatwick Airport in 1960, followed by expansion into inclusive tour (IT) charter flights and all-year round scheduled services. The introduction of two de Havilland Comet series 4 jet aircraft in 1966 made Dan-Air the second British independent airline after British United Airways to begin sustained jet operations.\n\nThe early 1970s saw the acquisition of a pair of Boeing 707 long-haul jets for use on affinity group and Advance Booking Charter flights to Canada and the United States. In 1973, Dan-Air became the first British airline to operate the Boeing 727 trijet. By the mid-1970s, it had become Britain's largest independent airline, both in terms of passengers carried and fleet size, operating the country's largest charter fleet. This was also the time a Dan-Air staff member, Yvonne Pope Sintes became Britain's and Europe's first female jet captain."
     },
     {
       "id": "05-14-1976-d696bc56",
@@ -595,7 +639,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "William Keith Relf (22 March 1943 – 12 May 1976) was an English musician, best known as the lead vocalist and harmonica player for rock band the Yardbirds. He then formed the band Renaissance with his sister Jane Relf, the Yardbirds ex-drummer Jim McCarty and ex–The Nashville Teens keyboardist John Hawken."
     },
     {
       "id": "05-14-1973-c54d8195",
@@ -616,7 +662,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Skylab was the United States' first space station launched by NASA, occupied for about 24 weeks between May 1973 and February 1974. It was operated by three trios of astronaut crews: Skylab 2, Skylab 3, and Skylab 4.\n\nThe manifestation of the Apollo Applications Program, Skylab was constructed from a repurposed Saturn V third stage (the S-IVB), a dry workshop, and took the place of the stage during launch. Operations included an orbital workshop, a solar observatory, Earth observation, ten spacewalks, and hundreds of experiments. NASA's station concept had competed with the Department of Defense's Manned Orbiting Laboratory concept from 1963 to 1969.\n\nSkylab was the world's second space station, after the Soviet space program's Salyut 1. Its pressurized volume of over 350 m3 was not rivaled until the completion of the first modular space station, Mir, in 1996; the central Orbital Workshop, at 270 m3, dwarfed subsequent station modules, including the largest on the International Space Station (ISS), Kibō, at 150 m3."
     },
     {
       "id": "05-14-1972-1cdb00a1",
@@ -637,7 +685,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Kirstjen Michele Nielsen (born May 14, 1972) is an American attorney who served as United States secretary of homeland security from 2017 to 2019. She is a former principal White House deputy chief of staff to President Donald Trump and was chief of staff to John F. Kelly during his tenure as Secretary of Homeland Security.\n\nNielsen was confirmed as Secretary of Homeland Security on December 5, 2017. Nielsen implemented the Trump administration family separation policy. She resigned in April 2019. Since departing government she has assumed several advisory roles in the private sector."
     },
     {
       "id": "05-14-1970-cd077764",
@@ -658,7 +708,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Red Army Faction, also known as the Baader–Meinhof Group or Baader–Meinhof Gang, was a West German far-left militant group founded in 1970, active until 1998, and formally designated a terrorist organisation by the West German government. The RAF described itself as a communist and anti-imperialist urban guerrilla group. It was engaged in armed resistance against what it considered a fascist state. Members of the RAF generally used the Marxist–Leninist term \"faction\" when they wrote in English. Early leadership included Andreas Baader, Ulrike Meinhof, Gudrun Ensslin, and Horst Mahler.\n\nThe RAF engaged in a series of bombings, assassinations, kidnappings, bank robberies, and shootouts with police over the course of three decades, which period known as the wave of \"RAF terrorism\". Its activities peaked in late 1977, which led to a national crisis that became known as the \"German Autumn\". The RAF has been held responsible for 34 deaths, including industrialist and former SS officer Hanns Martin Schleyer, Dresdner Bank head Jürgen Ponto, federal prosecutor Siegfried Buback, police officers, American servicemen stationed in Germany, as well as many cases of collateral damage, such as chauffeurs and bodyguards, with many others injured throughout its almost thirty years of activity; 26 RAF members or supporters were killed."
     },
     {
       "id": "05-14-1965-71466471",
@@ -679,7 +731,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Frances Perkins (born Fannie Coralie Perkins; April 10, 1880 – May 14, 1965) was an American workers-rights advocate who served as the fourth United States secretary of labor from 1933 to 1945, the longest serving in that position. A member of the Democratic Party, Perkins was the first woman ever to serve in a presidential cabinet. As a loyal supporter of her longtime friend, President Franklin D. Roosevelt, she helped make labor issues important in the emerging New Deal coalition. She advocated for immigrants’ rights as well. She was one of two Roosevelt cabinet members to remain in office for his entire presidency (the other being Interior Secretary Harold L. Ickes).\n\nPerkins's most important role came in developing a policy for social security in 1935. She also helped form government policy for working with labor unions. Perkins's Labor Department helped to mediate strikes by way of the United States Conciliation Service. She dealt with numerous labor issues during World War II, when skilled labor was vital to the economy and women were moving into jobs formerly held by men.\n\nPerkins was born in Boston. After graduating from Mount Holyoke College, she briefly worked as a teacher and at the Hull House settlement in Chicago."
     },
     {
       "id": "05-14-1961-dbda5a7b",
@@ -700,7 +754,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The civil rights movement was a social movement in the United States from 1954 to 1968 which aimed to abolish legalized racial segregation, discrimination, and disenfranchisement in the country, which most commonly affected African Americans. The movement had origins in the Reconstruction era in the late 19th century, and modern roots in the 1940s and in Mahatma Gandhi's nonviolent movement in India. After years of nonviolent protests and civil disobedience campaigns, the civil rights movement achieved many of its legislative goals in the 1960s, during which it secured new protections in federal law for the civil rights of all Americans, including the Civil Rights Act of 1964, the Voting Rights Act of 1965, and the Civil Rights Act of 1968.\n\nFollowing the American Civil War (1861–1865), the three Reconstruction Amendments to the U.S. Constitution abolished slavery and granted citizenship to all African Americans, the majority of whom had recently been enslaved in the southern states. During Reconstruction, African-American men in the South voted and held political office, but after 1877 they were increasingly deprived of civil rights under racist Jim Crow laws (which for example banned interracial marriage, introduced literacy tests for voters, and segregated schools) and were subjected to violence from white supremacists during the nadir of American race relations."
     },
     {
       "id": "05-14-1959-175e203c",
@@ -721,7 +777,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Sidney Joseph Bechet (beh-SHAY; May 14, 1897 – May 14, 1959) was an American jazz saxophonist, clarinetist, and composer. He was one of the first important soloists in jazz, first recording in July 1923, a few months after trumpeter Louis Armstrong's recording debut with King Oliver's Creole Jazz Band. His erratic temper hampered his music career, and not until the late 1940s did he earn wide acclaim. Bechet spent much of his later life in France."
     },
     {
       "id": "05-14-1956-fa4b265c",
@@ -737,7 +795,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Hazel Anne Blears (born 14 May 1956) is a British former Labour Party politician, who served as the Member of Parliament (MP) successively for the constituencies of Salford and Salford and Eccles between 1997 and 2015.\n\nOne of 101 female Labour MPs elected at the 1997 general election, Blears served in the Cabinet as Minister without Portfolio and Chair of the Labour Party between 2006 and 2007, and Secretary of State for Communities and Local Government from 2007 to 2009, before resigning as a result of the expenses scandal. Commenting on her resignation, Gordon Brown said that Blears had made an \"outstanding contribution\" to public life."
     },
     {
       "id": "05-14-1955-271a4944",
@@ -758,7 +818,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "05-14-1955-367bb485",
@@ -779,7 +841,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Zofija Mazej Kukovič (born 14 May 1955) is a Slovenian electrical engineer who became a manager and a politician. She was the minister of health 2007–8 before she was a member of the European Parliament for the Slovenian Democratic Party."
     },
     {
       "id": "05-14-1953-c611f306",
@@ -800,7 +864,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Milwaukee is the most populous city in the U.S. state of Wisconsin. Located on the western shore of Lake Michigan, it had a population of 577,222 at the 2020 census, making it the 31st-most populous city in the United States and the fifth-most populous city in the Midwest. The Milwaukee metropolitan area has over 1.57 million residents and ranks as the 40th-largest metropolitan area in the nation. The city is the county seat of Milwaukee County.\n\nLying at the confluence of the Milwaukee, Menomonee, and Kinnickinnic rivers, present-day Milwaukee was inhabited by various Algonquian peoples before European and American settlement. Milwaukee developed as an inland port following the 1833 Treaty of Chicago and was incorporated in 1846. Industrialization attracted waves of immigrants and migrants in the late 19th and early 20th centuries, when Milwaukee became a center of German-American culture. During this period, the city became known for being a national leader in beer production and for its sewer socialism movement.\n\nThe regional GDP of Milwaukee was over $130 billion in 2023. The city is home to the headquarters of Fortune 500 companies Northwestern Mutual, Fiserv, ManpowerGroup, Rockwell Automation, and WEC Energy Group. Historically, the production of beer in Milwaukee was led by the Miller, Pabst, and Schlitz breweries; Miller products are still brewed in the city today."
     },
     {
       "id": "05-14-1951-7440f94a",
@@ -821,7 +887,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "The Talyllyn Railway (Welsh: Rheilffordd Talyllyn) is a narrow-gauge railway in Wales, which runs for 7+1⁄4 miles (12 km) from Tywyn on the Mid-Wales coast to Nant Gwernol near the village of Abergynolwyn. Opened in 1865 to carry slate from the quarries at Bryn Eglwys to Tywyn, it was the first narrow-gauge railway in Britain authorised by Act of Parliament to carry passengers using steam haulage. Despite severe underinvestment, the line remained open, and in 1951 it became the first railway in the world to be preserved as a heritage railway by volunteers.\n\nSince preservation, the railway has operated as a tourist attraction, expanding its rolling stock through acquisition and an engineering programme to build new locomotives and carriages. In 1976, an extension was opened along the former mineral line from Abergynolwyn to the new station at Nant Gwernol. A major rebuilding and extension of Tywyn Wharf station took place in 2005, including a much-expanded facility for the Narrow Gauge Railway Museum, and in 2021 the railway was designated a World Heritage Site as part of the Slate Landscape of Northwest Wales.\n\nThe fictional Skarloey Railway, which formed part of The Railway Series of children's books by the Rev. W. Awdry, was based on the Talyllyn Railway. The preservation of the line inspired the Ealing Comedy film The Titfield Thunderbolt."
     },
     {
       "id": "05-14-1948-9a29b677",
@@ -842,7 +910,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The Israeli Declaration of Independence, formally the Declaration of the Establishment of the State of Israel (Hebrew: הכרזה על הקמת מדינת ישראל), was proclaimed at the Tel Aviv Museum on 14 May 1948 (5 Iyar 5708), at the end of the civil war phase and beginning of the Arab–Israeli War of the 1948 Palestine war, by the Va'ad Leumi led by David Ben-Gurion, the executive head of the World Zionist Organization and chairman of the Jewish Agency for Palestine.\n\nIt declared the establishment of a Jewish state in Palestine (or the Land of Israel in the Jewish tradition), to be known as the State of Israel, which would come into effect on termination of the British Mandate at midnight that day. While celebrated in Israel as Independence Day, a national holiday on 5 Iyar of every year according to the Hebrew calendar, Palestinians view the day as the start of Nakba, or \"catastrophe\", marking the mass displacements of Palestinians and the loss of homes and lands, and commemorate it annually on 15 May as Nakba Day."
     },
     {
       "id": "05-14-1947-d6f7a90c",
@@ -863,7 +933,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Ana Beatriz Martínez Solórzano (born 14 May 1946), known professionally as Ana Martín, is a Mexican actress, and beauty pageant titleholder. She won the Miss Mexico 1963. which took her to compete in Miss World 1963 in London. Since 1965 she has appeared in numerous telenovelas and films."
     },
     {
       "id": "05-14-1945-423422d9",
@@ -884,7 +956,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Heber Jeddy Grant (November 22, 1856 – May 14, 1945) was an American religious leader who served as the seventh president of the Church of Jesus Christ of Latter-day Saints (LDS Church). Grant worked as a bookkeeper and a cashier, but was called to be an apostle on October 16, 1882, at age 25. After the death of Joseph F. Smith in late 1918, Grant served as the LDS Church president until his death.\n\nGrant was the first LDS church president born after the exodus to Utah in 1847. He was also the last LDS Church president to have practiced polygamy. Grant had three wives although by the time he became church president in 1918, only his second wife, Augusta Winters, was still living. In business, Grant helped develop the Avenues neighborhood of Salt Lake City. In 1884, he served one term as a representative to the Utah territorial Legislative Assembly."
     },
     {
       "id": "05-14-1944-71539c0c",
@@ -905,7 +979,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "George Walton Lucas Jr. (born May 14, 1944) is an American filmmaker, philanthropist, and entrepreneur. He created the Star Wars franchise and its fictional universe, the Indiana Jones franchise, and founded Lucasfilm, LucasArts, Industrial Light & Magic, and THX. Lucas also served as chairman of Lucasfilm before selling it to The Walt Disney Company in 2012. The recipient of two Emmy Awards and nominations for four Academy Awards and two Golden Globe Awards, he is considered to be one of the most significant figures of the 20th-century New Hollywood movement, and a pioneer of the modern blockbuster. Despite this, he has remained an independent filmmaker for most of his career.\n\nAfter graduating from the University of Southern California in 1967, Lucas moved to San Francisco and co-founded American Zoetrope with filmmaker Francis Ford Coppola. He wrote and directed THX 1138 (1971), based on his student short Electronic Labyrinth: THX 1138 4EB, which was a critical success but a financial failure. His next work as a writer-director was American Graffiti (1973), inspired by his youth in early 1960s Modesto, California, and produced through the newly founded Lucasfilm. The film was critically and commercially successful and received five Academy Award nominations, including Best Director and Best Picture."
     },
     {
       "id": "05-14-1943-d22e6167",
@@ -926,7 +1002,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "05-14-1943-00aa384d",
@@ -947,7 +1025,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Ólafur Ragnar Grímsson (born 14 May 1943) is an Icelandic politician who was the fifth president of Iceland, serving from 1996 to 2016. He was previously a member of the Icelandic Parliament for the People's Alliance and served as Minister of Finance from 1988 to 1991.\n\nSince the end of his presidency, Ólafur has been serving as Chairman of the Arctic Circle, a non-profit organization, and as Chairman of the International Renewable Energy Agency's Global Commission on the Geopolitics of Energy Transformation."
     },
     {
       "id": "05-14-1942-d782c366",
@@ -963,7 +1043,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Robert Alistair McAlpine, Baron McAlpine of West Green (14 May 1942 – 17 January 2014) was a British businessman, politician and author who was an advisor to Prime Minister Margaret Thatcher.\n\nMcAlpine was descended from the McAlpine baronets who made their fortune in the construction industry. McAlpine held a variety of jobs before becoming prominent in British politics in the 1980s as the treasurer and a major fundraiser of the Conservative Party. A close ally of Thatcher, McAlpine did not support her successor as Prime Minister John Major, and later joined James Goldsmith's Referendum Party. McAlpine later rejoined the Conservatives but resigned his seat in the House of Lords.\n\nOutside politics McAlpine was prominent in a variety of business developments in Australia as well as being an art collector and memoirist."
     },
     {
       "id": "05-14-1940-0bf6a038",
@@ -984,7 +1066,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "05-14-1939-e32e1101",
@@ -1005,7 +1089,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Lima is the capital and largest city of Peru, as well as a primate city. It is located in the valleys of the Chillón, Rímac and Lurín Rivers, in the desert zone of the central coastal part of the country, overlooking the Pacific Ocean. The city is considered the political, cultural, financial and commercial center of Peru. Jurisdictionally, the metropolis extends mainly within the province of Lima and in a smaller portion, to the west, within the Constitutional Province of Callao, where the seaport and the Jorge Chávez Airport are located. Both provinces have had regional autonomy since 2002.\n\nThe 2023 census projection indicates that the city of Lima has an estimated population of 10,092,000 inhabitants, making it the second-most populous city in South America after São Paulo and the largest Spanish-speaking city in the world in terms of city proper population. The Lima Metropolitan Area, which forms a contiguous urban area with the seaside city of Callao, has a population of 10,151,200 inhabitants. When considering the additional seven districts contained in the Constitutional Province of Callao, the total agglomeration reaches a population of 11,342,100 inhabitants, one of the most populated urban agglomerations in the world.\n\nLima was named by natives in the agricultural region known by native Peruvians as Limaq."
     },
     {
       "id": "05-14-1936-12477119",
@@ -1026,7 +1112,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Field Marshal Edmund Henry Hynman Allenby, 1st Viscount Allenby, (23 April 1861 – 14 May 1936) was a senior British Army officer and imperial governor. He fought in the Second Boer War and in the First World War, in which he led the British Empire's Egyptian Expeditionary Force (EEF) during the Sinai and Palestine Campaign against the Ottoman Empire in the conquest of Palestine.\n\nThe British succeeded in capturing Beersheba, Jaffa, and Jerusalem from October to December 1917. His forces occupied the Jordan Valley during the summer of 1918, then went on to capture northern Palestine and defeat the Ottoman Yildirim Army Group's Eighth Army at the Battle of Megiddo, forcing the Fourth and Seventh Army to retreat towards Damascus. Subsequently, the EEF Pursuit by Desert Mounted Corps captured Damascus and advanced into northern Syria.\n\nDuring this pursuit, he commanded T. E. Lawrence (\"Lawrence of Arabia\"), whose campaign with Faisal's Arab Sherifial Forces assisted the EEF's capture of Ottoman territory and fought the Battle of Aleppo, five days before the Armistice of Mudros ended the campaign on 30 October 1918. He continued to serve in the region as High Commissioner in Egypt from 1919 until 1925."
     },
     {
       "id": "05-14-1935-fefee236",
@@ -1047,7 +1135,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "The Constitution of the Philippines (Filipino: Saligang Batas ng Pilipinas or Konstitusyon ng Pilipinas), also known as the 1987 Constitution, is the supreme law of the Philippines. Its final draft was completed by the Constitutional Commission on October 12, 1986, and ratified by a nationwide plebiscite on February 2, 1987. The Constitution remains unamended to this day.\n\nThe Constitution consists of a preamble and eighteen articles. It mandates a democratic and republican form of government and includes a bill of rights that guarantees entrenched freedoms and protections against governmental overreach. The Constitution also organizes the main branches of the Philippine government: a legislative department known as the Congress, which consists of the Senate and the House of Representatives; an executive department headed by a president; and a judicial department, which includes the Supreme Court and lower courts. It also establishes three independent constitutional commissions—Civil Service Commission (CSC), the Commission on Elections (COMELEC), and the Commission on Audit (COA)—each enjoying fiscal autonomy. Other governmental bodies created under the Constitution include the Commission on Appointments (CA), the Judicial and Bar Council (JBC), the Office of the Ombudsman, and the Commission on Human Rights (CHR)."
     },
     {
       "id": "05-14-1931-e579f102",
@@ -1068,7 +1158,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "The Ådalen shootings (Swedish: skotten i Ådalen) was a series of events in and around the sawmill district of Ådalen, Kramfors Municipality, Ångermanland, Sweden, in May 1931. During a protest on 14 May, five people were killed by Swedish Army troops called in as reinforcements by the police."
     },
     {
       "id": "05-14-1925-44934f29",
@@ -1084,7 +1176,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Mrs Dalloway is a novel by Virginia Woolf published on 14 May 1925. It details a day in the life of Clarissa Dalloway, a wealthy woman in post-First World War London.\n\nThe working title of Mrs Dalloway was The Hours. The novel originated from two short stories, \"Mrs Dalloway in Bond Street\" and the unfinished \"The Prime Minister\". In autumn 1922, Woolf began to think of the \"Mrs Dalloway\" short story as the first chapter of her new novel, and she completed the manuscript in late autumn 1924.\n\nThe book describes Clarissa's preparations for a party she will host in the evening and the ensuing party. With an interior perspective, the story travels forwards and backwards in time to construct an image of Clarissa's life and the inter-war social structure. The novel addresses the nature of time in personal experience through multiple interwoven stories, using a stream of consciousness narration style."
     },
     {
       "id": "05-14-1923-41ddf283",
@@ -1105,7 +1199,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Adnan Muzahim Ameen al-Pachachi (Arabic: عدنان الباجه جي) (14 May 1923 – 17 November 2019), better known as Adnan Pachachi, was an Iraqi politician and statesman who served as Iraq's Permanent Representative to the United Nations (1959–1965 and 1967–1969) and foreign minister (1965–1967).\n\nAfter 1971, he left Iraq in exile and became an Emirati Minister of State and political advisor to United Arab Emirates president Sheikh Zayed bin Sultan Al Nahyan. Following the 2003 U.S. invasion of Iraq, Pachachi was an important figure in Iraqi politics, often described as Iraq's elder statesman. He rejected the role of president in the Iraqi Interim Government."
     },
     {
       "id": "05-14-1923-084a6633",
@@ -1126,7 +1222,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Mrinal Sen (14 May 1923 – 30 December 2018) was an Indian film director and screenwriter known for his work primarily in Bengali, and a few Hindi and Telugu language films. Regarded as one of the finest Indian filmmakers, along with his contemporaries Satyajit Ray, Ritwik Ghatak, and Tapan Sinha, Sen played a major role in India's parallel cinema movement, which offered a realistic, socially aware counterpoint to splashy Bollywood films, as well as in the country's New Wave cinema. He also served as the President of FTII from 1984 to 1986.\n\nSen received various national and international honors including eighteen Indian National Film Awards. The Government of India honored him with the Padma Bhushan, and the Government of France honored him with the Ordre des Arts et des Lettres, while the Russian Government honored him with the Order of Friendship. Sen was also awarded the Dadasaheb Phalke Award, the highest award for filmmakers in India.\n\nHe was one of the few Indian filmmakers to have won awards at the big three film festivals viz., Cannes, Venice and the Berlinale. Sen was a self-described \"private Marxist\"."
     },
     {
       "id": "05-14-1923-5550848d",
@@ -1147,7 +1245,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Charles Louis de Saulces de Freycinet (14 November 1828 – 14 May 1923) was a French statesman who served four times as Prime Minister during the Third Republic. He also served an important term as Minister of War (1888–1893). He belonged to the Moderate Republican faction.\n\nHe was elected a member of the Academy of Sciences, and in 1890, the fourteenth member to occupy a seat in the Académie Française."
     },
     {
       "id": "05-14-1922-69219ddc",
@@ -1168,7 +1268,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Franjo Tuđman (14 May 1922 – 10 December 1999) was a Croatian politician and historian who became the first president of Croatia, serving from 1990 until his death in 1999. He served following the country's independence from Yugoslavia. Tuđman also was the ninth and last president of the Presidency of SR Croatia from May to July 1990.\n\nTuđman was born in Veliko Trgovišće. In his youth, he fought during World War II as a member of the Yugoslav Partisans. After the war, he took a post in the Ministry of Defence, later attaining the rank of major general in 1960, and he was the youngest general ever of the Yugoslav People's Army. After his military career, he dedicated himself to the study of geopolitics. In 1963, he became a professor at the Zagreb Faculty of Political Sciences. He received a doctorate in history in 1965 and worked as a historian until coming into conflict with the regime. Tuđman participated in the Croatian Spring movement that called for reforms in the country, and was imprisoned for his activities in 1972. He lived relatively anonymously in the following years until the end of communism, whereupon he began his political career by founding the Croatian Democratic Union (HDZ) in 1989.\n\nHDZ won the first Croatian parliamentary elections in 1990, and Tuđman became the President of the Presidency of SR Croatia."
     },
     {
       "id": "05-14-1919-b72f8c7c",
@@ -1189,7 +1291,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Henry John Heinz (October 11, 1844 – May 14, 1919) was an American entrepreneur who co-founded the H. J. Heinz Company of Pittsburgh, Pennsylvania. He was involved in the passage of the 1906 Pure Food and Drug Act. Many of his descendants are known for philanthropy and involvement in politics and public affairs. His fortune became the basis for the Heinz Foundations."
     },
     {
       "id": "05-14-1913-fc88da31",
@@ -1210,7 +1314,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "William Sulzer (March 18, 1863 – November 6, 1941), nicknamed Plain Bill, was an American lawyer and politician. He was the 39th governor of New York serving for 10 months in 1913, and a long-serving U.S. representative from the same state. Sulzer was the first, and to date only, New York governor to be impeached and the only governor to be convicted on articles of impeachment. He broke with his sponsors at Tammany Hall, and they produced convincing evidence that Sulzer had falsified his sworn statement of campaign expenditures."
     },
     {
       "id": "05-14-1910-ca60c7b2",
@@ -1231,7 +1337,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Ne Win (born Shu Maung; 24 May 1911 – 5 December 2002) was a Burmese general and politician who served as Burma's head of government from 1958 to 1960 and again from 1962 to 1974; and also as head of state from 1962 to 1981. Ne Win was Burma's military dictator during the Socialist Republic of the Union of Burma period of 1962 to 1988.\n\nNe Win founded the Burma Socialist Programme Party (BSPP) and overthrew the democratic Union Parliament of U Nu in the 1962 Burmese coup d'état, establishing Burma as a one-party socialist state under the Burmese Way to Socialism ideology. Ne Win was Burma's de facto leader as chairman of the BSPP, serving in various official titles as part of his military government, and was known by his supporters as U Ne Win. His rule was characterized by a non-aligned foreign policy, isolationism, one-party rule, economic stagnation, and superstition. Ne Win resigned in July 1988 in response to the 8888 Uprising that overthrew the Burma Socialist Programme Party, and was replaced by the military junta of the State Law and Order Restoration Council (SLORC). He held minor influence in the 1990s but was eventually placed under house arrest, under which he died in 2002. There was no state funeral, public eulogy or monument in his memory."
     },
     {
       "id": "05-14-1907-ae885253",
@@ -1252,7 +1360,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Mohammad Ayub Khan (14 May 1907 – 19 April 1974) was a Pakistani politician and military officer who served as the 2nd president of Pakistan from 1958 until his resignation in 1969. He was the first native commander-in-chief of the Pakistan Army, serving from 1951 to 1958. Khan's presidency started in 1958 when he overthrew President Iskander Mirza in a coup d'état, and ended in 1969 when he resigned amid mass protests and strikes across the country.\n\nBorn in the North-West Frontier Province, Khan was educated at the Aligarh Muslim University and trained at the Royal Military College, Sandhurst. He fought in the Second World War on the British side against the Imperial Japanese Army. After the Partition of British India in August 1947, he joined the Pakistan Army and was posted in East Bengal. In 1951, he became the first native commander-in-chief, succeeding General Gracey. From 1953 to 1958, he served in the civilian government as Defence and Home Minister and supported President Iskandar Ali Mirza's decision to impose martial law against prime minister Feroz Khan Noon's administration on 7 October 1958. Three weeks later, Ayub Khan seized the presidency in a military coup, the first in the country's history.\n\nAs president, Khan appointed General Musa Khan to replace him as Commander-in-Chief of the Pakistan Army, who served as Army Chief for 8 years under President Khan."
     },
     {
       "id": "05-14-1907-9b2baee0",
@@ -1273,7 +1383,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "John Moss (May 14, 1907 – December 16, 1995) was an American gambler and professional poker player. He was the first winner of the World Series of Poker (WSOP) Main Event, at the time a cash game event in which he was awarded the title by the vote of his peers in 1970. He also twice won the current tournament format of the WSOP Main Event in 1971 and 1974. He was one of the charter inductees into the Poker Hall of Fame in 1979."
     },
     {
       "id": "05-14-1906-34a9de7f",
@@ -1294,7 +1406,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Carl Christian Schurz (March 2, 1829 – May 14, 1906) was a German-American revolutionary and an American statesman, journalist, and reformer. He migrated to the United States after the German revolutions of 1848–1849 and became a prominent member of the newly-forming Republican Party. After serving as a Union general in the American Civil War, he helped found the short-lived Liberal Republican Party and became a prominent advocate of civil-service reform. Schurz represented Missouri in the United States Senate and served as the 13th United States Secretary of the Interior.\n\nBorn in the Rhine Province of the Kingdom of Prussia, Schurz fought for democratic reforms in the German revolutions of 1848–1849 as a member of the academic fraternity association Deutsche Burschenschaft. After Prussia suppressed the revolutionary movement Schurz fled to France. When police forced him to leave France he migrated to London. Like many other \"Forty-Eighters\", he then migrated to the United States, settling in Watertown, Wisconsin, in 1852.\n\nAfter being admitted to the Wisconsin bar, he established a legal practice in Milwaukee, Wisconsin. During his time in Milwaukee, Carl Schurz was actively involved with the Milwaukee Turners, whose emphasis on physical culture and civic engagement helped shape the principles he carried into his later public service."
     },
     {
       "id": "05-14-1900-9c600c4a",
@@ -1315,7 +1429,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "The Exposition Universelle of 1900, better known in English as the 1900 Paris Exposition, was a world's fair held in Paris, France, from 14 April to 12 November 1900, to celebrate the achievements of the past century and to accelerate development into the next. It was the sixth of ten major expositions held in the city between 1855 and 1937. It was held at the esplanade of Les Invalides, the Champ de Mars, the Trocadéro and at the banks of the Seine between them, with an additional section in the Bois de Vincennes, and it was visited by more than fifty million people. Many international congresses and other events were held within the framework of the exposition, including the 1900 Summer Olympics.\n\nMany technological innovations were displayed at the fair, including the Grande Roue de Paris ferris wheel, the Rue de l'Avenir moving sidewalk, the first ever regular passenger trolleybus line, escalators, diesel engines, electric cars, dry cell batteries, electric fire engines, talking films, the telegraphone (the first magnetic audio recorder), the galalith and the matryoshka dolls. It also brought international attention to the Art Nouveau style. Additionally, it showcased France as a major colonial power through numerous pavilions built on the hill of the Trocadéro Palace."
     },
     {
       "id": "05-14-1899-7b1afa5f",
@@ -1331,7 +1447,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Charlotte \"Lotte\" Auerbach FRS FRSE (14 May 1899 – 17 March 1994) was a German geneticist who contributed to founding the science of mutagenesis. She became well known after 1942 when she discovered, with A. J. Clark and J. M. Robson, that mustard gas could cause mutations in fruit flies. She wrote 91 scientific papers, and was a Fellow of the Royal Society of Edinburgh and of the Royal Society of London.\n\nIn 1976, she was awarded the Royal Society's Darwin Medal. Aside her scientific contributions and love of science, she was remarkable in many other ways, including her wide interests, independence, modesty, and transparent honesty."
     },
     {
       "id": "05-14-1897-175e203c",
@@ -1352,7 +1470,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Sidney Joseph Bechet (beh-SHAY; May 14, 1897 – May 14, 1959) was an American jazz saxophonist, clarinetist, and composer. He was one of the first important soloists in jazz, first recording in July 1923, a few months after trumpeter Louis Armstrong's recording debut with King Oliver's Creole Jazz Band. His erratic temper hampered his music career, and not until the late 1940s did he earn wide acclaim. Bechet spent much of his later life in France."
     },
     {
       "id": "05-14-1887-2aa3fc4a",
@@ -1368,7 +1488,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Ants Kurvits or Hans Kurvits (14 May 1887 – 27 December 1943) was an Estonian military commander, reaching rank of major general. He participated in the Estonian War of Independence and later became the founder and long-time leader of the Estonian Border Guard. Kurvits also served briefly as Minister of War."
     },
     {
       "id": "05-14-1881-fe4c497e",
@@ -1389,7 +1511,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Lionel Laughton Hill (14 May 1881 – 19 March 1963) was an Australian politician who served as the thirtieth Premier of South Australia, representing the South Australian Branch of the Australian Labor Party."
     },
     {
       "id": "05-14-1878-c09b7a61",
@@ -1410,7 +1534,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "The Salem witchcraft trial of 1878, also known as the Ipswich witchcraft trial and the second Salem witch trial, was an American civil case held in May 1878 in Salem, Massachusetts, in which Lucretia L. S. Brown, an adherent of the Christian Science religion, accused fellow Christian Scientist Daniel H. Spofford of attempting to harm her through his \"mesmeric\" mental powers. By 1918, it was considered the last witchcraft trial held in the United States. The case garnered significant attention for its startling claims and the fact that it took place in Salem, the scene of the 1692 Salem witch trials. The judge dismissed the case."
     },
     {
       "id": "05-14-1870-ba350194",
@@ -1431,7 +1557,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Rugby football, also known simply as rugby, is a type of football, a team sport which developed in the nineteenth century in the United Kingdom, and which later split into the modern sports of rugby union and rugby league.\n\nRugby football started at Rugby School in Rugby, Warwickshire, England, where the rules were first put down in written (codified) form in 1845. The School's students had been playing football, with limited ball-handling allowed, since at least the early 1820s. Forms of football in which the ball was carried and tossed date to the Middle Ages (see medieval football). Rugby football spread to other English public schools in the 19th century and across the British Empire as former pupils continued to play it.\n\nRugby football split into two codes in 1895, when twenty-one clubs from the North of England left the Rugby Football Union to form the Northern Rugby Football Union (renamed the Rugby Football League in 1922) at the George Hotel, Huddersfield, over payments to players who took time off work to play (\"broken-time payments\"), thus making rugby league the first football code to turn professional and pay players. Rugby union allowed professional players one hundred years later, in 1995. The world governing bodies are World Rugby (rugby union) and the International Rugby League (rugby league)."
     },
     {
       "id": "05-14-1869-643ebbe2",
@@ -1452,7 +1580,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Sir Arthur Henry Rostron (14 May 1869 – 4 November 1940) was a British merchant seaman and a seagoing officer for the Cunard Line. He is best known as the captain of the ocean liner RMS Carpathia, when she rescued the survivors from the RMS Titanic after the ship sank in 1912 in the middle of the North Atlantic Ocean.\n\nRostron won wide praise for his energetic efforts to reach the Titanic before she sank, and his efficient preparations for and conduct of the rescue of the survivors. He was awarded a Congressional Gold Medal by the United States Congress, and in 1926, he was appointed Knight Commander of the Order of the British Empire. He rose to become the commodore of the Cunard fleet and retired in 1931."
     },
     {
       "id": "05-14-1868-5b64b7c3",
@@ -1473,7 +1603,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Boshin War (戊辰戦争, Boshin Sensō), sometimes known as the Japanese Revolution or Japanese Civil War, was a civil war in Japan fought from 1868 to 1869 between forces of the ruling Tokugawa shogunate and a coalition seeking to seize political power in the name of the Imperial Court.\n\nThe war stemmed from dissatisfaction among many nobles and young samurai with the shogunate's handling of foreigners following the opening of Japan during the prior decade. Increasing Western influence in the economy led to a decline similar to that of other Asian countries at the time. An alliance of western samurai, particularly the domains of Chōshū, Satsuma, and Tosa, and court officials secured control of the Imperial Court and influenced the young Emperor Meiji. Tokugawa Yoshinobu, the sitting shōgun, realizing the futility of his situation, abdicated and handed over political power to the emperor. Yoshinobu had hoped that by doing this the House of Tokugawa could be preserved and participate in the future government.\n\nHowever, military movements by imperial forces, partisan violence in Edo, and an imperial decree promoted by Satsuma and Chōshū abolishing the House of Tokugawa led Yoshinobu to launch a military campaign to seize the emperor's court in Kyoto."
     },
     {
       "id": "05-14-1867-d3035dcd",
@@ -1494,7 +1626,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Kurt Eisner (14 May 1867 – 21 February 1919) was a German politician, revolutionary, journalist, and theatre critic. As a socialist journalist, he organized the socialist revolution that overthrew the Wittelsbach monarchy in Bavaria in November 1918, which led to him being described as \"the symbol of the Bavarian revolution\". Eisner subsequently proclaimed the People's State of Bavaria but was assassinated by far-right Bavarian nationalist Anton Graf von Arco auf Valley in Munich on 21 February 1919.\n\nHe is used as an example of charismatic authority by Max Weber."
     },
     {
       "id": "05-14-1863-88d90723",
@@ -1515,7 +1649,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "05-14-1863-22c9a902",
@@ -1536,7 +1672,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "John Charles Fields, FRS, FRSC (May 14, 1863 – August 9, 1932) was a Canadian mathematician and the founder of the Fields Medal for outstanding achievement in mathematics."
     },
     {
       "id": "05-14-1857-58ef5934",
@@ -1557,7 +1695,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Mindon Min (1808 – 1878), born Maung Lwin, was the penultimate king of Burma (Myanmar) from 1853 to 1878. He was one of the most popular and revered kings of Burma because of his role in the Fifth Buddhist Council. Under his half brother King Pagan, the Second Anglo-Burmese War in 1852 ended with the annexation of Lower Burma by the British Empire. Mindon and his younger brother Kanaung overthrew their half brother King Pagan. He spent most of his reign trying to defend the upper part of his country from British encroachments, and to modernize his kingdom."
     },
     {
       "id": "05-14-1842-c870895c",
@@ -1578,7 +1718,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "The Illustrated London News, founded by Herbert Ingram and first published on Saturday 14 May 1842, was the world's first illustrated weekly news magazine. The magazine was published weekly for most of its existence, switched to a less frequent publication schedule in 1971, and eventually ceased publication in 2003. The company continues today as Illustrated London News Ltd, a publishing, content, and digital agency in London, which holds the publication and business archives of the magazine."
     },
     {
       "id": "05-14-1832-d3ebec72",
@@ -1599,7 +1741,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "The Battle of Stillman's Run, also known as the Battle of Sycamore Creek or the Battle of Old Man's Creek, occurred in Illinois on May 14, 1832. The battle was named for the panicked retreat by Major Isaiah Stillman and his detachment of 275 Illinois militia after being attacked by an unknown number of Sauk warriors of Black Hawk's British Band. The numbers of warriors has been estimated at as few as fifty but as many as two hundred participated in the attack. However, reports found in Whitney's Black Hawk War (Letters and reports compiled by the Illinois State Library) indicated that large numbers of Indians were on the move throughout the region, and it appeared that widespread frontier warfare was underway. The engagement was the first battle of the Black Hawk War (1832), which developed after Black Hawk crossed the Mississippi River from Iowa into Illinois with his band of Sauk and Meskwaki warriors along with women, children, and elders to try to resettle in Illinois. The militia had pursued a small group of Sauk scouts to the main British Band camp following a failed attempt by Black Hawk's emissaries to negotiate a truce.\n\nDuring the engagement, 12 militiamen were killed by Band warriors while making a stand on a small hill. The remainder of the militia fled back to Dixon's Ferry. Citizens erected a monument in 1901 in Stillman Valley, Illinois commemorating the battle."
     },
     {
       "id": "05-14-1820-6937a170",
@@ -1620,7 +1764,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Sir James Martin, QC (14 May 1820 – 4 November 1886) was three times Premier of New South Wales, and Chief Justice of New South Wales from 1873 to 1886."
     },
     {
       "id": "05-14-1814-9c000324",
@@ -1641,7 +1787,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Charles Frederick Beyer (born Carl Friedrich Beyer; 14 May 1813 – 2 June 1876) was a German-British locomotive designer and builder, and co-founder of the Institution of Mechanical Engineers. He was the co-founder and head engineer of Beyer, Peacock and Company in Gorton, Manchester. A philanthropist and deeply religious, he founded three parish churches (and associated schools) in Gorton, was a governor of The Manchester Grammar School, and remains the single biggest donor to what is today the University of Manchester. He is buried in the graveyard of Llantysilio Church, Llantysilio, Llangollen, Denbighshire, North Wales. Llantysilio Church is within the grounds of his former 700 acre Llantysilio Hall estate. His mansion house, built 1872–1874, is nearby."
     },
     {
       "id": "05-14-1811-a62b47a2",
@@ -1662,7 +1810,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Paraguay, officially the Republic of Paraguay, is a landlocked country located in the central region of South America. It borders Bolivia to the northwest and north, Brazil to the northeast and east, and Argentina to the southeast, south, and west. Paraguay has access to the Atlantic Ocean via the Paraná–Paraguay Waterway, a system of navigable channels shared by five countries. The country is governed as a unitary presidential republic composed of a capital district and seventeen departments. Its capital and largest city is Asunción. It dates its independence from Spain to 1811.\n\nThe indigenous Guaraní had been living in eastern Paraguay for at least a millennium before the arrival of Spanish conquistadores in 1524. The city of Asunción was founded in 1537 as the first capital of the Governorate of the Río de la Plata within the Spanish Empire. During the 17th century, Paraguay was the center of Jesuit missions, where the natives were converted to Christianity and introduced to European culture. After the expulsion of the Jesuits from Spanish territories in 1767, Paraguay increasingly became a peripheral colony.\n\nFollowing independence from Spain in the early 19th century, Paraguay was ruled by a series of authoritarian governments."
     },
     {
       "id": "05-14-1804-da0540cf",
@@ -1683,7 +1833,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "William Clark (August 1, 1770 – September 1, 1838) was an American explorer, soldier, Indian agent, and territorial governor. A native of Virginia, he grew up in pre-statehood Kentucky before later settling in what became the state of Missouri.\n\nAlong with Meriwether Lewis, Clark led the Lewis and Clark Expedition of 1804–1806 across the Louisiana Purchase to the Pacific Ocean, the first major effort to explore and map much of what is now the Western United States and to assert American claims to the Pacific Northwest. Before the expedition, he served in a militia and the United States Army. Afterward, he served in a militia and as governor of the Missouri Territory. From 1822 until his death in 1838, he served as a U.S. Superintendent of Indian Affairs in St. Louis."
     },
     {
       "id": "05-14-1800-eb3f3417",
@@ -1704,7 +1856,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "The 6th United States Congress was the 6th meeting of the legislative branch of the United States federal government, consisting of the Senate and the House of Representatives. It initially met at Congress Hall in Philadelphia, Pennsylvania and then was the first congress to meet in the new Capitol Building in Washington, D.C.. Its term was from March 4, 1799, to March 4, 1801, during the last two years of John Adams's presidency. It was the last Congress of the 18th century and the first to convene in the 19th. The apportionment of seats in House of Representatives was based on the 1790 United States census. Both chambers had a Federalist majority. This was the last Congress in which the Federalist Party controlled the presidency or either chamber of Congress."
     },
     {
       "id": "05-14-1796-b656886a",
@@ -1725,7 +1879,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Edward Jenner (17 May 1749 – 26 January 1823) was an English physician and scientist who pioneered the concept of vaccines and created the smallpox vaccine, the world's first vaccine. The terms vaccine and vaccination are derived from Variolae vaccinae (\"pustules of the cow\"), the term devised by Jenner to denote cowpox. He used it in 1798 in the title of his Inquiry into the Variolae vaccinae known as the Cow Pox, in which Jenner described the protective effect of cowpox against smallpox.\n\nJenner is often called \"the father of immunology\", and his work is said to have saved \"more lives than any other man\". In Jenner's time, smallpox killed around 10% of the global population, with the number as high as 20% in towns and cities where infection spread more easily. In 1821, he was appointed physician to King George IV, and was also made mayor of Berkeley and justice of the peace. Jenner was a member of the Royal Society. In the field of zoology, he was among the first modern scholars to describe the brood parasitism of the cuckoo (Aristotle also noted this behaviour in his History of Animals). In 2002, Jenner was named in the BBC's list of the 100 Greatest Britons."
     },
     {
       "id": "05-14-1761-a921abdb",
@@ -1746,7 +1902,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Samuel Dexter (May 14, 1761 – May 4, 1816) was an early American statesman who served both in Congress and in the Presidential Cabinets of John Adams and Thomas Jefferson. A native of Boston, Massachusetts, Dexter was a 1781 graduate of Harvard College. After receiving his degree he studied law, attained admission to the bar in 1784, and began to practice in Lunenburg, Massachusetts.\n\nA Federalist, Dexter served in the Massachusetts House of Representatives from 1788 to 1790. In 1792 he was elected to the United States House of Representatives, and he served in the 3rd United States Congress. The state legislature subsequently elected Dexter to the United States Senate, and he served from March 1799 to May 1800. Dexter resigned his senate seat to accept appointment as the fourth United States Secretary of War, and he served from 1800 to 1801. In January 1801, Dexter was appointed the third United States Secretary of the Treasury, and he served until resigning on the day before his fortieth birthday.\n\nAfter leaving office, Dexter practiced law in Washington, D.C. until he returned to Boston in 1805. Dexter joined the Democratic-Republican Party because of its support for the War of 1812, and he was a candidate for governor in 1814 and 1815. In 1815, Dexter declined President James Madison's appointment as Minister to Spain."
     },
     {
       "id": "05-14-1754-6f1bd607",
@@ -1767,7 +1925,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Pierre-Claude Nivelle de La Chaussée (14 February 1692 in Paris – 14 May 1754 in Paris) was a French dramatist who blurred the lines between comedy and tragedy with his comédie larmoyante.\n\nIn 1731 he published an Epître de Clio, a didactic poem in defense of Leriget de la Faye in his dispute with Antoine Houdar de la Motte, who had maintained that verse was useless in tragedy. La Chaussée was forty years old before he produced his first play, La Fausse Antipathie (1734). His second play, Le Préjugé à la mode (1735) turns on the fear of incurring ridicule felt by a man in love with his own wife, a prejudice dispelled in France, according to La Harpe, by La Chaussée's comedy. L'École des amis (1737) followed, and, after an unsuccessful attempt at tragedy in Maximinien, he returned to comedy in Mélanide (1741).\n\nMélanide fully develops the type known as comédie larmoyante. Comedy was no longer to provoke laughter, but tears. The innovation consisted in destroying the sharp distinction then existing between tragedy and comedy in French literature. Indications of this change had been already offered in the work of Marivaux, and La Chaussée's plays led naturally to the domestic drama of Diderot and of Sedaine. The new method found bitter enemies. Alexis Piron nicknames the author \"le Révérend Père Chaussée,\" and ridiculed him in one of his most famous epigrams."
     },
     {
       "id": "05-14-1747-77509b57",
@@ -1788,7 +1948,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The War of the Austrian Succession, 1740 to 1748, was a conflict between the European great powers, fought primarily in Europe, the Atlantic Ocean and Mediterranean Sea. Related conflicts include King George's War, the War of Jenkins' Ear, the First Carnatic War, and the First and Second Silesian Wars.\n\nIts immediate cause was the right of Maria Theresa to inherit Austria. This was challenged by a coalition between France, Prussia, and Bavaria, while Maria Theresa was backed by Great Britain, the Dutch Republic, and Hanover, collectively known as the Pragmatic Allies. The conflict later drew in other participants, including Spain, Savoy, Saxony, Sweden, and Russia.\n\nFighting began when Prussia occupied the wealthy Austrian province of Silesia in December 1740. Neither side was able to achieve a decisive victory and despite success in the Austrian Netherlands, by early 1748 France was close to bankruptcy due to the cost of the war and a crippling British naval blockade. This led to the Treaty of Aix-la-Chapelle in October which confirmed Maria Theresa in her titles, but many signatories were unhappy with the terms. In return for vast expenditure, France gained very little, although their Spanish ally made minor gains in Italy and repelled a British invasion of South America at the Battle of Cartagena de Indias."
     },
     {
       "id": "05-14-1737-e1e6aa67",
@@ -1809,7 +1971,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "George Macartney should not be confused with Sir George Macartney, a later British statesman.\n\nGeorge Macartney, 1st Earl Macartney, (14 May 1737 – 31 May 1806) was a British diplomat, politician and colonial administrator who served as the governor of Grenada, Madras and the Cape Colony. He is often remembered for his observation following Britain's victory in the Seven Years' War and subsequent territorial expansion at the Treaty of Paris that Britain now controlled \"a vast Empire, on which the sun never sets\" as well as his mission to China in 1793."
     },
     {
       "id": "05-14-1610-4222465a",
@@ -1830,7 +1994,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Henry IV (French: Henri IV; 13 December 1553 – 14 May 1610), also known by the epithets Good King Henry (le Bon Roi Henri) or Henry the Great (Henri le Grand), was King of Navarre (as Henry III) from 1572 and King of France from 1589 to 1610. He was the first monarch of France from the House of Bourbon, a cadet branch of the Capetian dynasty. He pragmatically balanced the interests of the Catholic and Protestant parties in France, as well as among the European states. He was assassinated in Paris in 1610 by a Catholic zealot, and was succeeded by his son Louis XIII.\n\nHenry was baptised a Catholic but raised as a Huguenot in the Protestant faith by his mother, Queen Jeanne III of Navarre. He inherited the throne of Navarre in 1572 on his mother's death. As a Huguenot, Henry was involved in the French Wars of Religion, barely escaping assassination in the St. Bartholomew's Day massacre. He later led Protestant forces against the French royal army. Henry inherited the throne of France in 1589 upon the death of Henry III, his distant cousin. Henry IV initially kept the Protestant faith (the only French king to do so) and had to fight against the Catholic League, which refused to accept a Protestant monarch. After four years of military stalemate, Henry converted to Catholicism, reportedly saying that \"Paris is well worth a Mass\"."
     },
     {
       "id": "05-14-1608-d12b2f6b",
@@ -1851,7 +2017,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "The Protestant Union (German: Protestantische Union), also known as the Evangelical Union, Union of Auhausen, German Union or the Protestant Action Party, was a coalition of Protestant German states. It was formed on 14 May 1608 by Frederick IV, Elector Palatine in order to defend the rights, land and safety of each member. It included both Calvinist and Lutheran states, and dissolved in 1621."
     },
     {
       "id": "05-14-1607-609ce09e",
@@ -1872,7 +2040,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Jamestown settlement in the Colony of Virginia was the first permanent English settlement in the Americas. It was located, in what later became James City County, on the northeast bank of the James River, about 2.5 mi (4 km) southwest of present-day Williamsburg. It was established by the Virginia Company of London as \"James Fort\" on May 4, 1607 O.S. (May 14, 1607 N.S.). It followed earlier, failed English colonization attempts, including the 1585 Roanoke Colony. A river island was selected to evade Spanish naval patrols; however, it was infested with mosquitoes, lacked potable water, and was used by the Paspahegh people. Despite supply missions, only 60 of the original 214 settlers survived the 1609–1610 winter known as Starving Time. In 1612, West Indies tobacco was successfully cultivated, leading to an economic boom for the colony and England.\n\nJamestown served as the colonial capital from 1616 until 1699. The year 1619 had three seminal events: the first legislative assembly in the New World, a labor strike, and the first recorded African slaves in Virginia colony. The Africans most likely worked in the tobacco fields, under a system of race-based indentured servitude. The modern conception of slavery in the British colonies was formalized in 1640, and fully entrenched in Virginia by 1660."
     },
     {
       "id": "05-14-1509-65e0357e",
@@ -1893,7 +2063,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The War of the League of Cambrai, also known by its second stage as the War of the Holy League, was fought from December 1508 to December 1516, as part of the wider Italian Wars of 1494–1559. The main participants of the war, who fought for its entire duration, were France, the Holy Roman Empire, the Papal States, and the Republic of Venice; they were joined at various times by nearly every significant power in Western Europe, including Spain, England, the Duchy of Milan, the Republic of Florence, the Duchy of Ferrara, and the Swiss.\n\nThe war was preceded by the Italienzug of Maximilian I, King of the Romans, who crossed into Venetian territory in February 1508 with the imperial army on the way to be crowned Holy Roman Emperor by the pope in Rome. Meanwhile, Pope Julius II, intending to curb Venetian influence in northern Italy, brought together the League of Cambrai, an anti-Venetian alliance consisting of him, Maximilian I, Louis XII of France, and Ferdinand II of Aragon, which was formally concluded in December 1508. Although the League was initially successful, later frictions between Julius and Louis culminated in the pope abandoning the League in 1510 and allying himself with Venice against France.\n\nThe Veneto–Papal alliance eventually expanded into the Holy League in 1511, that was also joined by Spain. The League drove the French from Italy in 1512."
     },
     {
       "id": "05-14-1450-19bdfc71",
@@ -1914,7 +2086,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Ottoman Empire, also known historically as Turkey or the Turkish Empire, was a state that spanned much of Southeastern Europe, West Asia, and North Africa from the 14th century to the early 20th century, centred in modern-day Turkey. It also controlled parts of southeastern Central Europe between the early 16th and early 18th centuries.\n\nThe empire emerged from a beylik, or principality, founded in northwestern Anatolia in c. 1299 by the Turkoman tribal leader Osman I. His successors conquered much of Anatolia and expanded into the Balkans by the mid-14th century, transforming their petty kingdom into a transcontinental empire. The Ottomans ended the Byzantine Empire with the conquest of Constantinople in 1453 by Mehmed II and claimed themselves as successors to the Roman Empire. Further conquests by Selim I led the Sultans to adopt the title of caliph. With its capital at Constantinople and control over a significant portion of the Mediterranean Basin, the Ottoman Empire was at the centre of interactions between the Middle East and Europe for six centuries. Ruling over diverse peoples, the empire granted varying levels of autonomy to its many confessional communities, or millets, to manage their own affairs per Islamic law. During the reign of Suleiman the Magnificent in the 16th century, the Ottoman Empire became a global power."
     },
     {
       "id": "05-14-1264-606c98bd",
@@ -1935,7 +2109,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "The Second Barons' War (1264–1267) was a civil war in England between the forces of barons led by Simon de Montfort against the royalist forces of King Henry III, led initially by the king himself and later by his son, the future King Edward I. The barons sought to force the king to rule with a council of barons, rather than through his favourites. To bolster the initial success of his baronial regime, de Montfort sought to broaden the social foundations of parliament by extending the franchise to the commons for the first time. However, after a rule of just over a year, de Montfort was killed by forces loyal to the king at the Battle of Evesham. The war also involved a series of massacres of Jews by some of de Montfort's supporters (and his sons Henry and Simon) in attacks aimed at seizing and destroying evidence of baronial debts."
     },
     {
       "id": "05-14-1219-7d39aea5",
@@ -1956,7 +2132,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "William Marshal, 1st Earl of Pembroke (1146 or 1147 – 14 May 1219), also called William the Marshal (Norman French: Williame li Mareschal, French: Guillaume le Maréchal), was an Anglo-Norman soldier and statesman during High Medieval England who served five English kings—Henry II and his son and co-ruler Young Henry, Richard I, John, and Henry III—as a royal adviser and agent, and as a warrior of outstanding prowess.\n\nKnighted in 1166, William spent his younger years as a successful competitor in military tournaments; 13th-century chronicler Stephen Langton eulogises him as the \"best knight that ever lived.\" In 1189, he became earl of Pembroke through his marriage to Isabel de Clare, whose parents were Aoife MacMurrough and Richard de Clare, 2nd Earl of Pembroke. The title of earl was not officially granted until 1199 and is considered to be the second creation of the Pembroke earldom. In 1216 upon the death of King John, William was appointed protector for John's nine-year-old son Henry III and rector regis et regni (Latin for \"governor of the king and of the kingdom\"). Just before his death, William fulfilled a promise he said he made in his youth while on crusade by taking vows as a Knight Templar, and was buried in the Temple Church in London."
     },
     {
       "id": "05-14-1027-b717cfb5",
@@ -1977,7 +2155,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Robert II (c. 972 – 20 July 1031), called the Pious (French: le Pieux) or the Wise (French: le Sage), was king of the Franks from 996 to 1031, the second from the Capetian dynasty. Crowned junior king in 987, he assisted his father on military matters (notably during the two sieges of Laon, in 988 and 991). His solid education, provided by Gerbert of Aurillac (the future Pope Sylvester II) in Reims, allowed him to deal with religious questions of which he quickly became the guarantor (he headed the Council of Saint-Basle de Verzy in 991 and that of Chelles in 994). Continuing the political work of his father after becoming sole ruler in 996, he managed to maintain the alliance with the Duchy of Normandy and the County of Anjou and thus was able to contain the ambitions of Count Odo II of Blois.\n\nRobert II distinguished himself with an extraordinarily long reign for the time. His 35-year-long reign was marked by his attempts to expand the royal domain by any means, especially by his struggle to gain the Duchy of Burgundy (which ended in 1005 with his victory) after the death in 1002 without male descendants of his paternal uncle Duke Henry I, and after a war against Otto-William of Ivrea, Henry I's stepson adopted by him as his heir. His policies earned him many enemies, including three of his sons."
     },
     {
       "id": "05-14-0-05de530e",
@@ -1997,7 +2177,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Saint Boniface of Tarsus (Greek: Βονιφάτιος) was, according to legend, executed for being a Christian in the year 307 at Tarsus, where he had gone from Rome in order to bring back to his mistress Aglaida (also written Aglaia) relics of the martyrs."
     },
     {
       "id": "05-14-0-00116089",
@@ -2012,7 +2194,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "Saints Justa, Justina and Henedina (or Aenidina) of Cagliari (Sardinian: Justa, Justina et Enedina, Italian: Giusta, Giustina ed Enedina) (died 130) were Christian martyrs (possibly sisters) of Sardinia, put to death at Cagliari or possibly Sassari.\n\nTheir feast day is 14 May.\n\nThe town of Santa Giusta in Sardinia is named after Justa, and the cathedral is dedicated to her."
     },
     {
       "id": "05-14-0-4a1b4921",
@@ -2032,7 +2216,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Maria Domenica Mazzarello, FMA (9 May 1837 – 14 May 1881) was an Italian Catholic nun who co-founded the Salesian Sisters of Don Bosco."
     },
     {
       "id": "05-14-0-639947e6",
@@ -2052,7 +2238,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Matthias (Coptic: ⲙⲁⲑⲓⲁⲥ; born c. 1st century AD - died c. AD 80) was an apostle in Christianity. According to the Acts of the Apostles, he was chosen by God through the remaining apostles to replace Judas Iscariot following the latter's betrayal of Jesus and his subsequent death. His calling as an apostle is unique, in that he was, despite having known Jesus throughout the latter's earthly history, selected via the casting of lots following Jesus' ascension to heaven."
     },
     {
       "id": "05-14-0-b15d397a",
@@ -2072,7 +2260,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "May 14 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective May 14 are broadly the same, no matter which calendar is used."
     },
     {
       "id": "05-14-0-3cdd252d",
@@ -2092,7 +2282,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Michel Garicoïts (15 April 1797 – 14 May 1863) was a French Basque Roman Catholic priest and the founder of the Congregation of the Sacred Heart of Jesus of Bétharram. He combated Jansenism in his parish due to the threat that it posed to the faith. He served as a teacher and preacher and was known for his ardent devotion to both the Eucharist and the Sacred Heart.\n\nThe sainthood cause commenced under Pope Leo XIII in mid-1899 while Pope Benedict XV later named him as Venerable on 10 December 1916 upon the confirmation of his heroic virtue. Pope Pius XI beatified him in 1923 while Pope Pius XII later canonized him as a saint of the Roman Catholic Church over a decade later in 1947."
     },
     {
       "id": "05-14-0-ada1ec79",
@@ -2112,7 +2304,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Théodore Guérin (born Anne Thérèse Guérin; 2 October 1798 – 14 May 1856) was a French-American Catholic religious sister who founded the Sisters of Providence of Saint Mary-of-the-Woods, based in Saint Mary-of-the-Woods, Indiana.\n\nBorn and raised in France, Guérin immigrated to the United States in 1840, where she became known for her advancement of education, especially in Indiana and in eastern Illinois. She founded numerous schools, including Saint Mary-of-the-Woods College in Saint Mary-of-the-Woods, Indiana. Guérin is known for her care of the orphaned, the sick, and the poor of the Diocese of Vincennes.\n\nGuérin was beatified by Pope John Paul II in 1998, and she was canonized by Pope Benedict XVI in 2006. Mother Guérin's feast day is 3 October, although some calendars list it in the Roman Martyrology as 14 May, the date of her death."
     },
     {
       "id": "05-14-0-65967fb1",
@@ -2132,7 +2326,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "An Independence Day is an annual event commemorating the anniversary of a nation's independence or statehood, usually after ceasing to be a group or part of another nation or state, or after the end of a military occupation, or after a major change in government. Many countries commemorate their independence from a colonial empire.\n\nNot all countries class independence as a national holiday. Many, such as Australia, Canada, China, Denmark, France, Japan, New Zealand, Ireland, Luxembourg, Saudi Arabia, South Africa, Taiwan, Thailand and Turkey mark other dates of significance."
     },
     {
       "id": "05-14-0-d55d790c",
@@ -2152,7 +2348,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "The following are public holidays in Liberia."
     },
     {
       "id": "05-14-0-bb84f499",
@@ -2172,7 +2370,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Izumo-taisha (出雲大社; Japanese pronunciation: [ì. (d͡)zɨ́.mó̞ tä́ì.ɕä̀]; lit. 'Izumo Grand Shrine'), officially Izumo Ōyashiro, is one of the most ancient and important Shinto shrines in Japan. No record gives the date of establishment. Located in Izumo, Shimane Prefecture, it hosts two major festivals. It is dedicated to the kami (god) Ōkuninushi (大国主大神, Ōkuninushi no Ōkami), famous as the Shinto deity of marriage and to Kotoamatsukami, distinguishing heavenly kami. The shrine is widely regarded as the oldest Shinto shrine in Japan, predating the Ise Shrine.\n\nA style of architecture, taisha-zukuri, takes its name from the main hall of Izumo-taisha. That hall, and the attached buildings, were designated National Treasures of Japan in 1952. According to tradition, the hall was once much taller than it is now. The discovery in 2000 of the remains of enormous pillars lends credence to this.\n\nThe shrine has been rebuilt every 60 to 70 years to preserve the kami's power and traditional architectural techniques. This regular rebuilding process is called \"Sengū\" (遷宮) and has long been practiced at a handful of important Shinto shrines, including Ise Shrine, which is rebuilt every 20 years."
     }
   ]
 }

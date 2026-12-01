@@ -1,7 +1,7 @@
 {
   "date": "12-04",
   "display_date": "December 4",
-  "last_updated": "2026-11-24T11:20:41Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -139,7 +139,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39
     },
     {
       "id": "12-04-2015-82b78b88",
@@ -160,7 +161,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "William Richards Bennett, (April 14, 1932 – December 3, 2015) was a Canadian politician who served as the 27th premier of British Columbia from 1975 to 1986. He was leader of the Social Credit Party from 1973 to 1986 and represented the electoral district of Okanagan South (formerly South Okanagan) in the Legislative Assembly from 1973 to 1986."
     },
     {
       "id": "12-04-2015-35bcf3f4",
@@ -181,7 +184,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37
     },
     {
       "id": "12-04-2014-767a0c7e",
@@ -202,7 +206,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73
     },
     {
       "id": "12-04-2006-a3135a83",
@@ -218,7 +223,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Kanagasabai Ganeshalingam (3 January 1938 – 4 December 2006) was a Sri Lankan Tamil politician. He was Mayor of Colombo."
     },
     {
       "id": "12-04-2005-b2a6cd43",
@@ -239,7 +246,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7
     },
     {
       "id": "12-04-2000-3da2fcb2",
@@ -260,7 +268,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Henck Alphonsus Eugène Arron (25 April 1936 – 4 December 2000) was a Surinamese politician who served as the first Prime Minister of Suriname after it gained independence in 1975. A member of the National Party of Suriname, he served from 24 December 1973 with the transition government, to 25 February 1980. He was overthrown in a coup d'état by the military, led by Dési Bouterse. Released in 1981 after charges of corruption were dropped, he returned to banking, his previous career. In 1987, Arron was elected as Vice President of Suriname and served until another coup in 1990 overthrew the government."
     },
     {
       "id": "12-04-1999-59a8c3bf",
@@ -281,7 +291,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Rose Elizabeth Bird (November 2, 1936 – December 4, 1999) was the 25th Chief Justice of the California Supreme Court. She was the first female law clerk of the Nevada Supreme Court, the first female deputy public defender in Santa Clara County, the first woman to serve in the California State Cabinet, and the first female Chief Justice of California.\n\nShe was also notable as the first, and to date only, Chief Justice in California history to lose a retention election."
     },
     {
       "id": "12-04-1993-eed7e9c5",
@@ -302,7 +314,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96
     },
     {
       "id": "12-04-1992-fe410fad",
@@ -323,7 +336,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "George Herbert Walker Bush (June 12, 1924 – November 30, 2018) was the 41st president of the United States from 1989 to 1993. A member of the Republican Party, he also served as the 43rd vice president under President Ronald Reagan from 1981 to 1989. A pragmatist with myriad political experience, having previously held the offices of Director of Central Intelligence, Chair of the Republican National Committee, and U.S. Ambassador to China and the United Nations, Bush was the father of the 43rd president of the United States, George W. Bush.\n\nBorn into the prominent and wealthy Bush family in Milton, Massachusetts, Bush was raised in Greenwich, Connecticut, and attended Phillips Academy in Andover, Massachusetts. He enlisted in the U.S. Navy Reserve on his 18th birthday, flying 58 combat missions during World War II and earning the Distinguished Flying Cross. After graduating from Yale University in 1948, Bush moved to Texas and ventured in the oil industry, starting the company Zapata Corporation and becoming a millionaire by the age of 40. He ran unsuccessfully for the United States Senate in 1964 and 1970, but was elected to represent Texas in the United States House of Representatives in 1966. Afterward, he held a variety of ambassadorial, federal, and party positions in the administrations of Richard Nixon and Gerald Ford from 1971 to 1977."
     },
     {
       "id": "12-04-1991-d67f36bf",
@@ -344,7 +359,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41
     },
     {
       "id": "12-04-1991-49c53a86",
@@ -365,7 +381,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77
     },
     {
       "id": "12-04-1986-146845ca",
@@ -386,7 +403,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37
     },
     {
       "id": "12-04-1984-a755ebc5",
@@ -402,7 +420,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54
     },
     {
       "id": "12-04-1983-6c98e513",
@@ -423,7 +442,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The United States Navy (USN) is the maritime service branch of the United States Armed Forces and is designated as the navy of the United States in the Constitution. With 290 combat vessels, it is the world's second largest navy, behind the People's Liberation Army Navy, and by far the largest by displacement, at 4.5 million tons in 2021. It has the world's largest aircraft carrier fleet, with eleven in service, one undergoing trials, two new carriers under construction, and six other carriers planned as of 2024. The Navy is a part of the Department of Defense and is one of six armed forces and eight uniformed services of the United States.\n\nThe Navy originates from the Continental Navy, established in the American Revolutionary War. The Naval Act of 1794 provided for constructing six heavy frigates, the first ships of the Navy, in the prelude to the Barbary Wars. The American Civil War saw the blockade of the Confederacy and seizing control of its rivers. In World War II, the Navy was central in defeating the Imperial Japanese Navy in the Pacific War and Kriegsmarine U-boats in the Battle of the Atlantic, supplanting the Royal Navy as the world's largest navy. During the Cold War, the Navy, rivalled by the Soviet Navy, began providing nuclear deterrence via its ballistic missile submarines."
     },
     {
       "id": "12-04-1981-8c0a0bfd",
@@ -444,7 +465,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65
     },
     {
       "id": "12-04-1980-ab9b6c87",
@@ -465,7 +487,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Francisco Manuel Lumbrales de Sá Carneiro (19 July 1934 – 4 December 1980) was a Portuguese politician, who was one of the founders and the first leader of the Social Democratic Party (then known as the Popular Democratic Party). He served as Prime Minister of Portugal for eleven months during 1980, until his death in a plane crash in Camarate on 4 December 1980."
     },
     {
       "id": "12-04-1979-ef92ca46",
@@ -486,7 +510,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Kingston upon Hull, or simply Hull, is a port city and unitary authority area in the East Riding of Yorkshire, England. It lies upon the River Hull at its confluence with the Humber Estuary, 25 miles (40 km) inland from the North Sea. It is a tightly bounded city which excludes the majority of its suburbs; with a population of 273,257 (2025), it is the fourth-largest city in the Yorkshire and the Humber region. The built-up area has a population of 436,300.\n\nHull has more than 800 years of seafaring history and is known as Yorkshire's maritime city. The town of Wyke on Hull was founded late in the 12th century by the monks of Meaux Abbey as a port from which to export their wool. Renamed Kings-town upon Hull in 1299, Hull had been a market town, military supply port, trading centre, fishing and whaling centre and industrial metropolis.\n\nHull was an early theatre of battle in the English Civil Wars. Its 18th-century Member of Parliament, William Wilberforce, took a prominent part in the abolition of the slave trade in Britain."
     },
     {
       "id": "12-04-1978-2d2b70ee",
@@ -507,7 +533,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51
     },
     {
       "id": "12-04-1977-22210a8f",
@@ -523,7 +550,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Jean-Bédel Bokassa (22 February 1921 – 3 November 1996) was a Central African politician and military officer who served as the second president of the Central African Republic (CAR) and Emperor of the Central African Empire (CAE) as Bokassa I, ruling these two states from 1966 to 1979.\n\nBokassa seized power in the Saint-Sylvestre coup d'état on 1 January 1966. He served about eleven years as president and three years as self-proclaimed Emperor of Central Africa, and although the regime gave the appearance of being a constitutional monarchy, in practice it was an autocratic regime. His imperial regime lasted from 4 December 1976 until his overthrow in a 21 September 1979 coup. Following his overthrow, the CAR was restored under his predecessor, David Dacko. Bokassa's self-proclaimed imperial title did not achieve international diplomatic recognition.\n\nIn his trial in absentia, Bokassa was tried and sentenced to death. He returned to the CAR in 1986 and was put on trial for treason and murder. In 1987, the jury did not decide on the charges of cannibalism because of a general amnesty, but found him guilty of the murder of schoolchildren and other crimes. The resulting death sentence was later commuted to life in solitary confinement, but he was freed in 1993. Bokassa then lived a private life in Bangui, and died in November 1996."
     },
     {
       "id": "12-04-1977-763943b0",
@@ -539,7 +568,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58
     },
     {
       "id": "12-04-1975-cab94663",
@@ -560,7 +590,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "12-04-1974-6be3922b",
@@ -576,7 +607,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47
     },
     {
       "id": "12-04-1971-9ec7b349",
@@ -597,7 +629,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96
     },
     {
       "id": "12-04-1971-17e68830",
@@ -618,7 +651,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56
     },
     {
       "id": "12-04-1971-28f2f423",
@@ -639,7 +673,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52
     },
     {
       "id": "12-04-1969-2278bdc4",
@@ -660,7 +695,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Fredrick Allen Hampton Sr. (August 30, 1948 – December 4, 1969) was an African American revolutionary and political activist who served as deputy chairman of the Black Panther Party, a Marxist–Leninist and black power political and militant organization from 1966 until his assassination in 1969. He was also chair of the Illinois chapter and founded the anti-racist, anti-classist Rainbow Coalition, a prominent multicultural political organization that combined Black Panthers, Young Patriots, and the Young Lords, which were all leftist political organizations that included African Americans, White Southerners, and Puerto Ricans. Hampton also formed an alliance among major Chicago street gangs to help them end infighting and work for social change. Hampton began his activism in the National Association for the Advancement of Colored People (NAACP), serving as the Youth Council President of the West Suburban branch in the Chicago area.\n\nIn 1967, the Federal Bureau of Investigation (FBI) identified Hampton as a radical threat. It tried to subvert his activities in Chicago, sowing disinformation among black progressive groups and placing a counterintelligence operative in the local Panthers organization."
     },
     {
       "id": "12-04-1969-213ada81",
@@ -681,7 +718,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Shawn Corey Carter (born December 4, 1969), known professionally as Jay-Z, is an American rapper, businessman, and record executive. Rooted in East Coast hip-hop, Jay-Z is known for his complex lyricism that often uses double entendres, wordplay, and braggadocio—built on a rags to riches narrative. In 2023, Billboard and Vibe ranked him as the greatest rapper of all time. According to Forbes, he is the wealthiest music artist in history, worth an estimated US$2.8 billion as of 2026.\n\nA protégé of fellow New York City-based rapper Jaz-O, Jay-Z began recording music in the late 1980s. He co-founded Roc-A-Fella Records in 1994 to release his first two studio albums, Reasonable Doubt (1996) and In My Lifetime, Vol. 1 (1997), both of which were critically acclaimed. His 11 subsequent albums, including The Blueprint (2001), The Black Album (2003), American Gangster (2007), and 4:44 (2017), have each debuted atop the Billboard 200. Jay-Z has a total of 14 number-one albums on the chart, the third-most in history. He topped the Billboard Hot 100 on four occasions: once as a lead artist with his 2009 single \"Empire State of Mind\" (with Alicia Keys), and three times with his guest performances on the singles \"Heartbreaker\" (1999) by Mariah Carey, \"Crazy in Love\" (2003) by Beyoncé, and \"Umbrella\" (2007) by Rihanna."
     },
     {
       "id": "12-04-1965-de636884",
@@ -702,7 +741,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58
     },
     {
       "id": "12-04-1964-1e5e9637",
@@ -723,7 +763,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "The Free Speech Movement (FSM) was a student protest which took place during the 1964–65 academic year on the campus of the University of California, Berkeley. Student leaders included Jack Weinberg, Tom Miller, Mario Savio, Michael Rossman, George Barton, Brian Turner, Bettina Aptheker, Steve Weissman, Michael Teal, Art Goldberg, Jackie Goldberg and others.\n\nWith the participation of thousands of students, the Free Speech Movement was among the first mass acts of civil disobedience on American college campuses in the 1960s. Students insisted that the university administration lift the ban of on-campus political activities and acknowledge the students' right to free speech and academic freedom. The Free Speech Movement was influenced by the New Left, and was also related to the civil rights movement and the anti-Vietnam War movement. To this day, the Movement's legacy continues to shape American political dialogue both on college campuses and in broader society, influencing some political views and values of college students and the general public."
     },
     {
       "id": "12-04-1956-77ec5196",
@@ -739,7 +781,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63
     },
     {
       "id": "12-04-1956-f7d6b202",
@@ -760,7 +803,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29
     },
     {
       "id": "12-04-1955-7494302b",
@@ -781,7 +825,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65
     },
     {
       "id": "12-04-1950-d1e6784f",
@@ -802,7 +847,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Associated Press (AP) is an American not-for-profit news agency headquartered in New York City.\n\nFounded in 1846, it operates as a cooperative, unincorporated association, and produces news reports that are distributed to its members, major U.S. daily newspapers and radio and television broadcasters. Since the Pulitzer Prize was established in 1917, the AP has earned 60 of them, including 36 for photography. The AP distributes its widely used AP Stylebook, its AP polls tracking NCAA sports, and its election polls and results during U.S. elections. It sponsors the National Football League's annual awards.\n\nIn 2016, news collected by the AP was published and republished by more than 1,300 newspapers and broadcasters. The AP operates 235 news bureaus in 94 countries, and publishes in English, Spanish, and Arabic. It also operates the AP Radio Network, which provides twice hourly newscasts and daily sportscasts for broadcast and satellite radio and television stations. Many newspapers and broadcasters outside the United States are AP subscribers, paying a fee to use AP material without being contributing members of the cooperative. As part of their cooperative agreement with the AP, most member news organizations grant automatic permission for the AP to distribute their local news reports."
     },
     {
       "id": "12-04-1950-acd94084",
@@ -823,7 +870,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Korean War (25 June 1950 – 27 July 1953) was an armed conflict fought on the Korean Peninsula between North Korea (Democratic People's Republic of Korea; DPRK) and South Korea (Republic of Korea; ROK) and their allies. North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command (UNC).\n\nAfter the end of World War II in 1945, Korea, which had been a Japanese colony for 35 years, was divided by the Soviet Union and the United States into two occupation zones at the 38th parallel, with plans for a future independent state. The zones formed their own governments in 1948 due to political disagreements. North Korea was led by Kim Il Sung in Pyongyang, and South Korea by Syngman Rhee in Seoul; both claimed to be the sole legitimate government of all of Korea.\n\nBoth sides engaged in extensive border clashes while Rhee's government suppressed communist uprisings at Jeju and Yeosu-Suncheon. On 25 June 1950, North Korea launched an invasion of South Korea. In the absence of the Soviet Union's representative, the UN Security Council denounced the invasion, calling on member states to help repel the invasion. UN forces under the unified command comprised 21 countries, with the US providing around 90% of military personnel."
     },
     {
       "id": "12-04-1949-bf5114b1",
@@ -839,7 +888,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23
     },
     {
       "id": "12-04-1948-99ea51bd",
@@ -860,7 +910,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Chinese Civil War was fought between the government of the Republic of China (ROC), led by the Kuomintang (KMT), and the Chinese Communist Party (CCP). Armed conflict continued intermittently from 1 August 1927 until Communist victory that led to the Kuomintang's retreat to Taiwan on 7 December 1949.\n\nThe war is generally divided into two phases with an interlude. In 1926 and 1927, the KMT and the CCP, allied with one another in the First United Front, had carried out a very successful campaign, the Northern Expedition, against warlords in central China. The CCP calls this the First Revolutionary Civil War. The united front broke up and war broke out between the KMT and the CCP on 1 August 1927. The CCP calls this the Second Revolutionary Civil War; it lasted until 1937. From 1937 to 1945, hostilities were mostly put on hold as the Second United Front fought the Japanese invasion of China with eventual help from the Allies of World War II. However, armed clashes between the groups remained common.\n\nThe civil war resumed as soon as it became apparent that Japanese defeat was imminent, with the communists gaining the upper hand in the second phase of the war from 1945 to 1949, generally referred to as the Chinese Communist Revolution. The CCP calls this the Third Revolutionary Civil War."
     },
     {
       "id": "12-04-1945-31812569",
@@ -881,7 +933,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The United States Senate is a chamber of the bicameral United States Congress; it is the upper house, and the U.S. House of Representatives is the lower house. Together, the Senate and House have the authority under Article One of the Constitution to make and pass or defeat federal legislation.\n\nThe Senate has exclusive power to confirm U.S. presidential appointments, to approve or reject treaties, and to convict or exonerate impeachment cases brought by the House. The Senate and the House provide a check and balance on the powers of the executive and judicial branches of government. The composition and powers of the Senate are established by Article One of the U.S. Constitution, which has been in effect since March 4, 1789. Each of the 50 states is represented by two senators who serve staggered six-year terms, for a total of 100 members.\n\nFrom the Senate's inception in 1789 until 1913, senators were appointed by the state legislatures of their respective states. Since 1913, however, following ratification of the Seventeenth Amendment, senators have been elected by statewide popular vote."
     },
     {
       "id": "12-04-1945-2f0b9481",
@@ -902,7 +956,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Thomas Hunt Morgan (September 25, 1866 – December 4, 1945) was an American evolutionary biologist, geneticist, and embryologist. In 1933, he won the Nobel Prize in Physiology or Medicine for discoveries on the role of chromosomes in heredity.\n\nMorgan received his Ph.D. from Johns Hopkins University in zoology in 1890 and researched embryology during his tenure at Bryn Mawr. Following the rediscovery of Mendelian inheritance in 1900, Morgan began to study the genetic characteristics of the fruit fly Drosophila melanogaster. In his famous Fly Room at Columbia University's Schermerhorn Hall, Morgan demonstrated that genes are carried on chromosomes and are the mechanical basis of heredity. These discoveries formed the basis of the modern science of genetics.\n\nDuring his distinguished career, Morgan wrote 22 books and 370 scientific papers. As a result of his work, Drosophila became a major model organism in contemporary genetics. The Division of Biology which he established at the California Institute of Technology has produced seven Nobel Prize winners."
     },
     {
       "id": "12-04-1944-47d5794b",
@@ -923,7 +979,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87
     },
     {
       "id": "12-04-1943-f8210a98",
@@ -944,7 +1001,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Kingdom of Yugoslavia was a country in Southeast and Central Europe that existed from 1918 until 1941. From 1918 to 1929, it was officially called the Kingdom of Serbs, Croats, and Slovenes and was colloquially known as Yugoslavia (lit. 'Land of the South Slavs') due to its origins.\n\nThe preliminary kingdom was formed in late 1918 by the unification of the Kingdom of Serbia, which was previously independent, with the Kingdom of Montenegro, and the territories of the former Austro-Hungarian Empire, mainly the provisional State of Slovenes, Croats and Serbs (encompassing what is now Bosnia and Herzegovina and most of what are now the states of Croatia and Slovenia) as well as Banat, Bačka and Baranja. The regions of Kosovo and what is today North Macedonia had become parts of Serbia prior to the unification.\n\nThe state was ruled by the Serbian dynasty of Karađorđević, which previously ruled the Kingdom of Serbia under Peter I, who became the first king of Yugoslavia, reigning until his death in 1921. He was succeeded by his son Alexander I, who had been regent for his father. In 1929, he established the 6 January Dictatorship, and soon renamed the kingdom Yugoslavia. In 1934, the king was assassinated in Marseille by Vlado Chernozemski, a member of the Internal Macedonian Revolutionary Organization (IMRO), during his visit to France."
     },
     {
       "id": "12-04-1943-58086fb0",
@@ -965,7 +1024,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Franklin Delano Roosevelt (January 30, 1882 – April 12, 1945), also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945. He is the longest-serving US president and the only one to have served more than two terms. His first two terms centered on combating the Great Depression, while his third and fourth focused on US involvement in World War II. A member of the Democratic Party, Roosevelt served in the New York State Senate from 1911 to 1913 and as the 44th governor of New York from 1929 to 1932.\n\nBorn into the prominent Delano and Roosevelt families, Roosevelt graduated from Harvard University. He was elected to the New York State Senate in 1910, before becoming the assistant secretary of the Navy under President Woodrow Wilson in 1913. Roosevelt was the running mate of James M. Cox on the Democratic ticket in the 1920 presidential election, which Cox lost to Republican nominee Warren G. Harding. In 1921, an illness permanently paralyzed his legs. However, partly through the encouragement of his wife Eleanor, he was elected governor of New York in 1928. As governor, he promoted programs to combat the Great Depression.\n\nRoosevelt defeated President Herbert Hoover in a landslide victory in the 1932 presidential election."
     },
     {
       "id": "12-04-1942-e60ac2dc",
@@ -986,7 +1047,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34
     },
     {
       "id": "12-04-1939-ea3e9ca3",
@@ -1007,7 +1069,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "12-04-1939-8f3513d0",
@@ -1028,7 +1092,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Stephen Warren Bosworth (December 4, 1939 – January 4, 2016) was an American academic and diplomat. He served as Dean of The Fletcher School at Tufts University and served as United States Special Representative for North Korea Policy from March 2009 to October 2011. He served three times as a U.S. Ambassador, to Tunisia (1979–1981), to the Philippines (1984–1987), and to South Korea (1997–2001). In 1987, he received the American Academy of Diplomacy's Diplomat of the Year Award.\n\nIn February 2009, U.S. Secretary of State Hillary Clinton named Bosworth a Special Representative for North Korea policy."
     },
     {
       "id": "12-04-1935-41df691f",
@@ -1049,7 +1115,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53
     },
     {
       "id": "12-04-1935-f3a12e27",
@@ -1070,7 +1137,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Charles Robert Richet (25 August 1850 – 4 December 1935) was a French physiologist at the Collège de France and immunology pioneer. In 1913, he won the Nobel Prize in Physiology or Medicine \"in recognition of his work on anaphylaxis\". Richet devoted many years to the study of paranormal and spiritualist phenomena, coining the term \"ectoplasm\". He believed in the inferiority of black people, was a proponent of eugenics, and presided over the French Eugenics Society towards the end of his life. The Richet line of professorships of medical science continued through his son Charles and his grandson Gabriel. Gabriel Richet was also one of the pioneers of European nephrology."
     },
     {
       "id": "12-04-1932-a6cfd0d5",
@@ -1091,7 +1160,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Roh Tae-woo (4 December 1932 – 26 October 2021) was a South Korean army general and politician who served as the sixth President of South Korea from 1988 to 1993. In 1987, he became the first president to be directly elected under the current democratic constitution, which was promulgated after a lengthy period of indirect elections under military governments following the advent of the Yushin Constitution in 1972.\n\nBorn in Daegu, Roh graduated from Korea Military Academy in 1954 with a bachelor's degree in science and later worked in the military. He had known Chun Doo-hwan since high school whom he later helped rule South Korea. Rising steadily through the ranks, he saw action in the Vietnam War, and by 1979 he was a major general and commanded the White Horse Division. In that capacity, Roh played a key role in the December 1979 military coup that brought Chun to power, and supported Chun's violent crackdown of the Gwangju Uprising in 1980. Retiring from the army a year later, he held a series of ministerial posts in Chun's government.\n\nIn June 1987, Chun handpicked Roh as the candidate of the ruling Democratic Justice Party in the upcoming presidential election, which effectively handed Roh the presidency. The announcement triggered large pro-democracy rallies across the country that came to be known as the June Democratic Struggle."
     },
     {
       "id": "12-04-1931-6ecb67ac",
@@ -1112,7 +1183,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42
     },
     {
       "id": "12-04-1928-449335b7",
@@ -1133,7 +1205,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55
     },
     {
       "id": "12-04-1925-7dc9f9a0",
@@ -1154,7 +1227,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77
     },
     {
       "id": "12-04-1924-22a12c9d",
@@ -1170,7 +1244,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52
     },
     {
       "id": "12-04-1919-eb5598ad",
@@ -1191,7 +1266,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The Ukrainian War of Independence, also referred to as the Ukrainian–Soviet War in Ukraine, lasted from March 1917 to November 1921 and was part of the wider Russian Civil War. It saw the establishment and development of an independent Ukrainian republic, most of which was absorbed into the Ukrainian Soviet Socialist Republic between 1919 and 1920. The Ukrainian Soviet Socialist Republic was one of the constituent republics of the Soviet Union between 1922 and 1991.\n\nThe war was fought between different governmental, political and military forces. Belligerents included Ukrainian nationalists, Ukrainian anarchists, the forces of Germany and Austria-Hungary, the White Russian Volunteer Army, and Second Polish Republic forces. They struggled for control of Ukraine after the February Revolution of 1917.\n\nThe war ensued soon after the October Revolution, when the Bolshevik leader Vladimir Lenin dispatched the Antonov's expeditionary group to Ukraine and Southern Russia."
     },
     {
       "id": "12-04-1919-e667b5bf",
@@ -1207,7 +1284,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "12-04-1918-e0171186",
@@ -1228,7 +1306,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Thomas Woodrow Wilson (December 28, 1856 – February 3, 1924) was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the presidency and legislative branches. As president, Wilson made significant economic reforms and led the United States through World War I. He was the leading architect of the League of Nations, and his stance on foreign policy came to be known as Wilsonian idealism.\n\nBorn in Staunton, Virginia, Wilson grew up in the Southern United States during the American Civil War and Reconstruction era. After earning a PhD in history and political science from Johns Hopkins University, Wilson taught at several colleges prior to being appointed president of Princeton University, where he emerged as a prominent spokesman for progressivism in higher education. Wilson is considered one of the founding fathers of the field of public administration due to his 1887 article \"The Study of Administration\". Wilson served as the governor of New Jersey from 1911 to 1913, during which he broke with party bosses and won the passage of several progressive reforms."
     },
     {
       "id": "12-04-1917-9ae460e8",
@@ -1249,7 +1329,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The Senate of Finland (Swedish: Senaten för Finland; Finnish: Suomen senaatti) combined the functions of cabinet and supreme court in the Grand Duchy of Finland and, from 1917, in independent Finland. It was established in 1809 as the Governing Council of the Grand Duchy of Finland (Regeringskonseljen för Storfurstendömet Finland), renamed the Imperial Senate of Finland (Kejserliga senaten för Finland) in 1816, and dissolved in 1918.\n\nThe Senate was the government in Finland of the Russian emperor, who as the country's ruler bore the title of Grand Duke. It was divided into two divisions: the Judicial Division was the country's supreme court, while the Economic Division was its government and conducted the general administration through its expeditions, the forerunners of the ministries. The Governor-General was formally its chairman, but he seldom exercised the office—not least because the Senate deliberated in Swedish—and from 1822 each division was in practice led by a vice-chairman of its own. The vice-chairman of the Economic Division was the country's unofficial prime minister, and until the end of the 1890s he also took the chair when the two divisions sat together. The senators, as the members were called from 1857, were appointed by the emperor for three years at a time and answered to him alone; there was no parliamentary responsibility to the Diet until 1917."
     },
     {
       "id": "12-04-1912-219d6d96",
@@ -1270,7 +1352,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Gregory \"Pappy\" Boyington (December 4, 1912 – January 11, 1988) was an American combat pilot who was a United States Marine Corps fighter ace during World War II. He received the Medal of Honor and the Navy Cross. A Marine aviator with the Pacific fleet in 1941, Boyington joined the \"Flying Tigers\" (1st American Volunteer Group) of the Republic of China Air Force and saw combat in Burma in late 1941 and 1942 during the Second Sino-Japanese War.\n\nIn September 1942, Boyington rejoined the Marine Corps. In early 1943, he deployed to the South Pacific and began flying combat missions in the F4U Corsair fighter. On August 14, 1943, he took command of Marine fighter squadron VMF-214 (\"Black Sheep\").\n\nIn January 1944, Boyington, outnumbered by Japanese \"Zero\" aircraft, was shot down into the Pacific Ocean after downing one of the enemy planes. He was captured by a Japanese submarine crew and was held as a prisoner of war for more than a year and a half. He was released shortly after the surrender of Japan."
     },
     {
       "id": "12-04-1910-651e8b28",
@@ -1286,7 +1370,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Ramaswamy Venkataraman (, 4 December 1910 – 27 January 2009), also known as R. Venkataraman, was an Indian lawyer, independence activist and politician who served as a union minister and as the vice president of india and president of India.\n\nVenkataraman was born in Rajamadam village in Tanjore district, Madras Presidency. He studied law and practised in the Madras High Court and the Supreme Court of India. In his youth, he was an activist for the Indian independence movement, and he participated in the Quit India Movement. He was appointed as the member of the Constituent Assembly and the provisional cabinet. He was elected to the Lok Sabha four times and served as Union Finance Minister and Defence Minister. In 1984, he was elected as the vice president of India and in 1987, he became the president of India and served from 1987 to 1992. He also served as a state minister under K. Kamaraj and M. Bhaktavatsalam."
     },
     {
       "id": "12-04-1909-944b61a8",
@@ -1307,7 +1393,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88
     },
     {
       "id": "12-04-1909-c5c270ba",
@@ -1328,7 +1415,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13
     },
     {
       "id": "12-04-1908-5bbe035e",
@@ -1349,7 +1437,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Alfred Day Hershey (December 4, 1908 – May 22, 1997) was an American Nobel Prize–winning bacteriologist and geneticist."
     },
     {
       "id": "12-04-1906-9934d476",
@@ -1365,7 +1455,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59
     },
     {
       "id": "12-04-1902-38cb0974",
@@ -1386,7 +1477,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Charles Henry Dow (November 6, 1851 – December 4, 1902) was an American journalist who co-founded Dow Jones & Company with Edward Jones and Charles Bergstresser.\n\nDow also co-founded The Wall Street Journal, which has become one of the most respected financial publications in the world. He also invented the Dow Jones Industrial Average as part of his research into market movements. He developed a series of principles for understanding and analyzing market behavior which later became known as Dow theory, the groundwork for technical analysis."
     },
     {
       "id": "12-04-1893-7f8dbc1b",
@@ -1407,7 +1500,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53
     },
     {
       "id": "12-04-1892-9dca4b32",
@@ -1428,7 +1522,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Francisco Franco Bahamonde (4 December 1892 – 20 November 1975) was a Spanish military general and the dictator of Spain from 1939 until his death in 1975. He had led the Nationalist forces in overthrowing the Second Spanish Republic during the Spanish Civil War from 1936 to 1939. This period in Spanish history, from the Nationalist victory to Franco's death, is commonly known as Francoist Spain.\n\nBorn in Ferrol, Galicia, into an upper-class military family, Franco served in the Spanish Army as a cadet in the Toledo Infantry Academy from 1907 to 1910. While serving in Morocco, he rose through the ranks to become a brigadier general in 1926 at age 33. Two years later, Franco became the director of the General Military Academy in Zaragoza. As a conservative and monarchist at the time, Franco regretted the abolition of the monarchy and the establishment of the Second Republic in 1931, and was devastated by the closing of his academy; nevertheless, he continued his service in the Republican Army. His career was boosted after the right-wing CEDA and PRR won the 1933 election, empowering him to lead the suppression of the 1934 uprising in Asturias. Franco was briefly elevated to Chief of Army Staff before the 1936 election moved the leftist Popular Front into power, relegating him to the Canary Islands."
     },
     {
       "id": "12-04-1887-dfd4ca50",
@@ -1449,7 +1545,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "Maria Winifred \"Winnie\" Carney (4 December 1887 – 21 November 1943), was an Irish republican, a participant in the 1916 Easter Rising in Dublin and, as a trade union secretary, women's suffragist, and socialist party member, a lifelong social and political activist in Belfast. In March 2024, a statue to her was unveiled on the grounds of Belfast City Hall."
     },
     {
       "id": "12-04-1883-1ab291f3",
@@ -1470,7 +1568,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32
     },
     {
       "id": "12-04-1875-0aaa045a",
@@ -1491,7 +1590,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74
     },
     {
       "id": "12-04-1872-08700394",
@@ -1512,7 +1612,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85
     },
     {
       "id": "12-04-1867-31d451d0",
@@ -1533,7 +1634,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Minnesota is a state in the Upper Midwestern region of the United States. It is bordered by the Canadian provinces of Manitoba and Ontario to the north and east and by the U.S. states of Wisconsin to the east, Iowa to the south, and North Dakota and South Dakota to the west. The northeast corner has a water boundary with Michigan across Lake Superior. It is the 12th-largest U.S. state in area and the 22nd-most populous, with about 5.8 million residents. Minnesota is known as the \"Land of 10,000 Lakes\"; it has 14,420 bodies of fresh water covering at least ten acres each. Roughly a third of the state is forested. Much of the remainder is prairie and farmland. More than 60% of Minnesotans (about 3.71 million) live in the Minneapolis–Saint Paul metropolitan area, known as the \"Twin Cities\", which is Minnesota's main political, economic, and cultural hub and the 16th-largest metropolitan area in the U.S. Other minor metropolitan and micropolitan statistical areas include Duluth, Mankato, Moorhead, Rochester, and St. Cloud.\n\nMinnesota, which derives its name from the Dakota language, has been inhabited by various Native Americans since the Woodland period of the 11th century BCE. Between roughly 200 and 500 CE, two areas of the indigenous Hopewell tradition emerged: the Laurel complex in the north, and Trempealeau Hopewell in the Mississippi River Valley in the south."
     },
     {
       "id": "12-04-1867-e979e7e8",
@@ -1554,7 +1657,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Sir Stanley Seymour Argyle KBE, MRCS, LRCP (4 December 1867 – 23 November 1940), was an Australian radiologist and politician. He served as premier of Victoria from 1932 to 1935 and was the state leader of the Nationalist Party and United Australia Party from 1930 until his death in 1940."
     },
     {
       "id": "12-04-1865-705eb6bd",
@@ -1575,7 +1680,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "North Carolina is a state in the Southeastern and South Atlantic regions of the United States. It is bordered by Virginia to the north, the Atlantic Ocean to the east, South Carolina to the south, Georgia to the southwest, and Tennessee to the west. The state is the 28th-largest and ninth-most populous of the United States. Along with South Carolina, it makes up the Carolinas region of the East Coast. At the 2020 census, the state had a population of 10,439,388. Raleigh is the state's capital and Charlotte is its most populous and one of the fastest growing cities in the United States. The Charlotte metropolitan area, with an estimated population of 2,883,370 in 2024, is the most populous metropolitan area in North Carolina, the 21st-most populous in the United States, and the largest banking center in the nation after New York City. The Research Triangle, with an estimated population of 2,368,947 in 2023, is the second-most populous combined metropolitan area in the state, 31st-most populous in the United States, and is home to the largest research park in the United States, Research Triangle Park."
     },
     {
       "id": "12-04-1865-66f11519",
@@ -1596,7 +1703,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Edith Louisa Cavell (4 December 1865 – 12 October 1915) was a British nurse. During the First World War, she treated wounded soldiers from both sides without discrimination, and helped some 200 Allied soldiers escape from German-occupied Belgium. She was arrested, court-martialled under German military law, and sentenced to death by firing squad. Despite international pressure for mercy, the German government refused to commute her sentence and she was shot. The execution received worldwide condemnation and extensive press coverage.\n\nThe night before her execution, she said, \"Patriotism is not enough. I must have no hatred or bitterness towards anyone.\" These words were inscribed on the Edith Cavell Memorial opposite the entrance to the National Portrait Gallery near Trafalgar Square, London. Her strong Anglican beliefs propelled her to help all those who needed it including both German and Allied soldiers. She was quoted as saying, \"I can't stop while there are lives to be saved.\" The Church of England commemorates her in its Calendar of Saints on 12 October.\n\nCavell was a pioneer of modern nursing in Belgium."
     },
     {
       "id": "12-04-1864-745bf66b",
@@ -1617,7 +1726,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77
     },
     {
       "id": "12-04-1863-45a21465",
@@ -1638,7 +1748,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "James Longstreet (January 8, 1821 – January 2, 1904) was a Confederate general during the American Civil War and was the principal subordinate to General Robert E. Lee. He served under Lee as a corps commander for most of the battles fought by the Army of Northern Virginia in the eastern theater, and briefly with Braxton Bragg in the Army of Tennessee in the western theater.\n\nAfter graduating from the United States Military Academy in West Point, Longstreet served in the United States Army during the Mexican–American War. He was wounded at the Battle of Chapultepec, and during recovery married Louise Garland. Throughout the 1850s, he served on frontier duty in the American Southwest. In June 1861, Longstreet resigned his U.S. Army commission and joined the Confederate Army. He commanded Confederate troops during an early victory at Blackburn's Ford in July and played a minor role at the First Battle of Bull Run.\n\nLongstreet made significant contributions to most major Confederate victories, primarily in the eastern theater. He performed poorly at Seven Pines by accidentally marching his men down the wrong road, causing them to arrive late, but played an important role in the Confederate success of the Seven Days Battles in the summer of 1862, where he helped supervise repeated attacks that drove the Union army away from the Confederate capital of Richmond."
     },
     {
       "id": "12-04-1861-d98f9453",
@@ -1659,7 +1771,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "12-04-1861-d7ef2dc1",
@@ -1680,7 +1794,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31
     },
     {
       "id": "12-04-1850-eba98cbe",
@@ -1701,7 +1816,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "William Sturgeon (22 May 1783 – 4 December 1850) was an English electrical engineer and inventor who made the first electromagnet and the first practical electric motor."
     },
     {
       "id": "12-04-1844-09b1cda4",
@@ -1722,7 +1839,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Franz Xavier Wernz, SJ (December 4, 1842 – August 19, 1914) was a German Catholic priest who served as the twenty-fifth superior general of the Society of Jesus from 1906 to 1914."
     },
     {
       "id": "12-04-1829-7e152eef",
@@ -1743,7 +1862,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79
     },
     {
       "id": "12-04-1828-c3d247b5",
@@ -1764,7 +1884,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Robert Banks Jenkinson, 2nd Earl of Liverpool (7 June 1770 – 4 December 1828), was a British Tory statesman who served as Prime Minister of the United Kingdom from 1812 to 1827. Before becoming prime minister he had been foreign secretary, home secretary and secretary of state for war and the colonies. He held the constituency of Rye from 1790 until 1803, when he was elevated to the House of Lords, where he was Leader 1803–1806 and 1807–1827.\n\nLiverpool's fifteen years as prime minister saw his guiding Britain to victory in the Napoleonic Wars and ushering in a lasting postwar peace, but also produced unrest and radicalism at home. During the first part of his premiership, repressive measures were taken to restore order at home, the Corn Laws were introduced and income tax was repealed. In the 1820s his leadership became more liberal, and the period saw a reform of the criminal law and prisons. Throughout his tenure as prime minister, Liverpool sought a compromise over the issue of Catholic emancipation. He resigned following a stroke in February 1827. Important events during Liverpool's premiership included the defeat of Napoleon at the Battle of Waterloo, the Congress of Vienna, the 1812–1814 war with America, the Peterloo massacre, the failed Cato Street Conspiracy and the Queen Caroline affair."
     },
     {
       "id": "12-04-1808-d349a956",
@@ -1785,7 +1907,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Peninsular War (1808–1814) was fought in the Iberian Peninsula by the Iberian nations Spain and Portugal, along with the United Kingdom, against the invading and occupying forces of the First French Empire during the Napoleonic Wars. In Spain, it is considered to overlap with the Spanish War of Independence. It overlapped with the War of the Fifth Coalition (1809) and the War of the Sixth Coalition (1812–1814).\n\nThe war can be said to have started when the French and Spanish armies invaded and occupied Portugal in 1807 by transiting through Spain, but it escalated in 1808 after Napoleonic France occupied Spain, which had been its ally. Napoleon Bonaparte forced the abdications of Ferdinand VII and his father Charles IV and then installed his brother Joseph Bonaparte on the Spanish throne and promulgated the Bayonne Constitution. Most Spaniards rejected French rule and fought a bloody war to oust them. The war on the peninsula lasted until the Sixth Coalition defeated Napoleon in 1814, and is regarded as one of the first wars of national liberation. It is also significant for the emergence of large-scale guerrilla warfare.\n\nIn 1808, the Spanish army in Andalusia defeated the French at the Battle of Bailén, considered the first open-field defeat of the Napoleonic army on a European battlefield."
     },
     {
       "id": "12-04-1804-b4bc19b4",
@@ -1806,7 +1930,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The United States House of Representatives is a chamber of the bicameral United States Congress; it is the lower house, with the United States Senate being the upper house. Together, the House and Senate have the authority under Article One of the Constitution of the United States in enumerated matters to pass or defeat federal legislation, known as bills. Those that are also passed by the Senate are sent to the president for signature or veto. The House's exclusive powers include initiating all revenue bills, impeaching federal officers, and electing the president if no candidate receives a majority of votes in the Electoral College.\n\nMembers of the House serve a fixed term of two years, with each seat up for election before the start of the next Congress. Special elections may occur in the case of a vacancy. The House's composition was established by Article One of the United States Constitution. The House is composed of representatives who, pursuant to the Uniform Congressional District Act, sit in single member congressional districts allocated to each state on the basis of population as measured by the United States census, provided that each state gets at least one representative. Since its inception in 1789, all representatives have been directly elected."
     },
     {
       "id": "12-04-1798-58c6170e",
@@ -1827,7 +1953,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Jules Armand Stanislas Dufaure (4 December 1798 – 28 June 1881) was a French statesman who served 3 non-consecutive terms as Prime Minister of France."
     },
     {
       "id": "12-04-1795-8f4882d9",
@@ -1848,7 +1976,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86
     },
     {
       "id": "12-04-1783-0326c807",
@@ -1869,7 +1998,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55
     },
     {
       "id": "12-04-1680-87c03022",
@@ -1890,7 +2020,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Thomas Bartholin (Latinized as Thomas Bartholinus; 20 October 1616 – 4 December 1680) was a Danish physician, mathematician, and theologian. He discovered the lymphatic system in humans and advanced the theory of refrigeration anesthesia, being the first to describe it scientifically.\n\nThomas Bartholin came from a family that has become famous for its pioneering scientists, twelve of whom became professors at the University of Copenhagen. Three generations of the Bartholin family made significant contributions to anatomical science and medicine in the 17th and 18th centuries: Thomas Bartholin's father, Caspar Bartholin the Elder (1585–1629), his brother Rasmus Bartholin (1625–1698), and his son Caspar Bartholin the Younger (1655–1738). Thomas Bartholin's son Thomas Bartholin the Younger (1659–1690) became a professor of history at the University of Copenhagen and was later appointed royal antiquarian and secretary to the Royal Archives."
     },
     {
       "id": "12-04-1670-ff47f793",
@@ -1911,7 +2043,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "John Aislabie (or Aslabie; 4 December 1670 – 18 June 1742), of Studley Royal, near Ripon, Yorkshire, was a British politician who sat in the English and British House of Commons from 1695 to 1721. He was of an independent mind, and did not stick regularly to the main parties. He was Chancellor of the Exchequer at the time of the South Sea Bubble and his involvement with the Company led to his resignation and disgrace."
     },
     {
       "id": "12-04-1642-3ff061db",
@@ -1932,7 +2066,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93
     },
     {
       "id": "12-04-1563-18e80bb3",
@@ -1953,7 +2088,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The Council of Trent (Latin: Concilium Tridentinum), held between 1545 and 1563 in Trent (or Trento), in Northern Italy, was the 19th ecumenical council of the Catholic Church. Prompted by the Protestant Reformation at the time, it has been described as the \"most characteristic embodiment of the ideals of the Counter-Reformation\". It was the last time a Catholic ecumenical council was organized outside the city of Rome, and the second time a council was convened in the territory of the Holy Roman Empire (the first being the Council of Constance).\n\nThe council issued key statements and clarifications of the Catholic Church's doctrine and teachings, including scripture, the biblical canon, sacred tradition, original sin, justification, salvation, the sacraments, the Mass, and the veneration of saints and also issued condemnations of what it defined to be heresies committed by proponents of Protestantism. The consequences of the council were also significant with regard to the Catholic Church's liturgy and censorship.\n\nThe council met for twenty-five sessions between 13 December 1545 and 4 December 1563. Pope Paul III, who convoked the council, oversaw the first eight sessions (1545–1547), while the twelfth to sixteenth sessions (1551–52) were overseen by Pope Julius III and the seventeenth to twenty-fifth sessions (1562–63) by Pope Pius IV."
     },
     {
       "id": "12-04-1340-e5351c20",
@@ -1974,7 +2111,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8
     },
     {
       "id": "12-04-1259-0d0635f2",
@@ -1995,7 +2133,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Louis IX (25 April 1214 – 25 August 1270), also known as Saint Louis, was King of France from 1226 until his death in 1270. He is widely recognized as the most distinguished of the Direct Capetians, is the sole king of France to be canonised as a saint of the Catholic Church, and is also the direct ancestor of all subsequent French kings. Following the death of his father, Louis VIII, he was crowned in Reims at the age of 12. His mother, Blanche of Castile, effectively ruled the kingdom as regent until he came of age, and continued to serve as his trusted adviser until her death.\n\nDuring his formative years, Blanche successfully confronted rebellious vassals and championed the Capetian cause in the Albigensian Crusade, which had been ongoing for the past two decades.\n\nAs an adult, Louis IX grappled with persistent conflicts involving some of the most influential nobles in his kingdom, including Hugh X of Lusignan and Peter I of Brittany. Concurrently, England's Henry III sought to reclaim the Angevin continental holdings, only to be decisively defeated at the Battle of Taillebourg. Louis expanded his territory by annexing several provinces, including parts of Aquitaine, Maine, and Provence."
     },
     {
       "id": "12-04-1131-17122e3d",
@@ -2016,7 +2156,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86
     },
     {
       "id": "12-04-1110-a7fb7d2b",
@@ -2037,7 +2178,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Baldwin I (1060s – 2 April 1118) was the first count of Edessa from 1098 to 1100 and king of Jerusalem from 1100 to his death in 1118. He was the youngest son of Count Eustace II of Boulogne and Ida of Lorraine and married a Norman noblewoman, Godehilde of Tosny. He received the County of Verdun in 1096, but he soon joined the crusader army of his brother Godfrey of Bouillon and became one of the most successful commanders of the First Crusade.\n\nWhile the main crusader army was marching across Asia Minor in 1097, Baldwin and the Norman Tancred launched a separate expedition against Cilicia. Tancred tried to capture Tarsus in September, but Baldwin forced him to leave it, which gave rise to an enduring conflict between them. Baldwin seized important fortresses in the lands to the west of the Euphrates with the assistance of local Armenians. Thoros of Edessa invited him to come to Edessa to fight against the Seljuks. Taking advantage of a riot against Thoros, Baldwin seized the town and established the first Crusader state on 10 March 1098. To strengthen his rule, the widowed Baldwin married an Armenian ruler's daughter (who is now known as Arda). He supplied the main crusader army with food during the siege of Antioch. He defended Edessa against Kerbogha, the governor of Mosul, for three weeks, preventing him from reaching Antioch before the crusaders captured it."
     },
     {
       "id": "12-04-963-9b135770",
@@ -2058,7 +2201,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42
     },
     {
       "id": "12-04-771-454f3eaf",
@@ -2079,7 +2223,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78
     },
     {
       "id": "12-04-0-87c4d4ef",
@@ -2099,7 +2244,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 21
     },
     {
       "id": "12-04-0-ac350b99",
@@ -2114,7 +2260,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 27
     },
     {
       "id": "12-04-0-be887b13",
@@ -2129,7 +2276,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Public holidays in Thailand are regulated by the government, and most are observed by both the public and private sectors. There are usually nineteen public holidays in a year, but more may be declared by the cabinet. Other observances, both official and non-official, local and international, are observed to varying degrees throughout the country.\n\nAll public holidays are observed by government agencies, while the Bank of Thailand regulates bank holidays, which differ slightly from those observed by the government. Private businesses are required by the Labour Protection Act to observe at least 13 holidays per year, including National Labour Day, but may choose the other observances they follow. If a holiday falls on a weekend, one following workday is observed by the government as a compensatory holiday."
     },
     {
       "id": "12-04-0-c42a0a97",
@@ -2149,7 +2298,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "The Tongan archipelago has been inhabited for perhaps 3,000 years, since settlement in late Lapita times. The culture of its inhabitants has surely changed greatly over this long time period. Before the arrival of European explorers in the late 17th and early 18th centuries, the Tongans were in frequent contact with their nearest Oceanic neighbors, Fiji and Samoa. In the 19th century, with the arrival of Western traders and missionaries, Tongan culture changed dramatically. Some old beliefs and habits were thrown away and others were adopted. Some accommodations made in the 19th century and early 20th century are now being challenged by changing Western civilization. Hence Tongan culture is far from a unified or monolithic affair, and Tongans themselves may differ strongly as to what it is \"Tongan\" to do, or not do. Contemporary Tongans often have strong ties to overseas lands. They may have been migrant workers in New Zealand, or have lived and traveled in New Zealand, Australia, or the United States. Many Tongans now live overseas, in a Tongan diaspora, and send home remittances to family members (often aged) who prefer to remain in Tonga. Tongans themselves often have to operate in two different contexts, which they often call anga fakatonga, the traditional Tongan way, and anga fakapālangi, the Western way."
     }
   ]
 }

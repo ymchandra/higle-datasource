@@ -1,7 +1,7 @@
 {
   "date": "04-09",
   "display_date": "April 9",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:49:12Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -139,7 +139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Myanmar civil war began following the military coup on 1 February 2021. The seizure of power triggered mass anti-coup demonstrations and a violent crackdown by the Tatmadaw (Myanmar armed forces), which significantly escalated the country's longstanding insurgencies.\n\nIn response to the coup, the exiled National Unity Government (NUG) and major ethnic armed organisations repudiated the 2008 Constitution and called instead for a democratic federal state. Besides engaging this alliance, the ruling military junta the State Administration Council (SAC), led by Min Aung Hlaing, contended with other anti-regime forces in areas under its control. The insurgents are apportioned into hundreds of armed groups scattered across the country.\n\nAs of March 2023 the United Nations estimated that since the coup, 17.6 million people in Myanmar required humanitarian assistance, 1.6 million were internally displaced, and over 55,000 civilian buildings had been destroyed. In May 2026, the United Nations High Commissioner for Refugees (UNHCR) reported that around 299,000 people had fled to neighboring countries such as Bangladesh, India, and Thailand."
     },
     {
       "id": "04-09-2021-a362c3f8",
@@ -160,7 +162,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Soyuz MS-18 (spacecraft named \"Y. A. Gagarin\") was a Soyuz spaceflight that was launched on 9 April 2021 at 07:42:41 UTC. It transported three members of the Expedition 64 crew to the International Space Station (ISS). Soyuz MS-18 was the 146th crewed flight of a Soyuz spacecraft. The launching crew consisted of a Russian commander, a Russian flight engineer, and an American flight engineer of NASA. The spacecraft returned to Earth on 17 October 2021 following 191 days in space. The flight served as the landing vehicle for the Russian film director Klim Shipenko and actress Yulia Peresild who launched to the ISS aboard Soyuz MS-19 and spent twelve days in space in order to film a movie, Vyzov (Russian: Вызов, lit. 'The Challenge').\n\nOn 9 March 2021, Roscosmos announced that, at NASA's request, they would alter the existing flight plan to include Mark Vande Hei instead of Sergei Korsakov in the main crew and Anne McClain instead of Dmitriy Petelin in the backup one effectively extending NASA astronauts' flights on Soyuz spacecraft for at least another flight. This arrangement was an in-kind service for the supplemental crew transportation service between NASA and Roscosmos, without any financial exchange between the two agencies."
     },
     {
       "id": "04-09-2021-3952c8f4",
@@ -181,7 +185,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99
     },
     {
       "id": "04-09-2020-b64249ae",
@@ -202,7 +207,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Soyuz MS-16 was a Soyuz spaceflight launched on 9 April 2020, which transported three members of the Expedition 62/63 crew to the International Space Station.\n\nThis flight was the first crewed launch using the Soyuz 2.1a launch vehicle, and the first crewed Russian mission not to launch from Gagarin's Start since Soyuz MS-02 in 2016."
     },
     {
       "id": "04-09-2017-c8ef6a69",
@@ -218,7 +225,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "John Morrison Clarke (29 July 1948 – 9 April 2017) was a New Zealand comedian, writer and satirist who lived and worked in New Zealand & Australia in the 1970s. He was a highly regarded actor and writer whose work appeared on the Australian Broadcasting Corporation (ABC) in both radio and television and also in print. He is principally known for his character Fred Dagg and his long-running collaboration with fellow satirist Bryan Dawe, which lasted from 1989 to his death in 2017, as well as for his success as a comic actor in Australian and New Zealand film and television."
     },
     {
       "id": "04-09-2015-b32fe098",
@@ -239,7 +248,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Paul Almond (April 26, 1931 – April 9, 2015) was a Canadian television and motion picture screenwriter, director, producer, and novelist. He is known for being the director of the first film in the Up series."
     },
     {
       "id": "04-09-2014-27c52380",
@@ -260,7 +271,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Arthur Napoleon Raymond Robinson (16 December 1926 – 9 April 2014; known as A. N. R. or \"Ray\" Robinson), was a Trinidad and Tobago politician who served as the third President of Trinidad and Tobago from 1997 to 2003 and the third Prime Minister from 1986 to 1991. He is known for his resilience within the government, resigning from Eric Williams’ administration in 1970 promoted by the State of Emergency imposed on Black Power protests, and is recognized for his proposal that led to the establishment of the International Criminal Court. He is also remembered for being held hostage during the 1990 Jamaat al Muslimeen coup attempt, during which he ordered the army to “attack with full force” while being held at gunpoint.\n\nRobinson was the first active politician to be elected to the presidency, and was the first presidential candidate who was not elected unopposed. President Robinson sparked controversy in his term in office when he refused to appoint certain senators recommended by Prime Minister Basdeo Panday following the elections in 2000 and in 2001 when he appointed the Leader of the Opposition Patrick Manning to the position of prime minister after a tied election."
     },
     {
       "id": "04-09-2014-714ad6c7",
@@ -281,7 +294,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Norman Paul Girvan (28 June 1941 – 9 April 2014) was a Jamaican professor, Secretary General of the Association of Caribbean States between 2000 and 2004. He was born in Saint Andrew Parish, Jamaica. He died aged 72 in Cuba on 9 April 2014, after having suffered a fall while hiking in Dominica in early 2014. He had been a member of the United Nations Committee on Development Policy since 2009, and in 2010 was appointed the UN Secretary-General Ban Ki-moon's personal representative on the Guyana-Venezuela border controversy. He was Professor Emeritus of the University of the West Indies (UWI)."
     },
     {
       "id": "04-09-2013-82a1786e",
@@ -302,7 +317,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "The 2013 Bushehr earthquake occurred with a moment magnitude of 6.3 on April 9 in Iran. The shock's epicenter was in the province of Bushehr, near the city of Khvormuj and the towns of Kaki and Shonbeh. At least 37 people were killed, mostly from the town of Shonbeh and villages of Shonbeh-Tasuj district, and an estimated 850 people were injured."
     },
     {
       "id": "04-09-2013-1552c4f3",
@@ -323,7 +340,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Paolo Soleri (21 June 1919 – 9 April 2013) was an Italian architect and urban planner. He established the educational Cosanti Foundation and Arcosanti. Soleri was a lecturer in the College of Architecture at Arizona State University and a National Design Award recipient in 2006. He coined the concept of 'arcology' – a synthesis of architecture and ecology as the philosophy of democratic society. He died at home of natural causes on 9 April 2013 at the age of 93.\n\nSoleri authored several books, including The Bridge Between Matter & Spirit is Matter Becoming Spirit and Arcology – City In the Image of Man."
     },
     {
       "id": "04-09-2012-3f3d8a12",
@@ -344,7 +363,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Boris Dmitrievitch Parygin (Russian: Бори́с Дми́триевич Пары́гин; 19 June 1930 – 9 April 2012) was a Soviet and Russian philosopher, sociologist and one of the founders of social psychology and member of a wide range of international academies. Parygin was a specialist in a sphere of philosophical and psychological problems of social psychology – its history, methodology, theory and praxeology."
     },
     {
       "id": "04-09-2011-6fab4c55",
@@ -365,7 +386,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "On 9 April 2011, six people were killed by a gunman who entered the Ridderhof mall in Alphen aan den Rijn, Netherlands, a town approximately 33 kilometres (21 mi) south-west of Amsterdam. Using a rifle, 24-year-old Tristan van der Vlis shot several people and then killed himself, reportedly with a different firearm. There were seven deaths, including the killer, and 17 wounded, making it the deadliest attack in the Netherlands since the 2009 attack on the Dutch royal family and the deadliest mass shooting by a lone gunman in Dutch history."
     },
     {
       "id": "04-09-2011-d9dc13b2",
@@ -386,7 +409,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Sidney Arthur Lumet (loo-MET; June 25, 1924 – April 9, 2011) was an American film director. Lumet started his career in theatre before moving to directing television in 1950, and then directing films from 1957, where he gained a reputation for making realistic and gritty New York dramas that focused on the working class, tackled social injustices, and often questioned authority. He received various accolades including an Academy Honorary Award and a Golden Globe Award as well as nominations for nine British Academy Film Awards and a Primetime Emmy Award.\n\nHe was nominated five times for Academy Awards: four for Best Director for the legal drama 12 Angry Men (1957), the crime drama Dog Day Afternoon (1975), the satirical drama Network (1976) and the legal thriller The Verdict (1982), and one for Best Adapted Screenplay for Prince of the City (1981). Other films include A View from the Bridge (1962), Long Day's Journey into Night (1962), The Pawnbroker (1964), Fail Safe (1964), The Hill (1965), Serpico (1973), Murder on the Orient Express (1974), Equus (1977), The Wiz (1978), The Morning After (1986), Running on Empty (1988) and Before the Devil Knows You're Dead (2007). He received the Academy Honorary Award in 2004.\n\nA member of the inaugural class at New York's Actors Studio, Lumet started acting Off-Broadway and made his Broadway acting debut in the 1935 play Dead End."
     },
     {
       "id": "04-09-2009-a06cc400",
@@ -407,7 +432,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Tbilisi is the capital and largest city of Georgia, located on the banks of the Kura River. With more than 1.3 million inhabitants, it contains almost one third of the country's population. Tbilisi was founded in the 5th century CE by Vakhtang I of Iberia and has since served as the capital of various Georgian kingdoms and republics. Between 1801 and 1917, then part of the Russian Empire, it was the seat of the Caucasus Viceroyalty, governing both the northern and southern sides of the Caucasus.\n\nBecause of its location at the crossroads between Europe and Asia, and its proximity to the lucrative Silk Road, throughout history, Tbilisi has been a point of contention among various global powers. To this day, the city's location ensures its position as an important transit route for energy and trade projects. Tbilisi's history is reflected in its architecture, which is a mix of medieval, neoclassical, Beaux Arts, Art Nouveau, Stalinist, and Modern structures.\n\nHistorically, Tbilisi has been home to people of diverse cultural, ethnic, and religious backgrounds, though its population is overwhelmingly Eastern Orthodox Christian. Notable tourist destinations include the Sameba and Sioni cathedrals, Freedom Square, Rustaveli Avenue and Aghmashenebeli Avenue, medieval Narikala Fortress, the pseudo-Moorish Opera Theater, and the Georgian National Museum."
     },
     {
       "id": "04-09-2002-6a148f6f",
@@ -428,7 +455,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Leopold Vietoris (vee-TOR-iss; 4 June 1891 – 9 April 2002) was an Austrian mathematician, World War I veteran and supercentenarian. He was born in Radkersburg and died in Innsbruck.\n\nHe was known for his contributions to topology—notably the Mayer–Vietoris sequence—and other fields of mathematics, his interest in mathematical history, and for being a keen alpinist."
     },
     {
       "id": "04-09-2000-a8fbabce",
@@ -444,7 +473,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Tony Cliff (born Yigael Glückstein, Hebrew: יגאל גליקשטיין; 20 May 1917 – 9 April 2000) was a Trotskyist activist. Born to a Jewish family in Ottoman Palestine, he moved to the United Kingdom in 1947 and by the end of the 1950s had assumed the pen name of Tony Cliff. He was a founding member of the Socialist Review Group, which became the International Socialists and then the Socialist Workers Party, in 1977. Cliff was effectively the leader of all three."
     },
     {
       "id": "04-09-1999-6bae971a",
@@ -460,7 +491,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "General Ibrahim Baré Maïnassara (9 May 1949 – 9 April 1999) was a Nigerien military officer and diplomat who ruled Niger from 1996 until his assassination in 1999. He seized and lost power in military coups.\n\nBaré Maïnassara, a Maouri, a subgroup of Niger's Hausa ethnic majority, was born in Dogondoutchi in 1949 and pursued a military career. Maïnassara was named Army Chief of Staff in March 1995, under a constitution that had moved Niger from prolonged military rule in 1991. He seized power on 27 January 1996, and ruled Niger until his assassination on 9 April 1999, during a second coup d'état."
     },
     {
       "id": "04-09-1990-403af56e",
@@ -481,7 +514,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "The Embraer EMB 120 Brasilia is a twin-turboprop 30-passenger commuter airliner designed and manufactured by the Brazilian aircraft manufacturer Embraer.\n\nThe EMB 120 began development in 1974. While initially conceived as a modular series of aircraft, the Family 12X, referred to as the Araguaia, was intended to achieve a high level of commonality with the EMB 121 Xingu. However, the aircraft was redesigned and relaunched with the Brasilia name scheme during 1979. The redesign, which drew on operator feedback, reduced the seating capacity somewhat while removing commonality with the EMB 121. Its size, speed, and ceiling enabled faster and more direct services to be flown in comparison to similar aircraft. The EMB 120 features a circular cross-section fuselage, low-mounted straight wings, and a T-tail.\n\nOn 27 July 1983, the prototype performed its maiden flight. During October 1985, the first EMB 120 entered service with Atlantic Southeast Airlines; it quickly entered service with numerous regional airlines, particularly those in the lucrative US market. While the majority of sales were made to civilian operators, a few military customers were also garnered for the type; a specialised VIP transport version, the VC-97, was operated by the Brazilian Air Force."
     },
     {
       "id": "04-09-1990-1429424c",
@@ -502,7 +537,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Irish Republican Army (IRA) is a name used by various militant organisations in Ireland throughout the 20th and 21st centuries. Organisations by this name have been dominantly Catholic and dedicated to the belief that all of Ireland should be an independent republic free from British colonial rule.\n\nThe original Irish Republican Army (1919–1922), often now referred to as the \"old IRA\", was raised in 1919 from members of the Irish Volunteers and the Irish Citizen Army later reinforced by Irishmen formerly in the British Army in World War I, who returned to Ireland to fight against Britain in the Irish War of Independence. In Irish law, this IRA was the army of the revolutionary Irish Republic as declared by its parliament, Dáil Éireann, in 1919.\n\nIn the century that followed, the original IRA was reorganised, changed and split on multiple occasions, to such a degree that many subsequent paramilitary organisations have been known by that title – most notably the Provisional Irish Republican Army, which was a key participant during the Troubles in Northern Ireland. The contemporary IRA organisations each claim the sole right to the name, each insisting they are the original IRA's only legitimate descendant."
     },
     {
       "id": "04-09-1989-62eb3101",
@@ -523,7 +560,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Massacre of Tbilisi (also known as the Tbilisi tragedy or April 9 Tragedy) refers to the events in Tbilisi, Georgian Soviet Socialist Republic, on 9 April 1989, when a peaceful anti-Soviet, pro-independence and nationalist demonstration was violently dispersed by the Soviet Army, resulting in the deaths of 21 Georgian civilians, with hundreds more injured.\n\nApril 9 is now commemorated in Georgia as the National Unity Day (Georgian: ეროვნული ერთიანობის დღე, romanized: erovnuli ertianobis dghe), an annual public holiday."
     },
     {
       "id": "04-09-1982-5b6713b3",
@@ -544,7 +583,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Joseph Louis Wilfrid Pelletier (sometimes spelled Wilfred), (20 June 1896 – 9 April 1982) was a Canadian conductor, pianist, composer, and arts administrator. He was instrumental in establishing the Montreal Symphony Orchestra, serving as the orchestra's first artistic director and conductor from 1935 to 1941. He had a long and fruitful partnership with the Metropolitan Opera in New York City that began with his appointment as a rehearsal accompanist in 1917; ultimately working there as one of the company's conductors in mainly the French opera repertoire from 1929 to 1950. From 1951 to 1966, he was the principal conductor of the Orchestre Symphonique de Québec. He was also a featured conductor for a number of RCA Victor recordings, including an acclaimed reading of Gabriel Fauré's Requiem featuring baritone Mack Harrell and the Montreal Symphony Orchestra and chorus.\n\nPelletier was one of the most influential music educators in Canada during the 20th century. It was largely through his efforts that the Conservatoire de musique et d'art dramatique du Québec (CMADQ), an organization which has established and oversees nine different schools of higher education in music and theatre in Quebec, was established in 1942. From 1943 through 1961 he served as the director of the CMADQ and its first school the Conservatoire de musique du Québec à Montréal."
     },
     {
       "id": "04-09-1981-b12a534b",
@@ -565,7 +606,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "USS George Washington (SSBN-598) was the United States's first operational ballistic missile submarine. She was the lead ship of her class of nuclear ballistic missile submarines, was the third United States Navy ship of the name, in honor of Founding Father George Washington (1732–1799), the first president of the United States, and was the first of that name to be purpose-built as a warship."
     },
     {
       "id": "04-09-1981-99b853a7",
@@ -581,7 +624,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Eric David Harris (April 9, 1981 – April 20, 1999) and Dylan Bennet Klebold (KLEE-bohld; September 11, 1981 – April 20, 1999) were an American mass murder duo who perpetrated the Columbine High School massacre, where they killed 13 students and one teacher, and wounded 23 others. After killing most of their victims in the school library, the two died from suicide by gunshot. At the time, the attack was the deadliest high school shooting in United States history. The ensuing media frenzy and moral panic turned \"Columbine\" into a byword for school shootings, and the event into one of the most infamous mass shootings.\n\nHarris and Klebold met while attending middle school and gradually became close. By their junior year of high school, they were described as best friends who were dependent on one another. Early reports characterized them as unpopular and frequent targets of bullying; however, many peers later stated that the two were not near the bottom of the school's social hierarchy, as both had numerous friends and active social lives. Columbine High School was alleged to have an intense \"jock culture\", in which popular students—primarily athletes—received preferential treatment from faculty and peers."
     },
     {
       "id": "04-09-1980-49f18362",
@@ -602,7 +647,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Muhammad Baqir al-Sadr (Arabic: محمد باقر الصدر, romanized: Muḥammad Bāqir aṣ-Ṣadr; March 1, 1935 – April 9, 1980), also known as al-Shahid al-Khamis (Arabic: الشهيد الخامس, romanized: al-Shahīd al-Khāmis, lit. 'the fifth martyr'), was an Iraqi Islamic scholar, philosopher, and the ideological founder of the Islamic Dawa Party. He was the father-in-law to Muqtada al-Sadr, a cousin of Muhammad Sadiq al-Sadr and Musa al-Sadr. His father Haydar al-Sadr was a well-respected high-ranking Shi'a cleric. His lineage can be traced back to Muhammad through the seventh Shia Imam Musa al-Kazim. Muhammad Baqir al-Sadr was executed in 1980 by the regime of Saddam Hussein along with his sister, Amina Sadr bint al-Huda."
     },
     {
       "id": "04-09-1978-baf2bbc3",
@@ -618,7 +665,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Sir Bertram Clough Williams-Ellis, CBE, MC (28 May 1883 – 9 April 1978) was a Welsh architect known chiefly as the creator of the Italianate village of Portmeirion in North Wales. He became a major figure in the development of Welsh architecture in the first half of the 20th century, as well as working on commissions across the UK and Ireland, in a variety of styles and building types. He also campaigned widely for the preservation of rural England and Wales, for which he was knighted."
     },
     {
       "id": "04-09-1969-fa4ca92e",
@@ -639,7 +688,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Concorde is a retired Anglo-French supersonic airliner jointly developed and manufactured by Sud Aviation and the British Aircraft Corporation (BAC).\n\nStudies began in 1954 and a UK–France treaty followed in 1962, as the programme cost was estimated at £70 million (£1.77 billion in 2025).\n\nConstruction of six prototypes began in February 1965, with the first flight from Toulouse on 2 March 1969."
     },
     {
       "id": "04-09-1960-517da146",
@@ -660,7 +711,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Hendrik Frensch Verwoerd (8 September 1901 – 6 September 1966), also known as H. F. Verwoerd, was a Dutch-born South African politician, academic, and newspaper editor who served as Prime Minister of South Africa from 1958 until his assassination in 1966.\n\nHe is commonly regarded as the architect of apartheid and nicknamed the \"father of apartheid\". Verwoerd played a significant role in socially engineering apartheid—the country's system of institutionalized racial segregation and white supremacy—and implementing its policies as Minister of Native Affairs (1950–1958) and later as prime minister (1958–1966). Verwoerd was instrumental in helping the National Party come to power in 1948, serving as its political strategist and propagandist, and he became party leader when he was elected prime minister. He was the Union of South Africa's last prime minister; in 1961 he proclaimed the founding of the Republic of South Africa and remained its prime minister until his assassination.\n\nVerwoerd was an authoritarian, socially conservative leader and an Afrikaner nationalist. He was a member of the Afrikaner Broederbond (Afrikaans: Afrikaner Brotherhood), a secret white supremacist and Calvinist organization dedicated to advancing Afrikaner interests. During World War II, he protested against South Africa's declaration of war on Nazi Germany."
     },
     {
       "id": "04-09-1960-bb046a4d",
@@ -681,7 +734,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Jaak Aab (born 9 April 1960) is an Estonian politician who has served as Minister of Education and Research and three times as the Minister of Public Administration from 2017 to 2018, from 2019 to 2020 and from 2011 to 2022 and as the Minister of Social Affairs from 2005 to 2007. From 1994 until 5 January 2024, he was a member of the Estonian Centre Party before joining the Social Democratic Party. He is the former mayor of Võhma and has served in the IX, XI, XIV and XV Riigikogu."
     },
     {
       "id": "04-09-1959-9d7c3cb5",
@@ -702,7 +757,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The National Aeronautics and Space Administration (NASA) is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space. Headquartered in Washington, D.C., NASA operates ten field centers across the US and is organized into three mission directorates: Human Spaceflight, Research and Technology, and Science. Established in 1958 amid the Space Race, NASA succeeded the National Advisory Committee for Aeronautics (NACA) to give the US space program a distinct civilian orientation focused on peaceful applications. Since then, it has led most American spaceflight programs, including Project Mercury, Project Gemini, the Apollo program, Skylab, the Space Shuttle, the International Space Station (ISS), and the ongoing multinational Artemis program.\n\nNASA maintains extensive ground and communications infrastructure, including the Deep Space Network and the Near Earth Network. Its science programs focus on Earth observation through the Earth Observing System, heliophysics research, Solar System exploration with robotic missions such as New Horizons and the Perseverance rover, and astrophysics investigations using space-based observatories including the James Webb Space Telescope and the Hubble Space Telescope. The Launch Services Program oversees operations for uncrewed launches."
     },
     {
       "id": "04-09-1959-369fd46e",
@@ -723,7 +780,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Sir Bernard Christison Jenkin (born 9 April 1959) is a British Conservative Party politician who has been the Member of Parliament (MP) for Harwich and North Essex, previously Colchester North then North Essex, since 1992. He also served as chair of the Liaison Committee.\n\nJenkin was elected chairman of the Public Administration Select Committee in May 2010. He is a longstanding critic of the European Union, believing that EU membership undermined the United Kingdom's national sovereignty, and he was one of the Maastricht Rebels during the premiership of John Major. In the 2016 EU referendum he supported Brexit and from 2017 he was one of the most vocal supporters of the Eurosceptic pressure group Leave Means Leave."
     },
     {
       "id": "04-09-1959-777086e4",
@@ -744,7 +803,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Frank Lloyd Wright Sr. (June 8, 1867 – April 9, 1959) was an American architect, designer, writer, and educator. He designed more than 1,000 structures over a creative period of 70 years. Wright played a key role in the architectural movements of the twentieth century, influencing architects worldwide through his works and mentoring hundreds of apprentices in his Taliesin Fellowship. Wright believed in designing in harmony with humanity and the environment, a philosophy he called organic architecture. This philosophy was exemplified in Fallingwater (1935), which has been called \"the best all-time work of American architecture\".\n\nWright was a pioneer of what came to be called the Prairie School movement of architecture and also developed the concept of the Usonian home within Broadacre City, his vision for urban planning in the United States. Wright also designed original and innovative offices, churches, schools, skyscrapers, hotels, museums, and other commercial projects. Wright-designed interior elements (including leaded glass windows, floors, furniture and even tableware) were integrated into these structures. He wrote several books and numerous articles and was a popular lecturer in the United States and in Europe. Wright was recognized in 1991 by the American Institute of Architects as \"the greatest American architect of all time\"."
     },
     {
       "id": "04-09-1957-24c72dd1",
@@ -765,7 +826,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Suez Canal (Egyptian Arabic: قناة السويس, Qanāt as-Suwais) is an artificial sea-level waterway in Egypt, connecting the Mediterranean Sea to the Red Sea through the Isthmus of Suez and dividing Africa and Asia (and by extension, the Sinai Peninsula from the rest of Egypt). Opened in 1869, the 193.3-kilometre (120.1-mile) canal is a key trade route between Europe and Asia; in 2021, more than 20,600 vessels traversed the canal, an average of 56 per day.\n\nExtending from the northern terminus of Port Said to the southern terminus of Port Tewfik at the city of Suez, the canal offers vessels a direct route between the North Atlantic and northern Indian oceans via the Mediterranean Sea and the Red Sea, avoiding the South Atlantic and southern Indian oceans. This shrinks the journey from the Arabian Sea to London by about 8,900 km (5,500 mi) to 10 days at 20 knots (37 km/h; 23 mph) or 8 days at 24 knots (44 km/h; 28 mph).\n\nIn 1858, French diplomat Ferdinand de Lesseps formed the Compagnie de Suez to build the canal. Construction began the following year, and the canal opened on 17 November 1869 as a single-lane waterway with passing locations in the Ballah Bypass and the Great Bitter Lake. It was designed by Alois Negrelli without locks; seawater flows freely through it. In general, the water in the canal north of the Bitter Lakes flows north in winter and south in summer."
     },
     {
       "id": "04-09-1954-77765b73",
@@ -786,7 +849,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Sir George Iain Duncan Smith (born 9 April 1954), often referred to by his initials IDS, is a British politician who was Leader of the Conservative Party and Leader of the Opposition from 2001 to 2003. He was Secretary of State for Work and Pensions from 2010 to 2016. He has been Member of Parliament (MP) for Chingford and Woodford Green, formerly Chingford, since 1992.\n\nThe son of W. G. G. Duncan Smith, a Royal Air Force flying-ace, Duncan Smith was born in Edinburgh and raised in Solihull. After education at the training school HMS Conway and the Royal Military Academy Sandhurst, he served in the Scots Guards from 1975 to 1981, seeing tours in Northern Ireland and in Rhodesia. He joined the Conservative Party in 1981. After unsuccessfully contesting Bradford West in 1987, he was elected to Parliament at the 1992 general election. He was a backbencher during the premiership of John Major (in office from 1990 to 1997). In the shadow cabinet of William Hague, Duncan Smith served as Shadow Secretary of State for Social Security between 1997 and 1998, and as Shadow Secretary of State for Defence from 1998 to 2001.\n\nFollowing the resignation of William Hague, Duncan Smith won election as Conservative Party leader in 2001, partly owing to the support of Margaret Thatcher for his Eurosceptic beliefs."
     },
     {
       "id": "04-09-1953-f85cf10b",
@@ -802,7 +867,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Stephen Craig Paddock (April 12, 1953 – October 1, 2017) was an American mass murderer who perpetrated the 2017 Las Vegas shooting, the deadliest mass shooting in American history.\n\nPaddock grew up in a poor household and began his career as an auditor before becoming wealthy from investing in and managing apartment buildings. At the time of the shooting, Paddock was a hobby pilot and an avid video poker gambler who lived reclusively in Mesquite, Nevada. On October 1, 2017, Paddock opened fire into a crowd of about 22,000 concertgoers attending a country music festival on the Las Vegas Strip, killing 60 people and injuring approximately 867 (at least 413 of whom were wounded by gunfire). Paddock killed himself in his suite at the Mandalay Bay hotel following the shooting. Paddock's motive for the shooting is unknown, and remains a subject of speculation."
     },
     {
       "id": "04-09-1952-e051b2fb",
@@ -823,7 +890,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Hugo Ballivián Rojas (7 June 1901 – 15 July 1993) was a Bolivian politician and military officer who served as the de facto 44th president of Bolivia from 1951 to 1952. A career military officer, he was Commander of the Bolivian Armed Forces when President Mamerto Urriolagoitía called upon him to take over as extra-Constitutional chief executive to prevent the swearing-in of the reform-minded President-elect, Víctor Paz Estenssoro. This was a self-coup that became popularly known as the Mamertazo. Installing himself in the Palacio Quemado, Ballivián was the oligarchy's last hope to \"turn back the hands of the clock,\" but the situation was apparently beyond repair. Despite declaring a nationwide curfew and exiling and imprisoning some opposition leaders, the demonstrations, work stoppages, and uprisings continued.\n\nMatters came to a head when Ballivián's Minister of Government, General Antonio Seleme, secretly pledged his support to the plotters, then led by Hernán Siles Zuazo (since Paz Estenssoro was at the time exiled in Argentina). This catalyzed the events of April 9–11, 1952, that have come to be known as the Bolivian National Revolution, or the 1952 Revolution. They mark an important watershed in the history of Bolivia, routing the supporters of Ballivián, which included large sectors of the Bolivian armed forces."
     },
     {
       "id": "04-09-1952-747e9ef2",
@@ -844,7 +913,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "The crash of Japan Air Lines Flight 301 was an accident involving a Martin 2-0-2 of the Japanese airline Japan Air Lines on Mount Mihara, Izu Ōshima, Japan on 9 April 1952, killing all 37 people on board."
     },
     {
       "id": "04-09-1948-3db957d6",
@@ -865,7 +936,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Jorge Eliécer Gaitán Ayala (23 January 1903 – 9 April 1948) was a Colombian politician and statesman who was the leader of the Liberal Party. A nationalist, he served as the mayor of Bogotá from 1936–37, the national Education Minister from 1940–41, and the Labor Minister from 1943–44.\n\nHe was assassinated during his second presidential campaign in 1948, setting off the Bogotazo, and leading to the outbreak of a brutal ten-year civil war in Colombia known as La Violencia (1948–1958). His ideas, known as Gaitanismo, are considered a form of liberal socialism in Colombia."
     },
     {
       "id": "04-09-1948-6abf7f28",
@@ -886,7 +959,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The 1948 Palestine war (30 November 1947 – 10 March 1949), known in Palestine as the Nakba and in Israel as the War of Independence, was fought in the territory of what had been, at the start of the war, British-ruled Mandatory Palestine. It began as a civil war between the Arab and Jewish communities following the United Nations Partition Plan and became an international conflict with the Declaration of the Establishment of the State of Israel, the termination of the British mandate, and the entry of the armies of neighbouring Arab states into the new state of Israel. During the war, Israeli forces conquered about 78% of the former territory of the mandate, contributing, with other factors, to the expulsion and flight of over 700,000 Palestinians. Transjordan took control of the territory west of the Jordan River and Egypt occupied the coastal territory around and incluiding Gaza. The war formally ended with the 1949 Armistice Agreements, which established the Green Line de facto borders of the State of Israel, the West Bank, and the Gaza Strip. It was the first war of the Israeli–Palestinian conflict and the broader Arab–Israeli conflict."
     },
     {
       "id": "04-09-1948-07f707bb",
@@ -907,7 +982,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "George Lyndon Carpenter (20 June 1872 – 9 April 1948) was an Australian writer who was the fifth General of The Salvation Army from 1939 to 1946."
     },
     {
       "id": "04-09-1948-d8266656",
@@ -928,7 +1005,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Jorge Eliécer Gaitán Ayala (23 January 1903 – 9 April 1948) was a Colombian politician and statesman who was the leader of the Liberal Party. A nationalist, he served as the mayor of Bogotá from 1936–37, the national Education Minister from 1940–41, and the Labor Minister from 1943–44.\n\nHe was assassinated during his second presidential campaign in 1948, setting off the Bogotazo, and leading to the outbreak of a brutal ten-year civil war in Colombia known as La Violencia (1948–1958). His ideas, known as Gaitanismo, are considered a form of liberal socialism in Colombia."
     },
     {
       "id": "04-09-1947-f63f0749",
@@ -949,7 +1028,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "From April 9–11, 1947, a significant tornado outbreak produced catastrophic effects over portions of the southern Great Plains, in the contiguous United States. The outbreak generated at least 12, and possibly 17 or more, tornadoes, many of which were significant. On Wednesday, April 9, a series of related tornadoes spawned by a single supercell, dubbed the Glazier–Higgins–Woodward tornadoes, swept through the U.S. states of Texas, Oklahoma, and Kansas. Most of the damage and nearly all of the deaths are still blamed on one large tornado, known as the Glazier–Higgins–Woodward tornado, that traveled 98 mi (158 km) from Texas to Oklahoma, beginning over the South Plains. This event, up to nearly 2 mi (3.2 km) in width, was often compared to the Tri-State tornado, because it was originally thought to have left a 198-to-221-mile-long (319 to 356 km) path, was similarly large and intense for much of its path, and was also retroactively rated F5 on the modern-day Fujita scale, but it is now believed to have been part of a 125-to-170-mile-long (201 to 274 km) family of nine or 10 tornadoes."
     },
     {
       "id": "04-09-1947-498d6032",
@@ -970,7 +1051,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "The Journey of Reconciliation, also called \"First Freedom Ride\", was a form of nonviolent direct action to challenge state segregation laws on interstate buses in the Southern United States.\n\nBayard Rustin and 18 other men and women were the early organizers of the two-week journey that began on April 9, 1947. The participants started their journey in Washington, D.C., traveled as far south as North Carolina, before returning to Washington, D.C.\n\nThe journey was seen as inspiring the later Freedom Rides of the Civil Rights Movement from May 1961 onward. James Peck, one of the white participants, also took part in the Freedom Ride of May 1961."
     },
     {
       "id": "04-09-1947-04a197ef",
@@ -991,7 +1074,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "United Nations Security Council Resolution 22 was adopted on 9 April 1947. The Council recommended that Albania and the United Kingdom take their dispute over the Corfu Channel incident to the International Court of Justice.\n\nResolution 22 passed with eight votes to none. Poland and the Soviet Union abstained. The United Kingdom did not participate. On May 22, the United Kingdom brought the dispute to the ICJ, resulting in the Corfu Channel case."
     },
     {
       "id": "04-09-1945-a0331f1a",
@@ -1012,7 +1097,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Dietrich Bonhoeffer (4 February 1906 – 9 April 1945) was a German Lutheran pastor, neo-orthodox theologian and anti-Nazi dissident who was a key founding member of the Confessing Church. His writings on Christianity's role in the secular world have become widely influential; his 1937 book The Cost of Discipleship is described as a modern classic. Apart from his theological writings, Bonhoeffer was known for his staunch resistance to the Nazi dictatorship, including vocal opposition to Nazi euthanasia program and genocidal persecution of Jews. He was arrested in April 1943 by the Gestapo and imprisoned at Tegel Prison for a year and a half. Later, he was transferred to Flossenbürg concentration camp.\n\nThough many believe Bonhoeffer was accused of being associated with a plot to assassinate Hitler, the actual arrest and court documents show that he was arrested for his involvement in \"Operation 7\" – which succeeded in saving the lives of first 7 then 14 Jews. He was hanged on 9 April 1945 during the collapse of the Nazi regime."
     },
     {
       "id": "04-09-1945-4309546f",
@@ -1033,7 +1120,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "A heavy cruiser was a type of cruiser, a naval warship designed for long range and high speed, armed generally with naval guns of roughly 203 mm (8 inches) in calibre, whose design parameters were dictated by the Washington Naval Treaty of 1922 and the London Naval Treaty of 1930. Heavy cruisers were generally larger, more heavily armed and more heavily armoured than light cruisers while being smaller, faster, and more lightly armed and armoured than battlecruisers and battleships. Heavy cruisers were not considered capital ships, unlike battlecruisers, battleships, and fleet carriers. Heavy cruisers were assigned a variety of roles ranging from commerce raiding to serving as 'cruiser-killers,' i.e. hunting and destroying similarly sized ships.\n\nThe heavy cruiser is part of a lineage of ship design from 1915 through the early 1950s, although the term \"heavy cruiser\" only came into formal use in 1930. The heavy cruiser's immediate precursors were the light cruiser designs of the 1900s and 1910s, rather than the armoured cruisers of the years before 1905."
     },
     {
       "id": "04-09-1942-4ae96baa",
@@ -1054,7 +1143,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "The Indian Ocean raid (Operation C, the Third Mobile Operation in the Indian Ocean and the Battle of Ceylon in Japanese) was a sortie of the Imperial Japanese Navy (IJN) from 31 March to 10 April 1942. Japanese aircraft carriers (Admiral Chūichi Nagumo) struck Allied shipping, naval bases and airfields around British Ceylon but failed to find most of the Eastern Fleet. The British were forewarned by signals intelligence and the fleet sailed before the raid; its attempt to surprise the Japanese was frustrated by poor tactical intelligence.\n\nConcurrent with Operation C, the IJN dispatched Malaya Force (Vice Admiral Jisaburō Ozawa) consisting of the aircraft carrier Ryūjō, six cruisers, a light cruiser and four destroyers, to raid the northern Bay of Bengal. In three days, Malaya Force aircraft and ships sank twenty merchant ships and damaged three, a total of over 130,000 GRT.\n\nFollowing Operation C, the British expected a Japanese offensive in the Indian Ocean. The main base of the Eastern Fleet was moved to East Africa and Ceylon was reinforced. Somerville kept his fast carrier division, Force A, \"in Indian waters, to be ready to deal with any attempt by the enemy to command those waters with light forces only\". The Japanese had no plans to follow up their success and within the year, defeats in the Pacific made it impossible to do so."
     },
     {
       "id": "04-09-1942-30e8ea84",
@@ -1075,7 +1166,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "04-09-1940-72d3cfe1",
@@ -1096,7 +1189,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "04-09-1939-0832db47",
@@ -1117,7 +1212,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "DAR Constitution Hall is a concert hall located at 1776 D Street NW, near the White House in Washington, D.C. It was built in 1929 by the Daughters of the American Revolution to house its annual convention when membership delegations outgrew Memorial Continental Hall. The two buildings were later connected by a third structure, which houses DAR Museum, administrative offices, and genealogical library. DAR Constitution Hall is still owned and operated by the National Society of Daughters of the American Revolution. It was designated a National Historic Landmark in 1985. It has been a major cultural center of the city since its construction, and houses its largest auditorium."
     },
     {
       "id": "04-09-1938-ab3ae559",
@@ -1138,7 +1235,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Viktor Stepanovich Chernomyrdin (9 April 1938 – 3 November 2010) was a Soviet and Russian politician and businessman. He was the Minister of Gas Industry of the Soviet Union (13 February 1985 – 17 July 1989), after which he became first chairman of Gazprom energy company and the second-longest-serving Prime Minister of Russia (1992–1998) based on consecutive years. He was a key figure in Russian politics in the 1990s and a participant in the transition from a planned to a market economy. From 2001 to 2009, he was Russia's ambassador to Ukraine. After that, he was designated as a presidential adviser.\n\nChernomyrdin was known in Russia and Russian-speaking countries for his language style, which contained numerous malapropisms and syntactic errors. Many of his sayings became aphorisms and idioms in the Russian language, two examples being the expression \"We wanted the best, but it turned out like always.\" (Russian: Хотели как лучше, а получилось как всегда) and \"The thing that never happens just happened again\" (Russian: Никогда такого не было, и вот опять).\n\nChernomyrdin died on 3 November 2010 after a long illness. He was buried beside his wife in Novodevichy Cemetery on 5 November, and his funeral was broadcast live on Russian federal TV channels."
     },
     {
       "id": "04-09-1937-71bcbe54",
@@ -1159,7 +1258,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Kamikaze (神風号, Kamikaze-gō) was a Mitsubishi Ki-15 Karigane airplane, (registration J-BAAI) sponsored by the newspaper Asahi Shimbun. It became famous on April 9, 1937, as the first Japanese-built aircraft to fly from Japan to Europe. The flight from Tokyo to London took 51 hours, 17 minutes and 23 seconds and was piloted by Masaaki Iinuma (1912–1941), with Kenji Tsukagoshi (1900–1943) serving as navigator."
     },
     {
       "id": "04-09-1937-62ea7446",
@@ -1180,7 +1281,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Simon Denis Brown, Baron Brown of Eaton-under-Heywood, (9 April 1937 – 7 July 2023) was a British barrister and judge. He was a Law Lord, then a Justice of the Supreme Court of the United Kingdom from 2009 to 2012."
     },
     {
       "id": "04-09-1936-d759a594",
@@ -1201,7 +1304,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Valerie Jean Solanas (April 9, 1936 – April 25, 1988) was an American radical feminist known for her attempted assassination of artist Andy Warhol in 1968.\n\nSolanas appeared in Warhol's film I, a Man (1967) and self-published the SCUM Manifesto, a possibly satirical pamphlet blaming men for the ills of humankind and urging women to \"overthrow the government, eliminate the money system, institute complete automation and eliminate the male sex\". She believed Warhol was conspiring with her publisher, Maurice Girodias, to prevent her work from being published. On June 3, 1968, Solanas shot Warhol and art critic Mario Amaya at the Factory, Warhol's studio in Manhattan. She was charged with attempted murder, assault, and illegal possession of a firearm, and subsequently diagnosed with paranoid schizophrenia and sentenced to three years in prison. After her release, she was arrested again for aggravated assault in 1971 after threatening editors Barney Rosset and Fred Jordan of Grove Press. She was then institutionalized several times. Solanas continued to promote the SCUM Manifesto and was an editor for the biweekly feminist magazine Majority Report before drifting into obscurity. She became destitute and died of pneumonia in 1988."
     },
     {
       "id": "04-09-1934-6566812c",
@@ -1222,7 +1327,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Sir William Francis Birch (9 April 1934 – 17 July 2026) was a New Zealand politician. He served as Minister of Finance from 1993 to 1999 in the fourth National Government."
     },
     {
       "id": "04-09-1931-d8575eb6",
@@ -1238,7 +1345,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Richard Bennett Hatfield (April 9, 1931 – April 26, 1991) was a Canadian politician who served as the premier of New Brunswick from 1970 to 1987. He was the longest-serving premier in New Brunswick history."
     },
     {
       "id": "04-09-1928-e638cd30",
@@ -1259,7 +1368,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Thomas Andrew Lehrer (April 9, 1928 – July 26, 2025) was an American musician and mathematician. He recorded pithy, humorous, and often political songs that became popular in the 1950s and 1960s. His songs parodied popular musical forms, often with original melodies.\n\nLehrer's early performances dealt with non-topical subjects and dark humor in songs such as \"Poisoning Pigeons in the Park\". In the 1960s, he produced songs about timely social and political issues, particularly for the U.S. version of the television show That Was the Week That Was. Lehrer quoted a friend's explanation: \"Always predict the worst and you'll be hailed as a prophet.\" In the early 1970s, Lehrer largely retired from public performance to devote his time to teaching mathematics and musical theater history at the University of California, Santa Cruz."
     },
     {
       "id": "04-09-1926-8f0e5ae4",
@@ -1275,7 +1386,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Gerard Fitt, Baron Fitt (9 April 1926 – 26 August 2005), was a politician from Belfast, Northern Ireland. He was a founder and the first leader of the Social Democratic and Labour Party (SDLP), a social democratic and Irish nationalist party."
     },
     {
       "id": "04-09-1926-88df8703",
@@ -1296,7 +1409,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Harris Llewellyn Wofford Jr. (April 9, 1926 – January 21, 2019) was an American attorney, civil rights activist, and Democratic Party politician who represented Pennsylvania in the United States Senate from 1991 to 1995. A noted advocate of national service and volunteering, Wofford was also the fifth president of Bryn Mawr College from 1970 to 1978, was chairman of the Pennsylvania Democratic Party in 1986, was Pennsylvania Secretary of Labor and Industry in the cabinet of Governor Bob Casey Sr. from 1987 to 1991, and was a surrogate for Barack Obama's 2008 presidential campaign. He introduced Obama in Philadelphia at the National Constitution Center before Obama's speech on race in America, \"A More Perfect Union.\""
     },
     {
       "id": "04-09-1921-9c9e75aa",
@@ -1317,7 +1432,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Mary Jackson (née Winston; April 9, 1921 – February 11, 2005) was an American aerospace engineer and mathematician at the National Advisory Committee for Aeronautics (NACA), which in 1958 was succeeded by the National Aeronautics and Space Administration (NASA). She worked at Langley Research Center in Hampton, Virginia, for most of her career. She started as a computer at the segregated West Area Computing division in 1951. In 1958, after taking engineering classes, she became NASA's first black female engineer.\n\nAfter 34 years at NASA, Jackson had earned the most senior engineering title available. She realized she could not earn further promotions without becoming a supervisor. She accepted a demotion to become a manager of both the Federal Women's Program, in the NASA Office of Equal Opportunity Programs and of the Affirmative Action Program. In this role, she worked to influence the hiring and promotion of women in NASA's science, engineering, and mathematics careers.\n\nJackson's story features in the 2016 non-fiction book Hidden Figures: The American Dream and the Untold Story of the Black Women Who Helped Win the Space Race. She is one of the three protagonists in Hidden Figures, the film adaptation released the same year. In 2019, Jackson was posthumously awarded the Congressional Gold Medal."
     },
     {
       "id": "04-09-1918-3b38afd3",
@@ -1338,7 +1455,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "The Battle of the Lys, also known as the Fourth Battle of Ypres, was fought from 7 to 29 April 1918 and was part of the German spring offensive in Flanders during the First World War. It was originally planned by General Erich Ludendorff as Operation George but was reduced to Operation Georgette, with the objective of capturing Ypres, forcing the British forces back to the Channel ports and out of the war. In planning, execution and effects, Georgette was similar to (although smaller than) Operation Michael, earlier in the Spring Offensive."
     },
     {
       "id": "04-09-1917-29b38136",
@@ -1359,7 +1478,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "04-09-1916-8a69f1b1",
@@ -1380,7 +1501,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "The Knight's Cross of the Iron Cross (German: Ritterkreuz des Eisernen Kreuzes) and its variants were the highest awards in the military and paramilitary forces of Nazi Germany during World War II. The Knight's Cross of the Iron Cross was awarded for a wide range of reasons and across all ranks, from a senior commander for skilled leadership of his troops in battle to a low-ranking soldier for a single act of extreme gallantry. A total of 7,321 awards were made between its first presentation on 30 September 1939 and its last bestowal on 17 June 1945. This number is based on the analysis and acceptance of the order commission of the Association of Knight's Cross Recipients (AKCR). Presentations were made to members of the three military branches of the Wehrmacht—the Heer (Army), Kriegsmarine (Navy) and Luftwaffe (Air Force)—as well as the Waffen-SS, the Reichsarbeitsdienst (RAD—Reich Labour Service) and the Volkssturm (German national militia). There were also 43 recipients in the military forces of allies of the Third Reich.\n\nThese recipients are listed in the 1986 edition of Walther-Peer Fellgiebel's book, Die Träger des Ritterkreuzes des Eisernen Kreuzes 1939–1945 — The Bearers of the Knight's Cross of the Iron Cross 1939–1945. Fellgiebel was the former chairman and head of the order commission of the AKCR."
     },
     {
       "id": "04-09-1915-4175609e",
@@ -1401,7 +1524,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Francis Daniel Johnson Sr. (April 9, 1915 – September 26, 1968) was a Canadian politician and the 20th premier of Quebec from 1966 until his death in 1968.\n\nLeader of the traditionalist wing of the Union Nationale turned defender of the expanding welfare state, Daniel Johnson was a major figure of two epochs that mark Quebec's modern history: the Great Darkness and the Quiet Revolution.\n\nElected at the age of 31 as the Member of the Legislative Assembly for the provincial riding of Bagot in 1946, Johnson quickly became the figurehead of the up-and-coming generation within the aging Union Nationale. After having served in multiple different roles under Maurice Duplessis's government, including as parliamentary secretary to Duplessis himself and as deputy speaker of the Legislative Assembly, Johnson was appointed as the Minister of Hydraulic Resources in 1958. During his time as minister, he most notably launched the construction of the Manic-5 dam. He became the leader of Union Nationale in 1961 and consequently became the leader of the official opposition to Jean Lesage's ruling Liberal Party. He would occupy this role for an additional five years after failing to win the 1962 election."
     },
     {
       "id": "04-09-1910-cbe910c6",
@@ -1422,7 +1547,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Abraham Alexander Ribicoff (April 9, 1910 – February 22, 1998) was an American politician from the U.S. state of Connecticut. A member of the Democratic Party, he represented Connecticut in the United States House of Representatives and Senate and was the 80th governor of Connecticut and secretary of health, education, and welfare in President John F. Kennedy's cabinet. He was Connecticut's first and to date only Jewish governor."
     },
     {
       "id": "04-09-1906-dd4e7797",
@@ -1443,7 +1570,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Hugh Todd Naylor Gaitskell (9 April 1906 – 18 January 1963) was a British politician who was Leader of the Labour Party and Leader of the Opposition from 1955 until his death in 1963. An economics lecturer and wartime civil servant, he was elected to Parliament in 1945 and held office in Clement Attlee's governments, notably as Minister of Fuel and Power following the bitter winter of 1946–47, and eventually joining the Cabinet as Chancellor of the Exchequer. Facing the need to increase military spending in 1951 due to the Korean War, he imposed National Health Service charges on dentures and spectacles, prompting the leading left-winger Aneurin Bevan to resign from the Cabinet.\n\nThe perceived similarity in his outlook to that of his Conservative Party counterpart Rab Butler was dubbed \"Butskellism\", initially a satirical term blending their names, and was one aspect of the post-war consensus through which the major parties largely agreed on the main points of domestic and foreign policy until the 1970s. With Labour in opposition from 1951, Gaitskell won bitter leadership battles with Bevan and his supporters to become the Leader of the Labour Party and Leader of the Opposition in 1955. In 1956 he opposed the Eden government's use of military force at Suez. Against a backdrop of a booming economy he led Labour to its third successive defeat at the 1959 general election."
     },
     {
       "id": "04-09-1872-197362c1",
@@ -1464,7 +1593,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "André Léon Blum (9 April 1872 – 30 March 1950) was a French socialist politician and three-time Prime Minister of France. As a Jew, he was heavily influenced by the Dreyfus affair of the late 19th century.\n\nBlum was a disciple of socialist leader Jean Jaurès and became his successor after Jaurès' assassination in 1914. Despite Blum's relatively short tenures, his time in office was very influential. As prime minister in the left-wing Popular Front government in 1936–1937, he provided a series of major economic and social reforms. Blum declared neutrality in the Spanish Civil War (1936–1939) to avoid the civil conflict spilling over into France itself. Once out of office in 1938, he denounced the appeasement of Germany.\n\nWhen Germany defeated France in 1940, Blum became a staunch opponent of Vichy France and was tried (but never judged) by its government on charges of treason. He was imprisoned in the Buchenwald concentration camp and after the war resumed a transitional leadership role in French politics, helping to bring about the French Fourth Republic, until his death in 1950."
     },
     {
       "id": "04-09-1867-0603ac4e",
@@ -1485,7 +1616,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "John Christian Watson (born Johan Cristian Tanck; 9 April 1867 – 18 November 1941) was the third prime minister of Australia, serving from April to August 1904. He held office as the inaugural federal leader of the Australian Labor Party (ALP) from 1901 to 1907 and was the first member of the party to serve as prime minister.\n\nWatson was born in Valparaíso, Chile, the son of a German Chilean seaman. He grew up on the South Island of New Zealand, taking the surname of his step-father when his Irish-born mother remarried. He left school at a young age, working in the printing industry as a compositor. Watson moved to Sydney in 1886 and became prominent in the local labour movement. He helped establish the Labor Electoral League of New South Wales and directed the party's campaign at the 1891 general election. Watson was elected to the New South Wales Legislative Assembly at the 1894 election, aged 27, and quickly became a leading figure in the ALP. He and most party members opposed Federation on the grounds that the proposed constitution was undemocratic.\n\nIn 1901, Watson was elected to the House of Representatives at the inaugural federal election. He became a founding member of the ALP caucus in federal parliament and was elected as the party's inaugural leader."
     },
     {
       "id": "04-09-1865-fa1f972e",
@@ -1506,7 +1639,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "04-09-1865-c54cff9e",
@@ -1527,7 +1662,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Charles Proteus Steinmetz (born Karl August Rudolph Steinmetz; April 9, 1865 – October 26, 1923) was a Prussian-American mathematician and electrical engineer and professor at Union College. He fostered the development of alternating current that made possible the expansion of the electric power industry in the United States, formulating mathematical theories for engineers. He made ground-breaking discoveries in the understanding of hysteresis that enabled engineers to design better electromagnetic apparatus equipment, especially electric motors for use in industry.\n\nAt the time of his death, Steinmetz held over 200 patents. A genius in both mathematics and electronics, he did work that earned him the nicknames \"Forger of Thunderbolts\" and \"The Wizard of Schenectady.\" Steinmetz's equation, Steinmetz solids, Steinmetz curves, and Steinmetz equivalent circuit are all named after him, as are numerous honors and scholarships, including the IEEE Charles Proteus Steinmetz Award, one of the highest technical recognitions given by the Institute of Electrical and Electronics Engineers professional society."
     },
     {
       "id": "04-09-1860-0e424df4",
@@ -1548,7 +1685,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Édouard-Léon Scott de Martinville (25 April 1817 – 26 April 1879) was a French printer, bookseller and inventor.\n\nHe invented the earliest known sound recording device, the phonautograph, which was patented in France on 25 March 1857. Despite his innovation, he received little recognition during his lifetime, and his work was largely forgotten until the early 21st century, when phonautograph recordings made in 1860 were rediscovered and played back in 2008."
     },
     {
       "id": "04-09-1848-69b068f4",
@@ -1569,7 +1708,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Ezequiél Moreno y Díaz was a Spanish Catholic prelate who served as Bishop of Pasto from 1895 to 1906. He was a member of the Order of Augustinian Recollects and previously served as a missionary to the Philippines and as Vicar Apostolic of Casanare in Colombia.\n\nMoreno was canonized in 1992 and is popularly invoked as the patron saint of cancer patients."
     },
     {
       "id": "04-09-1806-ad746867",
@@ -1590,7 +1731,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Isambard Kingdom Brunel (9 April 1806 – 15 September 1859) was an English civil and marine engineer considered \"one of the greatest figures of the Industrial Revolution\", \"perhaps the most eminent Victorian engineer\", and one whose work \"altered the lives of almost every person in Britain, and millions abroad\". The first engineer of the Great Western Railway (GWR), he was responsible for the design and construction of its London–Bristol main line. His maritime career saw the construction of the largest steamships in the world at the time, the SS Great Western, SS Great Britain, and SS Great Eastern. His career was marred by continual financial and engineering setbacks.\n\nHis first major project, the Thames Tunnel, was cancelled after a collapse nearly killed him, and was only completed later without his involvement. While recovering, he began his work on the Clifton Suspension Bridge; after riots in Bristol around government policy, work on the bridge was cancelled and it was only completed after his death.\n\nBrunel's time at the GWR saw ground-breaking advances in railway design and construction quality, yet was marred by frequent conflict with its board and figures such as Dionysius Lardner."
     },
     {
       "id": "04-09-1804-5d0dd546",
@@ -1611,7 +1754,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Jacques Necker (30 September 1732 – 9 April 1804) was a Genevan banker, financier and statesman who served as finance minister of France for Louis XVI. He was a reformer, but his innovations sometimes caused great discontent. Necker was a constitutional monarchist, a political economist, and a moralist, who wrote a severe critique of the new principle of equality before the law.\n\nNecker initially held the finance post between July 1777 and 1781. In 1781, he earned widespread recognition for his unprecedented decision to publish the Compte rendu – thus making the country's budget public – \"a novelty in an absolute monarchy where the state of finances had always been kept a secret.\" Necker was dismissed within a few months. By 1788, the inexorable compounding of interest on the national debt brought France to a fiscal crisis. Necker was recalled to royal service. His dismissal on 11 July 1789 was a factor in causing the Storming of the Bastille. Within two days, Necker was recalled by the king and the assembly. Necker entered France in triumph and tried to accelerate the tax reform process. Faced with the opposition of the Constituent Assembly, he resigned in September 1790 to a reaction of general indifference."
     },
     {
       "id": "04-09-1784-8ab54a8a",
@@ -1632,7 +1777,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The Treaty of Paris, signed by representatives of King George III of Great Britain and representatives of the United States on September 3, 1783, officially ended the War of American Independence and recognized the United States, then consisting of the Thirteen Colonies, which had been part of colonial British America, \"to be free, sovereign, and ndependent tates.\" It forms one treaty out of many that are collectively named the \"Peace of Paris\".\n\nThe treaty set the boundaries between British North America, later called Canada, and the United States, on lines the British labeled as \"exceedingly generous\", although exact boundary definitions in the far-northwest and to the south continued to be subject to some controversy. Details included fishing rights and restoration of property and prisoners of war.\n\nOnly Article 1 of the treaty, which acknowledges the United States' existence as free, sovereign, and independent states, remains in force."
     },
     {
       "id": "04-09-1747-5ecae93f",
@@ -1653,7 +1800,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Simon Fraser, 11th Lord Lovat, (c. 1667 – 9 April 1747) was a Scottish landowner and head of Clan Fraser of Lovat. Convicted of high treason for his role in the Jacobite rising of 1745, he was the last man in Britain to be executed by beheading.\n\nFraser's family had been associated with the Jacobite cause during the late 17th century: hoping to gain support in a dispute over ownership of the Fraser lands, he remained in contact with the exiled Stuart court. During the Jacobite rising of 1715, Fraser supported the government and was accordingly granted ownership of the confiscated Lovat estate; by the late 1730s, however, he was again secretly in contact with the exiles. During the Jacobite rising of 1745, he first gave assurances of his loyalty to both sides, but ultimately supplied Fraser levies to the Jacobite Army.\n\nWhile in hiding from government troops in Lochaber following the Battle of Culloden, he was captured near Loch Morar by the Royal Navy. Brought to London, Lovat was tried for treason by his peers in the House of Lords, found guilty, sentenced to death, and executed on Tower Hill on 9 April 1747. Lord Lovat was both praised by Alasdair Mac Mhaighstir Alasdair and had his future execution accurately predicted by Maighstir Iain Mac Fhearchair in the Scottish Gaelic bardic poetry of the era."
     },
     {
       "id": "04-09-1686-757371a3",
@@ -1674,7 +1823,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "James Craggs the Younger (9 April 1686 – 16 February 1721), was an English Whig politician. He was briefly the British envoy to Spain in 1711. Craggs received influential appointments in government following the Hanoverian succession, serving as both Secretary at War and Secretary of State for the Southern Department before his premature death in 1721. Craggs had a colourful private life and was involved in several extramarital affairs, scandals and duels."
     },
     {
       "id": "04-09-1682-00522235",
@@ -1695,7 +1846,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "René-Robert Cavelier, Sieur de La Salle (November 22, 1643 – March 19, 1687), was a French explorer and fur trader in North America. He explored the Great Lakes region of the United States and Canada, and the Mississippi River. He is best known for an early 1682 expedition in which he canoed the lower Mississippi River from the mouth of the Illinois River to the Gulf of Mexico; there, on April 9, 1682, he claimed the Mississippi River basin for France after giving it the name La Louisiane, in honor of Saint Louis and Louis XIV. One source states that \"he acquired for France the most fertile half of the North American continent\". A later, ill-fated expedition in 1684 to the Gulf coast of Mexico (today the U.S. state of Texas) gave the United States a putative claim to Texas in the purchase of the Louisiana Territory from France in 1803; La Salle was assassinated during that expedition.\n\nAlthough Jolliet and Marquette preceded him on the upper Mississippi in their journey of 1673–74, La Salle extended exploration – and France's claims – all the way to the river's mouth, although the existing historical evidence does not indicate that La Salle ever reached the Ohio/Allegheny Valley."
     },
     {
       "id": "04-09-1649-311e0c4d",
@@ -1716,7 +1869,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "General James Scott, Duke of Monmouth, Duke of Buccleuch (9 April 1649 – 15 July 1685) was an English Army officer and courtier. Originally called James Crofts or James Fitzroy, he was born in Rotterdam in the Netherlands, the eldest illegitimate son of Charles II of England with his mistress Lucy Walter.\n\nThe Duke of Monmouth served in the Second Anglo-Dutch War and commanded English troops taking part in the Third Anglo-Dutch War before commanding the Anglo-Dutch brigade fighting in the Franco-Dutch War. He led the unsuccessful Monmouth Rebellion in 1685, an attempt to depose his uncle King James II and VII. After one of his officers declared Monmouth the legitimate king in the town of Taunton in Somerset, Monmouth attempted to capitalise on his Protestantism and his position as the son of Charles II, in opposition to James, who had become a Roman Catholic. The rebellion failed, and Monmouth was beheaded for treason on 15 July 1685."
     },
     {
       "id": "04-09-1626-321d340c",
@@ -1737,7 +1892,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Francis Bacon, 1st Viscount St Alban (22 January 1561 – 9 April 1626) was an English philosopher and statesman who served as Attorney General and Lord Chancellor of England under King James I. Bacon argued for the importance of natural philosophy, guided by the scientific method, and his works remained influential throughout the Scientific Revolution.\n\nBacon has been called the father of empiricism. He argued for the possibility of scientific knowledge based only upon inductive reasoning and careful observation of events in nature. He believed that science could be achieved by the use of a sceptical and methodical approach whereby scientists aim to avoid misleading themselves. Although his most specific proposals about such a method, the Baconian method, did not have long-lasting influence, the general idea of the importance and possibility of a sceptical methodology makes Bacon one of the founders of the scientific method. His portion of the method based in scepticism was a new rhetorical and theoretical framework for science, whose practical details are still central to debates on science and methodology. He is famous for his role in the scientific revolution, promoting scientific experimentation as a way of glorifying God and fulfilling scripture."
     },
     {
       "id": "04-09-1609-f299737a",
@@ -1758,7 +1915,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Eighty Years' War or Dutch Revolt (c. 1566/1568–1648) was an armed conflict in the Habsburg Netherlands between disparate groups of rebels and the Spanish government. The causes of the war included the Reformation, centralisation, excessive taxation, and the rights and privileges of the Dutch nobility and cities.\n\nAfter the initial stages, Philip II of Spain, the sovereign of the Netherlands, deployed his armies and regained control over most of the rebel-held territories. However, widespread mutinies in the Spanish army caused a general uprising. Under the leadership of the exiled William the Silent, the Catholic and Protestant-dominated provinces sought to establish religious peace while jointly opposing the king's regime with the Pacification of Ghent, but the general rebellion failed to sustain itself.\n\nDespite steady military and diplomatic successes by the Governor of Spanish Netherlands and General for Spain, the Duke of Parma, the Union of Utrecht continued their resistance, proclaiming their independence through the 1581 Act of Abjuration and establishing the Calvinist-dominated Dutch Republic in 1588. In the Ten Years thereafter, the Republic (whose heartland was no longer threatened) made conquests in the north and east and received diplomatic recognition from France and England in 1596."
     },
     {
       "id": "04-09-1609-6b539768",
@@ -1779,7 +1938,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Philip III (Spanish: Felipe III, Portuguese: Filipe II; 14 April 1578 – 31 March 1621) was King of Spain and Portugal (as Philip II) during the period known as the Iberian Union, reigning from 1598 until his death in 1621. He was also King of Naples and Sicily, Duke of Milan, and Lord of the Seventeen Provinces. A member of the House of Habsburg, he was born in Madrid to King Philip II of Spain and his fourth wife, Anna of Austria. The family was heavily inbred; Philip II and Anna were uncle and niece, as well as cousins.\n\nOne year after inheriting the throne, he married his Habsburg cousin Margaret of Austria, the sister of Ferdinand II, Holy Roman Emperor. Philip quickly delegated most of his power and duties to his chief minister, the Duke of Lerma, whose influence shaped much of his reign. In the outskirts of his territories, military power was upheld by successful but capricious proconsuls, such as Ambrogio Spinola and the Duke of Osuna. Philip is associated with a period of relative peace in Western Europe, called the Pax Hispanica by some historians, but his lack of focus contributed to the Spanish Empire's gradual decline.\n\nAlthough known in Spain as \"Philip the Pious\", his international political reputation has been negative."
     },
     {
       "id": "04-09-1454-855deed2",
@@ -1800,7 +1961,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "The Treaty of Lodi, or Peace of Lodi, was a peace agreement which brought to an end the Wars in Lombardy between the Venetian Republic and the Duchy of Milan, signed in the city of Lodi on 9 April 1454."
     },
     {
       "id": "04-09-1438-d45edc67",
@@ -1821,7 +1984,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "The Council of Florence was the seventeenth ecumenical council recognized by the Catholic Church, held between 1431 and 1445. It was convened in territories under the Holy Roman Empire. Italy became a venue of a Catholic ecumenical council after a gap of about two centuries (the last ecumenical council to be held in Italy was the 4th Council of the Lateran in Rome's Lateran Palace in 1215). It was convoked in Basel as the Council of Basel by Pope Martin V shortly before his death in February 1431 and took place in the context of the Hussite Wars in Bohemia and the rise of the Ottoman Empire. At stake was the greater conflict between the conciliar movement and the principle of papal supremacy.\n\nThe Council entered a second phase after Emperor Sigismund's death in 1437. Pope Eugene IV translated the Council to Ferrara on 8 January 1438, where it became the Council of Ferrara and succeeded in drawing some of the Byzantine delegates who were in attendance at Basel to Italy. Some Council members rejected the papal decree and remained at Basel: this rump Council suspended Eugene, declared him a heretic, and in November 1439 elected an antipope, Felix V.\n\nAfter becoming the Council of Florence (having moved to avoid the bubonic plague in Ferrara), the Council concluded in 1445 with the promulgation of a decree of union with delegates of the Eastern Orthodox Church."
     },
     {
       "id": "04-09-1388-6dd1bbb1",
@@ -1842,7 +2007,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "The Old Swiss Confederacy, also known as Switzerland or the Swiss Confederacy, was a loose confederation of independent small states (German: Orte or Stände, French: cantons), initially within the Holy Roman Empire. It is the precursor of the modern state of Switzerland.\n\nIt formed at the end of the 13th century, from a nucleus in what is now Central Switzerland, expanding to include the cities of Zurich and Bern by the middle of the 14th century. This formed a rare union of rural and urban communes, all of which enjoyed imperial immediacy in the Holy Roman Empire.\n\nThis confederation of eight cantons (Acht Orte) was politically and militarily successful for more than a century, culminating in the Burgundy Wars of the 1470s which established it as a power in the complicated political landscape dominated by France and the Habsburgs. Its success resulted in the addition of more confederates, increasing the number of cantons to thirteen (Dreizehn Orte) by 1513. The confederacy pledged neutrality in 1647 (under the threat of the Thirty Years' War), although many Swiss served privately as mercenaries in the Italian Wars and during the early modern period."
     },
     {
       "id": "04-09-1387-88060fd6",
@@ -1863,7 +2030,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Byzantine Empire, also known as the Eastern Roman Empire, was the continuation of the Eastern part of the Roman Empire centred on Constantinople during late antiquity and the Middle Ages. Having survived the fall of the Western Roman Empire in the 5th century AD, it endured until the fall of Constantinople to the Ottoman Empire in 1453. The term 'Byzantine Empire' was coined only after its demise; its citizens used the term 'Roman Empire' and called themselves 'Romans'.\n\nDuring the early centuries of the Roman Empire, the western provinces were Latinised, but the eastern parts kept their Hellenistic culture. Constantine I (r. 324–337) legalised Christianity and founded the new Eastern capital of Constantinople. Theodosius I (r. 379–395) made Christianity the state religion and Greek gradually replaced Latin for official use. The empire adopted a defensive strategy and, throughout its remaining history, experienced recurring cycles of decline and recovery.\n\nThe Byzantine Empire reached its greatest extent under the reign of Justinian I (r. 527–565), who briefly reconquered much of Italy and the western Mediterranean coast. Around 541, the empire was hit by a plague, and prolonged wars with Persia placed fiscal and military strain on the empire, contributing to political and strategic challenges in the decades that followed."
     },
     {
       "id": "04-09-1327-0e30f94b",
@@ -1884,7 +2053,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Walter Stewart (c. 1296 – 9 April 1327) was the 6th Hereditary High Steward of Scotland and was the father of King Robert II of Scotland, the first Stewart monarch."
     },
     {
       "id": "04-09-1288-dcb692da",
@@ -1905,7 +2076,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Four major military campaigns were launched by the Mongol Empire, and later the Yuan dynasty, against the kingdom of Đại Việt (modern-day northern Vietnam) ruled by the Trần dynasty and the kingdom of Champa (modern-day central Vietnam) in 1258, 1282–1284, 1285, and 1287–1288. The campaigns are treated by a number of scholars as a success due to the establishment of tributary relations with Đại Việt despite the Mongols suffering major military defeats. In contrast, modern Vietnamese historiography regards the war as a major victory against the foreign invaders.\n\nThe first invasion began in 1258 under the united Mongol Empire, as it looked for alternative paths to invade the Song dynasty. The Mongol general Uriyangkhadai was successful in capturing the Vietnamese capital Thăng Long (modern-day Hanoi) before turning north in 1259 to invade the Song dynasty in modern-day Guangxi as part of a coordinated Mongol attack with armies attacking in Sichuan under Möngke Khan and other Mongol armies attacking in modern-day Shandong and Henan. The first invasion also established tributary relations between the Vietnamese kingdom, formerly a Song dynasty tributary state, and the Yuan dynasty. In 1283, Kublai Khan and the Yuan dynasty launched a naval invasion of Champa that also resulted in the establishment of tributary relations."
     },
     {
       "id": "04-09-537-c8149604",
@@ -1926,7 +2099,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "The siege of Rome took place from 2 March 537 to 12 March 538 AD and was the city's first siege during the Gothic War (535–554) between the defending Byzantine Empire's forces under the leadership of General Belisarius and a numerically superior Ostrogothic force under King Vitiges. The siege was the first major encounter between the forces of the two opponents and played a decisive role in the subsequent development of the war.\n\nBelisarius prepared the fortification of Rome for the upcoming siege and organized the city's defense with about 5,000 troops, installed artillery on the walls, and recruited citizens to assist in manning the walls. The Goths established fortified camps around Rome and attempted to cut its water supply. They soon launched an assault against Rome on multiple fronts using siege towers, battering rams, and ladders, but the defenders repulsed the Gothic attacks.\n\nThe failure of the Gothic assault turned the siege into a prolonged struggle of attrition. Gothic forces captured the port of Portus and attempted to further isolate Rome. The food shortages and disease increasingly affected the population, who placed pressure on Belisarius to act. Byzantine reinforcements eventually reached the city, enabling Belisarius to make extensive use of cavalry, including mounted archers, in sorties against the besiegers."
     },
     {
       "id": "04-09-475-8b5f58c0",
@@ -1942,7 +2117,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Basiliscus (Latin: Basiliscus; Ancient Greek: Βασιλίσκος, romanized: Basilískos; died 476/477) was Eastern Roman emperor from 9 January 475 to August 476. He became magister militum per Thracias in 464, under his brother-in-law, Emperor Leo I (r. 457–474). Basiliscus commanded the army for an invasion of the Vandal Kingdom in 468, which was defeated at the Battle of Cape Bon. There were accusations at the time that Basiliscus was bribed by Aspar, the magister militum; many historians dismiss this, instead concluding that Basiliscus was either incompetent or foolish for accepting Vandal King Gaiseric's offer of a truce, which the latter used to construct fireships. Basiliscus's defeat cost the Eastern Empire 130,000 pounds (59,000 kg) of gold, causing the empire to hover above bankruptcy for 30 years. When Basiliscus returned to Constantinople, he sought refuge in the Hagia Sophia. His sister, Empress Verina, secured a pardon for him and he left the church to retire in Neapolis.\n\nWhen Emperor Leo died in 474, his grandson Leo II (r. 474) took power, but soon died; his father, Zeno (r. 474–475, 476–491) ascended the throne in the same year, in a politically precarious position. Verina conspired to install the magister officiorum Patricius, her lover, as emperor."
     },
     {
       "id": "04-09-193-7fa00b8c",
@@ -1963,7 +2140,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Year 193 (CXCIII) was a common year starting on Monday of the Julian calendar. At the time, it was known as the Year of the Consulship of Sosius and Ericius (or, less frequently, year 946 Ab urbe condita). The denomination 193 for this year has been used since the early medieval period, when the Anno Domini calendar era became the prevalent method in Europe for naming years."
     },
     {
       "id": "04-09-0-730a2dc1",
@@ -1983,7 +2162,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Acacius or Aqaq (died 425) was bishop of Amida, Mesopotamia (modern-day Turkey) from 400 to 425, during the reign of the Eastern Roman Emperor Theodosius II. He has no extant writings, but his life is documented by Socrates Scholasticus, in the 21st chapter of the 7th book of his Church History. There, he is described as freeing thousands of slaves."
     },
     {
       "id": "04-09-0-bd949187",
@@ -2003,7 +2184,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Saint Demetrius (or Demetrios) of Thessalonica, also known as the Holy Great-Martyr Demetrius the Myroblyte (meaning 'the Myrrh-Gusher' or 'Myrrh-Streamer'; 3rd century – 306), was a Greek Christian martyr of the early 4th century AD.\n\nDuring the Middle Ages, he came to be revered as one of the most important Orthodox military saints, often paired with Saint George of Lydda."
     },
     {
       "id": "04-09-0-8fef2c43",
@@ -2023,7 +2206,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Dietrich Bonhoeffer (4 February 1906 – 9 April 1945) was a German Lutheran pastor, neo-orthodox theologian and anti-Nazi dissident who was a key founding member of the Confessing Church. His writings on Christianity's role in the secular world have become widely influential; his 1937 book The Cost of Discipleship is described as a modern classic. Apart from his theological writings, Bonhoeffer was known for his staunch resistance to the Nazi dictatorship, including vocal opposition to Nazi euthanasia program and genocidal persecution of Jews. He was arrested in April 1943 by the Gestapo and imprisoned at Tegel Prison for a year and a half. Later, he was transferred to Flossenbürg concentration camp.\n\nThough many believe Bonhoeffer was accused of being associated with a plot to assassinate Hitler, the actual arrest and court documents show that he was arrested for his involvement in \"Operation 7\" – which succeeded in saving the lives of first 7 then 14 Jews. He was hanged on 9 April 1945 during the collapse of the Nazi regime."
     },
     {
       "id": "04-09-0-c72b614c",
@@ -2043,7 +2228,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "This is a list of public holidays in Kosovo."
     },
     {
       "id": "04-09-0-467e2636",
@@ -2063,7 +2250,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "The Day of Valor, officially known in Filipino as Araw ng Kagitingan, is a national observance in the Philippines that commemorates the fall of Bataan and the Battle of Corregidor against Japanese troops during World War II. The day is officially celebrated every April 9, marking the start of the Bataan Death March, although the date has been moved on several occasions to avoid coinciding with the observance of Holy Week in the country, particularly the Easter Triduum and Easter Sunday, such as in 2004, 2009, 2020, and 2023.\n\nDue to Bataan's significance in World War II, the holiday was officially known as Bataan Day or Bataan Day and Corregidor Day prior to the 2000s and is still referred to by these names by some. In the United States, the holiday is observed in Maywood, Illinois, where it continues to be known by its former name."
     },
     {
       "id": "04-09-0-90979c7b",
@@ -2083,7 +2272,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Thelema is a Western esoteric and occult social and spiritual philosophy, and a new religious movement. It was founded in the early 1900s by Aleister Crowley (1875–1947), an English writer, mystic, occultist, and ceremonial magician. Central to Thelema is the concept of discovering and following one's True Will, a divine and individual purpose that transcends ordinary desires. Crowley's system begins with The Book of the Law, a text he maintained was dictated to him by a non-corporeal entity named Aiwass. This work outlines key principles, including the axioms \"Do what thou wilt shall be the whole of the Law\" and \"love is the law, love under will\", emphasizing personal freedom and the pursuit of one's true path.\n\nThe Thelemic cosmology features deities inspired by ancient Egyptian religion. The highest deity is Nuit, the night sky symbolized as a naked woman covered in stars, representing the ultimate source of possibilities. Hadit, the infinitely small point, symbolizes manifestation and motion. Ra-Hoor-Khuit, who is believed to be a form of Horus, represents the Sun and active energies of Thelemic magick. Crowley believed that discovering and following one's True Will is the path to self-realization and personal fulfillment, often referred to as the Great Work. The Creed of the Gnostic Mass also professes a belief in Chaos, Babalon, and Baphomet."
     },
     {
       "id": "04-09-0-f4e88770",
@@ -2103,7 +2294,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Mikael Agricola Day (Finnish: Mikael Agricolan päivä, Swedish: Mikael Agricoladagen) is celebrated in Finland on April 9th in honor of a Finnish Lutheran clergyman Mikael Agricola (c. 1510–1557). Since 1978, the day is also celebrated in Finland as the Day of Finnish Language (Finnish: Suomen kielen päivä, Swedish: finska språkets dag), of which Agricola is known as the \"father of literary Finnish\"; Agricola created the written Finnish language by, among other things, writing the Abckiria (1543) and translating the New Testament (Se Wsi Testamenti, 1548).\n\nDeparting from tradition, the day is observed on the anniversary of Mikael Agricola's death, even though flags are usually flown in a person's honor on their birthday; this is because Agricola's exact date of birth is unknown. Mikael Agricola Day was officially added to the Finnish calendar in 1960. April 9th is also the birthday of Elias Lönnrot, who compiled the The Kalevala, Finland's national epic.\n\nIn honor of Agricola, the Agricola pastry was developed and unveiled on Agricola Day in 2014. The competition to design the pastry was organized by the Finnish Bible Society."
     },
     {
       "id": "04-09-0-16ac68af",
@@ -2123,7 +2316,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "In the United States, National POW/MIA Recognition Day is observed on the third Friday in September. It honors those who were prisoners of war (POWs) and those who are still missing in action (MIA). It is most associated with those who were POWs during the Vietnam War. National Vietnam War Veterans Day is March 29, the date in 1973 when the last US combat troops departed the Republic of Vietnam."
     },
     {
       "id": "04-09-0-dae238b4",
@@ -2143,7 +2338,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "In the modern pagan movement of Heathenry there are a number of holidays celebrated by different groups and individuals. The most widely observed are based on ancient Germanic practices described in historical accounts or folk practices; however, some adherents also incorporate innovations from the 20th and 21st centuries."
     },
     {
       "id": "04-09-0-0e002115",
@@ -2163,7 +2360,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Vimy Ridge Day is a day to commemorate the deaths and casualties of members of the Canadian Corps in the Battle of Vimy Ridge, which took place during the First World War. The non-statutory observance has been designated to occur annually on 9 April since 2003."
     }
   ]
 }

@@ -29,7 +29,7 @@ concurrency:
 jobs:
   backfill:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
 
@@ -61,6 +61,16 @@ jobs:
           if [ "$FORCE" = "true" ]; then args+=(--force); fi
           python scripts/pipeline.py "${args[@]}"
 
+      - name: Add popularity and Wikipedia extracts (force_overwrite also refreshes cache/popularity.json from scratch)
+        env:
+          START_MONTH: ${{ inputs.start_month }}
+          END_MONTH: ${{ inputs.end_month }}
+          FORCE: ${{ inputs.force_overwrite }}
+        run: |
+          args=(--mode popularity --start-month "$START_MONTH" --end-month "$END_MONTH")
+          if [ "$FORCE" = "true" ]; then args+=(--refresh); fi
+          python scripts/pipeline.py "${args[@]}"
+
       - name: Validate every generated file against schema/higle/higle-day.schema.json
         run: python scripts/validate_data.py
 
@@ -69,7 +79,7 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data
+            git add data cache
             git commit -m "chore(data): full backfill of history events [skip ci]"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"

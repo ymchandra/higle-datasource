@@ -1,7 +1,7 @@
 {
   "date": "10-24",
   "display_date": "October 24",
-  "last_updated": "2026-11-24T11:20:18Z",
+  "last_updated": "2026-12-01T12:54:14Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -133,7 +133,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Bosanska Krupa (Serbian Cyrillic: Босанска Крупа) is a city located in the Una-Sana Canton of the Federation of Bosnia and Herzegovina, an entity of Bosnia and Herzegovina. As of 2026, it has a population of ~23,268 inhabitants.\n\nIt is situated on the banks of river Una in northwestern Bosnia and Herzegovina, 30 km (19 mi) northeast from Bihać (350 km away from Sarajevo)."
     },
     {
       "id": "10-24-2018-0f9f0212",
@@ -154,7 +156,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "The Hong Kong–Zhuhai–Macau Bridge (HZMB) is a 55-kilometre (34 mi) bridge–tunnel system consisting of a series of three cable-stayed bridges, an undersea tunnel, and four artificial islands. It is both the longest sea crossing and the longest open-sea fixed link in the world. The HZMB spans the Lingding and Jiuzhou channels, connecting Hong Kong and Macau with Zhuhai—a major city on the Pearl River Delta in China.\n\nThe HZM Bridge was designed to last for 120 years and cost ¥127 billion (US$18.8 billion) to build. The cost of constructing the Main Bridge was estimated at ¥51.1 billion (US$7.56 billion) funded by bank loans and shared among the governments of mainland China, Hong Kong and Macau.\n\nOriginally set to be opened to traffic in late 2016, the structure was completed on 6 February 2018 and journalists were subsequently taken for a ride over the bridge. On 24 October 2018 the HZMB was opened to the public after its inauguration a day earlier by the General Secretary of the Chinese Communist Party, Xi Jinping."
     },
     {
       "id": "10-24-2016-89b083ac",
@@ -170,7 +174,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "On 24 October 2016, a twin turboprop Fairchild SA227-AT Merlin IVC operated by CAE Aviation crashed near Kirkop, Malta, shortly after take-off from Malta International Airport. The aircraft was to operate in the vicinity of Misrata in Libya on a surveillance mission by the French Ministry of Defence. All five people on board the aircraft died in the crash, making it the deadliest aviation accident in Malta since 1975."
     },
     {
       "id": "10-24-2016-b28ff61b",
@@ -191,7 +197,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The Islamic State – Khorasan Province (ISKP or ISIS–K) is a regional branch of the Salafi jihadist group Islamic State (IS) active in Central and South Asia, primarily Afghanistan, Pakistan, Tajikistan and Uzbekistan. ISIS–K seeks to destabilize and replace current governments within the historic Greater Khorasan region encompassing modern-day Central Asian polities, with the goal of establishing a caliphate, governed under a strict interpretation of Islamic sharia law, which they plan to expand beyond the region through the establishment of a worldwide Islamic state.\n\nISIS–K is responsible for numerous terror attacks targeting civilians in Afghanistan and Pakistan, predominately against Shia Muslims, politicians, and government employees. In August 2017, ISIS–K attacked several villages inhabited by the Shia Hazara minority in northern Afghanistan, resulting in the mass murder of Hazara men, women, and children within Sar-e Pol Province."
     },
     {
       "id": "10-24-2016-1e4245f5",
@@ -212,7 +220,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Jorge Luis Batlle Ibáñez (25 October 1927 – 24 October 2016) was a Uruguayan politician and lawyer, who served as the 38th president of Uruguay from 2000 to 2005. A member of the Colorado Party, he previously served as National Representative from 1959 to 1967, and as Senator of the Republic from 1985 to 1990 and from 1990 to 1999. Batlle is, to date, the last president from the Colorado Party.\n\nThe eldest son of the 30th president Luis Batlle Berres and a member of the Batlle family, he was the fourth member of the family to serve as president of the country. He graduated from the University of the Republic in 1959 with a law degree, and then began a career as a journalist in El Día newspaper. He began his political career in the 1950s, being elected National Representative in the 1958 general election. During the civil-military dictatorship he was banned and in the 1984 general election that led to the democratic transition he was prevented from running for president, he could only run for the Senate.\n\nHis presidency was marked by the worsening of a banking crisis and a foot-and-mouth epidemic that affected the country's economy."
     },
     {
       "id": "10-24-2014-ff3b2a5c",
@@ -233,7 +243,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "The China National Space Administration (CNSA) is the national space agency of China. Headquartered in Haidian, Beijing, it is responsible for China's civil space programs and international space cooperation. The CNSA is a national bureau under the Ministry of Industry and Information Technology.\n\nFounded in 1993, the CNSA has pioneered a number of achievements in space for China despite its relatively short history, including becoming the first space agency to land on the far side of the Moon with Chang'e 4, bringing material back from the Moon with Chang'e 5 and 6, and being the second agency who successfully landed a rover on Mars with Tianwen-1. Tianwen-2 is currently exploring the co-orbital near-Earth asteroid 469219 Kamoʻoalewa and is planned to also explore the active asteroid 311P/PanSTARRS. It will also collect regolith samples of Kamo'oalewa."
     },
     {
       "id": "10-24-2013-f5b42f30",
@@ -249,7 +261,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Brooke Megan Greenberg (January 8, 1993 – October 24, 2013) was an American who became famous for being the first documented case of neotenic complex syndrome. Throughout her life of 20 years, she remained physically and cognitively similar to a toddler despite her increasing age. She was about 30 in (76 cm) tall, weighed about 16 lb (7.3 kg), and had an estimated mental age of nine months to one year."
     },
     {
       "id": "10-24-2011-788deeb6",
@@ -270,7 +284,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "John McCarthy (September 4, 1927 – October 24, 2011) was an American computer scientist and cognitive scientist. He was one of the founders of the discipline of artificial intelligence, and part of just a small group of artificial intelligence researchers in the 1950s and 1960s. He co-authored the proposal for the Dartmouth workshop which coined the term \"artificial intelligence\" (AI), led the development of the symbolic programming language family Lisp and had a large influence in the language ALGOL, popularized time-sharing, and created garbage collection.\n\nMcCarthy spent most of his career at Stanford University. He received many accolades and honors, such as the 1971 Turing Award for his contributions to the topic of AI, the United States National Medal of Science, and the Kyoto Prize."
     },
     {
       "id": "10-24-2008-d3dd176a",
@@ -286,7 +302,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "A stock market crash is a sudden dramatic decline of stock prices across a major cross-section of a stock market, resulting in a significant loss of paper wealth. Crashes are driven by panic selling and underlying economic factors. They often follow speculation and economic bubbles.\n\nA stock market crash is a social phenomenon where external economic events combine with crowd psychology in a positive feedback loop where selling by some market participants drives more market participants to sell. Generally speaking, crashes usually occur under the following conditions: a prolonged period of rising stock prices (a bull market) and excessive economic optimism, a market where price–earnings ratios exceed long-term averages, and extensive use of margin debt and leverage by market participants. Other aspects such as wars, large corporate hacks, changes in federal laws and regulations, and natural disasters within economically productive areas may also influence a significant decline in the stock market value of a wide range of stocks. Stock prices for corporations competing against the affected corporations may rise despite the crash.\n\nThere is no numerically specific definition of a stock market crash but the term commonly applies to declines of over 10% in a stock market index over a period of several days."
     },
     {
       "id": "10-24-2007-04ccd3a5",
@@ -307,7 +325,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Chang'e 1 (simplified Chinese: 嫦娥一号; traditional Chinese: 嫦娥一號; pinyin: Cháng'é yī hào) was an uncrewed Chinese lunar-orbiting spacecraft, part of the first phase of the Chinese Lunar Exploration Program. The spacecraft was named after the Chinese Moon goddess, Chang'e.\n\nChang'e 1 was launched on 24 October 2007 at 10:05:04 UTC from Xichang Satellite Launch Center. It left lunar transfer orbit on 31 October and entered lunar orbit on 5 November.\n\nThe first picture of the Moon was relayed on 26 November 2007. On 12 November 2008, a map of the entire lunar surface was released, produced from data collected by Chang'e 1 between November 2007 and July 2008."
     },
     {
       "id": "10-24-2005-fa2acd53",
@@ -328,7 +348,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Hurricane Wilma was the most intense tropical cyclone in the Atlantic basin and the second-most intense tropical cyclone in the Western Hemisphere, both based on barometric pressure, after Hurricane Patricia in 2015. Wilma's rapid intensification led to a 24-hour pressure drop of 97 mbar (2.9 inHg), setting a new basin record. At its peak, Hurricane Wilma's eye contracted to a record minimum diameter of 2.3 mi (3.7 km). In the record-breaking 2005 Atlantic hurricane season, Wilma was the twenty-second storm, thirteenth hurricane, sixth major hurricane, and fourth Category 5 hurricane, and was the second costliest hurricane in Mexican history, behind Hurricane Otis in 2023.\n\nIts origins came from a tropical depression that formed in the Caribbean Sea near Jamaica on October 15, headed westward, and intensified into a tropical storm two days later, which abruptly turned southward and was named Wilma. Continuing to strengthen, Wilma eventually became a hurricane on October 18. Shortly thereafter, explosive intensification occurred, and in only 24 hours, Wilma became a Category 5 hurricane with wind speeds of 185 mph (295 km/h). Wilma's intensity slowly leveled off after becoming a Category 5 hurricane, and winds had decreased to 150 mph (240 km/h) before it reached the Yucatán Peninsula on October 20 and 21."
     },
     {
       "id": "10-24-2005-b3a8fd7f",
@@ -349,7 +371,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "José Simón Azcona del Hoyo (26 January 1927 – 24 October 2005) was President of Honduras from 27 January 1986 to 27 January 1990 for the Liberal Party of Honduras (PLH). He was born in La Ceiba in Honduras."
     },
     {
       "id": "10-24-2004-deb652d7",
@@ -365,7 +389,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Manchester United Football Club, commonly referred to as Man United (often stylised as Man Utd) or simply United, is a professional football club based in Old Trafford, Greater Manchester, England. They compete in the Premier League, the top tier of English football. Manchester United are among the most successful football clubs in England, as well as one of the most successful football clubs in the world. Domestically, they have won a joint-record twenty top-flight league titles, thirteen FA Cups, six League Cups and a record twenty-one FA Community Shields. Additionally, in international football, they have won the European Cup/UEFA Champions League three times, and the UEFA Europa League, the UEFA Cup Winners' Cup, the UEFA Super Cup, the Intercontinental Cup and the FIFA Club World Cup once each.\n\nNicknamed the Red Devils, they were founded as Newton Heath LYR Football Club in 1878, but changed their name to Manchester United in 1902. After a spell playing in Clayton, Manchester, the club moved to their current stadium, Old Trafford, in 1910. Appointed as manager in 1945, Matt Busby built a team with an average age of just 22 – nicknamed the Busby Babes – that won successive league titles in the 1950s, and became the first English club to compete in the European Cup."
     },
     {
       "id": "10-24-2002-8cb89779",
@@ -386,7 +412,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Henry Hay Jr. (April 7, 1912 – October 24, 2002) was an American gay rights activist, communist, and labor advocate. He cofounded the Mattachine Society, the first sustained gay rights group in the United States, as well as the Radical Faeries, a loosely affiliated gay spiritual movement. Hay has been described as \"the Founder of the Modern Gay Movement\" and \"the father of gay liberation\".\n\nAcknowledging both his same-sex sexual attraction and an interest in Marxism from an early age, Hay eventually worked as a professional actor in Los Angeles, where he joined the Communist Party USA, becoming a committed labor activist. He ended his 1938 marriage to a Party activist after recognizing he remained homosexual, establishing the Mattachine Society in 1950.\n\nHay increasingly stood against the assimilationism and subversive infiltration tactics advocated by the majority of gay rights campaigners. Organizing to subvert the social and political marginalization of gay people, he cofounded the Los Angeles chapter of the Gay Liberation Front in 1969. After moving to New Mexico in 1970 with his longtime partner John Burnside, Native American religions influenced the couple to cofound the Radical Faeries in 1979 with Don Kilhefner and Mitchell L. Walker."
     },
     {
       "id": "10-24-2002-4b89bf45",
@@ -407,7 +435,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Winton Malcolm Blount, known as Red Blount (February 1, 1921 – October 24, 2002), was an American philanthropist and politician who served as the United States Postmaster General from January 22, 1969, to January 1, 1972. He founded and served as the chief executive officer of the large construction company, Blount International, based in Montgomery, Alabama.\n\nBlount was the last postmaster general when the position was within the presidential Cabinet."
     },
     {
       "id": "10-24-1998-be6654d3",
@@ -428,7 +458,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Deep Space 1 (DS1) was a NASA technology demonstration spacecraft which flew by an asteroid and a comet. It was part of the New Millennium Program, dedicated to testing advanced technologies.\n\nLaunched on 24 October 1998, the Deep Space 1 spacecraft carried out a flyby of asteroid 9969 Braille, which was its primary science target. The mission was extended twice to include an encounter with comet 19P/Borrelly and further engineering testing. Problems during its initial stages and with its star tracker led to repeated changes in mission configuration. While the flyby of the asteroid was only a partial success, the encounter with the comet retrieved valuable information.\n\nThe Deep Space series was continued by the Deep Space 2 probes, which were launched in January 1999 piggybacked on the Mars Polar Lander and were intended to strike the surface of Mars (though contact was lost and the mission failed). Deep Space 1 was the first NASA spacecraft to use ion propulsion rather than the traditional chemical-powered rockets."
     },
     {
       "id": "10-24-1992-9f490af0",
@@ -444,7 +476,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The Toronto Blue Jays (French: Blue Jays de Toronto) are a Canadian professional baseball team based in Toronto. The Blue Jays compete in Major League Baseball (MLB) as a member club of the American League (AL) East Division. Since 1989, the team has played its home games primarily at Rogers Centre in downtown Toronto.\n\nThe name \"Blue Jays\" originates from the blue jay bird, and blue is also the traditional colour of Toronto's collegiate and professional sports teams including the Maple Leafs (ice hockey) and the Argonauts (Canadian football). In 1976, out of the over 4,000 suggestions, 154 people selected the name \"Blue Jays.\" In addition, the team was originally owned by the Labatt Brewing Company, makers of the popular beer Labatt Blue. Colloquially nicknamed the \"Jays,\" the team's official colours are royal blue, white, red, and navy blue.\n\nAn expansion franchise, the club was founded in Toronto in 1977. Originally based at Exhibition Stadium, the team began playing its home games at SkyDome upon its opening in 1989. They are the second MLB franchise to be based outside the United States, and the only one remaining since the first Canadian franchise, the Montreal Expos, became the Washington Nationals in 2005. Since 2000, the Blue Jays have been owned by Rogers Communications and in 2004, SkyDome was purchased by that company, which renamed it Rogers Centre."
     },
     {
       "id": "10-24-1991-00966aaf",
@@ -465,7 +499,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Eugene Wesley Roddenberry Sr. (August 19, 1921 – October 24, 1991) was an American television screenwriter and producer who created the science fiction series and fictional universe Star Trek. Born in El Paso, Texas, Roddenberry grew up in Los Angeles, where his father was a police officer. Roddenberry flew 89 combat missions in the Army Air Forces during World War II and worked as a commercial pilot after the war. Later, he joined the Los Angeles Police Department and began to write for television.\n\nAs a freelance writer, Roddenberry wrote scripts for Highway Patrol, Have Gun – Will Travel, and other series, before creating and producing his own television series, The Lieutenant. In 1964, Roddenberry created the original Star Trek series, which premiered in 1966 and ran for three seasons. He then worked on projects including a string of failed television pilots. The syndication of Star Trek led to its growing popularity, resulting in the Star Trek feature films, which Roddenberry continued to produce and consult on. In 1987, the sequel series Star Trek: The Next Generation began airing on television in first-run syndication; Roddenberry was involved in the initial development but took a less active role after the first season due to ill health. He consulted on the series until his death in 1991."
     },
     {
       "id": "10-24-1990-e26c54c9",
@@ -486,7 +522,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Giulio Andreotti (14 January 1919 – 6 May 2013) was an Italian politician and statesman who served as the 41st prime minister of Italy in seven governments (1972–1973, 1976–1979, and 1989–1992). He was leader of the Christian Democracy party and its conservative faction; he was the sixth-longest-serving prime minister since the Italian unification and the second-longest-serving post-war prime minister. Andreotti is widely considered the most powerful and prominent politician of the First Republic.\n\nBeginning as a protégé of Alcide De Gasperi, Andreotti achieved cabinet rank at a young age and occupied all the major offices of the state over the course of a 40-year political career, being seen as a reassuring figure by the civil service, the business community, and the Vatican. Domestically, he contained inflation following the 1973 oil crisis, founded the National Healthcare Service (Sistema Sanitario Nazionale) and combated terrorism during the Years of Lead. In foreign policy, he guided Italy's European Union integration and established closer relations with the Arab world. Admirers of Andreotti saw him as having mediated political and social contradictions, enabling the transformation of a substantially rural country into the world's fifth-largest economy. Critics said he had done nothing to challenge a system of patronage that had led to pervasive corruption."
     },
     {
       "id": "10-24-1986-8f3e9362",
@@ -507,7 +545,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "The Hindawi affair was a failed attempt to bomb El Al Flight 016, from London to Tel Aviv in April 1986 by Nezar Nawwaf al-Mansur al-Hindawi (Arabic: نزار نواف منصور الهنداوي, born 1954), a Jordanian citizen.\n\nOn the morning of 17 April 1986, at Heathrow Airport in London, Israeli security guards working for El Al Airlines found 1.5 kilograms (3.3 lb) of Semtex explosive in the bag of Anne-Marie Murphy, a five-month pregnant Irishwoman attempting to board a flight to Tel Aviv with 375 other passengers. In addition, a functioning calculator in the bag was found to be a timed triggering device. She claimed to be unaware of the contents, and that she had been given the bag by her fiancé, Nezar Hindawi, a Jordanian. Murphy maintained that Hindawi had sent her on the flight for the purpose of meeting his parents before marriage.\n\nA manhunt ensued, resulting in Hindawi's arrest the following day after he surrendered to police. Hindawi was found guilty by the Central Criminal Court of England and Wales and was sentenced to 45 years' imprisonment by Mr Justice William Mars-Jones, which was at the time the longest determinate, or fixed, criminal sentence in British history."
     },
     {
       "id": "10-24-1979-c95271f0",
@@ -528,7 +568,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Carlo Abarth (15 November 1908 – 24 October 1979), born Karl Albert Abarth, was an Italian automobile designer.\n\nAbarth was born in Austria but later was naturalized as an Italian citizen. At this time, his first name Karl Albert was changed to its Italian equivalent of Carlo Alberto."
     },
     {
       "id": "10-24-1975-e7674918",
@@ -544,7 +586,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "İsmail Erez (28 September 1919 – 24 October 1975) was a Turkish diplomat who held several high-ranking posts in the Turkish Foreign Service."
     },
     {
       "id": "10-24-1972-3ac40944",
@@ -565,7 +609,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Sir Jeremy Paul Wright (born 24 October 1972) is a British lawyer and politician who served as Attorney General for England and Wales from 2014 to 2018 and as Secretary of State for Digital, Culture, Media and Sport from 2018 to 2019. A member of the Conservative Party, he has been the Member of Parliament (MP) for Kenilworth and Southam, previously Rugby and Kenilworth, since the 2005 general election and served as Shadow Attorney General from July to November 2024.\n\nHe served as Lord Commissioner of the Treasury from 12 May 2010 until his appointment as Minister of State for Prisons at the Ministry of Justice on 6 September 2012. He became Attorney General for England and Wales and Advocate General for Northern Ireland on 15 July 2014. Wright replaced Matt Hancock as culture secretary on 9 July 2018, serving in the post for a year until being sacked by incoming prime minister Boris Johnson in July 2019 and returning to the backbenches."
     },
     {
       "id": "10-24-1972-beefab68",
@@ -586,7 +632,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Jack Roosevelt Robinson (January 31, 1919 – October 24, 1972) was an American professional baseball player who was the first African American to play in Major League Baseball (MLB) in the modern era. Robinson broke the color line when he started at first base for the Brooklyn Dodgers on April 15, 1947. The Dodgers signing Robinson heralded the end of racial segregation in professional baseball, which had relegated black players to the Negro leagues since the 1880s.\n\nBorn in Cairo, Georgia, Robinson was raised in Pasadena, California. A four-sport student athlete at Pasadena Junior College and the University of California, Los Angeles, he was better known for football than he was for baseball, becoming a star with the UCLA Bruins football team. Following his college career, Robinson was drafted for service during World War II, but was court-martialed for refusing to sit at the back of a segregated Army bus, eventually being honorably discharged. Afterwards, he signed with the Kansas City Monarchs of the Negro leagues, where he caught the eye of Branch Rickey, general manager of the Brooklyn Dodgers, who thought he would be the perfect candidate for breaking the MLB color line."
     },
     {
       "id": "10-24-1963-15e2ac88",
@@ -607,7 +655,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "The R-9 (Russian: Р-9; NATO reporting name: SS-8 Sasin) was a two-stage ICBM of the Soviet Union, in service from 1964 to 1976."
     },
     {
       "id": "10-24-1960-d9b9843e",
@@ -628,7 +678,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "The Nedelin catastrophe or Nedelin disaster, known in Russia as the Catastrophe at Baikonur Cosmodrome (Russian: Катастрофа на Байконуре, romanized: Katastrofa na Baikonure), was a launch-pad accident that occurred on 24 October 1960 at the Baikonur Cosmodrome in the Kazakh SSR, during preparations for the first test flight of a prototype R-16 intercontinental ballistic missile. The missile's second-stage engine ignited while it was still on the pad, rupturing the first stage and causing a fire and explosion among military and technical personnel gathered around the fuelled missile. The Soviet authorities suppressed information about the disaster for decades and falsely reported that Chief Marshal of Artillery Mitrofan Ivanovich Nedelin, head of the R-16 development programme, had died in an air crash. A 1994 state commission report gave the death toll as 78, including 74 killed at the site and four who later died in hospital; other estimates have varied. The accident is commonly described as the deadliest launch accident associated with rocket or spaceflight activity, although the R-16 was being tested as a military missile."
     },
     {
       "id": "10-24-1960-b300cc1d",
@@ -644,7 +696,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Yevgeny Ilyich Ostashev (Russian: Евгений Ильич Осташев; 22 March 1924 – 24 October 1960) was a combat engineer, test pilot of rocket and space technology, participant in the launch of the first artificial Earth satellite, head of the 1st control polygon NIIP-5 (Baikonur), Lenin Prize winner, candidate of Technical Sciences, and engineer-podpolkovnik."
     },
     {
       "id": "10-24-1959-98b81dbd",
@@ -665,7 +719,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Annette Lilja Vilhelmsen (born 24 October 1959) is a Danish politician who served as chairperson of the Socialist People's Party from 2012 to 2014. She served as Minister for Social Affairs and Integration from August 2013 to February 2014 and Minister for Economic and Business Affairs from 2012 to 2013 in the first cabinet of Helle Thorning-Schmidt. She was a member of Folketing from 2011 to 2015."
     },
     {
       "id": "10-24-1954-6cfa8366",
@@ -686,7 +742,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Malcolm Bligh Turnbull (born 24 October 1954) is an Australian former politician, businessman and barrister who served as the 29th prime minister of Australia from 2015 to 2018. He held office as leader of the Liberal Party from 2008 to 2009 and again from 2015 to 2018, and was the member of parliament (MP) for the New South Wales division of Wentworth from 2004 to 2018.\n\nBorn in Sydney, Turnbull graduated from the University of Sydney as a Bachelor of Arts and a Bachelor of Laws, before attending Brasenose College, Oxford, as a Rhodes Scholar, earning a Bachelor of Civil Law degree. For more than two decades, he worked as a journalist, lawyer, merchant banker, and venture capitalist. He was Chair of the Australian Republican Movement from 1993 to 2000, and was one of the leaders of the unsuccessful \"Yes\" campaign in the 1999 republic referendum. He was first elected to the Australian House of Representatives as a member of parliament (MP) for the division of Wentworth in New South Wales at the 2004 election, and was Minister for the Environment and Water in the Howard government from January 2007 until December 2007.\n\nAfter coming second in the 2007 leadership election, Turnbull won the leadership of the Liberal Party in a leadership spill the following year and became Leader of the Opposition."
     },
     {
       "id": "10-24-1950-ecc56df0",
@@ -707,7 +765,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Central Tibet was annexed by the People's Republic of China (PRC) after the government of Tibet signed the Seventeen Point Agreement which the 14th Dalai Lama ratified on 24 October 1951. The Chinese government calls the signing of the agreement the \"Peaceful Liberation of Tibet\". The events are called the \"Chinese invasion of Tibet\" by the exiled Central Tibetan Administration and much of the Tibetan diaspora.\n\nTibet has a complicated relationship with China. After the fall of the Qing dynasty, Ü-Tsang and surrounding areas began operating autonomously. The Republic of China (ROC) had inherited claims to the region but was not able to exert full control on the ground. Meanwhile, the Tibetan government failed to quickly modernize its military. Its negotiations with the PRC stalled, and the Tibetan Army was eventually defeated by the People's Liberation Army.\n\nThe Tibetan government and local social structure remained in place under the authority of China until they were dissolved after the 1959 Tibetan uprising, when the 14th Dalai Lama fled into exile and repudiated the Seventeen Point Agreement, saying that he had approved it under duress. Since 2005 he has advocated for greater autonomy for Tibet as part of China."
     },
     {
       "id": "10-24-1949-d70ceb8c",
@@ -728,7 +788,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "The headquarters of the United Nations (UN) is on 17 to 18 acres (6.9 to 7.3 ha) of grounds in the Turtle Bay neighborhood of Midtown Manhattan in New York City, United States. It borders First Avenue to the west, 42nd Street to the south, 48th Street to the north, and the East River to the east. Completed in 1952, the complex consists of several structures, including the Secretariat, Conference, and General Assembly buildings, and the Dag Hammarskjöld Library. The complex was designed by a board of architects led by Wallace Harrison and built by the architectural firm Harrison & Abramovitz, with final projects developed by Oscar Niemeyer and Le Corbusier. The term Turtle Bay is occasionally used as a metonym for the UN headquarters or United Nations as a whole.\n\nThe headquarters holds the seats of the principal organs of the UN, including the General Assembly and the Security Council, but excluding the International Court of Justice, which is seated in The Hague. The United Nations has three additional subsidiary regional headquarters or headquarters districts. These were opened in Geneva (Switzerland) in 1946, Vienna (Austria) in 1980, and Nairobi (Kenya) in 1996. These adjunct offices help represent UN interests, facilitate diplomatic activities, and enjoy certain extraterritorial privileges, but do not contain the seats of major organs."
     },
     {
       "id": "10-24-1949-2b3f1079",
@@ -749,7 +811,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Keith Christopher Rowley (born 24 October 1949) is a Trinidadian politician who served as the seventh prime minister of Trinidad and Tobago from 2015 to 2025. He was the leader the People's National Movement (PNM) from 2010 to 2025 and was Leader of the Opposition from 2010 to 2015. He also served as the Member of the House of Representatives for Diego Martin West from 1991 to 2025. He is a volcanologist by profession, holding a doctorate in geology, specializing in geochemistry."
     },
     {
       "id": "10-24-1947-73eb7131",
@@ -770,7 +834,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Walter Elias Disney (DIZ-nee; December 5, 1901 – December 15, 1966) was an American animator, film producer, voice actor, and entrepreneur. A pioneer of the American animation industry, he introduced several developments in the production of cartoons. As a film producer, he holds the record for most Academy Awards won by (22) and nominated for (59) an individual. He was presented with two Golden Globe Special Achievement Awards and an Emmy Award, among other honors. Several of his films are included in the National Film Registry by the Library of Congress and have also been named as some of the greatest films ever by the American Film Institute.\n\nBorn in Chicago in 1901 and raised largely in Missouri, Disney developed an early interest in drawing. He took art classes as a boy and took a job as a commercial illustrator at the age of 18. He moved to California in the early 1920s and set up the Disney Brothers Studio (now the Walt Disney Company) with his brother Roy. With Ub Iwerks, he developed the character Mickey Mouse in 1928, his first highly popular success; he also provided the voice for his creation in the early years. As the studio grew, he became more adventurous, introducing synchronized sound, full-color three-strip Technicolor, animated feature films and technical developments in cameras."
     },
     {
       "id": "10-24-1947-5dbcfa86",
@@ -791,7 +857,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "United Air Lines Flight 608 was a Douglas DC-6 airliner, registration NC37510, on a scheduled passenger flight from Los Angeles to Chicago when it crashed at 12:29 pm on October 24, 1947, about 1.5 miles (2.4 km) southeast of Bryce Canyon Airport, Utah, United States. All five crew members and 47 passengers on board were killed. It was the first crash of a DC-6, and at the time, it was the second-deadliest air crash in the United States, surpassed by Eastern Air Lines Flight 605 by only one fatality."
     },
     {
       "id": "10-24-1946-b573bcdf",
@@ -812,7 +880,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The V-2 No. 13 was a modified V-2 rocket that became the first object to take a photograph of the Earth from outer space. Launched on 24 October 1946, at the White Sands Missile Range in White Sands, New Mexico, the rocket reached a maximum altitude of 65 miles (105 km)."
     },
     {
       "id": "10-24-1945-bc5b22be",
@@ -833,7 +903,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "The Charter of the United Nations, also referred to as the UN Charter, is the foundational treaty of the United Nations that founded the organization. It establishes the purposes, governing structure, and overall framework of the United Nations System, including its principal organs: the Secretariat, the General Assembly, the Security Council, the Economic and Social Council, the International Court of Justice, and the Trusteeship Council. The UN Charter is an important part of public international law, and is the foundation for much of international law governing the use of force, pacific settlement of disputes, arms control, and other important functions of the maintenance of international peace and security.\n\nAccording to its Charter, the purposes of the United Nations include reaffirming fundamental human rights; maintaining international peace and security; and promoting the economic and social advancement of all peoples. The UN Charter mandates the UN and its member states to maintain international peace and security, uphold international law, achieve \"higher standards of living\" for their citizens, address \"economic, social, health, and related problems\", and promote \"universal respect for, and observance of, human rights and fundamental freedoms for all without distinction as to race, sex, language, or religion\"."
     },
     {
       "id": "10-24-1945-f4b5f30b",
@@ -849,7 +921,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Vidkun Abraham Lauritz Jonssøn Quisling (18 July 1887 – 24 October 1945) was a Norwegian military officer, politician and Nazi collaborator who headed the puppet government of Norway during the country's occupation by Nazi Germany during World War II.\n\nHe first came to international prominence as a close collaborator of the explorer Fridtjof Nansen, and through organising humanitarian relief during the Russian famine of 1921 in Povolzhye. He was posted as a Norwegian diplomat to the Soviet Union, and for some time also managed British diplomatic affairs there. He returned to Norway in 1929 and served as minister of defence in the agrarian governments of Peder Kolstad (1931–1932) and Jens Hundseid (1932–1933).\n\nIn 1933, Quisling founded the fascist Nasjonal Samling (National Gathering). Although he gained some popularity after his attacks on the political left, his party failed to win any seats in the Storting, and by 1940, it was still little more than peripheral. On 9 April 1940, with the German invasion of Norway in progress, he attempted to seize power in the world's first radio-broadcast coup d'état but failed since the Germans sought to convince the recognised Norwegian government to legitimize the German occupation. On 1 February 1942, he formed a second government, approved by the Germans, and served as minister president."
     },
     {
       "id": "10-24-1944-eb1dcc61",
@@ -870,7 +944,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "10-24-1944-6f86e497",
@@ -891,7 +967,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "USS Shark (SS-314), a Balao-class submarine, was the sixth ship of the United States Navy to be named for the shark, a large marine predator.\n\nConstruction began in 1943 and commissioning occurred in 1944. Following shakedown, Shark was deployed to the Pacific, where she attacked ships and rescued downed airmen. Shark was sunk on its third patrol by a Japanese destroyer on 24 October 1944. In the engagement in which she was sunk, Shark torpedoed and sank the Japanese freighter Arisan Maru. Arisan Maru was transporting captured Americans, but carried no markings or flag indicating this. The Americans had no way of recognizing Arisan Maru was a prison ship. The sinking of Arisan Maru is the greatest loss of American life in a single military sinking."
     },
     {
       "id": "10-24-1944-7c8b371a",
@@ -912,7 +990,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "USS Tang (hull number SS-306) was a Balao-class submarine of World War II, the first ship of the United States Navy to bear the name Tang. She was built and launched in 1943, serving until being sunk by her own torpedo off China in the Taiwan Strait on 24 October 1944.\n\nIn her short career in the Pacific War, Tang sank 33 ships totalling 116,454 tons. Commander Richard O'Kane received the Medal of Honor for her last two engagements (23 and 24 October 1944).\n\nTang was sunk during the last engagement by a circular run of her final torpedo, going down in 180 ft (55 m) of water; 78 men were lost while nine survivors were picked up by a Japanese frigate and taken as prisoners of war. This was the only known time that a Momsen lung was used to escape a sunken submarine."
     },
     {
       "id": "10-24-1944-75ca5e6c",
@@ -933,7 +1013,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Louis Renault (12 February 1877 – 24 October 1944) was a French industrialist, one of the founders of Renault, and a pioneer of the automobile industry.\n\nRenault built one of France's largest automobile manufacturing concerns, which still bears his name. During World War I his factories contributed massively to the war effort, notably so by the creation and manufacture of the first tank of modern configuration, the Renault FT tank.\n\nAccused of collaborating with the Germans during World War II, he died while awaiting trial in liberated France toward the end of 1944 under uncertain circumstances. His company was seized and nationalized by the provisional government of France, although he died before he could be tried. His factories were the only ones permanently expropriated by the French government."
     },
     {
       "id": "10-24-1942-881f0786",
@@ -954,7 +1036,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Rafael Cordero Santiago (24 October 1942 – 17 January 2004), better known as \"Churumba\", was the Mayor of Ponce, Puerto Rico, from 1989 to 2004. Many considered him as a synonym of Ponce, being baptized as \"El León Mayor\" (Spanish for \"The Greatest Lion\"), an allusion to the city's official symbol, the lion. Mayor Cordero was a firm believer in the government decentralization process.\n\nDuring Cordero Santiago's term in the Ponce mayoral office, the city saw the construction of the Julio Enrique Monagas Family Park, the Tricentennial Park Plaza, and the La Guancha Boardwalk. In 1991, he established an initiative for a restoration project for the 25 de Enero Street historical area, and in 1990 he launched the conversion of the old Parque de Bombas into a museum. Also in 1990, he facilitated the establishment of Castillo Serralles as a museum led by a civic, nongovernmental organization.\n\nCordero Santiago is credited with re-establishing the \"Ponce en Marcha\" project in 1992, and there are some who also credit him with the passage by the Puerto Rico Legislature of the Autonomous Municipalities Act of 1991. One of his projects under Ponce en Marcha was the restoration of the Ponce Casino, as depicted on the plaque at the northern exterior wall of the restored casino building on Calle Marina and Calle Luna."
     },
     {
       "id": "10-24-1940-5abe2faf",
@@ -975,7 +1059,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "David John Sainsbury, Baron Sainsbury of Turville (born 24 October 1940) is a British politician, businessman and philanthropist. From 1992 to 1997, he served as chairman of Sainsbury's, the supermarket chain established by his great-grandfather John James Sainsbury in 1869.\n\nHe was made a life peer in 1997 as a member of the Labour Party, and was on a leave of absence from the House of Lords from 15 July 2013 to his retirement in 2021. He served in the government as Parliamentary Under-Secretary of State for Science and Innovation from 1998 and 2006.\n\nHe is a major donor to the University of Cambridge and, in 2011, was elected Chancellor of the University of Cambridge. He also made the largest real-terms donation in British political history, giving £8 million (equivalent to £11.6 million in 2025) to the Liberal Democrats in 2019, only surpassed in nominal-terms by the £9 million donation made by Christopher Harborne to Reform UK in 2025."
     },
     {
       "id": "10-24-1932-1202f65e",
@@ -996,7 +1082,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Pierre-Gilles de Gennes (24 October 1932 – 18 May 2007) was a French physicist and the Nobel Prize laureate in physics in 1991."
     },
     {
       "id": "10-24-1932-5b7b9964",
@@ -1017,7 +1105,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Robert Alexander Mundell (October 24, 1932 – April 4, 2021) was a Canadian economist who was a professor of economics at Columbia University, McGill University, and the Chinese University of Hong Kong. He received the Nobel Memorial Prize in Economic Sciences in 1999 for his pioneering work in monetary dynamics and optimum currency areas.\n\nMundell is known as the \"father\" of the euro, as he laid the groundwork for its introduction through this work and helped to start the movement known as supply-side economics. Mundell was also known for the Mundell–Fleming model and Mundell–Tobin effect."
     },
     {
       "id": "10-24-1930-667bfc53",
@@ -1038,7 +1128,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "The Revolution of 1930 (Portuguese: Revolução de 1930) was an armed insurrection across Brazil that ended the Old Republic. The revolution replaced incumbent president Washington Luís with defeated presidential candidate and revolutionary leader Getúlio Vargas, concluding the political hegemony of a four-decade-old oligarchy and beginning the Vargas Era.\n\nFor most of the late 19th and early 20th centuries, Brazilian politics had been controlled by an alliance between the states of São Paulo and Minas Gerais. The presidency had alternated between them every election until 1929, when incumbent President Washington Luís declared his successor would be Júlio Prestes, also from São Paulo. In response to the betrayal of the oligarchy, Minas Gerais, Rio Grande do Sul, and Paraíba formed a Liberal Alliance backing opposition candidate Getúlio Vargas, president of Rio Grande do Sul.\n\nThe Alliance denounced the victory of Prestes in the March 1930 presidential election as fraudulent. They went no further though until late July, when Vargas's running mate, João Pessoa, was assassinated. The assassination was largely due to a personal feud, but Pessoa became a martyr for the revolutionary cause. On 3 October, Rio Grande do Sul, under the leadership of Vargas and Góis Monteiro, rebelled."
     },
     {
       "id": "10-24-1929-4bfaf36c",
@@ -1059,7 +1151,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Wall Street crash of 1929, also known as the Great Crash, was a major stock market crash in the United States which began in October 1929 with a sharp decline in prices on the New York Stock Exchange (NYSE). It triggered a rapid erosion of confidence in the U.S. banking system and marked what would later cascade into the worldwide Great Depression that lasted until the United States entered into World War II on December 8, 1941, making it the most devastating crash in the country's history. It is most associated with October 24, 1929, known as \"Black Thursday\", when a record 12.9 million shares were traded on the exchange, and October 29, 1929, or \"Black Tuesday\", when some 16.4 million shares were traded.\n\nThe \"Roaring Twenties\" of the previous decade had been a time of industrial expansion in the U.S., and much of the profit had been invested in speculation, including in stocks. Many members of the public, disappointed by the low interest rates offered on their bank deposits, committed their relatively small sums to stockbrokers. By the year 1929, the U.S. economy was showing signs of trouble; the agricultural sector was depressed due to overproduction and falling prices, forcing many farmers into debt, and consumer goods manufacturers also had unsellable output due to low wages and thus low purchasing power."
     },
     {
       "id": "10-24-1927-566d73d9",
@@ -1080,7 +1174,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "François Gilbert Léopold Silly (24 October 1927 – 18 December 2001), known professionally as Gilbert Bécaud, was a French singer, composer, pianist and actor, known as \"Monsieur 100,000 Volts\" for his energetic performances. His best-known hits are \"Nathalie\" and \"Et maintenant\", a 1961 release that became an English language hit as \"What Now My Love\". He remained a popular artist for nearly fifty years, identifiable in his dark blue suits, with a white shirt and \"lucky tie\"; blue with white polka dots. When asked to explain his gift he said, \"A flower doesn't understand botany.\" His favourite venue was the Paris Olympia under the management of Bruno Coquatrix. He debuted there in 1954 and headlined in 1955, attracting 6,000 on his first night, three times the capacity. On 13 November 1997, Bécaud was present for the re-opening of the venue after its reconstruction."
     },
     {
       "id": "10-24-1925-2005b07d",
@@ -1096,7 +1192,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Ieng Sary (Khmer: អៀង សារី; born Kim Trang; 24 October 1925 – 14 March 2013) was a Cambodian politician and revolutionary. He was the co-founder and a senior member of the Khmer Rouge and one of the main architects of the Cambodian genocide. He was a member of the Central Committee of the Communist Party of Kampuchea led by Pol Pot and served in the 1975–79 government of Democratic Kampuchea as foreign minister and deputy prime minister. He was known as \"Brother Number Three\", as he was third in command after Pol Pot and Nuon Chea. His wife, Ieng Thirith (née Khieu), served in the Khmer Rouge government as social affairs minister. Ieng Sary was arrested in 2007 and was charged with crimes against humanity but died of heart failure before the case against him could be brought to a verdict."
     },
     {
       "id": "10-24-1924-ff297fe6",
@@ -1117,7 +1215,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "John Brereton Barlow (24 October 1924 – 10 December 2008) was a world-renowned South African cardiologist. He qualified as a doctor in 1951, gained experience as a registrar in Hammersmith Hospital and the Royal Postgraduate Medical School in London. In the late 1950s he returned to South Africa to Johannesburg Hospital where he became Professor of Cardiology in the research unit and carried out significant studies on cardiac disorders as well as discovering the cause of a well known mitral valve disorder.\n\nHe gives his name to Barlow's Syndrome."
     },
     {
       "id": "10-24-1920-59910bec",
@@ -1138,7 +1238,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Marcel-Paul \"Marco\" Schützenberger (24 October 1920 – 29 July 1996) was a French mathematician and Doctor of Medicine. He worked in the fields of formal language, combinatorics, and information theory. In addition to his formal results in mathematics, he was \"deeply involved in struggle against the votaries of [neo-]Darwinism\", a stance which has resulted in some mixed reactions from his peers and from critics of his stance on evolution. Several notable theorems and objects in mathematics as well as computer science bear his name (for example Schutzenberger group or the Chomsky–Schützenberger hierarchy). Paul Schützenberger was his great-grandfather.\n\nIn the late 1940s, he was briefly married to the psychologist Anne Ancelin Schützenberger."
     },
     {
       "id": "10-24-1917-8860a941",
@@ -1159,7 +1261,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "10-24-1914-e6e8d11f",
@@ -1180,7 +1284,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Lakshmi Sahgal (née Swaminathan; 24 October 1914 – 23 July 2012) was an Indian politician and activist. She was a revolutionary of the Indian independence movement, an officer of the Indian National Army (INA), and the Minister of Women's Affairs in the Azad Hind Government. She is commonly referred to in India as Captain Lakshmi, a reference to her participation in the INA's Rani Jhansi Regiment during the Second World War. A prominent member of the Communist Party of India (Marxist), she was a founding member of the All India Democratic Women's Association. In 1998, Sahgal was awarded the Padma Vibhushan, India's second-highest civilian award. Following this, in the 2002 Indian presidential election, she was nominated as the presidential candidate opposite A. P. J. Abdul Kalam. A medical doctor by profession, she practiced till her death in Kanpur in 2012."
     },
     {
       "id": "10-24-1912-b5e65953",
@@ -1201,7 +1307,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The First Balkan War lasted from October 1912 to May 1913 and involved actions of the Balkan League (the Kingdoms of Bulgaria, Serbia, Greece and Montenegro) against the Ottoman Empire. The Balkan states' combined armies overcame the initially numerically inferior (significantly superior by the end of the conflict) and strategically disadvantaged Ottoman armies, achieving rapid success.\n\nThe war was a comprehensive and unmitigated disaster for the Ottomans, who lost 83% of their European territories and 69% of their European population. As a result of the war, the League captured and partitioned almost all of the Ottoman Empire's remaining territories in Europe. Ensuing events also led to the creation of an independent Albania, which dissatisfied the Serbs. Bulgaria, meanwhile, was dissatisfied over the division of the spoils in Macedonia and attacked its former allies, Serbia and Greece, on 16 June 1913, which provoked the start of the Second Balkan War.\n\nDuring the war, many civilians were either killed or forced to flee their homes."
     },
     {
       "id": "10-24-1911-6b8b8d18",
@@ -1222,7 +1330,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Wright brothers, Orville Wright (August 19, 1871 – January 30, 1948) and Wilbur Wright (April 16, 1867 – May 30, 1912), were American aviation pioneers who researched, invented, built, and flew the world's first successful airplane. They made the first controlled, sustained flight of an engine-powered, heavier-than-air aircraft with the Wright Flyer on December 17, 1903, four miles (6 km) south of Kitty Hawk, North Carolina, at what is now known as Kill Devil Hills. In 1904 the Wright brothers developed the Wright Flyer II, which made longer-duration flights including the first circle, followed in 1905 by the first truly practical fixed-wing aircraft, the Wright Flyer III.\n\nThe brothers' breakthrough invention was their creation of a three-axis control system, which enabled the pilot to steer the aircraft effectively and to maintain its equilibrium. Their system of aircraft controls made fixed-wing powered flight possible and remains standard on airplanes of all kinds. Their first U.S. patent, written in March 1903, before their first flight at Kitty Hawk, did not claim invention of a flying machine, but rather a system of aerodynamic control that manipulated a flying machine's surfaces. From the beginning of their aeronautical work, Wilbur and Orville focused on developing a reliable method of pilot control as the key to solving \"the flying problem\"."
     },
     {
       "id": "10-24-1911-785353c3",
@@ -1243,7 +1353,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Clarence Marion Kelley (October 24, 1911 – August 5, 1997) was an American law enforcement officer. He served as the Chief of the Kansas City Police Department in Kansas City, Missouri, from 1961 to 1973, and as the second director of the Federal Bureau of Investigation from 1973 to 1978."
     },
     {
       "id": "10-24-1911-9d50d469",
@@ -1259,7 +1371,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Nathaniel C. Wyeth (October 24, 1911 – July 4, 1990) was an American mechanical engineer and inventor. He is best known for creating a variant of polyethylene terephthalate that could withstand the pressure of carbonated liquids. Made of recyclable PET plastic, lighter than glass and virtually unbreakable, Wyeth's invention is used widely today for both carbonated and non-carbonated drinks."
     },
     {
       "id": "10-24-1902-95fbd772",
@@ -1280,7 +1394,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "The 1902 eruption of Santa María was one of the largest eruptions of the 20th century, measuring a six on the volcanic explosivity index. The main eruption began on 24 October 1902 and lasted no more than 20 hours. Prior to its catastrophic eruption, Santa María had no record of an eruption. The eruption killed between 5,000 and 8,700 people. Immediate knowledge about the eruption was suppressed by President Manuel Estrada Cabrera due to the occurrence of a propaganda festival at around the same time of the eruption. Aid did not reach the affected areas immediately and only arrived in December."
     },
     {
       "id": "10-24-1898-c977ea4c",
@@ -1301,7 +1417,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Peng Dehuai (October 24, 1898 – November 29, 1974; also spelled as Peng Teh-Huai) was a Chinese general and politician who was the Minister of National Defense from 1954 to 1959.\n\nBorn into a poor peasant family, Peng received several years of primary education before his family's poverty forced him to suspend his education at the age of ten, and to work for several years as a manual laborer. When he was sixteen, Peng became a professional soldier. Over the next ten years Peng served in the armies of several Hunan-based warlord armies, raising himself from the rank of private second class to major. In 1926, Peng's forces joined the Kuomintang, and Peng also got introduced to communism during this time. Peng participated in the Northern Expedition, and supported Wang Jingwei's attempt to form a left-leaning Kuomintang government based in Wuhan. After Wang was defeated, Peng briefly rejoined Chiang Kai-shek's forces before joining the Chinese Communist Party (CCP), allying himself with Mao Zedong and Zhu De.\n\nPeng was one of the most senior generals who defended the Jiangxi Soviet from Chiang's attempts to capture it, and his successes were rivaled only by Lin Biao. Peng participated in the Long March, and supported Mao Zedong at the Zunyi Conference, which was critical for Mao's rise to power."
     },
     {
       "id": "10-24-1898-42745caa",
@@ -1322,7 +1440,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Pierre Puvis de Chavannes (14 December 1824 – 24 October 1898) was a French painter known for his mural painting, who came to be known as \"the painter for France\". He became the co-founder and president of the Société Nationale des Beaux-Arts, and his work influenced many other artists, notably Robert Genin, and he aided medallists by designs and suggestions for their works. Puvis de Chavannes was a prominent painter in the early Third Republic. Émile Zola described his work as \"an art made of reason, passion, and will\"."
     },
     {
       "id": "10-24-1894-321f514a",
@@ -1343,7 +1463,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The First Sino-Japanese War (25 July 1894 – 17 April 1895) was a conflict between the Qing dynasty of China and the Empire of Japan primarily for influence over Korea. In China it is commonly known as the Jiawu War. After roughly 7 months of sustained military gains by Japanese land and naval forces and the loss of the ports of Lüshunkou (Port Arthur) and Weihaiwei, the Qing government sued for peace in February 1895 and signed the Treaty of Shimonoseki two months later, ending the war.\n\nIn the late 19th century, Korea remained one of the Qing tributary states, while Japan viewed it as a target of imperial expansion. In June 1894, the Qing government, at the request of the Korean emperor Gojong, sent 2,700 to 2,800 troops to aid in suppressing the Tonghak Peasant Revolution. The Japanese considered this a violation of the 1885 Convention of Tientsin, which required each side to notify the other of military action near Korea, consequently sending an expeditionary force of 8,000 troops, which landed at Incheon. This army moved to Seoul, seized the Korean emperor, and set up a pro-Japanese government on 23 July 1894 in the occupation of Gyeongbokgung. The Qing government decided to withdraw its troops, but rejected recognition of the pro-Japanese government, which had granted the Imperial Japanese Army the right to expel the Qing's Huai Army from Korea."
     },
     {
       "id": "10-24-1894-a58731d5",
@@ -1359,7 +1481,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Bibhutibhushan Mukhopadhyay (24 October 1894 – 30 July 1987) was an Indian Bengali language author."
     },
     {
       "id": "10-24-1891-b5f41d70",
@@ -1380,7 +1504,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Rafael Leónidas Trujillo Molina (troo-HEE-yoh; 24 October 1891 – 30 May 1961), nicknamed \"El Jefe\" (lit. 'The Boss'), was a Dominican military officer and dictator who ruled the Dominican Republic from August 1930 until his assassination in May 1961. He was the country's 36th and 39th president, from 1930 to 1938 and from 1942 to 1952 respectively. He was also the country's first generalissimo, its de facto most powerful position at the time, from 1930 until his assassination. In that position, Trujillo ruled the country under figurehead presidents.\n\nTrujillo's 31-year rule, known as the Age of Trujillo (Spanish: El Trujillato or La Era de Trujillo), was one of the longest for a non-royal leader in the world, and centered around a personality cult of the ruling family. It was also one of the most brutal; Trujillo's security forces, including the infamous SIM, were responsible for many murders. Estimates for the number of deaths in the Dominican Republic under Trujillo's regime range from 25,000 deaths and disappearances to over 50,000 deaths. In 1937, 17,000 to 35,000 Haitians were killed by the Dominican Army under Trujillo's orders in the infamous Parsley massacre, which continues to affect Dominican-Haitian relations."
     },
     {
       "id": "10-24-1889-427bfd9b",
@@ -1401,7 +1527,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Sir Henry Parkes, (27 May 1815 – 27 April 1896) was a colonial Australian politician and the longest-serving non-consecutive premier of the Colony of New South Wales, the present-day state of New South Wales in the Commonwealth of Australia. He has been referred to as the \"Father of Federation\" due to his early promotion for the federation of the six colonies of Australia, as an early critic of British convict transportation and as a proponent for the expansion of the Australian continental rail network.\n\nParkes delivered his famous Tenterfield Oration in 1889, which yielded a federal conference in 1890 and a Constitutional Convention in 1891, the first of a series of meetings that led to the federation of Australia. He died in 1896, five years before this process was completed. He was described during his lifetime by The Times as \"the most commanding figure in Australian politics\". Alfred Deakin described Sir Henry Parkes as having flaws but nonetheless being \"a large-brained self-educated Titan whose natural field was found in Parliament\"."
     },
     {
       "id": "10-24-1887-1c51e612",
@@ -1422,7 +1550,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Victoria Eugenie of Battenberg (Victoria Eugenie Julia Ena; 24 October 1887 – 15 April 1969), commonly known as Ena, was Queen of Spain as the wife of King Alfonso XIII from their marriage on 31 May 1906 until 14 April 1931, when the Second Spanish Republic was proclaimed.\n\nA princess of the Grand Duchy of Hesse by birth, she was a member of the Battenberg family, a morganatic branch of the House of Hesse-Darmstadt. She was the youngest granddaughter of Queen Victoria and Prince Albert of Saxe-Coburg and Gotha.\n\nUnlike most members of the Battenberg family, who bore the lower ranking style of Serene Highness, Victoria Eugenie was born with the style of Highness, by virtue of a royal warrant issued by Queen Victoria in 1886. Prior to her marriage, she was elevated to the style of Royal Highness by her uncle, King Edward VII."
     },
     {
       "id": "10-24-1886-ac9726dc",
@@ -1443,7 +1573,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "The Normanton incident (ノルマントン号事件, Norumanton-gō jiken) was a series of events surrounding the sinking of the British merchantman Normanton of the coast of Japan's Wakayama Prefecture on 24 October 1886. Normanton, which had a mixed crew of Europeans and Asians along with 25 Japanese passengers onboard, was sailing from Yokohama to Kobe when it ran aground in bad weather and began sinking. The ship's British captain, John William Drake, escaped in Normanton's lifeboats along with his European crew members. None of the Asian crew or Japanese passengers survived the sinking, and three European sailors died of hypothermia while making their way back to the shore.\n\nAs under existing Anglo-Japanese treaties Drake and his crew were subject to extraterritoriality, they were tried by the British consular court in Kobe, which fully exonerated them of wrongdoing. Public uproar in Japan led to the case to be tried by the British Court for Japan, which found Drake guilty of criminal negligence and sentenced him to three months of imprisonment. The incident led to an increase in anti-British and anti-Western sentiment in Japan, along with an uptick in support among the Japanese public for the renegotiation of the unequal treaties, especially with regard to clauses in those treaties pertaining to extraterritoriality."
     },
     {
       "id": "10-24-1876-23363342",
@@ -1464,7 +1596,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "The Shinpūren rebellion (神風連の乱, Shinpūren no ran / Jinpūren no ran) was an uprising against the Meiji government of Japan that occurred in Kumamoto on 24 October 1876.\n\nThe Keishintō (敬神党), an extremist Shinto organization of former samurai of the Kumamoto Domain, were extremely opposed to the Westernization of Japan and loss of their class privileges after the Meiji Restoration. The Keishintō under the leadership of Otaguro Tomoo launched a surprise attack against the Imperial Japanese Army and Meiji government in Kumamoto, killing dozens of soldiers and Kumamoto Prefecture officials. The Keishintō were defeated by the army the following morning, with most surviving rebels killing themselves by committing seppuku or being arrested and executed by Meiji authorities.\n\nThe Shinpūren rebellion was one of a number of \"shizoku uprisings\" which took place in Kyūshū and western Honshu during the early Meiji period."
     },
     {
       "id": "10-24-1860-8a500276",
@@ -1485,7 +1619,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "The Convention of Peking or First Convention of Peking was an agreement consisting of three distinct unequal treaties concluded between the Qing dynasty of China and Great Britain, France, and the Russian Empire in 1860."
     },
     {
       "id": "10-24-1857-3f7f48dc",
@@ -1501,7 +1637,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Sheffield Football Club is an English football club, currently based in Dronfield, Derbyshire. They compete in the United Counties League Premier Division North, at the ninth level of the English football pyramid. Founded in October 1857, the club is considered by FIFA as the oldest existing independent club still playing football in the world.\n\nSheffield F.C. initially played games amongst each other under the Sheffield Rules and did not officially adopt the new FA rules until 1878.\n\nThe club competes in the Rules derby with near neighbours Hallam. In 2004, they were given the FIFA Order of Merit, an award given to only one other club; Real Madrid. In 2007 they were inducted into the English Football Hall of Fame, to commemorate their 150th anniversary."
     },
     {
       "id": "10-24-1855-70b164ba",
@@ -1522,7 +1660,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "James Schoolcraft Sherman (October 24, 1855 – October 30, 1912) was the 27th vice president of the United States, serving from 1909 until his death in 1912, under President William Howard Taft. A member of the Republican Party, Sherman was previously a United States representative from New York from 1887 to 1891 and 1893 to 1909. He was a member of the interrelated Baldwin, Hoar, and Sherman families, prominent lawyers and politicians of New England and New York.\n\nKnown to his colleagues as \"Sunny Jim\", Sherman was recognized for his knowledge of parliamentary procedure. He was the first vice president to fly in an airplane (1911), and also the first to throw out the ceremonial first pitch at a baseball game. Sherman was the seventh and most recent vice president to have died in office."
     },
     {
       "id": "10-24-1854-86ff14ec",
@@ -1543,7 +1683,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Hendrik Willem Bakhuis Roozeboom (October 24, 1854 – February 8, 1907) was a Dutch chemist who studied phase behaviour in physical chemistry."
     },
     {
       "id": "10-24-1852-2368a4af",
@@ -1564,7 +1706,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Daniel Webster (January 18, 1782 – October 24, 1852) was an American lawyer, statesman, and diplomat who represented New Hampshire and Massachusetts in the U.S. Congress and served as the 14th and 19th U.S. secretary of state under presidents William Henry Harrison, John Tyler, and Millard Fillmore. Webster was one of the most prominent American lawyers of the 19th century, arguing over 200 cases before the United States Supreme Court in his career. During his life, Webster was a member of the Federalist Party, the National Republican Party, and the Whig Party. He was one of the Great Triumvirate along with Henry Clay and John C. Calhoun.\n\nBorn in Salisbury, New Hampshire, in 1782, Webster established a successful legal practice in Portsmouth, New Hampshire, after graduating from Dartmouth College and serving a legal apprenticeship. A prominent opponent of the War of 1812, he won election to the United States House of Representatives, where he served as a leader of the Federalist Party. Webster left office after two terms and moved to Boston, Massachusetts. He became a leading attorney before the U.S. Supreme Court, winning cases such as Dartmouth College v. Woodward, McCulloch v. Maryland, and Gibbons v. Ogden.\n\nWebster returned to Congress in 1823 and became a key supporter of President John Quincy Adams."
     },
     {
       "id": "10-24-1851-778adeaa",
@@ -1585,7 +1729,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Umbriel is the third-largest moon of Uranus. It was discovered on October 24, 1851, by William Lassell at the same time as neighboring moon Ariel. It was named after a character in Alexander Pope's 1712 poem The Rape of the Lock. Umbriel consists mainly of ice with a substantial fraction of rock, and may be differentiated into a rocky core and an icy mantle. The surface is the darkest among Uranian moons and appears to have been shaped primarily by impacts; however, the presence of canyons suggests early internal processes. The moon may have undergone an early endogenically driven resurfacing event that obliterated its older surface.\n\nCovered by numerous impact craters reaching 210 km (130 mi) in diameter, Umbriel is the second-most heavily cratered satellite of Uranus after Oberon. The most prominent surface feature is a ring of bright material on the floor of Wunda crater. This moon, like all regular moons of Uranus, probably formed from an accretion disk that surrounded the planet just after its formation. Umbriel has been studied up close only once, by the spacecraft Voyager 2 in January 1986. It took several images of Umbriel, which allowed mapping of about 40% of the moon's surface."
     },
     {
       "id": "10-24-1821-f22b4489",
@@ -1606,7 +1752,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Elias Boudinot (May 2, 1740 – October 24, 1821) was an American Founding Father, lawyer, statesman, and early abolitionist and women's rights advocate. During the Revolutionary War, Boudinot was an intelligence officer and prisoner-of-war commissary under general George Washington, working to improve conditions for prisoners on both the American and British sides. In 1779, he was elected to the Continental Congress and then to its successor, the Congress of the Confederation, serving as President of Congress in 1782–1783, the final years of the war.\n\nAfter being elected to the first, second, and third U.S. Congresses, where he served from 1789 to 1795, Boudinot was appointed director of the United States Mint by president Washington and held the position through 1805 under the presidencies of John Adams and Thomas Jefferson. An advocate for women's rights, he led a Federalist campaign in New Jersey during the early 1790s to encourage women to become active in politics. Boudinot, a devout Presbyterian, spoke out frequently against slavery, both as a member of Congress and as a private citizen. In 1816, he helped found the American Bible Society and served as its first president for five years. Boudinot was also a member of the board of trustees of Princeton College from 1772 to 1821, the year of his death."
     },
     {
       "id": "10-24-1813-edd77faf",
@@ -1627,7 +1775,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "The Treaty of Gulistan (also spelled Golestan: Russian: Гюлистанский договор, romanized: Gyulistanskiy dogovor; Persian: عهدنامه گلستان, romanized: Ahdnāme-ye Golestān) was a peace treaty concluded between the Russian Empire and Qajar Iran on 24 October 1813 in the village of Gulistan (now in the Goranboy District of Azerbaijan) as a result of the first full-scale Russo-Persian War (1804 to 1813). The peace negotiations were precipitated by the successful storming of Lankaran by General Pyotr Kotlyarevsky on 1 January 1813. It was the first of a series of treaties (the last being the Akhal Treaty) signed between Qajar Iran and Imperial Russia that forced Persia to cede the territories that formerly were part of Iran.\n\nThe treaty confirmed the ceding and inclusion of what is now Dagestan, eastern Georgia, most of the Republic of Azerbaijan, and parts of northern Armenia from Iran into the Russian Empire.\n\nThe text was prepared by the British diplomat Sir Gore Ouseley, who served as a mediator and wielded a significant degree of influence in the Persian court. It was signed by Nikolai Rtischev for Russia and Mirza Abolhassan Khan Ilchi for Persia."
     },
     {
       "id": "10-24-1811-98b0ce90",
@@ -1648,7 +1798,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Georg August Wallin (Finnish: Yrjö Aukusti Wallin), also known as Abd al-Wali (Arabic: عبد الولي; 24 October 1811 – 23 October 1852), was a Finland Swede orientalist, explorer and professor at the University of Helsinki, remembered for his journeys across the Arabian Peninsula in the 1840s. He was the first Western scholar to study spoken Arabic systematically, the first European to record Bedouin poetry and dialects in the field, and among the first Europeans to reach several locations in northern Arabia. Internationally he has been ranked among the most capable European explorers of Arabia, and was awarded the gold medal of the Royal Geographical Society in 1851."
     },
     {
       "id": "10-24-1799-f9280f31",
@@ -1669,7 +1821,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Carl Ditters von Dittersdorf (2 November 1739 – 24 October 1799) was an Austrian composer and violinist. He was a friend of both Haydn and Mozart. His best-known works include the German singspiel Doktor und Apotheker and a number of programmatic symphonies based on Ovid's Metamorphoses."
     },
     {
       "id": "10-24-1798-b4640918",
@@ -1690,7 +1844,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Massimo Taparelli, Marquess of Azeglio (24 October 1798 – 15 January 1866), commonly called Massimo d'Azeglio, was a Piedmontese-Italian statesman, novelist, and painter. He was Prime Minister of Sardinia for almost three years until succeeded by his rival Camillo Benso, Count of Cavour. A moderate liberal and member of the Moderate Party associated with the Historical Right, d'Azeglio hoped for a federal union between Italian states.\n\nAs Prime Minister, d'Azeglio consolidated the parliamentary system, getting the young King Victor Emmanuel II to accept his constitutional status, and worked hard for a peace treaty with Austria. Although himself a Roman Catholic, he introduced freedom of worship, supported public education, and sought to reduce the power of the clergy in local political affairs. As a senator, following the annexation of the United Provinces of Central Italy, d'Azeglio attempted to solve the Roman Question through reconciliation between the Vatican and the new Italian Kingdom. His brother was Luigi Taparelli – Jesuit priest."
     },
     {
       "id": "10-24-1675-b3c007c4",
@@ -1711,7 +1867,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Field Marshal Richard Temple, 1st Viscount Cobham, (24 October 1675 – 14 September 1749) was a British army officer and Whig politician. After serving as a junior officer under William III during the Williamite War in Ireland and Nine Years' War, Temple fought under John Churchill, 1st Duke of Marlborough during the War of the Spanish Succession. During the War of the Quadruple Alliance he led a force of 4,000 troops on a raid on the Spanish coastline which captured Vigo and Pontevedra for ten days. In Parliament Temple generally supported the Whigs but fell out with Sir Robert Walpole in 1733. He was known for his ownership of and modifications to the estate at Stowe House and for serving as a political mentor to the young William Pitt."
     },
     {
       "id": "10-24-1655-d2aaa11e",
@@ -1732,7 +1890,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Pierre Gassendi (born Pierre Gassend, Latinized Petrus Gassendus; 22 January 1592 – 24 October 1655) was a French philosopher, Catholic priest, astronomer, and mathematician. While he held a church position in south-east France, he also spent much time in Paris, where he was a leader of a group of free-thinking intellectuals. He was also an active observational scientist, publishing the first data on the transit of Mercury in 1631. The lunar crater Gassendi is named after him.\n\nHe wrote numerous philosophical works, and some of the positions he worked out are considered significant, finding a way between skepticism and dogmatism. Richard Popkin indicates that Gassendi was one of the first thinkers to formulate the modern \"scientific outlook\", of moderated skepticism and empiricism. He clashed with his contemporary Descartes on the possibility of certain knowledge. His best known intellectual project attempted to reconcile Epicurean atomism with Christianity."
     },
     {
       "id": "10-24-1648-a6008f30",
@@ -1753,7 +1913,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Peace of Westphalia is the collective name for two peace treaties signed in October 1648 in the Westphalian cities of Osnabrück and Münster. They ended the Thirty Years' War (1618–1648) and brought peace to the Holy Roman Empire, closing a calamitous period of European history that killed between 4.5 and 8 million people. Ferdinand III, Holy Roman Emperor, the kingdoms of France and Sweden, and their respective allies among the princes of the Holy Roman Empire, participated in the treaties.\n\nThe negotiation process was lengthy and complex. Talks took place in two cities because each side wanted to meet on territory under its own control. A total of 109 delegations arrived to represent the belligerent states, but not all delegations were present at the same time. Two treaties were signed to end the war in the Empire: the Treaty of Münster and the Treaty of Osnabrück. These treaties ended the Thirty Years' War in the Holy Roman Empire, with the Habsburgs (rulers of Austria and Spain) and their Catholic allies on one side, battling the Protestant powers (Sweden and certain Holy Roman principalities) allied with France (though Catholic, strongly anti-Habsburg under King Louis XIV)."
     },
     {
       "id": "10-24-1642-ee31d476",
@@ -1774,7 +1936,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "Robert Bertie, 1st Earl of Lindsey (16 December 1582 – 24 October 1642) was an English military officer and courtier."
     },
     {
       "id": "10-24-1641-333d3f6b",
@@ -1795,7 +1959,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Sir Phelim Roe O'Neill of Kinard (Irish: Sir Féilim Rua Ó Néill na Ceann Ard; 1604–1653) was an Irish politician and soldier who started the Irish rebellion in Ulster on 23 October 1641. He joined the Irish Catholic Confederation in 1642 and fought in the Wars of the Three Kingdoms under his cousin, Owen Roe O'Neill, in the Confederate Ulster Army. After the Cromwellian conquest of Ireland O’Neill went into hiding but was captured, tried and executed in 1653."
     },
     {
       "id": "10-24-1596-27a56a16",
@@ -1816,7 +1982,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "The Second Spanish Armada also known as the Spanish Armada of 1596 was a naval operation that took place during the Anglo–Spanish War. Another invasion of England or Ireland was attempted in the autumn of 1596 by King Philip II of Spain. In an attempt at revenge for the English sack of Cádiz in 1596, Philip immediately ordered a counter strike in the hope of assisting the Irish rebels in rebellion against the English crown. The strategy was to open a new front in the war, forcing English troops away from France and the Netherlands, where they were also fighting.\n\nThe Armada under the command of the Adelantado, Martín de Padilla was gathered at Lisbon, Vigo and Seville and set off in October. Before it had left Spanish waters, storms struck the fleet off Cape Finisterre. The storms shattered the Armada causing much damage and forcing the ships to return to their home ports. Nearly 5,000 men died either from the storm or disease and 38 ships were lost, which was enough for a long-term postponement of the Irish enterprise. The material and financial losses added to the bankruptcy of the Spanish kingdom, during the autumn of 1596."
     },
     {
       "id": "10-24-1590-3f710f8e",
@@ -1832,7 +2000,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "John White (c. 1539–c. 1606) was an English colonial governor, explorer, artist, and cartographer. White was among those who sailed with Richard Grenville in the first attempt to colonise Roanoke Island in 1585, acting as artist and mapmaker to the expedition. He would most famously briefly serve as the governor of the second attempt to found Roanoke Colony on the same island in 1587 and discover the colonists had mysteriously vanished.\n\nDuring his time at Roanoke Island, he made several watercolour sketches of the surrounding landscape and the native Algonquian peoples. These works are significant as they are the most informative illustrations of a Native American society of the Eastern seaboard; all of the surviving original watercolours are now preserved in the print room of the British Museum.\n\nIn 1587, White became governor of Sir Walter Raleigh's failed attempt at a permanent settlement on Roanoke Island, known to history as the \"Lost Colony\". This was the earliest effort to establish a permanent English colony in the New World. White's granddaughter Virginia Dare was the first English child born in North America. In late 1587, White returned to England for supplies. The return expedition was delayed due to various reasons, including the Spanish Armada. Governor White finally returned to Roanoke Island in August 1590, but found the colony had been long deserted."
     },
     {
       "id": "10-24-1572-f02b46a1",
@@ -1853,7 +2023,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Edward Stanley, 3rd Earl of Derby (c. 10 May 1509– 24 October 1572) was an English nobleman and politician. He succeeded his father as Lord of Mann until his death, and then was succeeded by his son."
     },
     {
       "id": "10-24-1378-bd1ef5ec",
@@ -1874,7 +2046,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "David Stewart (24 October 1378 - c. 26 March 1402) was the eldest son of Robert III of Scotland and his wife, Annabella Drummond. The heir apparent to the Scottish throne from 1390 until his death, David held the titles of Prince of Scotland, Duke of Rothesay, and Earl of Carrick. David was named by a general council to rule Scotland as regent, on behalf of his infirm and politically ineffective father, in 1399. He was responsible for the defense of Scotland during the English invasion in 1400. After coming into conflict with his uncle, Robert Stewart, Duke of Albany, David was arrested and removed from power in late 1401. He died in mysterious circumstances at Falkland Palace shortly afterwards. David's younger brother, James, eventually succeeded their father as King of Scots."
     },
     {
       "id": "10-24-1360-9e2e8ddf",
@@ -1895,7 +2069,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "The Treaty of Brétigny was a treaty, drafted on 8 May 1360 and ratified on 24 October 1360, between Kings Edward III of England and John II of France. In retrospect, it is seen as having marked the end of the first phase of the Hundred Years' War (1337–1453).\n\nIt was signed at Brétigny, a village near Chartres, and was later ratified as the Treaty of Calais on 24 October 1360."
     },
     {
       "id": "10-24-1260-4b01f3fb",
@@ -1916,7 +2092,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Ilkhanate or Il-khanate was a Mongol khanate founded in the southwestern territories of the Mongol Empire. It was ruled by the Il-Khans or Ilkhanids (Persian: ایلخانان, romanized: Īlkhānān), and was known to the Mongols as Hülegü Ulus (lit. 'people / state of Hülegü'). The Ilkhanid realm was officially known as the Land of Iran (Irānzamin) or simply Iran. It was established after Hülegü, the son of Tolui and grandson of Genghis Khan, inherited the West Asian and Central Asian part of the Mongol Empire after his brother Möngke Khan died in 1259.\n\nThe Ilkhanate's core territory was situated in what are now the countries of Iran, Azerbaijan, and Turkey. At its greatest extent, the Ilkhanate also included parts of modern Iraq, Syria, Armenia, Georgia, Afghanistan, Turkmenistan, Pakistan, Tajikistan, and Dagestan (Russia). Later Ilkhanid rulers, beginning with Ghazan in 1295, converted to Islam. In the 1330s, the Ilkhanate was ravaged by the Black Death. The last ilkhan, Abu Sa'id Bahadur Khan, died in 1335, after which the Ilkhanate disintegrated.\n\nThe State of the Ilkhanate was known as the Ulus of Hülegü to the Mongols during that time, as their territory was derived from one of uluses allocated to Genghis (Chinggis) Khan's descendants."
     },
     {
       "id": "10-24-69-7fc8ab69",
@@ -1937,7 +2115,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "AD 69 (LXIX) was a common year starting on Sunday of the Julian calendar. In the Roman Empire, it was known as the Year of the consulship of Galba and Vinius (or, less frequently, year 822 Ab urbe condita). The denomination AD 69 for this year has been used since the early medieval period, when the Anno Domini calendar era became the prevalent method in Europe for naming years."
     },
     {
       "id": "10-24-0-855b2bd5",
@@ -1957,7 +2137,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Anthony Mary Claret, (born Antoni Maria Claret i Clarà; Spanish: Antonio María Claret y Clarà; 23 December 1807 – 24 October 1870) was a Spanish Catholic prelate and missionary who served as Archbishop of Santiago de Cuba and was the confessor of Queen Isabella II. He founded the congregation of Missionary Sons of the Immaculate Heart of Mary, commonly called the Claretians.\n\nIn addition to the Claretians, which in the early 21st century had over 450 houses and 3100 members, with missions in five continents, Claret founded or drew up the rules of several communities of religious sisters. Claret is the patron saint of weavers."
     },
     {
       "id": "10-24-0-b8ee3b02",
@@ -1977,7 +2159,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Arethas or Aretas (Arabic: الحارث بن كعب, romanized: al-Ḥārith ibn Kaʿb, born c. 5th century AD - died c. 523 AD), also known as Ḥārith ibn Kaʿb, was the leader of the Miaphysite Christian community of Najran in the early 6th century; he was killed during the persecution of Christians by the king of Yemen, Dhu Nuwas, in 523. News of this tragic story among the rest of the Christian persecutions quickly spread the surrounding areas until it reached the ears of Emperor Justin I of the Byzantine Empire and the Christian Kingdom of Aksum in Ethiopia, who sent in troops to depose Dhu Nuwas and end the persecution in Siege of Najran (523–525).\n\nHe is known from the Martyrdom of Arethas which exists in two recensions: the earlier and more authentic, which was found by Michel Le Quien (Oriens Christianus, ii. 428) and was subsequently dated as no later than the 7th century; the later, revised by Simeon Metaphrastes, dates from the 10th century. The Ge'ez and Arabic versions of the text were translated into French in 2006 and the Greek version in 2007.\n\nHe is believed to be the progenitor of the Banu al-Harith tribe."
     },
     {
       "id": "10-24-0-d406cb8e",
@@ -1997,7 +2181,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "10-24-0-5f21a830",
@@ -2017,7 +2203,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Eberigisil (died before 593) was Bishop of Cologne, being the fifth well-attested bishop, and the first with a Frankish name. Evergislu's tenure was marked by the unrest brought about by the migration of peoples, which dominated both city and country. Evergislus tried to build up religious life and ecclesiastical peace."
     },
     {
       "id": "10-24-0-9409b879",
@@ -2037,7 +2225,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Luigi Guanella (19 December 1842 – 24 October 1915) was an Italian Catholic priest who founded several religious communities. He was beatified on 25 October 1964 by Pope Paul VI and was canonized on 23 October 2011 in a celebration that Pope Benedict XVI celebrated in Saint Peter's Square."
     },
     {
       "id": "10-24-0-c41f3218",
@@ -2057,7 +2247,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Magloire, better known as Saint Magloire of Dol, is a Breton saint. Little reliable information is known of Magloire as the earliest written sources appeared three centuries after his death. These sources claim that he was a monk from Wales who became the Bishop of Dol-de-Bretagne in Brittany during the 6th century, and ended his life on the island of Sark, where he was abbot of a monastery."
     },
     {
       "id": "10-24-0-87cb7bf0",
@@ -2077,7 +2269,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Proclus of Constantinople (Greek: Πρόκλος; c. 390 – 24 July 446) was the Archbishop of Constantinople from 434 until his death. Renowned for his homiletic abilities, Proclus played a central role in the Nestorian controversy. His contributions to the theology of the developing cult of the Virgin Mary place him among the early and foremost Marian theologians. He is venerated as a saint in the Catholic Church, the Eastern Catholic Churches, the Eastern Orthodox Church, and Oriental Orthodoxy."
     },
     {
       "id": "10-24-0-11a3d0a5",
@@ -2092,7 +2286,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Food Day in the United States is celebrated annually on October 24 and often throughout the month. The celebration was started in 1975 by the Center for Science in the Public Interest (CSPI) in an attempt to create an event similar to Earth Day. Food Day in the U.S. was created to raise awareness about the increasing industrialization of American agriculture, rising food prices, hunger, and the American diet and health crisis. Food Day in the U.S. only lasted until 1977, until 2011, when CSPI revived the National Food Day campaign. The Food Day initiative is now run by FoodDay.org within CSPI.\n\nFood Day is still focused on raising awareness and changing behaviors related to food in the U.S. Issues of concern include: nutrition education, food rescue, sustainable agriculture, hunger, farm animal welfare, and farm and food service worker rights. Food Day in the U.S. is typically celebrated by nationwide and local events to educate people about the food system and/or to gain support for policies that event hosts deem to be improvements for the current food system, such as improved nutrition labels, funding for SNAP, and decreased use of antibiotics in food-producing animals typically in factory farms.\n\n2,300 events took place across the country during Food Day in 2011, 3,200 in 2012, and over 4,700 events in 2013."
     },
     {
       "id": "10-24-0-ef407090",
@@ -2112,7 +2308,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "International Day of Diplomats is celebrated on 24 October every year. The first International Day of Diplomats was celebrated in Brasília on 24 October 2017 by Indian diplomat Abhay K. with the participation of diplomats from Bangladesh, France, Ghana, India, Israel, Italy, Mexico, South Africa, and Turkey. Also Diplomats from Brazil, France, and European Union celebrated the 24th October in Lomé in 2017. Other diplomats from Austria, India, Brazil, Egypt, Netherlands and Zimbabwe among others took part in the celebrations of the second International Day of Diplomats. Ambassadors of the United States, European Union, African Union, India, South Korea, Algeria, Turkey, the Charge de Affaires of Russia, Egypt and diplomats of the Vatican, Switzerland among other countries celebrated the third International day of Diplomats in Antananarivo, Madagascar. Fourth International Diplomats Day was celebrated globally."
     },
     {
       "id": "10-24-0-009c503f",
@@ -2132,7 +2330,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "In 1972, the United Nations General Assembly decided to institute a World Development Information Day coinciding with United Nations Day on October 24. The General Assembly had the object of drawing the attention of world public opinion each year to development problems and the necessity of strengthening international co-operation to solve them.\n\nThe day was further recognized as the date on which the International Development Strategy for the Second Nations Development Decade was adopted in 1970.\n\nOn May 17, 1972, the UN Conference on Trade and Development (UNCTAD) proposed measures for information dissemination and for the mobilization of public opinion relative to trade and development problems. These became known as resolution 3038 (XXVII), which the UN General Assembly passed on December 19, 1972. This resolution called for introducing World Development Information Day to help draw the attention of people worldwide to development problems. A further aim of the event is to explain to the general public why it is necessary to strengthen international cooperation to find ways to solve these problems. The assembly also decided that the day should coincide with United Nations Day to stress the central role of development in the UN's work. World Development Information Day was first held on October 24, 1973, and has been held on this date each year since then."
     }
   ]
 }

@@ -25,10 +25,12 @@ jobs:
       - name: Validate data before bundling
         run: python scripts/validate_data.py --require-all
 
-      - name: Build higle-offline-bundle.zip
-        run: python scripts/export_bundle.py
+      - name: Build higle-offline-bundle.zip (extracts on the top 10 items per day) and the full variant
+        run: |
+          python scripts/export_bundle.py --top-extracts 10
+          python scripts/export_bundle.py --output higle-offline-bundle-full.zip
 
       - name: Publish release asset
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" higle-offline-bundle.zip --generate-notes --title "$GITHUB_REF_NAME"
+        run: gh release create "$GITHUB_REF_NAME" higle-offline-bundle.zip higle-offline-bundle-full.zip --generate-notes --title "$GITHUB_REF_NAME"

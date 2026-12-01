@@ -1,7 +1,7 @@
 {
   "date": "01-02",
   "display_date": "January 2",
-  "last_updated": "2026-11-24T11:20:15Z",
+  "last_updated": "2026-12-01T10:58:07Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -137,7 +137,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "On 2 January 2024, a runway collision occurred at Haneda Airport in Tokyo, Japan, involving an Airbus A350, operating as Japan Airlines Flight 516, and a De Havilland Canada Dash 8 operated by the Japan Coast Guard (JA722A). Flight 516 was a scheduled domestic passenger flight from New Chitose Airport near Sapporo, Japan, to Haneda Airport. The Coast Guard plane was scheduled to deliver relief supplies a day after the 2024 Noto earthquake.\n\nAs Japan Airlines Flight 516 was landing, it collided with the Coast Guard aircraft, immediately igniting fires that destroyed both aircraft. Five of the six crew on board the Dash 8 died in the collision, leaving only the captain alive. Everyone on board the A350 survived. Investigations have determined that Japan Airlines Flight 516 was given landing clearance, while the Coast Guard aircraft did not have permission to be on the runway.\n\nThe accident marked the first hull-loss accident involving Japan Airlines since Flight 123 in 1985, and also the first hull-loss accident of an Airbus A350 since its introduction in January 2015."
     },
     {
       "id": "01-02-2024-cc002c54",
@@ -157,7 +159,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Haneda Airport (羽田空港, Haneda Kūkō; IATA: HND, ICAO: RJTT), officially Tokyo International Airport (東京国際空港, Tōkyō kokusai Kūkō) and sometimes abbreviated to Tokyo-Haneda, is a Japanese international airport, the busier of the two serving the Greater Tokyo Area, the other being Narita International Airport (NRT). It serves as the primary domestic base of Japan's two largest airlines, Japan Airlines (Terminal 1) and All Nippon Airways (Terminal 2), as well as RegionalPlus Wings Corp. (Air Do and Solaseed Air), Skymark Airlines, and StarFlyer. It is located in Ōta, Tokyo, 15 kilometers (9.3 mi) south of Tokyo Station. The facility covers 1,522 hectares (3,761 acres) of land.\n\nHaneda previously carried the IATA airport code TYO, which is now used by airline reservation systems and travel agencies within the Greater Tokyo Area, and was the primary international airport serving Tokyo until 1978; from 1978 to 2010, Haneda handled almost all domestic flights to and from Tokyo as well as \"scheduled charter\" flights to a small number of major cities in East and Southeast Asia, while Narita handled the vast majority of international flights from further locations. In 2010, a dedicated international terminal, currently Terminal 3, was opened at Haneda in conjunction with the completion of a fourth runway, allowing long-haul flights to operate during nighttime."
     },
     {
       "id": "01-02-2022-f49f524e",
@@ -178,7 +182,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "The 2022 Kazakh unrest, also known as January Events, Bloody January, or the January Tragedy, was a series of mass protests and civil unrest that began in Kazakhstan on 2 January 2022 after a sudden sharp increase in liquefied petroleum gas prices following the lifting of a government-enforced price cap on 1 January. The protests began peacefully in the oil-producing city of Zhanaozen and quickly spread to other cities in the country, especially the nation's largest city, Almaty, which saw its demonstrations turn into violent riots, fueled by rising dissatisfaction with the government and widespread poverty. During the week-long violent unrest and crackdowns, 227 people were killed and over 9,900 were arrested, according to Kazakh officials.\n\nGrowing discontent with the government and former president Nursultan Nazarbayev, who remained the chairman of the Security Council of Kazakhstan, also influenced larger demonstrations. According to the government's version of events, organised criminal groups hijacked peaceful protests as an attempt at a coup d’état. Kazakhstan's Prosecutor General Berik Asylov stated in January 2023 that suspected organisers of the disturbances included high-ranking officials and members of organised crime groups. As there were no unified opposition groups against the Kazakh government, the unrest appeared to be assembled directly by citizens."
     },
     {
       "id": "01-02-2018-4333a920",
@@ -199,7 +205,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Thomas Spencer Monson (August 21, 1927 – January 2, 2018) was an American religious leader, author, and the 16th president of the Church of Jesus Christ of Latter-day Saints (LDS Church). As president, he was considered by adherents of the religion to be a prophet, seer, and revelator. Monson's early career was as a manager at the Deseret News, a Utah newspaper owned by the LDS Church. He spent most of his life engaged in various church leadership positions and public service.\n\nMonson was ordained an LDS apostle at age 36, served in the First Presidency under three church presidents, and was the President of the Quorum of the Twelve Apostles from March 12, 1995, until he became President of the Church on February 3, 2008. He succeeded Gordon B. Hinckley as church president.\n\nMonson received four honorary doctorate degrees, as well as Scouting America's Silver Buffalo and the World Organization of the Scout Movement's Bronze Wolf—the highest awards in each organization. He was a member of the National Executive Board of Scouting America, the organization's governing body."
     },
     {
       "id": "01-02-2016-c49b6894",
@@ -214,7 +222,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Ayatollah Sheikh Nimr Baqir al-Nimr (21 June 1959 – 2 January 2016), commonly referred to as Sheikh Nimr, was a Saudi Shia sheikh from Al-Awamiyah in Saudi Arabia's Eastern Province. His arrest and execution were widely condemned by various governments and human rights organizations.\n\nHe was popular among youth and critical of the Saudi Arabian government, advocating for free elections in Saudi Arabia. In 2006, al-Nimr was arrested by Saudi authorities, during which he claimed to have been beaten by the Mabahith, a Saudi secret police agency. In 2009, he criticized Saudi authorities and suggested that if the rights of Saudi Shia were not respected, the Eastern Province should secede. In response, Saudi authorities arrested al-Nimr along with 35 others. During the 2011–12 Saudi Arabian protests, al-Nimr urged protestors to resist police bullets with \"the roar of the word\" rather than violence. The Guardian described al-Nimr as having \"taken the lead in [the] uprising.\"\n\nOn 8 July 2012, Saudi police shot al-Nimr in the leg and arrested him in what police described as an \"exchange of gunfire.\" During the protests against al-Nimr's arrest, police fired into a crowd of thousands, killing two men, Akbar al-Shakhouri and Mohamed al-Felfel. Following his arrest, al-Nimr began a hunger strike and was allegedly tortured."
     },
     {
       "id": "01-02-2016-b1a94bc9",
@@ -230,7 +240,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Gisela Raquel Mota Ocampo (13 March 1982 – 2 January 2016) was the assassinated first female mayor of Temixco, in the Mexican state of Morelos. Affiliated with the PRD, she won the mayoral elections in June 2015. She took office on 1 January 2016 but was killed the following day. Mota Ocampo had also served as plurinominal deputy in the LXII Legislature of the Mexican Congress, representing Morelos."
     },
     {
       "id": "01-02-2013-703da18b",
@@ -251,7 +263,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Gerda Hedwig Lerner (née Kronstein; April 30, 1920 – January 2, 2013) was an Austrian-born American historian and woman's history author. In addition to her numerous scholarly publications, she wrote poetry, fiction, theatre pieces, screenplays, and an autobiography. She served as president of the Organization of American Historians from 1980 to 1981. In 1980, she was appointed Robinson Edwards Professor of History at the University of Wisconsin-Madison, where she taught until retiring in 1991.\n\nLerner was one of the founders of the academic field of women's history, known as the \"godmother of women's history.\" In 1963, while still an undergraduate at the New School for Social Research, she taught \"Great Women in American History\", which is considered to be the first regular college course on women's history offered anywhere.\n\nShe taught at Long Island University from 1965 to 1967. She played a key role in the development of women's history curricula and was involved in the development of degree programs in women's history at Sarah Lawrence College (where she taught from 1968 to 1979 and established the nation's first master's degree program in women's history) and at the University of Wisconsin-Madison, where she launched the first Ph.D. program in women's history. She also worked at Duke University and Columbia University, where she was a co-founder of the Seminar on Women."
     },
     {
       "id": "01-02-2012-a051b6e4",
@@ -272,7 +286,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Gordon Kiyoshi Hirabayashi (平林潔, Hirabayashi Kiyoshi; April 23, 1918 – January 2, 2012) was an American sociologist whose principled resistance to the Japanese American internment during World War II included a 1943 Supreme Court challenge decided under the caption Hirabayashi v. United States. His conviction was overturned in 1986. Hirabayashi posthumously received the Presidential Medal of Freedom in 2012."
     },
     {
       "id": "01-02-2012-5a42c7a5",
@@ -288,7 +304,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "William Polk Carey (May 11, 1930 – January 2, 2012) was an American philanthropist and businessman. He was the founder of W. P. Carey & Co., a corporate real estate financing firm headquartered in New York City. As a result of his donations, he is the namesake of several graduate schools, including the Johns Hopkins Carey Business School, the University of Maryland Francis King Carey School of Law, the Arizona State University W. P. Carey School of Business, and the University of Pennsylvania Carey Law School."
     },
     {
       "id": "01-02-2011-6e868cd6",
@@ -304,7 +322,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Bali Ram Bhagat (7 October 1922 – 2 January 2011) was an Indian politician and member of the Indian National Congress (INC). He has served as Member of Parliament (MP) in Lok Sabha representing Patna-cum-Shahabad from 1952 to 1957 and Shahabad (Arrah) from 1957 to 1977. Bhagat has also served as the 6th Speaker of the Lok Sabha and 13th Foreign Minister of India."
     },
     {
       "id": "01-02-2011-150424df",
@@ -320,7 +340,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Mia Bustam (4 June 1920 – 2 January 2011) was an Indonesian painter, activist, and memoirist. The daughter of a minor nobleman, Mia was educated to be a kindergarten teacher but left school after her father lost his job. In 1943, she met and married the painter S. Sudjojono, with whom she had eight children. After the couple divorced in 1959, Mia took up painting, joining the Young Artists of Indonesia as well as the communist-aligned Institute for People's Culture. Her works were well received, with her style likened to that of her former husband.\n\nDuring the tumultuous period that followed the 30 September Movement coup, which was blamed on the Communist Party of Indonesia, Mia was arrested and held without trial. Over the course of thirteen years, she was detained at a series of prisons where she faced psychological abuse. After her release in 1978, she sought to restore the reputations of herself and other former detainees. She published four memoirs, including two posthumously. Most of her paintings are lost, and in the Indonesian art canon she is recalled primarily as Sudjojono's first wife."
     },
     {
       "id": "01-02-2009-d695327b",
@@ -340,7 +362,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Sri Lankan civil war was fought from 1983 to 2009. Beginning on 23 July 1983, it was an intermittent insurgency against the government by the Liberation Tigers of Tamil Eelam (LTTE, also known as the Tamil Tigers) led by Velupillai Prabhakaran. The LTTE fought to create an independent Tamil state called Tamil Eelam in the north-east of the island in response to continuous discrimination and violent persecution against Sri Lankan Tamils by the predominantly Sinhalese government of Sri Lanka.\n\nViolent persecution erupted in the form of the 1956, 1958, 1977, 1981 and 1983 anti-Tamil pogroms, as well as the 1981 burning of the Jaffna Public Library. These were carried out by the majority Sinhalese mobs, often with state support, in the years following Sri Lanka's independence from the British Empire in 1948. Shortly after gaining independence, Sinhalese was recognised as the sole official language of the nation. After a 26-year military campaign, the Sri Lankan military defeated the Tamil Tigers in May 2009, bringing the civil war to an end.\n\nUp to 70,000 had been killed by 2007. Immediately following the end of war, on 20 May 2009, the UN estimated a total of 80,000–100,000 deaths."
     },
     {
       "id": "01-02-2007-84901e33",
@@ -361,7 +385,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Theodor \"Teddy\" Kollek (Hebrew: טדי קולק‎; 27 May 1911 – 2 January 2007) was an Israeli politician who served as the mayor of Jerusalem from 1965 to 1993."
     },
     {
       "id": "01-02-2004-6bc2b68d",
@@ -382,7 +408,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Stardust was a 385-kilogram robotic space probe launched by NASA on 7 February 1999. Its primary mission was to collect dust samples from the coma of comet Wild 2, as well as samples of cosmic dust, and return them to Earth for analysis. It was the first sample return mission of its kind. En route to Comet Wild 2, it also flew by and studied the asteroid 5535 Annefrank. The primary mission was successfully completed on 15 January 2006 when the sample return capsule returned to Earth.\n\nA mission extension, codenamed NExT, culminated in February 2011 with Stardust intercepting Comet Tempel 1, a small Solar System body previously visited by Deep Impact in 2005. Stardust ceased operations in March 2011.\n\nOn 14 August 2014, scientists announced the identification of possible interstellar dust particles from the Stardust capsule returned to Earth in 2006."
     },
     {
       "id": "01-02-2001-0e67634e",
@@ -403,7 +431,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "William Pierce Rogers (June 23, 1913 – January 2, 2001) was an American politician, diplomat, and attorney. A member of the Republican Party, he served as Attorney General in the administration of Dwight D. Eisenhower and as U.S. Secretary of State in the administration of Richard Nixon.\n\nRogers was an ally of Nixon, but National Security Advisor Henry Kissinger overshadowed Rogers and eventually succeeded him as Secretary of State in September 1973. At the time of his death in 2001, Rogers was the last surviving member of Eisenhower's cabinet."
     },
     {
       "id": "01-02-1995-518d65e4",
@@ -424,7 +454,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Mohammed Siad Barre (Somali: Maxamed Siyaad Barre; Arabic: محمد زياد بري; c. 6 October 1919 – 2 January 1995) was a Somali military officer, politician, and revolutionary who served as the third president of Somalia from 21 October 1969 to 26 January 1991.\n\nBarre, the commander of the Somali National Army, became president of Somalia after the 1969 coup d'état that overthrew the Somali Republic following the assassination of President Abdirashid Shermarke. The Supreme Revolutionary Council military junta under Barre reconstituted Somalia as a one-party Marxist–Leninist communist state, renamed the country the Somali Democratic Republic and adopted scientific socialism. Barre spoke three languages, English, Somali and Italian.\n\nBarre's early rule was characterised by attempts at widespread modernization, nationalization of banks and industry, promotion of cooperative farms, a new writing system for the Somali language, and anti-tribalism. In 1976, the Somali Revolutionary Socialist Party became the country's vanguard party. The following year Barre launched the Ogaden War against Ethiopia's Derg regime, supporting the Western Somali Liberation Front on a platform of Somali nationalism and pan-Somalism. Barre's popularity was highest during the seven months between September 1977 and March 1978 when Barre captured virtually the entirety of the Somali region."
     },
     {
       "id": "01-02-1994-edcc36be",
@@ -445,7 +477,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Dixy Lee Ray (born Marguerite Ray, September 3, 1914 – January 2, 1994) was an American academic, zoologist, scientist, and politician who served as the 17th governor of Washington from 1977 to 1981. She was the state's first female governor and was in office during the 1980 eruption of Mount St. Helens.\n\nA graduate of Mills College and Stanford University, where she earned a doctorate in biology, Ray became an associate professor at the University of Washington in 1957. She was chief scientist aboard the schooner SS Te Vega during the International Indian Ocean Expedition. Under her guidance, the nearly bankrupt Pacific Science Center was transformed from a traditional, exhibit-oriented museum to an interactive learning center, and returned to solvency.\n\nIn 1973, Ray was appointed chairman of the United States Atomic Energy Commission (AEC) by President Richard Nixon. Under her leadership, research and development were separated from safety programs, and Milton Shaw, the head of the powerful reactor development division, was removed. She was appointed Assistant Secretary of State for Oceans and International Environmental and Scientific Affairs by President Gerald Ford in 1975, but resigned six months later, complaining about lack of input into department decision making."
     },
     {
       "id": "01-02-1993-5a299b5f",
@@ -466,7 +500,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The Sri Lankan civil war was fought from 1983 to 2009. Beginning on 23 July 1983, it was an intermittent insurgency against the government by the Liberation Tigers of Tamil Eelam (LTTE, also known as the Tamil Tigers) led by Velupillai Prabhakaran. The LTTE fought to create an independent Tamil state called Tamil Eelam in the north-east of the island in response to continuous discrimination and violent persecution against Sri Lankan Tamils by the predominantly Sinhalese government of Sri Lanka.\n\nViolent persecution erupted in the form of the 1956, 1958, 1977, 1981 and 1983 anti-Tamil pogroms, as well as the 1981 burning of the Jaffna Public Library. These were carried out by the majority Sinhalese mobs, often with state support, in the years following Sri Lanka's independence from the British Empire in 1948. Shortly after gaining independence, Sinhalese was recognised as the sole official language of the nation. After a 26-year military campaign, the Sri Lankan military defeated the Tamil Tigers in May 2009, bringing the civil war to an end.\n\nUp to 70,000 had been killed by 2007. Immediately following the end of war, on 20 May 2009, the UN estimated a total of 80,000–100,000 deaths."
     },
     {
       "id": "01-02-1991-79a5c17f",
@@ -487,7 +523,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Sharon Pratt (born January 30, 1944), formerly Sharon Pratt Dixon and Sharon Pratt Kelly, is an American attorney and politician who was the mayor of the District of Columbia from 1991 to 1995, the first mayor born in the District of Columbia since Richard Wallach who took office in 1861 and the first woman in that position."
     },
     {
       "id": "01-02-1990-225ebfa8",
@@ -503,7 +541,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Evangelos Averoff-Tossizza (Greek: Ευάγγελος Αβέρωφ Τοσίτσας) (Trikala, 17 April 1910 – Athens, 2 January 1990) was a Greek politician, leader of the New Democracy party (1981–1984), member of parliament, and author."
     },
     {
       "id": "01-02-1988-595399f0",
@@ -519,7 +559,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "Condor Flugdienst Flight 3782 was an international charter flight from Stuttgart-Echterdingen Airport, West Germany to Adnan Menderes Airport, Turkey operated by a Boeing 737-200 that crashed near Seferihisar, Turkey on 2 January 1988. At the time, Condor was a subsidiary of Lufthansa."
     },
     {
       "id": "01-02-1987-8543d831",
@@ -535,7 +577,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Harekrushna Mahatab (born Harekrushna Das, 21 November 1899 – 2 January 1987) was a leader of the Indian National Congress, a notable figure in the Indian independence movement and the Chief Minister of Odisha from 1946 to 1950 and from 1956 to 1961. He was popularly known by the sobriquet \"Utkal Keshari\"."
     },
     {
       "id": "01-02-1981-e00b2102",
@@ -556,7 +600,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The United Kingdom of Great Britain and Northern Ireland, commonly known as the United Kingdom (UK) or Britain, is a country in Northwestern Europe, off the coast of the continental mainland. It comprises England, Scotland, Wales and Northern Ireland, with a population of over 69 million in 2025. The UK includes the island of Great Britain, the north-eastern part of the island of Ireland, and most of the smaller islands within the British Isles, covering 94,354 square miles (244,376 km2). It shares a land border with the Republic of Ireland and is surrounded by the Atlantic Ocean, the North Sea, the English Channel, the Celtic Sea and the Irish Sea, while maintaining sovereignty over the Crown Dependencies and the British Overseas Territories. The capital and largest city of England and the UK is London; Edinburgh, Cardiff and Belfast are the national capitals of Scotland, Wales and Northern Ireland, respectively.\n\nThe British Isles have been continuously inhabited since the Neolithic. In AD 43 the Roman conquest of Britain began. The Roman departure between 383 and 410 was followed by Anglo-Saxon settlement beginning around 450. In 1066 the Normans conquered England. During the Tudor period, arts, trade, commerce, and exploration flourished. Over the 17th century the role of the British monarchy was reduced, particularly as a result of the English Civil War."
     },
     {
       "id": "01-02-1978-8c28d33f",
@@ -577,7 +623,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "The President of Pakistan is the head of state of the Islamic Republic of Pakistan. The president is the nominal head of the executive and the federal parliament, the first citizen of the country, and the supreme commander of the Pakistan Armed Forces. Serving as the ceremonial head of the federation, the president is bound to act on advice of the prime minister and the federal cabinet. Asif Ali Zardari is the 14th and current president, having assumed the presidency on 10 March 2024.\n\nThe office of president was created upon the proclamation of the Islamic Republic on 23 March 1956. The then serving governor-general, Major General Iskander Mirza, assumed office as the first president. Following the 1958 coup d'etat, the office of prime minister was abolished, leaving the Presidency as the most powerful office in the country. This position was further strengthened when the 1962 Constitution was adopted. It turned Pakistan into a Presidential Republic, giving all executive powers to the president. In 1973, the new Constitution established Parliamentary democracy and reduced the president's role to a ceremonial one. Nevertheless, the military takeover in 1977 reversed the changes. The 8th Amendment turned Pakistan into a semi-presidential republic and in the period between 1985 and 2010, the executive power was shared by the president and prime minister."
     },
     {
       "id": "01-02-1976-b57d2b02",
@@ -597,7 +645,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "The Gale of January 1976, widely known as the \"Capella\" storm in Germany and the Ruisbroek flood in Belgium, was one in a series of extratropical cyclones and storm surges, which occurred over January 1976. The gale of 2–5 January 1976 resulted in severe wind damage across Western Europe and Central Europe, and coastal flooding around the southern North Sea coasts. At the time, this was the most severe storm of the century over the British Isles. The total fatalities reached 82 across Europe, although a figure of 100 is given by the World Meteorological Organization. Of these 24 were reported in Great Britain and 4 in Ireland. Overall losses of US$1.3 billion were incurred, with insured losses standing at US$500 million (1976)."
     },
     {
       "id": "01-02-1976-71d39d31",
@@ -618,7 +668,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "The Gale of January 1976, widely known as the \"Capella\" storm in Germany and the Ruisbroek flood in Belgium, was one in a series of extratropical cyclones and storm surges, which occurred over January 1976. The gale of 2–5 January 1976 resulted in severe wind damage across Western Europe and Central Europe, and coastal flooding around the southern North Sea coasts. At the time, this was the most severe storm of the century over the British Isles. The total fatalities reached 82 across Europe, although a figure of 100 is given by the World Meteorological Organization. Of these 24 were reported in Great Britain and 4 in Ireland. Overall losses of US$1.3 billion were incurred, with insured losses standing at US$500 million (1976)."
     },
     {
       "id": "01-02-1975-ae43f5b5",
@@ -639,7 +691,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Samastipur is a city and a Municipal Corporation in Bihar, India. It is the headquarters of the Samastipur district and comes under Darbhanga division. The Burhi Gandak River flows through the city. It is one of the five railway divisions of ECR, Hajipur. The Samastipur Junction railway station is one of the busiest stations in North Bihar after Patna and Katihar."
     },
     {
       "id": "01-02-1975-38515f7d",
@@ -660,7 +714,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Christopher John Cheney (born 2 January 1975) is an Australian rock musician, record producer, and studio owner. He is the founding mainstay guitarist, songwriter, and lead vocalist of the rockabilly band The Living End, which was formed in 1994 with schoolmate Scott Owen. Cheney wrote the group's top 20 hits on the ARIA Singles Chart: \"Second Solution\" / \"Prisoner of Society\" (1997), \"All Torn Down\" (1999), \"Pictures in the Mirror\" (2000), \"Roll On\" (2001), \"One Said to the Other\" (2003), \"What's on Your Radio\" (2005), \"Wake Up\" (2006), and \"White Noise\" (2008). In 2004, Cheney joined the supergroup The Wrights which put out a cover version of Stevie Wright's epic 11-minute track, \"Evie\" as a single. At the 2009 APRA Music Awards, Cheney won Song of the Year for writing The Living End's track, \"White Noise\"."
     },
     {
       "id": "01-02-1972-9a873353",
@@ -681,7 +737,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Rodney Joseph MacDonald (born January 2, 1972) is a Canadian politician, educator and musician who served as the 26th premier of Nova Scotia from 2006 to 2009 and as MLA for the riding of Inverness in the Nova Scotia House of Assembly from 1999 to 2009."
     },
     {
       "id": "01-02-1971-977bbfbc",
@@ -702,7 +760,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "The 1971 Ibrox disaster, also known as the Second Ibrox Disaster, was a crush among the crowd at an Old Firm football game (Rangers v Celtic), which led to 66 deaths and more than 200 injuries. It happened on 2 January 1971 on an exit stairway at Ibrox Park (now Ibrox Stadium) in Glasgow, Scotland. It was the worst football disaster in Britain until the Hillsborough disaster in Sheffield, England, in 1989.\n\nThe stadium's owner, Rangers FC, was later ruled to be at fault in a sheriff's judgement on one of the deaths. Rangers did not dispute this ruling and was sued for damages in 60 other cases brought by relatives of the dead."
     },
     {
       "id": "01-02-1967-5a8fce06",
@@ -723,7 +783,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Ronald Wilson Reagan (February 6, 1911 – June 5, 2004) was an American politician and actor who served as the 40th president of the United States from 1981 to 1989. A member of the Republican Party, he became an important figure in the American conservative movement. The period encompassing his presidency is known as the Reagan era.\n\nBorn in Tampico, Illinois, Reagan graduated from Eureka College in 1932 and was hired the next year as a sports broadcaster in Iowa. In 1937, he moved to California where he became a well-known film actor. During his acting career, Reagan was president of the Screen Actors Guild twice from 1947 to 1952 and from 1959 to 1960. In the 1950s, he hosted General Electric Theater and worked as a motivational speaker for General Electric. During the 1964 presidential election, Reagan's \"A Time for Choosing\" speech launched his rise as a leading conservative figure. After being elected governor of California in 1966, he raised state taxes, turned the state budget deficit into a surplus, and implemented crackdowns on university protests. Following his loss to Gerald Ford in the 1976 Republican Party presidential primaries, Reagan won the Republican Party's nomination and then obtained a landslide victory over President Jimmy Carter in the 1980 presidential election."
     },
     {
       "id": "01-02-1963-6ebc804b",
@@ -744,7 +806,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "01-02-1960-05fec12f",
@@ -765,7 +829,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Joseph-Mignault-Paul Sauvé (March 24, 1907 – January 2, 1960) was a Canadian lawyer, World War II veteran, and politician. He was the 17th premier of Quebec in 1959 and 1960."
     },
     {
       "id": "01-02-1959-eb9270c8",
@@ -786,7 +852,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Luna 1, also known as Mechta, E-1 No.4 and First Lunar Rover, was the first spacecraft to reach the vicinity of Earth's Moon, the first spacecraft to leave Earth's orbit, and the first to be placed in heliocentric orbit. Luna 1 was launched as part of the Soviet Luna programme in 1959.\n\nInitially intended as a Moon impactor, a malfunction in the ground-based control system caused an error in the upper stage rocket's burn time, and the spacecraft missed the Moon by 5,900 km (more than three times the Moon's radius). Nevertheless, Luna 1 became the first human-made object to reach heliocentric orbit and was dubbed \"Artificial Planet 1\" and renamed Mechta (Dream). Luna 1 was also referred to as the \"First Cosmic Ship\", in reference to its achievement of Earth escape velocity."
     },
     {
       "id": "01-02-1955-8a87ef30",
@@ -807,7 +875,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Panama, officially the Republic of Panama, is a country located at the southern end of Central America in North America, bordering South America. It is bordered by Costa Rica to the west, Colombia to the southeast, the Caribbean Sea to the north, and the Pacific Ocean to the south. Its capital and largest city is Panama City, whose metropolitan area is home to nearly half of the country's over 4 million inhabitants. Located on a narrow isthmus between two oceans, Panama is the site of the Panama Canal, a major route for maritime trade.\n\nBefore the arrival of Spanish colonists in the 16th century, Panama was inhabited by a number of different Indigenous peoples. It broke away from Spain in 1821 and joined the Republic of Gran Colombia, a union of Nueva Granada, Ecuador, and Venezuela. After Gran Colombia dissolved in 1831, Panama and Nueva Granada eventually became the Republic of Colombia. With the backing of the United States, Panama seceded from Colombia in 1903, allowing the construction of the Panama Canal to be completed by the United States Army Corps of Engineers between 1904 and 1914. The 1977 Torrijos–Carter Treaties agreed to transfer the canal from the United States to Panama on December 31, 1999. The surrounding territory was returned first, in 1979."
     },
     {
       "id": "01-02-1954-276a99d6",
@@ -823,7 +893,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "India, officially the Republic of India, is a country in South Asia. It is the world's seventh-largest country by area and its most populous. Bounded by the Indian Ocean on the south, the Arabian Sea on the southwest, and the Bay of Bengal on the southeast, it shares land borders with Pakistan to the west, China, Nepal, and Bhutan to the north, and Bangladesh and Myanmar to the east. In the Indian Ocean, India is near Sri Lanka and the Maldives.\n\nModern humans arrived on the Indian subcontinent from Africa by 55,000 years ago. Settled life emerged in the western margins of the Indus river basin 9,000 years ago, evolving into the Indus Valley Civilisation of the third millennium BCE. By 1200 BCE, an archaic form of Sanskrit, an Indo-European language, diffused into India from the northwest, its earliest hymns containing elements of what would become Hinduism. The pre-existing Dravidian and other languages were gradually superseded in India's northern plains. Across the central stretch of these plains, rapid urbanisation took place, and after 500 BCE a caste-based, hereditary form of social stratification began to solidify as Hinduism took fuller shape. During this period, Buddhism and Jainism arose, proclaiming social orders unlinked to heredity. The subsequent emergence of the loose-knit Maurya and Gupta Empires gave rise to wide-ranging cultural and scientific creativity."
     },
     {
       "id": "01-02-1953-3a4940a4",
@@ -844,7 +916,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Guccio Giovanbattista Giacinto Dario Maria Gucci (26 March 1881 – 2 January 1953) was an Italian businessman and fashion designer and founder of the fashion house Gucci."
     },
     {
       "id": "01-02-1952-68629e16",
@@ -865,7 +939,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Indulis Emsis (born 2 January 1952) is a Latvian biologist and politician. He was Prime Minister of Latvia for ten months in 2004, the first Green politician to lead a country in the history of the world. He was Speaker of the Saeima, the Latvian parliament from 2006 to 2007. Emsis' political views are described as rather conservative, unusual for members of green parties around the world."
     },
     {
       "id": "01-02-1951-dc1b8fc3",
@@ -886,7 +962,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Sir William Robert Campion, (3 July 1870 – 2 January 1951) was a British soldier, politician, and the 21st Governor of Western Australia from 1924 to 1931."
     },
     {
       "id": "01-02-1950-83159393",
@@ -907,7 +985,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "James Thomas Dooley (26 April 1877 – 2 January 1950) was an Australian political figure who served twice, briefly, as Premier of New South Wales during the early 1920s."
     },
     {
       "id": "01-02-1949-7fdd0b1e",
@@ -928,7 +1008,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "José Luis Alberto Muñoz Marín (February 18, 1898 – April 30, 1980), most commonly known as Luis Muñoz Marín, was a Puerto Rican journalist, politician, and statesman who served as the first democratically elected governor of Puerto Rico from 1949 to 1965. He previously served as the fourth president of the Senate of Puerto Rico from 1941 to 1948.\n\nFounder of the Popular Democratic Party (PPD) in 1938, Muñoz Marín promoted the industrialization of the archipelago and island in continued association with the United States, prioritizing economic development over independence. He is regarded as the architect of the Commonwealth of Puerto Rico (Spanish: Estado Libre Asociado de Puerto Rico, lit. 'Free Associated State of Puerto Rico'), the current political status of Puerto Rico as an unincorporated territory under the sovereign jurisdiction of the United States with local constitutional self-government since 1952.\n\nServing as governor for 16 consecutive years from 1949 to 1965, Muñoz Marín spearheaded an administration that engineered profound economic, political, and social reforms, leading to accomplishments that were internationally lauded by many politicians, statesmen, political scientists, and economists of the period."
     },
     {
       "id": "01-02-1949-054be3fd",
@@ -944,7 +1026,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Iris Marion Young (2 January 1949 – 1 August 2006) was an American political theorist and socialist feminist who focused on the nature of justice and social difference. She served as Professor of Political Science at the University of Chicago and was affiliated with the Center for Gender Studies and the Human Rights program there. Her research covered contemporary political theory, feminist social theory, and normative analysis of public policy. She believed in the importance of political activism and encouraged her students to involve themselves in their communities."
     },
     {
       "id": "01-02-1944-68e74d91",
@@ -964,7 +1048,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "01-02-1944-aa452dcb",
@@ -985,7 +1071,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Norodom Ranariddh (Khmer: នរោត្តម រណឫទ្ធិ) was a Cambodian politician and law academic. He was the second son of King Norodom Sihanouk of Cambodia and a half-brother of King Norodom Sihamoni. Ranariddh was the president of FUNCINPEC, a Cambodian royalist party. He was also the first Prime Minister of Cambodia following the restoration of the monarchy, serving between 1993 and 1997, and subsequently as the President of the National Assembly between 1998 and 2006.\n\nRanariddh was a graduate of the University of Provence and started his career as a law researcher and lecturer in France. In 1983, he joined FUNCINPEC and in 1986 became the chief of staff and commander-in-chief of Armée nationale sihanoukiste. Ranariddh became Secretary-General of FUNCINPEC in 1989, and its president in 1992. When FUNCINPEC won the 1993 Cambodian general election, it formed a coalition government with the Cambodian People's Party (CPP), which was jointly headed by two concurrently serving prime ministers. Ranariddh became the First Prime Minister of Cambodia while Hun Sen, who was from the CPP, became the Second Prime Minister. As the First Prime Minister, Ranariddh promoted business interests in Cambodia to leaders from regional countries and established the Cambodian Development Council (CDC)."
     },
     {
       "id": "01-02-1942-236408f6",
@@ -1006,7 +1094,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Federal Bureau of Investigation (FBI) is the domestic intelligence and security service of the United States and its principal federal law enforcement agency. An agency of the United States Department of Justice, the FBI is a member of the U.S. Intelligence Community and reports to both the attorney general and the director of national intelligence. A leading American counterterrorism, counterintelligence, and criminal investigative organization, the FBI has jurisdiction over violations of more than 200 categories of federal crimes. The FBI maintains a list of its top 10 most wanted fugitives.\n\nAlthough many of the FBI's functions are unique, its activities in support of national security are comparable to those of the British MI5 and NCA and the Russian FSB. Unlike the Central Intelligence Agency (CIA), which has no law enforcement authority and is focused on intelligence collection abroad, the FBI is primarily a domestic agency, maintaining 56 field offices in major cities throughout the United States, and more than 400 resident agencies in smaller cities and areas across the nation. At an FBI field office, a senior-level FBI officer concurrently serves as the representative of the director of national intelligence."
     },
     {
       "id": "01-02-1942-c71ac3a3",
@@ -1027,7 +1117,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Manila, officially the City of Manila, is the capital and second-most populous city of the Philippines after Quezon City. According to the 2024 census, it has a population of 1,902,590 people. Located on the eastern shore of Manila Bay on the island of Luzon, it is classified as a highly urbanized city. With 44,935 inhabitants per square kilometer (116,380/sq mi), Manila is one of the world's most densely populated cities proper.\n\nBy 1258, a Tagalog-fortified polity called Maynila existed on the site of modern Manila. On June 24, 1571, after the defeat of the polity's last indigenous ruler, Rajah Sulayman, in the Battle of Bangkusay, Spanish conquistador Miguel López de Legazpi began constructing the walled fortification of Intramuros on the ruins of an older settlement from whose name the Spanish and English name Manila derives. Manila was used as the capital of the captaincy general of the Spanish East Indies, which included the Marianas, Guam, and other islands, and was controlled and administered for the Spanish crown by Mexico City in the Viceroyalty of New Spain. Manila is considered to be part of the world's original set of global cities because its commercial networks were the first to extend across the Pacific Ocean and connect Asia with the Spanish Americas through the galleon trade."
     },
     {
       "id": "01-02-1942-197e69bf",
@@ -1048,7 +1140,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "John Dennis Hastert (January 2, 1942 – October 3, 2026) was an American former politician and criminal. He served as the 51st speaker of the United States House of Representatives from 1999 to 2007. A member of the Republican Party, he represented Illinois's 14th congressional district from 1987 to 2007. Hastert was the sixth longest-serving House speaker in history and the longest-serving Republican House speaker. In 2016, he was sentenced to 15 months in prison for financial offenses related to the sexual abuse of teenage boys.\n\nFrom 1965 to 1981, Hastert was a high school teacher and wrestling coach at Yorkville High School in Yorkville, Illinois. He lost a 1980 bid for the Illinois House of Representatives but ran again and won a seat in 1981. He was first elected to the United States House of Representatives in 1986 and was re-elected every two years until he retired in 2007. Hastert rose through the Republican ranks in the House, becoming chief deputy whip in 1995 and speaker in 1999. As Speaker of the House, Hastert supported the George W. Bush administration's foreign and domestic policies. After Democrats took control of the House in 2007 following the 2006 elections, Hastert declined to seek the position of minority leader, resigned his House seat, and became a lobbyist at the firm of Dickstein Shapiro."
     },
     {
       "id": "01-02-1941-fa7fcaa3",
@@ -1069,7 +1163,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "01-02-1940-a54f7274",
@@ -1090,7 +1186,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Saud bin Faisal Al Saud (Arabic: سعود بن فيصل آل سعود, romanized: Suʿūd ibn Fayṣal Āl Suʿūd), also known as Saud Al Faisal (Arabic: سعود الفيصل, Suʿūd Āl Fayṣal; 2 January 1940 – 9 July 2015), was a Saudi Arabian statesman and diplomat who served as the foreign minister of Saudi Arabia from 1975 to 2015. He was a member of the Saudi royal family, a son of King Faisal, and one of the grandsons of Saudi Arabia's founder King Abdulaziz."
     },
     {
       "id": "01-02-1939-78b05b48",
@@ -1111,7 +1209,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Roman Stanisław Dmowski (9 August 1864 – 2 January 1939) was a Polish politician, statesman, and co-founder and chief ideologue of the National Democracy (abbreviated \"ND\": in Polish, \"Endecja\") political movement active during the interwar period.\n\nWhile he never wielded significant political power except for a brief period in 1923 as Minister of Foreign Affairs, Dmowski was one of the most influential Polish ideologues and politicians of his time. A controversial personality most of his life, Dmowski desired a homogeneous, Polish-speaking and Roman Catholic-practicing nation. Throughout most of his life, he was the chief ideological opponent of the Polish military and political leader Józef Piłsudski and of the latter's vision of Prometheism, a multi-ethnic Poland reminiscent of the Polish–Lithuanian Commonwealth.\n\nAs a result, Dmowski's nationalist rhetoric actively marginalized other ethnic groups living in Poland, particularly those in the Kresy (which included Jews, Lithuanians, and Ukrainians). During the partitions, Dmowski saw the Germanization of Polish territories controlled by the German Empire as the major threat to Polish culture and therefore advocated a degree of accommodation with another power that had partitioned Poland, the Russian Empire."
     },
     {
       "id": "01-02-1938-66dc9557",
@@ -1132,7 +1232,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Lynn Ann Conway (January 2, 1938 – June 9, 2024) was an American computer scientist, electrical engineer, and transgender rights activist.\n\nIn the 1960s, while working at IBM, Conway invented generalized dynamic instruction handling, a key advancement used in out-of-order execution, used by most modern computer processors to improve performance. IBM fired Conway in 1968 after she revealed her intention to undergo a gender transition, which the company apologized for in 2020.\n\nFollowing her transition, Conway adopted a new name and identity and restarted her career. She worked at Xerox PARC from 1973 to 1983, where she led the \"LSI Systems\" group. Together with Carver Mead she co-led the Mead–Conway VLSI chip design revolution in very large-scale integrated (VLSI) microchip design, which reshaped the field of microchip design in the 1980s."
     },
     {
       "id": "01-02-1936-b9288f81",
@@ -1153,7 +1255,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Roger Dean Miller Sr. (January 2, 1936 – October 25, 1992) was an American singer-songwriter, widely known for his honky-tonk-influenced novelty songs and his chart-topping country hits \"King of the Road\", \"Dang Me\", and \"England Swings\".\n\nAfter growing up in Oklahoma and serving in the U.S. Army, Miller began his musical career as a songwriter in the late 1950s, writing such hits as \"Billy Bayou\" and \"Home\" for Jim Reeves and \"Invitation to the Blues\" for Ray Price. He later began a recording career and reached the peak of his fame in the mid-1960s, continuing to record and tour into the 1990s, charting his final top-20 country hit \"Old Friends\" with Price and Willie Nelson in 1982. He also wrote and performed several of the songs for the 1973 Disney animated film Robin Hood. Later in his life, he wrote the music and lyrics for the 1985 Tony Award−winning Broadway musical Big River, in which he played Pap Finn in 1986.\n\nMiller died from lung cancer in 1992, and was inducted into the Country Music Hall of Fame three years later. He was also inducted into the Oklahoma Music Hall of Fame in 2005. His songs continued to be recorded by other singers, with covers of \"Tall, Tall Trees\" by Alan Jackson and \"Husbands and Wives\" by Brooks and Dunn; both reached the number-one spot on country charts in the 1990s."
     },
     {
       "id": "01-02-1933-30ff6192",
@@ -1174,7 +1278,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Richard Wilson Riley (born January 2, 1933) is an American politician who served as the sixth United States secretary of education from 1993 to 2001 under President Bill Clinton and as the 111th governor of South Carolina from 1979 to 1987. He is a member of the Democratic Party. Riley is the only Democrat to serve two consecutive terms as governor in the time since the state constitution was amended to allow governors to serve consecutive terms."
     },
     {
       "id": "01-02-1932-e16659e6",
@@ -1190,7 +1296,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "The Young Brothers massacre (sometimes referred to as the Brookline shootout) was a gun battle that occurred outside of Brookline, Missouri (now part of Republic, Missouri) in the Ozarks region on the afternoon of January 2, 1932, during the period known as the \"Public Enemy Era\". It resulted in the deaths of six law enforcement officers, making it the worst single killing of police officers in American history, until the September 11 attacks in 2001. In 2024, the property that was the site of the massacre was demolished."
     },
     {
       "id": "01-02-1931-623dc7d8",
@@ -1211,7 +1319,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Toshiki Kaifu (海部 俊樹, Kaifu Toshiki; 2 January 1931 – 9 January 2022) was a Japanese politician who served as prime minister of Japan from 1989 to 1991.\n\nBorn in Nagoya, Kaifu graduated from Waseda University and was first elected to the Diet in 1960 as a member of the Liberal Democratic Party. He served as education minister from 1976 to 1977 under Takeo Fukuda, and from 1985 to 1986 under Yasuhiro Nakasone. In 1989, Kaifu became prime minister after the resignations of the last two premiers, Noboru Takeshita and Sosuke Uno, amid various scandals; he was chosen in part because of his clean image. During his tenure, Kaifu worked to improve relations with China and made large financial contributions to the coalition in the Persian Gulf War. After his attempts at political reform were unsuccessful, Kaifu resigned as prime minister in 1991 and was replaced by Kiichi Miyazawa."
     },
     {
       "id": "01-02-1929-3382227b",
@@ -1227,7 +1337,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Charles Beaumont (born Charles Leroy Nutt; January 2, 1929 – February 21, 1967) was an American author of speculative fiction, including short stories in the horror and science fiction subgenres. He is remembered as a writer of classic Twilight Zone episodes, such as \"The Howling Man\", \"Static\", \"A Nice Place to Visit\", \"Miniature\", \"Printer's Devil\", and \"Number Twelve Looks Just Like You\", but also penned the screenplays for several films, such as 7 Faces of Dr. Lao, The Intruder (based on his novel), and The Masque of the Red Death.\n\nNovelist Dean Koontz said \"Charles Beaumont was one of the seminal influences on writers of the fantastic and macabre.\""
     },
     {
       "id": "01-02-1929-d94e1e4e",
@@ -1248,7 +1360,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Taimi Tellervo Koivisto (née Kankaanranta; born 2 January 1929) is a Finnish politician who was First Lady of Finland from 1982 to 1994 as the wife of president Mauno Koivisto. She also served as a member of the Finnish parliament, representing the Social Democratic Party of Finland."
     },
     {
       "id": "01-02-1921-2083cb6d",
@@ -1269,7 +1383,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "R.U.R. is a 1920 science fiction play by the Czech writer Karel Čapek. \"R.U.R.\" stands for Rossumovi Univerzální Roboti (Rossum's Universal Robots, a phrase that has been used as a subtitle in English versions).\n\nThe play had its world premiere on 2 January 1921 in Hradec Králové. It introduced the word \"robot\" to the English language and to science fiction as a whole. R.U.R. became influential soon after its publication.\n\nBy 1923, it had been translated into thirty languages. R.U.R. was successful in its time in Europe and North America. Čapek later took a different approach to the same theme in his 1936 novel War with the Newts, in which non-humans become a servant-class in human society."
     },
     {
       "id": "01-02-1920-bda2f5d8",
@@ -1290,7 +1406,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "The Palmer raids were a series of raids conducted in November 1919 and January 1920 by the United States Department of Justice under the administration of President Woodrow Wilson to capture and arrest suspected socialists, especially anarchists and communists, and deport them from the United States. The raids particularly targeted Italian immigrants and Eastern European Jewish immigrants with alleged leftist ties, with particular focus on Italian anarchists and immigrant leftist labor activists. The raids and arrests occurred under the leadership of United States Attorney General A. Mitchell Palmer, with 6,000 people arrested across 36 cities. Though 556 foreign citizens were deported, including a number of prominent leftist leaders, Palmer's efforts were largely frustrated by officials at the U.S. Department of Labor, which had authority for deportations and objected to Palmer's methods.\n\nThe Palmer raids occurred in the larger context of the first Red Scare, a period of anti-communism in the U.S. in the years immediately following World War I and the successful Russian Revolution. There were strikes that garnered national attention, and prompted race riots in more than 30 cities, as well as two sets of bombings in April and June 1919, including one bomb mailed to Palmer's home in response to his policy of politically motivated mass arrests and deportations."
     },
     {
       "id": "01-02-1920-420f6d6a",
@@ -1310,7 +1428,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Alexander Mitchell Palmer (May 4, 1872 – May 11, 1936) was an American attorney and politician who served as the 50th United States attorney general from 1919 to 1921. He is best known for overseeing the Palmer Raids during the Red Scare of 1919–20.\n\nHe became a member of the Democratic Party and won election to the United States House of Representatives, serving from 1909 to 1915. During World War I, he served as Alien Property Custodian, taking charge of the seizure of enemy property.\n\nPresident Woodrow Wilson appointed Palmer to be Attorney General in 1919. In reaction to domestic unrest, Palmer created the General Intelligence Unit and recruited J. Edgar Hoover to head the new organization. Beginning in November 1919, Palmer launched a series of raids that rounded up and deported numerous suspected radicals. Though the American public initially supported the raids, Palmer's raids earned backlash from civil rights activists and legal scholars. He received further backlash when a series of attacks on May Day 1920 that he had raised grave concerns about did not materialize."
     },
     {
       "id": "01-02-1909-47abbcb4",
@@ -1331,7 +1451,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Barry Morris Goldwater (January 2, 1909 – May 29, 1998) was an American politician and major general in the Air Force Reserve who served as a United States senator from Arizona from 1953 to 1965 and 1969 to 1987, and was the Republican nominee for president in the 1964 election.\n\nGoldwater was born in Phoenix, Arizona, where he helped manage his family's department store. During World War II, he flew aircraft between the U.S. and India. After the war, Goldwater served in the Phoenix City Council. In 1952, he was elected to the U.S. Senate, where he rejected the legacy of the New Deal and, along with the conservative coalition, fought against the New Deal coalition. Goldwater also challenged his party's moderate to liberal wing on policy issues. He supported the Civil Rights Acts of 1957 and 1960 and the 24th Amendment to the U.S. Constitution but opposed the Civil Rights Act of 1964, disagreeing with Title II and Title VII. In the 1964 U.S. presidential election, Goldwater mobilized a large conservative constituency to win the Republican nomination, but then lost the general election to incumbent Democratic president Lyndon B. Johnson in a landslide.\n\nGoldwater returned to the Senate in 1969 and specialized in defense and foreign policy."
     },
     {
       "id": "01-02-1903-443993f5",
@@ -1352,7 +1474,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Kane Tanaka (田中 カ𛄧, Tanaka Kane; née Ōta (太田); 2 January 1903 – 19 April 2022) was a Japanese supercentenarian who, until her death at the age of 119 years, 107 days, was the world's oldest verified living person, following the death of Chiyo Miyako on 22 July 2018. She is the oldest verified Japanese person and the second-oldest verified person ever, after Jeanne Calment."
     },
     {
       "id": "01-02-1901-257abc90",
@@ -1373,7 +1497,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Robert Marshall (January 2, 1901 – November 11, 1939) was an American forester, writer and wilderness activist who is best remembered as the person who spearheaded the 1935 founding of the Wilderness Society in the United States. Marshall developed a love for the outdoors as a young child. He was an avid hiker and climber who visited the Adirondack Mountains frequently during his youth, ultimately becoming one of the first Adirondack Forty-Sixers. He also traveled to the Brooks Range of the far northern Alaskan wilderness. He wrote numerous articles and books about his travels, including the bestselling 1933 book Arctic Village.\n\nA scientist with a PhD in plant physiology, Marshall became independently wealthy after the death of his father in 1929. He had started his outdoor career in 1925 as forester with the U.S. Forest Service. He used his financial independence for expeditions to Alaska and other wilderness areas. Later he held two significant public appointed posts: chief of forestry in the Bureau of Indian Affairs, from 1933 to 1937, and head of recreation management in the Forest Service, from 1937 to 1939, both during the administration of President Franklin D. Roosevelt. During this period, he directed the promulgation of regulations to preserve large areas of roadless land that were under federal management."
     },
     {
       "id": "01-02-1900-07afd235",
@@ -1394,7 +1520,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "John Milton Hay (October 8, 1838 – July 1, 1905) was an American statesman and official whose career in government lasted almost half a century. Beginning as a private secretary for Abraham Lincoln, he became a diplomat. He served as United States Secretary of State under Presidents William McKinley and Theodore Roosevelt. Hay was also a biographer of Lincoln, and wrote poetry and other literature.\n\nBorn in Salem, Indiana, to an anti-slavery family that moved to Warsaw, Illinois, Hay showed great potential from an early age, and his family sent him to Brown University. After graduation in 1858, Hay read law in his uncle's office in Springfield, Illinois, adjacent to that of Lincoln. Hay worked for Lincoln's successful presidential campaign and became one of his private secretaries in the White House. Throughout the American Civil War, Hay was close to Lincoln and stood by his deathbed after the President was shot. In addition to his other literary works, Hay co-authored, with John George Nicolay, Lincoln's other private secretary, a ten-volume biography of Lincoln that helped shape the assassinated president's historical image.\n\nAfter Lincoln's death, Hay spent several years at diplomatic posts in Europe, then worked for the New-York Tribune under Horace Greeley and Whitelaw Reid. Hay remained active in politics, and from 1879 to 1881 served as Assistant Secretary of State."
     },
     {
       "id": "01-02-1900-536eaf3f",
@@ -1415,7 +1543,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "The Chicago Sanitary and Ship Canal, historically known as the Chicago Drainage Canal, is a 32-mile-long (51 km) canal system that connects the Chicago River to the Des Plaines River in Northeast Illinois, US. It reverses the direction of the Main Stem and the South Branch of the Chicago River, which now flows out of Lake Michigan rather than into it. The related Calumet-Sag Channel does the same for the Calumet River, 10 miles to the south, joining the Chicago canal about halfway along its route to the Des Plaines River.\n\nThe canal was built to solve a public health problem. Prior to its opening in 1900, sewage from the city of Chicago was discharged into the Chicago River and flowed into Lake Michigan. The city's drinking water supply was (and remains) located offshore, and there were fears that the sewage could reach the intake and cause serious disease outbreaks. Since the sewer systems were already flowing into the river, the decision was made to reverse the flow of the river, thereby sending all the sewage inland diluted with lake water, allowing flowing water to assimilate the waste load as it flowed through the canal, Des Plaines River and Illinois River.\n\nThe building of the Chicago canal served as intensive and practical training for engineers who later built the Panama Canal. The canal is operated by the Metropolitan Water Reclamation District of Greater Chicago."
     },
     {
       "id": "01-02-1891-e95ed683",
@@ -1436,7 +1566,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Giovanni Michelucci (2 January 1891 – 31 December 1990) was an Italian architect, urban planner, and designer. He is known for projects such as the Firenze Santa Maria Novella railway station and the San Giovanni Battista church on the Autostrada del Sole."
     },
     {
       "id": "01-02-1889-1fec3fdb",
@@ -1457,7 +1589,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Sir Bertram Sydney Barnsdale Stevens (2 January 1889 – 24 March 1973), also referred to as B. S. B. Stevens, was an Australian politician who served as the 25th Premier of New South Wales, in office from 1932 to 1939 as leader of the United Australia Party (UAP).\n\nStevens grew up in Sydney and was an accountant and public servant before entering politics. He was elected to the New South Wales Legislative Assembly at the 1927 state election, as a member of the Nationalist Party. In 1929, he was appointed state treasurer under Thomas Bavin, serving until his party lost the 1930 election. In 1932, Stevens was elected as the inaugural leader of the state branch of the UAP. He became premier later that year, following the dismissal of Labor's Jack Lang, and subsequently led his party to victory at the 1932, 1935, and 1938 elections. Stevens was ousted in 1939 and replaced by Alexander Mair. He made an abortive attempt to enter federal politics at the 1940 election, and thereafter played little part in public life."
     },
     {
       "id": "01-02-1885-e1a1b482",
@@ -1478,7 +1612,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Gordon Muriel Flowerdew (2 January 1885 – 31 March 1918) was an English-born Canadian recipient of the Victoria Cross, the highest and most prestigious award for gallantry in the face of the enemy that can be awarded to British and Commonwealth forces, received for his actions at the Battle of Moreuil Wood."
     },
     {
       "id": "01-02-1884-5e670a99",
@@ -1499,7 +1635,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Ben-Zion Dinur (Hebrew: בן ציון דינור; January 1884 – 8 July 1973) was a Ukrainian-born Israeli historian, educator, and politician. He held the position of professor of Jewish history at the Hebrew University of Jerusalem and represented Mapai in the first Knesset, serving as Minister of Education. Dinur was one of the founders of Yad Vashem and a member of the Israel Academy of Sciences.\n\nThe Dinur Center for Research in Jewish History was named in his honor."
     },
     {
       "id": "01-02-1878-c10a60fe",
@@ -1515,7 +1653,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Mannathu Padmanabha Pillai (2 January 1878 – 25 February 1970), better known as Mannathu Padmanabhan, was an Indian social reformer and agitator from the south-western state of Kerala. He is recognised as the founder of the Nair Service Society (NSS), which represents the Nair community. His birthday (2 January) is observed as Mannam Jayanti every year. Padmanabhan is considered a visionary reformer who organised the Nair community under the NSS."
     },
     {
       "id": "01-02-1866-1c3a11ca",
@@ -1536,7 +1676,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "George Gilbert Aimé Murray (2 January 1866 – 20 May 1957) was an Australian-born British classical scholar and public intellectual, who served as Regius Professor of Greek at the University of Oxford from 1908 to 1936. He was an outstanding scholar of the language and culture of Ancient Greece, perhaps the leading authority in the first half of the twentieth century. He is the basis for the character of Adolphus Cusins in his friend George Bernard Shaw's play Major Barbara, and also appears as the chorus figure in Tony Harrison's play Fram.\n\nHe served as President of the Ethical Union (now Humanists UK) from 1929 to 1930 and was a delegate at the inaugural World Humanist Congress in 1952 which established Humanists International. He was a leader of the League of Nations Society and the League of Nations Union, which promoted the League of Nations in Britain.\n\nMurray died in Oxford in 1957, aged 91. His ashes were interred in Poets' Corner, Westminster Abbey."
     },
     {
       "id": "01-02-1865-2955f704",
@@ -1557,7 +1699,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "The Uruguayan War (10 August 1864 – 20 February 1865) was fought between Uruguay's governing Blanco Party and an alliance consisting of the Empire of Brazil and the Uruguayan Colorado Party, covertly supported by Argentina. Since its independence, Uruguay had been ravaged by intermittent struggles between the Colorado and Blanco factions, each attempting to seize and maintain power in turn. The Colorado leader Venancio Flores launched the Liberating Crusade in 1863, an insurrection aimed at toppling Bernardo Berro, who presided over a Colorado–Blanco coalition (fusionist) government. Flores was aided by Argentina, whose president Bartolomé Mitre provided him with supplies, Argentine volunteers and river transport for troops.\n\nThe fusionism movement collapsed as the Colorados abandoned the coalition to join Flores' ranks. The Uruguayan Civil War quickly escalated, developing into a crisis of international scope that destabilized the entire region. Even before the Colorado rebellion, the Blancos within fusionism had sought an alliance with Paraguayan dictator Francisco Solano López. Berro's now purely Blanco government also received support from Argentine federalists, who opposed Mitre and his Unitarians. The situation deteriorated as the Empire of Brazil was drawn into the conflict. Almost one fifth of the Uruguayan population were considered Brazilian."
     },
     {
       "id": "01-02-1863-e424abe2",
@@ -1578,7 +1722,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "01-02-1860-51f4dba4",
@@ -1598,7 +1744,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Urbain Jean Joseph Le Verrier (11 March 1811 – 23 September 1877) was a French astronomer and celestial mechanician. and is best known for predicting the existence and position of Neptune using only mathematics.\n\nThe calculations were made to explain discrepancies with Uranus's orbit and the laws of Johannes Kepler and Isaac Newton. Le Verrier sent the coordinates to Johann Gottfried Galle in Berlin, asking him to verify. Galle found Neptune the same night he received Le Verrier's letter, within 1° of the predicted position.\n\nThe discovery of Neptune is widely regarded as a dramatic validation of celestial mechanics, and is one of the most remarkable moments of 19th-century science."
     },
     {
       "id": "01-02-1850-9f238293",
@@ -1619,7 +1767,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "José Manuel de la Peña y Peña (10 March 1789 – 2 January 1850) was a Mexican lawyer and judge who served two non-consecutive, but closely following, terms as the president of Mexico during the Mexican American War. In contrast to many other nineteenth-century Mexican presidents, he never served in the military, instead coming from a distinguished legal background.\n\nHe was foreign minister and a member of the peace party whom under the presidency of José Joaquín de Herrera sought to avoid a war with the United States at a time of rising tensions. After hardliners overthrew Herrera and war broke out with disastrous consequences for Mexico, he was elected president twice to two non-consecutive terms in the final months of the war as peace negotiations were being made. Under his administration the Treaty of Guadalupe Hidalgo was negotiated and ratified."
     },
     {
       "id": "01-02-1827-d788a5fc",
@@ -1640,7 +1790,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Pyotr Petrovich Semyonov or Semenov (Russian: Пётр Петрович Семёнов; 2 January (New style: 14 January), 1827 – 26 February (New style: 11 March), 1914) was a Russian geographer and statistician who managed the Russian Geographical Society for more than 40 years. He gained international fame for his pioneering exploration of the Tian Shan mountains. He changed his surname to \"Semyonov of Tian Shan\" (Семёнов-Тян-Шанский, Semyonov-Tyan-Shansky) at the age of 79.\n\nSeveral of his descendants, including a son, Andrey Semyonov-Tyan-Shansky, a daughter, Olga Semyonova-Tyan-Shanskaya, and a grandson Oleg Semyonov-Tyan-Shansky became scientists of note."
     },
     {
       "id": "01-02-1822-45985063",
@@ -1661,7 +1813,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Rudolf Julius Emanuel Clausius (2 January 1822 – 24 August 1888) was a German physicist and mathematician and is considered one of the central founding fathers of the science of thermodynamics. By his restatement of Sadi Carnot's principle known as the Carnot cycle, he gave the theory of heat a truer and sounder basis. His most important paper, \"On the Moving Force of Heat\", published in 1850, first stated the basic ideas of the second law of thermodynamics. In 1865 he introduced the concept of entropy. In 1870 he introduced the virial theorem, which applied to heat."
     },
     {
       "id": "01-02-1818-33f19d11",
@@ -1682,7 +1836,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "The Institution of Civil Engineers (ICE) is an independent professional association and learned society for civil engineers and a charitable body in the United Kingdom. Based in London, the ICE has over 92,000 members, of whom three-quarters are located in the UK, while the rest are located in more than 150 other countries. The ICE aims to support the civil engineering profession by offering professional qualification, promoting education, maintaining professional ethics, and liaising with industry, academia and government. Under its commercial arm, it delivers training, recruitment, publishing and contract services. As a professional body, the ICE aims to support and promote professional learning (both to students and existing practitioners), managing professional ethics and safeguarding the status of engineers, and representing the interests of the profession in dealings with government, etc. It sets standards for membership of the body; works with industry and academia to progress engineering standards and advises on education and training curricula."
     },
     {
       "id": "01-02-1803-e51675b9",
@@ -1703,7 +1859,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Guglielmo Libri Carucci dalla Sommaja (1 January 1803 – 28 September 1869) was an Italian count and mathematician, who became known for his love and subsequent theft of ancient and precious manuscripts. After being appointed the Inspector of Libraries in France, Libri began stealing the books he was responsible for. He fled to England when the theft was discovered, along with 30,000 books and manuscripts inside 18 trunks. In France, he was sentenced to 10 years in jail in absentia; some of the stolen works were returned when he died, but many remained missing."
     },
     {
       "id": "01-02-1791-b8607546",
@@ -1724,7 +1882,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "The Northwest Indian War was an armed conflict for control of the Northwest Territory between the United States and a loose confederation of Native American peoples who called themselves the United Indian Nations but are better known today as the Northwestern Confederacy. The United States Army considers the conflict to be the first of the American Indian Wars.\n\nFollowing centuries of conflict involving Native Americans and Europeans for control of the region, the lands comprising the Northwest Territory were ceded by Great Britain to the newly formed United States in the 1783 Treaty of Paris. The treaty used the Great Lakes as a border between British North America and the US, and led to the Americans assuming control over the Ohio Country and Illinois Country, which had previously been prohibited to European settlement. As US settlers moved into the Northwest Territory, they were resisted by local Native Americans, and a Wyandot-led confederacy was formed in 1785 to resist American expansion onto their lands.\n\nFour years after the confederacy was formed, the Constitution of the United States went into effect; George Washington was sworn in as president, which made him the commander-in-chief of all U.S. military forces. Washington subsequently directed the United States Army to enforce American sovereignty over the Northwest Territory."
     },
     {
       "id": "01-02-1788-fd84fc64",
@@ -1745,7 +1905,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Georgia is a state in the Southeastern, South Atlantic, and Deep South regions of the United States. It borders Tennessee to the northwest, North Carolina and South Carolina to the northeast, the Atlantic Ocean to the east, Florida to the south, and Alabama to the west. Of the 50 U.S. states, Georgia is the 24th-largest by area and eighth-most populous. According to the U.S. Census Bureau, its 2025 estimated population was 11,302,748. Atlanta, a global city, is both the state's capital and its largest city. The Atlanta metropolitan area, with a population greater than 6.3 million people in 2023, is the eighth most populous metropolitan area in the United States and contains about 57% of Georgia's entire population. Other major metropolitan areas in the state include Augusta, Savannah, Columbus, and Macon.\n\nThe Province of Georgia was established in 1732, with its first settlement occurring in 1733 when Savannah was founded. By 1752, Georgia had transitioned into a British royal colony, making it the last and southernmost of the original Thirteen Colonies. On January 2, 1788, Georgia became the fourth state to ratify the United States Constitution. Between 1802 and 1804, a portion of western Georgia was carved out to create the Mississippi Territory, which eventually became the U.S. states of Alabama and Mississippi."
     },
     {
       "id": "01-02-1777-9f1c0183",
@@ -1766,7 +1928,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "01-02-1776-79980eae",
@@ -1787,7 +1951,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Maria Theresa (Maria Theresia Walburga Amalia Christina; 13 May 1717 – 29 November 1780) ruled the Habsburg monarchy from 1740 until her death in 1780, and the only woman to hold the position in her own right. She was the sovereign of Austria, Hungary, Croatia, Bohemia, Transylvania, Slavonia, Mantua, Milan, Moravia, Galicia and Lodomeria, Dalmatia, Austrian Netherlands, Carinthia, Carniola, Gorizia and Gradisca, Austrian Silesia, Tyrol, Styria, and Parma. By marriage, she was Duchess of Lorraine, Grand Duchess of Tuscany, and Holy Roman Empress.\n\nMaria Theresa started her 40-year reign when her father, Charles VI, Holy Roman Emperor, died on 20 October 1740. Charles VI paved the way for her accession with the Pragmatic Sanction of 1713 and spent his entire reign securing it through international diplomacy. He neglected the advice of Prince Eugene of Savoy, who believed that a strong military and a rich treasury were more important than mere signatures. Eventually, Charles VI left behind a weakened and impoverished state, particularly due to the War of the Polish Succession and the Russo-Turkish War (1735–1739). Moreover, upon his death, Saxony, Prussia, Bavaria, and France all repudiated the sanction they had recognised during his lifetime."
     },
     {
       "id": "01-02-1680-70c970b9",
@@ -1808,7 +1974,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "The Trunajaya Rebellion (also spelled Trunojoyo) or Trunajaya War was a conflict in the 1670s led by the Madurese prince Trunajaya and Makassarese fighters against the Mataram Sultanate and the Dutch East India Company (VOC) in Java (in modern-day Indonesia).\n\nThe uprising was initially successful; the rebels gained Gegodog (1676), the majority of Java's north coast (1677), and the capital of Mataram (1677) from the royal army. During the retreat of the royal court, King Amangkurat I died. Amangkurat II, his son and successor, asked the VOC for assistance in exchange for cash payments and territorial concessions. The subsequent engagement of the VOC changed the course of the battle. Trunajaya was driven from Surabaya (1677) by VOC and Mataram forces, who also helped Amangkurat II reclaim lost territory and take control of Trunajaya's new capital at Kediri (1678). However, the uprising persisted until Trunajaya was captured at the end of 1679 and the other rebel leaders were overthrown, killed, or submitted (1679–1680). Amangkurat II personally executed Trunajaya in 1680 while he was a prisoner of the VOC.\n\nAfter his father died in 1677, Amangkurat II also faced rival claims to the throne. The most serious rival was his brother Pangeran Puger, who took the capital Plered in 1677 and did not surrender until 1681."
     },
     {
       "id": "01-02-1614-2e575706",
@@ -1829,7 +1997,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Luisa Carvajal y Mendoza (formerly known as Doña Luisa de Carvajal y Mendoza; January 2, 1566 – January 2, 1614) is best known for her mystical religious poetry as well as her fight to spread Catholicism throughout England, by preaching against Anglicanism. She was imprisoned on two occasions, once in 1608 and again in 1613 for her Catholic proselytizing activities in England. Although her cause of death makes her ineligible to be considered a martyr, she took a vow for martyrdom in 1598."
     },
     {
       "id": "01-02-1492-eb817c47",
@@ -1850,7 +2020,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The Reconquista (Spanish and Portuguese for 'reconquest') or the fall of al-Andalus was a series of military campaigns by northern Iberian Christian polities against Muslim-ruled al-Andalus, which had been part of the Visigothic Kingdom before the Muslim Conquest of 711. The Reconquista concluded in 1492 with the capture of Granada by the Catholic Monarchs of Spain, thereby ending the presence of any Muslim rule on the Iberian Peninsula.\n\nThe beginning of the Reconquista is traditionally dated to the Battle of Covadonga (c. 718 or 722), approximately a decade after the Muslim conquest of the Iberian Peninsula began, in which the army of the Kingdom of Asturias achieved the first Christian victory over the forces of the Umayyad Caliphate since the beginning of the military invasion. By the early 11th century, the Umayyad state of Córdoba fell apart under the sustained military pressure into a series of petty successor states known as taifas. The northern kingdoms advanced further against these fiefdoms and often made them pay parias – tribute to ensure protection.\n\nFollowing an Almohad resurgence in the 12th century, the Christian kingdoms of León, Castile, Aragón, Navarre, and Portugal made further territorial gains over the ensuing decades."
     },
     {
       "id": "01-02-1444-8c3f2894",
@@ -1871,7 +2043,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "The Battle of Kunovica or Battle at Kunovitsa was fought between crusaders led by John Hunyadi and the armies of the Ottoman Empire on 2 or 5 January 1444, near the mountain Kunovica (Suva Planina) between Pirot and Niš, in present-day Serbia. It was part of the Long Campaign."
     },
     {
       "id": "01-02-1169-8420d7a8",
@@ -1892,7 +2066,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Bertrand de Blanchefort (or Blanquefort), (c. 1109 – 13 January 1169) was the sixth Grand Master of the Knights Templar, from 1156 until his death in 1169. He is known as a great reformer of the order."
     },
     {
       "id": "01-02-1096-fd393a05",
@@ -1913,7 +2089,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "William de St-Calais (died 2 January 1096) was a medieval Norman monk, abbot of the abbey of Saint-Vincent in Le Mans in Maine, who was nominated by King William I of England as Bishop of Durham in 1080. During his term as bishop, St-Calais replaced the canons of his cathedral chapter with monks, and began the construction of Durham Cathedral. In addition to his ecclesiastical duties, he served as a commissioner for the Domesday Book of 1086. He was also a councillor and advisor to both King William I and his son, King William II, known as William Rufus. Following William Rufus' accession to the throne in 1087, St-Calais is considered by scholars to have been the new king's chief advisor.\n\nWhen the king's uncle, Odo of Bayeux, raised a rebellion against the king in 1088, St-Calais was implicated in the revolt. William Rufus laid siege to St-Calais in the bishop's stronghold of Durham, and later put him on trial for treason. A contemporary record of this trial, the De Iniusta Vexacione Willelmi Episcopi Primi, is the earliest surviving detailed contemporary report of an English state-trial. Imprisoned briefly, St-Calais was allowed to go into exile after his castle at Durham was surrendered to the king. He went to Normandy, where he became a leading advisor to Robert Curthose, Duke of Normandy, the elder brother of William Rufus."
     },
     {
       "id": "01-02-533-28207ac9",
@@ -1929,7 +2107,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Pope John II (Latin: Ioannes II; c. 475 – 8 May 535), born Mercurius, was the Bishop of Rome from 2 January 533 to his death on 8 May 535. As a priest at St. Clement's Basilica, he endowed that church with gifts and commissioned stone carvings for it. Mercurius became the first pope to adopt a new papal name upon his elevation to the office. During his pontificate, John II notably removed Bishop Contumeliosus of Riez from his office, convened a council on the readmission of Arian clergy, and approved an edict of emperor Justinian, promulgating doctrine opposed by his predecessor, Pope Hormisdas."
     },
     {
       "id": "01-02-366-8b15f75f",
@@ -1950,7 +2130,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "The Alemanni or Alamanni were a confederation of Germanic peoples who first appeared in the region east of the Upper Rhine river during the third century AD. By about 260 AD they had taken control of a large swathe of lands in Roman territory in the province of Germania Superior, including the so-called Agri Decumates, and they later expanded into present-day Alsace and northern Switzerland. Already in the third century their country was referred to as Alamannia. The area settled by the Alemanni corresponds roughly to the area where Alemannic German dialects remain spoken, including German Baden-Württemberg and southwestern Bavaria, French Alsace, German-speaking Switzerland, Liechtenstein and Austrian Vorarlberg.\n\nThe first apparent written mention of the Alemanni that has survived is in reports of the works of Cassius Dio. Surviving reports of his work mention them in the context of a campaign of Roman emperor Caracalla in 213 AD. The earliest undoubted contemporary mention of the Alemanni under that name is a panegyric delivered for Maximian in 289. In 496 AD, after the fall of the Western Roman Empire, the Alemanni were conquered by the Frankish leader Clovis and incorporated into the Frankish empire."
     },
     {
       "id": "01-02-69-f759df0f",
@@ -1971,7 +2153,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "AD 69 (LXIX) was a common year starting on Sunday of the Julian calendar. In the Roman Empire, it was known as the Year of the consulship of Galba and Vinius (or, less frequently, year 822 Ab urbe condita). The denomination AD 69 for this year has been used since the early medieval period, when the Anno Domini calendar era became the prevalent method in Europe for naming years."
     },
     {
       "id": "01-02-0-c6754a23",
@@ -1986,7 +2170,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "The following are public holidays in Haiti. Many Vodou holidays are also celebrated, but are not considered public holidays.\n\nThe two most important holidays for Haitian Americans are Haitian Independence Day and Haitian Flag Day.\n\nIn addition, the following Christian holidays are celebrated; their dates vary according to the date of Easter each year."
     },
     {
       "id": "01-02-0-585d3ec7",
@@ -2001,7 +2187,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Bank holidays in Scotland are determined under the Banking and Financial Dealings Act 1971 and the St Andrew's Day Bank Holiday (Scotland) Act 2007. Unlike the rest of the United Kingdom, most bank holidays are not recognised as statutory public holidays in Scotland, as most public holidays are determined by local authorities across Scotland. Some of these may be taken in lieu of statutory holidays, while others may be additional holidays, although many companies, including the Royal Mail, do not follow all the holidays listed below; and many swap between English and local holidays. Many large shops and supermarkets continue to operate normally during public holidays, especially since there are no restrictions such as Sunday trading rules in Scotland."
     },
     {
       "id": "01-02-0-a57acd5b",
@@ -2021,7 +2209,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Berchtoldstag (also Bechtelistag, Bächtelistag, Berchtelistag, Bärzelistag, in Liechtenstein Bechtelstag, Bechtle) is an Alemannic holiday, known in Switzerland and Liechtenstein. It is near New Year's Day, during the Rauhnächte, in Switzerland nearly always on 2 January (in Frauenfeld on the third Monday in January), with the status of a public holiday in a number of cantons (AG, BE, FR, GL, JU, LU, NE, OW, SH, SO, TG, VD, ZG, ZH). Its observation is attested since the 14th century, although celebrations were limited after the Protestant Reformation.\n\nVarious theories exist concerning the holiday's name. Blessed Berchtold of Engelberg Abbey died circa 2 November 1197, and the abbey could have been important enough to translate his feast out of advent. According to others, it celebrates a hunting trip circa 1191 by Duke Berchtold V of Zähringen, who decided to name his new city after the first animal he killed on that trip, hence Bern, Switzerland. Another theory associates the name with the verb 'berchten', which means \"to walk around, asking for food\". The name may also relate to Perchta, mythological or folkloric female guardian of animals, and sometimes leader of the Wild Hunt, since Twelfth Night traditions even in the Spanish Pyrenees can feature visits from a transformed human/animal."
     },
     {
       "id": "01-02-0-bbb29e29",
@@ -2041,7 +2231,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Basil of Caesarea, also called Saint Basil the Great (330 – 1 or 2 January 379), was an early Christian prelate. He served as Bishop of Caesarea Mazaca in Cappadocia from 370 until his death in 379. He was an influential theologian who supported the Nicene Creed and opposed heresies within the early Christian church such as Arianism and Apollinarianism.\n\nIn addition to his work as a theologian, Basil's most enduring legacy was the creation of the Basileias, which has been believed to be one of the earliest forms of a Christian hospital for the poor. Basil established guidelines for monastic life which focus on community life, liturgical prayer, and manual labor. Together with Pachomius, he is remembered as a father of communal monasticism in Eastern Christianity. He is considered a saint by the traditions of both Eastern and Western Christianity.\n\nBasil, together with his brother Gregory of Nyssa and his friend Gregory of Nazianzus, are collectively referred to as the Cappadocian Fathers. The Eastern Orthodox Church and Eastern Catholic Churches have given him, together with Gregory of Nazianzus and John Chrysostom, the title of Great Hierarch. Along with them and Athanasius of Alexandria he is also regarded as one of the four Great Greek Church Fathers and is recognized as a Doctor of the Church in the Roman Catholic Church."
     },
     {
       "id": "01-02-0-a1bbaade",
@@ -2061,7 +2253,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "The Kaapse Klopse (or simply Klopse), officially named the Cape Town Minstrel Carnival, is a traditionally Cape Coloured minstrel festival that takes place annually on 2 January in Cape Town, South Africa.\n\nThe festival is also referred to as Tweede Nuwe Jaar (Afrikaans for Second New Year). As many as 13,000 minstrels take to the streets, garbed in bright colours, carrying colourful umbrellas and playing an array of musical instruments. The minstrels are self-organised into klopse (\"clubs\" in Kaapse Afrikaans, but more accurately translated as troupes in English). The custom has been preserved since the mid-19th century.\n\nUnder apartheid, the period of government-enforced racial segregation and stratification in South Africa, the festival was known as the Coon Carnival, but local authorities have since renamed the festival the Cape Town Minstrel Carnival as the term coon is widely considered an ethnic slur."
     },
     {
       "id": "01-02-0-a1b9008e",
@@ -2081,7 +2275,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Public holidays in New Zealand (also known as statutory holidays) consist of a variety of cultural, national, and religious holidays that are legislated in New Zealand. Workers can get a maximum of 12 public holidays (eleven national holidays plus one provincial holiday) and a minimum of 20 annual leave days a year."
     },
     {
       "id": "01-02-0-7efb44a4",
@@ -2101,7 +2297,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Blacks and Whites' Carnival (Spanish: Carnaval de Negros y Blancos) is a Carnival, including a parade, in southern Colombia established in 1546. Although originating in the city of Pasto, it has been adopted by other municipalities in Nariño and southwestern Colombia. It is celebrated every year from 2 to 7 January and attracts many Colombian and foreign tourists.\n\nOn 30 September 2009, UNESCO named this Carnival among the Masterpieces of the Oral and Intangible Heritage of Humanity."
     },
     {
       "id": "01-02-0-35645acd",
@@ -2121,7 +2319,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "The Twelve Days of Christmas, or Twelve Days of Christmastide, is the festive Christian season celebrating the Nativity of Jesus. In Western Christianity it begins with Christmas Day (25 December) and includes Saint Stephen's Day (26 December), the Feast of Saint John the Apostle (27 December), Childermas (28 December), New Year's Eve or Saint Sylvester's Day (31 December), New Year's Day or the Feast of the Circumcision of Christ (1 January), and the Feast of the Holy Family (date varies). It ends with Twelfth Night or Epiphany Eve (the evening of 5 January).\n\nFor Christian denominations such as the Evangelical-Lutheran Churches and Anglican Communion, the Twelve Days are identical to Christmastide (25 December through to 5 January), and this is followed by the season of Epiphanytide, which begins on 6 January. For the Catholic Church, however, Christmastide lasts longer, until the Feast of the Baptism of the Lord. For some, the Twelve Days are considered 26 December to 6 January, thus including Epiphany."
     }
   ]
 }

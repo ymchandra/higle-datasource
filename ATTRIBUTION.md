@@ -31,6 +31,19 @@ The dataset in `data/` is licensed **CC BY-SA 4.0** (see [LICENSE-DATA.md](LICEN
 * The page-summary API (<https://en.wikipedia.org/api/rest_v1/page/summary/{title}>) is used to find the thumbnail of
   the hook's article; the image rules in "Images" below apply.
 
+### Wikipedia page summaries (`extract`) and article statistics (`popularity`)
+
+* `items[].extract` is the opening of the item's English Wikipedia article, taken from the TextExtracts API
+  (<https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro&explaintext>), © Wikipedia contributors,
+  licensed under CC BY-SA 4.0. It is shortened to complete sentences (at most three paragraphs / 1400 characters),
+  pronunciation notes and reference markers are removed, and it is added for every item that links to an article. Required attribution: credit Wikipedia, link the article (`source_url`), indicate changes. Terms,
+  User-Agent and rate limits: as for the Wikimedia On This Day API above.
+* `items[].popularity` is a number computed by this project from the Wikimedia pageview dumps
+  (<https://dumps.wikimedia.org/other/pageview_complete/>) and Pageviews API
+  (<https://wikimedia.org/api/rest_v1/metrics/pageviews/>), public Wikimedia statistics (CC0) and Wikidata sitelink counts
+  (<https://www.wikidata.org/>, structured data under CC0). Only counts are used, no Wikipedia text; no attribution is
+  required. The raw per-article numbers are stored in `cache/popularity.json`.
+
 ### Muffin Labs History API
 
 * Source id: `muffinlabs` - <https://history.muffinlabs.com/date/{M}/{D}>
@@ -70,7 +83,8 @@ characters, ellipsis; summaries keep the source wording); events merged and de-d
 ranked, "featured" flagged, capped (max 100 per day with category quotas) and sorted; `id`s generated
 deterministically; `did_you_know` facts are either Wikipedia "Did you know" hooks (cleaned to plain text, leading
 "..." normalised) or short adaptations of events/holidays (reworded into `On <date>, <year>: <summary>.`, trimmed to
-240 characters, tagged by keyword rules); `source_url` falls back to the Wikipedia date article when absent.
+240 characters, tagged by keyword rules); `popularity` computed from pageview and sitelink counts; `extract` is
+Wikipedia lead text shortened to complete sentences (at most three paragraphs / 1400 characters); `source_url` falls back to the Wikipedia date article when absent.
 
 ## Trademarks and endorsement
 

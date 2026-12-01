@@ -97,6 +97,17 @@
       "fetch_window_days": 2
     }
   },
+  "popularity": {
+    "enabled": true,
+    "cache_path": "cache/popularity.json",
+    "window_months": 3,
+    "weights": { "views": 0.7, "sitelinks": 0.3 },
+    "rate_limit_delay_sec": 0.2,
+    "workers": 4,
+    "extract_delay_sec": 1.0,
+    "max_chars": 1400,
+    "max_paragraphs": 3
+  },
   "legal": {
     "disclaimer": "Best-effort compliance information, not legal advice.",
     "dataset_license": {
@@ -105,8 +116,8 @@
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
-    "attribution_suffix": "Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
-    "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+    "attribution_suffix": "Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+    "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
     "image_policy": "Only images hosted on upload.wikimedia.org or thumb.wikimedia.org under /wikipedia/commons/ whose Wikimedia Commons licence is Public domain, CC0, CC BY or CC BY-SA are kept; everything else is dropped. Author, licence and the Commons file page are recorded in image_credit."
   }
 }

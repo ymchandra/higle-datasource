@@ -1,7 +1,7 @@
 {
   "date": "06-01",
   "display_date": "June 1",
-  "last_updated": "2026-11-24T11:20:17Z",
+  "last_updated": "2026-12-01T12:06:14Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -126,7 +126,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Jacques Parizeau (August 9, 1930 – June 1, 2015) was a Canadian politician and economist who served as the 26th premier of Quebec from September 26, 1994, to January 29, 1996."
     },
     {
       "id": "06-01-2015-7b728674",
@@ -147,7 +149,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Joan Elizabeth Kirner (née Hood; 20 June 1938 – 1 June 2015) was an Australian politician and teacher who served as 42nd premier of Victoria from 1990 to 1992 and leader of the Victorian Labor Party from 1990 to 1993. She was the member of the Legislative Council for the district of Melbourne West from 1982 to 1988, and a member of the Legislative Assembly (MP) for the district of Williamstown from 1988 to 1994. Kirner was the first woman to serve as Victorian premier, and the third woman in Australia to be the head of a state government."
     },
     {
       "id": "06-01-2015-aa1bd0ac",
@@ -168,7 +172,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Nicholas Joseph Orville Liverpool (9 September 1934 – 1 June 2015) was a politician and jurist from Dominica who served as the sixth President of Dominica from 2 October 2003 to 17 September 2012."
     },
     {
       "id": "06-01-2014-3d551d73",
@@ -189,7 +195,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Timofei Moșneaga (6 March 1932 – 1 June 2014) was a Moldovan and Soviet physician, healthcare administrator, and politician who served as Minister of Health of Moldova from 1994 to 1997. He was director of the Republican Clinical Hospital for over forty years (1960–2003). Since 2017, the hospital has been named in his honour."
     },
     {
       "id": "06-01-2012-ea89b8a7",
@@ -210,7 +218,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Pádraig Faulkner (12 March 1918 – 1 June 2012) was an Irish Fianna Fáil politician who served as Ceann Comhairle of Dáil Éireann from 1980 to 1981, Minister for Defence 1979 to 1980, Minister for Posts and Telegraphs and Minister for Tourism and Transport from 1977 to 1979, Minister for Education from 1969 to 1973, Minister for the Gaeltacht and Minister for Lands from 1968 to 1969 and Parliamentary Secretary to the Minister for the Gaeltacht from 1965 to 1968. He served as a Teachta Dála (TD) for the Louth constituency from 1957 to 1987.\n\nFaulkner was born in Dundalk, County Louth, in 1918. He was educated at Dundalk CBS and St Patrick's College of Education in Drumcondra, Dublin, where he qualified as a national school teacher. Faulkner grew up in Dunleer in south Louth, where his father was a strong supporter of Fine Gael, while his mother supported the more Republican and working-class Fianna Fáil. He favoured his mother's political outlook and joined Fianna Fáil. Faulkner unsuccessfully contested the Louth by-election in 1954 but at the 1957 general election, he was elected to Dáil Éireann winning a second seat for the party with Frank Aiken as they returned to Government.\n\nIn 1965, Faulkner was appointed Parliamentary Secretary to the Minister for the Gaeltacht by the Taoiseach, Seán Lemass."
     },
     {
       "id": "06-01-2011-80c72e10",
@@ -231,7 +241,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "On the afternoon of June 1, 2011, an unusually long-tracked and powerful tornado caused significant damage in Hampden and Worcester Counties in Western and Central Massachusetts, including the city of Springfield, resulting in three fatalities (plus one indirect fatality), at least 200 injuries, and over 500 families being left homeless. The tornado, which was part of a severe weather event that occurred in portions of New England that day, received a final rating of EF3 on the Enhanced Fujita scale, with peak winds being estimated at 160 mph (260 km/h)."
     },
     {
       "id": "06-01-2009-48f82168",
@@ -252,7 +264,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Air France Flight 447 was a scheduled international transatlantic passenger flight from Rio de Janeiro, Brazil, to Paris Charles de Gaulle Airport, France, that crashed into the mid-Atlantic Ocean on 1 June 2009, killing all 228 passengers and crew on board. The incident, which occurred on an Airbus A330, happened because inconsistent airspeed indications and resulting miscommunication between the pilots led to an unrecoverable stall. The Brazilian Navy recovered the first major wreckage and two bodies from the sea within five days of the crash. The aircraft's flight recorders were not recovered from the ocean floor until May 2011, nearly two years after the accident.\n\nFrance's Bureau of Enquiry and Analysis for Civil Aviation Safety final report, released at a press conference on 5 July 2012, concluded that the aircraft suffered temporary inconsistencies between the airspeed measurements—likely resulting from ice crystals obstructing the aircraft's pitot tubes—which caused the autopilot to disconnect. First Officer Pierre Bonin reacted incorrectly to this and repeatedly pulled back on the control stick, causing the aircraft to enter an aerodynamic stall which the pilots failed to correct. The accident is the deadliest in the history of Air France, as well as the deadliest aviation accident involving the Airbus A330."
     },
     {
       "id": "06-01-2009-c3a345f0",
@@ -273,7 +287,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "General Motors Company (GM) is an American multinational automotive manufacturing company headquartered in Detroit, Michigan, United States. The company is most known for owning and manufacturing four automobile brands: Chevrolet, Buick, GMC, and Cadillac, each a separate division of GM. By total sales, it has continuously been the largest automaker in the United States, and was the largest in the world for 77 years before losing the title to Toyota in 2008.\n\nGeneral Motors operates manufacturing plants in eight countries. In addition to its four core brands, GM also holds interests in Chinese brands Baojun and Wuling via SAIC-GM-Wuling Automobile. GM further owns a namesake defense vehicles division which produces military vehicles for the United States government and military, the vehicle safety, security, and information services provider OnStar, the auto parts company ACDelco, and a namesake financial lending service.\n\nThe company originated as a holding company for Buick established on September 16, 1908, by William C. Durant. The current entity was established in 2009 after the General Motors Chapter 11 reorganization."
     },
     {
       "id": "06-01-2008-76539be4",
@@ -294,7 +310,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "On June 1, 2008, a fire broke out on the backlot of Universal Studios Hollywood, an American film studio and theme park in the San Fernando Valley area of Los Angeles County, California. The fire began when a worker used a blowtorch to warm asphalt shingles that were being applied to a facade. The worker left before checking that all spots had cooled, and as a result, a three-alarm fire broke out. Nine firefighters and a Los Angeles County sheriff's deputy sustained minor injuries. The fire was extinguished after 24 hours.\n\nUniversal Pictures said the fire destroyed a three-acre (1.2 ha) portion of the Universal backlot, including the attraction King Kong Encounter and 40,000 to 50,000 archived digital video and film copies. A 2019 exposé from The New York Times Magazine asserted that the fire also destroyed 118,000 to 175,000 audio master tapes belonging to Universal Music Group (UMG), Universal's former division and NBCUniversal's then-sister company through Vivendi, a shareholder with General Electric until 2009. This included original recordings belonging to some of the best-selling artists worldwide. UMG disputed the report, though the CEO, Lucian Grainge, acknowledged that \"the loss of even a single piece of archived material is heartbreaking\"."
     },
     {
       "id": "06-01-2008-ad4aeb98",
@@ -315,7 +333,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Joseph \"Tommy\" Lapid (Hebrew: יוסף \"טומי\" לפיד; born Tomislav Lampel [Serbian Cyrillic: Томислав Лампел]; 27 December 1931 – 1 June 2008) was a Yugoslav-born Israeli radio and television presenter, playwright, journalist, politician and government minister known for his sharp tongue and acerbic wit. Lapid headed the secular-liberal Shinui party from 1999 to 2006. He fiercely opposed the ultra-Orthodox political parties and actively sought to exclude any religious observance from the legal structure of the Israeli state. He was the father of Yair Lapid, who served as the 14th Prime Minister of Israel in 2022."
     },
     {
       "id": "06-01-2008-19a1571d",
@@ -336,7 +356,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Yves Henri Donat Mathieu-Saint-Laurent (1 August 1936 – 1 June 2008), better known as Yves Saint Laurent (, also UK:, US:), was a French fashion designer who founded his eponymous fashion label in 1962. He was the last of the grand couturiers and is regarded as one of the foremost designers of the 20th century.\n\nSaint Laurent received numerous distinctions for his work, including the International Fashion Award from the Council of Fashion Designers of America in 1982. In 1983, he became the first living fashion designer to be honored with a solo exhibition at the Metropolitan Museum of Art. In 2007, he was elevated to the rank of Grand officier de la Légion d'honneur."
     },
     {
       "id": "06-01-2007-4cea4542",
@@ -357,7 +379,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Super Cyclonic Storm Gonu was an extremely powerful tropical cyclone that became the strongest cyclone on record in the Arabian Sea. The second named tropical cyclone of the 2007 North Indian Ocean cyclone season, Gonu developed from a persistent area of convection in the eastern Arabian Sea on June 1, 2007. With a favorable upper-level environment and warm sea surface temperatures, it rapidly intensified to attain peak winds of 240 km/h (150 mph) on June 4, according to the India Meteorological Department. Gonu weakened after encountering dry air and cooler waters, and early on June 6, it made landfall on the easternmost tip of Oman, becoming the strongest tropical cyclone to hit the Arabian Peninsula. It then turned northward into the Gulf of Oman, and dissipated on June 7, after making landfall in southern Iran, the first cyclonic landfall in that country since 1898.\n\nIntense tropical cyclones like Gonu are extremely rare in the Arabian Sea, and most storms in this area tend to be small and dissipate quickly. The cyclone caused 50 deaths and about $4.2 billion in damage (2007 USD) in Oman, where the cyclone was considered the nation's worst natural disaster. Gonu dropped heavy rainfall near the eastern coastline, reaching up to 610 mm (24 inches), which caused flooding and heavy damage. In Iran, the cyclone caused 28 deaths and $216 million in damage (2007 USD)."
     },
     {
       "id": "06-01-2004-05831e72",
@@ -378,7 +402,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "On April 19, 1995, American anti-government extremist Timothy McVeigh, assisted by Terry Nichols, detonated a makeshift bomb stored in a rental truck parked in front of the Alfred P. Murrah Federal Building in Oklahoma City, Oklahoma, in an act of domestic terrorism. The explosion killed 167 people, injured 684, and destroyed more than a third of the building. The attack also destroyed or damaged 324 other buildings, destroyed 86 vehicles, and caused an estimated $652 million in damage. During rescue operations after the bombing, a rescue worker was killed after being struck on the head by falling debris, bringing the total death toll to 168.\n\nWithin 90 minutes of the explosion, McVeigh was stopped by Oklahoma Highway Patrolman Charlie Hanger for driving without a license plate and was arrested for illegal weapons possession. Forensic evidence quickly linked McVeigh and Nichols to the attack; within days, both men were charged. Michael and Lori Fortier were later identified as accomplices. McVeigh, a combat veteran of the Gulf War, had rented a Ryder truck, which he later filled with the explosives used in the attack. Nichols assisted McVeigh in planning the attack and making the bomb."
     },
     {
       "id": "06-01-2001-46e4fa68",
@@ -399,7 +425,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "On 1 June 2001, Palestinian militant Saeed Hotari performed a suicide bombing outside the Dolphinarium discotheque on the beachfront in Tel Aviv, Israel, killing himself and 21 Israelis, 16 of whom were teenagers. The majority of the victims were Israeli teenage girls whose families had recently emigrated from the former Soviet Union. The death toll was the highest inflicted on Israel in five years."
     },
     {
       "id": "06-01-2001-d26ea358",
@@ -420,7 +448,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "The Nepalese royal massacre (also called Durbar Hatyakanda, दरबार हत्याकाण्ड) was a mass shooting which occurred on 1 June 2001 (19 Jestha 2058 Nepal B.S.) at the Narayanhiti Palace, the then-residence of the Nepali monarchy, resulting in the deaths of nine members of the royal family, including King Birendra and Queen Aishwarya. A government-appointed inquiry team named Crown Prince Dipendra as the perpetrator of the massacre. Dipendra was declared king following the death of his parents but was comatose after shooting himself at the scene; he died in a hospital three days later without regaining consciousness. He was succeeded by Gyanendra, his paternal uncle and Birendra's younger brother."
     },
     {
       "id": "06-01-1999-04dedfa5",
@@ -441,7 +471,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Bill and Hillary Clinton National Airport (IATA: LIT, ICAO: KLIT, FAA LID: LIT), also known as Adams Field, is a joint civil-military airport on the east side of Little Rock, Arkansas, United States. It is operated by the Little Rock Municipal Airport Commission.\n\nThe second largest commercial airport in Arkansas, it served more than 2.1 million passengers in the year spanning from March 2009 through to February 2010. While Clinton National Airport does not have direct international passenger flights, more than 50 flights arrive or depart at Little Rock each day, with nonstop service to 14 cities. The airport is included in the Federal Aviation Administration (FAA) National Plan of Integrated Airport Systems for 2019–2023, in which it is categorized as a small-hub primary commercial service facility."
     },
     {
       "id": "06-01-1990-61effb94",
@@ -462,7 +494,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "06-01-1989-b5649a86",
@@ -483,7 +517,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Aurelio Lampredi (16 June 1917 – 1 June 1989) was an Italian automobile and aircraft engine designer."
     },
     {
       "id": "06-01-1988-bc1bcab6",
@@ -504,7 +540,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "The Intermediate-Range Nuclear Forces Treaty (INF Treaty) was an arms control treaty between the United States and the Soviet Union (and its successor state, the Russian Federation). US president Ronald Reagan and Soviet General Secretary Mikhail Gorbachev signed the treaty on 8 December 1987. The US Senate approved the treaty on 27 May 1988, and Reagan and Gorbachev ratified it on 1 June 1988.\n\nThe INF Treaty banned all of the two nations' nuclear and conventional ground-launched ballistic missiles, cruise missiles, and missile launchers with ranges of 1,000–5,500 km (620–3,420 mi) (\"intermediate-range\") and 500–1,000 kilometers (310–620 mi) (\"shorter-range\"). The treaty did not apply to air- or sea-launched missiles. By May 1991, the nations had eliminated 2,692 missiles, followed by 10 years of on-site verification inspections.\n\nPresident Donald Trump announced on 20 October 2018 that he was withdrawing the US from the treaty due to Russian non-compliance, claiming that Russia had breached the treaty by developing and deploying an intermediate-range cruise missile known as the SSC-8 (Novator 9M729). The Trump administration claimed another reason for the withdrawal was to counter a Chinese arms buildup in the Pacific, including within the South China Sea, as China was not a signatory to the treaty."
     },
     {
       "id": "06-01-1987-3cb7cdc1",
@@ -525,7 +563,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Rashid Karami (Arabic: رشيد كرامي; 30 December 1921 – 1 June 1987) was a Lebanese statesman. He is considered one of the most important political figures in Lebanon for more than 30 years, including during much of the Lebanese Civil War (1975–1990), and served as prime minister eight times, according to the Guinness Book of World Records this would make him the most elected democratic prime minister in history. He was assassinated in 1987."
     },
     {
       "id": "06-01-1979-537114cb",
@@ -546,7 +586,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Rhodesia, officially the Republic of Rhodesia from 1970 onwards, was an unrecognised state in Southern Africa that existed from 1965 to 1979. Rhodesia was the de facto successor to the self-governing colony of Southern Rhodesia following its unilateral declaration of independence (UDI) from the United Kingdom in 1965. Throughout this fourteen-year period, Rhodesia faced internal conflict and political unrest. Following the Lancaster House Agreement in 1979 and general elections held under a universal suffrage in 1980, the territory finally gained de jure independence and international recognition as the Republic of Zimbabwe.\n\nThe rapid decolonisation of Africa in the late 1950s and early 1960s alarmed a significant proportion of Southern Rhodesia's white population. In an effort to delay the transition to black majority rule, the white Southern Rhodesian cabinet issued a unilateral declaration of independence (UDI) from the United Kingdom on 11 November 1965. The new nation, renamed Rhodesia, initially sought recognition as an autonomous realm within the Commonwealth of Nations, but reconstituted itself as a republic in 1970. Following the UDI, the United Nations Security Council passed resolution 216 which called upon all states to deny recognition and assistance to Rhodesia."
     },
     {
       "id": "06-01-1979-52fb4014",
@@ -567,7 +609,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Werner Theodor Otto Forßmann (Forssmann in English; 29 August 1904 – 1 June 1979) was a German researcher and physician from Germany who shared the 1956 Nobel Prize in Medicine (with Andre Frederic Cournand and Dickinson W. Richards) for developing a procedure that allowed cardiac catheterization. In 1929, he put himself under local anesthesia and inserted a catheter into a vein of his arm. Not knowing if the catheter might pierce a vein, he put his life at risk. Forssmann was nevertheless successful; he safely passed the catheter into his heart."
     },
     {
       "id": "06-01-1975-e9c215cc",
@@ -588,7 +632,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The Patriotic Union of Kurdistan (PUK; Kurdish: یەکێتیی نیشتمانیی کوردستان, romanized: Yekêtîy Nîştimanîy Kurdistan) is a centre-left regionalist political party active in Kurdistan Region and the disputed territories in Iraq. The PUK describes its goals as self-determination, human rights, democracy and peace for the Kurdish people of Kurdistan and Iraq. The PUK is currently under the leadership of Bafel Talabani. The PUK was founded in 1975 by Adel Murad, Jalal Talabani, Nawshirwan Mustafa, Fuad Masum, Ali Askari and Abdul Razaq Feyli Dawood Mohammed Ali."
     },
     {
       "id": "06-01-1974-ae9b3c8a",
@@ -609,7 +655,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The Heimlich maneuver (spelled manoeuvre in British English), also known as an abdominal thrust, is a first-aid procedure used to treat upper-airway obstructions (or choking) by foreign objects. American doctor Henry Heimlich is often credited for its development. To perform a Heimlich maneuver, a rescuer stands behind a choking victim and uses their hands to apply pressure to the bottom of the victim's diaphragm. This compresses the lungs and exerts pressure on the object lodged in the trachea in an effort to expel it.\n\nMost modern protocols, including those of the American Heart Association, American Red Cross, and European Resuscitation Council, recommend that treatment of airway obstructions be performed in several stages designed to apply increasing levels of pressure. Most protocols recommend encouraging the victim to cough, followed by hard back slaps, and finally abdominal thrusts or chest thrusts as a final resort. Some guidelines also recommend alternating between abdominal thrusts and back slaps."
     },
     {
       "id": "06-01-1974-99f765fb",
@@ -630,7 +678,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Alanis Nadine Morissette (born June 1, 1974) is a Canadian and American singer-songwriter and record producer. Regarded as the \"Queen of Alt-Rock Angst\", she became a cultural phenomenon in the 1990s, gaining international fame for her emotive mezzo-soprano voice and confessional songwriting. She has sold more than 60 million records worldwide. Her accolades include seven Grammy Awards, a Brit Award, 14 Juno Awards, and nominations for two Golden Globe Awards and a Tony Award. In 2005, she was inducted into Canada's Walk of Fame, and in 2026, she was inducted into the Songwriters Hall of Fame.\n\nMorissette began her music career in Canada in the early 1990s with two dance-pop albums, Alanis (1991) and Now Is the Time (1992). After relocating to Los Angeles, she released the alternative rock album Jagged Little Pill (1995), which became one of the best-selling albums of all time and has appeared on several all-time lists. She won five Grammy Awards for the record including Album of the Year, becoming the youngest winner of the category at the time. She continued this success with her next album Supposed Former Infatuation Junkie (1998), which saw her adapt an experimental sound and was highly anticipated. That same year, her single \"Uninvited\" for City of Angels won two Grammy Awards and was nominated for the Golden Globe Award for Best Original Song."
     },
     {
       "id": "06-01-1965-8177e396",
@@ -651,7 +701,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Earl Louis \"Curly\" Lambeau (LAM-boh; April 9, 1898 – June 1, 1965) was an American professional football player and coach in the National Football League (NFL). Lambeau, along with his friend and fellow Green Bay, Wisconsin settler, George Whitney Calhoun, founded the Green Bay Packers in 1919. He served as team captain in the team's first year before becoming player-coach in 1920. As a player, Lambeau lined up as a halfback, which in the early years of the NFL was the premier position. He was the team's primary runner and passer, accounting for 35 touchdowns (8 as a rusher, 3 as a receiver, and 24 as a passer) in 77 games. He won an NFL championship in 1929 and subsequently retired from playing.\n\nFrom 1920 to 1949, Lambeau was the head coach and general manager of the Packers, with near-total control over the team's day-to-day operations. He led his team to over 200 wins and six NFL championships, including three straight from 1929 to 1931. He is tied with rival George Halas of the Chicago Bears and Bill Belichick of the New England Patriots for the most NFL championships by a coach. Lambeau also coached eight players who went on to be elected into the Pro Football Hall of Fame. With players such as quarterback Arnie Herber and split end Don Hutson, his teams revolutionized the use of the passing game in football."
     },
     {
       "id": "06-01-1962-1a62893c",
@@ -672,7 +724,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Otto Adolf Eichmann (19 March 1906 – 1 June 1962) was a German-Austrian official of the Nazi Party, an officer of the Schutzstaffel (SS), a convicted war criminal, and one of the major organizers of the Holocaust. He participated in the January 1942 Wannsee Conference, at which the implementation of the genocidal Final Solution to the Jewish Question was planned. Following this, he was tasked by SS-Obergruppenführer Reinhard Heydrich with facilitating and managing the logistics involved in the mass deportation of millions of Jews to Nazi ghettos and Nazi extermination camps across German-occupied Europe. He was captured and detained by the Allies in 1945, but he escaped and eventually settled in Argentina. In May 1960, he was tracked down and abducted by Israel's Mossad intelligence agency and put on trial before a special tribunal of the Jerusalem District Court. The highly publicised Eichmann trial resulted in his conviction in Jerusalem, following which he was executed by hanging in 1962.\n\nAfter doing poorly in school, Eichmann briefly worked for his father's mining company in Austria, where the family had moved in 1914. He worked as a travelling oil salesman beginning in 1927, and joined both the Nazi Party and the SS in 1932."
     },
     {
       "id": "06-01-1962-a4dba709",
@@ -693,7 +747,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Otto Adolf Eichmann (19 March 1906 – 1 June 1962) was a German-Austrian official of the Nazi Party, an officer of the Schutzstaffel (SS), a convicted war criminal, and one of the major organizers of the Holocaust. He participated in the January 1942 Wannsee Conference, at which the implementation of the genocidal Final Solution to the Jewish Question was planned. Following this, he was tasked by SS-Obergruppenführer Reinhard Heydrich with facilitating and managing the logistics involved in the mass deportation of millions of Jews to Nazi ghettos and Nazi extermination camps across German-occupied Europe. He was captured and detained by the Allies in 1945, but he escaped and eventually settled in Argentina. In May 1960, he was tracked down and abducted by Israel's Mossad intelligence agency and put on trial before a special tribunal of the Jerusalem District Court. The highly publicised Eichmann trial resulted in his conviction in Jerusalem, following which he was executed by hanging in 1962.\n\nAfter doing poorly in school, Eichmann briefly worked for his father's mining company in Austria, where the family had moved in 1914. He worked as a travelling oil salesman beginning in 1927, and joined both the Nazi Party and the SS in 1932."
     },
     {
       "id": "06-01-1961-b64485b3",
@@ -709,7 +765,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "The Canadian Bank of Commerce was a Canadian bank that operated from 1867 to 1961. It merged in 1961 with the Imperial Bank of Canada to form the Canadian Imperial Bank of Commerce, which today is one of Canada's Big Five banks."
     },
     {
       "id": "06-01-1961-1e2c13fe",
@@ -730,7 +788,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Yevgeny Viktorovich Prigozhin (1 June 1961 – 23 August 2023) was a Russian mercenary leader, rebel commander, and oligarch. He led the Wagner Group, a private military company, and was a close confidant of Russian president Vladimir Putin until he launched a one-day rebellion in June 2023 and died in a plane crash two months later. Prigozhin was sometimes referred to as \"Putin's chef\" because he owned restaurants and catering businesses that provided services to the Kremlin. Once a convict in the Soviet Union, Prigozhin controlled a network of influential companies whose operations, according to a 2020 investigation, were \"tightly integrated with Russia's Defence Ministry and its intelligence arm, the GRU\".\n\nIn 2014, Prigozhin reportedly founded the Wagner Group, which was used to support Russian separatist forces in Ukraine. Funded by the Russian state, it played a significant role in Russia's invasion of Ukraine and supported Russian interests in Syria and in Africa. In November 2022, Prigozhin acknowledged his companies' interference in United States elections. In February 2023, he confirmed that he was the founder and long-time manager of the Internet Research Agency, a Russian company running online propaganda and disinformation campaigns."
     },
     {
       "id": "06-01-1960-36621e9b",
@@ -751,7 +811,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Giorgos Lillikas (Greek: Γιώργος Λιλλήκας; born 1 June 1960) is a Cypriot politician. Following the election of Tassos Papadopoulos as president in 2003, Lillikas became minister of commerce and industry. He was subsequently the foreign minister from 2006 to 2007. He was an independent candidate at the 2013 Cypriot presidential election."
     },
     {
       "id": "06-01-1958-63bf8f1f",
@@ -772,7 +834,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Charles André Joseph Marie de Gaulle (22 November 1890 – 9 November 1970) was a French general and statesman who led the Free French Forces against Nazi Germany and its puppet state of Vichy France in World War II and chaired the Provisional Government of the French Republic from 1944 to 1946 to restore democracy in France. Following the 1958 Algiers putsch, he came out of retirement at the request of President René Coty, who appointed him Prime Minister. He commissioned a new 1958 French constitution which was approved by voters in a swift majority, during a referendum, establishing the French Fifth Republic. He was subsequently elected the President of France later that year, a position he held until his resignation in 1969.\n\nBorn in Lille, he was a decorated officer of World War I, wounded several times and was taken prisoner of war by the German Empire. During the 1918–1939 interwar period, he advocated mobile armoured divisions. During the German invasion of May 1940, he led an armoured division that counterattacked the Nazi German invaders; he was then appointed Undersecretary for War. Refusing to accept his government's armistice with Germany, de Gaulle fled to Britain and exhorted the French to continue the fight in his Appeal of 18 June."
     },
     {
       "id": "06-01-1958-efbe1648",
@@ -788,7 +852,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Nambaryn Enkhbayar (Mongolian: Намбарын Энхбаяр; born 1 June 1958) is a Mongolian politician who served as the prime minister of Mongolia from 2000 to 2004, as the chairman of the State Great Khural from 2004 to 2005, and as the third president of Mongolia from 2005 to 2009. He is the first person to have held all three top positions in the Mongolian government.\n\nEnkhbayar was also the chairman of the Mongolian People's Revolutionary Party (now Mongolian People's Party) from 1997 to 2005 and the head of the splinter party with the same name, the Mongolian People's Revolutionary Party, from 2010 to 2021. In 2012, he was convicted of corruption and sentenced to four years in prison; he was later pardoned in August 2013.\n\nHis eldest son, Enkhbayaryn Batshugar, is a member of the State Great Khural from the Mongolian People's Party."
     },
     {
       "id": "06-01-1955-7e82f3ab",
@@ -809,7 +875,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Robert Anthony Snow (June 1, 1955 – July 12, 2008) was an American journalist, political commentator, anchor, columnist, musician, and the 25th White House press secretary under President George W. Bush, from May 2006 until his resignation in September 2007. Snow also worked for the President George H. W. Bush as chief speechwriter and Deputy Assistant of Media Affairs, from 1991 to 1993.\n\nBetween his two White House stints, Snow was a broadcaster and newspaper columnist. After years of regular guest-hosting for The Rush Limbaugh Show and providing news commentary for National Public Radio, he launched his own talk radio program, The Tony Snow Show, which went on to become nationally syndicated. He was also a regular personality on Fox News Channel beginning in 1996, hosting Fox News Sunday and Weekend Live, and often substituting as host of The O'Reilly Factor. In April 2008, Snow briefly joined CNN as a commentator.\n\nHe also made several notable speeches, including keynote addresses at the Conservative Political Action Conference in 2007 and 2008. In his journalistic and governmental capacities, Snow generally supported conservative causes."
     },
     {
       "id": "06-01-1951-b5ad5118",
@@ -825,7 +893,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Washington State Ferries (WSF) is a public ferry system in the U.S. state of Washington that carries passengers and vehicles. A division of the Washington State Department of Transportation (WSDOT), it operates 8 routes serving 20 terminals within Puget Sound and in the San Juan Islands. The routes are designated as part of the state highway system and also comprise a major public transit network in the Seattle metropolitan area. WSF is the largest ferry system in the United States and carried 20.1 million total riders in 2025, of which 10.7 million were passengers and 9.4 million were driving vehicles. The agency carried an average of 68,300 per weekday in the third quarter of 2026.\n\nThe ferry system began operation on June 1, 1951, after the state government acquired routes, vessels, and terminals from the Puget Sound Navigation Company, a private company that had a virtual monopoly on ferries in the region. The company had sold its assets after it was barred from raising fares in the 1940s and was unable to cover rising costs. Under state control, the ferry system was modernized and expanded through the use of custom-built vessels that could carry larger numbers of passengers and vehicles. WSF was originally a division of the Washington State Toll Bridge Authority and was transferred to WSDOT control in 1977."
     },
     {
       "id": "06-01-1950-5c1a9ed9",
@@ -846,7 +916,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "\"Declaration of Conscience\" was a Cold War speech made by U.S. Senator from Maine, Margaret Chase Smith on June 1, 1950, less than four months after Senator Joseph McCarthy's \"Wheeling Speech\" on February 9."
     },
     {
       "id": "06-01-1948-3f265854",
@@ -867,7 +939,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Tomáš Halík (born 1 June 1948) is a Czech Catholic priest, philosopher, and theologian. He is a professor of sociology at the Charles University in Prague, pastor of the Academic Parish by St. Salvator Church in Prague, and president of the Czech Christian Academy.\n\nSince 1989, Halík has lectured at universities and international scientific conferences in Europe, the United States, Asia, Australia, Canada, and Southern Africa. He was also a visiting professor at Oxford University, Cambridge University, and Harvard University.\n\nHe is an author of several books on religion and spirituality and a recipient of numerous awards and prizes including the Templeton Prize, Romano Guardini Prize, and an honorary degree from Oxford University. In 2008, Pope Benedict XVI granted him the title of Monsignor Honorary Prelate of His Holiness."
     },
     {
       "id": "06-01-1946-13c4c59b",
@@ -888,7 +962,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Ion Antonescu (14 June [O.S. 2 June] 1882 – 1 June 1946) was a Romanian military officer and marshal who presided over two successive wartime dictatorships as Prime Minister and Conducător during most of World War II. Having been responsible for facilitating the Holocaust in Romania, he was overthrown in 1944, before being tried for war crimes and executed two years later in 1946.\n\nA Romanian Army career officer who made his name during the 1907 peasants' revolt and the World War I Romanian campaign, the antisemitic Antonescu sympathised with far-right and fascist politics. He was a military attaché to France and later Chief of the General Staff, briefly serving as Defence Minister in the National Christian cabinet of Octavian Goga as well as the subsequent First Cristea cabinet, in which he also served as Air and Marine Minister. During the late 1930s, his political stance brought him into conflict with King Carol II and led to his detainment. Antonescu rose to political prominence during the political crisis of 1940, and established the National Legionary State, an uneasy partnership with Horia Sima of the Iron Guard. After entering Romania into an alliance with Nazi Germany, he eliminated the Guard following their Legionary Rebellion of 1941. In addition to being Prime Minister, he served as his own Foreign Minister and Defence Minister."
     },
     {
       "id": "06-01-1946-c0c210dd",
@@ -909,7 +985,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Ion Antonescu (14 June [O.S. 2 June] 1882 – 1 June 1946) was a Romanian military officer and marshal who presided over two successive wartime dictatorships as Prime Minister and Conducător during most of World War II. Having been responsible for facilitating the Holocaust in Romania, he was overthrown in 1944, before being tried for war crimes and executed two years later in 1946.\n\nA Romanian Army career officer who made his name during the 1907 peasants' revolt and the World War I Romanian campaign, the antisemitic Antonescu sympathised with far-right and fascist politics. He was a military attaché to France and later Chief of the General Staff, briefly serving as Defence Minister in the National Christian cabinet of Octavian Goga as well as the subsequent First Cristea cabinet, in which he also served as Air and Marine Minister. During the late 1930s, his political stance brought him into conflict with King Carol II and led to his detainment. Antonescu rose to political prominence during the political crisis of 1940, and established the National Legionary State, an uneasy partnership with Horia Sima of the Iron Guard. After entering Romania into an alliance with Nazi Germany, he eliminated the Guard following their Legionary Rebellion of 1941. In addition to being Prime Minister, he served as his own Foreign Minister and Defence Minister."
     },
     {
       "id": "06-01-1943-81c32ce8",
@@ -930,7 +1008,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "The Junkers Ju 88 is a twin-engined multirole combat aircraft designed and produced by the German aircraft manufacturer Junkers Aircraft and Motor Works. It was used extensively during the Second World War by the Luftwaffe and became one of the most versatile combat aircraft of the conflict.\n\nThe Ju 88 originated from a Reichsluftfahrtministerium (RLM) requirement issued in 1934 for a new multipurpose aircraft. Junkers was one of several firms to respond, producing two separate design studies that produced both the Ju 85 and Ju 88. The design work was headed by Junkers' chief designer Ernst Zindel. The Ju 88 was envisioned to function as a so-called Schnellbomber (\"fast bomber\") that would evade interception by enemy fighters of its era by flying at high speed. On 21 December 1936, the first prototype performed its maiden flight. The performance of the third prototype was highly favourable, resulting in the competing Henschel Hs 127 and Messerschmitt Bf 162 being abandoned. During late 1937, the Ju 88 was developed into a heavy dive bomber, but this feat proved to be too stressful for the airframe even with modifications.\n\nA series of technical problems troubled the aircraft's development, delaying its introduction to squadron service from 1938 to September 1939, by which point the Second World War had already started."
     },
     {
       "id": "06-01-1941-91773fa3",
@@ -951,7 +1031,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "The Farhud (Arabic: الفرهود, romanized: al-Farhūd) was a pogrom carried out against the Jewish population of Baghdad, Iraq, on 1–2 June 1941 (coinciding with the Jewish holiday of Shavuot), immediately following the British victory in the Anglo-Iraqi War. The riots occurred in a power vacuum that followed the collapse of the pro-Fascist and pro-Nazi government of Rashid Ali al-Gaylani while the city was in a state of instability. The violence came immediately after the rapid defeat of Rashid Ali by British forces, whose earlier coup had generated a short period of national euphoria, and was fueled by allegations that Iraqi Jews had aided the British. More than 180 Jews were killed, with some reports that as many as 600 Jewish victims were buried in a mass grave. A thousand Jews were injured, Jewish property was looted and 900 Jewish homes were destroyed. Some non-Jewish rioters were killed in the attempt to quell the violence.\n\nOn account of the role of Axis and pro-Axis elements in inciting and eventually carrying out the pogrom, it is often argued to have constituted the extension of the Shoah in Iraq, though this classification, and even its inclusion as part of the wider Holocaust, have been disputed."
     },
     {
       "id": "06-01-1941-483343a5",
@@ -972,7 +1054,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Toyo Ito (伊東 豊雄, Itō Toyō; born 1 June 1941) is a Japanese architect known for creating conceptual architecture, in which he seeks to simultaneously express the physical and virtual worlds. He is a leading exponent of architecture that addresses the contemporary notion of a \"simulated\" city, and has been called \"one of the world's most innovative and influential architects.\"\n\nIn 2013, Ito was awarded the Pritzker Prize, one of architecture's most prestigious prizes. He was a likely front-runner for the Pritzker Prize for the previous 10 years. A recent trend has seen less experienced and well-known winners, for example Chinese architect Wang Shu in 2012, and the award to Toyo Ito is seen as recognition of a lifetime's achievement in architecture."
     },
     {
       "id": "06-01-1935-5cf68f76",
@@ -993,7 +1077,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Norman Robert Foster, Baron Foster of Thames Bank (born 1 June 1935), is an English architect and urbanist. He is widely recognised as a seminal pioneer of high-tech architecture and a defining figure in British modernism. His structural steel-and-glass designs have fundamentally shaped late 20th- and early 21st-century urban landscapes worldwide.\n\nBorn into a working class family in Stockport, Foster studied architecture at the University of Manchester before earning a master's degree from the Yale School of Architecture. Upon returning to England, he co-founded the short-lived but highly influential architectural collective Team 4 alongside Richard Rogers. In 1967, he established Foster Associates—later rebranded as Foster + Partners—which has grown into the largest and most commercially successful architectural practice in the UK.\n\nFoster achieved critical acclaim for early industrial and corporate structures, most notably the Willis Faber and Dumas Headquarters in Ipswich and the Sainsbury Centre for Visual Arts in Norwich. These projects pioneered open-plan internal structural grids and innovative curtain walling. His international breakthrough came in 1985 with the HSBC Building in Hong Kong, a revolutionary high-tech tower featuring a suspended structural steel framework."
     },
     {
       "id": "06-01-1929-2820871c",
@@ -1014,7 +1100,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "James Hadley Billington (June 1, 1929 – November 20, 2018) was an American academic and author who taught history at Harvard and Princeton before serving for 42 years as CEO of four federal cultural institutions. He served as the 13th Librarian of Congress after being nominated by President Ronald Reagan in 1987, and his appointment was approved unanimously by the U.S. Senate. He retired as Librarian on September 30, 2015."
     },
     {
       "id": "06-01-1926-6dcb3d01",
@@ -1035,7 +1123,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Andy Samuel Griffith (June 1, 1926 – July 3, 2012) was an American actor, comedian, television producer, singer, and writer whose career spanned more than six decades. Known for his Southern drawl, Griffith received two Tony Award nominations for his Broadway performances in No Time for Sergeants (1956) and Destry Rides Again (1960). He made his film debut in Elia Kazan's A Face in the Crowd (1957), a role that helped establish his Hollywood career. He became best known for portraying the Sheriff Andy Taylor in the sitcom The Andy Griffith Show (1960–1968) and defense attorney Ben Matlock in the legal drama Matlock (1986–1995). Griffith appeared on Broadway in No Time for Sergeants (1955) and Destry Rides Again (1959–1960), earning Tony nominations for both roles."
     },
     {
       "id": "06-01-1926-47222a35",
@@ -1056,7 +1146,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Richard Schultz Schweiker (June 1, 1926 – July 31, 2015) was an American businessman and politician who served as the 14th U.S. secretary of health and human services under President Ronald Reagan from 1981 to 1983. A member of the Republican Party, he previously served as a U.S. representative from 1961 to 1969 and a U.S. senator from 1969 to 1981 from Pennsylvania. Schweiker was Reagan's running mate during his unsuccessful 1976 presidential campaign."
     },
     {
       "id": "06-01-1925-31b3e2fe",
@@ -1077,7 +1169,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Thomas Riley Marshall (March 14, 1854 – June 1, 1925) was the 28th vice president of the United States from 1913 to 1921 under President Woodrow Wilson. A prominent lawyer in Indiana, he became an active and well-known member of the Democratic Party by stumping across the state for other candidates and organizing party rallies that later helped him win election as the 27th governor of Indiana. In office, he attempted to incorporate items from his progressive agenda into the Constitution of Indiana, but was blocked by the Indiana Supreme Court.\n\nMarshall's popularity as Indiana governor, and the state's status at the time as a critical swing state, helped him secure the Democratic vice presidential nomination on the ticket with Wilson in 1912, and they won the subsequent general election. An ideological rift developed between them during their first term leading Wilson to limit Marshall's influence in the administration. Marshall's brand of humor caused Wilson to move Marshall's office away from the White House, further isolating him. Marshall was targeted in an assassination attempt in 1915 for supporting intervention in World War I. During Marshall's second term he delivered morale-boosting speeches across the nation during the war and became the first U.S. vice president to hold cabinet meetings, which he did while Wilson was in Europe during peace negotiations."
     },
     {
       "id": "06-01-1918-33325fbe",
@@ -1098,7 +1192,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "06-01-1917-0822e881",
@@ -1114,7 +1210,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "William Standish Knowles (June 1, 1917 – June 13, 2012) was an American chemist. He was born in Taunton, Massachusetts. Knowles was one of the recipients of the 2001 Nobel Prize in Chemistry. He split half the prize with Ryōji Noyori for their work in asymmetric synthesis, specifically for his work in hydrogenation reactions. The other half was awarded to K. Barry Sharpless for his work in oxidation reactions."
     },
     {
       "id": "06-01-1916-fdba5f01",
@@ -1135,7 +1233,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The United States Senate is a chamber of the bicameral United States Congress; it is the upper house, and the U.S. House of Representatives is the lower house. Together, the Senate and House have the authority under Article One of the Constitution to make and pass or defeat federal legislation.\n\nThe Senate has exclusive power to confirm U.S. presidential appointments, to approve or reject treaties, and to convict or exonerate impeachment cases brought by the House. The Senate and the House provide a check and balance on the powers of the executive and judicial branches of government. The composition and powers of the Senate are established by Article One of the U.S. Constitution, which has been in effect since March 4, 1789. Each of the 50 states is represented by two senators who serve staggered six-year terms, for a total of 100 members.\n\nFrom the Senate's inception in 1789 until 1913, senators were appointed by the state legislatures of their respective states. Since 1913, however, following ratification of the Seventeenth Amendment, senators have been elected by statewide popular vote."
     },
     {
       "id": "06-01-1913-231fc071",
@@ -1156,7 +1256,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "The Greek–Serbian Alliance of 1913 was signed at Thessaloniki on 1 June 1913, in the aftermath of the First Balkan War, when both countries wanted to preserve their gains in Macedonia from Bulgarian expansionism. The treaty formed the cornerstone of Greek–Serbian relations for a decade, remaining in force through World War I until 1924."
     },
     {
       "id": "06-01-1910-db7d2d19",
@@ -1177,7 +1279,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Gyula Kállai (1 June 1910 – 12 March 1996) was a Hungarian communist politician who served as Minister of Foreign Affairs from 1949 to 1951, Chairman of the Council of Ministers (Prime Minister) from 1965 to 1967 and Speaker of the National Assembly from 1967 to 1971. He was also President of the National Council of the Patriotic People's Front from 1957 to 1989."
     },
     {
       "id": "06-01-1907-d3b8fe07",
@@ -1198,7 +1302,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Air Commodore Sir Frank Whittle (1 June 1907 – 8 August 1996) was an English engineer, inventor and Royal Air Force (RAF) air officer. He is credited with co-creating the turbojet engine. A patent was submitted by Maxime Guillaume in 1921 for a similar invention which was technically unfeasible at the time. Whittle's jet engines were developed some years earlier than those of Germany's Hans von Ohain, who designed the first-to-fly turbojet engine as well as Austria’s Anselm Franz.\n\nWhittle demonstrated an aptitude for engineering and an interest in flying from an early age. At first he was turned down by the RAF but, determined to join the force, he overcame his physical limitations and was accepted and sent to No. 2 School of Technical Training to join No 1 Squadron of Cranwell Aircraft Apprentices. He was taught the theory of aircraft engines and gained practical experience in the engineering workshops. His academic and practical abilities as an Aircraft Apprentice earned him a place on the officer training course at Cranwell. He excelled in his studies and became an accomplished pilot. While writing his thesis he formulated the fundamental concepts that led to the creation of the turbojet engine, taking out a patent on his design in 1930."
     },
     {
       "id": "06-01-1890-e4bbc567",
@@ -1219,7 +1325,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The United States Census Bureau, officially the Bureau of the Census, is a federal statistical agency responsible for producing data about the American people and economy, under the United States Department of Commerce. The bureau's director is appointed by the president of the United States.\n\nThe Census Bureau's primary mission is conducting the United States census every ten years, which allocates the seats of the United States House of Representatives to the states based on their population. The bureau's various censuses and surveys help allocate over $675 billion in federal funds every year and it assists states, local communities, and businesses in making informed decisions. The information provided by the census informs decisions on where to build and maintain schools, hospitals, transportation infrastructure, and police and fire departments.\n\nIn addition to the decennial census, the Census Bureau continually conducts over 130 surveys and programs a year, including the American Community Survey, the United States Economic Census, and the Current Population Survey. The United States Economic Census occurs every five years and reports on American business and the American economy in order to plan business decisions. Furthermore, economic and foreign trade indicators released by the federal government typically contain data produced by the Census Bureau."
     },
     {
       "id": "06-01-1879-dd4f1c05",
@@ -1240,7 +1348,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Louis-Napoléon, Prince Imperial (Napoléon Eugène Louis Jean Joseph Bonaparte; 16 March 1856 – 1 June 1879), also known as Louis-Napoléon, was the only child of Napoleon III, Emperor of the French, and Empress Eugénie. After his father was dethroned and exiled in 1870, he moved to England with his family. On his father's death in January 1873, he was proclaimed by the Bonapartist faction as Napoléon IV.\n\nIn England, he trained as a British Army officer. Keen to see action, he persuaded the British to allow him to participate in the Anglo-Zulu War. In 1879, serving with the British armed forces, he was killed in a skirmish incident with a group of Zulus. His death caused an international sensation and sent shockwaves throughout Europe, as he was the last serious dynastic hope for the restoration of the House of Bonaparte to the throne of France."
     },
     {
       "id": "06-01-1873-55aa62ca",
@@ -1261,7 +1371,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Joseph Howe (December 13, 1804 – June 1, 1873) was a Nova Scotian journalist, politician, public servant, and poet. Howe is often ranked as one of Nova Scotia's most admired politicians and his considerable skills as a journalist and writer have made him a provincial legend.\n\nHe was born the son of John Howe and Mary Edes at Halifax and inherited from his loyalist father an undying love for Great Britain and her Empire. At age 23, the self-taught but widely read Howe purchased the Novascotian, soon making it into a popular and influential newspaper. He reported extensively on debates in the Nova Scotia House of Assembly and travelled to every part of the province writing about its geography and people.\n\nIn 1835, Howe was charged with seditious libel, a serious criminal offence, after the Novascotian published a letter attacking Halifax politicians and police for pocketing public money. Howe addressed the jury for more than six hours, citing numerous examples of civic corruption. The judge called for Howe's conviction, but swayed by his passionate address, jurors acquitted him in what is considered a landmark case in the struggle for a free press in Canada."
     },
     {
       "id": "06-01-1872-b1b2883a",
@@ -1282,7 +1394,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "James Gordon Bennett Sr. (September 1, 1795 – June 1, 1872) was a British-born American businessman who was the founder, editor and publisher of the New York Herald and a major figure in the history of American newspapers."
     },
     {
       "id": "06-01-1868-f94348ca",
@@ -1303,7 +1417,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Navajo are an Indigenous People of the Southwestern United States. The Navajo term for themselves is Diné (h). Their language is Navajo (Navajo: Diné bizaad), a Southern Athabaskan language. The states with the largest Diné populations are Arizona (140,263) and New Mexico (108,305). More than three-quarters of the Diné population resides in these two states.\n\nThe overwhelming majority of Diné are enrolled in the Navajo Nation. Some Diné are enrolled in the Colorado River Indian Tribes, another federally recognized tribe. Historic achievements of the Navajo and related tribes include the Pueblo architecture as well as the taming of the horse after European colonization. The Navajo have a rich artistic tradition in beadwork and colorful styles in painting and dress.\n\nWith more than 427,414 enrolled tribal citizens as of 2026, the Navajo Nation is the second largest federally recognized tribe in the United States. The Navajo Nation has the largest reservation in the country. The reservation straddles the Four Corners region and covers more than 27,325 square miles (70,770 square kilometers) of land in Arizona, Utah, and New Mexico. The Navajo Reservation is slightly larger than the state of West Virginia."
     },
     {
       "id": "06-01-1868-65357000",
@@ -1324,7 +1440,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "James Buchanan Jr. (April 23, 1791 – June 1, 1868) was the 15th president of the United States, serving from 1857 to 1861. A Democrat from Pennsylvania, he upheld a pro-slavery interpretation of the U.S. Constitution that did little to reverse the sectional crisis between the North and South. During his final months in office, seven Southern states seceded in response to the 1860 victory of Republican nominee Abraham Lincoln, forming the Confederacy. On April 12, 1861, Confederate forces attacked Fort Sumter, starting the American Civil War.\n\nDuring his time as a member of the Federalist Party, Buchanan was elected to the Pennsylvania House of Representatives. He won five terms in the U.S. House of Representatives, aligning with the Democratic Party of Andrew Jackson. Buchanan was appointed Minister to Russia by President Jackson in 1832 and became a U.S. senator in 1834. Serving in the Senate until 1845, he became the 17th U.S. secretary of state under President James K. Polk, and served as Minister to the United Kingdom under President Franklin Pierce from 1853 to 1856.\n\nBeginning in 1844, Buchanan became a regular contender for the Democratic Party's presidential nomination. He was nominated and won the 1856 presidential election."
     },
     {
       "id": "06-01-1862-dd6aa70b",
@@ -1345,7 +1463,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "The Peninsula campaign (also known as the Peninsular campaign) of the American Civil War was a major Union operation launched in southeastern Virginia from March to July 1862, the first large-scale offensive in the Eastern Theater. The operation, commanded by Major General George B. McClellan, was an amphibious turning movement against the Confederate States Army in Northern Virginia, intended to capture the Confederate capital of Richmond. Despite the fact that Confederate spy Thomas Nelson Conrad had obtained documents describing McClellan's battle plans from a double agent in the War Department, McClellan was initially successful against the equally cautious General Joseph E. Johnston, but the emergence of the more aggressive General Robert E. Lee turned the subsequent Seven Days Battles into a humiliating Union defeat.\n\nMcClellan landed his army at Fort Monroe and moved northwest, up the Virginia Peninsula. Confederate Brigadier General John B. Magruder's defensive position on the Warwick Line caught McClellan by surprise. His hopes for a quick advance foiled, McClellan ordered his army to prepare for a siege of Yorktown. Just before the siege preparations had been completed, the Confederates, now under the direct command of Johnston, began a withdrawal toward Richmond."
     },
     {
       "id": "06-01-1861-a5f72529",
@@ -1366,7 +1486,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "The Battle of Fairfax Court House was the first land engagement of the American Civil War with fatal casualties. On June 1, 1861, a Union scouting party clashed with the local militia in Fairfax, Virginia, resulting in the war's first deaths in action, and the first wounding of a field-grade officer.\n\nThe Union had sent a regular cavalry patrol under Lieutenant Charles H. Tompkins to estimate enemy numbers in the area. At Fairfax Court House, they surprised a small Confederate rifle company under Captain John Q. Marr, and took some prisoners. Marr rallied his unit, but was killed, and command was taken over by a civilian ex-governor of Virginia, William Smith, who forced the Union to retreat.\n\nThe engagement is judged to have been inconclusive. The Union did not gain the intelligence it was seeking, and had to delay its drive on Richmond, thus enabling the Confederates to build up their strength at Manassas in advance of the much larger bigger battle there, the following month. Tompkins was criticized for exceeding his orders, although they had been somewhat imprecise."
     },
     {
       "id": "06-01-1854-56a51cf4",
@@ -1387,7 +1509,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "The Åland War was the operations of an Anglo-French naval force against military and civilian facilities on the coast of the Grand Duchy of Finland in 1854–1856, during the Crimean War between Russia and the allied France and Britain. The war is named after the Battle of Bomarsund in Åland. Although the name of the war refers to Åland, skirmishes were also fought in other coastal towns of Finland in the Gulf of Bothnia and the Gulf of Finland.\n\nRussia, advancing on the Romanian front, had provoked the Ottoman Empire to declare war on 4 October 1853, and Britain and France decided to support the Ottomans. The purpose of the Åland War was to sever Russia's service routes and foreign trade and force it to sue for peace, and to involve Sweden in the war against Russia. The blockade was to be carried out in such a way as to render the Russian navy in the Baltic Sea inoperable by destroying the coastal defensive forts, the navy and the trade warehouses which served as foreign trade depots. A significant part of the damage was caused to Finland, as a large part of the merchant fleet flying the Russian flag at that time was in Finland, an autonomous Grand Duchy under the Russian crown since 1809.\n\nThe war had a major impact on the subsequent demilitarization of Åland."
     },
     {
       "id": "06-01-1849-6f9c12a9",
@@ -1408,7 +1532,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Alexander Ramsey (September 8, 1815 – April 22, 1903) was an American politician who was the first Minnesota Territorial governor and later a U.S. Senator. He served as a Whig and Republican in a variety of offices between the 1840s and the 1880s."
     },
     {
       "id": "06-01-1843-afa97625",
@@ -1429,7 +1555,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Henry Faulds (1 June 1843 – 24 March 1930) was a Scottish doctor, missionary and scientist who is noted for the development of fingerprinting."
     },
     {
       "id": "06-01-1833-01c7f4d5",
@@ -1450,7 +1578,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "John Marshall Harlan (June 1, 1833 – October 14, 1911) was an American lawyer and politician who served as an associate justice of the Supreme Court of the United States from 1877 until his death in 1911. He is often called \"The Great Dissenter\" due to his many dissents in cases that restricted civil liberties, including the Civil Rights Cases, Plessy v. Ferguson, and Giles v. Harris. Many of Harlan's views expressed in his notable dissents would become the official view of the Supreme Court starting from the 1950s Warren Court and onward.\n\nBorn into a prominent, slave-holding family near Danville, Kentucky, Harlan experienced a quick rise to political prominence. When the American Civil War broke out, Harlan strongly supported the Union and recruited the 10th Kentucky Infantry. Despite his opposition to the Emancipation Proclamation, he served in the war until 1863, when he was elected attorney general of Kentucky. Harlan lost his re-election bid in 1867 and joined the Republican Party in the following year, quickly emerging as the leader of the Kentucky Republican Party. In 1877, President Rutherford B. Hayes appointed Harlan to the Supreme Court."
     },
     {
       "id": "06-01-1833-1ffce0d1",
@@ -1471,7 +1601,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Oliver Wolcott Jr. (January 11, 1760 – June 1, 1833) was an American politician and judge. He was the second United States secretary of the treasury, a judge of the United States Circuit Court for the Second Circuit, and the 24th governor of Connecticut. His adult life began with working in Connecticut, followed by participating in the U.S. federal government in the Department of Treasury, before returning to Connecticut, where he spent his life before his death. Throughout his time in politics, Wolcott's political views shifted from Federalist, to Toleration, and finally Jacksonian. Oliver Wolcott Jr. is the son to Oliver Wolcott Sr., part of the Griswold-Wolcott family."
     },
     {
       "id": "06-01-1823-4c07116d",
@@ -1492,7 +1624,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Louis-Nicolas d'Avout (10 May 1770 – 1 June 1823), better known as Davout, 1st Prince of Eckmühl, 1st Duke of Auerstaedt, was a French military commander and Marshal of the Empire who served during both the French Revolutionary Wars and the Napoleonic Wars. His talent for war, along with his reputation as a stern disciplinarian, earned him the nickname \"The Iron Marshal\" (Le Maréchal de fer). He is ranked as one of Napoleon's finest commanders, and also stands among the most outstanding military commanders of the modern era.\n\nBorn into a minor noble family in Burgundy, Davout was educated at the École Militaire and joined a royal cavalry regiment in 1788. On the outbreak of the French Revolution, Davout embraced the revolutionary cause and first distinguished himself at the Battle of Neerwinden. Rapidly rising through the ranks, he took part in the 1796 Rhine campaign and Napoleon's Egyptian expedition, and by 1800 he had reached the rank of divisional general.\n\nDavout was named one of the original 18 Marshals of the Empire upon Napoleon's ascension as Emperor in 1804. As commander of the III Corps of the Grande Armée, he played a major role in the French victory at Austerlitz. He achieved further successes at Auerstedt—where he routed the Prussian army of the Duke of Brunswick despite being vastly outnumbered—as well as Eylau, Eckmühl and Wagram."
     },
     {
       "id": "06-01-1822-1fd3a09f",
@@ -1513,7 +1647,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Clementina Maude, Viscountess Hawarden (née Elphinstone Fleeming; 1 June 1822 – 19 January 1865), commonly known as Lady Clementina Hawarden, was a Scottish amateur portrait photographer of the Victorian era. She produced over 800 photographs mostly of her adolescent daughters."
     },
     {
       "id": "06-01-1815-2c7c3666",
@@ -1534,7 +1670,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Louis-Alexandre Berthier, prince de Neuchâtel et Valangin, prince de Wagram (20 November 1753 – 1 June 1815) was a French military commander who served during the French Revolutionary Wars and the Napoleonic Wars. He was twice Minister of War of France and was made a Marshal of the Empire in 1804. Berthier served as chief of staff to Napoleon Bonaparte from his first Italian campaign in 1796 until his first abdication in 1814. The operational efficiency of the Grande Armée owed much to his considerable administrative and organizational skills.\n\nBorn into a military family, Berthier served in the American Revolutionary War and survived suspicion of monarchism during the Reign of Terror before a rapid rise in the ranks of the French Revolutionary Army. Although a key supporter of the coup against the Directory that gave Napoleon supreme power, and present for his greatest victories, Berthier strongly opposed the progressive stretching of lines of communication during the Russian campaign. Allowed to retire by the restored Bourbon regime, he died by either suicide or murder shortly before the Battle of Waterloo. Berthier's reputation as a superb operational organiser remains strong among current historians."
     },
     {
       "id": "06-01-1813-7fc4b71d",
@@ -1555,7 +1693,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The United States declared war on Britain on 18 June 1812. Although peace terms were agreed upon in the December 1814 Treaty of Ghent, the war did not officially end until the peace treaty was ratified by the United States Senate on 17 February 1815.\n\nThe United States objected to British restrictions on American trade with Napoleonic France and to the Royal Navy's impressment of seamen from American vessels, including men the United States considered American citizens. Opinion in the US was split on how to respond, and although majorities in both the House and Senate voted for war in June 1812, they were divided along strict party lines, with the Democratic-Republican Party in favour and the Federalist Party against. News of British concessions made in an attempt to avoid war did not reach the US until late July, by which time the conflict was already underway. Britain, engaged in a series of conflicts against France, defended its maritime system as necessary to the defeat of Napoleon and treated many impressed sailors as British subjects. Tensions were also intensified by British relations with Indigenous confederacies resisting American expansion in the Old Northwest."
     },
     {
       "id": "06-01-1812-566de6e0",
@@ -1576,7 +1716,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The United States declared war on Britain on 18 June 1812. Although peace terms were agreed upon in the December 1814 Treaty of Ghent, the war did not officially end until the peace treaty was ratified by the United States Senate on 17 February 1815.\n\nThe United States objected to British restrictions on American trade with Napoleonic France and to the Royal Navy's impressment of seamen from American vessels, including men the United States considered American citizens. Opinion in the US was split on how to respond, and although majorities in both the House and Senate voted for war in June 1812, they were divided along strict party lines, with the Democratic-Republican Party in favour and the Federalist Party against. News of British concessions made in an attempt to avoid war did not reach the US until late July, by which time the conflict was already underway. Britain, engaged in a series of conflicts against France, defended its maritime system as necessary to the defeat of Napoleon and treated many impressed sailors as British subjects. Tensions were also intensified by British relations with Indigenous confederacies resisting American expansion in the Old Northwest."
     },
     {
       "id": "06-01-1808-ffe903a7",
@@ -1597,7 +1739,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Sir Henry Watson Parker, (1 June 1808 – 2 February 1881) was Premier of New South Wales. He fitted into colonial society and politics in the era before responsible government, but his style was not suited to the democratic politics that began to develop in 1856."
     },
     {
       "id": "06-01-1801-6d183820",
@@ -1618,7 +1762,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Brigham Young (June 1, 1801 – August 29, 1877) was an American religious leader and politician. He was the second president of the Church of Jesus Christ of Latter-day Saints (LDS Church) from 1847 until his death in 1877. He also served as the first governor of the Utah Territory from 1851 until his resignation in 1858.\n\nYoung was born in 1801 in Whitingham, Vermont, and raised in Upstate New York. After working as a painter and carpenter, he became a full-time LDS Church leader in 1835. Following a short period of service as a missionary, he moved to Missouri in 1838. Later that year, Missouri governor Lilburn Boggs signed the Mormon Extermination Order, and Young organized the migration of the Latter Day Saints from Missouri to Illinois, where he became an inaugural member of the Council of Fifty. In 1844, while he was traveling to gain support for Joseph Smith's presidential campaign, Smith was killed by a mob, igniting the Illinois Mormon War and triggering a succession crisis in the Latter Day Saint movement. After negotiating a ceasefire, Young was unanimously elected as the church's second president in 1847. During the Mormon exodus, Young led his followers west from Nauvoo, Illinois, via the Mormon Trail to the Salt Lake Valley. Once settled in Utah, he ordered the construction of numerous temples, including the Salt Lake Temple."
     },
     {
       "id": "06-01-1800-86a3a30e",
@@ -1639,7 +1785,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Sir Edward Deas Thomson (1 June 1800 – 16 July 1879) was a Scotsman who became an administrator and politician in Australia, and was chancellor of the University of Sydney in New South Wales (NSW)."
     },
     {
       "id": "06-01-1794-62a5cd1d",
@@ -1660,7 +1808,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "The Glorious First of June, also known as the Third Battle of Ushant and the Fourth Battle of Ushant, (known in France as the Bataille du 13 prairial an 2 or Combat de Prairial) was a fleet action fought on 1 June 1794 between the British and French navies during the War of the First Coalition. It was the first and largest fleet action of the French Revolutionary Wars.\n\nThe action was the culmination of the Atlantic campaign of May 1794, which had criss-crossed the Bay of Biscay over the previous month and saw both sides capturing numerous merchant ships and small warships along with engaging in two partial, but inconclusive, fleet actions. The British Channel Squadron under Admiral of the Blue Richard Howe, Earl Howe attempted to prevent the passage of a vital French grain convoy from the United States, which was protected by the French Atlantic Squadron commanded by Counter-admiral Louis Thomas Villaret de Joyeuse. The two forces clashed in the Atlantic Ocean, some 400 nautical miles (700 km) west of the French island of Ushant on 1 June 1794.\n\nAt the start of the battle, Howe defied naval convention by ordering his ships to turn towards the French and rake and engage their immediate opponent. This unexpected order was not understood by all of his captains, resulting in a piecemeal attack."
     },
     {
       "id": "06-01-1779-5d95b586",
@@ -1681,7 +1831,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "A court-martial (plural courts-martial or courts martial) is a military court, or a trial conducted in such a court. A court-martial is empowered to determine the guilt of members of the armed forces subject to military law, and, if the defendant is found guilty, to decide upon punishment. In addition, courts-martial may be used to try prisoners of war for war crimes. The Geneva Conventions require that POWs who are on trial for war crimes be subject to the same procedures as would be the holding military's own forces. Finally, courts-martial can be convened for other purposes, such as dealing with violations of martial law, and can involve civilian defendants.\n\nMost navies have a standard court-martial which convenes whenever a ship is lost; this does not presume that the captain is suspected of wrongdoing, but merely that the circumstances surrounding the loss of the ship be made part of the official record. Most military forces maintain a judicial system that tries defendants for breaches of military discipline. Some countries like France have no courts-martial in times of peace and use civilian courts instead."
     },
     {
       "id": "06-01-1773-b0c80729",
@@ -1702,7 +1854,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Wolraad Woltemade (1708 – 1 June 1773) was a Cape Dutch dairy farmer, who died while rescuing sailors from the wreck of the ship De Jonge Thomas in Table Bay on 1 June 1773. The story was reported by the Swedish naturalist Carl Peter Thunberg who was in South Africa as a surgeon for the Dutch East India Company at the time."
     },
     {
       "id": "06-01-1765-cd34ead4",
@@ -1723,7 +1877,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Johanna Christiana Sophie Vulpius von Goethe (1 June 1765 – 6 June 1816) was the longtime lover and later wife of Johann Wolfgang von Goethe."
     },
     {
       "id": "06-01-1762-ac85bf2d",
@@ -1744,7 +1900,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Edmund Ignatius Rice, F.P.M., C.F.C. (Irish: Éamonn Iognáid Rís; 1 June 1762 – 29 August 1844) was a Catholic missionary and educationalist who founded two institutes of religious brothers: the Congregation of Christian Brothers and the Presentation Brothers.\n\nRice was born in Ireland at a time when Catholics faced oppression under Penal Laws enforced by the British authorities, though reforms began in 1778 when he was a teenager. He forged a successful career in business and, after an accident that killed his wife and left his daughter disabled and with learning difficulties, devoted his life to the education of the poor.\n\nChristian Brothers and Presentation Brothers schools around the world continue to follow the traditions established by Rice (see List of Christian Brothers schools)."
     },
     {
       "id": "06-01-1679-9dd1325e",
@@ -1765,7 +1923,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Covenanters were members of a 17th-century Scottish religious and political movement, who supported a Presbyterian Church of Scotland and the primacy of its leaders in religious affairs. It originated in disputes with James VI and his son Charles I over church organisation and doctrine, but expanded into political conflict over the limits of royal authority.\n\nIn 1638, thousands of Scots signed the National Covenant, pledging to resist changes in religious practice imposed by Charles. This led to the 1639 and 1640 Bishops' Wars, which ended with the Covenanters in control of the Scottish government. In response to the Irish Rebellion of 1641, Covenanter troops were sent to Ireland, and the 1643 Solemn League and Covenant brought them into the First English Civil War on the side of Parliament.\n\nAs the Wars of the Three Kingdoms progressed, many Covenanters came to view English religious Independents like Oliver Cromwell as a greater threat than the Royalists, particularly their opposition to state religion. During the 1648 Second English Civil War, a Covenanter faction known as Engagers allied with Scots and English Royalists. A Scottish army invaded England, but was defeated. The Kirk Party now gained political power, and in 1650, agreed to provide Charles II with Scottish military support to regain the English throne, then crowned him King of Britain in 1651."
     },
     {
       "id": "06-01-1676-0130906d",
@@ -1786,7 +1946,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "The Battle of Öland was a naval battle between an allied Danish and Dutch fleet and the Swedish navy in the Baltic Sea, off the east coast of Öland on 1 June 1676. The battle was a part of the Scanian War (1675–1679) fought for supremacy over the southern Baltic. Sweden was in urgent need of reinforcements for its north German possessions; Denmark sought to ferry an army to Scania in southern Sweden to open a front on Swedish soil.\n\nJust as the battle began, the Swedish flagship Kronan sank, taking with it almost the entire crew, including the Admiral of the Realm and commander of the Swedish navy, Lorentz Creutz. The allied force under the leadership of the Dutch admiral Cornelis Tromp took full advantage of the ensuing disorder on the Swedish side. The acting commander after Creutz's sudden demise, Admiral Claes Uggla, was surrounded and his flagship Svärdet battered in a drawn-out artillery duel, then set ablaze by a fire ship. Uggla drowned while escaping the burning ship, and with the loss of a second supreme commander, the rest of the Swedish fleet fled in disorder.\n\nThe battle resulted in Danish naval supremacy, which was maintained throughout the rest of the war. The Danish King Christian V was able to ship troops over to the Swedish side of the Sound, and on 29 June a force of 14,500 men landed at Råå, just south of Helsingborg in southernmost Sweden."
     },
     {
       "id": "06-01-1675-26aa59f7",
@@ -1807,7 +1969,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Francesco Scipione Maffei (1 June 1675 – 11 February 1755) was an Italian writer and art critic, author of many articles and plays. An antiquarian with a humanist education whose publications on Etruscan antiquities stand as incunables of Etruscology, he engaged in running skirmishes in print with his rival in the field of antiquities, Antonio Francesco Gori."
     },
     {
       "id": "06-01-1670-83f9df21",
@@ -1828,7 +1992,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Charles II (29 May 1630 – 6 February 1685) was King of Scotland from 1649 until 1651 and King of England, Scotland, and Ireland from the 1660 Restoration of the monarchy until his death in 1685.\n\nCharles II was the oldest surviving child of Charles I of England, Scotland and Ireland and Henrietta Maria of France. After Charles I's execution at Whitehall on 30 January 1649, at the climax of the English Civil War, the Parliament of Scotland proclaimed Charles II king on 5 February 1649. However, England entered the period known as the English Interregnum or the English Commonwealth with a republican government eventually led by Oliver Cromwell. Cromwell defeated Charles II at the Battle of Worcester on 3 September 1651, and Charles fled to mainland Europe. Cromwell became Lord Protector of England, Scotland and Ireland. Charles spent the next nine years in exile in France, the Dutch Republic and the Spanish Netherlands. A political crisis after Cromwell's death in 1658 resulted in the restoration of the monarchy in 1660, and Charles was invited to return to Britain. On 29 May 1660, his 30th birthday, he was received in London to public acclaim.\n\nCharles's English Parliament enacted the Clarendon Code, to shore up the position of the re-established Church of England. Charles acquiesced to these new laws even though he favoured a policy of religious tolerance."
     },
     {
       "id": "06-01-1648-02e825fd",
@@ -1844,7 +2010,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The Parliamentarians, commonly called Roundheads by their enemies and in modern historiography, were the supporters of the Parliament of England during the English Civil War (1642–1651). They fought against King Charles I of England and his supporters, known as the Cavaliers or Royalists, who claimed rule by absolute monarchy and the principle of the divine right of kings. The goal of the Roundheads was to give to Parliament the supreme control over executive administration of England."
     },
     {
       "id": "06-01-1563-65687fd3",
@@ -1865,7 +2033,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Robert Cecil, 1st Earl of Salisbury (1 June 1563 – 24 May 1612) was an English statesman and alleged spymaster noted for his direction of the government during the Union of the Crowns, as Tudor England gave way to Stuart rule (1603). Lord Salisbury served as the Secretary of State of England (1596–1612) and Lord High Treasurer (1608–1612), succeeding his father as Queen Elizabeth I's Lord Privy Seal and remaining in power during the first nine years of King James I's reign until his own death.\n\nThe principal discoverer of the Gunpowder Plot of 1605, Robert Cecil remains a controversial historic figure as it is still debated at what point he first learned of the plot and to what extent he acted as an agent provocateur."
     },
     {
       "id": "06-01-1535-8fa9de70",
@@ -1886,7 +2056,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Charles V (24 February 1500 – 21 September 1558) was Holy Roman Emperor and Archduke of Austria from 1519 to 1556, King of Spain (as Charles I) from 1516 to 1556, King of Sicily and Naples from 1516 to 1554, and also Lord of the Netherlands and titular Duke of Burgundy (as Charles II) from 1506 to 1555. He was heir to and then head of the rising House of Habsburg. His dominions in Europe included the Holy Roman Empire, extending from Germany to northern Italy with rule over the Austrian hereditary lands and Burgundian Low Countries, and Spain with its possessions of the southern Italian kingdoms of Sicily, Naples, and Sardinia. In the Americas, he oversaw the continuation of Spanish colonisation and a short-lived German colonisation. The personal union of the European and American territories he ruled was the first collection of realms labelled \"the empire on which the sun never sets\".\n\nCharles was born in Flanders to Habsburg Archduke Philip the Handsome, son of Maximilian I, Holy Roman Emperor and Mary of Burgundy, and Joanna of Castile, third child of Isabella I of Castile and Ferdinand II of Aragon, the Catholic Monarchs of Spain. Heir of his grandparents, Charles inherited his family's dominions at a young age. After his father's death in 1506, he inherited the Habsburg Netherlands in the Low Countries."
     },
     {
       "id": "06-01-1412-c6ef351d",
@@ -1907,7 +2079,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Treaty of Lubowla of 1412 was a treaty between Władysław II, King of Poland, and Sigismund of Luxemburg, King of Hungary. Negotiations took place in the town of Lublo (today Stará Ľubovňa, Slovakia) and a treaty confirmed later that year in Buda."
     },
     {
       "id": "06-01-1300-4e11929e",
@@ -1928,7 +2102,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Thomas of Brotherton, 1st Earl of Norfolk (1 June 1300 – August/September 1338), was the fifth son of King Edward I of England (1239–1307), and the eldest child by his second wife, Margaret of France, the daughter of King Philip III of France. He was, therefore, a younger half-brother of King Edward II (reigned 1307–1327) and a full brother of Edmund of Woodstock, 1st Earl of Kent. He occupied the office of Earl Marshal of England."
     },
     {
       "id": "06-01-1298-89a431fa",
@@ -1949,7 +2125,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Riga, officially Riga State City (Latvian: Rīgas valstspilsēta), is the capital, primate, and largest city of Latvia and the second most-populous city in the Baltics. Home to 588,911 inhabitants (as of 2026), the city accounts for a third of Latvia's total population. The population of Riga metropolitan area, which stretches beyond the city limits, is estimated at 847,162 (as of 2025). The city lies on the Gulf of Riga at the mouth of the Daugava river where it meets the Baltic Sea. Riga's territory covers 307.17 km2 (118.60 sq mi) and lies 1–10 m (3–33 ft) above sea level on a flat and sandy plain.\n\nRiga was founded in 1201, and is a former Hanseatic League member. Riga's historical centre is a UNESCO World Heritage Site, noted for its Art Nouveau architecture and 19th century wooden architecture. Riga was the European Capital of Culture in 2014, along with Umeå in Sweden. Riga hosted the 2006 NATO Summit, the Eurovision Song Contest 2003, the 2013 World Women's Curling Championship, and the IIHF Men's World Ice Hockey Championships in 2006, 2021, and 2023. It is home to the European Union's office of European Regulators for Electronic Communications (BEREC). In 2017, it was named as the European Region of Gastronomy.\n\nIn 2019, Riga received over 1.4 million foreign visitors."
     },
     {
       "id": "06-01-193-110a9c9d",
@@ -1970,7 +2148,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Year 193 (CXCIII) was a common year starting on Monday of the Julian calendar. At the time, it was known as the Year of the Consulship of Sosius and Ericius (or, less frequently, year 946 Ab urbe condita). The denomination 193 for this year has been used since the early medieval period, when the Anno Domini calendar era became the prevalent method in Europe for naming years."
     },
     {
       "id": "06-01-0-f7368bda",
@@ -1985,7 +2165,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "The following is a list of public holidays in Armenia."
     },
     {
       "id": "06-01-0-737449d2",
@@ -2005,7 +2187,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Annibale Maria di Francia, RCJ (or Hannibal Mary di Francia; 5 July 1851 – 1 June 1927) was an Italian Rogationist Father known for founding a series of orphanages, the Rogationists and the Daughters of Divine Zeal. He has been canonised and his feast day is 1 June."
     },
     {
       "id": "06-01-0-3c6d5012",
@@ -2025,7 +2209,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "06-01-0-7289a5f0",
@@ -2040,7 +2226,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Saint Crescentinus (Italian: San Crescentino, Crescenziano) (died June 1, 303) is the patron saint of Urbino whose feast day is celebrated on June 1. Venerated as a warrior saint, he is sometimes depicted on horseback, killing a dragon, in the same manner as Saint George. However, as Martin Davies writes, \"S. Crescentino’s story, so far as I am aware, excludes a Princess or other female victim.\""
     },
     {
       "id": "06-01-0-cc4d03f1",
@@ -2060,7 +2248,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Saint Fortunatus of Spoleto (died c. AD 400) was a parish priest near Spoleto in Umbria sometime between the 4th and 5th centuries. He is venerated as a saint within the Catholic Church: the latest official edition of the Roman Martyrology commemorates Saint Fortunatus under the date of 1 June.\n\nLittle historical detail regarding Fortunatus survives, but the Roman Martyrology describes him as a native of Montefalco, a hill town near Spoleto in Umbria. He became noted for his charity and love for the poor, despite being a poor man himself. A legend told of him states that one day, while ploughing a field, Fortunatus found two coins of apparently little value. He placed them in his pocket. That evening, upon meeting a poor man on the road, Fortunatus decided to give the man the two coins. The sunlight suddenly illuminated the two coins, making them shine like gold. Not wishing to be tempted by avarice, Fortunatus quickly gave the small treasure to the poor man and hurried away.\n\nAfter his death, Fortunatus became the focus of a local cult, and the Convent of San Fortunato near Montefalco was dedicated to him."
     },
     {
       "id": "06-01-0-8c83e1d1",
@@ -2080,7 +2270,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Gawai Dayak (Iban: Ari Gawai; Bidayuh: Andu Gawai; Malay: Hari Gawai Dayak) is a form of harvest festival celebrated on 1 and 2 June annually in the state of Sarawak in Malaysia.\n\nIt is observed annually on the month of June by the Dayak ethnic groups to mark the end of the rice harvesting season and gratitude for all the blessings, harmony, sustenance and luck the tribe has received. The festival is also celebrated by Dayaks in neighbouring West Kalimantan, Indonesia on the other date, although it is still not recognised a public holiday by the republic, as well as other Dayak (particularly Iban and Bidayuh) diaspora all around Malaysia, Indonesia and abroad.\n\nThe festival is celebrated with various symbolic decoration and family and other social gatherings activities such as beauty pageants of Pekit Kumang (Dayak/Iban female), Dayung Sangon (Bidayuh female), Keligit (Orang Ulu female) and Miss Cultural Harvest Festival (female), Pekit Keling (Dayak/Iban male), Dari Pogan (Bidayuh male), dance performance of Ngajat, Pencha (sword dance), Kuntau (martial arts), and other arts and crafts performances together with the availability of food stalls throughout the festivals."
     },
     {
       "id": "06-01-0-f62cb90a",
@@ -2100,7 +2292,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Madaraka Day (\"Internal self rule\" or Self-Governance Day) is a national holiday that is celebrated every 1 June in every year in the Republic of Kenya. It commemorates the day in 1963 that Kenya attained internal self rule after being a British colony since 1920. Kenya only attained partial independence on this day in 1963 and did not become a fully established republic until about a year and a half later, on 12 December 1964. In recognition of that, Kenya also celebrates Jamhuri Day (Republic Day) on 12 December every year.\n\nMadaraka is a Swahili word for \"self authority\", \"the assignment of authority\"."
     },
     {
       "id": "06-01-0-b90b29c2",
@@ -2120,7 +2314,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 55
     },
     {
       "id": "06-01-0-58c9d467",
@@ -2140,7 +2335,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Arbor Day is a secular day of observance in which individuals and groups are encouraged to plant trees. Today, many countries observe such a holiday. Though usually observed in the spring, the date varies, depending on climate and suitable planting season."
     },
     {
       "id": "06-01-0-db190ffd",
@@ -2155,7 +2352,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Crop Over is a traditional harvest festival which began in Barbados, having had its early beginnings on the sugar cane plantations during slavery."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "date": "12-15",
   "display_date": "December 15",
-  "last_updated": "2026-11-24T11:20:42Z",
+  "last_updated": "2026-12-01T13:08:25Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -138,7 +138,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "12-15-2024-ec8f5dfc",
@@ -159,7 +160,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79
     },
     {
       "id": "12-15-2020-3ac6a44a",
@@ -180,7 +182,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Saufatu Sopoanga (22 February 1952 – 15 December 2020) was a Tuvaluan politician who served as the eighth prime minister of Tuvalu from 2 August 2002 to 27 August 2004. He drew international attention for his speeches warning about the effects of the rising sea level on Tuvalu and other low-lying island countries.\n\nHe later served as Deputy Prime Minister from 2004 to 2006. His younger brother Enele Sopoaga served as Prime Minister of Tuvalu from 2013 to 2019."
     },
     {
       "id": "12-15-2017-a5b05dd0",
@@ -201,7 +205,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12
     },
     {
       "id": "12-15-2014-f90f46c5",
@@ -217,7 +222,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50
     },
     {
       "id": "12-15-2013-c21b3058",
@@ -238,7 +244,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76
     },
     {
       "id": "12-15-2012-8292fec7",
@@ -259,7 +266,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25
     },
     {
       "id": "12-15-2011-de025726",
@@ -280,7 +288,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Christopher Eric Hitchens (13 April 1949 – 15 December 2011) was a British and American author and journalist. Known as one of the \"Four Horsemen\" of New Atheism (along with Richard Dawkins, Sam Harris, and Daniel Dennett), he gained prominence as a columnist and speaker. Hitchens's epistemological razor, which states that \"what can be asserted without evidence can also be dismissed without evidence\", is used in philosophy and law.\n\nHitchens was born and educated in Britain, graduating in 1970 from the University of Oxford with a degree in philosophy, politics, and economics. In the early 1980s, he emigrated to the United States and wrote for The Nation and Vanity Fair. Hitchens's political views evolved greatly throughout his life. Originally describing himself as a democratic socialist, he was a member of various socialist organisations in his early life, including the Trotskyist International Socialists.\n\nHitchens was critical of aspects of American foreign policy, including its involvement in Vietnam, Chile, and East Timor. However, he supported the United States in the Kosovo War, Bosnian War, and other interventions. Hitchens emphasised the centrality of the American Revolution and Constitution to his political philosophy. He also held complex views on abortion."
     },
     {
       "id": "12-15-2010-662da1f6",
@@ -301,7 +311,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75
     },
     {
       "id": "12-15-2009-4230a06e",
@@ -322,7 +333,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Granville Oral Roberts (January 24, 1918 – December 15, 2009) was an American Charismatic Christian televangelist, who was one of the first to propagate Prosperity Gospel Theology. He was ordained in the International Pentecostal Holiness Church from 1936 until his transfer to the United Methodist church in 1968, a controversial relationship that ended in 1987 when his credentials were revoked. He is considered one of the forerunners of the Charismatic movement, and at the height of his career was one of the most recognized preachers in the US. He founded the Oral Roberts Evangelistic Association and Oral Roberts University.\n\nOne of the most well-known and controversial American religious leaders of the 20th century, his preaching emphasized seed-faith. His ministries reached millions of followers worldwide spanning a period of over six decades. His healing ministry and his bringing American Charismatic movement into the mainstream had the most impact, but he also pioneered televangelism, and laid the foundations of the prosperity gospel and abundant life teachings. The breadth and style of his ministry, including his widely publicized funding appeals, made him a consistent subject of contention among critics and supporters."
     },
     {
       "id": "12-15-2008-faf35d8d",
@@ -343,7 +356,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39
     },
     {
       "id": "12-15-2001-2e9f5ba5",
@@ -364,7 +378,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94
     },
     {
       "id": "12-15-1997-55efbc4e",
@@ -380,7 +395,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25
     },
     {
       "id": "12-15-1993-aa0085cc",
@@ -401,7 +417,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Troubles (Irish: Na Trioblóidí) were an ethno-nationalist conflict in Northern Ireland that lasted from the late 1960s to 1998. Also known internationally as the Northern Ireland conflict, it is usually deemed to have ended with the Good Friday Agreement of 1998. Although centred in Northern Ireland, violence at times spilled into the Republic of Ireland, England, and mainland Europe. The conflict arose from political and nationalistic disputes with a strong ethnic and sectarian dimension. Unionists and loyalists, mostly Ulster Protestants, wanted Northern Ireland to remain in the United Kingdom, while Irish nationalists and republicans, mostly Irish Catholics, wanted it to join a united Ireland. Despite the division between Protestants and Catholics, it was not a religious war.\n\nTensions escalated during a campaign by the Northern Ireland Civil Rights Association to end discrimination against the Catholic‑nationalist minority. The government attempted to suppress the protests, and the Royal Ulster Constabulary (RUC) was criticised for sectarianism and police brutality. Loyalists opposed the campaign, believing it was a front for republican activity. The August 1969 riots led to the deployment of British troops, in what became the British Army's longest operation."
     },
     {
       "id": "12-15-1989-663fe8e8",
@@ -422,7 +440,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28
     },
     {
       "id": "12-15-1985-9660216f",
@@ -443,7 +462,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Sir Seewoosagur Ramgoolam (18 September 1900 – 15 December 1985), often known as SSR or Chacha (\"uncle\"), was a Mauritian physician and statesman who led Mauritius to independence from the United Kingdom. He was the colony's chief minister from 1961 and premier from 1964, the first prime minister of independent Mauritius from 1968 to 1982, and governor-general from 1983 until his death. He is widely known in Mauritius as the \"Father of the Nation\".\n\nThe son of an indentured labourer from Bihar, Ramgoolam was born in a village in eastern Mauritius. He studied medicine in London, where he joined the Fabian Society and Indian nationalist circles and met Mahatma Gandhi. After returning home in 1935 he became a leader of the Indo-Mauritian community, co-founded the newspaper Advance and was nominated to the colony's Council of Government in 1940. Elected to the Legislative Council in 1948, he became the leader of the Labour Party group in the council and, by 1958, of the party itself. He campaigned for universal suffrage and ministerial government, both of which Britain conceded in the late 1950s.\n\nAs chief minister and premier, Ramgoolam led the parties that sought independence at the Lancaster House conference of 1965."
     },
     {
       "id": "12-15-1978-006ebfe3",
@@ -464,7 +485,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "James Earl Carter Jr. (October 1, 1924 – December 29, 2024) was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981. A member of the Democratic Party, Carter served as the 76th governor of Georgia from 1971 to 1975 and in the Georgia State Senate from 1963 to 1967. He lived longer than any other president in U.S. history, reaching age 100.\n\nBorn in Plains, Georgia, Carter graduated from the U.S. Naval Academy in 1946 and joined the submarine service before returning to his family's peanut farm. He was active in the civil rights movement, then served as a state senator and the 76th governor, one of the first of the \"New South governors\" committed to desegregation. After announcing his candidacy in 1976, Carter secured the Democratic nomination as a dark horse little known outside his home state before narrowly defeating Republican incumbent Gerald Ford in the general election.\n\nAs president, Carter pardoned all Vietnam draft evaders and negotiated major foreign policy agreements, including the Camp David Accords, the Panama Canal Treaties, and the second round of Strategic Arms Limitation Talks, and he established diplomatic relations with China. He created a national energy policy that included conservation, price control, and new technology. He signed bills that created the Departments of Energy and Education."
     },
     {
       "id": "12-15-1974-5e7d2073",
@@ -485,7 +508,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Anatoly Mikhailovich Litvak OBE (born Anatoly Moishevich Litvak; June 3, 1902 – December 15, 1974), commonly known as Anatole Litvak, was a Ukrainian and American filmmaker. Born to Jewish parents in Kiev, then in the Russian Empire, he began his theatrical training at age 13 in Saint Petersburg, where he lived through the end of the Russian Revolution. He began his film directing career in Germany and France, before moving to the United States in the late 1930s.\n\nLitvak was notable for directing little-known foreign actors to early fame and is believed to have contributed to several actors winning Academy Awards. In 1936 he directed Mayerling, a film which made French actors Charles Boyer and Danielle Darrieux international stars. He returned Swedish star Ingrid Bergman to popularity with American audiences in 1956 with Anastasia, in which she won her second Oscar. He directed Olivia de Havilland to an Academy Award nomination for The Snake Pit (1948). He directed Jean Gabin in his screen debut and directed Elia Kazan in his earliest acting role, City for Conquest.\n\nLitvak directed Confessions of a Nazi Spy in 1939, starring Edward G. Robinson, which used actual newsreel footage from U.S. Nazi rallies. As a refugee from Nazi Germany, Litvak was among the few directors who tried to open Hollywood's eyes to the threat Germany posed to Europe and the world."
     },
     {
       "id": "12-15-1973-aa530b87",
@@ -506,7 +531,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "John Paul Getty III (born Eugene Paul Getty II; November 4, 1956 – February 5, 2011) was a grandson of the American oil tycoon J. Paul Getty, who was once the richest man in the world. While living in Rome in 1973, he was kidnapped by the 'Ndrangheta, an Italian criminal organization based in Calabria, and held for a $17 million ransom. His grandfather initially refused to pay, but, after John Paul Getty III's severed ear was received by a newspaper, his grandfather relented to a new, lower demand, and Getty was released five months after being kidnapped. Getty subsequently developed an addiction to alcohol and other drugs, leading to an overdose and stroke in 1981 at the age of 25, which left him severely disabled for the rest of his life."
     },
     {
       "id": "12-15-1970-ee126740",
@@ -527,7 +554,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63
     },
     {
       "id": "12-15-1966-3da58a06",
@@ -548,7 +576,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Major-General Robert Keith Arbuthnott, 15th Viscount of Arbuthnott, (21 August 1897 – 15 December 1966) was a senior British Army officer who served in both the First World War and the Second World War."
     },
     {
       "id": "12-15-1966-6fd23d41",
@@ -569,7 +599,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Walter Elias Disney (DIZ-nee; December 5, 1901 – December 15, 1966) was an American animator, film producer, voice actor, and entrepreneur. A pioneer of the American animation industry, he introduced several developments in the production of cartoons. As a film producer, he holds the record for most Academy Awards won by (22) and nominated for (59) an individual. He was presented with two Golden Globe Special Achievement Awards and an Emmy Award, among other honors. Several of his films are included in the National Film Registry by the Library of Congress and have also been named as some of the greatest films ever by the American Film Institute.\n\nBorn in Chicago in 1901 and raised largely in Missouri, Disney developed an early interest in drawing. He took art classes as a boy and took a job as a commercial illustrator at the age of 18. He moved to California in the early 1920s and set up the Disney Brothers Studio (now the Walt Disney Company) with his brother Roy. With Ub Iwerks, he developed the character Mickey Mouse in 1928, his first highly popular success; he also provided the voice for his creation in the early years. As the studio grew, he became more adventurous, introducing synchronized sound, full-color three-strip Technicolor, animated feature films and technical developments in cameras."
     },
     {
       "id": "12-15-1965-63f99cba",
@@ -590,7 +622,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Project Gemini was the second United States human spaceflight program to fly. It was conducted after the first American crewed space program, Project Mercury, while the Apollo program was still in early development. Gemini was conceived in 1961 and concluded in 1966. The Gemini spacecraft carried a two-astronaut crew. Ten Gemini crews and 16 individual astronauts flew low Earth orbit (LEO) missions during 1965 and 1966.\n\nGemini's objective was the development of space travel techniques to support the Apollo mission to land astronauts on the Moon. In doing so, it allowed the United States to catch up and overcome the lead in human spaceflight capability the Soviet Union had obtained in the early years of the Space Race, by demonstrating mission endurance up to just under 14 days, longer than the eight days required for a round trip to the Moon; methods of performing extravehicular activity (EVA) without tiring; and the orbital maneuvers necessary to achieve rendezvous and docking with another spacecraft. This left Apollo free to pursue its prime mission without spending time developing these techniques.\n\nAll Gemini flights were launched from Launch Complex 19 (LC-19) at Cape Kennedy Air Force Station in Florida. Their launch vehicle was the Titan II GLV, a modified intercontinental ballistic missile."
     },
     {
       "id": "12-15-1962-1d66d727",
@@ -611,7 +645,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89
     },
     {
       "id": "12-15-1961-006531ed",
@@ -632,7 +667,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Otto Adolf Eichmann (19 March 1906 – 1 June 1962) was a German-Austrian official of the Nazi Party, an officer of the Schutzstaffel (SS), a convicted war criminal, and one of the major organizers of the Holocaust. He participated in the January 1942 Wannsee Conference, at which the implementation of the genocidal Final Solution to the Jewish Question was planned. Following this, he was tasked by SS-Obergruppenführer Reinhard Heydrich with facilitating and managing the logistics involved in the mass deportation of millions of Jews to Nazi ghettos and Nazi extermination camps across German-occupied Europe. He was captured and detained by the Allies in 1945, but he escaped and eventually settled in Argentina. In May 1960, he was tracked down and abducted by Israel's Mossad intelligence agency and put on trial before a special tribunal of the Jerusalem District Court. The highly publicised Eichmann trial resulted in his conviction in Jerusalem, following which he was executed by hanging in 1962.\n\nAfter doing poorly in school, Eichmann briefly worked for his father's mining company in Austria, where the family had moved in 1914. He worked as a travelling oil salesman beginning in 1927, and joined both the Nazi Party and the SS in 1932."
     },
     {
       "id": "12-15-1960-f64c154e",
@@ -653,7 +690,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73
     },
     {
       "id": "12-15-1960-32b7680f",
@@ -674,7 +712,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30
     },
     {
       "id": "12-15-1958-120ed25b",
@@ -695,7 +734,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Wolfgang Ernst Friedrich Pauli (25 April 1900 – 15 December 1958) was an Austrian theoretical physicist and a pioneer of quantum mechanics. In 1945, after having been nominated by Albert Einstein, Pauli received the Nobel Prize in Physics \"for the discovery of the Exclusion Principle, also called the Pauli Principle\". The discovery involved spin theory, which is the basis of a theory of the structure of matter.\n\nTo preserve the conservation of energy in beta decay, Pauli proposed the existence of the neutrino in 1930. Neutrinos were first detected in 1956."
     },
     {
       "id": "12-15-1954-8c5dcb9a",
@@ -716,7 +757,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67
     },
     {
       "id": "12-15-1954-ac37eb3c",
@@ -737,7 +779,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82
     },
     {
       "id": "12-15-1954-641fec84",
@@ -758,7 +801,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19
     },
     {
       "id": "12-15-1950-4a87483a",
@@ -779,7 +823,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Vallabhbhai Patel (31 October 1875 – 15 December 1950), commonly known as Sardar Patel, was an Indian independence activist, lawyer and statesman who served as the first Deputy Prime Minister and Home Minister of India from 1947 to 1950. He was a senior leader of the Indian National Congress, who played a significant role in the Indian independence movement and India's political integration. In India and elsewhere, he was often called Sardar meaning \"chief\". He acted as the Home Minister during the political integration of India and the Indo-Pakistani War of 1947.\n\nPatel was born in Nadiad city (present-day Kheda district, Gujarat) and raised in the countryside of the state of Gujarat. He was a successful lawyer. One of Mahatma Gandhi's earliest political lieutenants, he organised peasants from Kheda, Borsad and Bardoli in Gujarat in non-violent civil disobedience against the British Raj, becoming one of the most influential leaders in Gujarat. He was appointed as the 49th President of Indian National Congress. Under the chairmanship of Patel \"Fundamental Rights and Economic Policy\" resolution was passed by the Congress. Patel's position at the highest level in the Congress was largely connected with his role from 1934 onwards (when the Congress abandoned its boycott of elections) in the party organisation."
     },
     {
       "id": "12-15-1947-7b89d392",
@@ -800,7 +846,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Crawford Vaughan (14 July 1874 – 15 December 1947) was an Australian politician, and the Premier of South Australia from 1915 to 1917. He was a member of the South Australian House of Assembly from 1905 to 1918, representing Torrens (1905–1915) and Sturt (1915–1918). Elected for the United Labor Party, he served as Treasurer in the Verran government, succeeded Verran as Labor leader in 1913, and was elected Premier after the Labor victory at the 1915 state election.\n\nVaughan's career was curtailed by the 1916–17 Labor split over conscription in World War I, as Vaughan and other supporters of conscription were expelled from the Labor Party in early 1917. Vaughan continued in office until July heading a minority government of the splinter National Party; however, his government was then ousted by the conservative Liberal Union opposition of Archibald Peake. The National Party went into coalition, serving under Peake as junior instead of senior partner, but Vaughan did not take a ministerial portfolio, spent most of his remaining term overseas, and was defeated at the 1918 election after launching a last-minute campaign as an independent candidate."
     },
     {
       "id": "12-15-1946-8eb8d1fd",
@@ -821,7 +869,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "12-15-1945-b381689a",
@@ -842,7 +891,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84
     },
     {
       "id": "12-15-1945-167e3df8",
@@ -863,7 +913,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23
     },
     {
       "id": "12-15-1944-3d066d82",
@@ -884,7 +935,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54
     },
     {
       "id": "12-15-1943-7ab34a49",
@@ -905,7 +957,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "12-15-1942-ffb5e921",
@@ -926,7 +980,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "12-15-1942-dfd358d8",
@@ -947,7 +1003,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64
     },
     {
       "id": "12-15-1941-753d38db",
@@ -968,7 +1025,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "The Holocaust saw the systematic mass murder of Jews in the Reichskommissariat Ukraine, the General Government, the Crimean General Government and some areas which were located to the east of Reichskommissariat Ukraine (all of those areas were under the military control of Nazi Germany), in the Transnistria Governorate and Bessarabia, Northern Bukovina and the Hertsa region (all of those areas were then part of Romania, with the latter three areas being re-annexed) and Carpathian Ruthenia (then part of Hungary) during World War II. The listed areas are currently parts of Ukraine (except modern-day Transnistria).\n\nBefore the German invasion of the Soviet Union in June 1941, Ukraine was home to one of Europe's largest Jewish populations. During the Holocaust, at least 1.5 million Jews were murdered within the borders of present-day Ukraine. Most were shot near their homes by German forces and local collaborators rather than deported to extermination camps. The chances of survival varied depending on which occupying authority controlled an area and whether residents had been able to evacuate before the German advance.\n\nBetween 1941 and 1945, between 850,000 and 1,600,000 Jews were killed in Ukraine, which included assistance of local collaborators."
     },
     {
       "id": "12-15-1939-e734e63b",
@@ -989,7 +1048,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96
     },
     {
       "id": "12-15-1933-ff11671a",
@@ -1010,7 +1070,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91
     },
     {
       "id": "12-15-1930-018b2c26",
@@ -1031,7 +1092,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Josephine Edna O'Brien (15 December 1930 – 27 July 2024) was an Irish novelist, memoirist, playwright, poet and short-story writer.\n\nO'Brien's works often revolve around the inner feelings of women and their problems relating to men and society as a whole. Her first novel, The Country Girls (1960), has been credited with breaking silence on sexual matters and social issues during a repressive period in Ireland after the Second World War. The book was banned and denounced from the pulpit. Many of her novels were translated into French. Her memoir, Country Girl, was published in 2012, and her last novel, Girl, was published in 2019. Many of her novels were based in Ireland, especially in County Clare, but Girl was a fictional account of a victim of the 2014 Chibok kidnapping in Nigeria.\n\nIn 2015, O'Brien was elected to Aosdána by her fellow artists and honoured with the title Saoi. She was the recipient of many other awards and honours, winning the Irish PEN Award in 2001 and the biennial David Cohen Prize in 2019. France made her a Commandeur de l'Ordre des Arts et des Lettres in 2021. Her short story collection Saints and Sinners won the 2011 Frank O'Connor International Short Story Award, the world's richest prize for that genre."
     },
     {
       "id": "12-15-1928-f0a8c58b",
@@ -1052,7 +1115,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Friedrich Stowasser (15 December 1928 – 19 February 2000), better known by his pseudonym Friedensreich Regentag Dunkelbunt Hundertwasser, was an Austrian visual artist, architect and activist.\n\nHundertwasser stood out as an opponent of \"a straight line\" and any standardisation, expressing this concept in the field of building design. He was also a vocal environmentalist who integrated nature in his architectural designs. His best known work is the Hundertwasserhaus in Vienna, which has become a notable place of interest in the Austrian capital, characterised by imaginative vitality and uniqueness. He also designed KunstHausWien, an art gallery which houses a permanent collection of his works, and dozens of other buildings. He emigrated to the Far North of New Zealand in the 1970s, where he lived and worked for most of the rest of his life."
     },
     {
       "id": "12-15-1919-d4a7f0c2",
@@ -1068,7 +1133,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59
     },
     {
       "id": "12-15-1917-1bc3fd72",
@@ -1089,7 +1155,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36
     },
     {
       "id": "12-15-1916-382d989e",
@@ -1110,7 +1177,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Maurice Hugh Frederick Wilkins (15 December 1916 – 5 October 2004) was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific understanding of phosphorescence, isotope separation, optical microscopy, and X-ray diffraction. He is most noted for initiating and leading early X-ray diffraction studies on DNA at King's College London, and for his pivotal role in enabling the discovery of the double helix structure of DNA.\n\nWilkins began investigating nucleic acids in 1948. By 1950, he and his team had produced some of the first high-quality X-ray diffraction images of DNA fibers. The following year, Wilkins presented this work at a conference in Naples, where it significantly influenced James Watson, prompting Watson to pursue DNA structure research with Francis Crick.\n\nIn 1951, Rosalind Franklin joined King’s College and was assigned to the same DNA project, though without a clear delineation of leadership. Tensions developed due to overlapping roles and lack of administrative clarity. During this period, Franklin and graduate student Raymond Gosling captured the high-resolution Photo 51, a diffraction image of B-form DNA. In early 1953, John Randall instructed Gosling to hand it over to Wilkins. Wilkins, in turn, showed it to Watson—without Franklin's consent."
     },
     {
       "id": "12-15-1916-10ca3234",
@@ -1131,7 +1200,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22
     },
     {
       "id": "12-15-1914-ead2804d",
@@ -1152,7 +1222,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11
     },
     {
       "id": "12-15-1914-6a57a8de",
@@ -1173,7 +1244,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "12-15-1907-a566bb65",
@@ -1194,7 +1267,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81
     },
     {
       "id": "12-15-1906-4575e807",
@@ -1215,7 +1289,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23
     },
     {
       "id": "12-15-1905-ede56bd6",
@@ -1236,7 +1311,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "12-15-1903-179fd5a6",
@@ -1257,7 +1333,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81
     },
     {
       "id": "12-15-1903-ceb92ad6",
@@ -1278,7 +1355,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "12-15-1902-9ccaa6a9",
@@ -1299,7 +1377,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20
     },
     {
       "id": "12-15-1899-c7c7eb20",
@@ -1320,7 +1399,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The British Army is the land warfare force of the United Kingdom responsible for defending the UK, the British Overseas Territories and Crown Dependencies. The British Army, founded in 1707, has seen involvement in most of the world's major wars throughout history, including both world wars.\n\nThe British Army traces back to 1707 and the formation of the united Kingdom of Great Britain which joined the Kingdoms of England and Scotland into a single state and, with that, united the English Army and the Scots Army as the British Army. The English Bill of Rights 1689 and Scottish Claim of Right Act 1689 require parliamentary consent for the Crown to maintain a peacetime standing army. Members of the British Army swear allegiance to the monarch as their commander-in-chief. The army is administered by the Ministry of Defence and commanded by the Chief of the General Staff."
     },
     {
       "id": "12-15-1893-e31566e6",
@@ -1341,7 +1422,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76
     },
     {
       "id": "12-15-1892-8cbac2a7",
@@ -1362,7 +1444,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89
     },
     {
       "id": "12-15-1890-349f3cb1",
@@ -1383,7 +1466,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93
     },
     {
       "id": "12-15-1886-3e4c34da",
@@ -1404,7 +1488,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 1
     },
     {
       "id": "12-15-1886-872bd16b",
@@ -1425,7 +1510,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17
     },
     {
       "id": "12-15-1878-8eaf5189",
@@ -1446,7 +1532,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25
     },
     {
       "id": "12-15-1871-96186960",
@@ -1467,7 +1554,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6
     },
     {
       "id": "12-15-1869-cb5d3f09",
@@ -1488,7 +1576,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "The Ezo Island Government (蝦夷島政府, Ezogashima Seifu), also known as the Republic of Ezo (蝦夷共和國, Ezo Kyōwakoku), was a short-lived separatist state established in 1869 on the island of Ezo, now Hokkaido, by a part of the former military of the Tokugawa shogunate at the end of the Bakumatsu period in Japan. It was the first government to attempt to institute democracy in Japan, though voting was limited to the samurai caste. The Republic of Ezo existed for five months before being annexed by the newly established Empire of Japan."
     },
     {
       "id": "12-15-1864-d16a7225",
@@ -1509,7 +1599,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "12-15-1862-c5b07103",
@@ -1530,7 +1622,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "12-15-1861-1ff2c072",
@@ -1551,7 +1645,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Charles Edgar Duryea (December 15, 1861 – September 28, 1938) was an American engineer. He was the engineer of the second working American gasoline-powered car and co-founder of Duryea Motor Wagon Company. He was born near Canton, Illinois, a son of George Washington Duryea and Louisa Melvina Turner, and died in Philadelphia, Pennsylvania, but spent most of his life working in Springfield, Massachusetts."
     },
     {
       "id": "12-15-1861-2ea11a8c",
@@ -1572,7 +1668,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Pehr Evind Svinhufvud af Qvalstad (Finland Swedish: [ˈpæːr ˈeːʋin (d) ˈsviːnhʉːʋʉd ɑːv kʋɑːlstɑːd], 15 December 1861 – 29 February 1944) served as the president of Finland from 1931 to 1937. Before 1917, as a lawyer, judge, and politician in the Grand Duchy of Finland (at that time an autonomous state within the Russian Empire), Svinhufvud played a major role in the movement for Finnish independence, and he presented the Declaration of Independence to the Parliament on 15 December [O.S. 2 December] 1917.\n\nFrom December 1917 until May 1918, Svinhufvud operated as the first head of government of independent Finland as Chairman of the Senate. He led the White government during the Finnish Civil War of January to May 1918, while Mannerheim led the White Finnish armies. After the war, he served as Finland's first temporary head of state with the title of Regent (May to December 1918) during the project to establish a German-aligned monarchy in the country, prior to stepping down in favour of Mannerheim. He later served as Prime Minister from 1930 to 1931, before his election as national president in January 1931. During his presidency, Svinhufvud successfully called for an end to the Mäntsälä rebellion of 1932."
     },
     {
       "id": "12-15-1860-60616a51",
@@ -1593,7 +1691,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Niels Ryberg Finsen (15 December 1860 – 24 September 1904) was a physician and scientist. In 1903, he was awarded the Nobel Prize in Medicine and Physiology \"in recognition of his contribution to the treatment of diseases, especially lupus vulgaris, with concentrated light radiation, whereby he has opened a new avenue for medical science.\""
     },
     {
       "id": "12-15-1859-851490af",
@@ -1614,7 +1714,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "L. L. Zamenhof (15 December 1859 – 14 April 1917) was the creator of Esperanto, the most widely used constructed international auxiliary language.\n\nZamenhof published Esperanto in 1887, although his initial ideas date back as far as 1873. He grew up fascinated by the idea of a world without war and believed that this could happen with the help of a new international auxiliary language (IAL). The language was intended as a tool to gather people together through neutral, fair, equitable communication. He successfully formed a community which has survived to this day, despite the World Wars of the 20th century and various attempts to reform the language or create more modern IALs (Esperanto itself had displaced another similarly-motivated language, Volapük). Additionally, Esperanto has developed like other languages: through the interaction and creativity of its users.\n\nIn light of his achievements, and his support of intercultural dialogue, UNESCO selected Zamenhof as one of its eminent personalities of 2017, on the 100th anniversary of his death. According to Esperanto communities, as of 2019 there are approximately 2 million people speaking Esperanto, including approximately 1,000 native speakers, although evidence to that has been heavily disputed, and the last major effort to improve the estimate occurred in 2004."
     },
     {
       "id": "12-15-1855-0dc4ff47",
@@ -1635,7 +1737,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Jacques Charles François Sturm (29 September 1803 – 15 December 1855) was a Swiss and French mathematician, who made a significant addition to equation theory with his work, Sturm's theorem."
     },
     {
       "id": "12-15-1852-ecb759d6",
@@ -1656,7 +1760,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Antoine Henri Becquerel (15 December 1852 – 25 August 1908) was a French experimental physicist who shared the 1903 Nobel Prize in Physics with Marie and Pierre Curie for his discovery of radioactivity. He also identified that beta particles are high-speed electrons, made observations that laid the groundwork for Ernest Rutherford's theory of radioactive transmutation, and noted the physiological effects of radioactivity which sparked medical applications as radiotherapy."
     },
     {
       "id": "12-15-1832-8086e024",
@@ -1677,7 +1783,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88
     },
     {
       "id": "12-15-1817-4ed49e73",
@@ -1698,7 +1805,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Federigo, Vincenzo Antonio, Ludovico Zuccari (Isola di Sora, 26 August 1783 – Barra (Naples), 15 December 1817) was an Italian astronomer, professor of Astronomy at the Naples University, professor of Mathematical Geography at the Military Academy of Naples and director of the Astronomical Observatory of Naples.\n\nHe studied in Naples and Rome, also becoming passionate about literature and fine arts. In 1807 he was appointed professor of spherical trigonometry and mathematical geography at the Real Scuola della Nunziatella. After the death of Ferdinando Messia de Prado, Zuccari was sent, in 1809, by King Joachim Murat to Milan at the Brera Observatory to specialize in Astronomy with Barnaba Oriani.\n\nOn 17 August 1811 Murat sent him back to Naples, appointing him director of the Observatory located at the ancient monastery of San Gaudioso."
     },
     {
       "id": "12-15-1791-907b8880",
@@ -1719,7 +1828,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "The United States Bill of Rights comprises the first ten amendments to the United States Constitution. It was proposed following the often bitter 1787–88 debate over the ratification of the Constitution and written to address the objections raised by Anti-Federalists. The amendments of the Bill of Rights add to the Constitution specific guarantees of personal freedoms, such as freedom of speech, the right to publish, practice religion, possess firearms, to assemble, and other natural and legal rights, along with substantially regulating criminal procedure. Its clear limitations on the government's power in judicial and other proceedings include explicit declarations that all powers not specifically granted to the federal government by the Constitution are reserved to the states or the people. The concepts codified in these amendments are built upon those in earlier documents, especially the Virginia Declaration of Rights (1776), as well as the Northwest Ordinance (1787), the English Bill of Rights (1689), and Magna Carta (1215).\n\nLargely because of the efforts of Representative James Madison, who studied the deficiencies of the Constitution pointed out by Anti-Federalists and then crafted a series of corrective proposals, Congress approved twelve articles of amendment on September 25, 1789, and submitted them to the states for ratification."
     },
     {
       "id": "12-15-1789-423c9af5",
@@ -1740,7 +1851,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30
     },
     {
       "id": "12-15-1778-48bbb44e",
@@ -1761,7 +1873,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "12-15-1753-0fb02f6c",
@@ -1782,7 +1896,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Richard Boyle, 3rd Earl of Burlington (25 April 1694 – 4 December 1753) was a British architect and politician often called the \"Apollo of the Arts\" and the \"Architect Earl\". The son of the 2nd Earl of Burlington and 3rd Earl of Cork, Burlington never took more than a passing interest in politics despite his position as a Privy Counsellor and a member of both the British and Irish upper chambers.\n\nHis great interests in life were architecture and landscaping, and he is remembered for being a builder and a patron of architects, craftsmen and landscapers, Indeed, he is credited with bringing Palladian architecture to Britain and Ireland. His major projects include Burlington House, Westminster School, Chiswick House and Northwick Park."
     },
     {
       "id": "12-15-1673-a0c97cab",
@@ -1803,7 +1919,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62
     },
     {
       "id": "12-15-1651-5ce26198",
@@ -1824,7 +1941,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30
     },
     {
       "id": "12-15-1621-0d49060d",
@@ -1845,7 +1963,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28
     },
     {
       "id": "12-15-1546-7aa7095c",
@@ -1866,7 +1985,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45
     },
     {
       "id": "12-15-1467-51c65310",
@@ -1887,7 +2007,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Stephen III, better known as Stephen the Great (Romanian: Ștefan cel Mare; died 2 July 1504), was Voivode of Moldavia from 1457 until his death. He was one of the most prominent rulers of late medieval Eastern Europe, noted for his long reign, military leadership and astute diplomacy. His efforts to preserve Moldavian autonomy from more powerful neighboring states such as the Ottoman Empire, Poland and Hungary, as well as his aptitude for nation-building and repute as a protector of the Christian faith, made him into a national hero in both Romania and Moldova. He is canonised by the Romanian Orthodox Church.\n\nIn 1450, Stephen with his father, Bogdan II, repulsed the Polish invasion of Moldavia. However, his father was assassinated in 1451, with Stephen taking refuge in Transylvania. Following a period of internal strife, Stephen took the Moldavian throne in 1457, after his victory at the Battle of Orbic, with his cousin Vlad the Impaler's support. Peter Aaron, the murderer of Stephen's father, was deposed and sought refuge in Poland. Stephen attacked Polish territory and prevented Casimir IV Jagiellon, King of Poland, from supporting Peter, but eventually acknowledged Casimir's suzerainty in 1459. Stephen decided to recapture Chilia (now Kiliia in Ukraine), an important port on the Danube, which brought him into conflict with Hungary and Wallachia."
     },
     {
       "id": "12-15-1270-8f0aa7cd",
@@ -1908,7 +2030,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59
     },
     {
       "id": "12-15-1256-bc3af314",
@@ -1929,7 +2052,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "The Mongols are an East Asian ethnic group native to Mongolia and China (Inner Mongolia and other 11 autonomous territories), as well as parts of southern Siberia. The Mongols are the principal member of the large family of Mongolic peoples. The Oirats and the Buryats are classified either as distinct ethno-linguistic groups or as subgroups of Mongols.\n\nThe Mongols are bound together by a common heritage and ethnic identity, descending from the Proto-Mongols. Their indigenous dialects are collectively known as the Mongolian language. The contiguous geographical area in which the Mongols primarily live is referred to as the Mongol heartland, especially in discussions of the Mongols' history under the Mongol Empire and Northern Yuan."
     },
     {
       "id": "12-15-1167-0d2b0585",
@@ -1950,7 +2075,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87
     },
     {
       "id": "12-15-1161-30a415ba",
@@ -1971,7 +2097,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "The Jin–Song Wars were a series of conflicts between the Jurchen-led Jin dynasty (1115–1234) and the Han-led Song dynasty (960–1279). In 1115, Jurchen tribes rebelled against their overlords, the Khitan-led Liao dynasty (916–1125), and declared the formation of the Jin. Allying with the Song against their common enemy the Liao dynasty, the Jin promised to cede to the Song the Sixteen Prefectures that had fallen under Liao control since 938. The Song agreed but the Jin's quick defeat of the Liao combined with Song military failures made the Jin reluctant to cede territory. After a series of negotiations that embittered both sides, the Jurchens attacked the Song in 1125, dispatching one army to Taiyuan and the other to Bianjing (modern Kaifeng), the Song capital.\n\nSurprised by news of an invasion, Song general Tong Guan retreated from Taiyuan, which was besieged and later captured. As the second Jin army approached the capital, Song emperor Huizong abdicated and fled south. Qinzong, his eldest son, was enthroned. The Jin dynasty laid siege to Kaifeng in 1126, but Qinzong negotiated their retreat from the capital by agreeing to a large annual indemnity. Qinzong reneged on the deal and ordered Song forces to defend the prefectures instead of fortifying the capital. The Jin resumed war and again besieged Kaifeng in 1127."
     },
     {
       "id": "12-15-1025-a76969a8",
@@ -1992,7 +2120,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Constantine VIII (Greek: Κωνσταντῖνος, romanized: Kōnstantīnos; 960 – 11/12 November 1028) was de jure Byzantine emperor from 962 until his death. He was the younger son of Emperor Romanos II and Empress Theophano. He was nominal co-emperor from 962, successively with his father; his stepfather, Nikephoros II Phokas; his uncle, John I Tzimiskes; and his brother, Basil II. Basil's death in 1025 left Constantine as the sole emperor. He occupied the throne for 66 years in total, making him de jure the longest-reigning amongst all Roman emperors since Augustus.\n\nConstantine displayed a lifelong lack of interest in politics, statecraft and the military, and during his brief sole reign the government of the Byzantine Empire suffered from mismanagement and neglect. He had no sons and was instead succeeded by Romanos Argyros, husband of his daughter Zoe."
     },
     {
       "id": "12-15-687-6db669ca",
@@ -2013,7 +2143,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60
     },
     {
       "id": "12-15-533-b919ef17",
@@ -2034,7 +2165,8 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65
     },
     {
       "id": "12-15-0-c5373690",
@@ -2049,7 +2181,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 8
     },
     {
       "id": "12-15-0-75dc9101",
@@ -2064,7 +2197,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 25
     },
     {
       "id": "12-15-0-7af3d50f",
@@ -2079,7 +2213,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 15
     },
     {
       "id": "12-15-0-936797c6",
@@ -2099,7 +2234,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3
     },
     {
       "id": "12-15-0-6bba6b84",
@@ -2119,7 +2255,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 65
     },
     {
       "id": "12-15-0-e1589b46",
@@ -2134,7 +2271,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 10
     },
     {
       "id": "12-15-0-3f02ba87",
@@ -2149,7 +2287,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 14
     },
     {
       "id": "12-15-0-feab28ac",
@@ -2169,7 +2308,8 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 28
     }
   ]
 }

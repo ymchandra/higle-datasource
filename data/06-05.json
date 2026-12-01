@@ -1,7 +1,7 @@
 {
   "date": "06-05",
   "display_date": "June 5",
-  "last_updated": "2026-11-24T11:20:17Z",
+  "last_updated": "2026-12-01T12:07:19Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -137,7 +137,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "The Boeing CST-100 Starliner is a spacecraft designed to transport crew to and from the International Space Station (ISS) and other low-Earth-orbit destinations. Under development by Boeing under NASA's Commercial Crew Program (CCP), it consists of a reusable crew capsule and an expendable service module.\n\nSlightly larger than the Apollo command module or SpaceX Crew Dragon, but smaller than the Orion capsule, the Starliner can accommodate a crew of up to seven, though NASA plans to fly no more than four. It can remain docked to the ISS for up to seven months and is launched on an Atlas V N22 rocket from Cape Canaveral Space Launch Complex 41 in Florida.\n\nIn 2014, NASA awarded Boeing a US$4.2 billion fixed-price contract to develop and operate Starliner, while SpaceX received $2.6 billion to develop and operate Crew Dragon. By February 2025, Boeing's effort had exceeded its budget by at least $2 billion."
     },
     {
       "id": "06-05-2022-b580f420",
@@ -158,7 +160,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "A constitutional referendum, locally called the republican referendum (Kazakh: Республикалық референдум, romanized: Respublikalyq referendum; Russian: Республиканский референдум, romanized: Respublikanskiy referendum), was held in Kazakhstan on 5 June 2022. It was the third referendum since Kazakhstan's independence in 1991, and the first since the 1995 referendum that established the second constitution. The amendments followed violent civil unrest in early January caused by worsening economic conditions and subsequent calls for rapid political reform. The referendum changed 33 of the document's 98 articles. Political commentators assessed that amendments would lessen the influence of the executive branch, grant more powers to the Parliament, and eliminate the powers that former president Nursultan Nazarbayev had retained after resigning from office in 2019.\n\nPresident Kassym-Jomart Tokayev unveiled the proposed amendments during his early State of the Nation Address in March 2022. After Tokayev's announcements, he subsequently formed a working group in forming proposals for the constitutional changes along with the Parliament and in April 2022, the proposed amendments to the constitution were submitted to the Constitutional Council for approval."
     },
     {
       "id": "06-05-2017-f9b66f56",
@@ -179,7 +183,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Bahrain, officially the Kingdom of Bahrain, is an island country in the eastern part of Arabian Peninsula in West Asia. Situated near the western shore of the Persian Gulf, the country comprises a small archipelago of 33 natural islands and an additional 50 artificial islands, centred on Bahrain Island, which makes up around 80 percent of the country's landmass. Bahrain is situated between Qatar and the northeastern coast of Saudi Arabia, to which it is connected by the King Fahd Causeway. The population is 1,588,670 as of 2024, of whom 739,736 (46.6% of the population) are Bahraini nationals, and 848,934 are expatriates (53.4% of the population). Bahrain spans some 760 square kilometres (290 sq mi) and is the third smallest country in Asia after the Maldives and Singapore. The capital and largest city is Manama.\n\nThe area that straddles the present-day territory of Bahrain was once the site of the ancient Dilmun civilisation. It has been famed since antiquity for its pearl fisheries, which were considered the best in the world into the 19th century. Bahrain was one of the earliest areas to be influenced by Islam, during the lifetime of Muhammad in 628. Following a period of Arab rule, Bahrain was ruled by the Portuguese Empire from 1521 until 1602, when they were expelled by Shah Abbas the Great of the Safavid Iran."
     },
     {
       "id": "06-05-2015-c773a889",
@@ -200,7 +206,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Tariq Aziz (Syriac: ܛܐܪܩ ܥܙܝܙ, Arabic: طارق عزيز Ṭāriq ʿAzīz, 28 April 1936 – 5 June 2015) was an Iraqi politician and journalist who served as the Deputy Prime Minister of Iraq from 1979 to 2003 and Minister of Foreign Affairs from 1983 to 1991. He was a close advisor of President Saddam Hussein. Additionally, Aziz was a member of the Revolutionary Command Council and the Regional Command of the Iraqi Branch of the Ba'ath Party.\n\nHis association with Saddam began in the 1950s when both were activists for the then-banned Arab Socialist Ba'ath Party. Due to security concerns, Saddam rarely left Iraq, so Aziz would often be Iraq's highest-level representative at international and diplomatic summits. In the year prior to the 2003 invasion of Iraq, Aziz said that the United States did not want \"regime change\" in Iraq but rather \"region change\". He said that the Bush administration's reasons for war were \"oil and Israel\". After surrendering to American forces on 24 April 2003, Aziz was held in prison, first by American forces and subsequently by the new Iraqi government, in Camp Cropper in western Baghdad. He was acquitted at trial of some charges but was later found guilty of crimes against humanity and sentenced to 15 years in 2009 for the executions of 42 merchants found guilty of profiteering in 1992 and another 7 years for relocating Kurds."
     },
     {
       "id": "06-05-2014-1c80d81b",
@@ -221,7 +229,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Reiulf Steen (16 August 1933 – 5 June 2014) was a Norwegian politician with the Norwegian Labour Party. He was active in the Labour Party from 1958 to 1990, serving as deputy party chairman from 1965 to 1975 and chairman from 1975 to 1981. Steen served as Norwegian ambassador to Chile between 1992 and 1996."
     },
     {
       "id": "06-05-2013-4dd5c67d",
@@ -242,7 +252,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Ruairí Ó Brádaigh (born Peter Roger Casement Brady; 2 October 1932 – 5 June 2013) was an Irish republican political and military leader. He was Chief of Staff of the Irish Republican Army (IRA) from 1958 to 1959 and again from 1960 to 1962, president of Sinn Féin from 1970 to 1983, and president of Republican Sinn Féin from 1987 to 2009."
     },
     {
       "id": "06-05-2012-22c78fb0",
@@ -263,7 +275,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Ray Douglas Bradbury (US: BRAD-berr-ee; August 22, 1920 – June 5, 2012) was an American author and screenwriter. One of the most celebrated 20th-century American writers, he worked in a variety of genres, including fantasy, science fiction, horror, mystery, and realistic fiction.\n\nBradbury is best known for his novel Fahrenheit 451 (1953) and his short-story collections The Martian Chronicles (1950), The Illustrated Man (1951), and The October Country (1955). Other notable works include the coming of age novel Dandelion Wine (1957), the dark fantasy Something Wicked This Way Comes (1962) and the fictionalized memoir Green Shadows, White Whale (1992). He also wrote and consulted on screenplays and television scripts, including Moby Dick and It Came from Outer Space. Many of his works were adapted into television and film productions as well as comic books. Bradbury also wrote poetry which has been published in several collections, such as They Have Not Seen the Stars (2001).\n\nThe New York Times called Bradbury \"An author whose fanciful imagination, poetic prose, and mature understanding of human character have won him an international reputation\" and \"the writer most responsible for bringing modern science fiction into the literary mainstream\"."
     },
     {
       "id": "06-05-2009-fa87f36e",
@@ -284,7 +298,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "The 2009 Peruvian political crisis resulted from the ongoing opposition to oil development in the Peruvian Amazon by local Indigenous peoples; they protested Petroperú and confronted the National Police. At the forefront of the movement to resist the development was Interethnic Association for the Development of the Peruvian Rainforest (Spanish: Asociación Interétnica de Desarrollo de la Selva Peruana, AIDESEP), a coalition of indigenous community organizations in the region.\n\nFollowing the government's decision to pass regulations allowing companies access to the Amazon, natives conducted more than a year of declared opposition and advocacy to change this policy and, from 9 April, began a period of protest and civil disobedience. In June 2009, the Garcia government suspended civil liberties, declared a state of emergency, and sent in the military to stop the protests. The military intervention, referred to as the Baguazo, resulted in two days of bloody confrontations, resulting in a total of 23 police deaths, 10 native/civilians deaths and more than 150 native wounded.\n\nThis conflict has been described as Peru's worst political violence in years and is the worst crisis of President Alan García's presidency. Prime Minister Yehude Simon was forced to resign his post in the aftermath, and Congress repealed the laws that led to the protests."
     },
     {
       "id": "06-05-2006-b4ddf9f4",
@@ -305,7 +321,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Frederick Sigfred Franck (April 12, 1909 – June 5, 2006) was a painter, sculptor, and author of more than 30 books on Buddhism and other subjects, who was known for his interest in human spirituality. He became a United States citizen in 1945. He was a dental surgeon by trade, and worked with Dr. Albert Schweitzer in Africa from 1958 to 1961.\n\nHis sculptures are in the collections of the Museum of Modern Art, the Whitney Museum of American Art, the Fogg Art Museum, the Tokyo National Museum, and the Cathedral of St. John the Divine.\n\nHis major creation was a sculpture garden and park adjacent to his home in Warwick, New York, which he called Pacem in Terris (\"Peace on Earth\"). In 1959, he and his wife, Claske Berndes Franck, purchased the six-acre property, the site of an old grist mill which had become a dumping ground, for $800. They opened Pacem in Terris to the public in 1966. Dr. Franck dedicated it to Dr. Albert Schweitzer, Pope John XXIII, and the Buddhist teacher D.T. Suzuki. More than 70 sculptures adorn the property, which is now operated by a nonprofit foundation."
     },
     {
       "id": "06-05-2004-8ebde504",
@@ -326,7 +344,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Noël Mamère (born 25 December 1948) is a French journalist and former politician. He was the mayor of Bègles in Gironde from 1989 to 2017, as well as deputy to the French National Assembly for Gironde's 3rd constituency from 1997 to 2017. He also served as a Member of the European Parliament from 1994 to 1997."
     },
     {
       "id": "06-05-2004-59503b34",
@@ -347,7 +367,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Ronald Wilson Reagan (February 6, 1911 – June 5, 2004) was an American politician and actor who served as the 40th president of the United States from 1981 to 1989. A member of the Republican Party, he became an important figure in the American conservative movement. The period encompassing his presidency is known as the Reagan era.\n\nBorn in Tampico, Illinois, Reagan graduated from Eureka College in 1932 and was hired the next year as a sports broadcaster in Iowa. In 1937, he moved to California where he became a well-known film actor. During his acting career, Reagan was president of the Screen Actors Guild twice from 1947 to 1952 and from 1959 to 1960. In the 1950s, he hosted General Electric Theater and worked as a motivational speaker for General Electric. During the 1964 presidential election, Reagan's \"A Time for Choosing\" speech launched his rise as a leading conservative figure. After being elected governor of California in 1966, he raised state taxes, turned the state budget deficit into a surplus, and implemented crackdowns on university protests. Following his loss to Gerald Ford in the 1976 Republican Party presidential primaries, Reagan won the Republican Party's nomination and then obtained a landslide victory over President Jimmy Carter in the 1980 presidential election."
     },
     {
       "id": "06-05-2003-8f6d0958",
@@ -368,7 +390,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "A heat wave or heatwave, sometimes described as extreme heat, is a period of abnormally hot weather that lasts for multiple days. A heat wave is usually measured relative to the usual climate in the area and to normal temperatures for the season. The main difficulties with this broad definition emerge when one must quantify what the 'normal' temperature state is, and what the spatial extent of the event may or must be. Temperatures that humans from a hotter climate consider normal can be regarded as a heat wave in a cooler area. This would be the case if the warm temperatures are outside the normal climate pattern for that area.\n\nHeat waves have become more frequent, and more intense over land, across almost every area on Earth since the 1950s, the increase in frequency and duration being caused by climate change. According to the World Meteorological Organization, heat waves continued to intensify in 2024, with record-breaking temperatures reported in Europe, North America, and China. Many regions experienced consecutive days above 45 °C (113 °F), highlighting the increasing frequency and severity of extreme heat events worldwide.\n\nHeat waves form when a high-pressure area in the upper atmosphere strengthens and remains over a region for several days up to several weeks. This traps heat near the earth's surface."
     },
     {
       "id": "06-05-2003-ddaec494",
@@ -389,7 +413,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Jürgen Wilhelm Möllemann (15 July 1945 – 5 June 2003) was a German politician of the Free Democratic Party (FDP) who served as Minister of State at the Foreign Office (1982–1987), as Minister of Education and Research (1987–1991), as Minister of Economics (1991–1993) and as the vice chancellor of Germany (1992–1993) in the government of Chancellor Helmut Kohl."
     },
     {
       "id": "06-05-2002-a22aaaf5",
@@ -410,7 +436,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Space Shuttle Endeavour (Orbiter Vehicle Designation: OV-105) is a retired orbiter from NASA's Space Shuttle program and the fifth and final operational Shuttle built. It embarked on its first mission, STS-49, in May 1992 and its 25th and final mission, STS-134, in May 2011.\n\nThe United States Congress approved the construction of Endeavour in 1987 to replace the Space Shuttle Challenger, which was destroyed in 1986. NASA chose, on cost grounds, to build much of Endeavour from spare parts rather than refitting the Enterprise, and used structural spares built during the construction of Discovery and Atlantis in its assembly.\n\nThe shuttle has been on display at the California Science Center since October 2012. It stands vertically with an external tank and solid rocket boosters in a ready-to-launch configuration."
     },
     {
       "id": "06-05-2002-93a0eb0a",
@@ -431,7 +459,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Douglas Glenn Colvin (September 18, 1951 – June 5, 2002), better known by his stage name Dee Dee Ramone, was an American musician. He was the bassist, occasional lead vocalist and a founding member of the punk rock band the Ramones. Throughout the band's existence, he was the most prolific lyricist and composer, writing many of their best-known songs, such as \"53rd & 3rd\", \"Chinese Rock\", \"Commando\", \"Wart Hog\", \"Rockaway Beach\", \"Poison Heart\" and \"Bonzo Goes to Bitburg\" (also known as \"My Brain Is Hanging Upside Down\").\n\nDee Dee was the band's lead vocalist until original drummer Joey Ramone took over lead vocalist duties. He was then the band's bassist from 1974 until 1989, when he left to pursue a short-lived career in hip-hop under the name Dee Dee King, releasing his debut solo studio album Standing in the Spotlight in 1989. He soon returned to his punk roots and released four more solo albums featuring brand-new songs, many of which were later recorded by the Ramones. He toured the world playing his new songs, Ramones songs and some old favorites in small clubs, and continued to write songs for the Ramones until 1996, when the band retired.\n\nDee Dee was addicted to drugs, particularly heroin, for much of his life. He began using drugs as a teenager and continued to use for the majority of his adult life. He died from a heroin overdose on June 5, 2002, at the age of 50."
     },
     {
       "id": "06-05-2001-cb501621",
@@ -452,7 +482,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Tropical Storm Allison was a weak but devastating tropical cyclone that struck southeast Texas in June 2001. It lasted unusually long for a June storm, remaining tropical and subtropical for 16 days, most of which was when the storm was over land dumping torrential rainfall. The storm developed from a tropical wave in the northern Gulf of Mexico on June 5, and struck the upper Texas coast shortly thereafter. It drifted northward through the state, turned back to the south, and re-entered the Gulf of Mexico. The storm continued to the east-northeast, made landfall on Louisiana, then moved across the southeast United States and Mid-Atlantic. Allison was the first storm since Tropical Storm Frances in 1998 to strike the northern Texas coastline.\n\nThe storm dropped heavy rainfall along its path, peaking at over 40 inches (1,000 mm) in Texas. The worst flooding occurred in Houston, where most of Allison's damage occurred: 30,000 became homeless after the storm flooded over 70,000 houses and destroyed 2,744 homes. Downtown Houston was inundated with flooding, causing severe damage to hospitals and businesses. Twenty-three people died in Texas. Along its entire path, Allison caused $8.5 billion (2001 USD, equivalent to $14.7 billion in 2025) in damage and 50 deaths. Aside from Texas, the places worst hit were Louisiana and southeastern Pennsylvania."
     },
     {
       "id": "06-05-2000-f2cadce9",
@@ -473,7 +505,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "The Six-Day War (French: Guerre des Six Jours) was a series of armed confrontations between Ugandan and Rwandan forces around the city of Kisangani in the Democratic Republic of the Congo (DRC) from 5 to 10 June 2000, during the larger Second Congo War. While being allies, Uganda and Rwanda backed different rebel groups fighting against the government of the DRC. Kisangani was captured early on in the war and became a logistics base for both armies. However, tensions between rival rebel groups led to fighting in August 1999 and in May 2000.\n\nAfter the fighting in May 2000, Uganda and Rwanda agreed to demilitarize the city, following talks brokered by the UN Secretary-General Kofi Annan. However, on 5 June a Uganda People's Defence Force (UPDF) vehicle was attacked, and Uganda blamed it on the Rwandan Patriotic Army (RPA). The UPDF then began shelling the city using artillery, before sending in troops with armored vehicles and tanks. Every district of Kisangani was damaged by small arms and artillery fire during the fighting, which lasted for six days. The UN brokered nine separate ceasefires. The RPA managed to maintain control of the city center and both of its airports by the end of the conflict."
     },
     {
       "id": "06-05-1998-f3f77ac5",
@@ -494,7 +528,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Strike action, also called labour strike, labor strike in American English, or simply strike, is a form of direct action in which employees collectively refuse to work. It is usually a response to employee grievances. Generally, strikes are intended to bring an employer to accede to employees' demands for improved working conditions or unionisation, particularly when other avenues of change, such as negotiations or legal redress, have been exhausted. Strike actions can be called by trade unions or be instigated by rank-and-file activists.\n\nStrikes became common during the Industrial Revolution, when mass labor became important in factories and mines. As striking became a more common practice, governments were often pushed to act (either by private business or by union workers). When government intervention occurred, it was rarely neutral or amicable. Early strikes were often deemed unlawful conspiracies or anti-competitive cartel action, and many were subject to massive legal repression by state police, federal military power, and federal courts. Many Western nations legalized striking under certain conditions in the late 19th and early 20th centuries.\n\nStrikes are sometimes used to pressure governments to change policies."
     },
     {
       "id": "06-05-1998-fbaebdec",
@@ -515,7 +551,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Samuel William Yorty (October 1, 1909 – June 5, 1998) was an American politician, attorney, and radio host from Los Angeles, California. He served as a member of the United States House of Representatives and the California State Assembly, but he is most remembered for his turbulent three terms as the 37th mayor of Los Angeles from 1961 to 1973. Although Yorty spent almost all of his political career as a Democrat, he became a Republican in 1973."
     },
     {
       "id": "06-05-1997-df0330a2",
@@ -536,7 +574,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Pascal Lissouba (15 November 1931 – 24 August 2020) was a Congolese politician who was the first democratically elected President of the Republic of the Congo and served from 31 August 1992 until 25 October 1997. He was overthrown by his predecessor and current president Denis Sassou Nguesso in the 1997 civil war."
     },
     {
       "id": "06-05-1995-4c4c4f57",
@@ -557,7 +597,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Troye Sivan Mellet (TROY sih-VAHN; born 5 June 1995) is an Australian singer-songwriter and actor. After gaining popularity as a singer on YouTube and in Australian talent competitions, Sivan signed with EMI Australia in 2013. He earned early recognition for his extended plays (EPs) TRXYE (2014) and Wild (2015); the former peaked at number five on the US Billboard 200, while his debut single, \"Happy Little Pill\", reached the top 10 in Australia. As of 2024, Sivan has sold 10 million albums worldwide.\n\nIn 2015, Sivan released his first full-length album, Blue Neighbourhood, featuring the multi-platinum single \"Youth\", which became his first top 40 hit on the US Billboard Hot 100. His second studio album, Bloom (2018), charted near the top in Australia and the US, while its lead single, \"My My My!\", became Sivan's second number-one single on the Billboard Dance Club Songs chart. His third studio album, Something to Give Each Other (2023), topped the ARIA Albums chart. It produced the singles \"Rush\" and \"Got Me Started\", which earned him three Grammy Award nominations. His fourth album, She's the Best (2026), was led by its title track.\n\nAs an actor, Sivan portrayed the younger Wolverine in X-Men Origins: Wolverine (2009) and starred as the title character in the Spud film trilogy (2010–2014). In 2017, he became the youngest recipient of the GLAAD Stephen F. Kolzak Award."
     },
     {
       "id": "06-05-1993-86cccd58",
@@ -578,7 +620,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "The Holbeck Hall Hotel was a clifftop hotel in Scarborough, North Yorkshire, England, owned by the Turner family. It was built in 1879 by George Alderson Smith as a private residence, and was later converted to a hotel.\n\nOn 4 June 1993, 55 metres (180 ft) of the 70 metres (230 ft) hotel garden had disappeared from view, the beginning of a landslide which gradually became more severe. The landslip was first reported to the police, early on 4 June, by Peter Swales, who took a morning walk on South Cliff putting green and saw there had been a landslide and the hotel was at risk of collapsing. He went to the police station and reported that the guests were in imminent danger. Finally, on 5 June 1993, after a day of heavy rain, parts of the building collapsed, making news around the world. The hotel's chimney stack collapsed live on television just as Yorkshire TV's Calendar regional news programme went on air covering the building's precarious condition. Richard Whiteley was presenting the item at the time of the collapse. The remainder of the building was demolished for safety reasons. One of the likely contributing causes of the landslide was the substantial rain in the two months before it occurred, estimated to have been around 140 millimetres (5.5 in) of rainfall. The mud flow from the landslide protruded 135 metres (443 ft) beyond the high-water mark."
     },
     {
       "id": "06-05-1993-5a9d4328",
@@ -599,7 +643,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Harold Lloyd Jenkins (September 1, 1933 – June 5, 1993), better known by his stage name Conway Twitty, was an American singer and songwriter. Initially a part of the 1950s rockabilly scene, Twitty was most notable as a country music performer. From 1971 to 1976, Twitty received a string of Country Music Association awards for duets with Loretta Lynn. He was inducted into both the Country Music and Rockabilly Halls of Fame.\n\nTwitty made frequent use of romantic and sentimental themes in his songs. Due to his following being compared to a religious revival, comedian Jerry Clower nicknamed Twitty \"The High Priest of Country Music\", the eventual title of his 33rd studio album. Twitty achieved stardom with hit songs like \"Hello Darlin'\", \"You've Never Been This Far Before\", and \"Linda on My Mind\". Twitty topped Billboard's Hot Country Songs chart 40 times in his career, a record that stood for two decades until it was surpassed by George Strait. He also topped the Billboard Hot 100 chart with \"It's Only Make Believe”, a song he wrote, along with 11 of his Billboard Hot Country Songs chart-topping hits."
     },
     {
       "id": "06-05-1989-e1e4490e",
@@ -615,7 +661,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Tank Man (also known as the Unknown Protester or the Unknown Rebel) is an unidentified individual, presumed to be a Chinese man, who stood in front of a column of Type 59 tanks on Chang'an Avenue near Tiananmen Square in Beijing on June 5, 1989. The confrontation occurred one day after the government of China forcibly cleared the square following six weeks of pro-democracy demonstrations, resulting in the deaths of hundreds of people, primarily in areas surrounding the square.\n\nOn the morning of June 5th, a long column of tanks proceeded east along Chang'an Avenue after the military's clearing operations. A lone man carrying shopping bags stepped into the path of the lead tank and refused to move. When the tank attempted to steer around him, he repeatedly shifted positions to block its movement. The tanks came to a complete stop instead of running him over. The man then climbed onto the lead tank, where he appeared to speak with members of the PLA inside before returning to the road.\n\nThe moment was captured by international photographers and television crews watching from balconies and hotel rooms overlooking the avenue. Broadcast around the world, the scene quickly became one of the most iconic and widely recognized known images. Inside China, the image and the accompanying events are subject to censorship."
     },
     {
       "id": "06-05-1984-221cb03c",
@@ -631,7 +679,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Operation Blue Star was a military operation by the Indian Armed Forces conducted between 1 and 10 June 1984, with the stated objective of removing Damdami Taksal leader Jarnail Singh Bhindranwale and militants from the buildings of the Golden Temple, the holiest site of Sikhism, in Amritsar. The Shiromani Akali Dal political party and other Sikh factions had been based there during the course of the Dharam Yudh Morcha. The operation would mark the beginning of the Insurgency in Punjab, India.\n\nA long-standing movement advocating for greater political rights for the Sikh community had previously existed in the Indian state of Punjab, and in 1973, Sikh activists presented the Indian government with the Anandpur Sahib Resolution, a list of demands for greater autonomy for Punjab. The resolution was rejected by the Indian government. In July 1982, Harchand Singh Longowal, the president of the Sikh political party Shiromani Akali Dal, invited Bhindranwale to take up residence in the Golden Temple. On 1 June 1984, after abortive negotiations with the Akalis, the Prime Minister of India Indira Gandhi ordered the army to launch Operation Blue Star, attacking the Golden Temple and scores of other Sikh temples and sites across Punjab."
     },
     {
       "id": "06-05-1983-c40d716e",
@@ -652,7 +702,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Aleksandr Suvorov (Russian: Александр Суворов) is a Valerian Kuybyshev-class (92-016, OL400) Soviet/Russian river cruise ship, cruising in the Volga–Don basin. On 5 June 1983 Aleksandr Suvorov crashed into a girder of the Ulyanovsk railway bridge. The catastrophe led to 176 deaths yet the ship stayed afloat, was restored and still navigates. Her home port is currently Nizhny Novgorod."
     },
     {
       "id": "06-05-1981-27707d41",
@@ -673,7 +725,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The human immunodeficiency virus (HIV) is a retrovirus that attacks the immune system. Without treatment, it can lead to a spectrum of conditions including acquired immunodeficiency syndrome (AIDS). It is a preventable disease. It can be managed with treatment and become a manageable chronic health condition. While there is no cure or vaccine for HIV, antiretroviral treatment can slow the course of the disease, and, if used before significant disease progression, can extend the life expectancy of someone living with HIV to a nearly standard level. An HIV-positive person on treatment can expect to live a normal life, and die with the virus, not of it. Effective treatment for HIV-positive people (people living with HIV) involves a life-long regimen of medicine to suppress the virus, making the viral load undetectable. Early testing can show if treatment is needed to stop progression and to prevent infecting others.\n\nTreatment is recommended as soon as the diagnosis is made. An HIV-positive person who has an undetectable viral load as a result of long-term treatment has effectively no risk of transmitting HIV sexually. Campaigns by UNAIDS and other organizations around the world have communicated this as Undetectable = Untransmittable.\n\nWithout treatment the infection can interfere with the immune system, and eventually progress to AIDS, sometimes taking many years."
     },
     {
       "id": "06-05-1979-712a939d",
@@ -694,7 +748,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Peter Lewis Kingston Wentz III (born June 5, 1979) is an American musician, songwriter and record executive. He is the co-founder, bassist and lyricist for the rock band Fall Out Boy. Before the band's formation in 2001, Wentz was a fixture of the Chicago hardcore scene and was the lead singer and songwriter for Arma Angelus, a metalcore band. During Fall Out Boy's hiatus from 2009 to 2012, Wentz formed the experimental, electropop and dubstep group Black Cards. He owns a record label, DCD2 Records, which has signed bands including Panic! at the Disco and Gym Class Heroes.\n\nFall Out Boy returned from hiatus in February 2013, and have since released four albums: Save Rock and Roll, American Beauty/American Psycho, Mania, and So Much (for) Stardust.\n\nWentz has also ventured into other non-musical projects, including writing, acting, and fashion; in 2005 he founded a clothing company called Clandestine Industries. He hosted seasons 2 and 3 of the television show Best Ink and runs the film production company called Bartskull Films, and owned a bar called Angels & Kings, which had locations in New York and Chicago."
     },
     {
       "id": "06-05-1976-a31097f6",
@@ -715,7 +771,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "The Teton Dam was an earthen dam in the western United States, on the Teton River in eastern Idaho. It was built by the U.S. Bureau of Reclamation, one of eight federal agencies authorized to construct dams. Located between Fremont and Madison counties, it suffered a catastrophic failure on June 5, 1976, as it was filling for the first time.\n\nThe collapse of Teton Dam killed 11 people and 16,000 livestock. The dam cost about $100 million to build and the federal government paid over $300 million in claims arising from its failure. Total damage estimates reached $2 billion. The dam has not been rebuilt."
     },
     {
       "id": "06-05-1975-786a2550",
@@ -736,7 +794,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "The 1975 United Kingdom European Communities membership referendum, also known variously as the Referendum on the European Community (Common Market), the Common Market referendum and EEC membership referendum, was a non-binding referendum that took place on 5 June 1975 in the United Kingdom (UK) under the provisions of the Referendum Act 1975 to ask the electorate whether the country should continue to remain a member of, or leave, the European Communities (EC) also known at the time as the Common Market — which it had joined as a member state two-and-a-half years earlier on 1 January 1973 under the Conservative government of Edward Heath. The Labour Party's manifesto for the October 1974 general election had promised that the people would decide through the ballot box whether to remain in the EC.\n\nIn a 1975 pamphlet, Prime Minister Harold Wilson said: \"I ask you to use your vote. For it is your vote that will now decide. The Government will accept your verdict.\" The pamphlet also said: \"Now the time has come for you to decide. The Government will accept your decision — whichever way it goes.\" The electorate expressed significant support for continued EC membership, with 67% in favour on a national turnout of 64%."
     },
     {
       "id": "06-05-1968-2a2b1a0c",
@@ -757,7 +817,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Edward Henry Butler Vaizey, Baron Vaizey of Didcot, (born 5 June 1968) is a British politician, media columnist and political commentator. A member of the Conservative Party, he was Minister for Culture, Communications and Creative Industries from 2010 to 2016 and Member of Parliament (MP) for Wantage from 2005 to 2019. He was made a life peer in 2020."
     },
     {
       "id": "06-05-1967-2ad8c8d7",
@@ -778,7 +840,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Six-Day War, or the 1967 Arab–Israeli war (5–10 June 1967), was fought between Israel and a coalition of six Arab states, primarily Egypt, Syria, and Jordan, in the context of the Arab–Israeli conflict. The war, in which Israel conquered and occupied the Sinai Peninsula, the Gaza Strip, the West Bank of the Jordan River, East Jerusalem, and the Golan Heights, shaped the political and strategic landscape of the Middle East into the 21st century. Many of the war's consequences remain unresolved.\n\nThe war broke out amid continual armed border incidents as well as rising Pan-Arab Nationalism, which aimed to unite Arab nations around opposition to Israel. In April 1967, a border incident between Israel and Syria, led to an aerial engagement in which six Syrian jets were shot down. This led to false reports by the Soviet Union that Israel intended to launch a major ground attack upon Syria.\n\nIn mid May, Egyptian President Gamal Abdel Nasser mobilized 100,000 Egyptian troops to the border with Israel and ordered the immediate withdrawal of all UN peacekeepers from the region. Eight days later, Nassar announced that the Straits of Tiran, Israel's only access to the Red Sea, would be closed to Israeli vessels. Israel had already stated that closure of the straits would be considered an act of war."
     },
     {
       "id": "06-05-1967-19690048",
@@ -799,7 +863,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Arthur Yitzhak Biram (Hebrew: ארתור בירם; August 13, 1878 – June 5, 1967) was a German-born Israeli philosopher, philologist, and educator. He was the founder of the Reali School in Haifa."
     },
     {
       "id": "06-05-1963-dcfbb2a6",
@@ -820,7 +886,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "The Secretary of State for War, commonly called the War Secretary, was a secretary of state in the Government of the United Kingdom. The position existed from 1794 to 1801 and again from 1854 to 1964. The Secretary of State for War headed the War Office and was assisted by an under-secretary, a parliamentary private secretary who was also a member of parliament (MP), and a military secretary, who was a general."
     },
     {
       "id": "06-05-1963-128dbe12",
@@ -841,7 +909,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Ruhollah Mostafavi Khomeini (17 May 1900 – 3 June 1989) was an Iranian politician and Shia cleric who served as the first supreme leader of Iran from 1979 until his death in 1989. He was the leader of the Iranian Revolution, which overthrew Mohammad Reza Pahlavi, ended the Pahlavi era, and transformed the country into an Islamic republic. As supreme leader, he implemented policies that came to be known as Khomeinism.\n\nBorn in the city of Khomeyn, in what is now Iran's Markazi province, Khomeini's father was murdered when he was two years old. He began studying the Quran and Arabic from a young age assisted by his relatives. Khomeini became a high-ranking cleric in Twelver Shi'ism, an ayatollah, a marja' (\"source of emulation\"), a mujtahid, a faqīha (expert in fiqh), a hafiz, and the author of more than 40 books. His opposition to the White Revolution resulted in his state-sponsored expulsion to Bursa in 1964. Nearly a year later, he moved to Najaf, where speeches he gave outlining his religiopolitical theory of Guardianship of the Jurist were compiled into the book Islamic Government.\n\nAfter the success of the Iranian Revolution, Khomeini served as the country's de facto head of state from February 1979 until his appointment as supreme leader in December of that same year."
     },
     {
       "id": "06-05-1962-0eca1bb1",
@@ -862,7 +932,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Tõnis Lukas (born 5 June 1962) is an Estonian politician, former Minister of Culture from 2019 to 2021 and Minister of Education and Research from 1999 to 2002 and from 2007 to 2011."
     },
     {
       "id": "06-05-1958-771f9163",
@@ -883,7 +955,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Sayyid Ahmed Abdallah Mohamed Sambi (Arabic: أحمد عبدالله محمد سامبي, born 5 June 1958) is a Comorian Islamic leader and politician, who served as the eighth President of Comoros from 2006 to 2011. He is popularly known as 'Ayatollah'. After easily winning the 14 May 2006 presidential election with 58.02% of the national vote, Sambi was inaugurated as President of the Union of the Comoros on 26 May 2006. It was the first peaceful transfer of power in the history of the Comoros."
     },
     {
       "id": "06-05-1958-ca937db6",
@@ -904,7 +978,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Avigdor Lieberman (Hebrew: אביגדור ליברמן; born 5 June 1958) is an Israeli politician who served as minister of finance between 2021 and 2022, having previously served twice as deputy prime minister of Israel from 2006 to 2008 and 2009 to 2012.\n\nBorn and raised in Soviet Moldova, Lieberman immigrated to Israel with his family in 1978. He entered the Knesset in 1999, and has served in numerous roles in the government, including as Minister of National Infrastructure, Minister of Transportation, and Minister of Strategic Affairs. He served as Deputy Prime Minister under Prime Ministers Ehud Olmert and Benjamin Netanyahu. He served under Netanyahu as Minister of Foreign Affairs from 2009 to 2012 and 2013 to 2015 and as Minister of Defense from 2016 to 2018. On 14 November 2018, he resigned as Defense Minister because of a ceasefire in Gaza which he characterized as \"surrendering to terror.\"\n\nHe is the founder and leader of the secular nationalist Yisrael Beiteinu (Israel Our Home) party, whose electoral base initially consisted overwhelmingly of Russian-speaking immigrants from the former Soviet Union, but later attracted broader support. Lieberman has stated his opposition to forming a coalition with religious parties and refused to join Benjamin Netanyahu's coalition in April 2019."
     },
     {
       "id": "06-05-1956-1c85cefe",
@@ -925,7 +1001,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Elvis Aaron Presley (January 8, 1935 – August 16, 1977) was an American singer and actor. Referred to as the \"King of Rock and Roll\", Presley's energetic and sexually provocative performance style, combined with a mixture of influences across color lines during a transformative era in race relations, brought both great success and initial controversy.\n\nPresley was born in Tupelo, Mississippi; his family moved to Memphis, Tennessee, when he was 13. He began his music career in 1954 at Sun Records with the producer Sam Phillips, who wanted to bring the sound of African-American music to a wider audience. Presley, on guitar and accompanied by the guitarist Scotty Moore on lead and the bassist Bill Black, was a pioneer of rockabilly, an uptempo, backbeat-driven fusion of country music and rhythm and blues. In 1955, the drummer D. J. Fontana joined to complete the lineup of Presley's classic quartet and RCA Victor acquired his contract in a deal arranged by Colonel Tom Parker, who managed him for the rest of his career. Presley's first RCA Victor single, \"Heartbreak Hotel\", was released in January 1956 and became a number-one hit in the US. Within a year, RCA Victor sold ten million Presley singles."
     },
     {
       "id": "06-05-1953-00e09cd2",
@@ -946,7 +1024,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Kathleen Kennedy (born June 5, 1953) is an American film producer who served as the president of Lucasfilm from 2012 to 2026. She co-founded the production company Amblin Entertainment with Steven Spielberg and her eventual husband Frank Marshall in 1981.\n\nHer first film as a producer was E.T. (1982). A decade later, again with Spielberg, she produced the Jurassic Park franchise, the first two of which became two of the top ten highest-grossing films of the 1990s. In 1992, she and Marshall founded the Kennedy/Marshall Company. In 2012, Kennedy became the president of Lucasfilm after the Walt Disney Company acquired the company.\n\nAs Lucasfilm's president, Kennedy oversaw the development, production, and release of projects such as the Star Wars sequel trilogy (2015–2019), the Star Wars standalone films Rogue One (2016), Solo (2018), and The Mandalorian and Grogu (2026) as well as the fifth Indiana Jones film, The Dial of Destiny (2023). She also produced various Star Wars series including six live-action series for Disney+, The Mandalorian (2019–2023), The Book of Boba Fett (2021), Obi-Wan Kenobi (2022), Andor (2022–2025), Ahsoka (2023–present), and The Acolyte (2024)."
     },
     {
       "id": "06-05-1951-8f6b0f8b",
@@ -967,7 +1047,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Susan Lynn \"Suze\" Orman (SOO-zee; born June 5, 1951) is an American financial advisor, author, and podcast host. In 1987, she founded the Suze Orman Financial Group. Her work as a financial advisor gained notability with The Suze Orman Show, which ran on CNBC from 2002 to 2015.\n\nOrman has written ten consecutive New York Times bestsellers about personal finance. She was named twice to the Time 100 list of influential people, has won two Emmy Awards and eight Gracie Awards. Orman has written, co-produced and hosted nine PBS specials, and has appeared on multiple additional television shows. She has been a guest on The Oprah Winfrey Show approximately 29 times and Larry King Live over 30 times. Orman is currently the podcast host of Suze Orman's Women & Money Podcast."
     },
     {
       "id": "06-05-1949-56664944",
@@ -988,7 +1070,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Thailand, officially the Kingdom of Thailand, and formerly known as Siam, is a country located in Mainland Southeast Asia. It shares land borders with Myanmar to the west and northwest, Laos to the east and northeast, Cambodia to the southeast, and Malaysia to the south. Its maritime boundaries include the Gulf of Thailand and the Andaman Sea, and it shares maritime borders with Vietnam, Indonesia, and India. Thailand has a population of nearly 66 million people and covers an area of approximately 513,115 km2 (198,115 sq mi). The capital and largest city is Bangkok.\n\nArchaeological evidence indicates that humans have inhabited the area for at least 40,000 years. Indigenous ethnic groups include the Mon, Khmer, and Malay people. The Tai people are believed to have originated from the Điện Biên Phủ region since the 5th century and began migrating into the territory of modern Thailand between the 8th and 10th centuries. During the classical historical period, major kingdoms such as Sukhothai, Lan Na, and Ayutthaya were established. The Sukhothai Kingdom is regarded as the beginning of Thai history, while the Ayutthaya Kingdom, founded in 1350 CE, became a regional power replacing the Khmer Empire. European contact began in 1511 when Portuguese envoys arrived in Ayutthaya."
     },
     {
       "id": "06-05-1947-94620171",
@@ -1009,7 +1093,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Harvard University is a private Ivy League research university in Cambridge, Massachusetts, United States. Founded in 1636, and named Harvard College in 1639 in honor of its first benefactor, Puritan clergyman John Harvard, it is the oldest institution of higher learning in the United States. Its influence, wealth, and rankings have made it one of the most prestigious universities in the world.\n\nHarvard was founded and authorized by the Massachusetts General Court, the governing legislature of colonial-era Massachusetts Bay Colony. While never formally affiliated with any Protestant denomination, Harvard trained Christian clergy of Congregational denomination until its curriculum and student body were gradually secularized in the 18th century. In 1780, the Constitution of Massachusetts referred to it as a university, and a new medical school established in 1782 was named the Medical Institution of Harvard University; but this was a new name, not a new foundation. Harvard College soon became the name of the university's undergraduate division.\n\nBy the 19th century, Harvard had emerged as the most prominent academic and cultural institution among the Boston elite. Following the American Civil War, under Harvard president Charles William Eliot's long tenure from 1869 to 1909, Harvard developed multiple professional schools, which transformed it into a modern research university."
     },
     {
       "id": "06-05-1947-63661b47",
@@ -1030,7 +1116,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Nils Olaf Chrisander (born Waldemar Olaf Chrisander; 14 February 1884 – 5 June 1947) was a Swedish actor and film director in the early part of the twentieth century."
     },
     {
       "id": "06-05-1945-f357914a",
@@ -1046,7 +1134,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The Allied Control Council (ACC) or Allied Control Authority (German: Alliierter Kontrollrat), also referred to as the Four Powers (Vier Mächte), was the governing body of the Allied occupation zones in Germany (1945–1949/1991) and Austria (1945–1955) following the end of World War II in Europe. Its members (Four-Power Authorities) were the Soviet Union, the United Kingdom, the United States, and France. Following the defeat of the Nazis, Germany (less its former eastern territories) and Austria were occupied as two different areas, both by the same four Allies. Both were later divided into four zones by the 1 August 1945 Potsdam Agreement. The organisation was based in Schöneberg, West Berlin.\n\nThe council was convened to determine several plans for postwar Europe, including how to change borders and transfer populations in Central Europe. As the four powers had joined themselves into a condominium asserting supreme power in Germany, the Allied Control Council was constituted the sole legal sovereign authority for Germany as a whole, replacing the civil government of Germany under the Nazi Party. In 1948, the Soviets withdrew from the ACC due to its conflict with the Western Allies, who then established the Allied High Commission. In 1949, two German states (West and East Germany) were founded."
     },
     {
       "id": "06-05-1944-69c54a5a",
@@ -1067,7 +1157,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Nazi Germany, officially the German Reich and later the Greater German Reich, was the German state between 1933 and 1945, when Adolf Hitler and the Nazi Party controlled the country, transforming it into a totalitarian dictatorship. The Third Reich, meaning \"Third Empire\", was the Nazi claim that Nazi Germany was the successor to the Holy Roman Empire (800–1806) and the German Empire (1871–1918); the Nazis called it the Thousand-Year Reich, but it ended just 12 years later in May 1945, when the Allies defeated Germany and entered Berlin, ending World War II in Europe.\n\nAfter Hitler was appointed Chancellor of Germany in 1933, the Nazi Party began to eliminate political opposition and consolidate power. A 1934 referendum confirmed Hitler as sole Führer (leader). Power was centralised in Hitler's person, and his word became the highest law. The government was not a coordinated, cooperating body, but rather a collection of factions struggling to amass power. To address the Great Depression, the Nazis used heavy military spending, extensive public works projects, including the Autobahnen (motorways), and a massive secret rearmament programme, forming the Wehrmacht (armed forces), all financed by deficit spending. The return to economic stability and end of mass unemployment boosted the regime's popularity."
     },
     {
       "id": "06-05-1942-29169227",
@@ -1088,7 +1180,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Teodoro Obiang Nguema Mbasogo (born 5 June 1942) is an Equatoguinean politician, former military officer, and dictator who has led Equatorial Guinea since 1979, including as its second president since 1982. As of 2026, he is the second-longest-consecutively-serving current non-royal national leader in the world, second to Paul Biya of Cameroon.\n\nAfter graduating from military school in Zaragoza, Spain, Obiang held multiple positions under the presidency of his uncle, Francisco Macías Nguema, including director of the Black Beach prison notorious for its human rights violations. He ousted Macías in a military coup in 1979 and took control of the country as president and chairman of the Supreme Military Council. The country nominally returned to civilian rule in 1982, and in 1987 Obiang founded the Democratic Party of Equatorial Guinea (PDGE), which was the country's sole legal party until 1992. He has overseen Equatorial Guinea's emergence as an important oil producer, beginning in the 1990s. Obiang was Chairperson of the African Union from 2011 to 2012.\n\nObiang is widely regarded as an autocratic leader who leads a regime of widespread corruption, abuse of power, human rights violations, and nepotism. Under his rule, Equatorial Guinea continues to have one of the worst human rights records in the world."
     },
     {
       "id": "06-05-1941-4f386ee2",
@@ -1109,7 +1203,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Chongqing is a provincial-level direct-administered municipality in Southwestern China. It is one of the four direct-administered municipalities of China and the only one located inland.\n\nThe municipality covers a large geographical area roughly the size of Austria, which includes several disjunct urban areas in addition to Chongqing proper. Due to its classification, the municipality of Chongqing is the largest city proper in the world by population, though it is not the most populous urban area.\n\nThe municipality of Chongqing is the only Chinese city with a resident population of over 30 million, but that number includes its large rural population. In 2020, Chongqing surpassed Shanghai as China's largest municipality by urban population and, as of 2024, it had an urban population of 23.01 million. The municipality contains 26 districts, eight counties, and four autonomous counties."
     },
     {
       "id": "06-05-1940-749a3067",
@@ -1130,7 +1226,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "06-05-1939-9c1e14eb",
@@ -1151,7 +1249,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Charles Joseph Clark (born June 5, 1939) is a Canadian businessman, writer, and retired politician who served as the 16th prime minister of Canada from 1979 to 1980. He served as leader of the Official Opposition from 1976 to 1979 and from 1980 to 1983 and led the Progressive Conservative Party of Canada from 1976 to 1983 and again from 1998 to 2003.\n\nDespite his relative inexperience, Clark rose quickly in federal politics. He was first elected to the House of Commons in 1972 and won the leadership of the Progressive Conservative Party in 1976. He led the party to a minority government in the 1979 federal election, defeating the Liberal government of Pierre Trudeau and ending 16 years of continuous Liberal rule. Taking office the day before his 40th birthday, Clark became the youngest prime minister in Canadian history.\n\nUpon becoming prime minister, Clark introduced freedom of information legislation (which died upon the dissolution of Parliament) and oversaw the \"Canadian Caper\" rescue in response to the Iran hostage crisis; however, his tenure was brief, as the minority government was brought down by a non-confidence vote on his first budget in December 1979. The budget defeat triggered the 1980 federal election. Clark and the Progressive Conservatives lost the election to Trudeau and the Liberals, who won a majority government and returned to power."
     },
     {
       "id": "06-05-1934-a5a1cb03",
@@ -1172,7 +1272,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Billy Don Moyers (June 5, 1934 – June 26, 2025) was an American journalist and political commentator who served as the eleventh White House Press Secretary from 1965 to 1967 during the Lyndon B. Johnson administration. He also served as the de facto White House Chief of Staff for a brief period from 1964 until 1965.\n\nMoyers was a director of the Council on Foreign Relations from 1967 to 1974. He was also a onetime steering committee member of the annual Bilderberg Meeting. Moyers also worked as a network TV news commentator for ten years. Moyers was extensively involved with public broadcasting, producing documentaries and news journal programs, and won many awards and honorary degrees for his investigative journalism and civic activities. He was well known as a trenchant critic of the corporately structured U.S. news media."
     },
     {
       "id": "06-05-1934-8b65e986",
@@ -1193,7 +1295,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "William Arthur Holman (4 August 1871 – 5 June 1934) was an Australian politician who served as Premier of New South Wales from 1913 to 1920. He came to office as the leader of the Labor Party, but was expelled from the party in the split of 1916. He subsequently became the inaugural leader of the NSW branch of the Nationalist Party.\n\nHolman was born in London and arrived in Australia at the age of 17, becoming a cabinet-maker in Sydney. Before being elected to parliament, he was active in the labour movement as a journalist and union official. He was elected to the New South Wales Legislative Assembly in 1898. He began studying law part-time, and was called to the bar in 1903. In 1910, Holman became Attorney-General of New South Wales in the state's first Labor government, under Premier James McGowen. He succeeded McGowen as premier in June 1913, and later that year led his party to victory at the 1913 state election.\n\nIn 1916, Holman supported the \"Yes\" vote in the referendum on overseas conscription and was consequently expelled from the Labor Party. He and his supporters remained in government with the backing of the opposition Liberal Reform Party, and the two groups subsequently merged to form the NSW branch of the new Nationalist Party, under Holman's leadership. The new party won a large majority at the 1917 election."
     },
     {
       "id": "06-05-1917-6774dcec",
@@ -1214,7 +1318,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "The Selective Service Act of 1917 or Selective Draft Act (Pub. L. 65–12, 40 Stat. 76, enacted May 18, 1917) authorized the United States federal government to raise a national army for service in World War I through conscription. It was envisioned in December 1916 and brought to President Woodrow Wilson's attention shortly after the break in relations with Germany in February 1917. The Act itself was drafted by then-Captain (later Brigadier General) Hugh S. Johnson after the United States entered World War I when it declared war on Germany. The Act was canceled with the end of the war on November 11, 1918. The United States Supreme Court upheld the Act as constitutional in 1918."
     },
     {
       "id": "06-05-1916-8b42a668",
@@ -1235,7 +1341,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Louis Dembitz Brandeis (BRAN-dice; November 13, 1856 – October 5, 1941) was an American lawyer and jurist who served as an associate justice of the U.S. Supreme Court from 1916 to 1939. Brandeis was a leading figure in the antitrust movement at the turn of the 20th century, particularly in his resistance to the monopolization of the New England railroad. His anti-monopolistic jurisprudence laid the intellectual foundation for the New Brandeis movement, a contemporary revival of antitrust thought spearheaded by figures such as Lina Khan and Tim Wu.\n\nStarting in 1890, Brandeis helped develop the \"right to privacy\" concept by writing a Harvard Law Review article of that title, and was thereby credited by legal scholar Roscoe Pound as having accomplished \"nothing less than adding a chapter to our law.\" In his books, articles, and speeches, he criticized the power of large banks, money trusts, powerful corporations, monopolies, public corruption, and mass consumerism, all of which he felt were detrimental to American values and culture. He also spoke in favor of syndicalist reforms like co-determination, workplace democracy and multi-stakeholder businesses. He later became active in the Zionist movement, seeing it as a solution to antisemitism in Europe, while at the same time being a way to \"revive sense of the Jewish spirit.\""
     },
     {
       "id": "06-05-1916-67eebfc0",
@@ -1256,7 +1364,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Field Marshal Horatio Herbert Kitchener, 1st Earl Kitchener (24 June 1850 – 5 June 1916) was a British Army officer and colonial administrator. Kitchener came to prominence for his imperial campaigns, his involvement in the Second Boer War, and his central role in the early part of the First World War.\n\nKitchener was credited in 1898 for having won the Battle of Omdurman and securing control of the Sudan, for which he was made Baron Kitchener of Khartoum. As Chief of Staff (1900–1902) in the Second Boer War he played a key role in Lord Roberts' conquest of the Boer Republics, then succeeded Roberts as commander-in-chief – by which time Boer forces had taken to guerrilla fighting and British forces imprisoned Boer and African civilians in concentration camps. His term as commander-in-chief (1902–1909) of the Army in India saw him quarrel with another eminent proconsul, the viceroy Lord Curzon, who eventually resigned. Kitchener then returned to Egypt as British agent and consul-general (de facto administrator).\n\nIn 1914, at the start of the First World War, Kitchener became secretary of state for war, a cabinet minister."
     },
     {
       "id": "06-05-1915-a9b97700",
@@ -1277,7 +1387,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Lancelot Lionel Ware OBE (5 June 1915 – 15 August 2000) was an English barrister and biochemist. He co-founded Mensa, the international society for intellectually gifted people, with the Australian barrister Roland Berrill in 1946. It was originally called the \"High IQ Club\"."
     },
     {
       "id": "06-05-1906-5903002c",
@@ -1298,7 +1410,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Karl Robert Eduard von Hartmann (23 February 1842 – 5 June 1906) was a German philosopher, independent scholar, and writer. He was the author of the influential Philosophy of the Unconscious (1869). Von Hartmann's notable ideas include the theory of the unconscious and a pessimistic interpretation of the \"best of all possible worlds\" concept in metaphysics."
     },
     {
       "id": "06-05-1900-85aa9397",
@@ -1319,7 +1433,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Dennis Gabor (5 June 1900 – 9 February 1979) was a Hungarian-British physicist who received the Nobel Prize in Physics in 1971 for his invention of holography. He obtained British citizenship in 1946 and spent most of his life in England."
     },
     {
       "id": "06-05-1900-66c020c4",
@@ -1340,7 +1456,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Stephen Crane (November 1, 1871 – June 5, 1900) was an American poet, novelist, and short story writer. Prolific throughout his short life, he wrote notable works in the Realist tradition as well as early examples of American Naturalism and Impressionism. He is recognized by modern critics as one of the most innovative writers of his generation.\n\nThe ninth surviving child of Methodist parents, Crane began writing at the age of four and had several articles published by 16. Having little interest in university studies though he was active in a fraternity, he left Syracuse University in 1891 to work as a reporter and writer. Crane's first novel was the 1893 Bowery tale Maggie: A Girl of the Streets, generally considered by critics to be the first work of American literary Naturalism. He won international acclaim for his Civil War novel The Red Badge of Courage (1895), considered a masterpiece by critics and writers.\n\nIn 1896, Crane endured a highly publicized scandal after appearing as a witness in the trial of a suspected prostitute, an acquaintance named Dora Clark. Late that year, he accepted an offer to travel to Cuba as a war correspondent. As he waited in Jacksonville, Florida, for passage, he met Cora Taylor, with whom he began a lasting relationship."
     },
     {
       "id": "06-05-1899-77a6c1cc",
@@ -1361,7 +1479,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Frederick Otis Barton Jr. (June 5, 1899 – April 15, 1992) was an American deep-sea diver, inventor and actor."
     },
     {
       "id": "06-05-1898-fe6be635",
@@ -1382,7 +1502,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Federico del Sagrado Corazón de Jesús García Lorca (5 June 1898 – 18 August 1936) was a Spanish poet, playwright, and theatre director. He achieved international recognition as an emblematic member of the Generation of '27, a group consisting mostly of poets who introduced the tenets of European movements (such as symbolism, futurism, and surrealism) into Spanish literature.\n\nGarcía Lorca initially rose to fame with Romancero gitano (Gypsy Ballads, 1928), a book of poems depicting life in his native Andalusia. His poetry incorporated traditional Andalusian motifs and avant-garde styles. After a sojourn in New York City from 1929 to 1930—documented posthumously in Poeta en Nueva York (Poet in New York, 1942)—he returned to Spain and wrote his best-known plays, Blood Wedding (1932), Yerma (1934), and The House of Bernarda Alba (1936).\n\nGarcía Lorca was homosexual and suffered from depression after the end of his relationship with sculptor Emilio Aladrén Perojo. He also had a close emotional relationship for a time with surrealist artist Salvador Dalí, who said he rejected García Lorca's sexual advances. García Lorca was assassinated by Nationalist forces at the beginning of the Spanish Civil War."
     },
     {
       "id": "06-05-1898-7b116494",
@@ -1403,7 +1525,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Salvatore Ferragamo (5 June 1898 – 7 August 1960) was an Italian shoe designer. Widely regarded as one of the most influential figures in 20th-century footwear design, he was known for combining artisanal craftsmanship with technical innovation. Ferragamo pioneered new construction methods that emphasized comfort, balance, and structural support while maintaining elegance. His shoes were worn by leading figures of Hollywood, earning him the nickname \"Shoemaker to the Stars.\"\n\nAfter early success in the United States, Ferragamo returned to Italy in 1927, where he established a workshop in Florence that became the foundation of his international business, Salvatore Ferragamo S.p.A. Throughout the 1930s and 1940s, he developed influential designs—including the cork wedge heel and reinforced shank—often in response to material shortages, which helped redefine women's footwear. Following his death in 1960, the company was continued by his family and evolved into the luxury fashion house Ferragamo. His legacy is preserved through the Salvatore Ferragamo Museum in Florence. His life and work were the subject of the 2020 documentary film Salvatore: Shoemaker of Dreams."
     },
     {
       "id": "06-05-1894-226598c2",
@@ -1424,7 +1548,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Roy Herbert Thomson, 1st Baron Thomson of Fleet, (5 June 1894 – 4 August 1976) was a Canadian-born British newspaper proprietor who became one of the moguls of Fleet Street in London.\n\nHe first came to prominence when he was selling radios in Ontario, and to give his customers more programmes to listen to, decided to launch his own radio station. He then moved into newspapers, becoming as wealthy and important in Canada as the press barons in the United Kingdom. He aspired to a peerage but was denied it unless he moved residence to the UK. He invited British newspaper owners to sell to him, with The Scotsman being the first to do so. He later formed a commercial television company, and gained the first ITV franchise in Scotland, Scottish Television, which today is known as STV. From the substantial profits of commercial television, he bought many titles such as The Times and Kemsley Newspapers which published The Sunday Times."
     },
     {
       "id": "06-05-1893-1bc49fd6",
@@ -1445,7 +1571,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "Lizzie Andrew Borden (July 19, 1860 – June 1, 1927) was an American woman who was tried and acquitted of the murders of her father and stepmother in Fall River, Massachusetts. No other individuals were charged with the murders.\n\nAfter the trial, Borden and her older sister Emma bought a house in the wealthier Highlands, or Hill District, of Fall River, where Borden lived out her life. Emma moved away after twelve years and lived in New Hampshire. Borden died of pneumonia at age 66 on June 1, 1927, before her sister Emma who died 9 days later on June 10.\n\nThe Borden murders and 1893 trial received widespread publicity in the United States, and have remained a topic in American popular culture, inspiring numerous films, theatrical productions, literary works, and even folk rhymes."
     },
     {
       "id": "06-05-1883-8ed03be7",
@@ -1466,7 +1594,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "John Maynard Keynes, 1st Baron Keynes (KAYNZ; 5 June 1883 – 21 April 1946), was an English economist. His writings formed the basis for the school of thought known as Keynesian economics, as well as its various offshoots. Originally trained in mathematics, he built on and refined earlier work on the causes of business cycles. His ideas, further developed after his death as New Keynesianism, are seen as foundational to mainstream macroeconomics. He has been referred to as the \"father of macroeconomics\" and is considered one of the most influential economists of the 20th century.\n\nKeynes was educated at King's College at the University of Cambridge, where he graduated in 1904 with a B.A. in mathematics. During the Great Depression of the 1930s, Keynes spearheaded the Keynesian Revolution, challenging the ideas of neoclassical economics that held that free markets would, in the short to medium term, automatically provide full employment, as long as workers were flexible in their wage demands. He argued that aggregate demand (total spending in the economy) determined the overall level of economic activity, and that inadequate aggregate demand could lead to prolonged periods of high unemployment, and since wages and labour costs are rigid downwards, the economy will not automatically rebound to full employment."
     },
     {
       "id": "06-05-1883-3373c86c",
@@ -1487,7 +1617,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Mary Helen Young (5 June 1883 – 14 March 1945) was a Scottish nurse and resistance fighter who helped British servicemen escape from Nazi-occupied France during World War II. She was imprisoned by the Gestapo and put to death at Ravensbrück concentration camp in 1945."
     },
     {
       "id": "06-05-1879-7a6cbe9d",
@@ -1508,7 +1640,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "The Zungeni Mountain skirmish took place on 5 June 1879 between British and Zulu forces during the second invasion of Zululand, in what is now South Africa, in the later stages of the Anglo-Zulu War. British irregular horse commanded by Colonel Redvers Buller discovered a force of 300 Zulus at the settlement of eZulaneni near Zungeni Mountain. The horsemen charged towards and scattered the Zulus before burning the settlement. Buller's men withdrew after coming under fire from Zulus who threatened to surround them.\n\nBuller's men were joined by more irregulars and a force of British regular cavalry, the latter under the command of Major-General Frederick Marshall. Two squadrons of the 17th (The Duke of Cambridge's Own) Lancers, led by Colonel Drury Drury-Lowe, approached the Zulu position. They could not close with the Zulus, who were in an area of long grass and bushes, and Zulu fire killed the 17th Lancers' adjutant, Lieutenant Frederick John Cokayne Frith. Drury-Lowe ordered some of his men to dismount and return fire. When the Zulus threatened to outflank the British, Marshall ordered a withdrawal. Aside from Frith, British casualties included two irregulars wounded; two months after the battle, the remains of 25 Zulus were discovered on the battlefield. After the skirmish, the British paused to fortify their camp before proceeding further into Zululand."
     },
     {
       "id": "06-05-1878-e342240b",
@@ -1529,7 +1663,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Francisco \"Pancho\" Villa (UK: PAN-choh VEE-ə, US: PAHN-choh VEE- (y)ə, Spanish: [ˈpantʃo ˈβiʎa]; born José Doroteo Arango Arámbula; 5 June 1878 – 20 July 1923) was a Mexican revolutionary, guerrilla leader, and politician. He was a key figure in the Mexican Revolution, a period of political and social upheaval that transformed Mexico's government. Operating primarily in northern Mexico, Villa commanded the revolutionary forces known as the Division of the North and became an influential military and political figure. A supporter of land reform, he briefly served as provisional governor of Chihuahua from 1913 to 1914.\n\nFollowing the defeat of General Victoriano Huerta in the Mexican Revolution, divisions among revolutionary factions led to renewed civil war. Villa broke with Venustiano Carranza and allied with Emiliano Zapata, but was decisively defeated by Constitutionalist general Álvaro Obregón in 1915. The U.S. aided Carranza against Villa, including during the Second Battle of Agua Prieta. Following his military defeats and the loss of much of his army, Villa increasingly struggled to maintain his forces. Angered at U.S. support for Carranza, he raided the border town of Columbus, New Mexico in March 1916, prompting a U.S. expedition to Mexico. Despite superior military technology, the U.S. failed to capture him."
     },
     {
       "id": "06-05-1877-bd71942e",
@@ -1550,7 +1686,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Willard Dwight Miller (June 5, 1877 – February 19, 1959) was a United States Navy sailor and a recipient of America's highest military decoration—the Medal of Honor—for his actions in the Spanish–American War."
     },
     {
       "id": "06-05-1873-a242c5ca",
@@ -1571,7 +1709,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Sayyid Barghash bin Said al-Busaidi (c. 1836 – 26 March 1888) (Arabic: برغش بن سعيد البوسعيدي), an Afro-Omani Sultan and the son of Said bin Sultan, was the second Sultan of Zanzibar. He ruled Zanzibar from 7 October 1870 to 26 March 1888."
     },
     {
       "id": "06-05-1864-71a13a5a",
@@ -1592,7 +1732,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "06-05-1862-9b0aa908",
@@ -1613,7 +1755,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Trương Định (1820 – 19 August 1864), sometimes known as Trương Công Định, was a mandarin (scholar-official) in the Nguyễn dynasty of Vietnam under Emperor Tự Đức. He is best known for leading a guerrilla army in southern Vietnam against French forces in defiance of the emperor. He refused to recognise the 1862 Treaty of Saigon that ceded Vietnamese territory to France.\n\nThe son of a military mandarin from central Vietnam, Định moved south when his father was posted to Gia Định as the provincial commander. Định grew up to lead a military colony, overseeing the settlement and economic development of his constituency. He gained a reputation for being an able leader and land developer who cared for his people. When France began its invasion of southern Vietnam in 1859, Định organised local militia to reinforce the imperial army. As the regular army units suffered defeats on the battlefield, its remnants joined Định's partisans, and by 1861, he had around 6,000 men under his command. Định built his own resistance base and organised guerrilla attacks against the French. His success led Tự Đức to grant Định command of the southern partisans and to order the regular commanders to coordinate their plans with him. Định's forces quickly gained the respect of the French. They focused on disrupting the French bureaucracy and military posts in addition to the transportation of rice."
     },
     {
       "id": "06-05-1862-4b80c54e",
@@ -1634,7 +1778,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Allvar Gullstrand (5 June 1862 – 28 July 1930) was a Swedish ophthalmologist and optician."
     },
     {
       "id": "06-05-1851-bfd682c5",
@@ -1655,7 +1801,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Harriet Elisabeth Beecher Stowe (June 14, 1811 – July 1, 1896) was an American author and abolitionist. She came from the Beecher family and wrote a popular novel called Uncle Tom's Cabin (1852), which depicts the harsh conditions experienced by enslaved African Americans. The book reached an audience of millions as a novel and play and was influential in the United States and in Great Britain, energizing anti-slavery forces in the American North, while provoking widespread anger in the South. Stowe wrote over 30 books, including novels, three travel memoirs, and collections of articles and letters. She was influential both for her writings and for her public stances and debates on social issues of the day."
     },
     {
       "id": "06-05-1832-b5357916",
@@ -1676,7 +1824,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "The June Rebellion, also called the Paris Uprising of 1832 (French: Insurrection républicaine à Paris en juin 1832), was an anti-monarchist insurrection of Parisian republicans on 5 and 6 June 1832.\n\nThe rebellion originated in an attempt by republicans to reverse the establishment in 1830 of the July Monarchy of Louis Philippe, shortly after the deaths from cholera of Prime Minister Casimir Pierre Périer and General Jean Maximilien Lamarque, a former Army commander who became a member of the French parliament and was critical of the monarchy. The riots that followed Lamarque's funeral sparked the rebellion. This was the last outbreak of violence linked with the July Revolution of 1830.\n\nThe French author Victor Hugo memorialised the rebellion in his 1862 novel Les Misérables, and it features prominently in the stage musical and films that are based on the book."
     },
     {
       "id": "06-05-1826-45f2ae4c",
@@ -1697,7 +1847,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Carl Maria Friedrich Ernst von Weber (18/19 November 1786 – 5 June 1826) was a German composer, conductor, virtuoso pianist, guitarist, and critic in the late Classical and early Romantic eras. Best known for his operas, he was a crucial figure in the development of German Romantische Oper (German Romantic opera).\n\nThroughout his youth, his father, Franz Anton, relentlessly moved the family between Hamburg, Salzburg, Freiberg, Augsburg and Vienna. Consequently, he studied with many teachers—his father, Johann Peter Heuschkel, Michael Haydn, Giovanni Valesi, Johann Nepomuk Kalcher, and Georg Joseph Vogler—under whose supervision he composed four operas, none of which survive complete. He had a modest output of non-operatic music, which includes two symphonies, two concertos and a concertino for clarinet and orchestra, a bassoon concerto, a horn concertino, two concertos and a Konzertstück for piano and orchestra, piano pieces such as Invitation to the Dance; and many pieces that featured the clarinet, usually written for the virtuoso clarinetist Heinrich Baermann.\n\nHis mature operas—Silvana (1810), Abu Hassan (1811), Der Freischütz (1821), Die drei Pintos (comp. 1820–21), Euryanthe (1823), Oberon (1826)—had a major impact on subsequent German composers including Marschner, Meyerbeer, and Wagner; his compositions for piano influenced those of Mendelssohn, Chopin and Liszt."
     },
     {
       "id": "06-05-1798-ea5fd932",
@@ -1718,7 +1870,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "The Battle of New Ross was a military engagement which took place in New Ross, County Wexford during the Irish Rebellion of 1798. It was fought between the Society of United Irishmen rebels and government forces garrisoning the town. The attack on the town of New Ross on the River Barrow, was an attempt by the recently victorious rebels to break out of county Wexford across the river Barrow and to spread the rebellion into county Kilkenny and the nearby province of Munster."
     },
     {
       "id": "06-05-1794-02ad85a2",
@@ -1739,7 +1893,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Haitian Revolution, also known as the Haitian War of Independence, was an armed conflict and insurrection by enslaved Black Africans against French colonial rule in Saint-Domingue, now the sovereign state of Haiti. The revolution is one of the only known slave rebellions in human history that led to the founding of a state which was both free from slavery (though not from forced labour) and ruled by former enslaved captives.\n\nVincent Ogé's 1790 revolt by free Mulattoes (of mixed French European and Black African ancestry) pressured the French Revolutionary government to grant them citizenship in May 1791, leading to further clashes with slave owners that had destabilized Saint-Domingue and led to the slave revolt on 21 August 1791, which ended with the former colony's independence on 1 January 1804, with the ex-slave Toussaint Louverture emerging as its most prominent general. The successful revolution was a defining moment in the history of the Atlantic World and the revolution's effects on the institution of slavery were felt throughout the Americas. The end of French rule and the abolition of slavery in the former colony was followed by a successful defense of the freedoms the former Black slaves had won with the collaboration with already free people of color, of their independence from Europeans."
     },
     {
       "id": "06-05-1791-f3f81081",
@@ -1760,7 +1916,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Lieutenant-General Sir Frederick Haldimand, KB (born François Louis Frédéric Haldimand; 11 August 1718 – 5 June 1791) was a Swiss army officer and colonial administrator best known for his service in the British Army in North America during the Seven Years' War and the American Revolutionary War. From 1778 to 1786, he served as Governor of the Province of Quebec, during which time he oversaw military operations against the northern frontiers in the war, and engaged in ultimately fruitless negotiations to establish the independent Vermont Republic as a new British province. His administration of Quebec was at times harsh, with the detention of numerous political dissidents and agitators."
     },
     {
       "id": "06-05-1757-a9a55bc9",
@@ -1781,7 +1939,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Pierre Jean Georges Cabanis (French: [kabanis]; 5 June 1757 – 5 May 1808) was a French physiologist, Freemason, materialist philosopher and leading idéologue."
     },
     {
       "id": "06-05-1740-f393a9d7",
@@ -1802,7 +1962,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Henry Grey, 1st Duke of Kent (1671 – 5 June 1740), was a British politician and courtier. None of his sons outlived him, so his new title became extinct on his death. Though the house he built at Wrest Park in Bedfordshire has gone, parts of his very grand garden have survived relatively untouched."
     },
     {
       "id": "06-05-1667-c9c5bf89",
@@ -1823,7 +1985,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Francesco Maria Sforza Pallavicino or Pallavicini (28 November 1607 – 4 June 1667), was an Italian cardinal, philosopher, theologian, literary theorist, and church historian.\n\nA professor of philosophy and theology at the Roman College and a fixture of important academies such as the Accademia dei Lincei and the Academy of Prince Maurice of Savoy, Pallavicino was the author of several highly influential philosophical and theological treatises (praised among others by Gottfried Wilhelm Leibniz, Benedetto Croce and Eugenio Garin) and of a well-known history of the Council of Trent that remained authoritative until the late 19th century."
     },
     {
       "id": "06-05-1644-0ceea4e9",
@@ -1844,7 +2008,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Qing dynasty (CHING), officially the Great Qing, also known as the Qing Empire or Qing China, was a Manchu-led imperial dynasty of China and an early modern empire in East Asia which existed from 1636/1644 to 1912. The last imperial dynasty in Chinese history, the Qing dynasty was preceded by the Ming dynasty and succeeded by the Republic of China. At the height of its power, the empire stretched from the Sea of Japan in the east to the Pamir Mountains in the west, and from the Mongolian Plateau in the north to the South China Sea in the south. Originally emerging from the Later Jin dynasty founded in 1616 and proclaimed in Shenyang in 1636, the dynasty seized control of the Ming capital Beijing and North China in 1644, traditionally considered the start of the dynasty's rule. The dynasty lasted until the Xinhai Revolution of October 1911 led to the abdication of the last emperor in February 1912. The multi-ethnic Qing dynasty assembled the territorial base for modern China. The Qing controlled the most territory of any dynasty in Chinese history, and in 1790 was the fourth-largest empire in world history to that point. It was also the most populous state at the time, with over 426 million citizens in 1907."
     },
     {
       "id": "06-05-1610-98c9e9fa",
@@ -1865,7 +2031,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "The masque was a form of festive courtly entertainment that flourished in 16th- and early 17th-century Europe, though it was developed earlier in Italy, in forms including the intermedio (a public version of the masque was the pageant). A masque involved music, dancing, singing and acting, within an elaborate stage design, in which the architectural framing and costumes might be designed by a renowned architect, to present a deferential allegory flattering to the patron. Professional actors and musicians were hired for the speaking and singing parts. Masquers who did not speak or sing were often courtiers: the English queen Anne of Denmark frequently danced with her ladies in masques between 1603 and 1611, and Henry VIII and Charles I of England performed in the masques at their courts. In the tradition of masque, Louis XIV of France danced in ballets at Versailles with music by Jean-Baptiste Lully."
     },
     {
       "id": "06-05-1587-9dc49498",
@@ -1886,7 +2054,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Robert Rich, 2nd Earl of Warwick (May/June 1587 – 19 April 1658) was an English naval officer, politician, and peer who commanded the Parliamentarian navy during the Wars of the Three Kingdoms. A Puritan, he was also lord of the Manor of Hunningham."
     },
     {
       "id": "06-05-1341-65c6a8b1",
@@ -1907,7 +2077,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Edmund of Langley, 1st Duke of York (5 June 1341 – 1 August 1402) was the fifth son (fourth surviving) of King Edward III of England and Philippa of Hainault. Like many medieval English princes, he gained his nickname from his birthplace, Kings Langley Palace in Hertfordshire. He was the founder of the House of York. Through the marriage of his younger son, Richard of Conisburgh, 3rd Earl of Cambridge, to Anne de Mortimer, great-granddaughter of Edmund's elder brother Lionel of Antwerp, Duke of Clarence, the House of York made its claim to the English throne in the Wars of the Roses. The other party in the Wars of the Roses, the incumbent House of Lancaster, was formed from descendants of Edmund's elder brother John of Gaunt, 1st Duke of Lancaster, Edward III's third son."
     },
     {
       "id": "06-05-1305-00b69db3",
@@ -1928,7 +2100,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Pope Clement V (Latin: Clemens V; born Bertrand de Got, died 20 April 1314) was head of the Catholic Church and ruler of the Papal States from 1305 until his death. He is remembered for suppressing the order of the Knights Templar and allowing the execution of many of its members. A Frenchman by birth, Clement moved the Papacy from Rome to Avignon, ushering in the period known as the Avignon Papacy."
     },
     {
       "id": "06-05-1288-104d4649",
@@ -1949,7 +2123,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "The Battle of Worringen was fought on 5 June 1288 near the town of Worringen (also spelled Woeringen), which is now part of Chorweiler, the northernmost borough (Stadtbezirk) of Cologne. It was the decisive battle of the War of the Limburg Succession, fought for the possession of the Duchy of Limburg between on one side the Archbishop Siegfried II of Cologne and Count Henry VI of Luxembourg, and on the other side, Duke John I of Brabant."
     },
     {
       "id": "06-05-1284-06681493",
@@ -1970,7 +2146,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "The Battle of the Gulf of Naples was a naval engagement during the War of the Sicilian Vespers. Fought on 5 June 1284 in the south of the Gulf of Naples, the battle saw an Aragonese–Sicilian fleet commanded by Roger of Lauria defeat a Angevin fleet commanded by Prince Charles of Salerno. Charles was captured during the battle, and the Aragonese victory helped secure Aragonese control of the sea around Sicily."
     },
     {
       "id": "06-05-1257-08abeb13",
@@ -1991,7 +2169,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Bolesław V the Chaste (Polish: Bolesław Wstydliwy; 21 June 1226 – 7 December 1279) was Duke of Sandomierz in Lesser Poland from 1232 and High Duke of Poland from 1243 until his death, as the last male representative of the Lesser Polish branch of Piasts."
     },
     {
       "id": "06-05-830-88134fea",
@@ -2012,7 +2192,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Theodora (c. 815 – c. 867), sometimes called Theodora the Armenian or Theodora the Blessed, was Byzantine empress as the wife of Byzantine emperor Theophilos from 830 to 842. Following Theophilos's death, the widowed Theodora acted as regent for the couple's young son, Michael III, until her son deposed her in 856.\n\nIn 830, Theodora married Theophilos, becoming Byzantine empress consort and giving birth to seven children. Theodora, as an iconophile, held contrasting beliefs from her iconoclast husband during a period of intense conflict over the veneration of religious images. Nevertheless, while on his deathbed in 842, Theophilos named Theodora as regent for their then-two-year-old son Michael III. Theophilos designated a selection of advisors to assist the empress regent, most notably the logothete and eunuch Theoktistos, who would become one of Theodora's closest confidantes.\n\nThroughout her son's minority, Theodora proved an able regent over the empire. Though her rule saw the loss of most of Sicily and failure to retake Crete, she also oversaw several successful foreign policy measures that secured the empire against threats from the neighboring Bulgarian Empire and Abbasid Caliphate. She is perhaps best known for bringing an end to the second Byzantine Iconoclasm (814–843), an act for which she is recognized as a saint in the Eastern Orthodox Church."
     },
     {
       "id": "06-05-0-20be962c",
@@ -2032,7 +2214,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Arbor Day is a secular day of observance in which individuals and groups are encouraged to plant trees. Today, many countries observe such a holiday. Though usually observed in the spring, the date varies, depending on climate and suitable planting season."
     },
     {
       "id": "06-05-0-1196447b",
@@ -2052,7 +2236,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Boniface (born Wynfreth; c. 675 – 5 June 754) was an English Benedictine monk and leading figure in the Anglo-Saxon mission to the Germanic parts of Francia during the eighth century. He organised significant foundations of the church in Germany and was made Archbishop of Mainz by Pope Gregory III. He was martyred in Frisia in 754, along with 52 others, and his remains were returned to Fulda, where they rest in a sarcophagus which remains a site of Christian pilgrimage.\n\nBoniface's life and death as well as his work became widely known, there being a wealth of material available – a number of vitae, especially the near-contemporary Vita Bonifatii auctore Willibaldi, legal documents, possibly some sermons, and above all his correspondence. He is venerated as a saint in the Christian church and became the patron saint of Germania, known as the \"Apostle to the Germans\".\n\nNorman Cantor notes the three roles Boniface played that made him \"one of the truly outstanding creators of the first Europe, as the apostle of Germania, the reformer of the Frankish Church, and the chief fomentor of the alliance between the papacy and the Carolingian family.\" Through his efforts to reorganize and regulate the church of the Franks, he helped shape the Latin Church in Europe, and many of the dioceses he proposed remain today."
     },
     {
       "id": "06-05-0-0858c8ee",
@@ -2072,7 +2258,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Constitution Day is observed in Denmark on 5 June. The day honours the Constitution of Denmark, as both the first constitution of 1849 and the current constitution of 1953 were signed on this date of their respective years. Denmark is one of only a handful countries in the world not to have an official national day, but Constitution Day is sometimes considered the equivalent of such a day, and a day for celebrating Danish democracy.\n\nThough it has never been an official national holiday, Constitution Day was a half-day off work from 1891 until 1975. Since then, collective labour agreements have usually given workers a half-day or the whole day off on Constitution Day. Stores with an annual turnover of at most 43.4 million kroner can stay open on Constitution Day, but most stores must keep closed.\n\nThe day is widely celebrated throughout Denmark with church congregations, associations and political organisations meeting for what are essentially \"secular services\". These services include the raising of the Dannebrog (the Danish flag), a short speech by a local politician or celebrity, and collective singing."
     },
     {
       "id": "06-05-0-fd16bff8",
@@ -2092,7 +2280,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Father's Day is a day set aside for honoring one's father, as well as fatherhood, paternal bonds, and the influence of fathers in society. \"Father's Day\" complements similar celebrations honoring family members, such as Mother's Day and, in some countries, Siblings Day, Children's Day, and Grandparents' Day. The day is held on various dates across the world, and different regions maintain their own traditions of honoring fatherhood.\n\nIn Catholic countries of Europe, it has been celebrated on 19 March as Saint Joseph's Day since the Middle Ages. In the United States, Father's Day was founded in the state of Washington by Sonora Smart Dodd in 1910. Father's Day is a recognized public holiday in Lithuania and some parts of Spain and was regarded as such in Italy until 1977. It is a national holiday in Samoa, and equivalently in South Korea, where it is celebrated as Parents' Day."
     },
     {
       "id": "06-05-0-610313fb",
@@ -2107,7 +2297,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Indian Arrival Day is a public holiday that was first started in Trinidad and Tobago to celebrate the East Indian immigrants arrival to the nation during the indentureship period.\n\nIt is now celebrated on various days in the nations of the Caribbean, Fiji, South Africa and Mauritius, commemorating the arrival of people from India and the wider subcontinent to their respective nations as indentured laborers brought by European colonial authorities and their agents. In Guyana, Mauritius, Fiji and Trinidad and Tobago, where it started, it is an official public holiday."
     },
     {
       "id": "06-05-0-d148b4d7",
@@ -2122,7 +2314,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "This is a list of public holidays in Seychelles."
     },
     {
       "id": "06-05-0-55ebd0ae",
@@ -2142,7 +2336,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Teodoro Obiang Nguema Mbasogo (born 5 June 1942) is an Equatoguinean politician, former military officer, and dictator who has led Equatorial Guinea since 1979, including as its second president since 1982. As of 2026, he is the second-longest-consecutively-serving current non-royal national leader in the world, second to Paul Biya of Cameroon.\n\nAfter graduating from military school in Zaragoza, Spain, Obiang held multiple positions under the presidency of his uncle, Francisco Macías Nguema, including director of the Black Beach prison notorious for its human rights violations. He ousted Macías in a military coup in 1979 and took control of the country as president and chairman of the Supreme Military Council. The country nominally returned to civilian rule in 1982, and in 1987 Obiang founded the Democratic Party of Equatorial Guinea (PDGE), which was the country's sole legal party until 1992. He has overseen Equatorial Guinea's emergence as an important oil producer, beginning in the 1990s. Obiang was Chairperson of the African Union from 2011 to 2012.\n\nObiang is widely regarded as an autocratic leader who leads a regime of widespread corruption, abuse of power, human rights violations, and nepotism. Under his rule, Equatorial Guinea continues to have one of the worst human rights records in the world."
     },
     {
       "id": "06-05-0-61c00604",
@@ -2162,7 +2358,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "There are several public holidays in Azerbaijan. Public holidays were regulated in the constitution of the Azerbaijan SSR for the first time on 19 May 1921. They are now regulated by the Constitution of Azerbaijan."
     },
     {
       "id": "06-05-0-94ddc77a",
@@ -2182,7 +2380,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Speciesism is a term used in philosophy and animal ethics for the treatment of individuals according to their species membership. The term has several definitions. Some writers define it as discrimination or unjustified treatment based on species membership, while others define it more broadly as prioritizing some species over others, regardless of whether that prioritization is justified. Richard D. Ryder, who coined the term, defined it as \"a prejudice or attitude of bias in favour of the interests of members of one's own species and against those of members of other species\".\n\nThe concept is used by philosophers, psychologists, sociologists and animal rights advocates to analyse differences in how humans treat non-human animals. Writers on the subject have applied it to practices including factory farming, animal slaughter, blood sports, the use of animals for fur and leather, animal testing, and the treatment of animals classified as feral or invasive. Some authors also connect speciesism with the refusal to assist animals suffering in the wild when their suffering results from natural processes.\n\nThe term first appeared in 1970 in a pamphlet by Ryder protesting against animal experimentation. It was later popularized by Peter Singer in Animal Liberation (1975)."
     }
   ]
 }

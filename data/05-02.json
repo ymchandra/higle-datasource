@@ -1,7 +1,7 @@
 {
   "date": "05-02",
   "display_date": "May 2",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:55:18Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -139,7 +139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "Afeni Shakur Davis (born Alice Faye Williams; January 10, 1947 – May 2, 2016) was an American political activist and member of the Black Panther Party. She was the mother of rapper Tupac Shakur and the executor of his estate. She founded the Tupac Amaru Shakur Foundation and was the CEO of Amaru Entertainment, Inc., a record and film production company she founded."
     },
     {
       "id": "05-02-2015-8454e72a",
@@ -155,7 +157,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Princess Charlotte of Wales (Charlotte Elizabeth Diana; born 2 May 2015) is a member of the British royal family. She is the second child and only daughter of William, Prince of Wales, and Catherine, Princess of Wales, and a granddaughter of King Charles III and Diana, Princess of Wales. She is third in the line of succession to the British throne. Charlotte was born at St Mary's Hospital, London, during the reign of her paternal great-grandmother, Queen Elizabeth II, and was fourth in line before her great-grandmother's death."
     },
     {
       "id": "05-02-2015-aa846510",
@@ -176,7 +180,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Maya Mikhailovna Plisetskaya (Russian: Майя Михайловна Плисецкая; 20 November 1925 – 2 May 2015) was a Soviet and Russian ballet dancer, choreographer, ballet director, and actress. In post-Soviet times, she held both Lithuanian and Spanish citizenship. She danced during the Soviet era at the Bolshoi Theatre under the directorships of Leonid Lavrovsky, then of Yury Grigorovich; later she moved into direct confrontation with him. In 1960, when famed Russian ballerina Galina Ulanova retired, Plisetskaya became prima ballerina assoluta of the company.\n\nHer early years were marked by political repression and loss. Her father, Mikhail Plisetski, a Soviet official, was arrested in 1937 and executed in 1938, during the Great Purge. Her mother, theater and silent film actress Rachel Messerer, was arrested in 1938 and imprisoned for a few years, then held in a concentration camp together with her infant son, Azari. The older children were faced with the threat of being put in an orphanage but were cared for by maternal relatives. Maya was adopted by their aunt Sulamith Messerer, and Alexander was taken into the family of their uncle Asaf Messerer; both Alexander and Azary eventually became solo dancers of the Bolshoi.\n\nPlisetskaya studied ballet at The Bolshoi Ballet School from age nine, and she first performed at the Bolshoi Theatre when she was eleven."
     },
     {
       "id": "05-02-2014-723e3d3f",
@@ -197,7 +203,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "On 2 May 2014, a pair of mudslides occurred in Argo District, Badakhshan Province, Afghanistan. The death toll is uncertain, the number of deaths is believed to be at least 350 and no more than 2,700. Around 300 houses were buried and over 14,000 were affected. Rescuers responding to the initial mudslide were struck by a second mudslide, which further hampered rescue efforts."
     },
     {
       "id": "05-02-2012-ec0505ec",
@@ -218,7 +226,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "A pastel (US:) is an art medium that consists of powdered pigment and a binder. It can exist in a variety of forms, including a stick, a square, a pebble, and a pan of color, among other forms. The pigments used in pastels are similar to those used to produce some other colored visual arts media, such as oil paints; the binder is of a neutral hue and low saturation. The color effect of pastels is closer to the natural dry pigments than that of any other process.\n\nPastels have been used by artists since the Renaissance, and gained considerable popularity in the 18th century, when a number of notable artists made pastel their primary medium. The medium has been especially popular in French art. It has often been used for portraits, but can be very effective for other subjects, such as landscape paintings. Compared to oil paint it is quick and straightforward to use, with some of the advantages of drawing.\n\nAn artwork made using pastels is called a pastel (or a pastel drawing or pastel painting). Pastel used as a verb means to produce an artwork with pastels; as an adjective it means pale in color."
     },
     {
       "id": "05-02-2012-88f81e6e",
@@ -239,7 +249,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Endang Rahayu Sedyaningsih (1 February 1955 – 2 May 2012) was an Indonesian physician, researcher, and author. She served as Minister of Health of the Republic of Indonesia from 22 October 2009 until 30 April 2012."
     },
     {
       "id": "05-02-2011-36a2c3a7",
@@ -260,7 +272,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "A novel strain of Escherichia coli O104:H4 bacteria caused a serious outbreak of foodborne illness focused in northern Germany in May through June 2011. The illness was characterized by bloody diarrhea, with a high frequency of serious complications, including hemolytic–uremic syndrome (HUS), a condition that requires urgent treatment. The outbreak was originally thought to have been caused by an enterohemorrhagic (EHEC) strain of E. coli, but it was later shown to have been caused by an enteroaggregative E. coli (EAEC) strain that had acquired the genes to produce Shiga toxins, present in organic fenugreek sprouts.\n\nEpidemiological fieldwork suggested fresh vegetables were the source of infection. The agriculture minister of Lower Saxony identified an organic farm in Bienenbüttel, Lower Saxony, Germany, which produces a variety of sprouted foods, as the likely source of the E. coli outbreak. The farm was shut down. Although laboratories in Lower Saxony did not detect the bacterium in produce, a laboratory in North Rhine-Westphalia later found the outbreak strain in a discarded package of sprouts from the suspect farm. A control investigation confirmed the farm as the source of the outbreak."
     },
     {
       "id": "05-02-2011-c5c5bea2",
@@ -281,7 +295,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Osama bin Laden (c. 1957/1958 – 2 May 2011) was a Saudi-born militant who is the founder and first general emir of al-Qaeda from 1988 until his killing in 2011. He helped orchestrate al-Qaeda's terrorist attacks against the United States on 11 September 2001, which directly killed 2,977 victims and caused the U.S.-led global war on terror. Bin Laden also led al-Qaeda and its allies in the Second Afghan Civil War, Bosnian War, and Algerian Civil War, the latter of which he helped instigate.\n\nBorn into the wealthy bin Laden family in Saudi Arabia, bin Laden used his personal fortune to build a network that trained militants in Europe, West Asia, and Africa. He moved from Saudi Arabia to Afghanistan during the Soviet–Afghan War (1979–1989) to help Afghan Muslims resist the Soviet Union's occupation of the country. In 1984, he co-founded Maktab al-Khidamat to recruit foreigners into the Afghan mujahideen resistance. In 1988, he founded al-Qaeda. Following the Soviet withdrawal, he commanded a mujahideen force during the First Afghan Civil War (1989–1992).\n\nUpon returning to Saudi Arabia, bin Laden publicly promoted anti-Western causes and opposed the Saudi royal family, leading to his expulsion from the country in 1991. He went back to Afghanistan, then moved to Sudan later that year. In 1993, al-Qaeda bombed the World Trade Center complex in New York City."
     },
     {
       "id": "05-02-2009-711c0880",
@@ -302,7 +318,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Jack French Kemp (July 13, 1935 – May 2, 2009) was an American politician, professional football player, and U.S. Army veteran who served as the ninth secretary of housing and urban development under President George H. W. Bush from 1989 to 1993. A member of the Republican Party, he previously served nine terms in the U.S. House of Representatives from 1971 to 1989. He was the party's vice presidential nominee in the 1996 presidential election, running alongside presidential nominee Bob Dole; they lost to Democratic incumbents Bill Clinton and Al Gore. Kemp had previously contended for the presidential nomination in the 1988 Republican primaries.\n\nBefore entering politics, Kemp briefly played in the National Football League (NFL) and the Canadian Football League (CFL) but became a star in the American Football League (AFL). He served as a captain of both the Los Angeles / San Diego Chargers and the Buffalo Bills, earning the AFL Most Valuable Player award in 1965 after leading the Bills to a second consecutive championship. He played in the AFL for all 10 years of its existence, appeared in its All-Star game seven times, played in its championship game five times, and set many of the league's career passing records. Kemp also co-founded the AFL Players Association, for which he served five terms as president."
     },
     {
       "id": "05-02-2009-7f431368",
@@ -323,7 +341,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Kiyoshiro Imawano (忌野 清志郎, Imawano Kiyoshirō), born Kiyoshi Kurihara (栗原 清志, Kurihara Kiyoshi; April 2, 1951 – May 2, 2009), was a Japanese rock musician, lyricist, composer, musical producer, and actor from Tokyo, Japan. He was dubbed \"Japan's King of Rock\". He formed and led the influential rock band RC Succession. He wrote many anti-nuclear songs following the Chernobyl disaster in 1986. He was known for pioneering the adoption of linguistic characteristics of the Japanese language into his songs."
     },
     {
       "id": "05-02-2008-ac967a95",
@@ -344,7 +364,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Chaitén is a volcanic caldera 3 kilometres (2 mi) in diameter, 17 kilometres (11 mi) west of the elongated ice-capped Michinmahuida volcano and 10 kilometres (6 mi) northeast of the town of Chaitén, near the Gulf of Corcovado in southern Chile. The most recent eruptive phase of the volcano occurred on 2008. Originally, radiocarbon dating of older tephra from the volcano suggested that its last previous eruption was in 7420 BC ± 75 years. However, recent studies have found that the volcano is more active than thought. According to the Global Volcanism Program, its last eruption was in 2011.\n\nThe caldera rim reaches 1,122 metres (3,681 ft) above sea level. Before the current eruption, it was mostly filled by a rhyolite obsidian lava dome that reached a height of 962 metres (3,156 ft), partly devoid of vegetation. Two small lakes occupied the caldera floor on the west and north sides of the lava dome.\n\nThe translucent grey obsidian which had erupted from the volcano was used by pre-Columbian cultures as a raw material for artifacts and has been found as far away as 400 kilometres (250 mi) to the south and north, for example in Chan-Chan."
     },
     {
       "id": "05-02-2008-c0b72f84",
@@ -365,7 +387,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Extremely Severe Cyclonic Storm Nargis (Burmese: နာဂစ်) was an exceptionally deadly and catastrophic tropical cyclone that caused the worst natural disaster in the recorded history of Myanmar during early May 2008. The cyclone made landfall in Myanmar on 2 May 2008, sending a storm surge 40 kilometres up the densely populated Irrawaddy delta, causing catastrophic destruction and at least 138,373 fatalities. The Labutta Township alone was reported to have 80,000 dead, with about 10,000 more deaths in Bogale. There were around 55,000 people missing and many other deaths were found in other towns and areas, although the Myanmar government's official death toll may have been under-reported, and there have been allegations that government officials stopped updating the death toll after 138,000 to minimise political fallout. The feared 'second wave' of fatalities from disease and lack of relief efforts never materialised. Damage was at 13 trillion kyat (US$15.3 billion), making Nargis the costliest tropical cyclone on record in the North Indian Ocean at the time, before that record was broken by Amphan in 2020.\n\nThe first named storm of the 2008 North Indian Ocean cyclone season, Nargis developed on 27 April in the central area of Bay of Bengal. Initially, the storm tracked slowly northwestward, and encountering favourable conditions, it quickly strengthened."
     },
     {
       "id": "05-02-2005-18c45cca",
@@ -386,7 +410,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "Wee Kim Wee (4 November 1915 – 2 May 2005) was a Singaporean journalist, diplomat and politician who served as the fourth president of Singapore between 1985 and 1993.\n\nBorn in Singapore during colonial rule, Wee was educated at Outram Secondary School and Raffles Institution, dropping out to work at The Straits Times in 1930. He left The Straits Times to join the United Press Associations in 1941, working there through the Second World War and eventually becoming the office manager and chief correspondent by 1959. That same year, he returned to The Straits Times after being offered the position of Deputy Editor.\n\nDuring his time with them, he was best known for his interview of Lieutenant General Suharto, where he reported his intentions for peace during the Indonesia–Malaysia confrontation. He also became the first Singaporean journalist to enter Jakarta when he went to interview Suharto. He retired from journalism in 1973 at the position of editorial manager and became a diplomat, serving as Singapore's High Commissioner to Malaysia from 1973 and 1980 and Ambassador to Japan and South Korea concurrently from 1980 and 1984, on the request of Foreign Minister S. Rajaratnam."
     },
     {
       "id": "05-02-2000-6477e219",
@@ -407,7 +433,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "William Jefferson Clinton (né Blythe III; born August 19, 1946) is an American retired politician and lawyer who served as the 42nd president of the United States from 1993 to 2001. A member of the Democratic Party, he previously served as the attorney general of Arkansas from 1977 to 1979, the governor of Arkansas from 1979 to 1981, and governor again from 1983 to 1992. His centrist Third Way political philosophy became known as Clintonism, which defined his presidency and the succeeding decades of the Democratic Party into the 21st century.\n\nBorn and raised in Arkansas, Clinton graduated from Georgetown University in 1968, and later from Yale Law School, where he met his future wife, Hillary Rodham. After graduating from law school, Clinton returned to Arkansas and won election as state attorney general, followed by two non-consecutive tenures as Arkansas governor. As governor, he overhauled the state's education system and served as chairman of the National Governors Association. Running as a \"New Democrat\", Clinton was elected president in the 1992 election, defeating the incumbent Republican president George H. W. Bush, and the independent businessman Ross Perot. He became the first president to be born in the Baby Boomer generation and the youngest to serve two full terms.\n\nClinton presided over the longest American period of peacetime economic expansion at the time."
     },
     {
       "id": "05-02-1999-0b135bba",
@@ -428,7 +456,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Mireya Elisa Moscoso Rodríguez (born 1 July 1946) is a Panamanian politician who served as the President of Panama from 1999 to 2004. She is the country's first and to date only female president.\n\nBorn into a rural family, Moscoso became active in the 1968 presidential campaign of three-time president Arnulfo Arias, following and marrying him when he went into exile after a military coup. After his death in 1988, she assumed control of his coffee business and later his political party, the Arnulfista Party (PA). During the 1994 general elections for the presidency, she narrowly lost to the Democratic Revolutionary Party (PRD) candidate Ernesto Pérez Balladares by 4% of the vote. In the 1999 general election, she defeated the PRD candidate Martín Torrijos by 7% to become Panama's first female president.\n\nDuring her tenure in office, she presided over the handover of the Panama Canal from the US to Panama and the economic downturn that resulted from the loss of US personnel. Hobbled by new spending restrictions passed by the opposition-controlled Legislative Assembly, and her administration's corruption scandals, she had difficulty passing her legislative initiatives. Her popularity declined, and her party's candidate José Miguel Alemán lost to the PRD's Torrijos in the subsequent general elections to succeed her."
     },
     {
       "id": "05-02-1998-c9db16aa",
@@ -449,7 +479,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The European Central Bank (ECB) is the central component of the Eurosystem and the European System of Central Banks (ESCB) as well as one of seven institutions of the European Union. It is one of the world's most important central banks, heading a system with a combined balance sheet of close to €7 trillion.\n\nThe ECB Governing Council makes monetary policy for the Eurozone and the European Union, administers the foreign exchange reserves of EU member states, engages in foreign exchange operations, and defines the intermediate monetary objectives and key interest rate of the EU. The ECB Executive Board enforces the policies and decisions of the Governing Council, and may direct the national central banks when doing so. The ECB has the exclusive right to authorise the issuance of euro banknotes. Member states can issue euro coins, but the volume must be approved by the ECB beforehand. The bank also operates the T2 payments system.\n\nThe ECB was established by the Treaty of Amsterdam in May 1999 with the purpose of guaranteeing and maintaining price stability. On 1 December 2009, the Treaty of Lisbon became effective and the bank gained the official status of an EU institution. When the ECB was created, it covered a Eurozone of eleven members."
     },
     {
       "id": "05-02-1997-c86cf117",
@@ -470,7 +502,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Sir John Carew Eccles (27 January 1903 – 2 May 1997) was an Australian neurophysiologist and philosopher who won the 1963 Nobel Prize in Physiology or Medicine for his work on the synapse. He shared the prize with Andrew Huxley and Alan Lloyd Hodgkin."
     },
     {
       "id": "05-02-1995-1527f8f3",
@@ -491,7 +525,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Croatian War of Independence was an armed conflict fought in Croatia from 1991 to 1995 between Croat forces loyal to the Government of Croatia—which had declared independence from the Socialist Federal Republic of Yugoslavia (SFRY)—and the Serb-controlled Yugoslav People's Army (JNA) and local Serb forces, with the JNA ending its combat operations by 1992.\n\nA majority of Croats supported Croatia's independence from Yugoslavia, while many ethnic Serbs living in Croatia, supported by Serbia, opposed the secession and advocated Serb-claimed lands to be in a common state with Serbia. Most Serbs sought a new Serb state within a Yugoslav federation, including areas of Croatia and Bosnia and Herzegovina with ethnic Serb majorities or significant minorities, and attempted to conquer as much of Croatia as possible. Croatia declared independence on June 25, 1991, but agreed to postpone it with the Brioni Agreement and cut all remaining ties with Yugoslavia on October 8, 1991.\n\nThe JNA initially tried to keep Croatia within Yugoslavia by occupying all of Croatia. After this failed, Serb forces established the self-proclaimed proto-state Republic of Serbian Krajina (RSK) within Croatia, which began with the Log Revolution."
     },
     {
       "id": "05-02-1989-234cdb07",
@@ -512,7 +548,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "05-02-1986-a594d45c",
@@ -533,7 +571,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "On 26 April 1986, reactor 4 of the Chernobyl Nuclear Power Plant, located near Pripyat in the Ukrainian SSR of the Soviet Union, exploded. The accident resulted in dozens of direct deaths and a major release of radioactive material into the environment, causing widespread health effects and requiring the establishment of the Chernobyl exclusion zone. The response involved more than 500,000 personnel and cost an estimated 18 billion rubles (about $85 billion in 2026). It remains the most destructive nuclear disaster and the most expensive disaster in history, with an estimated cost of US$700 billion. It is one of only two nuclear accidents rated at the maximum severity on the International Nuclear Event Scale, the other being the 2011 Fukushima nuclear accident in Japan.\n\nThe disaster occurred while conducting a test to simulate the cooling of the reactor during a serious accident in blackout conditions. The operators carried out the test following an accidental drop in reactor power. Upon shutting down the reactor in an unstable condition, underlying design flaws led to a huge uncontrollable power surge. The reactor components ruptured and lost coolant, and the resulting steam explosions and meltdown destroyed the reactor building. That was followed by a core fire that dispersed radioactive contaminants across the Soviet Union and Europe."
     },
     {
       "id": "05-02-1984-d7fabb43",
@@ -554,7 +594,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Jack Barry (born Jack Barasch; March 20, 1918 – May 2, 1984) was an American game show host, television personality and executive who made a name for himself in the game show field. Barry served as host of several game shows in his career, many of which he developed along with Dan Enright as part of their joint operation Barry & Enright Productions.\n\nBarry's reputation became tarnished due to his involvement in the 1950s quiz show scandals and the ensuing fallout affected his career for over a decade."
     },
     {
       "id": "05-02-1982-647c169a",
@@ -570,7 +612,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Falklands War (Spanish: Guerra de las Malvinas) was a ten-week war in the South Atlantic in 1982 between Argentina and the United Kingdom over possession of the Falkland Islands (Spanish: Islas Malvinas) and its dependencies of South Georgia and the South Sandwich Islands. The conflict began on 2 April 1982 when Argentina invaded the Falkland Islands, followed by the invasion of South Georgia the next day. On 5 April, the British government dispatched a naval task force to regain possession of the islands. The conflict lasted 74 days and ended with an Argentine surrender on 14 June, which formally returned possession to Britain. In total, 649 Argentine military personnel, 255 British military personnel, and 3 Falkland Islanders were killed during the hostilities.\n\nThe conflict was a major episode in the protracted dispute over the territories' sovereignty. Argentina claimed and maintains that the islands are Argentine territory, and the Argentine government thus described its military action as the reclamation of its own territory. The British government, however, regarded the action as an invasion of a territory that had been a Crown colony since 1841. Falkland Islanders, who have inhabited the islands since the early 19th century, are predominantly descendants of British settlers, and strongly favour British sovereignty."
     },
     {
       "id": "05-02-1979-20990118",
@@ -591,7 +635,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Giulio Natta (26 February 1903 – 2 May 1979) was an Italian chemical engineer and Nobel laureate. Natta's work at Politecnico di Milano led to the improvement of earlier work by Karl Ziegler and to the development of the Ziegler–Natta catalyst. The discoveries of Natta and Ziegler revolutionized polymer science by enabling the low-pressure, stereospecific polymerization of olefins, particularly propylene, into highly ordered, crystalline structures (isotactic polypropylene). This development allowed the production of high-strength plastics that were previously unobtainable. Natta won a Nobel Prize in Chemistry in 1963 with Karl Ziegler for his work on high density polymer. He also received a Lomonosov Gold Medal in 1969."
     },
     {
       "id": "05-02-1978-c51cf9e9",
@@ -612,7 +658,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "Kumail Ali Nanjiani (born May 2, 1978) is a Pakistani and American stand-up comedian, actor, producer, and screenwriter. His accolades include a Screen Actors Guild Award, in addition to nominations for an Academy Award, Golden Globe Award, and two Emmy Awards. In 2018, Time magazine named Nanjiani one of the 100 most influential people in the world.\n\nNanjiani's breakthrough role came with his role as Dinesh in the HBO comedy series Silicon Valley (2014–2019). He is also known for his performances in the TNT series Franklin & Bash, the Adult Swim series Newsreaders, the comedy series Portlandia, the Disney+ miniseries Obi-Wan Kenobi, the series The Boys, and the Peacock series Poker Face. His voice acting roles include Prismo on the animated series Adventure Time. He also co-hosted the Comedy Central show The Meltdown with Jonah and Kumail. In 2019, he was nominated for the Primetime Emmy Award for Outstanding Guest Actor in a Drama Series for his performance in The Twilight Zone. In 2023, he was nominated for the Primetime Emmy Award for Outstanding Lead Actor in a Limited or Anthology Series or Movie for his work in the miniseries Welcome to Chippendales.\n\nNanjiani achieved wider recognition for co-writing and starring in the romantic comedy film The Big Sick (2017), which earned him and his wife Emily V. Gordon a nomination for the Academy Award for Best Original Screenplay."
     },
     {
       "id": "05-02-1977-545c0513",
@@ -633,7 +681,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Nicholas Magallanes (May 31, 1919 – May 2, 1977) was a Mexican-born American principal dancer and charter member of the New York City Ballet. Along with Francisco Moncion, Maria Tallchief, and Tanaquil Le Clercq, Magallanes was among the core group of dancers with which George Balanchine and Lincoln Kirstein formed Ballet Society, the immediate predecessor of the New York City Ballet."
     },
     {
       "id": "05-02-1972-ea161aed",
@@ -654,7 +704,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "The Sunshine Mine is located between the cities of Kellogg and Wallace in northern Idaho. It has been one of the world's largest and most profitable silver mines, having produced over 360 million ounces of silver by 2001.\n\nA 2007 Canadian report by Behre Dolbear & Company estimated measured and indicated resources of 31.51 million ounces of silver in 1.43 million tons at 21.8 ounces of silver per ton and inferred resources of 231.5 million ounces of silver in 2.28 million tons at 101.6 ounces of silver per ton. The Behre Dolbear report is considered historic in nature and illustrates the resource potential of the Sunshine Mine.\n\nFrom historical records beginning in 1904, the Sunshine Mine has produced 364,893,421 ounces of silver from 12,953,045 tons of ore through 2001, when the mine was closed. From January 1, 1998, to January 1, 2004, the average reserves carried by the mine were 1.38 million tons, containing 32.20 million ounces of silver at 23.3 oz Ag/ton."
     },
     {
       "id": "05-02-1972-723c80cd",
@@ -675,7 +727,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "John Edgar Hoover (January 1, 1895 – May 2, 1972) was an American law enforcement administrator who served as the fifth and final director of the Bureau of Investigation (BOI) and the first director of the Federal Bureau of Investigation (FBI). President Calvin Coolidge first appointed Hoover as director of the BOI, the predecessor to the FBI, in 1924."
     },
     {
       "id": "05-02-1970-32a15865",
@@ -696,7 +750,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "ALM Flight 980 was a regularly scheduled international passenger flight that originated in John F. Kennedy International Airport in New York City, to Princess Juliana International Airport in St. Maarten, Netherlands Antilles, on May 2, 1970. After several unsuccessful landing attempts, the aircraft's fuel was exhausted, and it made a forced water landing in the Caribbean Sea 48 km (30 mi; 26 nmi) off St. Croix, with 23 fatalities and 40 survivors.\n\nThe accident is one of a small number of intentional water ditchings of jet airliners."
     },
     {
       "id": "05-02-1969-2678e52d",
@@ -717,7 +773,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Queen Elizabeth 2 (QE2) is a retired British ocean liner. Built by John Brown & Company on the River Clyde in Scotland for the Cunard Line, the ship was operated as a transatlantic liner and cruise ship from 1969 to 2008. She was laid up until converted into a floating hotel in Dubai.\n\nQueen Elizabeth 2 plied the route from her home port of Southampton, United Kingdom, to New York, United States. She served as the flagship of the line from 1969 until she was succeeded by Queen Mary 2 in 2004. Queen Elizabeth 2 was designed in Cunard's offices in Liverpool and Southampton and built in Clydebank, Scotland. She was refitted with a modern diesel powerplant in 1986–87.\n\nQueen Elizabeth 2 retired from active Cunard service on 27 November 2008, and was acquired by the private equity arm of Dubai World, which planned to begin conversion of the vessel to a 500-room floating hotel moored at the Palm Jumeirah, Dubai. Due to the 2008 financial crisis, the ship was laid up at Dubai Drydocks and later Mina Rashid. Subsequent conversion plans were announced in 2012 and then again by the Oceanic Group in 2013, but both plans stalled."
     },
     {
       "id": "05-02-1969-e6d8eb32",
@@ -738,7 +796,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "Franz Joseph Hermann Michael Maria von Papen, Erbsälzer zu Werl und Neuwerk (29 October 1879 – 2 May 1969) was a German politician, diplomat, army officer, and Prussian nobleman who served as Chancellor of Germany in 1932, and then as Vice-Chancellor under Adolf Hitler from 1933 to 1934. A national conservative and committed monarchist, he is largely remembered for his role in Hitler's rise to power.\n\nBorn into an influential aristocratic Westphalian family, Papen served in the Prussian Army from 1898 onward and was trained as an officer of the German General Staff. He served as a military attaché in Mexico and the United States from 1913 to 1915, while also covertly organising acts of sabotage in the United States and quietly backing and financing Mexican forces in the Mexican Revolution on behalf of German military intelligence. After being expelled as persona non grata by the United States State Department in 1915, he served as a battalion commander on the Western Front of World War I and finished his war service in the Middle Eastern theatre as a lieutenant colonel.\n\nAsked to become chancellor of the Weimar Republic by President Paul von Hindenburg in 1932, Papen ruled by presidential decree. He launched the Preußenschlag coup against the Social Democratic Party-led Government in the Free State of Prussia, and dissolved the Reichstag twice under his short tenure."
     },
     {
       "id": "05-02-1964-1ab27736",
@@ -759,7 +819,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "In mountaineering and climbing, a first ascent (abbreviated to FA in guide books), is the first successful documented climb to the top of a mountain peak or the top of a particular climbing route. Early 20th-century mountaineers and climbers were mainly focused on reaching the tops of notable mountain peaks (e.g. the eight-thousanders such as Mount Everest) and the tops of iconic climbing routes (e.g. the great north faces of the Alps such as the Eiger) by whatever means possible, and often using considerable amounts of aid climbing and/or with large expedition style support teams allowing them to \"lay siege\" to the climb.\n\nAs all the key tops were summited, the manner or \"style\" in which each top was reached became important to climbers, and particularly the ability to complete the ascent without the use of any artificial aids, which is called free climbing. In free-climbing, the term first free ascent (abbreviated FFA) denotes where a mountain or climbing route is ascended without any artificial aid — note that equipment for protection in the event of a fall can be used as long as it did not aid in the climber's upward progression. Completing the FFA of a climbing route is often called freeing (or more latterly sending) a route, and is highly coveted."
     },
     {
       "id": "05-02-1964-080fb31c",
@@ -780,7 +842,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "05-02-1963-2d19bb1f",
@@ -801,7 +865,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Ronald Gorell Barnes, 3rd Baron Gorell (16 April 1884 – 2 May 1963), was a British hereditary peer, Liberal politician, poet, author and newspaper editor."
     },
     {
       "id": "05-02-1957-703cf80c",
@@ -822,7 +888,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Joseph Raymond McCarthy (November 14, 1908 – May 2, 1957) was an American politician who served as a United States senator from Wisconsin from 1947 until his death in 1957. In the early 1950s, McCarthy, a Republican, became the leading public face of a U.S. era where Cold War tensions fueled fears of widespread subversion by communists. He alleged that numerous communists and Soviet spies and sympathizers had infiltrated institutions including the U.S. federal government and military, universities, and the film industry. Ultimately, he was censured by the Senate in 1954 for refusing to cooperate with and abusing members of the committee established to investigate whether or not he should be censured. The term \"McCarthyism\" was soon applied to similar anti-communist activities and came to refer to the post-war Red Scare as a whole. Today, the term is used more broadly to refer to demagogic, reckless, and unsubstantiated accusations, as well as public attacks on the character or patriotism of political opponents.\n\nBorn in Grand Chute, Wisconsin, McCarthy commissioned into the Marine Corps in 1942, where he served as an intelligence briefing officer for a dive bomber squadron. Following the end of World War II, he attained the rank of major."
     },
     {
       "id": "05-02-1956-bce9f977",
@@ -843,7 +911,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Régis Labeaume (born May 2, 1956) is a Canadian businessman, writer and politician. He served as mayor of Quebec City from 2007 to 2021. He was first elected on December 2, 2007, after the death of former mayor Andrée Boucher. He was reelected in 2009, 2013, and 2017."
     },
     {
       "id": "05-02-1952-e16b0cf5",
@@ -859,7 +929,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "The de Havilland DH.106 Comet is a four-engine narrow body aircraft developed and manufactured by de Havilland in the United Kingdom. The world's first commercial jet airliner, the Comet 1 prototype first flew in 1949. It features an aerodynamically clean design with four de Havilland Ghost turbojet engines located in the wing roots, a pressurised cabin, and large windows. For the era, it offered a relatively quiet, comfortable passenger cabin and was commercially promising at its debut in 1952.\n\nWithin a year of the airliner's entry into service, three Comets were lost in highly publicised accidents after suffering catastrophic mishaps mid-flight. Two of these were found to be caused by structural failure resulting from metal fatigue in the airframe, a phenomenon not fully understood at the time; the other was due to overstressing of the airframe during flight through severe weather. The Comet was withdrawn from service and extensively tested. Design and construction flaws, including dangerous stress concentrations around square cut-outs for the ADF (automatic direction finder) antennas were ultimately identified. As a result, the Comet was extensively redesigned, with structural reinforcements and other changes. Rival manufacturers heeded the lessons learned from the Comet when developing their own aircraft."
     },
     {
       "id": "05-02-1946-43ea1f16",
@@ -880,7 +952,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "William Joseph Denny (6 December 1872 – 2 May 1946) was an Australian journalist, lawyer, politician and decorated soldier who held the South Australian House of Assembly seats of West Adelaide from 1900 to 1902 and then Adelaide from 1902 to 1905 and again from 1906 to 1933. After an unsuccessful candidacy as a United Labor Party (ULP) member in 1899, he was elected as an \"independent liberal\" in a by-election in 1900. He was re-elected in 1902, but defeated in 1905. The following year, he was elected as a ULP candidate, and retained his seat for that party (the Australian Labor Party from 1917) until 1931. Along with the rest of the cabinet, he was ejected from the Australian Labor Party in 1931, and was a member of the Parliamentary Labor Party until his electoral defeat at the hands of a Lang Labor Party candidate in 1933.\n\nDenny served as Attorney-General of South Australia and Minister for the Northern Territory in the government led by John Verran (1910–12), during which he drafted and led several important legislative reforms, including housing reforms assisting workers to purchase homes, and a law enabling women to practise law in South Australia for the first time. In August 1915, Denny enlisted in the First Australian Imperial Force to serve in World War I, initially as a trooper in the 9th Light Horse Regiment."
     },
     {
       "id": "05-02-1945-6abd6627",
@@ -896,7 +970,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "During the Holocaust, death marches (German: Todesmärsche) were massive forced transfers of prisoners from one Nazi camp to other locations, which involved walking long distances resulting in numerous deaths of weakened people. Most death marches took place toward the end of World War II, mostly after summer/autumn of 1944 and during throughout January-April 1945. Hundreds of thousands of prisoners, mostly Jews, from Nazi camps near the Eastern Front were moved to camps inside Germany away from the Allied forces. Their purpose was to continue the use of prisoners' slave labour, to remove evidence of crimes against humanity, and to keep the prisoners to bargain with the Allies.\n\nPrisoners were marched to train stations, often a long way; transported for days at a time without food in freight trains; then forced to march again to a new camp. Those who lagged behind or fell were shot. The largest death march took place in January 1945. Nine days before the Soviet Red Army arrived at the Auschwitz concentration camp, the Germans marched 56,000 prisoners toward a train station at Wodzisław, 35 miles (56 km) away, to be transported to other camps. Around 15,000 died on the way.\n\nEarlier marches of prisoners, also known as \"death marches\", include those in 1939 in the Lublin Reservation, Poland, and in 1942 in Reichskommissariat Ukraine."
     },
     {
       "id": "05-02-1945-5dd47d2e",
@@ -917,7 +993,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Soviet Union, officially the Union of Soviet Socialist Republics (USSR), was a transcontinental country that spanned much of Northern Eurasia from its formation in 1922 until its dissolution in 1991. It was the world's third-most populous country, the largest by area, and bordered twelve other countries. As a diverse multinational state, it was organized as a federal union of national republics, with the largest and most populous being the Russian Soviet Federative Socialist Republic (SFSR). The world's flagship communist state, it was governed by the Communist Party under Marxism–Leninism, through soviet councils. The Soviet economy was also centrally planned. Its capital and largest city was Moscow.\n\nThe Soviet Union's roots lay in the October Revolution of 1917. It was the new government, led by Vladimir Lenin, established the Russian SFSR, and being the world's first constitutionally communist state. Following the Russian Revolution, and the Bolshevik victory in the Russian Civil War, the Russian SFSR and its subordinate republics were merged into the Soviet Union in 1922. Following Lenin's death in 1924, a six-year power struggle saw Joseph Stalin emerge as the country's undisputed personalist ruler. He initiated rapid industrialization and forced collectivization that led to significant growth, but contributed to a devastating famine in the 1930s that killed millions."
     },
     {
       "id": "05-02-1945-5f6078e9",
@@ -938,7 +1016,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Wöbbelin was a subcamp of the Neuengamme concentration camp near the city of Ludwigslust. The SS had established Wöbbelin to house concentration camp prisoners whom the SS had evacuated from other camps to prevent their liberation by the Allies. At its height, Wöbbelin held some 5,000 inmates, most of whom were suffering from starvation and disease. The camp was freed on May 2, 1945."
     },
     {
       "id": "05-02-1945-d8f2be46",
@@ -959,7 +1039,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The Surrender at Caserta of 29 April 1945 was the written agreement that formalized the surrender of German and Italian Fascist forces in Italy, ending the Italian Campaign of World War II."
     },
     {
       "id": "05-02-1941-c89b2a7b",
@@ -980,7 +1062,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "05-02-1933-c1a6d30d",
@@ -1001,7 +1085,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "The German Labour Front (DAF) was the national labour organization of the Nazi Party, which replaced the various independent trade unions in Germany during the process of Gleichschaltung or Nazification."
     },
     {
       "id": "05-02-1933-d85dda7c",
@@ -1022,7 +1108,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Harry Kenneth Woolf, Baron Woolf (born 2 May 1933) is a British life peer and retired barrister and judge. He was Master of the Rolls from 1996 until 2000 and Lord Chief Justice of England and Wales from 2000 until 2005. The Constitutional Reform Act 2005 made him the first Lord Chief Justice to be President of the Courts of England and Wales. He was a Non-Permanent Judge of the Court of Final Appeal of Hong Kong from 2003 to 2012. He sits in the House of Lords as a crossbencher."
     },
     {
       "id": "05-02-1929-52d397c1",
@@ -1043,7 +1131,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Édouard Léon Raoul Balladur ([edwaʁ baladyʁ]; 2 May 1929 – 31 August 2026) was a French politician who served as prime minister under François Mitterrand from 29 March 1993 to 17 May 1995. He had previously served as minister of finance from 1986 to 1988 during Jacques Chirac's government. He was considered to be center-right and a technocrat, and identified as a Gaullist throughout his political career.\n\nAfter Chirac declined to return as prime minister, Mitterrand appointed Balladur as prime minister. His tenure as prime minister was largely defined by France's role in the 1994 Rwandan genocide and in the Karachi affair. Considered to be a protégé of Chirac at first, Balladur unsuccessfully ran against him for president in the 1995 presidential election, coming in third place.\n\nBalladur was elected to the National Assembly in 2002 before retiring from politics in 2007. During this time, he was considered to be a mentor to President Nicolas Sarkozy."
     },
     {
       "id": "05-02-1924-02aa5705",
@@ -1064,7 +1154,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Theodore Meir Bikel (bih-KEL; May 2, 1924 – July 21, 2015) was an Austrian-American actor, singer, and political activist.\n\nHe made his stage debut in Tevye the Milkman in Mandatory Palestine, where he lived as a teenager. He later studied acting at Britain's Royal Academy of Dramatic Art, and made his London stage debut in 1948 and in New York in 1955. He was also a widely recognized and recorded folk singer and guitarist. In 1959, he co-founded the Newport Folk Festival, and created the role of Captain von Trapp opposite Mary Martin as Maria in the original Broadway production of Rodgers & Hammerstein's The Sound of Music. In 1969, Bikel began acting and singing on stage as Tevye in the musical Fiddler on the Roof. The production won nine Tony Awards, and was one of the longest-running musicals in Broadway history.\n\nHe also appeared in films, including The African Queen (1951), Moulin Rouge (1952), The Kidnappers (1953), The Enemy Below (1957), I Want to Live! (1958), My Fair Lady (1964), The Russians Are Coming, the Russians Are Coming (1966), and 200 Motels (1971). For his portrayal of Sheriff Max Muller in The Defiant Ones (1958), he was nominated for the Academy Award for Best Supporting Actor."
     },
     {
       "id": "05-02-1923-185bd9c2",
@@ -1085,7 +1177,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Patrick John Hillery (2 May 1923 – 12 April 2008) was an Irish Fianna Fáil politician who served as the president of Ireland from December 1976 to December 1990. He also served as vice-president of the European Commission and European Commissioner for Social Affairs from 1973 to 1976, Minister for External Affairs from 1969 to 1973, Minister for Labour from 1966 to 1969, Minister for Industry and Commerce from 1965 to 1969 and Minister for Education from 1959 to 1965. He served as a Teachta Dála (TD) for the Clare constituency from 1951 to 1973.\n\nIn 1973, he was appointed Ireland's first European Commissioner, upon Ireland's accession to the European Economic Community, serving until 1976, when he became President of Ireland. He served two terms in the presidency. Though seen as a somewhat lacklustre president, he was credited with bringing stability and dignity to the office, and won widespread admiration when it emerged that he had withstood political pressure from his own Fianna Fáil party during a political crisis in 1982."
     },
     {
       "id": "05-02-1917-fc5ff523",
@@ -1106,7 +1200,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Văn Tiến Dũng (2 May 1917 – 17 March 2002) was a Vietnamese general in the People's Army of Vietnam (PAVN), PAVN chief of staff (1954–1974); PAVN commander in chief (1975–1980); member of the Central Military–Party Committee (CMPC) (1984–1986) and Socialist Republic of Vietnam defense minister (1980–1987)."
     },
     {
       "id": "05-02-1912-bfb86cba",
@@ -1127,7 +1223,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Axel Cäsar Springer (2 May 1912 – 22 September 1985) was a West German publisher and founder of what is now Axel Springer SE, the largest media publishing firm in Europe. By the early 1960s his print titles dominated the West German daily press market. His Bild Zeitung became the nation's tabloid.\n\nIn the late 1960s, Springer entered into confrontation with the emergent New Left. Hostile coverage of student protests and a continuing rightward drift in editorial comment were met with boycotts and printing-press blockades, and later in 1972 with the bombing of the company offices by the Red Army Faction (the \"Baader Meinhof Gang\").\n\nIn the late 1970s, exposés of journalistic malpractice by the investigative reporter Günter Wallraff led to Press Council reprimands. Sometimes referred to as Germany's Rupert Murdoch, Springer, with counter suits and minor divestments, was able to ride out public criticism of his editorial ethics and market dominance."
     },
     {
       "id": "05-02-1910-375517a5",
@@ -1148,7 +1246,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "Alexander \"Sandy\" Bonnyman Jr. (May 2, 1910 – November 23, 1943) was a United States Marine Corps officer who was killed in action on Betio Atoll in the Gilbert Islands during World War II.\n\nA combat engineer, he received the Medal of Honor and Purple Heart posthumously for his actions during an important assault on a Japanese bombproof shelter during the Battle of Tarawa."
     },
     {
       "id": "05-02-1910-622380ae",
@@ -1164,7 +1264,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Edmund Norwood Bacon (May 2, 1910 – October 14, 2005) was an American urban planner, architect, educator, and author. During his tenure as the executive director of the Philadelphia City Planning Commission from 1949 to 1970, his visions shaped today's Philadelphia, the city of his birth, to the extent that he is sometimes described as \"The Father of Modern Philadelphia\". He authored the seminal urban planning book Design of Cities. He was the father of actor Kevin Bacon."
     },
     {
       "id": "05-02-1906-913a7a0b",
@@ -1185,7 +1287,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "The 1906 Intercalated Games or 1906 Olympic Games (Greek: Μεσολυμπιάδα, romanized: Mesolympiada, lit. 'Mesolympics'), held from 22 April 1906 to 2 May 1906, was an international multi-sport event that was celebrated in Athens, Greece. It was at the time considered to be part of the series of the Olympic Games, and was referred to as the \"Second International Olympic Games in Athens\" by the International Olympic Committee (IOC). However, the medals distributed to participants during these Games were later stripped of official recognition when, in 1949, the International Olympic Committee (IOC) decided to no longer recognize the 1906 Games, and as a result they are not displayed with the collection of Olympic medals at the Olympic Museum in Lausanne, Switzerland.\n\nThe 1906 Games is noted for its influence on the Olympic tradition and the records broken during these Games are recorded in history, but are no longer considered part of the Olympic records. 894 athletes from 20 nations competed in this competition. The idea behind the Intercalated Games was to have an Olympics in Greece every four years, but this would be the first and last. The idea was not pursued further, and is sometimes termed the \"forgotten Games\" in the context of the Olympics."
     },
     {
       "id": "05-02-1900-071812f3",
@@ -1206,7 +1310,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Lars Svendsen Oftedal (27 December 1838 – 2 May 1900) was a Norwegian priest, social reformer, politician, and newspaper editor.\n\nHe was the founding editor of Stavanger Aftenblad and served as a member of the Storting."
     },
     {
       "id": "05-02-1894-8aad2986",
@@ -1222,7 +1328,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Joseph Henry Woodger (2 May 1894 – 8 March 1981) was a British theoretical biologist and philosopher of biology whose attempts to make biological sciences more rigorous and empirical was significantly influential to the philosophy of biology in the twentieth century. Karl Popper, the prominent philosopher of science, claimed \"Woodger... influenced and stimulated the evolution of the philosophy of science in Britain and in the United States as hardly anybody else\"."
     },
     {
       "id": "05-02-1889-f5025f10",
@@ -1243,7 +1351,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Menelik II (Ge'ez: ዳግማዊ ምኒልክ dagmawi mənilək; horse name Aba Dagnew (Amharic: አባ ዳኘው abba daññäw); 17 August 1844 – 12 December 1913), baptised as Sahle Maryam (ሣህለ ማርያም sahlä maryam), was king of Shewa from 1866 to 1889 and Emperor of Ethiopia from 1889 to his death in 1913. A member of the Solomonic dynasty, Menelik expanded the Ethiopian Empire to its greatest historical extent and defeated Italian colonial forces at the Battle of Adwa in 1896.\n\nA member of the Shewan branch of the Solomonic dynasty, Menelik was born in Ankober, Shewa, as Sahle Maryam, the son of Haile Melekot (Negus of Shewa). Named \"Menelik\" by his grandfather King Sahle Selassie after the legendary Menelik I (son of Solomon and the Queen of Sheba), he was imprisoned at age 11 by Emperor Tewodros II at the fortress of Magdala following his father's death in 1855. He escaped in 1865 amid Tewodros's declining power, returned to Shewa, and was acclaimed as its rightful king. Though harboring imperial ambitions, he avoided challenging northern rivals during the British Expedition to Abyssinia in 1868 and submitted to Emperor Yohannes IV in 1878 after failed collaboration with the Egyptians during their invasion (1875–1876)."
     },
     {
       "id": "05-02-1889-c2334b64",
@@ -1264,7 +1374,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Raden Mas Soewardi Soerjaningrat (2 May 1889 – 26 April 1959), better known by the name Ki Hajar Dewantara since 1922, was a leading Indonesian independence movement activist, writer, columnist, politician, and pioneer of education for native Indonesians in Dutch colonial times. He founded the Taman Siswa school, an institution that provided education for indigenous commoners, which otherwise was limited to the Javanese aristocracy and the Dutch colonials.\n\nHe was honored as a National Hero of Indonesia by Indonesia's first president, Sukarno, on 28 November 1959."
     },
     {
       "id": "05-02-1885-1c0ac64e",
@@ -1285,7 +1397,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The Cree are a North American Indigenous people, numbering more than 350,000 in Canada, where they form one of the country's largest First Nations macro-communities. There are numerous Cree peoples and several nations closely related to the Cree, these being the Plains Cree, Woodland Cree, Rocky Cree, Swampy Cree, Moose Cree, and East Cree with the Atikamekw, Innu, and Naskapi being closely related. Also closely related to the Cree are the Anisininew and Métis, both nations of mixed heritage, the former with Ojibweg (Chippewa) and the latter with European fur traders. Cree homelands account for a majority of eastern and central Canada, from Eeyou Istchee in the east in what is now Quebec to northern Ontario, much of the Canadian Prairies, and up into British Columbia and the Northwest Territories. Although a majority of Cree live in Canada, there are small communities in the United States, living mostly in Montana where they share Rocky Boy's Indian Reservation with the Ojibwe people.\n\nThe Cree are in a variety of treaty relations with the Canadian state. Most notable are the Numbered Treaties which cover a majority of Cree homelands."
     },
     {
       "id": "05-02-1882-960523b3",
@@ -1301,7 +1415,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Isabel González (May 2, 1882 – June 11, 1971) was a Puerto Rican activist who helped pave the way for Puerto Ricans to be given United States citizenship. As a young unwed pregnant woman, González had her plans to find and marry the father of her unborn child derailed by the United States Treasury Department when she was excluded as an alien \"likely to become a public charge\" upon her arrival in New York City. González challenged the Government of the United States in the groundbreaking case Gonzales v. Williams (192 U.S. 1 (1904)). Officially the case was known as Isabella Gonzales, Appellant, v. William Williams, United States Commissioner of Immigration at the Port of New York No. 225, argued December 4, 7, 1903, and decided January 4, 1904. Her case was an appeal from the Circuit Court of the United States for the Southern District of New York, filed February 27, 1903, after also having her writ of habeas corpus (HC. 1-187) dismissed. Her Supreme Court case is the first time that the Court confronted the citizenship status of inhabitants of territories acquired by the United States. González actively pursued the cause of U.S. citizenship for all Puerto Ricans by writing letters published in The New York Times."
     },
     {
       "id": "05-02-1881-de16da6d",
@@ -1322,7 +1438,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Harry Jheopart Capehart Sr. (May 2, 1881 – May 15, 1955) was an American lawyer, politician, and businessperson in the U.S. state of West Virginia. Capehart served as a member of the West Virginia House of Delegates, representing McDowell County for three consecutive terms, from 1919 to 1925. He also served as an assessor, city councilperson, and city attorney for Keystone, West Virginia.\n\nCapehart was born in 1881 in Charleston, West Virginia. He was educated in Charleston's public schools, attended Fairview Normal College in Proctorville, Ohio, and earned his Bachelor of Laws degree (LL.B.) with honors from Howard University School of Law in 1913. Within one week of his graduation from Howard, Capehart was admitted to practice law before the Supreme Court of Appeals of West Virginia. The same year, he opened a law office in Keystone.\n\nCapehart was active in the West Virginia Republican Party and became a party leader in McDowell County. After serving as Keystone's city assessor and as a city councilperson, Capehart was elected to three consecutive terms in the West Virginia House of Delegates representing McDowell County. As a house member, Capehart accomplished several significant legislative achievements. In 1919, he introduced House Bill (H.B.)"
     },
     {
       "id": "05-02-1880-b49ef11c",
@@ -1343,7 +1461,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Marquis Franklin \"Bill\" Horr (May 2, 1880 – July 1, 1955) was an American college football player and coach and Olympic track and field athlete.\n\nFranklin played football as a tackle at Syracuse University and was selected as an All-American in 1908. At Syracuse, Horr also competed in track and field. At the 1908 Summer Olympics in London, he won a silver medal in the Greek Style discus throw and a bronze in the freestyle discus throw. Horr served as the head football coach at Northwestern University in 1909 and at Purdue University from 1910 to 1912, compiling a career college football coaching record of 6–14–1."
     },
     {
       "id": "05-02-1880-c5f89f9f",
@@ -1364,7 +1484,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Eberhard Anheuser (27 September 1806 – 2 May 1880) was a German-American soap and candle maker, and the father-in-law of Adolphus Busch, with whom he co-founded the Anheuser-Busch Company."
     },
     {
       "id": "05-02-1880-aa138248",
@@ -1385,7 +1507,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Thomas Wentworth Wills (19 August 1835 – 2 May 1880) was an Australian sportsman who is credited with being Australia's first cricketer of significance and a founder of Australian rules football. Born in the British penal colony of New South Wales to a wealthy family descended from convicts, Wills grew up in the bush on stations owned by his father, the squatter and politician Horatio Wills, in what is now the state of Victoria. As a child, he befriended local Aboriginal people, learning their language and customs. Aged 14, Wills went to England to attend Rugby School, where he became captain of its cricket team and played an early version of rugby football. After Rugby, Wills represented Cambridge University in the annual cricket match against Oxford, and played at first-class level for Kent and the Marylebone Cricket Club. An athletic bowling all-rounder with tactical nous, he was regarded as one of the finest young cricketers in England.\n\nReturning to Victoria in 1856, Wills achieved Australia-wide stardom captaining the Victoria cricket team to repeated victories in intercolonial matches. He played for the Melbourne Cricket Club but often clashed with its administrators, his larrikin streak and defections to rival clubs straining their relationship."
     },
     {
       "id": "05-02-1879-d8354180",
@@ -1406,7 +1530,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "James Francis Byrnes (US: BURNZ; May 2, 1882 – April 9, 1972) was an American jurist and politician from South Carolina. A member of the Democratic Party, he served in the U.S. Congress and on the U.S. Supreme Court, as well as in the executive branch, most prominently as the 49th U.S. Secretary of State under President Harry S. Truman. Byrnes was also the 104th governor of South Carolina.\n\nBorn and raised in Charleston, South Carolina, Byrnes pursued a legal career with the help of his cousin, Governor Miles Benjamin McSweeney. Byrnes won election to the U.S. House of Representatives and served from 1911 to 1925. He became a close ally of President Woodrow Wilson and a protégé of Senator Benjamin Tillman. He sought election to the U.S. Senate in 1924 but narrowly lost a runoff election to Coleman Livingston Blease, who had the backing of the Ku Klux Klan. Byrnes then moved his law practice to Spartanburg, South Carolina and prepared for a political comeback. He narrowly defeated Blease in the 1930 Democratic primary and was elected to the Senate in 1931.\n\nHistorian George E. Mowry called Byrnes \"the most influential Southern member of Congress between John Calhoun and Lyndon Johnson\". In the Senate, Byrnes supported the policies of his longtime friend, President Franklin D. Roosevelt."
     },
     {
       "id": "05-02-1876-ce7a75c5",
@@ -1427,7 +1553,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "The April Uprising (Bulgarian: Априлско въстание, romanized: Aprilsko vastanie) was an insurrection organised by the Bulgarians in the Ottoman Empire from April to May 1876. The rebellion was suppressed by irregular Ottoman bashi-bazouk units that engaged in indiscriminate slaughter of both rebels and non-combatants (see Batak massacre).\n\nThe American community around Robert College in Istanbul, the Protestant mission in Plovdiv headed by J.F. Clarke as well as two other Americans, journalist Januarius MacGahan and diplomat Eugene Schuyler, were indispensable in bringing knowledge of Ottoman atrocities to the wider European public.\n\nTheir reports of the events, which came to be known in the press as the Bulgarian Horrors and the Crime of the Century, caused a public outcry across Europe and mobilised both common folks and famous intellectuals to demand a reform of the failed Ottoman model of governance of the Bulgarian lands."
     },
     {
       "id": "05-02-1867-8675882f",
@@ -1448,7 +1576,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Albert Karl Ludwig Gotthilf Günther, also Albert Charles Lewis Gotthilf Günther (3 October 1830 – 1 February 1914), was a German-born British zoologist, ichthyologist, and herpetologist. Günther is ranked the second-most productive reptile taxonomist (after George Albert Boulenger) with more than 340 reptile species described and the third-most productive fish taxonomist with about 1600 fish species described."
     },
     {
       "id": "05-02-1866-bae95d0b",
@@ -1469,7 +1599,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Peruvians (Spanish: peruanos/peruanas) are the citizens of Peru. What is now Peru has been inhabited for several millennia by cultures such as the Caral before the Spanish conquest in the 16th century. Peruvian population decreased from an estimated 5–9 million in the 1520s to around 600,000 in 1620 mainly because of infectious diseases carried by the Spanish. Spaniards and Africans arrived in large numbers in 1532 under colonial rule, mixing widely with each other and with Native Peruvians. During the Republic, there has been a gradual immigration of European people (especially from Spain and Italy, and to a lesser extent from Germany, France, Croatia, and the British Isles). Chinese and Japanese arrived in large numbers at the end of the 19th century.\n\nWith 31.2 million inhabitants according to the 2017 Census. Peru is the fourth most populous country in South America. Its demographic growth rate declined from 2.6% to 1.6% between 1950 and 2000, and its population is expected to reach approximately 46 - 51 million in 2050. As of 2017, 79.3% lived in urban areas and 20.7% in rural areas. Major cities include Lima, home to over 9.5 million people, Arequipa, Trujillo, Chiclayo, Piura, Iquitos, Huancayo, Cusco and Pucallpa, all of which reported more than 250,000 inhabitants."
     },
     {
       "id": "05-02-1863-c66e3d06",
@@ -1490,7 +1622,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "05-02-1860-417abb1d",
@@ -1511,7 +1645,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "John Scott Haldane (2 May 1860 – 14/15 March 1936) was a Scottish physician physiologist and philosopher famous for his often-dangerous self-experimentation that led to many important discoveries about the human body and the nature of gases. He also experimented on his son, the celebrated and polymathic biologist J. B. S. Haldane, even when he was quite young. Haldane locked himself in sealed chambers breathing potentially lethal cocktails of gases while recording their effect on his mind and body.\n\nHaldane visited the scenes of many mining disasters and investigated their causes. When the Germans used poison gas in World War I, Haldane went to the front at the request of Lord Kitchener and attempted to identify the gases being used. One outcome of this was his invention of a respirator, known as the black veil.\n\nHaldane's investigations into decompression sickness resulted in the concept of staged decompression, and the first reasonably reliable decompression tables, and his mathematical model is still used in highly modified forms for computing decompression schedules."
     },
     {
       "id": "05-02-1860-73ee257f",
@@ -1532,7 +1668,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Theodor Herzl (2 May 1860 – 3 July 1904) was a Hungarian Jewish journalist and lawyer who was the father of modern political Zionism. Herzl formed the Zionist Organization and promoted Jewish immigration to Palestine, which in the late 19th century was part of the Ottoman Empire, in an effort to form a Jewish state. Due to his Zionist work, he is known in Hebrew as Chozeh HaMedinah (חוֹזֵה הַמְדִינָה), lit. 'Visionary of the State'. He is specifically mentioned in the Israeli Declaration of Independence and is officially referred to as \"the spiritual father of the Jewish State\".\n\nHerzl was born in Pest, then part of the Kingdom of Hungary, to a prosperous Neolog Jewish family. After a brief legal career in Vienna, he became the Paris correspondent for the Viennese newspaper Neue Freie Presse. Confronted with antisemitic events in Vienna, he reached the conclusion that anti-Jewish sentiment would make Jewish assimilation impossible, and that the only solution was the establishment of a Jewish state. In 1896, Herzl published the pamphlet Der Judenstaat, in which he elaborated his visions of a Jewish homeland. His ideas attracted international attention and rapidly established him as a major figure in the Jewish world.\n\nIn 1897, Herzl convened the First Zionist Congress at the Stadtcasino in Basel, Switzerland, and was elected president of the Zionist Organization."
     },
     {
       "id": "05-02-1829-45a4e505",
@@ -1553,7 +1691,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Admiral Sir Charles Howe Fremantle GCB (1 June 1800 – 25 May 1869) was a British Royal Navy officer. The city of Fremantle, Western Australia, is named after him."
     },
     {
       "id": "05-02-1815-962e9393",
@@ -1574,7 +1714,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Sir William Buell Richards (May 2, 1815 – January 26, 1889) was a Canadian lawyer, politician, and judge, and served as the first Chief Justice of Canada.\n\nUnder Richards' leadership, the Supreme Court was marked by controversy surrounding its creation, concerns about the conduct of its justices, the length and lack of clarity in its decisions, and significant delays in the publication of those decisions."
     },
     {
       "id": "05-02-1812-d5ac87ff",
@@ -1595,7 +1737,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "The siege of Cuautla was a battle of the War of Mexican Independence that occurred from 19 February through 2 May 1812 at Cuautla, Morelos. The Spanish royalist forces loyal to the Spanish, commanded by Félix María Calleja, besieged the town of Cuautla and its Mexican rebel defenders fighting for independence from the Spanish Empire. The rebels were commanded by José María Morelos y Pavón, Hermenegildo Galeana, and Mariano Matamoros. The battle results are disputed, but it is generally agreed that the battle resulted more favorably for the Spanish whose siege was ultimately successful with the Mexican withdrawal on 2 May 1812.\n\nThe siege had many consequences to the political, military and social environment in the contemporary Viceroyalty of New Spain which was ruled since 1810 by Francisco Xavier Venegas. Calleja was turned from military commander of all central Mexico to the military commander of Mexico City after fears began of an insurgent attack on the capital. Morelos would continue gaining strength, reinforcing his army and taking new cities throughout the south of the country such as Oaxaca and Córdoba. A further consequence came with the rise to the throne of Ferdinand VII of Spain, when Venegas was relieved of his command as viceroy in February 1813."
     },
     {
       "id": "05-02-1808-ac68e4b5",
@@ -1616,7 +1760,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Peninsular War (1808–1814) was fought in the Iberian Peninsula by the Iberian nations Spain and Portugal, along with the United Kingdom, against the invading and occupying forces of the First French Empire during the Napoleonic Wars. In Spain, it is considered to overlap with the Spanish War of Independence. It overlapped with the War of the Fifth Coalition (1809) and the War of the Sixth Coalition (1812–1814).\n\nThe war can be said to have started when the French and Spanish armies invaded and occupied Portugal in 1807 by transiting through Spain, but it escalated in 1808 after Napoleonic France occupied Spain, which had been its ally. Napoleon Bonaparte forced the abdications of Ferdinand VII and his father Charles IV and then installed his brother Joseph Bonaparte on the Spanish throne and promulgated the Bayonne Constitution. Most Spaniards rejected French rule and fought a bloody war to oust them. The war on the peninsula lasted until the Sixth Coalition defeated Napoleon in 1814, and is regarded as one of the first wars of national liberation. It is also significant for the emergence of large-scale guerrilla warfare.\n\nIn 1808, the Spanish army in Andalusia defeated the French at the Battle of Bailén, considered the first open-field defeat of the Napoleonic army on a European battlefield."
     },
     {
       "id": "05-02-1802-94b9a307",
@@ -1637,7 +1783,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Herman Willem Daendels (21 October 1762 – 2 May 1818) was a Dutch military officer and colonial administrator who served as governor-general of the Dutch East Indies from 1808 to 1811."
     },
     {
       "id": "05-02-1740-f22b4489",
@@ -1658,7 +1806,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Elias Boudinot (May 2, 1740 – October 24, 1821) was an American Founding Father, lawyer, statesman, and early abolitionist and women's rights advocate. During the Revolutionary War, Boudinot was an intelligence officer and prisoner-of-war commissary under general George Washington, working to improve conditions for prisoners on both the American and British sides. In 1779, he was elected to the Continental Congress and then to its successor, the Congress of the Confederation, serving as President of Congress in 1782–1783, the final years of the war.\n\nAfter being elected to the first, second, and third U.S. Congresses, where he served from 1789 to 1795, Boudinot was appointed director of the United States Mint by president Washington and held the position through 1805 under the presidencies of John Adams and Thomas Jefferson. An advocate for women's rights, he led a Federalist campaign in New Jersey during the early 1790s to encourage women to become active in politics. Boudinot, a devout Presbyterian, spoke out frequently against slavery, both as a member of Congress and as a private citizen. In 1816, he helped found the American Bible Society and served as its first president for five years. Boudinot was also a member of the board of trustees of Princeton College from 1772 to 1821, the year of his death."
     },
     {
       "id": "05-02-1737-b0505aed",
@@ -1679,7 +1829,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "William Petty Fitzmaurice, 1st Marquess of Lansdowne (2 May 1737 – 7 May 1805), known as the Earl of Shelburne between 1761 and 1784, by which title he is generally known to history, was an Anglo-Irish Whig statesman who was the first home secretary in 1782 and then prime minister in 1782–83 during the final months of the American War of Independence. He succeeded in securing peace with America and this feat remains his most notable legacy.\n\nLord Shelburne was born in Dublin and spent his formative years in Ireland. After attending Oxford University, he served in the British Army during the Seven Years' War. As a reward for his conduct at the Battle of Kloster Kampen, Shelburne was appointed an aide-de-camp to George III. He became involved in politics, becoming a member of parliament in 1760. After his father's death in 1761, he inherited his title and entered the House of Lords.\n\nIn 1766, Shelburne was appointed as Southern Secretary, a position which he held for two years. He departed office during the Corsican Crisis and joined the Opposition. Following the fall of the North government, Shelburne joined its replacement under Lord Rockingham. Shelburne was made prime minister in 1782 following Rockingham's death, with the American War still being fought."
     },
     {
       "id": "05-02-1711-58be4308",
@@ -1700,7 +1852,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Laurence Hyde, 1st Earl of Rochester, (March 1642 – 2 May 1711) was an English statesman and writer. He was originally a supporter of James II but later supported the Glorious Revolution in 1688. He held high office under Queen Anne, daughter of his sister Anne Hyde (first wife of the future James II of England), but their frequent disagreements limited his influence."
     },
     {
       "id": "05-02-1695-638cd3bd",
@@ -1721,7 +1875,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Jean-Nicolas Servan (2 May 1695 – 19 January 1766), also known as Giovanni Niccolò Servandoni, was an Italian decorator, architect, painter, firework designer and trompe-l'œil specialist."
     },
     {
       "id": "05-02-1670-67480f60",
@@ -1742,7 +1898,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Charles II (29 May 1630 – 6 February 1685) was King of Scotland from 1649 until 1651 and King of England, Scotland, and Ireland from the 1660 Restoration of the monarchy until his death in 1685.\n\nCharles II was the oldest surviving child of Charles I of England, Scotland and Ireland and Henrietta Maria of France. After Charles I's execution at Whitehall on 30 January 1649, at the climax of the English Civil War, the Parliament of Scotland proclaimed Charles II king on 5 February 1649. However, England entered the period known as the English Interregnum or the English Commonwealth with a republican government eventually led by Oliver Cromwell. Cromwell defeated Charles II at the Battle of Worcester on 3 September 1651, and Charles fled to mainland Europe. Cromwell became Lord Protector of England, Scotland and Ireland. Charles spent the next nine years in exile in France, the Dutch Republic and the Spanish Netherlands. A political crisis after Cromwell's death in 1658 resulted in the restoration of the monarchy in 1660, and Charles was invited to return to Britain. On 29 May 1660, his 30th birthday, he was received in London to public acclaim.\n\nCharles's English Parliament enacted the Clarendon Code, to shore up the position of the re-established Church of England. Charles acquiesced to these new laws even though he favoured a policy of religious tolerance."
     },
     {
       "id": "05-02-1625-92d50acd",
@@ -1763,7 +1921,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Father Afonso Mendes (18 June 1579 – 21 June 1659) was a Portuguese Jesuit theologian, and Patriarch of Ethiopia from 1622 to 1634. While E. A. Wallis Budge has expressed the commonly accepted opinion of this man, as being \"rigid, uncompromising, narrow-minded, and intolerant\", there are some who disagree with it. The writings of Mendes include Expeditionis Aethiopicae, which describes the customs and conditions of Ethiopia."
     },
     {
       "id": "05-02-1611-da9fdfd7",
@@ -1784,7 +1944,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The King James Bible, more commonly known as the King James Version (KJV) and the Authorized Version, is an Early Modern English translation of the Christian Bible for the Church of England and Church of Scotland, which was commissioned in 1604 and published in 1611, by sponsorship of King James VI and I. The 80 books of the KJV include 39 books of the Old Testament, 14 books of Apocrypha, and the 27 books of the New Testament.\n\nThe KJV does not include a commentary on the text as the King believed that might contain anti-monarchist sentiment as had its predecessor the Geneva Bible.\n\nNoted for its \"majesty of style,\" the KJV has remained in continuous use for over four centuries, exerting more influence on English literature and Christian thought than any other English Bible translation. Its phrasing has been credited with shaping not only hymnody and liturgy, but also the idioms of everyday speech used in the English-speaking world. It is considered one of the important literary accomplishments of early modern England. The original KJV is a 17th-century translation and thus contains a large number of archaisms and false friends - words that contemporary readers may think they understand but that actually carry obsolete or unfamiliar meanings - making understanding the text difficult for modern readers, even pastors and preachers trained in formal theological institutes."
     },
     {
       "id": "05-02-1568-9789f9b7",
@@ -1805,7 +1967,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Mary, Queen of Scots (8 December 1542 – 8 February 1587), also known as Mary Stuart or Mary I of Scotland, was Queen of Scotland from 14 December 1542 until her forced abdication on 24 July 1567.\n\nThe only surviving legitimate child of King James V of Scotland, Mary was six days old when her father died, and she inherited the throne. During her childhood, Scotland was governed by regents, first by the heir to the throne, James Hamilton, Earl of Arran, and then by her mother, Mary of Guise. In 1548, she was betrothed to Francis, the Dauphin of France, and was sent to be brought up in France, where she would be safe from invading English forces during the Rough Wooing. Mary married Francis in 1558, becoming queen consort of France from his accession in 1559 until his death in December 1560. Widowed, Mary returned to Scotland in August 1561. The tense religious and political climate following the Scottish Reformation that Mary encountered on her return to Scotland was further agitated by prominent Scots such as John Knox, who openly questioned whether her subjects had a duty to obey her. The early years of her personal rule were marked by pragmatism, tolerance, and moderation."
     },
     {
       "id": "05-02-1567-1e654700",
@@ -1826,7 +1990,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Sebald or Sebald de Weert (May 2, 1567 – May 30 or June 1603) was a Flemish captain and vice-admiral of the Dutch East India Company (known in Dutch as Vereenigde Oost-Indische Compagnie, VOC). He is most widely remembered for accurately plotting the Falkland Islands in 1600."
     },
     {
       "id": "05-02-1559-9031bbd9",
@@ -1847,7 +2013,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Presbyterianism is a historically Reformed Protestant tradition named after its form of church government by representative assemblies of elders, known as \"presbyters\". Now, even though other Reformed churches are structurally similar, the word Presbyterian is applied to churches that trace their roots to the Church of Scotland or to English Dissenter groups that were formed during the English Civil War, 1642 to 1651.\n\nPresbyterian theology typically emphasises the sovereignty of God, the authority of the Scriptures, and the necessity of grace through faith in Christ. The historic doctrine of the Presbyterian Churches is explicated in the Westminster Standards. Scotland ensured Presbyterian church government stayed alive and well in the 1707 Acts of Union, which created the Kingdom of Great Britain. In fact, most Presbyterians in England have a Scottish connection. The Presbyterian denomination was also taken to United States, Canada, Australia, New Zealand and South Africa, mostly by Scots and Scots-Irish immigrants. Scotland's Presbyterian denominations hold to the Reformed theology of John Calvin and his immediate successors, although there is a range of theological views within contemporary Presbyterianism."
     },
     {
       "id": "05-02-1536-000631e9",
@@ -1868,7 +2036,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Anne Boleyn (c. 1501 or 1507 – 19 May 1536) was Queen of England from 1533 to 1536, as the second wife of King Henry VIII. The circumstances of her marriage and execution, by beheading for treason, made her a key figure in the political and religious upheaval that marked the start of the English Reformation.\n\nAnne was the daughter of Thomas Boleyn (later Earl of Wiltshire), and his wife, Elizabeth Howard. She was educated in the Netherlands and France. Anne returned to England in early 1522, to marry her cousin James Butler, 9th Earl of Ormond; the marriage plans were broken off, and instead, she secured a post at court as maid of honour to Henry VIII's wife, Catherine of Aragon. Early in 1523, Anne was secretly betrothed to Henry Percy, son of Henry Percy, 5th Earl of Northumberland, but the betrothal was broken off when the Earl refused to support it. Cardinal Thomas Wolsey refused the match in January 1524.\n\nIn February or March 1526, Henry VIII began his pursuit of Anne. She resisted his attempts to seduce her, refusing to become his mistress, as her sister Mary had previously been. Henry focused on annulling his marriage to Catherine, so he would be free to marry Anne. After Wolsey failed to obtain an annulment from Pope Clement VII, it became clear the marriage would not be annulled by the Catholic Church."
     },
     {
       "id": "05-02-1476-68a84439",
@@ -1889,7 +2059,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Charles I, Duke of Münsterberg-Oels (also: Charles I of Podebrady, Czech: Karel z Minstrberka, German: Karl I. von Münsterberg; 2 or 4 May 1476, in Kladsko – 31 May 1536, in Frankenstein) was a member of the House of Poděbrady. He was Duke of Münsterberg and Duke of Oels as well as Count of Kladsko. From 1519 to 1523 he held the office of the bailiff of Upper Lusatia, in 1523 he was made Obersthauptmann of Bohemia and in 1524 Landeshauptmann of Silesia."
     },
     {
       "id": "05-02-1388-14637f60",
@@ -1910,7 +2082,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Acropolis of Athens is an ancient citadel located on a rocky outcrop above the city of Athens, Greece, and contains the remains of several ancient buildings of great architectural and historical significance, the most famous being the Parthenon. The word Acropolis is from Greek ἄκρον (akron) 'highest point, extremity' and πόλις (polis) 'city'. The term acropolis is generic and there are many other acropoleis in Greece. During ancient times the Acropolis of Athens was also more properly known as Cecropia (Κεκροπία), after the legendary serpent-man Cecrops, the supposed first Athenian king.\n\nWhile there is evidence that the hill was inhabited as early as the 4th millennium BC, it was Pericles (c. 495–429 BC) in the fifth century BC who coordinated the construction of the buildings whose present remains are the site's most important ones, including the Parthenon, the Propylaea, the Erechtheion and the Temple of Athena Nike. The Parthenon and the other buildings were seriously damaged during the 1687 siege by the Venetians during the Morean War when gunpowder being stored by the Turkish rulers in the Parthenon was hit by a Venetian bombardment and exploded."
     },
     {
       "id": "05-02-1250-3abdeee9",
@@ -1931,7 +2105,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Mamluk, mamaluk, or mameluke (; Arabic: مملوك, romanized: mamlūk (singular), مماليك, mamālīk (plural); translated as \"one who is owned\", meaning \"slave\") were non-Arab, ethnically diverse (mostly Turkic, Caucasian, Mongol, Eastern and Southeastern European) enslaved mercenaries, slave-soldiers, and freed slaves who were assigned military and administrative duties in the Muslim world. They were purchased as military slaves, converted to Islam, and trained in martial and courtly skills. Upon completion of their training they were freed, but remained part of the ruling military caste, forming elite regiments and, in some periods and regions, rising to sovereign power.\n\nThe most enduring Mamluk legacy was the knightly military class in medieval Egypt, which developed from the ranks of slave-soldiers. Originally the Mamluks were slaves of Turkic origins from the Eurasian Steppe, but the institution of military slavery spread to include Circassians, Mongols, Georgians, Armenians, Russians, and Hungarians, as well as peoples from the Balkans such as Albanians, Greeks, and South Slavs (see Saqaliba). They also recruited from the Egyptians. The \"Mamluk/­Ghulam Phe­nom­enon\", as David Ayalon dubbed the creation of the specific warrior class, was of great political importance; for one thing, it endured for nearly 1,000 years, from the 9th century to the early 19th. (See: Ghilman.)"
     },
     {
       "id": "05-02-1230-49e14083",
@@ -1952,7 +2128,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "William de Braose (c. 1197–1204 – 2 May 1230) was the son of Reginald de Braose by his first wife, Grecia Briwere. He was an ill-fated member of the House of Braose, a powerful and long-lived dynasty of Marcher Lords."
     },
     {
       "id": "05-02-1194-f1d3aa84",
@@ -1973,7 +2151,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Richard I (8 September 1157 – 6 April 1199), known as Richard the Lionheart or Richard Cœur de Lion (Old Norman French: Quor de Lion) because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199. He also ruled as Duke of Normandy, Aquitaine, and Gascony; Lord of Cyprus; Count of Poitiers, Anjou, Maine, and Nantes; and was overlord of Brittany at various times during the same period. He was the third of five sons of Henry II of England and Eleanor of Aquitaine and was therefore not expected to become king, but his two elder brothers predeceased their father.\n\nBy the age of 16, Richard had taken command of his own army, putting down rebellions in Poitou against his father. Richard was an important Christian commander during the Third Crusade, leading the campaign after the departure of Philip II of France. Despite achieving several victories against his Muslim counterpart, Saladin, he was ultimately forced to end his campaign without retaking Jerusalem.\n\nRichard probably spoke both French and Occitan, and based on the testimony of Roger of Howden, most likely understood Middle English. He was born in England, where he spent his childhood; before becoming Duke of Aquitaine, however, he lived most of his adult life in the Duchy of Aquitaine, in the southwest of France."
     },
     {
       "id": "05-02-0-e7b48123",
@@ -1993,7 +2173,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "The Dos de Mayo or Second of May Uprising took place in Madrid, Spain, on 2–3 May 1808. The rebellion, mainly by civilians, with some isolated military action by junior officers, was against the occupation of the city by French troops, and was violently repressed by the French Imperial forces, with hundreds of public executions. These actions led to the Spanish people revolting against French occupation and outbreak of the Peninsular War, and ended the Franco-Spanish alliance in the Napoleonic Wars."
     },
     {
       "id": "05-02-0-c2085557",
@@ -2008,7 +2190,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Public holidays in Bhutan consist of both national holidays and local festivals or tshechus. While national holidays are observed throughout Bhutan, tsechus are only observed in their areas. Bhutan uses its own calendar, a variant of the lunisolar Tibetan calendar. Because it is a lunisolar calendar, dates of some national holidays and most tshechus change from year to year. For example, the new year, Losar, generally falls between February and March."
     },
     {
       "id": "05-02-0-90e31e90",
@@ -2028,7 +2212,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Ahudemmeh was the Grand Metropolitan of the East in the Syriac Orthodox Church from 559 until his execution in 575. He was known as the Apostle of the Arabs, and is commemorated as a saint by the Syriac Orthodox Church."
     },
     {
       "id": "05-02-0-249ed337",
@@ -2048,7 +2234,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Athanasius I of Alexandria (c. 296–298 – 2 May 373), also called Athanasius the Great, Athanasius the Confessor, or, among Coptic Christians, Athanasius the Apostolic, was an Egyptian Christian theologian and the 20th Patriarch of Alexandria. His intermittent episcopacy spanned 45 years (328 – 373).\n\nConflict with Arius and Arianism, as well as with successive Roman emperors, shaped Athanasius' career. In 325, at age 27, Athanasius began his leading role against the Arians as a deacon and assistant to Bishop Alexander of Alexandria during the First Council of Nicaea. Three years after that council, Athanasius succeeded his mentor as Patriarch of Alexandria.\n\nDuring his reign as Patriarch, he faced repeated conflict with the Arians (including powerful and influential Arian churchmen led by Eusebius of Nicomedia), in addition to the Emperors Constantine, Constantius II, Julian the Apostate, and Valens, resulting in five exiles over a total period of 17 years. In addition to his anti-Arian polemical works, his other notable writings include On the Incarnation and his biography of St. Anthony the Great."
     },
     {
       "id": "05-02-0-543d6884",
@@ -2063,7 +2251,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Bolesław Strzelecki (1896–1941) was a Polish and Roman Catholic priest. He was imprisoned in the Nazi concentration camp at Auschwitz. He is one of the 108 Blessed Polish Martyrs."
     },
     {
       "id": "05-02-0-91be9156",
@@ -2083,7 +2273,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Germanus of Normandy, also known as Germanus the Scot (French: Germain le Scot), is a Christian saint venerated especially in Normandy. He was a disciple of Germanus of Auxerre, from whom he took his baptismal name.\n\nIn iconography he is frequently represented with a wheel, representing the legend that he crossed the English Channel on a wheel and arrived in Normandy near Flamanville, or with a dragon, representing the legend that he killed a seven-headed dragon at Trou Baligan in the Cotentin.\n\nHis aid is invoked for the relief of fevers and for illnesses of children."
     },
     {
       "id": "05-02-0-1ff19ac6",
@@ -2103,7 +2295,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "May 2 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective May 2 are broadly the same, no matter which calendar is used."
     },
     {
       "id": "05-02-0-75a53ab9",
@@ -2123,7 +2317,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "The Polish National Flag Day, also known as the Day of the Flag of the Republic of Poland (Polish: Dzień Flagi Rzeczypospolitej Polskiej), is a national holiday in Poland which takes place on 2 May every year. The holiday is celebrated on the day between two national holidays: 1 May (called International Workers' Day) and 3 May (Constitution Day).\n\nThe Polish Diaspora Day is likewise celebrated on this date.\n\nWhile not a public holiday in Poland, many people take this day off as it is between two national holidays."
     },
     {
       "id": "05-02-0-b692a196",
@@ -2143,7 +2339,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "Indonesian National Education Day or Hari Pendidikan Nasional abbreviated as HARDIKNAS is celebrated on 2 May. It was initiated in remembrance of Ki Hajar Dewantara, the founder of the Taman Siswa education system. His educational philosophy Tut Wuri Handayani means that we can help others learn by coaching and mentoring."
     },
     {
       "id": "05-02-0-b293b06c",
@@ -2163,7 +2361,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Riḍván (Arabic: رضوان, romanized: Riḍwān, lit. 'Paradise') is a twelve-day festival in the Bahá'í Faith commemorating Bahá'u'lláh's declaration that he was a Manifestation of God. In the Bahá'í calendar, it begins at sunset on the 13th of Jalál, which translates to the 20th or 21 April, depending on the date of the March equinox (exactly one month on the Gregorian calendar after the equinox). In 2026, it begins in the evening of 21 April. On the first, ninth and twelfth days of Ridván, work and school should be suspended.\n\nRiḍwān is named for the Garden of Ridván, Baghdad, where Bahá'u'lláh stayed for twelve days after the Ottoman Empire exiled him from the city before he journeyed to Constantinople.\n\nIt is the holiest Bahá'í festival, and is also referred to as the \"Most Great Festival\" and the \"King of Festivals\"."
     }
   ]
 }

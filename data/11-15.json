@@ -1,7 +1,7 @@
 {
   "date": "11-15",
   "display_date": "November 15",
-  "last_updated": "2026-11-24T11:20:18Z",
+  "last_updated": "2026-12-01T13:00:04Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -133,7 +133,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "In November and December 2025, a series of anti-government demonstrations was held across Mexico following the assassination of Uruapan mayor Carlos Manzo. The protests expressed dissatisfaction with the administration of President Claudia Sheinbaum, particularly over the federal response to drug-related violence and alleged official negligence.\n\nThe largest demonstration, on 15 November, drew about 17,000 people in Mexico City; a black bloc of roughly 1,000 masked protesters tore down barriers outside the National Palace, triggering clashes in which riot police used tear gas and stun grenades. More than a hundred people were injured, most of them police officers, a government building was attacked in Guadalajara, and 64 people were arrested in the two cities. Two further marches in Mexico City, on 20 November and 14 December, drew a few hundred participants each as turnout fell sharply. The authenticity of the protests' origins has been questioned by the government and some international media."
     },
     {
       "id": "11-15-2020-0975dd28",
@@ -149,7 +151,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Sir Lewis Carl Davidson Hamilton (born 7 January 1985) is a British racing driver who competes in Formula One for Ferrari. Hamilton has won a joint-record seven Formula One World Drivers' Championship titles—tied with Michael Schumacher—and holds the records for most wins (106), pole positions (105), and podium finishes (209), among others.\n\nBorn and raised in Stevenage, Hamilton began his career in karting at age six, winning several national titles and attracting the attention of Ron Dennis, who signed him to the McLaren-Mercedes Young Driver Programme in 1998. After winning the Karting World Cup and European Championship in 2000, Hamilton progressed to junior formulae, where his successes included winning the Formula 3 Euro Series and the GP2 Series. He subsequently signed for McLaren in 2007, becoming the first black driver to compete in Formula One at the Australian Grand Prix. In his rookie season, Hamilton won four Grands Prix and set several records as he finished runner-up to Kimi Räikkönen by one point and tied with his teammate Fernando Alonso. Hamilton won his maiden title in 2008, making a title-deciding overtake on the last lap of the last race of the season to become the then-youngest World Drivers' Champion."
     },
     {
       "id": "11-15-2017-5176ef12",
@@ -170,7 +174,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "ARA San Juan (S-42) was a TR-1700-class diesel-electric submarine in service with the Submarine Force of the Argentine Navy from 1985 to 2017. It was built in West Germany, entering service on 19 November 1985, and underwent a mid-life update from 2008 to 2013.\n\nOn 15 November 2017, San Juan went missing with 44 crewmen during a routine patrol in the South Atlantic off Patagonia. She was believed to have suffered an electrical malfunction, and a multi-nation search operation was mounted. Within hours of San Juan's last transmission, an acoustic anomaly consistent with an implosion was detected in the vicinity of the vessel's last known location. When the submarine was not located for a week, the crew were presumed dead by the Argentine government. On 30 November, the search and rescue operation was abandoned.\n\nThe Argentine Navy reported on 16 November 2018 that the wreck of San Juan had been found at a depth of 907 metres (2,976 ft), 460 kilometres (290 mi) southeast of Comodoro Rivadavia. The submarine's imploded wreckage was strewn over an area of 8,000 square metres (86,000 ft2)."
     },
     {
       "id": "11-15-2016-d9fb472a",
@@ -191,7 +197,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "The High Court of the Hong Kong Special Administrative Region consists of the upper Court of Appeal and the lower Court of First Instance. The high court is part of the Judiciary of Hong Kong. It also deals with criminal and civil cases which have risen beyond the lower courts.\n\nThe hierarchy of the Hong Kong judiciary from high to low is: the Court of Final Appeal, the High Court (consisting of the upper Court of Appeal and the lower Court of First Instance), the District Court, and magistrates' courts.\n\nIt is a superior court of record of unlimited civil and criminal jurisdiction. It was named the Supreme Court before 1997. Though previously named the Supreme Court, this Court has long been the local equivalent to the Senior Courts of England and Wales and has never been vested with the power of final adjudication."
     },
     {
       "id": "11-15-2014-0ec7ca66",
@@ -212,7 +220,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Reginald Greive Withers (26 October 1924 – 15 November 2014) was an Australian politician and lawyer. He was a member of the Liberal Party and served as a Senator for Western Australia for nearly 20 years. He was a cabinet minister in the Fraser government and later served as Lord Mayor of Perth.\n\nWithers was born in Bunbury, Western Australia, the son of state Labor MP Frederick Withers. He served in the Royal Australian Navy during World War II and completed a law degree at the University of Western Australia upon his return. He subsequently moved back to Bunbury where he served on the Bunbury Municipal Council. Withers joined the Liberal Party at a young age and served as state president from 1961 to 1965. He was appointed to a Senate casual vacancy in 1966. He was defeated at the 1966 federal election, but was re-elected at the 1967 half-Senate election.\n\nWithers was chosen as Leader of the Opposition in the Senate following the Coalition's defeat at the 1972 election. He played a key role in the 1975 constitutional crisis as the Senate sought to block supply to the Whitlam government, culminating in the dismissal of Prime Minister Gough Whitlam. Withers subsequently became Leader of the Government in the Senate and was appointed Minister for Administrative Services and Vice-President of the Executive Council in the Fraser government."
     },
     {
       "id": "11-15-2013-d84cba8b",
@@ -233,7 +243,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Glafcos Ioannou Clerides (Greek: Γλαύκος Ιωάννου Κληρίδης; 24 April 1919 – 15 November 2013) was a Cypriot statesman who served as President of Cyprus in 1974 and from 1993 to 2003.\n\nA barrister and former Royal Air Force pilot, Clerides played an important role in the Cypriot struggle for independence, first as a member of the anti-colonial guerrilla organization EOKA and later in the drafting of the country's constitution. He then served as the first Speaker of the House of Representatives from 1960 to 1976, and briefly took over the presidency of Cyprus on an interim basis following the failure of the 1974 coup, overseeing the island's defence amidst the Turkish invasion.\n\nClerides later founded the centre-right Democratic Rally in 1976 and won the presidential election as its candidate in 1993, before securing a second term in 1998. He failed to win a third term in 2003. As President, Clerides presided over a period of significant economic growth and was instrumental in Cyprus' accession to the European Union. Widely respected for his political and legal acumen, he remained an influential figure in Cypriot politics until his death in 2013."
     },
     {
       "id": "11-15-2012-b5b731e2",
@@ -254,7 +266,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Xi Jinping (born 15 June 1953) is a Chinese politician who is the paramount leader of China. He has served as the general secretary of the Chinese Communist Party (CCP) and chairman of the Party Central Military Commission (CMC) since 2012, and as the president of China and chairman of the State Central Military Commission since 2013.\n\nThe elder son of Xi Zhongxun's second marriage to Qi Xin, Xi was born in Beijing. He is considered a princeling but kept a low-key image in his early career. As a teenager, his father was purged, and he was sent down to the rural village of Liangjiahe, Shaanxi, during the Cultural Revolution. He lived in a yaodong there, joined the CCP after several failed attempts, and served as the local party secretary. After studying chemical engineering at Tsinghua University as a worker-peasant-soldier student, Xi rose through the party ranks. He served as governor of Fujian from 1999 to 2002 before serving as governor and party secretary of Zhejiang from 2002 to 2007. Xi briefly replaced disgraced Shanghai party secretary Chen Liangyu in 2007, the same year he joined the Politburo Standing Committee and became the first-ranked member of the Secretariat."
     },
     {
       "id": "11-15-2012-d1e139a6",
@@ -270,7 +284,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Krishna Chandra Pant (10 August 1931 – 15 November 2012) was a Member of Parliament for 26 years and was the prime minister's interlocutor on Kashmir. He was a cabinet minister in the Government of India and held several constitutional positions over a period of 37 years. Pant had held the positions of Minister for Defence, Minister of state for Home Affairs, Minister of Steel and Heavy Engineering, Finance, Atomic Energy and Science and Technology. He was the first chairman of the Advisory Board on Energy, chairman of the 10th Finance Commission and the deputy chairman of the Planning Commission of India, the economic planning body of India; his Vision 2020 document was published as India's Development Scenario, Next Decade and Beyond."
     },
     {
       "id": "11-15-2007-2daa336f",
@@ -291,7 +307,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Extremely Severe Cyclonic Storm Sidr was an extremely deadly and devastating tropical cyclone that resulted in one of the worst natural disasters in Bangladesh. The fourth named and the deadliest storm of the 2007 North Indian Ocean cyclone season, Sidr formed in the central Bay of Bengal, and quickly strengthened to reach peak 1-minute sustained winds of 260 km/h (160 mph), making it a Category-5 equivalent tropical cyclone on the Saffir–Simpson scale. The storm eventually made landfall in Bangladesh on November 15, 2007, leading to large-scale evacuations. At least 3,447 deaths have been blamed on the storm, with some estimates reaching 15,000.\n\nSave the Children estimated between 3,100 and 10,000 deaths associated with the cyclone, while the Red Crescent Society reported on November 18 that the number of deaths could be up to 15,000. Other aid agencies have also estimated a death toll of up to 15,000. International groups pledged US$95 million in assistance, while damage estimated at 196.25 billion taka (US$2.31 billion)."
     },
     {
       "id": "11-15-2004-928c7ba3",
@@ -312,7 +330,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Elmer Lee Andersen (June 17, 1909 – November 15, 2004) was an American businessman, philanthropist, and politician who built a successful business career with the H. B. Fuller Company. Andersen was most notably the 30th governor of Minnesota. A self-described progressive Republican, he was a well-regarded politician who passed many social and environmental regulations during his time as governor.\n\nIn one of the closest elections in the history of Minnesota and the United States, Andersen lost the 1962 Minnesota gubernatorial election by 91 votes to Karl Rolvaag."
     },
     {
       "id": "11-15-2003-5100be75",
@@ -333,7 +353,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "The 2003 Istanbul bombings were a series of suicide attacks carried out with trucks fitted with bombs detonated at four locations in Istanbul, Turkey, on 15 and 20 November 2003.\n\nOn 15 November, two truck bombs were detonated, one in front of the Bet Israel Synagogue in Şişli at around 9:30 a.m. local time (UTC+2.00) and another in front of the Neve Shalom Synagogue in Beyoğlu at around 9:34 a.m. As a result of these bombings, 28 people died, included the attackers, and more than 300 people were wounded. Five days after the first attacks, on 20 November, two attacks were perpetrated against the British Consulate General at around 10:55 a.m. and the HSBC General Headquarters in Beşiktaş at around 11:00 a.m., again using truck bombs. In the second round of attacks, 31 people lost their lives and more than 450 were injured. In total, 59 people died, including the four suicide bombers, and more than 750 were wounded in the bombings.\n\nInvestigations launched in the wake of the attacks determined that Al-Qaeda had orchestrated the bombings. The criminal case that began with 69 defendants and, with additions, included 76 defendants in February 2004 regarding the attacks concluded in April 2007 with the sentencing of 49 defendants, of whom seven were sentenced to life in prison, and the remainder to various periods of incarceration."
     },
     {
       "id": "11-15-2002-415326f4",
@@ -354,7 +376,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Hu Jintao (born 21 December 1942) is a Chinese former politician who served as the general secretary of the Chinese Communist Party (CCP) from 2002 to 2012, president of China from 2003 to 2013, chairman of the Party Central Military Commission (CMC) from 2004 to 2012 and chairman of the State Central Military Commission from 2005 to 2013. He was a member of the CCP Politburo Standing Committee, China's top decision-making body, from 1992 to 2012, and served as the paramount leader of China from 2002 to 2012.\n\nBorn in Tai County, Jiangsu, Hu studied engineering at Tsinghua University, joining the CCP while in college. First working as a political counselor at Tsinghua, Hu later worked as an engineer in Gansu, later joining the province's Construction Department. He led the Communist Youth League of China (CYLC) branch in Gansu before joining the CYLC leadership in Beijing, eventually becoming the first secretary of the CYLC. Hu was appointed as Party Committee secretary for Guizhou and the Tibet Autonomous Region, where his harsh repression of dissent gained him attention from Beijing. He became a member of the CCP Central Secretariat and vice president under CCP general secretary Jiang Zemin, becoming Jiang's presumed successor as paramount leader."
     },
     {
       "id": "11-15-2000-b00dda12",
@@ -370,7 +394,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The Antonov An-24 (Russian/Ukrainian: Антонов Ан-24; NATO reporting name: Coke) is a 50-seat twin turboprop regional airliner designed in 1957 in the Soviet Union by the Antonov Design Bureau. Later variants saw other uses, such as military transport and aerial cartography. The aircraft was manufactured by the Kyiv, Irkutsk and Ulan-Ude Aviation Factories. It was license-produced in China as the early versions of the Xi'an Y-7.\n\nThe An-24 was the first of a future family of turboprops by Antonov. The first variant was the An-30, which came equipped with a cartographic configuration. It was then followed by the An-26, which was a more militarized version of the airliner. The final variant was the An-32, which was given more modernized equipment and powerful engines. The An-132 was the result of a joint venture between Antonov and Saudi Arabia's Taqnia to develop a modernized version of the An-24 family, but Taqnia left the project and the only prototype was destroyed, which led to the project being cancelled."
     },
     {
       "id": "11-15-2000-b69f5b1e",
@@ -391,7 +417,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Jharkhand (lit. 'the land of forests') is a landlocked state in eastern India. The state shares borders with the states of West Bengal to the east, Chhattisgarh to the west, Uttar Pradesh to the northwest, Bihar to the north and Odisha to the south. It is the 15th largest state by area, and the 14th largest by population. Hindi is the official language of the state. The city of Ranchi is its capital, and Dumka its sub-capital. The state is known for its waterfalls, hills and holy places; Baidyanath Dham, Parasnath, Dewri and Rajrappa are major religious sites. As per the 2011 census, Jharkhand is primarily rural, with about 24% of its population living in cities.\n\nJharkhand suffers from what is sometimes termed a resource curse: it accounts for more than 40% of India's mineral production but 39.1% of its population is below the poverty line and 19.6% of children under five years of age are malnourished."
     },
     {
       "id": "11-15-1994-ae09cc98",
@@ -412,7 +440,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "The 1994 Mindoro earthquake occurred at 03:15:30 PST on November 15 near Mindoro, Philippines. It had a moment magnitude of 7.1 and a maximum Rossi–Forel of VII (Very strong tremor). It is associated with a 35-kilometer-long (22 mi) ground rupture, called the Aglubang River fault. Seventy eight people were reported dead, and 7,566 houses were damaged. The earthquake generated a tsunami and landslides on the Verde Island."
     },
     {
       "id": "11-15-1992-3cb1a4c5",
@@ -433,7 +463,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "On 15 November 1992, an Aero Caribbean Ilyushin Il-18, operating a charter flight from Las Américas International Airport, Dominican Republic to José Martí International Airport, Cuba, with a stopover in Gregorio Luperón International Airport, crashed into the side of a mountain killing all 28 passengers and 6 crew on board."
     },
     {
       "id": "11-15-1990-e56843fc",
@@ -454,7 +486,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Space Shuttle Atlantis (Orbiter Vehicle designation: OV‑104) is a retired Space Shuttle orbiter vehicle which belongs to NASA, the spaceflight and space exploration agency of the United States. Atlantis was manufactured by the Rockwell International company in Southern California and was delivered to the Kennedy Space Center in Eastern Florida in April 1985. Atlantis is the fourth operational and the second-to-last Space Shuttle built. Its maiden flight was STS-51-J made from October 3 to 7, 1985. It was, along with Challenger, one of only two orbiters equipped to carry the Shuttle-Centaur booster.\n\nAtlantis embarked on its 33rd and final mission, and the final mission of the Space Shuttle program, STS-135, on July 8, 2011. STS-134 by Endeavour was expected to be the final flight before STS-135 was authorized in October 2010. STS-135 took advantage of the processing for the STS-335 Launch on Need mission that would have been necessary if STS-134's crew became stranded in orbit. Atlantis landed for the final time at the Kennedy Space Center on July 21, 2011.\n\nBy the end of its final mission, Atlantis had orbited the Earth a total of 4,848 times, traveling nearly 126,000,000 mi (203,000,000 km), which is more than 525 times the distance from the Earth to the Moon."
     },
     {
       "id": "11-15-1990-36e93f8b",
@@ -475,7 +509,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "The People's Republic of Bulgaria (PRB; Bulgarian: Народна република България, НРБ, romanized: Narodna republika Bŭlgariya, NRB) was the Bulgarian state that existed from 1946 to 1990, ruled by the Bulgarian Communist Party (BCP; Bulgarian: Българска комунистическа партия (БКП)) together with its coalition partner, the Bulgarian Agrarian People's Union. Bulgaria was a close ally and one of the most loyal satellite states of the Soviet Union during the Cold War, sometimes being called the 16th Soviet Republic rather than an independent country. Bulgaria was also part of Comecon as well as a member of the Warsaw Pact. The Bulgarian resistance movement during World War II deposed the Tsardom of Bulgaria administration in the Bulgarian coup d'état of 1944 which ended the country's alliance with the Axis powers and led to the People's Republic in 1946.\n\nThe people's Republic of Bulgaria lasted from 1946-1990. The Bulgarian communist party collapsed during the communist regimes ending in eastern Europe in the early 1990s which caused economic collapse and porverty within Bulgaria and most communist eastern European communist regimes.\n\nThe BCP modeled its policies after those of the Soviet Union, transforming the country over the course of a decade from an agrarian peasant society into an industrialized socialist society."
     },
     {
       "id": "11-15-1988-cf50cdb9",
@@ -496,7 +532,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Israelis and the Palestinians are engaged in an ongoing military and political conflict about land and self-determination within the former territory of Mandatory Palestine. Key aspects of the conflict have included Palestinian refugees, the Israeli occupation of the West Bank and Gaza Strip, the status of Jerusalem, Israeli settlements, borders, security, water rights, the permit regime in the West Bank and in the Gaza Strip, Palestinian freedom of movement, and the Palestinian right of return.\n\nThe conflict has its origins in the rise of Zionism in the late 19th century in Europe, a movement which aimed to establish a Jewish state through colonization in the region of Palestine. The Zionist movement garnered the support of an imperial power in the 1917 Balfour Declaration issued by Britain, which promised to support the creation of a \"Jewish homeland\" in Palestine. Following British occupation of the formerly Ottoman region during World War I, Mandatory Palestine was established as a British mandate. Increasing Jewish immigration led to the rapid growth of the Yishuv, or Jewish population in Palestine, heightening tensions and conflict between Jews and Arabs over land and economic issues."
     },
     {
       "id": "11-15-1988-409d4121",
@@ -517,7 +555,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Buran (GRAU: 11F35 1K, construction number: 1.01, DoD: RAM-R) was the first flight orbiter to be produced as part of the Soviet/Russian Buran programme. The Buran orbiters were similar in design to the U.S. Space Shuttle. Buran completed one uncrewed spaceflight in 1988, and was destroyed in 2002 when the roof of its storage hangar collapsed at Baikonur Cosmodrome.\n\nThe Buran orbiters used the expendable Energia rocket, a class of super heavy-lift launch vehicle. Besides describing the first operational Soviet/Russian shuttle orbiter, \"Buran\" was also the designation for the entire Soviet/Russian spaceplane project and its flight articles, which were known as \"Buran-class orbiters\"."
     },
     {
       "id": "11-15-1987-d0cd9dde",
@@ -538,7 +578,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Continental Airlines Flight 1713 was a commercial airline flight that crashed while taking off in a snowstorm from Stapleton International Airport in Denver, Colorado, United States, on November 15, 1987. The Douglas DC-9 airliner, operated by Continental Airlines, was making a scheduled flight to Boise, Idaho. Twenty-five passengers and three crew members died in the crash.\n\nThe National Transportation Safety Board (NTSB) investigation of the accident determined that the most probable cause of the accident was a combination of multiple factors: the failure on the part of the pilot in command to have the aircraft de-iced a second time before takeoff, over-rotation on takeoff by the first officer, and flight crew inexperience."
     },
     {
       "id": "11-15-1985-0d161cc7",
@@ -559,7 +601,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Theodore John Kaczynski (May 22, 1942 – June 10, 2023), also known as the Unabomber, was an American mathematician and domestic terrorist. A mathematics prodigy, he abandoned his academic career to pursue a reclusive primitive lifestyle and lone wolf terrorism campaign.\n\nKaczynski murdered three people and injured 23 others between 1978 and 1995 in a nationwide mail bombing campaign against those he believed to be advancing modern technology and the destruction of the natural environment. He authored a roughly 35,000-word manifesto and social critique, Industrial Society and Its Future (1995), which opposes all forms of technology, rejects leftism, advocates cultural primitivism, and ultimately suggests violent revolution.\n\nIn 1971, Kaczynski moved to a remote cabin without electricity or running water near Lincoln, Montana, where he lived as a recluse while learning survival skills to become self-sufficient. After witnessing the destruction of the wilderness surrounding his cabin, he concluded that living in nature was becoming impossible and resolved to fight industrialization and its destruction of nature through terrorism. In 1979, Kaczynski became the subject of what was, by the time of his arrest in 1996, the longest and most expensive investigation in the history of the Federal Bureau of Investigation (FBI)."
     },
     {
       "id": "11-15-1985-9996ad0d",
@@ -580,7 +624,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "The Anglo-Irish Agreement was a 1985 treaty between the United Kingdom and the Republic of Ireland which aimed to help bring an end to the Troubles in Northern Ireland. The treaty gave the Irish government an advisory role in Northern Ireland's government while confirming that there would be no change in the constitutional position of Northern Ireland unless a majority of its citizens agreed to join the Republic. It also set out conditions for the establishment of a devolved consensus government in the region.\n\nThe Agreement was signed on 15 November 1985, at Hillsborough Castle, by British Prime Minister Margaret Thatcher and Irish Taoiseach (prime minister) Garret FitzGerald."
     },
     {
       "id": "11-15-1985-8f3a5f80",
@@ -596,7 +642,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Meret (or Méret) Elisabeth Oppenheim (6 October 1913 – 15 November 1985) was a German-born Swiss Surrealist artist and photographer."
     },
     {
       "id": "11-15-1982-c45bae62",
@@ -617,7 +665,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Vinayak Narahar Bhave, also known as Vinoba Bhave (11 September 1895 – 15 November 1982), was an Indian philosopher and an advocate of nonviolence and human rights. Often called Acharya (teacher in Sanskrit), he is best known for the Bhoodan land reform movement, and is considered as the spiritual successor of Mahatma Gandhi.\n\nBhave was born in Gagoji, and was the eldest of five children and was brought up by his grandfather. Influenced by his mother's religious values, he developed an early interest in spiritual texts such as the Bhagavad Gita. After being inspired by Gandhi, he abandoned formal education and joined Gandhi's Sabarmati Ashram in 1916. He actively participated in various programmes promoting khadi, village industries, and sanitation.\n\nBhave became involved in the Indian independence movement, engaging in civil disobedience against the British Raj. He was imprisoned several times, and he spent his time in prison writing books and studying various Indian languages. In 1940, Gandhi recognised him as the first individual Satyāgrahi. Beyond the independence movement, Bhave pioneered social reforms, most notably the Bhoodan movement in 1951, where he persuaded large landowners to donate their land to the poor. He also founded the Brahma Vidya Mandir in 1959, promoting self-sufficiency, non-violence, and sustainable agriculture."
     },
     {
       "id": "11-15-1979-a229b3e7",
@@ -638,7 +688,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Theodore John Kaczynski (May 22, 1942 – June 10, 2023), also known as the Unabomber, was an American mathematician and domestic terrorist. A mathematics prodigy, he abandoned his academic career to pursue a reclusive primitive lifestyle and lone wolf terrorism campaign.\n\nKaczynski murdered three people and injured 23 others between 1978 and 1995 in a nationwide mail bombing campaign against those he believed to be advancing modern technology and the destruction of the natural environment. He authored a roughly 35,000-word manifesto and social critique, Industrial Society and Its Future (1995), which opposes all forms of technology, rejects leftism, advocates cultural primitivism, and ultimately suggests violent revolution.\n\nIn 1971, Kaczynski moved to a remote cabin without electricity or running water near Lincoln, Montana, where he lived as a recluse while learning survival skills to become self-sufficient. After witnessing the destruction of the wilderness surrounding his cabin, he concluded that living in nature was becoming impossible and resolved to fight industrialization and its destruction of nature through terrorism. In 1979, Kaczynski became the subject of what was, by the time of his arrest in 1996, the longest and most expensive investigation in the history of the Federal Bureau of Investigation (FBI)."
     },
     {
       "id": "11-15-1976-df555575",
@@ -659,7 +711,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "René Lévesque (August 24, 1922 – November 1, 1987) was a Canadian politician and journalist who served as the 23rd premier of Quebec from 1976 to 1985. He was the first Québécois political leader since Confederation to seek, through a referendum, a mandate to negotiate the political independence of Quebec. Starting his career as a reporter, and radio and television host, he later became known for his eminent role in Quebec's nationalization of hydro-electric companies and as an ardent defender of Quebec sovereignty. He was the founder of the Parti Québécois, and before that, a Liberal minister in the Lesage government from 1960 to 1966."
     },
     {
       "id": "11-15-1970-145cf234",
@@ -680,7 +734,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Alexander \"Sandro\" Merabovich Kvitashvili (born 15 November 1970) is a Georgian and Ukrainian health manager and government official. He is a former Minister of Healthcare of Ukraine appointed on 2 December 2014 and was granted Ukrainian citizenship the same day. On 14 April 2016 he was relieved of his post. Kvitashvili was Minister of Health of Georgia from 2008 to 2010 and rector of Tbilisi State University (TSU) from 2010 to 2013."
     },
     {
       "id": "11-15-1969-7917a838",
@@ -701,7 +757,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "11-15-1969-b09c364f",
@@ -722,7 +780,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "11-15-1968-8c3aad22",
@@ -743,7 +803,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "The Greater Cleveland Regional Transit Authority (officially the GCRTA, but historically and locally referred to as the RTA) is the public transit agency for Cleveland and the surrounding suburbs of Cuyahoga County, Ohio, United States. RTA is the largest transit agency in Ohio, with a ridership of 24,519,200, or about 79,000 per weekday as of the third quarter of 2026.\n\nRTA owns and operates the RTA Rapid Transit rail system (called \"The Rapid\" by area residents), which consists of one heavy rail line (the Red Line) and three light rail lines (Blue, Green, Waterfront). The bulk of RTA's service consists of buses, including regular routes, express or flyer buses, loop, and paratransit buses. In December 2004, RTA adopted a revised master plan, Transit 2025, in which several rail extensions, bus line improvements and transit oriented developments were discussed.\n\nRTA's major predecessor, the Cleveland Transit System, was the first transit system in the western hemisphere to provide direct rapid transit service from a city's downtown to its major airport."
     },
     {
       "id": "11-15-1967-e5ec5f13",
@@ -764,7 +826,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The North American X-15 is a hypersonic rocket-powered aircraft built by North American Aviation, formerly operated by the United States Air Force and the National Aeronautics and Space Administration (NASA) as part of the X-plane series of experimental aircraft. The X-15 set speed and altitude records in the 1960s, crossing the edge of outer space and returning with valuable data used in aircraft and spacecraft design. The X-15's highest speed, 4,520 miles per hour (7,274 km/h; 2,021 m/s), was achieved on 3 October 1967, when William J. Knight flew at Mach 6.7 at an altitude of 102,100 feet (31,120 m), or 19.34 miles. This set the official world record for the highest speed ever recorded by a crewed, powered aircraft and remains unbroken.\n\nDuring the X-15 program, 12 pilots flew a combined 199 flights. Of these, 8 pilots flew a combined 13 flights which met the Air Force spaceflight criterion by exceeding the altitude of 50 miles (80 km), thus qualifying these pilots as being astronauts; of those 13 flights, 2 (flown by the same civilian pilot) met the FAI definition (100 kilometres (62 mi)) of outer space. The 5 Air Force pilots qualified for military astronaut wings immediately, while the 3 civilian pilots were eventually awarded NASA astronaut wings in 2005, 35 years after the last X-15 flight."
     },
     {
       "id": "11-15-1967-2f0ac787",
@@ -785,7 +849,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Cynthia Breazeal is an American AI and robotics scientist and entrepreneur. She is a pioneer of social robotics and human-robot interaction. She is the former chief scientist and chief experience officer of Jibo, a company she co-founded in 2012 that developed companion robots for the family at home. Currently, she is a professor of media arts and sciences at the Massachusetts Institute of Technology, where she is the director of the Personal Robots Group at the MIT Media Lab, dean for digital learning at MIT Open Learning, and director of the MIT RAISE Initiative. Her work has explored the theme of living everyday life in the presence of AI and, in recent years, has been a leader in AI literacy for youth."
     },
     {
       "id": "11-15-1966-62d3071d",
@@ -806,7 +872,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Project Gemini was the second United States human spaceflight program to fly. It was conducted after the first American crewed space program, Project Mercury, while the Apollo program was still in early development. Gemini was conceived in 1961 and concluded in 1966. The Gemini spacecraft carried a two-astronaut crew. Ten Gemini crews and 16 individual astronauts flew low Earth orbit (LEO) missions during 1965 and 1966.\n\nGemini's objective was the development of space travel techniques to support the Apollo mission to land astronauts on the Moon. In doing so, it allowed the United States to catch up and overcome the lead in human spaceflight capability the Soviet Union had obtained in the early years of the Space Race, by demonstrating mission endurance up to just under 14 days, longer than the eight days required for a round trip to the Moon; methods of performing extravehicular activity (EVA) without tiring; and the orbital maneuvers necessary to achieve rendezvous and docking with another spacecraft. This left Apollo free to pursue its prime mission without spending time developing these techniques.\n\nAll Gemini flights were launched from Launch Complex 19 (LC-19) at Cape Kennedy Air Force Station in Florida. Their launch vehicle was the Titan II GLV, a modified intercontinental ballistic missile."
     },
     {
       "id": "11-15-1965-fa68ca41",
@@ -827,7 +895,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Norman Craig Breedlove Sr. (March 23, 1937 – April 4, 2023) was an American professional race car driver and a five-time world land speed record holder. He was the first person in history to reach 500 mph (800 km/h), and 600 mph (970 km/h), using several turbojet-powered vehicles, all named Spirit of America."
     },
     {
       "id": "11-15-1959-af78e64e",
@@ -848,7 +918,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "In the early morning of November 15, 1959, four members of the Clutter family – Herb Clutter, his wife, Bonnie, and their teenage children Nancy and Kenyon – were murdered in their rural home just outside the small farming community of Holcomb, Kansas. Two ex-convicts, Perry Smith and Richard Hickock, were found guilty of the murders and sentenced to death. They were both executed on April 14, 1965. The murders were detailed by Truman Capote in his 1966 non-fiction novel In Cold Blood."
     },
     {
       "id": "11-15-1959-4aabc6bb",
@@ -869,7 +941,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Charles Thomson Rees Wilson (14 February 1869 – 15 November 1959) was a Scottish meteorologist and physicist who shared the 1927 Nobel Prize in Physics with Arthur Compton for his invention of the cloud chamber."
     },
     {
       "id": "11-15-1954-d7d3727b",
@@ -885,7 +959,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Aleksander Kwaśniewski (born 15 November 1954) is a Polish politician and journalist who served as the 3rd president of Poland from 1995 to 2005.\n\nKwaśniewski served as a minister in the communist government during the 1980s, and later led the post-communist centre-left Social Democracy of the Republic of Poland, a successor to the former ruling Polish United Workers' Party, and a co-founder of the Democratic Left Alliance. In 1995, he was elected to the presidency, defeating the incumbent, Lech Wałęsa, and was re-elected in 2000 in a decisive first-round victory. His presidency was marked by modernisation of Poland, rapid economic growth (Poland's GDP doubled in ten years), the drafting of a new constitution (1997), and the accession of Poland to NATO (1999) and the European Union (2004). In 2004, he brokered a pro-democratic agreement during the Orange Revolution in Ukraine.\n\nAccording to a 2020 poll conducted by Rzeczpospolita, Kwaśniewski was considered the best president in the post-1989 history of Poland by a plurality of Poles."
     },
     {
       "id": "11-15-1954-1d5e8657",
@@ -906,7 +982,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "Lionel Barrymore (born Lionel Herbert Blyth; April 28, 1878 – November 15, 1954) was an American actor of stage, screen and radio as well as a film director. He won an Academy Award for Best Actor for his performance in A Free Soul (1931) and is known to modern audiences for the role of villainous Mr. Potter in Frank Capra's 1946 film It's a Wonderful Life.\n\nHe is also particularly remembered as Ebenezer Scrooge in annual broadcasts of A Christmas Carol during his last two decades. He is also known for playing Dr. Leonard Gillespie in Metro-Goldwyn-Mayer's nine Dr. Kildare films, a role he reprised in a further six films focusing solely on Gillespie and in a radio series titled The Story of Dr. Kildare. He was a member of the theatrical Barrymore family."
     },
     {
       "id": "11-15-1951-ad1018a1",
@@ -927,7 +1005,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Nikos Beloyannis (Greek: Νίκος Μπελογιάννης; 1915 – 30 March 1952) was a Greek resistance leader and leading member of the Greek Communist Party."
     },
     {
       "id": "11-15-1947-243bbf94",
@@ -948,7 +1028,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "William Blaine Richardson III (November 15, 1947 – September 1, 2023) was an American politician, author, and diplomat who served as the 30th governor of New Mexico from 2003 to 2011. He was U.S. ambassador to the United Nations and energy secretary in the Clinton administration, a U.S. congressman, chair of the 2004 Democratic National Convention, and chair of the Democratic Governors Association (DGA).\n\nIn December 2008, Richardson was nominated for the cabinet position of Secretary of Commerce in the first Obama administration but withdrew a month later, as he was being investigated for possible improper business dealings. Although the investigation was later dropped, it damaged Richardson's popularity and diminished his influence as his second and final term as New Mexico governor concluded.\n\nRichardson occasionally provided advice on diplomatic issues pertaining to North Korea and visited the nation on several occasions, including efforts to release American detainees. He completed a number of private humanitarian missions, one of which secured the release of U.S. journalist Danny Fenster from a Myanmar prison in November 2021."
     },
     {
       "id": "11-15-1943-a0dc4a77",
@@ -969,7 +1051,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs.\n\nThe Nazis developed their ideology based on racism and pursuit of \"living space\", and seized power in early 1933. Meant to force all German Jews to emigrate, regardless of means, the regime passed anti-Jewish laws, encouraged violence, and orchestrated a nationwide pogrom known as Kristallnacht in November 1938. After Germany's invasion of Poland in September 1939, occupation authorities began to establish ghettos to segregate Jews. Following the June 1941 invasion of the Soviet Union, 1.5 to 2 million Jews were murdered by German forces and local collaborators."
     },
     {
       "id": "11-15-1939-77240a77",
@@ -990,7 +1074,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Rauni-Leena Tellervo Luukanen-Kilde (née Valve; 15 November 1939 – 8 February 2015) was a Finnish physician who wrote and lectured on parapsychology, ufology, and mind control."
     },
     {
       "id": "11-15-1931-978296ef",
@@ -1006,7 +1092,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Emilio Stanley Mwai Kibaki (15 November 1931 – 21 April 2022) was a Kenyan politician who served as the third President of Kenya from December 2002 until April 2013. He served in various leadership positions in Kenya's government including being the longest serving Member of Parliament (MP) in Kenya from 1963 to 2013. He was the fourth Vice-President of Kenya for ten years from 1978 to 1988 under President Daniel arap Moi. He also held cabinet positions in the governments of Jomo Kenyatta and Daniel arap Moi, serving as Minister for Finance (1969–1981) under Kenyatta, Minister for Home Affairs (1982–1988) and Minister for Health (1988–1991) under Moi.\n\nKibaki served as an opposition Member of Parliament from 1992 to 2002. He unsuccessfully ran for the presidency in 1992 and 1997. He served as the Leader of the Official Opposition in Parliament from 1998 to 2002. Following the 2002 presidential election, he was elected as the President of Kenya.\n\nAs president of Kenya, Kibaki presided over a period of significant economic growth, infrastructural development, and institutional reforms. His administration introduced free primary education in 2003, expanded access to schooling for numerous Kenyan children."
     },
     {
       "id": "11-15-1931-20a2d818",
@@ -1027,7 +1115,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Pascal Lissouba (15 November 1931 – 24 August 2020) was a Congolese politician who was the first democratically elected President of the Republic of the Congo and served from 31 August 1992 until 25 October 1997. He was overthrown by his predecessor and current president Denis Sassou Nguesso in the 1997 civil war."
     },
     {
       "id": "11-15-1930-02b33056",
@@ -1043,7 +1133,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 84,
+      "extract": "James Graham Ballard (15 November 1930 – 19 April 2009) was an English novelist and short-story writer, satirist and essayist known for psychologically provocative works of fiction that explore the relations between human psychology, technology, sex and mass media. Ballard first became associated with New Wave science fiction for post-apocalyptic novels such as The Drowned World (1962). He later courted controversy with the short-story collection The Atrocity Exhibition (1970), which includes the 1968 story \"Why I Want to Fuck Ronald Reagan\", and later the novel Crash (1973), a story about car-crash fetishists.\n\nIn 1984, Ballard won broad critical recognition for the war novel Empire of the Sun, a semi-autobiographical story of the experiences of a British boy during the Japanese occupation of Shanghai. Three years later, the American film director Steven Spielberg adapted the novel into a film of the same name. The novelist's journey from youth to mid-age is chronicled, with fictional inflections, in The Kindness of Women (1991), and in the autobiography Miracles of Life (2008). Some of Ballard's early novels have been adapted as films, including Crash (1996), directed by David Cronenberg, and High-Rise (2015), an adaptation of the 1975 novel directed by Ben Wheatley."
     },
     {
       "id": "11-15-1930-1e90a965",
@@ -1064,7 +1156,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Olene Walker (née Smith; November 15, 1930 – November 28, 2015) was an American politician who served as the 15th governor of Utah from 2003 to 2005, succeeding the governorship after Mike Leavitt's resignation.\n\nA member of the Republican Party, Walker was Utah's first female lieutenant governor of Utah as well the first and currently only female governor.\n\nShe is also the shortest serving Governor of Utah, serving for only a year and two months."
     },
     {
       "id": "11-15-1927-57fa2029",
@@ -1085,7 +1179,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Sir Wallace Edward \"Bill\" Rowling (15 November 1927 – 31 October 1995) was a New Zealand politician and diplomat who served as the 30th prime minister of New Zealand and the seventh leader of the Labour Party from 1974 to 1975. He later served as the 10th New Zealand ambassador to the United States from 1985 to 1988.\n\nBefore entering politics, Rowling worked as a teacher and briefly served in the army; he became a member of Parliament (MP) in the 1962 Buller by-election. Not long after entering parliament Rowling began to rise through Labour's internal hierarchy, and he was Party President from 1970 to 1973. He was serving as Minister of Finance (1972–1974) when he was appointed prime minister following the death of the highly popular Norman Kirk.\n\nRowling's Labour Government's effort to retrieve the economy ended with an upset victory by the National Party in November 1975. Rowling continued to lead the Labour Party, winning the popular vote in two consecutive elections in which National won the most seats. Upon retiring from the party's leadership in 1983, he was knighted. He served as Ambassador to the United States from 1985 to 1988."
     },
     {
       "id": "11-15-1925-8fdc2e15",
@@ -1106,7 +1202,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Howard Henry Baker Jr. (November 15, 1925 – June 26, 2014) was an American politician, diplomat and photographer who served as a United States senator from Tennessee from 1967 to 1985. During his tenure, he rose to the rank of Senate minority leader and then Senate majority leader. A member of the Republican Party, Baker was the first Republican to be elected to the U.S. Senate in Tennessee since the Reconstruction era.\n\nKnown in Washington, D.C., as the \"Great Conciliator\", Baker was often regarded as one of the most successful senators in terms of brokering compromises, enacting legislation, and maintaining civility. For example, he had a lead role in the fashioning and passing of the Clean Air Act of 1970 with Democratic senator Edmund Muskie. A moderate conservative, he was also respected by his Democratic colleagues.\n\nBaker sought the Republican presidential nomination in 1980 but dropped out after the first set of primaries. From 1987 to 1988, he served as White House Chief of Staff for President Ronald Reagan. From 2001 to 2005, he was the United States ambassador to Japan for President George W. Bush."
     },
     {
       "id": "11-15-1923-af54b131",
@@ -1122,7 +1220,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Samuel Klein (15 November 1923 – 20 November 2014) was a Polish-Brazilian business magnate and philanthropist who founded the Casas Bahia chain of department stores in Brazil, building them into the top retailer in the country, and making him known in the 1990s as the \"Sam Walton of Brazil\". In 2013, Forbes ranked him 78th richest person in Brazil with a personal net worth of $835 million, while his son, Michael, was ranked 87th with $723 million.\n\nFollowing his death in 2014 Klein has faced numerous accusations of sex trafficking, rape and exploitation of minors."
     },
     {
       "id": "11-15-1922-435382ae",
@@ -1143,7 +1243,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "The 1922 Guayaquil general strike was a three-day general work stoppage in the city of Guayaquil, Ecuador, which lasted from 13 to 15 November of that year. The strike began with trolley, electric company and other public utility workers who were inspired by a successful strike by railroad workers in nearby Durán. Workers made demands such as pay increases, shorter hours, safer working conditions, and government control of foreign currency exchange rates.\n\nThe government of Ecuador called on the military to suppress the strike. On 15 November 1922, police and military killed at least 300 strikers. Most workers returned to their jobs shortly afterwards. The trolley workers continued their strike until 21 November, when most of their demands were met."
     },
     {
       "id": "11-15-1922-ec94d682",
@@ -1164,7 +1266,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Dimitrios Gounaris (Greek: Δημήτριος Γούναρης; 5 January 1867 – 28 November 1922) was a Greek politician who served as the prime minister of Greece from 25 February to 10 August 1915 and 26 March 1921 to 3 May 1922. The leader of the People's Party, he was the main right-wing opponent of his contemporary Eleftherios Venizelos."
     },
     {
       "id": "11-15-1921-a3662ab0",
@@ -1185,7 +1289,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Tadhg Barry (1880 – 15 November 1921) was a veteran Irish republican, leading trade unionist, journalist, poet, Gaelic Athletic Association official, and alderman on Cork Corporation who was actively involved in, and eventually was killed during, the Irish revolutionary period."
     },
     {
       "id": "11-15-1919-61b2f7fb",
@@ -1206,7 +1312,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Alfred Werner (12 December 1866 – 15 November 1919) was a Swiss chemist. He won the Nobel Prize in Chemistry in 1913 for proposing the octahedral configuration of transition metal complexes. He was a student at ETH Zurich and a professor at the University of Zurich. Werner developed the foundational principles for modern coordination chemistry. He was the first inorganic chemist to win the Nobel Prize, and the only one prior to 1973."
     },
     {
       "id": "11-15-1919-90dc266c",
@@ -1227,7 +1335,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Mikhail Osipovich Dolivo-Dobrovolsky (Russian: Михаи́л О́сипович Доли́во-Доброво́льский; Polish: Michał Doliwo-Dobrowolski; German: Michail von Dolivo-Dobrowolsky or Michail Ossipowitsch Doliwo-Dobrowolski; 2 January 1862 [O.S. 21 December 1861] – 15 November [O.S. 2 November] 1919) was a Russian-born engineer, electrician, and inventor of Polish-Russian origins, active in the German Empire and also in Switzerland.\n\nAfter studying in Germany and while working in Berlin for Allgemeine Elektricitäts-Gesellschaft (AEG), he became one of the founders (the others were Nikola Tesla, Galileo Ferraris and Jonas Wenström) of polyphase electrical systems, developing the three-phase electrical generator and a three-phase electrical motor (1888) and studying star and delta connections. The triumph of the three-phase system was displayed in Europe at the International Electro-Technical Exhibition of 1891, where Dolivo-Dobrovolsky used this system to transmit electric power at the distance of 176 km with 75% efficiency. In 1891 he also created a three-phase transformer and short-circuited (squirrel-cage) induction motor. He designed the world's first three-phase hydroelectric power plant in 1891."
     },
     {
       "id": "11-15-1917-74146097",
@@ -1248,7 +1358,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "The Parliament of Finland (Finnish: Suomen eduskunta [ˈsuo̯men ˈeduskuntɑ]; Swedish: Finlands riksdag [ˈfinlɑnds ˈriksdɑː (ɡ)]) is the unicameral and supreme legislature of Finland, founded on 9 May 1906. In accordance with the Constitution of Finland, sovereignty belongs to the people, and that power is vested in the Parliament. The Parliament consists of 200 members, 199 of whom are elected every four years from 13 multi-member districts electing 6 to 37 members using the proportional D'Hondt method. In addition, there is one member from Åland.\n\nLegislation may be initiated by either the Government or one of the members of Parliament. The Parliament passes legislation, decides on the state budget, approves international treaties, and supervises the activities of the government. It may bring about the resignation of the Finnish Government, override presidential vetoes, and alter the constitution. To make changes to the constitution, amendments must be approved by two successive parliaments, with an election cycle in between. The first parliament requires a 1/2 majority to approve it and the second a 2/3 majority. If the matter is urgent and can not wait for an election, the amendment can be declared urgent by a 5/6 majority. An urgent amendment can then be passed by a 2/3 majority. Most MPs work in parliamentary groups which correspond with the political parties."
     },
     {
       "id": "11-15-1917-47c5ceec",
@@ -1269,7 +1381,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "David Émile Durkheim (15 April 1858 – 15 November 1917) was a French sociologist. He formally established the academic discipline of sociology and is commonly cited as one of the principal architects of modern social science, along with Karl Marx and Max Weber.\n\nMuch of Durkheim's work concerns the inability of societies to maintain their integrity and coherence in modernity, an era in which traditional social and religious ties are much less universal, and in which new social institutions have come into being. His conception of the scientific study of society laid the groundwork for great modern sociology. He used such scientific tools as statistics, surveys, and historical observation in his analysis of suicides in Roman Catholic and Protestant groups.\n\nDurkheim's first major sociological work was De la division du travail social (1893; The Division of Labour in Society), followed in 1895 by Les Règles de la méthode sociologique (The Rules of Sociological Method). Also in 1895, he set up the first European department of sociology and became France's first professor of sociology. His seminal monograph, Le Suicide (1897), a study of suicide rates in Roman Catholic and Protestant populations, pioneered modern social research, serving to distinguish social science from psychology and political philosophy. In 1898, he established the journal L'Année sociologique."
     },
     {
       "id": "11-15-1916-e7f49ef6",
@@ -1290,7 +1404,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "José Cuauhtémoc \"Bill\" Melendez (November 15, 1916 – September 2, 2008) was a Mexican-American animator, director, producer, and voice actor. Melendez was known for working on the Peanuts animated specials, as well as providing the voices of Snoopy and Woodstock. Before Peanuts, he previously worked as an animator for Walt Disney Productions, Warner Bros. Cartoons, and UPA.\n\nIn a career spanning over 60 years, he won six Primetime Emmy Awards and was nominated for thirteen more. In addition, he was nominated for an Oscar and five Grammy Awards. The two Peanuts specials, A Charlie Brown Christmas and What Have We Learned, Charlie Brown?, which he directed, were each honored with a Peabody Award."
     },
     {
       "id": "11-15-1916-48d7cc68",
@@ -1306,7 +1422,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Dame Ruth Nita Barrow (15 November 1916 – 19 December 1995) was the first female governor-general of Barbados. Barrow was a nurse and a public health servant from Barbados. She served as the fifth governor-general of Barbados from 6 June 1990 until her death on 19 December 1995. She was the older sister of Errol Barrow, the first prime minister of Barbados."
     },
     {
       "id": "11-15-1916-dab988d9",
@@ -1327,7 +1445,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Henryk Adam Aleksander Pius Sienkiewicz (US: shen-KYAY-vitch, -⁠KYEV-itch; 5 May 1846 – 15 November 1916), also known by the pseudonym Litwos, was a Polish epic writer. He is remembered for his historical novels, such as the Trilogy series and especially for his internationally known best-seller Quo Vadis (1895–1896).\n\nBorn into an impoverished Polish noble family in the Kingdom of Poland, at the time part of the Russian Empire, he began publishing journalistic and literary pieces in the late 1860s. In the late 1870s he traveled to the United States, sending back travel essays that won him popularity with Polish readers. In the 1880s he began serializing novels that further increased his popularity. He soon became one of the most popular Polish writers of the turn of the 19th and 20th centuries, and numerous translations gained him international renown, culminating in his receipt of the 1905 Nobel Prize in Literature for his \"outstanding merits as an epic writer\".\n\nMany of his novels remain in print. In Poland he is known for his \"Trilogy\" of historical novels—With Fire and Sword, The Deluge, and Sir Michael—set in the 17th-century Polish–Lithuanian Commonwealth; internationally he is known for Quo Vadis, set in Nero's Rome. The Trilogy and Quo Vadis have been filmed, the latter several times, with Hollywood's 1951 version receiving the most international recognition."
     },
     {
       "id": "11-15-1908-c95271f0",
@@ -1348,7 +1468,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Carlo Abarth (15 November 1908 – 24 October 1979), born Karl Albert Abarth, was an Italian automobile designer.\n\nAbarth was born in Austria but later was naturalized as an Italian citizen. At this time, his first name Karl Albert was changed to its Italian equivalent of Carlo Alberto."
     },
     {
       "id": "11-15-1899-c1513550",
@@ -1369,7 +1491,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The Second Boer War was a conflict fought between 1899 and 1902 between the British Empire and the Boer republics (the South African Republic and Orange Free State), triggered by the discovery of gold in the Transvaal, specifically the Witwatersrand gold fields, and the ensuing political dispute over the voting rights of British expatriates (Uitlanders).\n\nIn 1877, the British annexed the bankrupt Transvaal, and the British military neutralized the regional threat of the Zulu Kingdom in 1879 in the Anglo-Zulu War. With their borders secure, the Boers subsequently revolted and regained their independence after defeating the British in the First Boer War (1880–1881).\n\nThe Witwatersrand Gold Rush caused an influx of \"foreigners\" (Uitlanders), most of them are British from the Cape Colony, to the South African Republic (SAR), an independent Boer Republic. As they were permitted to vote only after 14 years' residence, they protested to the British authorities in the Cape. Negotiations failed at the botched Bloemfontein Conference in June 1899. The conflict broke out in October after the British government decided to send 10,000 troops."
     },
     {
       "id": "11-15-1897-cf1773a2",
@@ -1390,7 +1514,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "Aneurin \"Nye\" Bevan (15 November 1897 – 6 July 1960) was a Welsh Labour Party politician, noted for spearheading the creation of the British National Health Service during his tenure as Minister of Health in Clement Attlee's government. He is also known for his wider contribution to the founding of the British welfare state. He was first elected as MP for Ebbw Vale in 1929, and used his Parliamentary platform to make a number of influential criticisms of Winston Churchill and his government during the Second World War. Before entering Parliament, Bevan was involved in miners' union politics and was a leading figure in the 1926 general strike. Bevan is widely regarded as one of the most influential left-wing politicians in British history.\n\nRaised in Monmouthshire, in modern day Blaenau Gwent, by a Welsh working-class family, he was the son of a coal miner and left school at 14. Bevan first worked as a miner during his teens where he became involved in local miners' union politics. He was elected head of his Miners' Lodge when aged 19, where he frequently railed against management. He joined the Labour Party and attended Central Labour College in London. On his return to South Wales he struggled to find work, remaining unemployed for nearly three years before gaining employment as a union official, which led to him becoming a leading figure in the 1926 general strike."
     },
     {
       "id": "11-15-1897-1cddd5f0",
@@ -1411,7 +1537,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "Alfred Kennerley (10 October 1810 – 15 November 1897) was an Australian politician and Premier of Tasmania from 4 August 1873 until 20 July 1876.\n\nKennerley was born in Islington. On 18 February 1834 at Windsor he married Jane, daughter of Richard Rouse of Rouse Hill House. When his father died Kennerley leased his land and sold his livestock, planning to return to England. He sailed with his wife for London in March 1842 and returned to Sydney in January 1845. He resumed farming at Bringelly, became a magistrate and, in trust for his wife, acquired from Rouse more property in Parramatta. Kennerley was not robust and found the climate very trying. In 1853 he returned to England with his wife.\n\nIn June 1857 the Kennerleys arrived at Hobart in the Gloucester and named their new home Rouseville."
     },
     {
       "id": "11-15-1891-6c8c09e8",
@@ -1432,7 +1560,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "William Averell Harriman (November 15, 1891 – July 26, 1986) was an American politician, businessman, and scion of the wealthy Harriman family. He was a founder of Harriman & Co. which merged with the older Brown Brothers to form the Brown Brothers Harriman & Co. investment bank, served as Secretary of Commerce under President Harry S. Truman, and was the 48th governor of New York. He unsuccessfully sought the Democratic Party nomination for president in 1952 and 1956. Throughout his career, he was a key foreign policy advisor to Democratic presidents.\n\nHarriman was born to a wealthy family as the son of railroad baron E. H. Harriman. While attending Groton School and Yale University, he made contacts that led to creation of a banking firm that eventually merged into Brown Brothers Harriman & Co. He owned parts of various other companies, including Union Pacific Railroad, Merchant Shipping Corporation, and Polaroid Corporation. During the presidency of Franklin D. Roosevelt, Harriman served in the National Recovery Administration and on the Business Advisory Council before moving into foreign policy roles. After helping to coordinate the Lend-Lease program, Harriman served as Roosevelt's personal envoy to the United Kingdom, then as the ambassador to the Soviet Union, and attended the major World War II conferences."
     },
     {
       "id": "11-15-1889-f2913ae4",
@@ -1448,7 +1578,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Brazil, officially the Federative Republic of Brazil, is the largest country in South America, the world's fifth-largest country by area, and the seventh-largest country by population, with over 214 million people. Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Brasília. Its most populous city is São Paulo, followed by Rio de Janeiro. Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language.\n\nBounded by the Atlantic Ocean on the east, Brazil has a coastline of 7,491 kilometers (4,655 mi), among the longest in the world. Covering roughly half of South America's land area, it borders all other countries and territories on the continent except Ecuador and Chile. Brazil encompasses a wide range of tropical and subtropical landscapes, as well as wetlands, savannas, plateaus, and mountains. It contains most of the Amazon basin, including the world's largest river system and most extensive virgin tropical forest. Brazil has diverse wildlife, a variety of ecological systems, and extensive natural resources spanning numerous protected habitats."
     },
     {
       "id": "11-15-1884-df9df73b",
@@ -1469,7 +1601,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The Berlin Conference of 1884–1885 was a meeting of colonial powers that concluded with the signing of the General Act of Berlin, an agreement regulating European colonisation and trade in Africa during the New Imperialism period. The conference of fourteen countries was organised by Otto von Bismarck, the first chancellor of Germany, at the request of Leopold II of Belgium at a building (No. 77, now No. 92) on Berlin's central Wilhelmstrasse. It met on 15 November 1884 and, after an adjournment, concluded on 26 February 1885 with the signing of the General Act. During the conference, attendees also discussed other related issues and agreed on a common framework for the recognition of European ''effective occupation'' of African coastal territory elsewhere on the continent. After the conference, European claims on African territory increased with international legal recognition, having a newly established legal framework for establishing colonies.\n\nThe General Act of Berlin can be seen as formalizing the ongoing Scramble for Africa. The conference contributed to ushering in a period of heightened colonial activity by European powers, and is sometimes cited as being responsible for the \"carve-up of Africa.\""
     },
     {
       "id": "11-15-1874-73302974",
@@ -1490,7 +1624,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Schack August Steenberg Krogh (15 November 1874 – 13 September 1949) was a Danish professor at the department of zoophysiology at the University of Copenhagen from 1916 to 1945. He contributed a number of fundamental discoveries within several fields of physiology, and is famous for developing Krogh's principle.\n\nIn 1920 August Krogh was awarded the Nobel Prize in Physiology or Medicine for the discovery of the mechanism of regulation of the capillaries in skeletal muscle. Krogh was first to describe the adaptation of blood perfusion in muscle and other organs according to demands through opening and closing the arterioles and capillaries.\n\nBesides his contributions to medicine, Krogh was also one of the founders of what is today the Novo company."
     },
     {
       "id": "11-15-1864-6207490e",
@@ -1511,7 +1647,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "11-15-1862-c110af9c",
@@ -1532,7 +1670,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Gerhart Johann Robert Hauptmann (15 November 1862 – 6 June 1946) was a German dramatist and novelist. He is counted among the most important promoters of literary naturalism, though he integrated other styles into his work as well. He received the Nobel Prize in Literature in 1912."
     },
     {
       "id": "11-15-1859-6b0d750a",
@@ -1553,7 +1693,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 33,
+      "extract": "Christopher Andersen Hornsrud (15 November 1859 – 12 December 1960) was a Norwegian politician for the Labour Party. He served as leader of the Labour Party from 1903 to 1906 and became a member of the Storting in 1912. In 1928, he became the first Norwegian prime minister from the Labour Party and served as the 18th prime minister of Norway, but the cabinet had a weak parliamentary basis and was only in office for three weeks from January to February. He combined the post of prime minister with that of minister of Finance. After resigning he became vice-president of the Storting, a position he held until 1934.\n\nHornsrud was born in Skotselv, Øvre Eiker, and died in Oslo."
     },
     {
       "id": "11-15-1849-d489620e",
@@ -1569,7 +1711,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "A boiler explosion is a catastrophic failure of a boiler.\n\nThere are two types of boiler explosions. One type is a failure of the pressure parts of the steam and water sides. There can be many different causes, such as failure of the safety valve, corrosion of critical parts of the boiler, or low water level. Corrosion along the edges of lap joints was a common cause of early boiler explosions. In steam locomotive boilers, as knowledge was gained by trial and error in early days, the explosive situations and consequent damage due to explosions were inevitable. However, improved design and maintenance markedly reduced the number of boiler explosions by the end of the 19th century. Further improvements continued in the 20th century. On land-based boilers, explosions of the pressure systems happened regularly in stationary steam boilers in the Victorian era, but are now very rare because of the various protections provided, and because of regular inspections compelled by governmental and industry requirements.\n\nThe second kind is a fuel/air explosion in the furnace, which would more properly be termed a firebox explosion. Firebox explosions in solid-fuel-fired boilers are rare, but firebox explosions in gas or oil-fired boilers are still a potential hazard."
     },
     {
       "id": "11-15-1845-d798b6a4",
@@ -1590,7 +1734,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "William Knibb, OM (7 September 1803 in Kettering – 15 November 1845) was an English Baptist minister and missionary to Jamaica. He is chiefly known today for his work to free enslaved Africans.\n\nIn 1988, on the 150th anniversary of the abolition of slavery in the British Empire, Knibb was posthumously awarded the Jamaican Order of Merit. He was the first white male to receive the country's highest civil honour."
     },
     {
       "id": "11-15-1806-2abcc0b8",
@@ -1611,7 +1757,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "The Pike Expedition (July 15, 1806 – July 1, 1807) was a military party sent out by President Thomas Jefferson and authorized by the United States government to explore the south and west of the recent Louisiana Purchase. It was led by United States Army Lieutenant Zebulon Pike, Jr. who was promoted to captain during the trip. It was the first official American effort to explore the western Great Plains and the Rocky Mountains in present-day Colorado. Pike contacted several Native American tribes during his travels and informed them that the U.S. now claimed their territory. The expedition documented the United States' discovery of Tava which was later renamed Pikes Peak in honor of Pike.\n\nAfter splitting up his men, Pike led the larger contingent to find the headwaters of the Red River. A smaller group returned safely to the U.S. Army fort in St. Louis, Missouri before winter set in. Pike's company made several errors and ended up in Spanish territory in present-day Southern Colorado, where the Americans built a fort to survive the winter. Captured by the Spanish and taken into Mexico in February, their travels through present-day New Mexico, Mexico, and Texas provided Pike with important data about Spanish military strength and civilian populations."
     },
     {
       "id": "11-15-1784-176f1240",
@@ -1632,7 +1780,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Jérôme Bonaparte (born Girolamo Buonaparte; 15 November 1784 – 24 June 1860) was the youngest brother of Napoleon I who reigned as Jérôme Napoleon I (formally Hieronymus Napoleon in German), King of Westphalia, between 1807 and 1813.\n\nFrom 1816 onward, he bore the title of Prince of Montfort. After 1848, when his nephew, Louis Napoleon, became President of the Second French Republic, he served in several official roles, including Marshal of France from 1850 onward, and President of the Senate in 1852. He was the only one of Napoleon's siblings who was able to eventually return to France after the forced exile of the Bonaparte family in 1815.\n\nHistorian Owen Connelly points to his financial, military, and administrative successes and concludes he was a loyal, useful, and soldierly asset to Napoleon. Others, including historian Helen Jean Burn, have demonstrated his military failures, including a dismal career in the French navy that nearly escalated into war with Britain over an incident in the West Indies, and his selfish concerns that led to the deaths of tens of thousands during the French invasion of Russia when he failed to provide military support as Napoleon had counted upon for his campaign."
     },
     {
       "id": "11-15-1777-ade73e4a",
@@ -1653,7 +1803,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The American Revolutionary War (April 19, 1775 – September 3, 1783), also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation.\n\nIn 1763, after the British Empire gained dominance in North America following its victory over the French Colonial Empire during the Seven Years' War, tensions and disputes began escalating between the British and their Thirteen Colonies, especially following passage of the Stamp and Townshend Acts. The British Army responded by seeking to occupy Boston militarily, leading to the Boston Massacre on March 5, 1770."
     },
     {
       "id": "11-15-1776-8e582bcc",
@@ -1674,7 +1826,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "José Joaquín Eugenio Fernández de Lizardi Gutiérrez (15 November 1776 – 21 June 1827), commonly known as José Joaquín Fernández de Lizardi (under the pseudonym of El Pensador Mexicano), was a Mexican writer, journalist, and political thinker known for his pioneering role in Latin American literature and early journalism in the 19th century. He is widely recognized as one of the first novelists in the Americas, particularly for his novel El Periquillo Sarniento (The Mangy Parrot), which began publication in 1816 and is considered the first novel written and published in Latin America. The work blends satire, moral commentary, and social criticism in a narrative influenced by the Enlightenment ideals of reason and reform.\n\nLizardi lived through the final years of New Spain and the early stages of Mexican independence. A proponent of liberalism and freedom of the press, he used literature and journalism as vehicles for advocating educational reform, denouncing corruption, and challenging authoritarianism and social inequality. In 1812, taking advantage of press freedoms briefly granted under the Constitution of Cádiz. Through this outlet, he published critiques of colonial administration and clericalism, which led to repeated episodes of censorship and even imprisonment."
     },
     {
       "id": "11-15-1760-4bcc5a69",
@@ -1695,7 +1849,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "The Castellania (Maltese: Il-Kastellanija; Italian: La Castellania), also known as the Castellania Palace (Maltese: Il-Palazz Kastellanja; Italian: Palazzo Castellania), is a former courthouse and prison in Valletta, Malta that currently houses the country's health ministry. It was built by the Order of St. John between 1757 and 1760, on the site of an earlier courthouse which had been built in 1572.\n\nThe building was built in the Baroque style to design of the architect Francesco Zerafa, and completed by Giuseppe Bonici. It is a prominent building in Merchants Street, having an ornate façade with an elaborate marble centrepiece. Features of the interior include former court halls, a chapel, prison cells, a statue of Lady Justice at the main staircase and an ornate fountain in the courtyard.\n\nFrom the late 18th to the early 19th century, the building was also known by a number of names, including the Palazzo del Tribunale, the Palais de Justice and the Gran Corte della Valletta. By the mid-19th century the building was deemed too small, and the courts were gradually moved to Auberge d'Auvergne between 1840 and 1853. The Castellania was then abandoned, before being briefly converted into an exhibition centre, a tenant house and a school."
     },
     {
       "id": "11-15-1757-b5fee0dc",
@@ -1716,7 +1872,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Heinrich Christian Friedrich Schumacher (15 November 1757 in Glückstadt, Holstein – 9 December 1830) was a Danish surgeon, botanist and professor of anatomy at the University of Copenhagen. Schumacher carried out significant research work in malacology, in other words on molluscs, and described several taxa."
     },
     {
       "id": "11-15-1746-2ce814c0",
@@ -1737,7 +1895,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Joseph Quesnel (15 November 1746 – 2 or 3 July 1809) was a French Canadian composer, poet and playwright. Among his works were two operas, Colas et Colinette and Lucas et Cécile; the former is considered to be the first Canadian opera and probably of North America."
     },
     {
       "id": "11-15-1712-58aef33e",
@@ -1758,7 +1918,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "James Hamilton, 4th Duke of Hamilton and 1st Duke of Brandon (11 April 1658 – 15 November 1712) was a Scottish army officer, politician, courtier and diplomat. He was a major investor in the failed Darien scheme, which cost many of Scotland's ruling class their fortunes. He led the Country Party in the Parliament of Scotland and the opposition to the Act of Union in 1707. He died as the result of the Hamilton–Mohun duel in Hyde Park, Westminster, with Charles Mohun, 4th Baron Mohun, over a disputed inheritance."
     },
     {
       "id": "11-15-1708-d3ff262e",
@@ -1779,7 +1941,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "William Pitt, 1st Earl of Chatham (15 November 1708 – 11 May 1778) was a British Whig statesman who served as Prime Minister of Great Britain from 1766 to 1768. Historians call him \"Chatham\" or \"Pitt the Elder\" to distinguish him from his son William Pitt the Younger, who also served as prime minister. Pitt was also known as \"the Great Commoner\" because of his long-standing refusal to accept a title until 1766.\n\nPitt was a member of the British cabinet and with a brief interlude in 1757, its informal leader from 1756 to 1761, during the Seven Years' War (including the French and Indian War in the American colonies). He again led the ministry, holding the official title of Lord Privy Seal, between 1766 and 1768. Much of his power came from his brilliant oratory. He was out of power for most of his career and became well known for his attacks on the government, such as those on Walpole's corruption in the 1730s, Hanoverian subsidies in the 1740s, peace with France in the 1760s, and the policy toward the American colonies during the 1770s.\n\nPitt is best known as the wartime political leader of Britain during the Seven Years' War, especially for his single-minded devotion to victory over France, a victory that ultimately solidified Britain's dominance over world affairs."
     },
     {
       "id": "11-15-1705-2d61b142",
@@ -1800,7 +1964,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Rákóczi's War of Independence (1703–1711) was one of the most significant attempts to topple the rule of the Habsburgs over Hungary. The war was conducted by a group of noblemen and wealthy and high-ranking progressives and was led by Francis II Rákóczi; resigned soldiers and peasants also fought alongside the noblemen. The insurrection was unsuccessful, ending with the Treaty of Szatmár, by which the Hungarian nobility managed to satisfy some important Hungarian interests. Despite the defeat, the treaty granted political and religious amnesty to the kurucs. The war of independence achieved some major political success: it prevented Hungary's full integration into the Habsburg Empire, Hungary's constitution was preserved and the power of the parliament - as the supreme legislative institution of Hungary - remained intact."
     },
     {
       "id": "11-15-1688-8b3c4a8f",
@@ -1821,7 +1987,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "William III and II (William Henry; Dutch: Willem Hendrik; 4 November 1650 – 8 March 1702), also known as William of Orange, was the sovereign Prince of Orange from birth, Stadtholder of Holland, Zeeland, Utrecht, Guelders, and Overijssel in the Dutch Republic from 1672, and King of England, Scotland, and Ireland from 1689 until his death in 1702. He ruled England, Scotland, and Ireland with his wife, Queen Mary II, until her death in 1694; their joint reign is known as that of William and Mary.\n\nWilliam was the only child of William II, Prince of Orange, and Mary, Princess Royal, the daughter of King Charles I of England, Scotland, and Ireland. His father died before his birth, making William III the prince of Orange from birth. In 1677, he married his first cousin Mary, the elder daughter of his maternal uncle James, Duke of York (later King James II).\n\nWhen the Catholic French king Louis XIV attacked the Dutch Republic in 1672, William rose to power and became Louis's greatest obstacle. He made it his life's mission to oppose Louis and waged many campaigns against Louis's armies. He reorganised the Dutch army, restoring its effectiveness after the disasters of the Rampjaar and transforming it into one of the most experienced and professional forces in Europe."
     },
     {
       "id": "11-15-1670-ec088e80",
@@ -1842,7 +2010,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "John Amos Comenius (Czech: Jan Amos Komenský; German: Johann Amos Comenius; Polish: Jan Amos Komeński; Latinized: Ioannes Amos Comenius; 28 March 1592 – 15 November 1670) was a Czech philosopher, pedagogue and theologian who is considered the father of modern education. He served as the last bishop of the Unity of the Brethren (direct predecessor of the Moravian Church) before becoming a religious refugee and one of the earliest champions of universal education, a concept eventually set forth in his book Didactica Magna. As an educator and theologian, he led schools and advised governments across Protestant Europe through the middle of the seventeenth century and proposed the pedagogical concept of pansophism.\n\nComenius introduced a number of educational concepts and innovations including pictorial textbooks written in native languages instead of Latin, teaching based in gradual development from simple to more comprehensive concepts, lifelong learning with a focus on logical thinking over dull memorization, equal opportunity for impoverished children, education for women, and universal and practical instruction. He also believed heavily in the connection between nature, religion, and knowledge, in which he stated that knowledge is born from nature and nature from God."
     },
     {
       "id": "11-15-1628-7907810a",
@@ -1863,7 +2033,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Roque González de Santa Cruz, SJ (17 November 1576 – 15 November 1628) was a Guaraní-Spanish Jesuit priest who was the first missionary among the Guaraní in Paraguay. He was murdered in 1628 and is venerated as a martyr and a saint by the Catholic Church."
     },
     {
       "id": "11-15-1579-e81886c2",
@@ -1884,7 +2056,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Ferenc Dávid (also rendered as Francis David or Francis Davidis; born as Franz David Hertel, c. 1520 – 15 November 1579) was a preacher and theologian from Transylvania, the founder of the Unitarian Church of Transylvania, and the leading figure of the Nontrinitarian Christian movements during the Protestant Reformation. He disputed the mainstream Christian doctrine of the Trinity, believing God to be one and indivisible.\n\nStudying Catholic theology in Wittenberg and in Frankfurt an der Oder, he was first ordained as a Roman Catholic priest, later he became a Lutheran minister and then a Calvinist bishop in the Principality of Transylvania. Throughout his career as a Christian theologian and professor, Dávid learnt the teachings and practices of the Roman Catholic and Magisterial Protestant churches, but later rejected several of them and came to embrace Unitarianism."
     },
     {
       "id": "11-15-1532-77725e79",
@@ -1905,7 +2079,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "The Spanish empires's conquest of the Inca Empire, also known as the Conquest of Peru (Spanish: Conquista española del Imperio incaico), was one of the most important campaigns in the Spanish colonization of the Americas (the broader European colonization of the Americas). After years of preliminary exploration and military skirmishes, 168 Spanish soldiers under conquistador Francisco Pizarro, along with his brothers in arms and their Indigenous auxiliaries, captured the last Sapa Inca, Atahualpa, at the Battle of Cajamarca in 1532. It was the first step in a long campaign that took decades of fighting but ended in Spanish victory in 1572 and colonization of the region as the Viceroyalty of Peru. The conquest of the Inca Empire, led to spin-off campaigns into present-day Chile and Colombia, as well as expeditions to the Amazon Basin and the surrounding rainforest.\n\nWhen the Spanish arrived at the borders of the Inca Empire in 1528, it spanned a considerable area and was by far the largest of the four grand pre-Columbian civilizations. Extending southward from the Ancomayo, which is now known as the Patía River, in southern present-day Colombia to the Maule River in what would later be known as Chile, and eastward from the Pacific Ocean to the edge of the Amazonian jungles, it covered some of the most mountainous terrains on Earth."
     },
     {
       "id": "11-15-1315-f51c6036",
@@ -1926,7 +2102,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "The Old Swiss Confederacy began as a late medieval alliance between the communities of the valleys in the Central Alps, at the time part of the Holy Roman Empire, to facilitate the management of common interests such as free trade and to ensure the peace along the important trade routes through the mountains.\n\nThe Hohenstaufen emperors had granted these valleys reichsfrei status in the early 13th century. As reichsfrei regions, the cantons (or regions) of Uri, Schwyz, and Unterwalden were under the direct authority of the emperor without any intermediate liege lords and thus were largely autonomous.\n\nWith the rise of the Habsburg dynasty, the kings and dukes of Habsburg sought to extend their influence over this region and to bring it under their rule; as a consequence, a conflict ensued between the Habsburgs and these mountain communities who tried to defend their privileged status as reichsfrei regions. The three founding cantons of the Schweizerische Eidgenossenschaft, as the confederacy was called, were joined in the early 14th century by the city states of Lucerne, Zürich, and Bern, and they managed to defeat Habsburg armies on several occasions. They also profited from the fact that the emperors of the Holy Roman Empire, for most of the 14th century, came from the House of Luxembourg and regarded them as potentially useful allies against their Habsburg rivals."
     },
     {
       "id": "11-15-655-0b8146eb",
@@ -1947,7 +2125,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Penda (died 15 November 655) was a 7th-century king of Mercia, the Anglo-Saxon kingdom in what is today the Midlands. A pagan at a time when Christianity was taking hold in many of the Anglo-Saxon kingdoms, Penda took over the Severn Valley in 628 following the Battle of Cirencester before participating in the defeat of the powerful Northumbrian king Edwin at the Battle of Hatfield Chase in 633.\n\nNine years later he defeated and killed Edwin's eventual successor, Oswald, at the Battle of Maserfield; from this point he was probably the most powerful of the Anglo-Saxon rulers of the time, laying the foundations for the Mercian Supremacy over the Anglo-Saxon Heptarchy. He repeatedly defeated the East Angles and drove Cenwalh, the king of Wessex, into exile for three years. He continued to wage war against the Bernicians of Northumbria. Thirteen years after Maserfield he suffered a crushing defeat by Oswald's successor and brother, Oswiu, and was killed at the Battle of the Winwaed in the course of a final campaign against the Bernicians."
     },
     {
       "id": "11-15-0-899a75f6",
@@ -1967,7 +2147,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "America Recycles Day, also known as National Recycling Day, is a national observance in the United States dedicated to promoting recycling across the nation. Observed on November 15 every year, the observance is the signature recycling program of Keep America Beautiful (KAB), the managing and promoting organization for the holiday."
     },
     {
       "id": "11-15-0-ec7a3915",
@@ -1987,7 +2169,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Abibus of Edessa (Syriac: ܚܒܝܒ ܐܘܪܗܝܐ, romanized: Ḥabbīḇ Ōrhāyā; Greek: Άβιβος της Εδέσσης; Church Slavonic: абиб от едеса; Arabic: حبيب الرهانيا, romanized: Ḥabīb al-rhanīyya; c. AD 307–322), also known as Abibus the New, Habib the Deacon or Saint Habibus the Martyr, was a 4th-century Syrian Christian deacon, confessor and martyr, who according to the Martyrdom of Habib the Deacon, was executed at Edessa by immolation under Roman Emperor Licinius. He is venerated as a saint by the Catholic, Eastern Orthodox and Oriental Orthodox Churches."
     },
     {
       "id": "11-15-0-2d2f4856",
@@ -2007,7 +2191,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Francis Asbury (August 20 or 21, 1745 – March 31, 1816) was a British-American Methodist minister who became one of the first two bishops of the Methodist Episcopal Church in the United States. During his 45 years in the colonies and the newly independent United States, he devoted his life to ministry, traveling on horseback and by carriage thousands of miles to those living on the frontier.\n\nAsbury spread Methodism in British colonial America and the United States as part of the Second Great Awakening. He also founded several schools during his lifetime, although his own formal education was limited. His journal is valuable to scholars for its account of frontier society, with references to many towns and villages in Colonial America. Along with John and Charles Wesley, Asbury is often celebrated as one of the founders of the Methodism in the United States."
     },
     {
       "id": "11-15-0-c5489a45",
@@ -2022,7 +2208,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Joseph Mukasa Balikuddembe (1860 – 15 November 1885) was a Ugandan Catholic martyr and the majordomo at the court of Mwanga II of Buganda, recognized as a saint by the Catholic Church.\n\nThe Missionaries of Africa came to Uganda in 1879. Balikuddembe was enrolled as a catechumen in the following year and along with Andrew Kaggwa, was baptized by Père Simon Lourdel M.Afr. (Fr. Mapeera) on 30 April 1882. Balikuddembe took the baptismal name of \"Joseph\".\n\nFrom November 1882 to July 1885 the Catholic missionaries, for reasons of security, abandoned the Ugandan mission and re-located temporarily to the southern end of Lake Victoria. In the absence of the missionaries, Balikuddembe was elected as the leader of the Christians."
     },
     {
       "id": "11-15-0-4b1ac53f",
@@ -2042,7 +2230,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Leopold III (German: Luitpold, Latin: Leupoldus, 1073 – 15 November 1136), known as Leopold the Good, was the Margrave of Austria from 1095 to his death in 1136. He was a member of the House of Babenberg. He was canonized on 6 January 1485 and became the patron saint of Austria, Lower Austria, Upper Austria and Vienna. His feast day is 15 November."
     },
     {
       "id": "11-15-0-0caeef61",
@@ -2057,7 +2247,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "The Day of the Imprisoned Writer is an annual, international day intended to recognize and support writers who resist repression of the basic human right to freedom of expression and who stand up to attacks made against their right to impart information. This day is observed each year on November 15. It was started in 1981 by PEN International's Writers in Prison Committee.\n\nIn addition to increasing the public's awareness of persecuted writers in general, PEN uses the Day of the Imprisoned Writer to direct attention to several specific persecuted or imprisoned writers and their individual circumstances. Each of the selected writers is from a different part of the world, and each case represents circumstances of repression that occur when governments or other entities in power feel threatened by what writers have written. On this day, the general public is encouraged to take action—in the form of donations and letters of appeal—on behalf of the selected writers.\n\nThe day also serves to commemorate all of the writers killed since the previous year's Day of the Imprisoned Writer. Between November 15, 2007, and November 15, 2008, at least 39 writers from around the world were killed in circumstances that appeared to be related to their professions."
     },
     {
       "id": "11-15-0-d816126b",
@@ -2077,7 +2269,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "The Palestinian Declaration of Independence formally established the State of Palestine, and was written by Palestinian poet Mahmoud Darwish and proclaimed by Yasser Arafat on 15 November 1988 (5 Rabiʽ al-Thani 1409) in Algiers, Algeria. It had previously been adopted by the Palestinian National Council (PNC), the legislative body of the Palestine Liberation Organization (PLO), by a vote of 253 in favour, 46 against, and 10 abstaining. It was read at the closing session of the 19th PNC to a standing ovation. Upon completing the reading of the declaration, Arafat, as chairman of the PLO, assumed the title of President of Palestine. In April 1989, the PLO Central Council elected Arafat as the first president of the State of Palestine."
     },
     {
       "id": "11-15-0-033cb5fb",
@@ -2097,7 +2291,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Arbor Day is a secular day of observance in which individuals and groups are encouraged to plant trees. Today, many countries observe such a holiday. Though usually observed in the spring, the date varies, depending on climate and suitable planting season."
     },
     {
       "id": "11-15-0-ba7c28e8",
@@ -2117,7 +2313,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 1,
+      "extract": "Republic Day (Turkish: Cumhuriyet Bayramı) is a public holiday in Northern Cyprus commemorating the declaration of the Turkish Republic of Northern Cyprus on 15 November 1983. The annual celebrations begin at 12:00 a.m on 14 November and continue until 15 November. On 15 November, celebrations are made in all districts of country and representatives from several countries, especially Turkey, visit Northern Cyprus and attend the celebrations. The main celebration locations are the Kemal Atatürk Memorial, the Nicosia Martyrs Memorial in Nicosia, and the tomb of Fazıl Küçük."
     },
     {
       "id": "11-15-0-26de517d",
@@ -2137,7 +2335,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Shichi-Go-San (七五三, lit. 'seven-five-three') is a traditional Japanese rite of passage and festival day for three- and seven-year-old girls, and five-year-old and sometimes three-year-old boys. It is held annually on November 15 and celebrates the growth and well-being of young children. As it is not a national holiday, it is generally observed on the nearest weekend."
     }
   ]
 }

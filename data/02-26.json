@@ -1,7 +1,7 @@
 {
   "date": "02-26",
   "display_date": "February 26",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:33:07Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -138,7 +138,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Pakistan, officially the Islamic Republic of Pakistan, is a country in South Asia. It is the fifth-most populous country, with a population of over 241.5 million, having the second-largest Muslim population in the world as of 2023. Islamabad is the nation's capital, while Karachi is its largest city and financial centre. Pakistan is the 33rd-largest country by area. Bounded by the Arabian Sea on the south, the Gulf of Oman on the southwest, and the Sir Creek on the southeast, it shares land borders with India to the east; Afghanistan to the west; Iran to the southwest; and China to the northeast. It shares a maritime border with Oman in the Gulf of Oman, and is separated from Tajikistan in the northwest by Afghanistan's narrow Wakhan Corridor.\n\nPakistan is the site of several ancient cultures, including the 8,500-year-old Neolithic site of Mehrgarh in Balochistan, the Indus Valley Civilisation of the Bronze Age, and the ancient Gandhara civilisation. The regions that compose the modern state of Pakistan were the realm of multiple empires and dynasties, including the Achaemenid, the Maurya, the Kushan, the Gupta; the Umayyad Caliphate in its southern regions, the Hindu Shahis, the Ghaznavids, the Delhi Sultanate, the Samma, the Shah Miris, the Mughals, and finally, the British Raj from 1858 to 1947."
     },
     {
       "id": "02-26-2021-ea724ad1",
@@ -154,7 +156,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "The Zamfara kidnapping (or Jangebe kidnapping) was the abduction of 279 female students aged between 10 and 17 during a raid by armed bandits on 26 February 2021. The kidnapping occurred at the Government Girls Science Secondary School, a boarding school in Jangebe, in Zamfara State, Nigeria. All hostages were released by the bandits on 2 March 2021, though claims vary as to the negotiation methods used by the Nigerian government in order to facilitate their release.\n\nThe incident was Nigeria's second school kidnapping in February 2021 and the third within three months, claiming 633 victims in total. The incident took place nine days after the Kagara kidnapping, when at least 42 hostages were taken from a school in Niger State. In December 2020, kidnappers abducted 344 schoolboys in Katsina State."
     },
     {
       "id": "02-26-2019-5c5f1b29",
@@ -170,7 +174,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Indian Air Force (IAF) (ISO: Bhāratīya Vāyu Senā) is the air arm of the Indian Armed Forces. Its primary mission is to secure Indian airspace and to conduct aerial warfare during armed conflicts. It was officially established on 8 October 1932 as an auxiliary air force of British India which honoured India's aviation service during World War II.\n\nSince 1950, the IAF has been involved in four wars with neighbouring Pakistan. Other major operations undertaken by the IAF include Operation Vijay, Operation Meghdoot, Operation Cactus and Operation Poomalai. The IAF's mission expands beyond engagement with hostile forces, with the IAF participating in United Nations peacekeeping missions.\n\nThe President of India holds the rank of Supreme Commander of the IAF. As of 1 January 2025, 135,000 personnel are in service with the Indian Air Force. The Chief of the Air Staff, an Air chief marshal, is a four-star officer and is responsible for the bulk of operational command of the Air Force. There is never more than one serving ACM at any given time in the IAF. The rank of Marshal of the Air Force has been conferred by the President of India on one occasion in history, to Arjan Singh. On 26 January 2002, Singh became the first and so far, only five-star rank officer of the IAF."
     },
     {
       "id": "02-26-2016-33a8ce20",
@@ -186,7 +192,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Donald Ross Getty (August 30, 1933 – February 26, 2016) was a Canadian athlete, businessman, and politician who served as the 11th premier of Alberta between 1985 and 1992.\n\nBefore entering politics, Getty had been a quarterback for the Edmonton Eskimos of the Canadian Football League. He passed for more than eight thousand yards over his ten-year career. A member of the Progressive Conservatives, he served as Energy Minister and Federal and Intergovernmental Affairs Minister in the government of Peter Lougheed before leaving politics for the private sector in 1979. He returned to politics six years later to enter the Progressive Conservative leadership contest resulting from Lougheed's retirement. He defeated two other candidates, and became Premier November 1, 1985.\n\nAs Premier, Getty was faced with an economic slowdown and falling energy prices, which hit Alberta's petroleum-dominated economy hard. Faced with mounting government deficits and increasing unemployment, he cut social spending and intervened with government money to prevent businesses from failing. Several of these interventions backfired in high-profile fashion, failing at their intended objective and costing scarce public funds as well."
     },
     {
       "id": "02-26-2015-650c38f7",
@@ -207,7 +215,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Theodore Martin Hesburgh, C.S.C. (May 25, 1917 – February 26, 2015) was an American Catholic priest and academic who was a member of the Congregation of Holy Cross. He served as president of the University of Notre Dame for 35 years from 1952 to 1987, along with numerous appointed positions in the U.S. government, including as chairman of the United States Commission on Civil Rights.\n\nIn addition to his career as an educator and author, Hesburgh was a public servant and social activist involved in numerous American civic and government initiatives, commissions, international humanitarian projects, and papal assignments. He received numerous honors and awards for his service, most notably the United States's Presidential Medal of Freedom (1964) and Congressional Gold Medal (2000). As of 2026, he holds the world's record for the individual with the most honorary degrees with 150.\n\nHesburgh is credited with bringing Notre Dame, long known for its football program, to the forefront of American Catholic universities and its transition to a nationally respected institution of higher education. He supervised the university's dramatic growth, as well as the successful transfer of its ownership from Holy Cross priests to the Notre Dame board of trustees in 1967. In 1972, during his tenure as president, the university also became a coeducational institution."
     },
     {
       "id": "02-26-2015-30d90a2b",
@@ -228,7 +238,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Thomas A. Schweich (October 2, 1960 – February 26, 2015) was an American politician, diplomat, attorney, and author. A member of the Republican Party, Schweich served as State Auditor of Missouri from 2011 until his death in 2015.\n\nPrior to being elected State Auditor, he served as the U.S. Coordinator for Counternarcotics and Justice Reform in Afghanistan. While in that position, he was given the rank of Ambassador by U.S. President George W. Bush.\n\nIn the 2010 election, Schweich was elected State Auditor, defeating Democratic incumbent Susan Montee. He was reelected in 2014 without major-party opposition. In 2015, Schweich announced he would run for Governor of Missouri in the 2016 election. On February 26, 2015, he committed suicide with a firearm."
     },
     {
       "id": "02-26-2014-12df4950",
@@ -248,7 +260,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Ming Pao (Chinese: 明報) is a Chinese-language newspaper published by Media Chinese International in Hong Kong. In a 2022 survey from the Chinese University of Hong Kong sampling 994 local households, Ming Pao was listed as the second most credible paid newspaper in Hong Kong.\n\nIn the 1990s, Ming Pao established four overseas branches in North America; each provides independent reporting on local news and collects local advertisements. The last of these branches, the Canadian editions serving the Vancouver and Toronto areas, ended their operations in January 2026."
     },
     {
       "id": "02-26-2014-7d70025f",
@@ -264,7 +278,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Sorel Etrog, (August 29, 1933 – February 26, 2014) was a Romanian-born Israeli-Canadian artist, writer, and primarily, a sculptor. He specialized in modern art works and contemporary sculpture. Etrog's works explore his first-hand experience of the Second World War, the renewal of sculptural traditions in modern art, such as the use of bronze as a medium, and the opposition between the mechanical and the organic. One of Canada's leading artists in the 1960s, Etrog contributed to the country's growing interest in sculpture."
     },
     {
       "id": "02-26-2013-2c149dbb",
@@ -285,7 +301,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "On 26 February 2013, a hot air balloon crashed near Luxor, Egypt, killing 19 out of the 21 people on board. A fire developed in the basket due to a leak in the balloon's gas fuel system, causing the balloon to deflate mid-air and crash to the ground.\n\nIt was the deadliest ballooning accident in history and the deadliest aerostat disaster since the Hindenburg disaster in 1937, which killed 36 people."
     },
     {
       "id": "02-26-2012-00df7cdf",
@@ -301,7 +319,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "The Burlington VIA train derailment was a derailment that occurred on February 26, 2012, in the Aldershot neighbourhood of Burlington, Ontario, Canada, resulting in deaths of the 3 engineers in the locomotive and 46 injuries. There were 75 passengers and four crew members on board at the time of the accident. The derailment occurred in an industrial area east of Aldershot GO Station. The official report into the accident was released on June 10, 2013, by the Transportation Safety Board of Canada (TSB) indicating that the crew misinterpreted the signal causing them to believe that they were authorized to proceed at track speed, when in fact they were authorized only for slow speed—a maximum of 15 mph (24 km/h)—in order to switch tracks."
     },
     {
       "id": "02-26-2012-60e6aac8",
@@ -317,7 +337,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Trayvon Benjamin Martin (February 5, 1995 – February 26, 2012) was an African American from Miami Gardens, Florida, who was fatally shot in Sanford, Florida, by George Zimmerman, a 28-year-old Hispanic-American. Martin had accompanied his father to visit his father's fiancée at her townhouse at The Retreat at Twin Lakes in Sanford. On the evening of February 26, 2012, Martin was walking back to the fiancée's house from a nearby convenience store. Zimmerman, a member of the community watch, saw Martin and reported him to the Sanford Police as suspicious. Several minutes later, an altercation occurred and Zimmerman fatally shot Martin in the chest.\n\nZimmerman was injured during the altercation with Martin. He said he shot Martin in self-defense, and was not charged at the time. The police said there was no evidence to refute his claim of self-defense, and Florida's stand-your-ground law prohibited them from arresting or charging him. After national media focused on the incident, Zimmerman was eventually charged and tried, but a jury acquitted him of second-degree murder and manslaughter in July 2013.\n\nFollowing Martin's death, rallies, marches, and protests were held across the United States. In March 2012, hundreds of students at his high school held a walkout in support of him."
     },
     {
       "id": "02-26-2010-0a28bad2",
@@ -333,7 +355,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Jun Seba (Japanese: 瀬葉 淳, Hepburn: Seba Jun; February 7, 1974 – February 26, 2010), born Jun Yamada (山田 淳), better known by his stage name Nujabes (; ヌジャベス, Nujabesu [nɯ. (d)ʑaꜜbe.sɯ]), was a Japanese music producer best known for his atmospheric instrumental mixes sampling from hip-hop, soul, and jazz, as well as incorporating elements of trip hop, breakbeat, downtempo, and ambient music.\n\nSeba released two studio albums during his lifetime: Metaphorical Music (2003) and Modal Soul (2005), while the album Spiritual State was released posthumously in 2011. He was the founder of the independent label Hydeout Productions and released two collection compilations: Hydeout Productions 1st Collection (2003) and 2nd Collection (2007). Additionally, Seba collaborated on the soundtrack for Shinichirō Watanabe's anime series Samurai Champloo (Music Record: Departure and Impression) in 2004.\n\nSeba was an intensely private person and was a reluctant public figure throughout his career, who wanted the focus to be on his music and not on himself. He avoided interviews, promotional activities and so few were his photos that many fans were not even sure what he looked like. In 2010, Seba died in a traffic collision at the age of 36. Although relatively underground during his lifetime, Seba has since achieved posthumous acclaim and been referred as the \"godfather\" of lo-fi hip hop."
     },
     {
       "id": "02-26-2009-3b53472d",
@@ -354,7 +378,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "John Graham Kerr (July 17, 1932 – February 26, 2009), also known as Red Kerr, was an American basketball player, coach, executive and broadcaster who devoted six decades to the sport at all levels. In 2009, he was honored with the Naismith Memorial Basketball Hall of Fame's John W. Bunn Lifetime Achievement Award for his contributions to basketball.\n\nThe affable 6 ft 9 in (2.06 m), 230-pound (104.3 kg) center starred for the University of Illinois (1951–1954) before he became a three-time All-Star and one-time league champion in the NBA (1954–66), primarily as a member of the Syracuse Nationals.\n\nKerr was the first of the NBA iron men in the early years of the league. From 1954 to 1965, he played in 917 consecutive games, including 844 in the regular season, a record that stood for 17 years. He averaged 13.8 points, 11.2 rebounds and 2.2 assists in 905 games over 12 seasons, all except one with the Nationals (later the Philadelphia 76ers). More workmanlike than spectacular, Kerr averaged in double figures in points and rebounds in seven consecutive seasons (1956–64), when he earned the reputation as one of the best all-around big men in the league."
     },
     {
       "id": "02-26-2008-2e0de9eb",
@@ -375,7 +401,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Korean War (25 June 1950 – 27 July 1953) was an armed conflict fought on the Korean Peninsula between North Korea (Democratic People's Republic of Korea; DPRK) and South Korea (Republic of Korea; ROK) and their allies. North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command (UNC).\n\nAfter the end of World War II in 1945, Korea, which had been a Japanese colony for 35 years, was divided by the Soviet Union and the United States into two occupation zones at the 38th parallel, with plans for a future independent state. The zones formed their own governments in 1948 due to political disagreements. North Korea was led by Kim Il Sung in Pyongyang, and South Korea by Syngman Rhee in Seoul; both claimed to be the sole legitimate government of all of Korea.\n\nBoth sides engaged in extensive border clashes while Rhee's government suppressed communist uprisings at Jeju and Yeosu-Suncheon. On 25 June 1950, North Korea launched an invasion of South Korea. In the absence of the Soviet Union's representative, the UN Security Council denounced the invasion, calling on member states to help repel the invasion. UN forces under the unified command comprised 21 countries, with the US providing around 90% of military personnel."
     },
     {
       "id": "02-26-2004-f261e4fc",
@@ -396,7 +424,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Boris Trajkovski (GCMG; 25 June 1956 – 26 February 2004) was a Macedonian politician who served as the president of Macedonia from 1999 until his death in 2004 in a plane crash."
     },
     {
       "id": "02-26-2000-955644d5",
@@ -417,7 +447,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "George Levick Street III (July 27, 1913 – February 26, 2000) was a submariner in the United States Navy. He received the Medal of Honor during World War II."
     },
     {
       "id": "02-26-1998-de8ad5e7",
@@ -433,7 +465,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Theodore William Schultz (SHUULTS; 30 April 1902 – 26 February 1998) was an American agricultural economist and chairman of the University of Chicago Department of Economics. Schultz rose to national prominence after winning the 1979 Nobel Memorial Prize in Economic Sciences."
     },
     {
       "id": "02-26-1995-1fe5148f",
@@ -448,7 +482,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Barings Bank was a British merchant bank based in London. It was one of England's oldest merchant banks after Berenberg Bank, Barings' close collaborator and German representative. It was founded in 1762 by Francis Baring, a British-born member of the German–British Baring family of merchants and bankers.\n\nIn 1802, Barings and Hope & Co. were called on to facilitate the largest land purchase in history: the Louisiana Purchase, which doubled the size of the United States. It is regarded as \"one of the most historically significant trades of all time\". Barings also helped to finance the United States government during the War of 1812. By 1818, Barings was called \"the sixth great European power\", after England, France, Prussia, Austria and Russia. Due to a fall-off in business and some poor leadership, Barings ceded dominance in the City of London to the rival firm of N M Rothschild & Sons in the 1820s but remained heavily involved in the slave-powered economy through its investments in cotton and trading in slave-based mortgages.\n\nThe bank collapsed in 1995 after suffering losses of £827 million (£1.7 billion in 2025) resulting from fraudulent investments, primarily in futures contracts, conducted by its employee Nick Leeson working at its office in Singapore."
     },
     {
       "id": "02-26-1995-f4cd3ed3",
@@ -464,7 +500,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "Barings Bank was a British merchant bank based in London. It was one of England's oldest merchant banks after Berenberg Bank, Barings' close collaborator and German representative. It was founded in 1762 by Francis Baring, a British-born member of the German–British Baring family of merchants and bankers.\n\nIn 1802, Barings and Hope & Co. were called on to facilitate the largest land purchase in history: the Louisiana Purchase, which doubled the size of the United States. It is regarded as \"one of the most historically significant trades of all time\". Barings also helped to finance the United States government during the War of 1812. By 1818, Barings was called \"the sixth great European power\", after England, France, Prussia, Austria and Russia. Due to a fall-off in business and some poor leadership, Barings ceded dominance in the City of London to the rival firm of N M Rothschild & Sons in the 1820s but remained heavily involved in the slave-powered economy through its investments in cotton and trading in slave-based mortgages.\n\nThe bank collapsed in 1995 after suffering losses of £827 million (£1.7 billion in 2025) resulting from fraudulent investments, primarily in futures contracts, conducted by its employee Nick Leeson working at its office in Singapore."
     },
     {
       "id": "02-26-1993-08101999",
@@ -485,7 +523,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "On February 26, 1993, Ramzi Yousef and associates carried out a van bomb terrorist attack below the North Tower of the World Trade Center in New York City. The approximately 1,500-pound (680 kg) urea nitrate–hydrogen gas enhanced device was intended to make the North Tower collapse onto the South Tower, taking down both skyscrapers and killing tens of thousands of people. While it failed to do so, it was successful in killing six people, including a pregnant mother, and caused over a thousand injuries. About 50,000 people were evacuated from the buildings that day.\n\nThe attack was planned by a group of terrorists including Yousef, Ahmed Ajaj, Mahmud Abouhalima, Mohammed A. Salameh, Eyad Ismoil, Nidal Ayyad, and Abdul Rahman Yasin. In March 1994, four men were convicted of carrying out the bombing: Ajaj, Abouhalima, Ayyad, and Salameh. The charges included conspiracy, explosive destruction of property, and interstate transportation of explosives. In November 1997, two more were convicted: Ramzi Yousef, the organizer behind the bombings, and Eyad Ismoil, who drove the van carrying the bomb.\n\nEmad Salem, an FBI informant and a key witness in the trial of Yousef, stated that the bomb was built under supervision from the FBI. During his time as an informant, Salem recorded hours of telephone conversations with his FBI handlers."
     },
     {
       "id": "02-26-1992-41d47dd1",
@@ -506,7 +546,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "The First Nagorno-Karabakh War was an ethnic and territorial conflict that took place from February 1988 to May 1994 in the enclave of Nagorno-Karabakh in southwestern Azerbaijan between the majority ethnic Armenians of Nagorno-Karabakh backed by Armenia, and the Republic of Azerbaijan with support from Turkey. As the war progressed, Armenia and Azerbaijan, both former Soviet republics, entangled themselves in protracted, undeclared mountain warfare in the mountainous heights of Karabakh as Azerbaijan attempted to curb the Karabakh Movement.\n\nThe enclave's parliament had voted in favor of uniting with Armenia and a referendum, boycotted by the Azerbaijani population of Nagorno-Karabakh, was held, in which a 99.89% voted in favor of independence with an 82.2% turnout. The demand to unify with Armenia began in a relatively peaceful manner in 1988; in the following months, as the Soviet Union disintegrated, it gradually grew into an increasingly violent conflict between Armenians and Azerbaijanis, resulting in ethnic cleansing, including the Sumgait (1988) and Baku (1990) pogroms directed against Armenians, and the Gugark pogrom (1988) and Khojaly Massacre (1992) directed against Azerbaijanis."
     },
     {
       "id": "02-26-1987-64deb157",
@@ -527,7 +569,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Iran–Contra affair or Iran–Contra scandal (Persian: ماجرای ایران-کنترا), also referred to as the Iran Initiative or Contragate, was a political scandal in the United States that centered on arms trafficking to Iran between 1981 and 1986, facilitated by senior officials of the Reagan administration. The administration hoped to use the proceeds of the arms sale to fund the Contras, an anti-Sandinista rebel group in Nicaragua. Under the Boland Amendments, a series of laws passed by Congress and signed by Ronald Reagan, further funding of the Contras by legislative appropriations was prohibited by Congress, but the Reagan administration continued funding them secretly using non-appropriated funds.\n\nThe administration's justification for the arms shipments was that they were part of an attempt to free seven U.S. hostages being held in Lebanon by Hezbollah, an Islamist paramilitary group connected to Iran's Islamic Revolutionary Guard Corps. The idea to exchange arms for hostages was proposed by Manucher Ghorbanifar, an expatriate Iranian arms dealer. Some within the Reagan administration hoped the sales would influence Iran to get Hezbollah to release the hostages.\n\nAfter the Lebanese Magazine Ash-Shiraa reported on the weapon dealings in November 1986, it broke international news, prompting Reagan to appear on national television."
     },
     {
       "id": "02-26-1985-0918937b",
@@ -548,7 +592,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Tjalling Charles Koopmans (August 28, 1910 – February 26, 1985) was a Dutch-American mathematician and economist. He was the joint winner with Leonid Kantorovich of the 1975 Nobel Memorial Prize in Economic Sciences for his work on the theory of the optimum allocation of resources. Koopmans showed that on the basis of certain efficiency criteria, it is possible to make important deductions concerning optimum price systems."
     },
     {
       "id": "02-26-1980-72e26fac",
@@ -569,7 +615,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 49,
+      "extract": "Foreign relations between Egypt and Israel, which dated back to the 1948 Arab–Israeli War culminated in the Yom Kippur War in 1973, and was followed by the 1979 Egypt–Israel peace treaty a year after the Camp David Accords, mediated by U.S. president Jimmy Carter. Full diplomatic relations were established on January 26, 1980, and the formal exchange of ambassadors took place one month later, on February 26, 1980, with Eliyahu Ben-Elissar serving as the first Israeli Ambassador to Egypt, and Saad Mortada as the first Egyptian Ambassador to Israel. Egypt has an embassy in Tel Aviv and a consulate in Eilat. Israel has an embassy in Cairo and a consulate in Alexandria. Their shared border has two official crossings, one at Taba and one at Nitzana. The crossing at Nitzana is for commercial and tourist traffic only. The two countries' borders also meet at the shoreline of the Gulf of Aqaba in the Red Sea.\n\nPeace between Egypt and Israel has lasted for more than forty years and Egypt has become an important strategic partner of Israel. In January 2011, Binyamin Ben-Eliezer, a former defense minister known for his close ties to Egyptian officials, stated that \"Egypt is not only our closest friend in the region, the co-operation between us goes beyond the strategic.\""
     },
     {
       "id": "02-26-1979-293a8de3",
@@ -590,7 +638,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "The Superliner is a type of bilevel intercity railroad passenger car used by Amtrak, the national rail passenger carrier in the United States. Amtrak commissioned the cars to replace older single-level cars on its long-distance trains in the Western United States. The design was based on the Budd Hi-Level cars used by the Santa Fe Railway on its El Capitan trains. Pullman-Standard built 284 cars, known as Superliner I, from 1975 to 1981; Bombardier Transportation built 195, known as Superliner II, from 1991 to 1996. The Superliner I cars were the last passenger cars built by Pullman.\n\nCar types include coaches, dining cars, lounges, and sleeping cars. Most passenger spaces are on the upper level, which has windows on both sides. The Sightseer Lounge observation cars have distinctive floor-to-ceiling windows on the upper level. Boarding is on the lower level; passengers climb up a center stairwell to reach the upper level.\n\nThe first Superliner I cars entered service in February 1979, with deliveries continuing through 1981. Amtrak assigned the cars to both long-distance and short-distance trains in the Western United States. The first permanent assignment, in October 1979, was to the Chicago–Seattle Empire Builder."
     },
     {
       "id": "02-26-1971-f9e37dff",
@@ -611,7 +661,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The secretary-general of the United Nations (UNSG or UNSECGEN) is the de facto head of the United Nations who oversees the United Nations Secretariat, one of the six principal organs of the United Nations, which also represents all 193 nations on the global stage. While the president of the Security Council chairs its meeting, the secretary-general acts as the Security Council's executive officer who oversees the implementation of its decisions and mandates.\n\nThe role of the secretary-general and of the secretariat is laid out by Chapter XV (Articles 97 to 101) of the United Nations Charter. However, the office's qualifications, selection process and tenure are open to interpretation; they have been established by custom."
     },
     {
       "id": "02-26-1970-e8f39fe4",
@@ -632,7 +684,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Mark James Harper, Baron Harper (born 26 February 1970) is a British politician who served in the Cabinet as Chief Whip from 2015 to 2016 and as Secretary of State for Transport from 2022 to 2024. A member of the Conservative Party, he served as the Member of Parliament (MP) for Forest of Dean in Gloucestershire from 2005 until his defeat in 2024.\n\nHarper was born in Swindon and studied philosophy, politics and economics at Brasenose College, Oxford. He was a chartered accountant before his election to Parliament. Under the coalition government of David Cameron he served as Parliamentary Secretary for Political and Constitutional Reform before being promoted to Minister of State for Immigration in the 2012 reshuffle. During his tenure at the Home Office, he devised a controversial campaign in which advertising vans told illegal migrants to \"go home\". He resigned as Immigration Minister in February 2014, but quickly returned to government as Minister of State for Disabled People in the July 2014 reshuffle.\n\nHarper was promoted to Cameron's cabinet as Chief Whip following the 2015 general election; he served in the role for a year before being sacked by incoming Prime Minister Theresa May in 2016. Harper was a candidate for leader of the Conservative Party in the 2019 leadership contest, finishing ninth out of 10 candidates with 10 votes."
     },
     {
       "id": "02-26-1969-1e346aa1",
@@ -653,7 +707,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Levi Eshkol (‎ 25 October 1895 – 26 February 1969), born Levi Yitzhak Shkolnik (Hebrew: לֵוִי יִצְחָק שְׁקוֹלְנִיק), was the prime minister of Israel from 1963 until his death from a heart attack in 1969. A founder of the Israeli Labor Party, he served in numerous senior roles, including Minister of Defense (1963–1967) and Minister of Finance (1952–1963).\n\nEshkol was first appointed as prime minister following the resignation of David Ben-Gurion. He then led the party in the elections to the Sixth Knesset (1965) and won, remaining in office for six consecutive years. Shortly after taking office, Eshkol made several significant changes, among them the annulment of military rule over Israeli Arabs and a successful journey to the United States, being the first Israeli leader to be formally invited to the White House. His relations with American President Lyndon B. Johnson greatly affected Israel–United States relations and later on the Six-Day War.\n\nEshkol was active in the Zionist movement from a young age, immigrating to Ottoman Palestine in 1914 and working in agriculture. He was among the founders of the major institutions of the Yishuv, most importantly the Histadrut and Haganah. Eshkol was treasurer of Hapoel Hatzair political party and treasurer of the Agricultural Center."
     },
     {
       "id": "02-26-1966-56b01cc5",
@@ -674,7 +730,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "The Apollo program, also known as Project Apollo, was a United States human spaceflight program led by NASA that landed the first humans on the Moon in 1969. Conceived in 1960 during the presidency of Dwight D. Eisenhower, alongside Project Mercury, the program was carried out following Project Gemini. It was later dedicated to achieving President John F. Kennedy's national goal, announced in his address to the U.S. Congress on May 25, 1961, of \"landing a man on the Moon and returning him safely to the Earth\" before the end of the decade.\n\nKennedy's goal was accomplished on the Apollo 11 mission, when astronauts Neil Armstrong and Buzz Aldrin landed their Apollo Lunar Module (LM) on July 20, 1969, and walked on the lunar surface, while Michael Collins remained in lunar orbit in the command and service module (CSM), and all three landed safely on Earth in the Pacific Ocean on July 24. Approximately 650 million people worldwide watched this first landing on television. Five subsequent Apollo missions also landed astronauts on the Moon, the last, Apollo 17, in December 1972. In these six spaceflights, twelve people walked on the Moon.\n\nApollo ran from 1961 to 1972, with the first crewed flight in 1968. It encountered a major setback in 1967 when the Apollo 1 cabin fire killed the entire crew during a ground test."
     },
     {
       "id": "02-26-1960-4a3e22aa",
@@ -695,7 +753,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Kyiv, also spelt Kiev, is the capital and most populous city of Ukraine. Located in the north-central part of the country, it straddles both banks of the Dnieper River. As of January 2022, the population of Kyiv was 2,952,301, making it the seventh-most populous city in Europe. Kyiv is an important industrial, scientific, educational, and cultural center. It is home to high-tech industries, higher education institutions, and historical landmarks. The city has an extensive public transport system, which includes the Kyiv Metro.\n\nThe city's name is said to derive from the name of Kyi, one of its four legendary founders. One of the oldest cities in Eastern Europe, during its history, it has passed through several stages of prominence and obscurity. It probably existed as a commercial center as early as the 5th century. A Slavic settlement on the great trade route between Scandinavia and Constantinople, it was a tributary of the Khazars, until its capture by the Varangians (Vikings) in the mid-9th century. Under Varangian rule, the city became a capital of Kievan Rus', the first East Slavic state. During the Siege of Kiev (1240), Kyiv was left in ruins; it lost most of its influence for the centuries to come.\n\nKyiv grew into a centre of Eastern Orthodox learning during the 16th century."
     },
     {
       "id": "02-26-1960-8f29c763",
@@ -716,7 +776,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Alitalia - Società Aerea Italiana S.p.A., operating as Alitalia, was an Italian airline which was once the flag carrier and largest airline of Italy. The company had its head office in Fiumicino, in the Metropolitan City of Rome Capital. The airline was owned by the Government of Italy as a nationalized business from its founding in 1946 until it was privatized in 2009. However, it struggled with profitability whilst operating as a private company, including failed negotiations to sell to other private parties. The airline entered extraordinary administration in 2017 following many years of financial losses. The Italian government eventually took back ownership of the airline in March 2020.\n\nThe airline operated a fleet of Airbus A319-100, Airbus A320-200, Airbus A321-100, Airbus A330-200, and Boeing 777-200ER aircraft to over 34 scheduled domestic, European and intercontinental destinations. The airline operated from its main hub at Leonardo da Vinci–Fiumicino Airport in Rome. The airline was a full member of the SkyTeam alliance, and it had codeshare agreements with 42 airlines. In 2018, the airline was the twelfth-largest airline in Europe.\n\nOn 24 August 2021, Alitalia announced that it would cease operations on 15 October 2021, and that passengers with tickets for later flights could reschedule on an earlier flight or request a refund."
     },
     {
       "id": "02-26-1959-1dc293a7",
@@ -737,7 +799,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Ahmet Davutoğlu (born 26 February 1959) is a Turkish academic, politician and former diplomat who served as the 26th Prime Minister of Turkey and Leader of the Justice and Development Party (AKP) from 2014 to 2016. He previously served as Minister of Foreign Affairs from 2009 to 2014 and chief advisor to Prime Minister Recep Tayyip Erdoğan from 2003 to 2009. He was elected as an AKP Member of Parliament for Konya in the 2011 general election and was reelected as an MP in both the June and November 2015 general elections. He resigned as prime minister on 22 May 2016.\n\nFollowing the election of serving prime minister and AKP Leader Recep Tayyip Erdoğan as the 12th President of Turkey, Davutoğlu was announced by the AKP Central Executive Committee as an official candidate for the party leadership. He was unanimously elected as leader during the first AKP extraordinary congress and consequently succeeded Erdoğan as prime minister, forming the 62nd Government of the Turkish Republic. His cabinet was dominated by Erdoğan's close allies such as Yalçın Akdoğan; this led to speculation that he would take a docile approach as prime minister while Erdoğan continued to pursue his own political agenda as president. The AKP lost its parliamentary majority in the June 2015 general election, though it remained the largest party."
     },
     {
       "id": "02-26-1957-113920d3",
@@ -758,7 +822,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "David Muldrow Beasley (born February 26, 1957) is an American politician, law professor, and the former executive director of the United Nations World Food Programme. A former member of the Republican Party, he served one term as the 113th governor of South Carolina from 1995 until 1999 before losing reelection to Democrat Jim Hodges. He also served as a state representative from 1981 until 1995."
     },
     {
       "id": "02-26-1955-f582eab5",
@@ -779,7 +845,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Andreas Maislinger (born 26 February 1955) is an Austrian political scientist and founder and former chairman of the Austrian Service Abroad. He is the founder of the Austrian Holocaust Memorial Award and the Braunau Contemporary History Days. In 2023, he resigned as chairman of the Austrian Service Abroad after several cases of severe misconduct committed by Maislinger came to light."
     },
     {
       "id": "02-26-1952-c29acc32",
@@ -800,7 +868,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Charles Vincent Massey (February 20, 1887 – December 30, 1967) was a Canadian diplomat and statesman who served as the 18th governor general of Canada from 1952 to 1959. Massey was the first governor general of Canada to be born in Canada.\n\nMassey was born into an influential Toronto family and was educated in Ontario and England, obtaining a degree in history and befriending future prime minister William Lyon Mackenzie King while studying at the University of Oxford. He was commissioned into the military in 1917 for the remainder of the First World War and, after a brief stint in the Canadian Cabinet, began his diplomatic career, serving in envoys to the United States and United Kingdom. Upon his return to Canada in 1946, Massey headed a royal commission on the arts between 1949 and 1951, which resulted in the Massey Report and subsequently the establishment of the National Library of Canada and the Canada Council of the Arts, among other grant-giving agencies. In 1952 he was appointed Governor General by King George VI on the recommendation of Prime Minister Louis St. Laurent, to replace the Viscount Alexander of Tunis as viceroy, and he occupied the post until succeeded by Georges Vanier in 1959.\n\nOn September 16, 1925, Massey was sworn into the King's Privy Council for Canada, giving him the accordant style of The Honourable."
     },
     {
       "id": "02-26-1952-fb3b7eff",
@@ -821,7 +891,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Theodoros Pangalos (11 January 1878 – 26 February 1952) was a Greek general, politician and dictator, who ruled Greece from 24 June 1925 to 22 August 1926. A distinguished staff officer and an ardent Venizelist and anti-royalist, Pangalos participated in the Goudi coup in 1909, served with distinction in the Balkan Wars, Macedonian front of World War I, and the Greco-Turkish War (1919–1922), and played a leading role in the September 1922 revolt that deposed King Constantine I and in the establishment of the Second Hellenic Republic. In June 1925, Pangalos staged a bloodless coup d'État, and his assumption of power was recognised by the National Assembly, which named him prime minister. As a \"constitutional dictator\", he ruled the country until his overthrow in August 1926. From April 1926 until his deposition, he had also occupied the office of President of the Republic.\n\nIn his capacity as dictator, his government purged and imprisoned prominent Venizelist, anti-Venizelist and communist politicians and figures, imposed economic austerity measures, attempted to devalue the drachma by half and invested in agricultural projects. Individual freedoms were significantly abridged, the Hellenic Parliament was dissolved in September of 1925, and morality laws were enforced in manners similar to Fascist Italy and the Spanish Directorate."
     },
     {
       "id": "02-26-1951-dbbd8801",
@@ -842,7 +914,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Wayne Keith Goss (26 February 1951 – 10 November 2014) was Premier of Queensland from 7 December 1989 until 19 February 1996, becoming the first Labor Premier of the state in over 32 years. Prior to entering politics, Goss was a solicitor, and after leaving politics he served as chairman of the Queensland Art Gallery and chairman of Deloitte Australia."
     },
     {
       "id": "02-26-1950-1b9dcf92",
@@ -863,7 +937,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Helen Elizabeth Clark (born 26 February 1950) is a New Zealand politician who served as the 37th prime minister of New Zealand from 1999 to 2008 and was the administrator of the United Nations Development Programme from 2009 to 2017. She was New Zealand's fifth-longest-serving prime minister, and the second woman to hold that office.\n\nClark was brought up on a farm outside Hamilton. She entered the University of Auckland in 1968 to study politics and became active in the New Zealand Labour Party. After graduating she lectured in political studies at the university. Clark entered local politics in 1974 in Auckland but was not elected to any position. Following one unsuccessful attempt, she was elected to Parliament in 1981 as the member for Mount Albert, an electorate she represented until 2009.\n\nClark held numerous Cabinet positions in the Fourth Labour Government, including minister of housing, minister of health and minister of conservation. She was the 11th deputy prime minister of New Zealand from 1989 to 1990 serving under prime ministers Geoffrey Palmer and Mike Moore. After Labour's narrow defeat in the 1993 election, Clark challenged Moore for leadership of the party and won, becoming the leader of the Opposition. Following the 1999 election, Labour formed a governing coalition, and Clark was sworn in as prime minister on 10 December 1999."
     },
     {
       "id": "02-26-1949-5f1a4bac",
@@ -884,7 +960,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Simon Findlay Crean (26 February 1949 – 25 June 2023) was an Australian politician and trade unionist. He was the leader of the Australian Labor Party (ALP) and leader of the opposition from 2001 to 2003. He represented the seat of Hotham in the House of Representatives from 1990 to 2013 and was a cabinet minister in the Hawke, Keating, Rudd and Gillard governments.\n\nCrean was born in Melbourne, the son of Frank Crean who was deputy prime minister under Gough Whitlam. He studied law and economics at Monash University and was involved in the trade union movement from a young age, becoming general secretary of the Storemen and Packers' Union in 1979. He was elected vice-president of the Australian Council of Trade Unions (ACTU) in 1981 and president in 1985. Crean stood down from this role upon his election to parliament at the 1990 federal election, and was immediately appointed Minister for Science and Technology in the Hawke government. He held several other ministerial posts until Labor's defeat at the 1996 election.\n\nFollowing Labor's 1998 election defeat, Crean was elected deputy leader of the ALP under Kim Beazley, replacing Gareth Evans. He was elected unopposed to succeed Beazley as party leader following further defeat at the 2001 election, becoming leader of the opposition. In 2003, he led Labor's opposition to the invasion of Iraq."
     },
     {
       "id": "02-26-1947-f682fafc",
@@ -900,7 +978,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Heinrich Häberlin (6 September 1868 – 26 February 1947) was a Swiss politician, judge and member of the Swiss Federal Council (1920–1934).\n\nFrom 1904 he was a member of the Swiss Council of States, from 1905 member of the Grand Council of Thurgau. For four years he presided over the FDP in the Swiss Federal Assembly. On 12 February 1920, he was elected to the Federal Council and was in charge of the Justice and Police Department from which he resigned on 30 April 1934. Twice, in 1926 and 1931, he was elected President of the Federal Council, making him the highest ranking representative of the Swiss Confederation."
     },
     {
       "id": "02-26-1946-932534ff",
@@ -921,7 +1001,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Ahmed Hassan Zewail (February 26, 1946 – August 2, 2016) was an Egyptian-American chemist, known as the \"Father of Femtochemistry\". He was awarded the 1999 Nobel Prize in Chemistry for his work on femtochemistry and became the first Egyptian and Arab to win a Nobel Prize in a scientific field, and the first African to win a Nobel Prize in Chemistry. He was a professor of chemistry and physics at the California Institute of Technology (Caltech), where he was the first Caltech faculty member to be named the Linus Pauling Chair of Chemical Physics and was the director of the Physical Biology Center for Ultrafast Science and Technology."
     },
     {
       "id": "02-26-1945-bf39b123",
@@ -942,7 +1024,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "02-26-1945-2edfb172",
@@ -963,7 +1047,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "Vitéz Baron Sándor Szurmay de Uzsok (19 December 1860 – 26 February 1945) was a Hungarian military officer and politician, who served as Minister of Defence for the Hungarian portion of the Dual Monarchy of Austria-Hungary between 1917 and 1918."
     },
     {
       "id": "02-26-1944-11a6ff6f",
@@ -984,7 +1070,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Ronald Steven Lauder (born February 26, 1944) is an American businessman. He is the sole heir to The Estée Lauder Companies, founded by his parents Estée Lauder and Joseph Lauder in 1946, following the death of his brother Leonard Lauder in 2025.\n\nAccording to Forbes, Lauder had a net worth of $4.7 billion as of May 2025 (number 796 on Forbes' list of billionaires). Lauder is a prolific philanthropist, with particular involvement in modern art institutions, conservative and pro–Israel political activism, and Jewish organizations. He has served as the president of the World Jewish Congress since 2007.\n\nLauder ran in the Republican primary for mayor of New York City in 1989."
     },
     {
       "id": "02-26-1936-15f3d9e8",
@@ -1004,7 +1092,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The Imperial Japanese Army (IJA) was the principal ground force of the Empire of Japan from 1871 to 1945. It played a central role in Japan's rapid modernization during the Meiji period. It also fought in numerous conflicts including the First Sino-Japanese War, Russo-Japanese War, World War I, Second Sino-Japanese War, World War II, and became a dominant force in Japanese politics. Initially formed from samurai domain armies that overthrew the Tokugawa Shogunate, it evolved after the Meiji Restoration into a powerful modern military influenced by French and German models, supported by its own air arm, the Imperial Japanese Army Air Service.\n\nThe IJA was responsible for several successful overseas military campaigns that resulted in the imperialist expansion of the Japanese Empire, including the First Sino-Japanese War, the invasion of Taiwan, the Russo-Japanese War, the seizure of German territories in Asia in World War I and the invasion of Manchuria. By the 1930s, the Army and Navy had largely subordinated the civilian government and controlled Japan. In the Second Sino-Japanese War, the IJA invaded and occupied the most populous parts of China proper, but fought to a stalemate as its lines of communication stretched deep into the Chinese interior."
     },
     {
       "id": "02-26-1936-10a60091",
@@ -1025,7 +1115,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The February 26 incident (Japanese: 二・二六事件, Hepburn: Ni Ni-Roku Jiken), also known as the 2–26 incident, was an attempted coup d'état in the Empire of Japan on 26 February 1936. It was organized by a group of young Imperial Japanese Army (IJA) officers with the goal of purging the government and military leadership of their factional rivals and ideological opponents.\n\nAlthough the rebels succeeded in assassinating several leading officials (including two former prime ministers) and in occupying the government center of Tokyo, they failed to assassinate Prime Minister Okada Keisuke or secure control of the Imperial Palace. Their supporters in the army made attempts to capitalize on their actions, but divisions within the military, combined with Imperial anger at the coup, meant they were unable to achieve a change of government. Facing overwhelming opposition as the army moved against them, the rebels surrendered on 29 February.\n\nUnlike earlier examples of political violence by young officers, the coup attempt had severe consequences. After a series of closed trials, 19 of the uprising's leaders were executed for mutiny and another 40 were imprisoned."
     },
     {
       "id": "02-26-1935-3ddf440b",
@@ -1046,7 +1138,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Adolf Hitler (20 April 1889 – 30 April 1945) was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945. He rose to power as the leader of the Nazi Party, becoming the chancellor of Germany in 1933 and then taking the title of Führer und Reichskanzler in 1934. Germany's invasion of Poland on 1 September 1939 under his leadership marked the outbreak of the Second World War. Throughout the ensuing conflict, Hitler was closely involved in the direction of German military operations and was central to the perpetration of the genocide of about six million Jews in the Holocaust as well as the deaths of millions of other victims.\n\nHitler was born in Braunau am Inn in Austria-Hungary and moved to Germany in 1913. He was decorated during his service in the German Army in the First World War, receiving the Iron Cross. In 1919, he joined the German Workers' Party (DAP), the precursor of the Nazi Party, and in 1921, was appointed the leader of the Nazi Party. In 1923, he attempted to seize governmental power in a failed coup in Munich and was sentenced to five years in prison, serving just over a year. While there, he dictated the first volume of his autobiography and political manifesto Mein Kampf ('my struggle')."
     },
     {
       "id": "02-26-1935-71d8dca9",
@@ -1067,7 +1161,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Sir Robert Alexander Watson-Watt (13 April 1892 – 5 December 1973) was a Scottish radio engineer and pioneer of radio direction finding and radar technology.\n\nWatson-Watt began his career in radio physics with a job at the Meteorological Office, where he began looking for accurate ways to track thunderstorms using the radio waves given off by lightning. This led to the 1920s development of a system later known as high-frequency direction finding (HFDF or \"huff-duff\"). Although well publicized, the system's enormous military potential was not developed until the late 1930s. Huff-duff allowed operators to determine the location of an enemy radio transmitter in seconds and it became a major part of the network of systems that helped defeat the threat of German U-boats during World War II. It is estimated that huff-duff was used in about a quarter of all attacks on U-boats.\n\nIn 1935, Watson-Watt was asked to comment on reports of a German death ray based on radio. Watt and his assistant Arnold Frederic Wilkins quickly determined it was not possible, but Wilkins suggested using radio signals to locate aircraft at long distances. This led to a February 1935 demonstration of signals from a BBC short-wave transmitter bounced off a Handley Page Heyford aircraft. Watt led the development of a practical version of this device, which entered service in 1938 under the code name Chain Home."
     },
     {
       "id": "02-26-1935-1369848b",
@@ -1087,7 +1183,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Daventry is a market town and civil parish in West Northamptonshire, England, close to Northamptonshire's border with Warwickshire. At the 2021 Census, Daventry had a population of 28,123, making it the sixth-largest town in Northamptonshire."
     },
     {
       "id": "02-26-1934-a389aed0",
@@ -1108,7 +1206,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Mohammed Lakhdar-Hamina (Arabic: محمد الأخضر حمينة; 26 February 1934 – 23 May 2025) was an Algerian film director and screenwriter. He is best known for his 1975 film Chronicle of the Years of Fire, which won the Palme d'Or at the 1975 Cannes Film Festival and became the first Arab and African film to win the award. He is one of the most prominent figures in contemporary Arabic cinema."
     },
     {
       "id": "02-26-1929-f35bdef3",
@@ -1129,7 +1229,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Calvin Coolidge (born John Calvin Coolidge Jr.; KOOL-ij; July 4, 1872 – January 5, 1933) was the 30th president of the United States, serving from 1923 to 1929. A Republican lawyer from Massachusetts, he served from 1921 to 1923 as the 29th vice president, under President Warren G. Harding, and from 1919 to 1921 as the 48th governor of Massachusetts. Coolidge gained a reputation as a small-government conservative, with a taciturn personality and dry sense of humor that earned him the nickname \"Silent Cal\".\n\nCoolidge began his career as a member of the Massachusetts State House. He rose up the ranks of Massachusetts politics and was elected governor in 1918. As governor, Coolidge ran on the record of fiscal conservatism, strong support for women's suffrage, and vague opposition to Prohibition. Despite his tardy response, Coolidge's involvement in the Boston police strike in 1919 thrust him into the national spotlight as a man of decisive action. The following year, the Republican Party nominated Coolidge as the running mate to Senator Warren G. Harding in the 1920 presidential election, which they won in a landslide. Coolidge served as vice president until Harding's death in 1923, after which he assumed the presidency.\n\nDuring his presidency, Coolidge restored public confidence in the White House after the Harding administration's many scandals."
     },
     {
       "id": "02-26-1928-9cfe2578",
@@ -1150,7 +1252,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Ariel \"Arik\" Sharon (Hebrew: אֲרִיאֵל \"אָרִיק\" שָׁרוֹן, [aʁiˈ (ʔ)el ʃaˈʁon] ; 26 February 1928 – 11 January 2014) was an Israeli general and politician who served as the prime minister of Israel from March 2001 until April 2006.\n\nBorn in Kfar Malal in Mandatory Palestine to Jewish immigrants from the Russian Empire, he rose in the ranks of the Israeli Army from its creation in 1948, participating in the 1948 Palestine war as platoon commander of the Alexandroni Brigade and taking part in several battles. Sharon became an instrumental figure in the creation of Unit 101 and the reprisal operations, including the 1953 Qibya massacre, as well as in the 1956 Suez Crisis, the Six-Day War of 1967, the War of Attrition, and the Yom-Kippur War of 1973. Yitzhak Rabin called Sharon \"the greatest field commander in our history\". Upon leaving the military, Sharon entered politics, joining the Likud party, and served in a number of ministerial posts in Likud-led governments from 1977 to 1992 and 1996 to 1999. As Minister of Defense, he directed the 1982 Lebanon War. An official enquiry found that he bore \"personal responsibility for ignoring the danger of bloodshed and revenge\" before the Sabra and Shatila massacre of Palestinian refugees, for which he became known as the \"Butcher of Beirut\" among Arabs. He was subsequently removed as defense minister."
     },
     {
       "id": "02-26-1924-3a66a1b5",
@@ -1171,7 +1275,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Noboru Takeshita (竹下 登, Takeshita Noboru; 26 February 1924 – 19 June 2000) was a Japanese politician who served as prime minister of Japan from 1987 to 1989.\n\nBorn in Shimane Prefecture, Takeshita attended Waseda University and was drafted into the army during the Pacific War. He was first elected to the National Diet in 1958, and served as chief cabinet secretary in 1971–1972 and in 1974, and as finance minister from 1979–1980, 1982–1986, and in 1988, during which he signed the Plaza Accord in 1985. In 1987, Takeshita became head of the Liberal Democratic Party and succeeded Yasuhiro Nakasone as prime minister. He inherited the powerful LDP faction of Kakuei Tanaka, and was dubbed the \"last shadow shogun\" for his behind-the-scenes influence in politics. Takeshita was forced to resign in 1989 after being implicated in the Recruit scandal, but continued to lead the largest LDP faction until his death in 2000. He was the last prime minister to serve during the rule of Emperor Shōwa."
     },
     {
       "id": "02-26-1919-4484ee84",
@@ -1192,7 +1298,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Thomas Woodrow Wilson (December 28, 1856 – February 3, 1924) was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the presidency and legislative branches. As president, Wilson made significant economic reforms and led the United States through World War I. He was the leading architect of the League of Nations, and his stance on foreign policy came to be known as Wilsonian idealism.\n\nBorn in Staunton, Virginia, Wilson grew up in the Southern United States during the American Civil War and Reconstruction era. After earning a PhD in history and political science from Johns Hopkins University, Wilson taught at several colleges prior to being appointed president of Princeton University, where he emerged as a prominent spokesman for progressivism in higher education. Wilson is considered one of the founding fathers of the field of public administration due to his 1887 article \"The Study of Administration\". Wilson served as the governor of New Jersey from 1911 to 1913, during which he broke with party bosses and won the passage of several progressive reforms."
     },
     {
       "id": "02-26-1918-992298a4",
@@ -1213,7 +1321,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Otis Ray Bowen (February 26, 1918 – May 4, 2013) was an American politician and physician who served as the 44th governor of Indiana from 1973 to 1981 and as Secretary of Health and Human Services in the Cabinet of President Ronald Reagan from 1985 to 1989.\n\nBowen began his medical career in 1942. He served in the United States Army medical corps from 1943 to 1946 rising to the rank of captain. After World War II, he set up a medical practice in Bremen, Indiana and later became involved in Republican Party politics, serving as a member of the Indiana House of Representatives from 1956 to 1958 and 1960 to 1972, including as Speaker of the House from 1967 to 1972. Bowen was elected Governor of Indiana in 1972 and re-elected in 1976. He also taught at Indiana University until his appointment as Secretary of Health and Human Services in 1985.\n\nAt the time of his appointment, criticism was rising that the Reagan Administration was not doing enough to respond to AIDS. During his term, Bowen offered explicit warnings about the threats posed by the disease. By 1987, he warned that the threat posed by AIDS could rival deadly health disasters like the Black Death, smallpox, and typhoid if more was not done to combat the threat posed by the disease but the following year he also commented \"we do not expect any explosion into the heterosexual population.\""
     },
     {
       "id": "02-26-1914-03df5a31",
@@ -1234,7 +1344,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "HMHS Britannic was the third and final vessel of the White Star Line's Olympic class of ocean liners and the second White Star ship to bear the name Britannic. She was the younger sister of RMS Olympic and RMS Titanic and was intended to enter service as a transatlantic passenger liner. She operated as a hospital ship from 1915 until her sinking near the Greek island of Kea, in the Aegean Sea in November 1916. At the time Britannic was the largest hospital ship in the world, and the largest vessel built in Ireland.\n\nBritannic was launched on 26 February 1914, months before the start of the First World War. The ship was designed to be the safest of the three ships with design changes made during construction due to lessons learned from the sinking of the Titanic. Britannic was laid up at her builders, Harland & Wolff, in Belfast, for many months before being requisitioned by the British government to be operated as a hospital ship. In 1915 and 1916 she operated between the United Kingdom and the Dardanelles.\n\nOn the morning of 21 November 1916, Britannic struck an Imperial German naval mine near the Greek island of Kea and sank 55 minutes later, killing 30 of 1,066 people on board; the 1,036 survivors were later rescued from the water and from lifeboats."
     },
     {
       "id": "02-26-1909-36ee38ca",
@@ -1250,7 +1362,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Kinemacolor was the first commercially successful colour motion picture process. Used commercially from 1909 to 1915, it was invented by George Albert Smith in 1906. It was a two-colour additive colour process, photographing a black-and-white film behind alternating red/orange and blue/green filters and projecting them through red and green filters. It was demonstrated several times in 1908 and first shown to the public in 1909. From 1909 on, the process was known and trademarked as Kinemacolor and was marketed by Charles Urban's Natural Color Kinematograph Company, which sold Kinemacolor licences around the world."
     },
     {
       "id": "02-26-1903-1dd792b1",
@@ -1265,7 +1379,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Storm Ulysses was an extratropical cyclone that affected the British Isles in 1903. Modern assessments indicate winds gusted in excess of 100 miles per hour (45 m/s). Significant effects were seen in Dublin, Ireland, where up to 25% of houses were damaged and 3,000 trees uprooted. In England the wind derailed a train in Cumbria, injuring 37 people, and damaged Morecambe's West End Pier. A number of ships were wrecked and perhaps 30 lives lost."
     },
     {
       "id": "02-26-1903-6ec4115c",
@@ -1286,7 +1402,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Richard Jordan Gatling (September 12, 1818 – February 26, 1903) was an American inventor. He is best known for having invented the Gatling gun, which is considered to be the first successful machine gun."
     },
     {
       "id": "02-26-1902-9dcd1a58",
@@ -1307,7 +1425,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Jean Marcel Adolphe Bruller (26 February 1902 – 10 June 1991) was a French writer and illustrator who co-founded the publishing company Les Éditions de Minuit with Pierre de Lescure."
     },
     {
       "id": "02-26-1899-d95673f4",
@@ -1323,7 +1443,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Max Petitpierre (26 February 1899 – 25 March 1994) was a Swiss politician, jurist and member of the Swiss Federal Council, heading the Political Department (Ministry of Foreign Affairs) (1945-1961).\n\nHe studied law at the universities of Neuchâtel, Zurich, and Munich. He was elected to the Swiss Federal Council on 14 December 1944 and handed over office on 30 June 1961. He was affiliated to the Free Democratic Party.\n\nHe served as President of the Diplomatic Conference at Geneva of 1949 which adopted the landmark 1949 Geneva Conventions."
     },
     {
       "id": "02-26-1893-3641c79b",
@@ -1344,7 +1466,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Wallace Fard Muhammad or W. D. Fard (reportedly born February 26, c. 1877 – disappeared c. 1934) was a religious leader who was the founder of the Nation of Islam.\n\nFard arrived in Detroit in 1930 with an ambiguous background and several aliases and proselytized syncretic Islamic teachings to the city's black population. His group taught followers to abandon their old \"slave names\" in favor of new names that were bestowed on new members. Fard's movement similarly taught Black pride and Black exceptionalism, saying that the black man is the \"original\" man and teaching that the white race were devils created by a scientist named Yakub via eugenics. The group preached abstinence from drugs, alcohol, pork, and out-of-wedlock sex.\n\nAfter one of Fard's followers performed a human sacrifice (murder of James J. Smith), Fard was briefly arrested, but the police ordered him to depart Detroit and not return. Instead he continued to return to the city, where he was spotted by police. In 1934, after repeated arrests and death threats, Fard left Detroit and ultimately disappeared."
     },
     {
       "id": "02-26-1885-e82a1794",
@@ -1365,7 +1489,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Aleksandras Stulginskis [ɐlʲɛkˈsɐ̂ˑndrɐs stʊlʲˈɡʲɪ̂nʲsʲkʲɪs] (26 February 1885 – 22 September 1969) was the second President of Lithuania (1920–1926). Stulginskis was also acting President of Lithuania for a few hours later in 1926, following a military coup that was led by his predecessor, President Antanas Smetona, and which had brought down Stulginskis's successor, Kazys Grinius. The coup returned Smetona to office after Stulginskis's brief formal assumption of the Presidency.\n\nHe began his theological studies in Kaunas and continued in Innsbruck, Austria. However, he decided not to become a priest and moved to the Institute of Agricultural Sciences in University of Halle. He graduated in 1913 and returned to Lithuania. There, he started to work as a farmer. He published many articles on agronomy in Lithuanian press. In 1918, he started to publish journals Ūkininkas (\"Farmer\") and Ūkininko kalendorius (\"Farmer's Calendar\").\n\nDuring World War I, he moved to Vilnius. He was one of the founders of the Lithuanian Christian Democratic Party and the head of its Central Committee in 1917. He signed the memorandum for the president Woodrow Wilson, addressing the question of the recognition of the Lithuanian statehood by the United States. Contrary to Smetona's views, Stulginskis was oriented towards the Entente. He was one of the co-organizers of the Vilnius Conference."
     },
     {
       "id": "02-26-1883-834652fb",
@@ -1386,7 +1512,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Alexandros Koumoundouros (Greek: Αλέξανδρος Κουμουνδούρος; 4 February 1815 – 26 February 1883) was a Greek politician and founder of the National Party, who served as Prime Minister of Greece ten times, from 1865 to 1867, 1870 to 1871, and from 1875 to 1882. Born in Kampos, on the Messenian side of the Mani Peninsula, he was the son of Spyridon-Galanis Koumoundouros, the bey of the area during the last period of the administration of the region by the Ottoman Empire.\n\nHe was a political personality famous for his work towards national progress, despite him having been in office during a very unsettled period of Greek history, alongside his longtime political rival Charilaos Trikoupis. At the time of his death, he was the country's longest serving prime minister in non-consecutive terms in office."
     },
     {
       "id": "02-26-1877-44f98107",
@@ -1407,7 +1535,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Sir Henry Newman Barwell KCMG (26 February 1877 – 30 September 1959) was the 28th premier of South Australia."
     },
     {
       "id": "02-26-1876-7b9a2c79",
@@ -1428,7 +1558,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "The Empire of Japan (Japanese: 大日本帝󠄁國／大日本帝国, Hepburn: Dai-Nippon Teikoku/Dai-Nihon Teikoku), also known as the Japanese Empire or Imperial Japan, was the period of Japanese history spanning 79 years, starting with the Meiji Restoration on 3 January 1868, and ending with ratification of the Constitution of Japan on 3 May 1947. From August 1910 to September 1945, it included mainland Japan, Okinawa, the Kurils, Karafuto, Korea, and Taiwan. The South Seas Mandate and concessions were de jure not internal parts of the empire but dependent territories. In the closing stages of World War II, with Japan defeated alongside the rest of the Axis powers, the formalized surrender was issued on 2 September 1945, in compliance with the Potsdam Declaration of the Allies, and the empire's territory subsequently shrunk to cover only mainland Japan. However, Okinawa was later returned to Japan in 1972.\n\nUnder the slogans of \"Enrich the Country, Strengthen the Armed Forces\" and \"Promote Industry\" which followed the Boshin War and the restoration of power to the emperor from the shogun, Japan underwent a period of large-scale industrialization and militarization, often regarded as the fastest modernization of any country to date."
     },
     {
       "id": "02-26-1870-2511c468",
@@ -1449,7 +1581,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "The Beach Pneumatic Transit was an early technology demonstrator for underground public transit in New York City. Running on pneumatic power, it was built by Alfred Ely Beach between 1869 and early 1870. The original terminus resided in the basement of the Rogers Peet Building in Lower Manhattan, near the old City Hall station. A one-car shuttle carried riders between the building and a dead end approximately 300 feet (91 m) away. Despite ambitious plans to construct stations along a five-mile route to Central Park, the project never expanded beyond the short demonstration track and closed in 1873."
     },
     {
       "id": "02-26-1866-b3163766",
@@ -1470,7 +1604,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 4,
+      "extract": "Gustave Mathieu (26 February 1866 in Guise-14 January 1947, in the same town) was a French worker and illegalist anarchist. A very militant anarchist and central to the birth of illegalism, he notably associated with Placide Schouppe, one of the first illegalists. Mathieu was also one of the most wanted people in France at the start of the Ère des attentats (1892-1894), being accused of being one of Ravachol's main accomplices for the Saint-Germain and the Clichy bombings.\n\nBorn into a working-class family in Guise, Aisne, he joined the anarchist movement in France at least from his twenties. He organized various anarchist initiatives in Guise, was arrested, and dragged in chains for 25km during an arrest for putting up anarchist posters. He also began to be suspected of being linked to the Intransigents of London and Paris, a group of anarchists who were then developing the anarchist tendency of illegalism although he seemed actually closer to the Schouppe's gang, a closely linked and similar group.\n\nFollowing the arrest of some of the Intransigents and Schouppe, Mathieu moved to the northern districts of Paris in the early 1890s—there he met a number of anarchists from the Saint-Denis and Saint-Ouen groups, which supported propaganda by the deed and illegalism."
     },
     {
       "id": "02-26-1866-4d926ffa",
@@ -1491,7 +1627,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Herbert Henry Dow (February 26, 1866 – October 15, 1930) was an American chemical industrialist who founded the American multinational conglomerate Dow Chemical. A graduate of the Case School of Applied Science in Cleveland, Ohio, he was a prolific inventor of chemical processes, compounds, and products, notably bromine extraction from brine water, and was a successful businessman."
     },
     {
       "id": "02-26-1864-b626a860",
@@ -1512,7 +1650,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Sir Louis-Hippolyte Ménard dit La Fontaine, 1st Baronet, KCMG (October 4, 1807 – February 26, 1864) was a Canadian politician, jurist and statesman, who served as the first Premier of the United Province of Canada and the first head of a responsible government in Canada along side Robert Baldwin."
     },
     {
       "id": "02-26-1839-38218ba1",
@@ -1533,7 +1673,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Sybil (or Sibbell) Ludington (April 5, 1761 – February 26, 1839) was an alleged heroine of the American Revolution and daughter of Patriot colonel Henry Ludington. Relatives of Ludington have claimed that on April 26, 1777, at age 16, she made an all-night horseback ride 40 miles (64 km) to stir American militiamen to attack British forces near Danbury, Connecticut, though scholars largely reject this story. According to the legend, Ludington rode near the Connecticut–New York border after British forces raided and burned Danbury, rallying combatants for the Battle of Ridgefield the following day.\n\nPrinted accounts of Ludington's ride first appeared in an 1880 local history and then a 1907 posthumous publication by her grandchildren of her father's memoirs, with Ludington often described as a female Paul Revere. A 2015 report in The New England Quarterly concludes there is little actual evidence backing the story, and whether the ride even occurred has been questioned, with skepticism going back at least to 1956.\n\nRelatively unknown through the 19th century, Ludington's story gained recognition around the time of World War II, after New York State was convinced to place historic roadmarkers in locations she was speculated to have visited on her ride."
     },
     {
       "id": "02-26-1829-ba22bfa3",
@@ -1554,7 +1696,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Levi Strauss (LEE-vy STROWSS; February 26, 1829 – September 26, 1902) was a German-born American businessman who founded the first company to manufacture blue jeans. His firm of Levi Strauss & Co. (Levi's) began in 1853 in San Francisco, California."
     },
     {
       "id": "02-26-1815-cc78f1de",
@@ -1575,7 +1719,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Napoleon Bonaparte (born Napoleone di Buonaparte; 15 August 1769 – 5 May 1821) was Emperor of the French from 18 May 1804 until his first abdication in 1814, with a brief restoration during the Hundred Days in 1815. He rose to prominence as a general during the French Revolution and led a series of military campaigns across Europe and the Middle East during the French Revolutionary and Napoleonic Wars. As a statesman, he implemented numerous legal and administrative reforms in France and Europe.\n\nBorn on the island of Corsica to a family of Italian origin, Napoleon moved to mainland France in 1779 and was commissioned as an officer in the French Royal Army in 1785. He supported the French Revolution in 1789 and promoted its cause in Corsica. He rose rapidly through the ranks after winning the siege of Toulon in 1793 and defeating royalist insurgents in Paris on 13 Vendémiaire in 1795. In 1796 he commanded a military campaign against the Austrians and their Italian allies in the War of the First Coalition, scoring decisive victories and becoming a national hero. He led an invasion of Egypt and Syria in 1798, which served as a springboard for his rise to political power. In November 1799 Napoleon engineered the Coup of 18 Brumaire against the French Directory and became First Consul of the Republic."
     },
     {
       "id": "02-26-1815-13d2bb51",
@@ -1595,7 +1741,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Napoleon Bonaparte (born Napoleone di Buonaparte; 15 August 1769 – 5 May 1821) was Emperor of the French from 18 May 1804 until his first abdication in 1814, with a brief restoration during the Hundred Days in 1815. He rose to prominence as a general during the French Revolution and led a series of military campaigns across Europe and the Middle East during the French Revolutionary and Napoleonic Wars. As a statesman, he implemented numerous legal and administrative reforms in France and Europe.\n\nBorn on the island of Corsica to a family of Italian origin, Napoleon moved to mainland France in 1779 and was commissioned as an officer in the French Royal Army in 1785. He supported the French Revolution in 1789 and promoted its cause in Corsica. He rose rapidly through the ranks after winning the siege of Toulon in 1793 and defeating royalist insurgents in Paris on 13 Vendémiaire in 1795. In 1796 he commanded a military campaign against the Austrians and their Italian allies in the War of the First Coalition, scoring decisive victories and becoming a national hero. He led an invasion of Egypt and Syria in 1798, which served as a springboard for his rise to political power. In November 1799 Napoleon engineered the Coup of 18 Brumaire against the French Directory and became First Consul of the Republic."
     },
     {
       "id": "02-26-1813-dc7ce084",
@@ -1616,7 +1764,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Robert Robert Livingston (November 27 [O.S. November 16] 1746 – February 26, 1813) was an American lawyer, politician, and diplomat from New York, as well as a Founding Father of the United States. He was known as \"The Chancellor\" after the high New York state legal office he held for 25 years. He was a member of the Committee of Five that drafted the Declaration of Independence, along with Thomas Jefferson, Benjamin Franklin, John Adams, and Roger Sherman, but was recalled by the state of New York before he could sign the document. Livingston administered the oath of office to George Washington when he assumed the presidency April 30, 1789. Livingston was also elected as a member of the American Philosophical Society in 1801."
     },
     {
       "id": "02-26-1794-5069f566",
@@ -1637,7 +1787,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "The first Christiansborg Palace in Copenhagen, Denmark, was built on Slotsholmen in 1745 as a new main residence for King Christian VI of Denmark-Norway. It was built on the same site as its predecessor, Copenhagen Castle, which had assumed a monstrous appearance and started to crumble under its own weight after several extensions.\n\nThe palace existed for just under half a century since it was almost completely destroyed by a fire in 1794. The surviving parts, which included the show grounds, the court theatre and the Marble Bridge with its two pavilions, were incorporated into the second Christiansborg Palace which succeeded it. These parts also survived the fire of 1884 which destroyed the second palace and are now part of the present day Christiansborg Palace which houses both the Danish Parliament, Supreme Court and Prime Minister's Office."
     },
     {
       "id": "02-26-1786-dd121102",
@@ -1658,7 +1810,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "Dominique François Jean Arago (Catalan: Domènec Francesc Joan Aragó), known simply as François Arago (26 February 1786 – 2 October 1853), was a French mathematician, physicist, astronomer, freemason, supporter of the Carbonari revolutionaries, and politician.\n\nIn physics, he is known for helping establishing the wave theory of light. The Arago spot, an important experiment in optics that demonstrated this phenomenon, is named after him."
     },
     {
       "id": "02-26-1777-2308f8ed",
@@ -1679,7 +1833,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Matija Nenadović (Serbian Cyrillic: Матија Ненадовић; 26 February 1777 – 11 December 1854), also known as Prota Mateja, was a Serbian archpriest, writer, and politician who served as the first prime minister of Serbia from 1805 to 1807. He was a notable leader in the First Serbian Uprising."
     },
     {
       "id": "02-26-1775-3088d8ad",
@@ -1700,7 +1856,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The East India Company (EIC) was an English, and later British, joint-stock company that was founded in 1600 and dissolved in 1874. It was formed for Indian Ocean trade, initially with the East Indies (which included the Indian subcontinent and Southeast Asia), and later with East Asia. The company gained control of large parts of the Indian subcontinent and Saint Helena prior to 1834. At its peak, the company was the largest corporation in the world by various measures and had its own armed forces in the form of the company's three presidency armies, totalling about 260,000 soldiers, twice the size of the British Army at certain times.\n\nOriginally chartered as the \"Governor and Company of Merchants of London Trading into the East-Indies\", the company rose to account for half of the world's trade during the mid-1700s and early 1800s, particularly in basic commodities including cotton, silk, indigo dye, sugar, salt, spices, saltpetre, tea, gemstones, and later opium. The company also initiated the beginnings of the British Raj in the Indian subcontinent.\n\nThe company eventually came to rule large areas of the Indian subcontinent, exercising military power and assuming administrative functions."
     },
     {
       "id": "02-26-1729-7799b343",
@@ -1721,7 +1879,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "Anders Chydenius (26 February 1729 – 1 February 1803) was a Swedish-Finnish Lutheran priest, member of the Swedish Riksdag, and one of the most important champions of democratic development in 18th-century Sweden, known as the leading classical liberal of Nordic history. He championed free trade, freedom of the press, and the rights of servants, labourers and the rural poor.\n\nBorn in Sotkamo, Finland (then part of Sweden), Chydenius became a priest and Enlightenment philosopher. As a member of the Riksdag of the Estates in 1765–66, he played a decisive role in establishing Sweden's first Freedom of the Press Act. He was ultimately expelled from the Diet as punishment for his radical political activities."
     },
     {
       "id": "02-26-1671-6fb0151e",
@@ -1742,7 +1902,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Anthony Ashley-Cooper, 3rd Earl of Shaftesbury (26 February 1671 – 16 February 1713) was an English Whig politician, philosopher and writer."
     },
     {
       "id": "02-26-1638-51dbf9a4",
@@ -1763,7 +1925,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "Claude Gaspar Bachet Sieur de Méziriac (9 October 1581 – 26 February 1638) was a French mathematician and poet born in Bourg-en-Bresse, at that time belonging to Duchy of Savoy. He wrote Problèmes plaisans et délectables qui se font par les nombres, Les éléments arithmétiques, and a Latin translation of the Arithmetica of Diophantus (the very translation where Fermat wrote a margin note about Fermat's Last Theorem). He also discovered means of solving indeterminate equations using continued fractions, a method of constructing magic squares, and a proof of Bézout's identity."
     },
     {
       "id": "02-26-1616-fd037b18",
@@ -1784,7 +1948,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "The Galileo affair was an early 17th century political, religious, and scientific controversy regarding the astronomer Galileo Galilei's defence of heliocentrism, the idea that the Earth revolves around the Sun. It pitted supporters and opponents of Galileo within both the Catholic Church and academia against each other through two phases: an interrogation and condemnation of Galileo's ideas by a panel of the Roman Inquisition in 1616, and a second trial in 1632 which led to Galileo's house arrest and a ban on his books.\n\nIn 1610, Galileo published his Sidereus Nuncius (Starry Messenger) describing the observations that he had made with his new, much stronger telescope, amongst them the Galilean moons of Jupiter. With these observations and additional observations that followed, such as the phases of Venus, he promoted the heliocentric theory of Nicolaus Copernicus published in De revolutionibus orbium coelestium in 1543. Galileo's opinions were met with opposition within the Catholic Church, and in 1616 the Inquisition declared heliocentrism to be both scientifically indefensible and heretical. Galileo went on to propose a theory of tides in 1616, and of comets in 1619; he argued (incorrectly) that the tides were evidence for the motion of the Earth."
     },
     {
       "id": "02-26-1606-c3bd94be",
@@ -1805,7 +1971,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "Willem Janszoon captained the first recorded European landing on the Australian continent in 1606, sailing Duyfken from Bantam, Java. As an employee of the Dutch East India Company (Dutch: Vereenigde Oostindische Compagnie or VOC), Janszoon had been instructed to explore the coast of New Guinea in search of economic opportunities. He had originally arrived in the Dutch East Indies from the Netherlands in 1598, and became an officer of the VOC on its establishment in 1602.\n\nIn 1606, he sailed from Bantam to the south coast of New Guinea, and continued down what he thought was a southern extension of that coast, but was in fact the western coast of the Cape York Peninsula of northern Queensland. He travelled south as far as Cape Keerweer, where he battled with the local Aboriginal people and several of his men were killed. As a consequence, he was obliged to retrace his route up the coast towards Cape York and then returned to Banda.\n\nJanszoon did not detect the existence of the Torres Strait, which separates Australia and New Guinea. Unknown to the Dutch, explorer Luís Vaz de Torres, working for the Spanish Crown, sailed through the strait only four months later. However, Torres did not report seeing the coast of a major landmass to his south and is therefore presumed not to have seen Australia."
     },
     {
       "id": "02-26-1365-39dac00f",
@@ -1826,7 +1994,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "The Ava Kingdom (INN-wa pyi) also known as Inwa Kingdom or Kingdom of Ava was the dominant kingdom that ruled upper Burma (Myanmar) from 1365 to 1555. Founded in 1365, the kingdom was the successor state to the petty kingdoms of Myinsaing, Pinya and Sagaing that had ruled central Burma since the collapse of the Pagan Kingdom in the late 13th century.\n\nLike the small kingdoms that preceded it, Ava may have been led by Bamarised Shan kings who claimed descent from the kings of Pagan. Scholars debate that the Shan ethnicity of Avan kings comes from mistranslation, particularly from a record of the Avan kings' ancestors ruling a Shan village in central Burma prior to their rise or prominence."
     },
     {
       "id": "02-26-1266-75338962",
@@ -1847,7 +2017,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "The Battle of Benevento was a major medieval battle fought on 26 February 1266, near Benevento in present-day Southern Italy, between the forces of Charles I of Anjou and those of King Manfred of Sicily. Manfred's defeat and death resulted in Charles' conquest of the Kingdom of Sicily, effectively ending the rule of the Hohenstaufen dynasty in the Italian Peninsula and marking the rise of the royal Capetian House of Anjou. The engagement was part of the conflict which pitted Guelphs against Ghibellines."
     },
     {
       "id": "02-26-1074-e5b4b3f3",
@@ -1868,7 +2040,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "The Battle of Kemej (Hungarian: kemeji csata) was an internal conflict between Solomon, King of Hungary and his cousin Duke Géza, took place on 26 February 1074 near Kemej in present-day Heves County. As a result of a betrayal, Géza was defeated, but he managed to flee from the advancing and overwhelming royal army."
     },
     {
       "id": "02-26-364-12ccf6f5",
@@ -1889,7 +2063,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Valentinian I (Latin: Valentinianus; 321 – 17 November 375), sometimes known as Valentinian the Great, was Roman emperor from 364 to 375. He is the second-last emperor to govern the empire as a whole, albeit only from February to March of 364, after which he appointed Valens to rule over the Eastern half of the empire, while he remained in control of the West. The founder of the Valentinian dynasty, he is noted for his successful campaigns on the Rhine and Danube frontiers.\n\nBorn into a military family in Pannonia, Valentinian rose through the ranks under emperors Constantius II, Julian and Jovian. Following Jovian's early death, Valentinian was proclaimed emperor, and he subsequently selected his brother Valens as co-emperor. During his reign, he fought successfully against the Alamanni, Quadi, and Sarmatians, strengthening the border fortifications and conducting campaigns across the frontiers. In addition, he dispatched his general Theodosius the Elder to suppress a revolt in Africa and the Great Conspiracy, a coordinated assault on Roman Britain by Picts, Scoti, and Saxons. Valentinian suffered a fatal stroke at a meeting with Quadi envoys in Pannonia, with his sons Gratian and Valentinian II succeeding him in the western half of the empire."
     },
     {
       "id": "02-26-320-c9cf7fe0",
@@ -1910,7 +2086,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Chandragupta I (Gupta script: Cha-ndra-gu-pta, r. c. 319–335) was a monarch of the Gupta Empire, who ruled in northern and central India. His title \"Mahārājadhirāja\" (lit. 'Great king of kings') suggests that he was the first suzerain ruler of the dynasty. It is not certain how he turned his small ancestral kingdom into an empire, although a widely accepted theory among modern historians is that his marriage to the Licchavi princess Kumaradevi helped him extend his political power. Their son Samudragupta further expanded the Gupta Empire."
     },
     {
       "id": "02-26--747-0fe8676a",
@@ -1931,7 +2109,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Claudius Ptolemy (Ancient Greek: Πτολεμαῖος, Ptolemaios; Latin: Claudius Ptolemaeus; c. 100 – 160s/170s AD), better known mononymously as Ptolemy, was a Greco-Roman who wrote about a dozen scientific treatises, three of which were important to later Byzantine, Islamic, and Western European science. The first was his astronomical treatise now known as the Almagest, originally entitled Mathēmatikḗ Syntaxis. The second is the Geography, which is a thorough discussion on maps and the geographic knowledge of the Greco-Roman world. The third is the astrological treatise in which he attempted to adapt horoscopic astrology to the Aristotelian natural philosophy of his day. This is sometimes known as the Apotelesmatika (Αποτελεσματικά, 'On the Effects') but more commonly known as the Tetrábiblos (from the Koine Greek meaning 'four books'; Latin: Quadripartitum).\n\nThe Catholic Church promoted his work, which included the only mathematically sound geocentric model of the Solar System. Unlike that of most Greek mathematicians, Ptolemy's writings (foremost the Almagest) were copied or evaluated in late antiquity and into the Middle Ages. However, it is likely that only a few truly mastered the mathematics necessary to understand his works, as evidenced particularly by the many abridged and watered-down introductions to Ptolemy's astronomy that were popular among the Arabs and Byzantines."
     },
     {
       "id": "02-26-0-35715398",
@@ -1946,7 +2126,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Alexander I of Alexandria (Koine Greek: Ἀλέξανδρος, Aléxandros) was the 19th Patriarch of Alexandria.\n\nDuring his patriarchate, he dealt with a number of issues facing the Church in that day. These included the dating of Easter, the actions of Meletius of Lycopolis, and the issue of greatest substance, Arianism. He was the leader of the opposition to Arianism at the First Council of Nicaea. He also mentored his successor, Athanasius of Alexandria, who would become an important Church Father and advocate of the Nicene position against the Arians. He is venerated as a saint in the Catholic and Orthodox Churches."
     },
     {
       "id": "02-26-0-3a488916",
@@ -1961,7 +2143,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Emily Malbone Morgan (December 10, 1862 – February 27, 1937) was a prominent social and religious leader in the Episcopal Church in the United States who helped found the Society of the Companions of the Holy Cross as well as the Colonel Daniel Putnam Association."
     },
     {
       "id": "02-26-0-e0e01432",
@@ -1981,7 +2165,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "February 26 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective February 26 are broadly the same, no matter which calendar is used."
     },
     {
       "id": "02-26-0-2f05182a",
@@ -2001,7 +2187,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Isabelle of France (March 1225 – 23 February 1270) was a French princess and daughter of Louis VIII of France and Blanche of Castile. She was a younger sister of King Louis IX of France (Saint Louis) and of Alfonso, Count of Poitiers, and an older sister of King Charles I of Sicily. In 1256, she founded the nunnery of Longchamp in part of the Forest of Rouvray (now called the Bois de Boulogne), west of Paris. Isabelle consecrated her virginity and her entire life to God alone. She is honored as a saint by the Franciscan Order. Her feast day is 26 February."
     },
     {
       "id": "02-26-0-65ddc09f",
@@ -2016,7 +2204,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Florence Li Tim-Oi (traditional Chinese: 李添嬡; simplified Chinese: 李添嫒; Jyutping: lei5 tim1 oi3; pinyin: Lǐ Tiān'ài; 5 May 1907 – 26 February 1992) was a Hong Kong-born Anglican priest. She was the first woman to be ordained to the priesthood in the Anglican Communion on 25 January 1944."
     },
     {
       "id": "02-26-0-897d6150",
@@ -2036,7 +2226,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Paula Montal Fornés (religious name: Paula of Saint Joseph Calasanz; 11 October 1799 – 26 February 1889) was a Spanish Roman Catholic professed religious and the foundress of the Sisters of the Pious Schools. Montal Fornés dedicated her religious career to serving as an educator in Barcelona where she founded schools for people in the area. The death of her father when she was ten forced her to help her mother raise her siblings though was free to pursue her religious inclinations once this was achieved; she and a close friend began setting up a series of schools before formalizing her idea for the establishment of a religious congregation that would be based on education and the establishment of additional schools nationwide.\n\nMontal Fornés' cause for sainthood opened several decades after her death in the 1950s after being titled as a Servant of God; confirmation of her heroic virtue in 1988 saw her named as Venerable. Pope John Paul II beatified the late religious on 18 April 1993 and later canonized her on 25 November 2001."
     },
     {
       "id": "02-26-0-44487a5a",
@@ -2056,7 +2248,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Porphyrius (Latin: Porphyrius; Ancient Greek: Πορφύριος, Porphyrios; Slavonic: Порфирий, Porfiriy; c. 347–420) was bishop of Gaza from 395 to 420, known, from the account in his Life, for Christianizing the recalcitrant pagan city of Gaza, and demolishing its temples.\n\nPorphyrius of Gaza is known only from a vivid biography by Mark the Deacon and from a reference made by John II, Bishop of Jerusalem. The Vita Porphyrii appears to be a contemporary account of Porphyrius that chronicles in some detail the end of paganism in Gaza in the early fifth century. However, the text has been viewed by some in the 20th century as hagiography rather than history, and some elements of it are examples of the stereotyped fictional events characteristic of this literary form. On the other hand, the author was certainly intimately familiar with Gaza in late Antiquity, and his statements are of interest for reflecting 5th-century attitudes. The German librarian Lucas Holstenius wrote a biography of the subject and attempted to locate his manuscripts.\n\nModern psychobiographical analysis further examines Porphyry’s transition from wealth to extreme asceticism as a radical restructuring of identity, aligning with William James’s concept of the \"twice-born\" religious experience."
     },
     {
       "id": "02-26-0-a13cce90",
@@ -2071,7 +2265,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "The Khojaly massacre (Azerbaijani: Xocalı soyqırımı, Armenian: Խոջալուի արյունահեղություն, romanized: Khojalui aryunaheghut'yun) was the mass killing of Azerbaijani civilians by Armenian forces and the 366th CIS regiment in the town of Khojaly on 26 February 1992. The event became the largest single massacre throughout the entire Nagorno-Karabakh conflict.\n\nKhojaly was an Azerbaijani-populated town of some 6,300 people in the Nagorno-Karabakh Autonomous Oblast of Azerbaijan SSR, also housing the region's only airport in 1992. The town was subject to daily shelling and total blockade by Armenian forces during the First Nagorno-Karabakh War. Without supply of electricity, gas, or water, it was defended by the local forces consisting of about 160 lightly armed men. The Armenian forces, along with some troops of the 366th CIS regiment, launched an offensive in early 1992, forcing almost the entire Azerbaijani population of the enclave to flee, and committing \"unconscionable acts of violence against civilians\" as they fled.\n\nThe massacre was one of the turning points during the First Nagorno-Karabakh War. The death toll given by the Azerbaijani authorities is 613 civilians, including 106 women and 63 children. According to Human Rights Watch, \"it is widely accepted\" that 200 Azerbaijanis were killed during the massacre, though it notes that as many as 500–1,000 may have died."
     },
     {
       "id": "02-26-0-b741db1c",
@@ -2086,7 +2282,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "This is a list of holidays in Kuwait. Some dates given are according to the solar Gregorian calendar widely used internationally and some dates are according to the lunar Islamic calendar."
     },
     {
       "id": "02-26-0-ba169b7c",
@@ -2106,7 +2304,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Saviours' Day is a holiday of the Nation of Islam commemorating the birth of its founder, Master Wallace Fard Muhammad (W. D. Fard), officially stated to be February 26, 1877. It was established by Elijah Muhammad."
     }
   ]
 }

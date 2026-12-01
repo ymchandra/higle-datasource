@@ -1,7 +1,7 @@
 {
   "date": "03-12",
   "display_date": "March 12",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:38:02Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -137,7 +137,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America. It is a federal republic consisting of 50 states and a federal capital district, Washington, D.C. The 48 contiguous states border Canada to the north and Mexico to the south, with the semi-exclave of Alaska in the northwest and the archipelago of Hawaii in the Pacific Ocean. The United States also asserts sovereignty over five major island territories and various uninhabited islands in Oceania and the Caribbean. It has the world's fourth-largest total area and third-largest population, exceeding 341 million.\n\nPaleo-Indians migrated from North Asia to North America at least 15,000 years ago and formed various civilizations. Beginning in 1607, British colonization established the Thirteen Colonies. The 18th-century American Enlightenment spread values of republicanism and liberalism there, and clashes with the British Crown over taxation without parliamentary representation, among other denied rights, sparked the American Revolution. Independence from Great Britain was formally declared in the Lee Resolution of July 2, 1776, two days before the Declaration of Independence. Victory in the 1775–1783 Revolutionary War confirmed international recognition of U.S. sovereignty."
     },
     {
       "id": "03-12-2019-afee04b5",
@@ -158,7 +160,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "The European Union (Withdrawal) Act 2018 (c. 16) is an act of the Parliament of the United Kingdom to repeal the European Communities Act 1972, and for parliamentary approval to be required for any withdrawal agreement negotiated between the Government of the United Kingdom and the European Union. Initially proposed as the Great Repeal Bill, its passage through both Houses of Parliament was completed on 20 June 2018 and it became law by Royal Assent on 26 June.\n\nThe act is to enable \"cutting off the source of EU law in the UK ... and remove the competence of EU institutions to legislate for the UK\". The 2017–2019 Government of Theresa May regarded it as the most significant constitutional legislation to have been passed by Parliament since the European Communities Act itself in 1972.\n\nTo provide legal continuity, the act created \"a new category of domestic law for the United Kingdom: retained EU law\" (\"REUL\", later \"assimilated law\") by enabling the transposition of directly-applicable already-existing EU law (such as regulations) into UK law. (EU directives had already been transposed into UK law on an ongoing basis by Parliament, as required by treaty.) It also gives the government some restricted power to adapt and remove laws that are no longer relevant."
     },
     {
       "id": "03-12-2018-8757ed68",
@@ -179,7 +183,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "US-Bangla Airlines Flight 211 was a scheduled international passenger flight from Hazrat Shahjalal International Airport in Dhaka, Bangladesh, to Tribhuvan International Airport in Kathmandu, Nepal, that crashed on 12 March 2018 while landing, killing 51 of the 71 people aboard. The aircraft, a 76-seat Bombardier Q400 operated by US-Bangla Airlines, burst into flames after the crash. The 20 surviving passengers were badly injured from the impact and the fire. It remains the deadliest aviation disaster involving a Bangladeshi airline, and the deadliest incident involving a Bombardier Dash 8 Q400.\n\nA commission appointed by the government of Nepal investigated the accident and concluded that the probable cause of the crash was pilot disorientation and a loss of situational awareness of the flight crew. The report was criticized by the airline and by the Bangladeshi representative on the commission, who felt that the air traffic controllers at Tribhuvan International Airport did not do their job properly and could have prevented the accident."
     },
     {
       "id": "03-12-2016-7f4b345b",
@@ -195,7 +201,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Felix Ovudoroye Ibru (7 December 1935 – 12 March 2016) was a Nigerian architect, businessman and politician who served as the first executive governor of Delta State from 1992 to 1993 and as a Senator representing Delta Central Senatorial District from 2003 to 2007."
     },
     {
       "id": "03-12-2016-fa273f55",
@@ -216,7 +224,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Lloyd Stowell Shapley (June 2, 1923 – March 12, 2016) was an American mathematician and Nobel Memorial Prize-winning economist. He contributed to the fields of mathematical economics and especially game theory. Shapley is generally considered one of the most important contributors to the development of game theory since the work of von Neumann and Morgenstern. With Alvin E. Roth, Shapley won the 2012 Nobel Memorial Prize in Economic Sciences \"for the theory of stable allocations and the practice of market design.\""
     },
     {
       "id": "03-12-2015-53484556",
@@ -237,7 +247,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Michael Graves (July 9, 1934 – March 12, 2015) was an American architect, designer, and educator, and principal of Michael Graves and Associates and Michael Graves Design Group. He was a member of The New York Five and the Memphis Group and a professor of architecture at Princeton University for nearly forty years. Following his own partial paralysis in 2003, Graves became an internationally recognized advocate of health care design.\n\nGraves' global portfolio of architectural work ranged from the Ministry of Culture in The Hague, a post office for Celebration, Florida, a prominent expansion of the Denver Public Library to numerous commissions for Disney and the scaffolding design for the 2000 Washington Monument restoration. He was recognized for his influence on architectural movements, including New Urbanism, New Classicism, and postmodernism. His postmodern buildings include the Portland Building in Portland, Oregon and the Humana Building in Louisville, Kentucky.\n\nFor his architectural work, Graves received a fellowship of the American Institute of Architects as well as its highest award, the AIA Gold Medal (2001). He was trustee of the American Academy in Rome and was the president of its Society of Fellows from 1980 to 1984. He received the American Prize for Architecture, the National Medal of Arts (1999) and the Driehaus Architecture Prize (2012)."
     },
     {
       "id": "03-12-2015-6fd4f174",
@@ -258,7 +270,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Sir Terence David John Pratchett (28 April 1948 – 12 March 2015) was an English author, humorist, and satirist, best known for the Discworld series of 41 comic fantasy novels published between 1983 and 2015, and for the apocalyptic comedy novel Good Omens (1990), which he co-wrote with Neil Gaiman.\n\nPratchett's first novel, The Carpet People, was published in 1971. The first Discworld novel, The Colour of Magic, was published in 1983, after which Pratchett wrote an average of two books a year. The final Discworld novel, The Shepherd's Crown, was published in August 2015, five months after his death.\n\nWith more than 100 million books sold worldwide in 43 languages, Pratchett was the UK's best-selling author of the 1990s. He was appointed an Officer of the Order of the British Empire (OBE) in 1998 and was knighted for services to literature in the 2009 New Year Honours. In 2001, he won the annual Carnegie Medal for The Amazing Maurice and His Educated Rodents, the first Discworld book marketed for children. He received the World Fantasy Award for Life Achievement in 2010."
     },
     {
       "id": "03-12-2014-3039e772",
@@ -279,7 +293,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "On March 12, 2014, an explosion occurred at 9:31 a.m. in the East Harlem neighborhood of Manhattan in New York City, United States. The explosion leveled two apartment buildings located just north of 116th Street at 1644 and 1646 Park Avenue, killing eight people, injuring at least 70 others, and displacing 100 families. City officials initially pointed to a gas leak as the cause of the blast. In June 2015, the National Transportation Safety Board (NTSB) blamed the explosion on failures by Consolidated Edison and the city. The NTSB also agreed to review Whistleblower Gas Explosion Audit Findings from the 2009 Floral Park Queens gas explosion as part of their East Harlem Gas Explosion Investigation. The NTSB were unable to resolve these hazards found with merit by the New York State Public Service Commission (NYSPSC) and they remain a Public Safety Hazard today."
     },
     {
       "id": "03-12-2014-dea21963",
@@ -299,7 +315,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 19,
+      "extract": "On March 12, 2014, an explosion occurred at 9:31 a.m. in the East Harlem neighborhood of Manhattan in New York City, United States. The explosion leveled two apartment buildings located just north of 116th Street at 1644 and 1646 Park Avenue, killing eight people, injuring at least 70 others, and displacing 100 families. City officials initially pointed to a gas leak as the cause of the blast. In June 2015, the National Transportation Safety Board (NTSB) blamed the explosion on failures by Consolidated Edison and the city. The NTSB also agreed to review Whistleblower Gas Explosion Audit Findings from the 2009 Floral Park Queens gas explosion as part of their East Harlem Gas Explosion Investigation. The NTSB were unable to resolve these hazards found with merit by the New York State Public Service Commission (NYSPSC) and they remain a Public Safety Hazard today."
     },
     {
       "id": "03-12-2012-b3fcb72c",
@@ -320,7 +338,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Friedhelm \"Timo\" Konietzka (2 August 1938 – 12 March 2012) was a German professional football player and manager who played as a striker. He earned his nickname \"Timo\" due to a supposed resemblance to the Soviet commander Semyon Timoshenko."
     },
     {
       "id": "03-12-2011-cd9a6c6c",
@@ -341,7 +361,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "The Fukushima Daiichi Nuclear Power Plant (福島第一原子力発電所, Fukushima Daiichi Genshiryoku Hatsudensho; Fukushima number 1 nuclear power plant) is a disabled nuclear power plant located on a 350-hectare (860-acre) site in the towns of Ōkuma and Futaba in Fukushima Prefecture, Japan. The plant suffered major damage from the magnitude 9.1 earthquake and tsunami that hit Japan on March 11, 2011. The chain of events caused meltdowns, radiation leaks and severely damaged several of its reactors, making them impossible to restart. The working reactors were not restarted after the events.\n\nFirst commissioned in 1971, the plant consists of six boiling water reactors. These light water reactors drove electrical generators with a combined power of 4.7 GWe, making Fukushima Daiichi one of the 15 largest nuclear power stations in the world. Fukushima was the first nuclear plant to be designed, constructed, and run in conjunction with General Electric and Tokyo Electric Power Company (TEPCO). The sister nuclear plant Fukushima Daini (\"number two\"), 12 kilometres (7.5 mi) to the south, is also run by TEPCO. It also suffered serious damage during the tsunami, at the seawater intakes of all four units, but was successfully shut down and brought to a safe state. See the timeline of the Fukushima II nuclear accidents."
     },
     {
       "id": "03-12-2009-a455d015",
@@ -362,7 +384,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Bernard Lawrence Madoff (April 29, 1938 – April 14, 2021) was an American financier, stock broker, and con artist who was the admitted mastermind of the largest-known Ponzi scheme in history, worth an estimated $65 billion. He was at one time chairman of the Nasdaq stock exchange. Madoff's firm had two basic units: a stock brokerage and an asset management business; the Ponzi scheme was centered in the asset management business.\n\nBorn in Brooklyn and raised in Laurelton, Madoff graduated from Hofstra University, and founded a penny stock brokerage in 1960, which eventually grew into Bernard L. Madoff Investment Securities. He was the company's chairman until his arrest on December 11, 2008. That year, the firm was the sixth-largest market maker in S&P 500 stocks. While the stock brokerage part of the business had a public profile, Madoff tried to keep his asset management business low profile and exclusive. At the firm, he employed his brother Peter as senior managing director and chief compliance officer, Peter's daughter Shana as the firm's rules and compliance officer and attorney, and his sons Mark and Andrew Madoff.\n\nOn December 10, 2008, Madoff's sons Mark and Andrew told authorities that their father had confessed to them that the asset management unit of his firm was a massive Ponzi scheme, and quoted him as saying that it was \"one big lie\"."
     },
     {
       "id": "03-12-2008-f5d7f738",
@@ -383,7 +407,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Lazare Ponticelli (born Lazzaro Ponticelli; 7 December 1897 – 12 March 2008), Knight of Vittorio Veneto, was at 110, the last surviving officially recognized veteran of the First World War from France and the last poilu of its trenches to die.\n\nBorn in Italy, he travelled on his own to France at the age of eight. Aged 16, he lied about his age in order to join the French Army at the start of the war in 1914, before being transferred against his will to the Italian Army the following year. After the war, he came back to Paris where he and his brothers founded the piping and metal work company Ponticelli Frères ('Ponticelli Brothers'), which produced supplies for the Second World War effort and as of August 2024, is still in business. He also worked with the French Resistance against the Nazis.\n\nPonticelli was the oldest living man of Italian birth and the oldest man living in France at the time of his death. Every Armistice Day until 2007 he attended ceremonies honoring deceased veterans. In his later years, he criticized war, and stored his awards from the First World War in a shoe box. While he felt unworthy of the state funeral the French government offered him, he eventually accepted one. However, he asked that the procession emphasise the common soldiers who died on the battlefield."
     },
     {
       "id": "03-12-2006-596043ed",
@@ -404,7 +430,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Mahmoudiyah (Arabic: المحمودية) (also transliterated Al-Mahmudiyah, Al-Mahmoudi, or Al-Mahmudiya, prefixed usually with Al-) is a rural city south of Baghdad. Known as the \"Gateway to Baghdad,\" the city's proximity to Baghdad made it central to the counterinsurgency campaign.\n\nAl-Mahmudiya has approximately 350,000 inhabitants, most of whom are Sunni Arabs, over 75% of Al-Mahmudiya are Sunni, as reported by the UNHCR IDPs list. While the control of rural areas around the area of Mahmudiyah is by Sunnis, such as the towns of Latifiyah and Yusufiyah, the Shiites remain in the center of Mahmoudiyah city."
     },
     {
       "id": "03-12-2004-ce2491bc",
@@ -425,7 +453,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 86,
+      "extract": "The president of the Republic of Korea (Korean: 대한민국 대통령), also known as the president of South Korea (한국 대통령), is the head of state and head of government of South Korea. The president directs the executive branch of the government and is the commander-in-chief of the Republic of Korea Armed Forces.\n\nThe Constitution of South Korea and the amended Presidential Election Act of 1987 provide for election of the president by direct, secret ballot, ending sixteen years of indirect presidential elections under the preceding two authoritarian governments. The president is directly elected to a five-year term, with no possibility of re-election. If a presidential vacancy should occur, a successor must be elected within sixty days, during which time presidential duties are to be performed by the prime minister or other senior cabinet members in the order of priority as determined by law.\n\nThe president is exempt from criminal liability (except for insurrection or treason) during their term. The President of South Korea wields significant power with limited checks and balances, a system often dubbed as an \"imperial presidency,\" which renders it prone to abuse of power and corruption."
     },
     {
       "id": "03-12-2003-1561284b",
@@ -446,7 +476,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "The World Health Organization (WHO) is a specialized agency of the United Nations (UN) which coordinates responses to international public health issues and emergencies. It is headquartered in Geneva, Switzerland, and has six regional offices and 150 field offices worldwide. Only sovereign states are eligible to join, and it is the largest intergovernmental health organization at the international level.\n\nThe WHO's stated purpose is to achieve the highest possible level of health for all the world's people, defining health as \"a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity.\" The main functions of the World Health Organization include promoting the control of epidemic and endemic diseases; providing and improving the teaching and training in public health, the medical treatment of disease, and related matters; and promoting the establishment of international standards for biological products.\n\nThe WHO was established on 7 April 1948, and formally began its work on 1 September 1948. It incorporated the assets, personnel, and duties of the League of Nations' Health Organization and the Paris-based Office International d'Hygiène Publique, including the International Classification of Diseases (ICD). The agency's work began in earnest in 1951 after a significant infusion of financial and technical resources."
     },
     {
       "id": "03-12-2003-0f6c45bb",
@@ -462,7 +494,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Zoran Đinđić (1 August 1952 – 12 March 2003) was a Serbian politician and philosopher who served as the prime minister of Serbia from 2001 until his assassination in 2003. He was the mayor of Belgrade in 1997, becoming the first non-communist and first democratically elected official to hold both key positions after World War II. Đinđić was a long-time opposition politician and held a doctorate in philosophy.\n\nĐinđić was one of the original thirteen restorers of the modern day Democratic Party, becoming its president in 1994. During the 1990s, he was one of the co-leaders of the opposition to the administration of Slobodan Milošević, and became the Prime Minister of Serbia in 2001 after the overthrow of Milošević.\n\nAs Prime Minister, he advocated pro-democratic reforms and the integration of Serbia into European structures. His government ratified the European Convention on Human Rights and implemented innovations in line with the Council of Europe recommendations, which led to the introduction of institutions for the protection of human rights and freedoms, as well as for Serbia and Montenegro to become a member state of the Council of Europe in 2003. His government strongly advocated cooperation with the International Criminal Tribunal for the former Yugoslavia (ICTY)."
     },
     {
       "id": "03-12-2003-d1a74209",
@@ -478,7 +512,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Zoran Đinđić (1 August 1952 – 12 March 2003) was a Serbian politician and philosopher who served as the prime minister of Serbia from 2001 until his assassination in 2003. He was the mayor of Belgrade in 1997, becoming the first non-communist and first democratically elected official to hold both key positions after World War II. Đinđić was a long-time opposition politician and held a doctorate in philosophy.\n\nĐinđić was one of the original thirteen restorers of the modern day Democratic Party, becoming its president in 1994. During the 1990s, he was one of the co-leaders of the opposition to the administration of Slobodan Milošević, and became the Prime Minister of Serbia in 2001 after the overthrow of Milošević.\n\nAs Prime Minister, he advocated pro-democratic reforms and the integration of Serbia into European structures. His government ratified the European Convention on Human Rights and implemented innovations in line with the Council of Europe recommendations, which led to the introduction of institutions for the protection of human rights and freedoms, as well as for Serbia and Montenegro to become a member state of the Council of Europe in 2003. His government strongly advocated cooperation with the International Criminal Tribunal for the former Yugoslavia (ICTY)."
     },
     {
       "id": "03-12-2002-f030aa45",
@@ -499,7 +535,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Spyros Achilleos Kyprianou (Greek: Σπύρος Αχιλλέως Κυπριανού; 28 October 1932 – 12 March 2002) was a Cypriot barrister and politician, who served as President of Cyprus from 1977 to 1988. He also served as President of the Cypriot House of Representatives from 1976 to 1977 and then again from 1996 to 2001, as well as being President of the Democratic Party, which he founded, from 1976 to 2000.\n\nAs president, he considerably expanded Cyprus' presence on the international stage. He entered office in acting capacity following the death of President Makarios III in 1977, before being elected unopposed for the rest of Makarios' term in the resulting by-election the following month. He was elected for the next full term in 1978, again unopposed, and re-elected for a second full term 1983, but lost his bid to secure a third full term in 1988."
     },
     {
       "id": "03-12-2001-9b0b5d7e",
@@ -520,7 +558,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Sean Morton Downey (December 9, 1932 – March 12, 2001), better known as Morton Downey Jr., was an American television talk show host and actor who pioneered the \"trash TV\" format in the late 1980s on his program The Morton Downey Jr. Show."
     },
     {
       "id": "03-12-1999-a15bdbb0",
@@ -541,7 +581,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Warsaw Pact (WP), formally the Treaty of Friendship, Cooperation and Mutual Assistance (TFCMA), was a collective defence treaty signed in Warsaw, Poland, between the Soviet Union and seven other Eastern Bloc socialist republics in Central and Eastern Europe in May 1955, during the Cold War. The term \"Warsaw Pact\" commonly refers to both the treaty itself and its resultant military alliance, the Warsaw Pact Organisation (WPO; also known as the Warsaw Treaty Organization, WTO). The Warsaw Pact was the military complement to the Council for Mutual Economic Assistance (Comecon), the economic organization for the Eastern Bloc states.\n\nDominated by the Soviet Union, the Warsaw Pact was established as a balance of power or counterweight to the North Atlantic Treaty Organization (NATO) and the Western Bloc. There was no direct military confrontation between the two organizations; instead, the conflict was fought on an ideological basis and through proxy wars. Both NATO and the Warsaw Pact led to the expansion of military forces and their integration into the respective blocs. The Warsaw Pact's largest military engagement was the Warsaw Pact invasion of Czechoslovakia, one of its own member states, in August 1968. All member states participated except for Albania and Romania, resulting in Albania's withdrawal from the pact less than one month later."
     },
     {
       "id": "03-12-1999-d4225ea8",
@@ -562,7 +604,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Yehudi Menuhin, Baron Menuhin (22 April 1916 – 12 March 1999), was an American-born British and Swiss violinist and conductor who spent most of his performing career in Britain. He is widely considered one of the greatest violinists of the 20th century."
     },
     {
       "id": "03-12-1993-19b51527",
@@ -583,7 +627,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "North Korea, officially the Democratic People's Republic of Korea (DPRK), is a country in East Asia. It constitutes the northern half of the Korean Peninsula and borders China and Russia to the north at the Yalu (Amnok) and Tumen rivers, and South Korea (officially the Republic of Korea) to the south at the Korean Demilitarized Zone (DMZ). The country's western border is formed by the Yellow Sea, while its eastern border is defined by the Sea of Japan. Pyongyang is the capital and largest city.\n\nThe Korean Peninsula was first inhabited as early as the Lower Paleolithic period. Its first kingdom was noted in Chinese records in the early 7th century BCE. Following the unification of the Three Kingdoms of Korea into Silla and Balhae in the late 7th century, Korea was ruled by the Goryeo dynasty (918–1392) and the Joseon dynasty (1392–1897). The succeeding Korean Empire (1897–1910) was annexed in 1910 into Japan. In 1945, after the Japanese surrender at the end of World War II, Korea was divided into two zones along the 38th parallel, with the north occupied by the Soviet Union and the south occupied by the United States.\n\nIn 1948, two separate governments were formed in Korea: the Soviet-aligned Democratic People's Republic of Korea in the north, and the Western-aligned Republic of Korea in the south. The North Korean invasion of South Korea in 1950 started the Korean War."
     },
     {
       "id": "03-12-1993-e2c30015",
@@ -599,7 +645,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 72,
+      "extract": "The 1993 Bombay bombings was a series of 12 terrorist bombings in Bombay (now Mumbai), Maharashtra, on 12 March 1993. The single-day attacks resulted in 257 fatalities and 1,400 injuries. The bombings took place in the aftermath of the Bombay riots, which themselves had followed the demolition of the five-century-old Babri Masjid in Ayodhya by a Hindutva mob. The attacks were coordinated by Dawood Ibrahim, leader of the Mumbai-based international organised crime syndicate D-Company.\n\nOn 21 March 2013, the Supreme Court of India, after 20 years of judicial proceedings, upheld the death sentence against suspected ringleader Yakub Memon while commuting the death sentences of 10 others to life imprisonment. Two main suspects in the case, Ibrahim and Tiger Memon, have not been arrested or tried. After India's three-judge Supreme Court bench rejected his curative petition, saying the grounds he raised did not fall within the principles laid down by the court in 2002, Yakub was executed by the Government of Maharashtra on 30 July 2015."
     },
     {
       "id": "03-12-1992-452d9748",
@@ -620,7 +668,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Mauritius, officially the Republic of Mauritius, is an island country in the Indian Ocean, located about 1,100 nautical miles (2,000 km; 1,300 mi) off the southeastern coast of Africa, east of Madagascar. It includes the main island (also called Mauritius), as well as Rodrigues, Agaléga, and St. Brandon (Cargados Carajos shoals). The islands of Mauritius and Rodrigues, along with nearby Réunion, are part of the Mascarene Islands. The main island of Mauritius, where the population is concentrated, hosts the capital and largest city, Port Louis. The country spans 2,040 square kilometres (790 sq mi) and has an exclusive economic zone covering approximately 580,000 square nautical miles (2,000,000 km2; 770,000 sq mi).\n\nThe 1502 Portuguese Cantino planisphere has led some historians to speculate that Arab sailors were the first to discover the uninhabited island around 975, naming it Dina Arobi. Called Ilha do Cirne or Ilha do Cerne on early Portuguese maps, the island was visited by Portuguese sailors in 1507. A Dutch fleet landed at what is now the Grand Port District and took possession of the island in 1598, renaming it after Maurice, Prince of Orange. Short-lived Dutch attempts at permanent settlement took place over a century aimed at exploiting the local ebony forests, establishing sugar and arrack production."
     },
     {
       "id": "03-12-1991-ca0240e1",
@@ -641,7 +691,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Ragnar Arthur Granit (30 October 1900 – 12 March 1991) was a Finnish and Swedish neurophysiologist who was awarded the Nobel Prize in Physiology or Medicine in 1967 along with Haldan Keffer Hartline and George Wald \"for their discoveries concerning the primary physiological and chemical visual processes in the eye\". Granit carried out fundamental research on the retina and the physiological mechanisms of colour vision at the University of Helsinki, and later investigated the neural control of movement at the Karolinska Institutet in Stockholm."
     },
     {
       "id": "03-12-1989-ce32688c",
@@ -662,7 +714,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 95,
+      "extract": "Sir Timothy John Berners-Lee (born 8 June 1955), also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP. He is a professorial research fellow at the University of Oxford and a professor emeritus at the Massachusetts Institute of Technology (MIT).\n\nBerners-Lee proposed an information management system on 12 March 1989 and implemented the first successful communication between a Hypertext Transfer Protocol (HTTP) client and server via the Internet in mid-November. He devised and implemented the first Web browser and Web server and helped foster the Web's subsequent development. He is the founder and emeritus director of the World Wide Web Consortium (W3C), which oversees the continued development of the Web. He co-founded (with Rosemary Leith) the World Wide Web Foundation. In 2009, he was elected Foreign Associate of the National Academy of Sciences.\n\nBerners-Lee was previously a senior researcher and holder of the 3Com founder's chair at the MIT Computer Science and Artificial Intelligence Laboratory (CSAIL). He is a director of the Web Science Research Initiative (WSRI) and a member of the advisory board of the MIT Center for Collective Intelligence. In 2011, he was named a member of the board of trustees of the Ford Foundation."
     },
     {
       "id": "03-12-1985-68c9bfd6",
@@ -683,7 +737,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Eugene Ormandy (born Jenő Blau; November 18, 1899 – March 12, 1985) was a Hungarian-born American conductor and violinist, best known for his association with the Philadelphia Orchestra, as its music director. His 44-year association with the orchestra is one of the longest enjoyed by any conductor with any American orchestra. Ormandy made numerous recordings with the orchestra, and as guest conductor with European orchestras, and achieved three gold records and two Grammy Awards. His reputation was as a skilled technician and expert orchestral builder."
     },
     {
       "id": "03-12-1971-1dd01bf2",
@@ -699,7 +755,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "The 1971 Turkish military memorandum (Turkish: 12 Mart Muhtırası), issued on 12 March that year, was the second military intervention to take place in the Republic of Turkey, coming 11 years after its 1960 predecessor. It is known as the \"coup by memorandum\", which the military delivered in lieu of sending out tanks, as it had done previously. The event came amid worsening domestic strife, but ultimately did little to halt this phenomenon."
     },
     {
       "id": "03-12-1971-90849507",
@@ -714,7 +772,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "The Turkish Armed Forces (TAF; Turkish: Türk Silahlı Kuvvetleri, TSK) are the military forces of the Republic of Turkey. The TAF consist of the Land Forces, the Naval Forces and the Air Forces. The Chief of the General Staff is the Commander of the Armed Forces. In wartime, the Chief of the General Staff acts as the Commander-in-Chief on behalf of the President, who represents the Supreme Military Command of the TAF on behalf of the Grand National Assembly of Turkey. Coordinating the military relations of the TAF with other NATO member states and friendly states is the responsibility of the General Staff.\n\nThe history of the Turkish Armed Forces began with its formation after the collapse of the Ottoman Empire. The Turkish military perceived itself as the guardian of Kemalism, the official state ideology, especially of its emphasis on secularism. After Soviet threats to the Turkish Straits after the Second World War, large amounts of U.S. aid initiated a modernization process. The Turkish Army sent the Turkish Brigade to fight in the Korean War. Towards the end of the 1980s, a second restructuring process was initiated. The Turkish Armed Forces participate in an EU Battlegroup under the control of the European Council, the Italian-Romanian-Turkish Battlegroup. The TAF also contributes operational staff to the Eurocorps multinational army corps initiative of the EU and NATO."
     },
     {
       "id": "03-12-1971-608f37e9",
@@ -735,7 +795,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Eugene Lindsay Opie (July 5, 1873 – March 12, 1971) was an American physician and pathologist who conducted research on the causes, transmission, and diagnosis of tuberculosis and on immunization against the disease. He served as professor of pathology at several U.S. medical schools and as Dean of the Washington University School of Medicine (St. Louis, Missouri)."
     },
     {
       "id": "03-12-1968-d315670c",
@@ -756,7 +818,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Mauritius, officially the Republic of Mauritius, is an island country in the Indian Ocean, located about 1,100 nautical miles (2,000 km; 1,300 mi) off the southeastern coast of Africa, east of Madagascar. It includes the main island (also called Mauritius), as well as Rodrigues, Agaléga, and St. Brandon (Cargados Carajos shoals). The islands of Mauritius and Rodrigues, along with nearby Réunion, are part of the Mascarene Islands. The main island of Mauritius, where the population is concentrated, hosts the capital and largest city, Port Louis. The country spans 2,040 square kilometres (790 sq mi) and has an exclusive economic zone covering approximately 580,000 square nautical miles (2,000,000 km2; 770,000 sq mi).\n\nThe 1502 Portuguese Cantino planisphere has led some historians to speculate that Arab sailors were the first to discover the uninhabited island around 975, naming it Dina Arobi. Called Ilha do Cirne or Ilha do Cerne on early Portuguese maps, the island was visited by Portuguese sailors in 1507. A Dutch fleet landed at what is now the Grand Port District and took possession of the island in 1598, renaming it after Maurice, Prince of Orange. Short-lived Dutch attempts at permanent settlement took place over a century aimed at exploiting the local ebony forests, establishing sugar and arrack production."
     },
     {
       "id": "03-12-1967-b5d612b3",
@@ -777,7 +841,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 93,
+      "extract": "Suharto (8 June 1921 – 27 January 2008) was an Indonesian military general and politician who served as the second and longest-serving president of Indonesia from 1967 to 1998.\n\nSuharto was born in Kemusuk, near the city of Yogyakarta, during the Dutch colonial era. He grew up in humble circumstances. His Javanese Muslim parents divorced not long after his birth, and he lived with foster parents for much of his childhood. During the Japanese occupation, Suharto served in the Japanese-organized Indonesian security forces. During Indonesia's independence struggle, he joined the newly formed Indonesian Army and rose to the rank of major general some time after full Indonesian independence was achieved. An attempted coup on 30 September and 1 October 1965 was countered by Suharto-led troops. The army subsequently led a nationwide violent anti-communist purge. In March 1967, the MPRS appointed Suharto as acting president, and he was appointed president the following year. When Suharto came to power, inflation was running at over 650%. He appointed an economic advisory group that implemented free market policies, and by 1969 the country entered a period of price stability. Suharto ordered an invasion of East Timor in 1975, followed by a 23-year occupation of the country and genocide."
     },
     {
       "id": "03-12-1965-28266731",
@@ -798,7 +864,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Ivari Padar (born 12 March 1965) is an Estonian-Võro politician. He is a former Minister of Finance, Minister of Agriculture and chairman of the Estonian Social Democratic Party.\n\nPadar was born in Navi, Võru Parish, Võru. He was Deputy Mayor of Võru from 1993 to 1994, Executive Chairman of the Võru Farmers Union from 1994 to 1995, and Assistant to the Chancellor at the Finance Ministry from 1995 to 1997. He was Minister of Agriculture from 1999 to 2002, Chairman of Võru City Council from 2002 to 2005, and a member of the X, XI, XIII and XIV Riigikogu. In April 2007 he became Minister of Finance. He led the Social Democratic Party from 2003 to 2009.\n\nPadar was a Member of the European Parliament for Estonia from 2009 until 2014 and from 2017 until 2019. In parliament, he served on the Committee on Economic and Monetary Affairs (2009-2014) and the Committee on Civil Liberties, Justice and Home Affairs (2017-2019)."
     },
     {
       "id": "03-12-1955-2f4fa0b8",
@@ -819,7 +887,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Theodor Otto Richard Plievier (Plivier, until 1933) (12 February 1892, Berlin – 12 March 1955, Avegno, Switzerland) was a German writer best known for his 1948 anti-war novel Stalingrad.\n\nDuring World War I, he served on the SMS Wolf. After the war, he released his first novel, Des Kaisers Kulis (The Kaiser's Coolies), about his experiences on board the ship. It would later be adapted into a stageplay, and was banned after the Nazi Machtergreifung.\n\nHis experiences in war form the basis of his documentary novel Stalingrad."
     },
     {
       "id": "03-12-1950-943943c0",
@@ -840,7 +910,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "The Llandow air disaster was an aircraft accident in Wales in 1950. At that time it was the world's worst air disaster, with a total of 80 fatalities. The aircraft, an Avro Tudor V, had been privately hired to fly rugby union enthusiasts to and from an international game in Ireland. On the return flight the aircraft stalled and crashed on its approach to land."
     },
     {
       "id": "03-12-1948-8725f4ce",
@@ -861,7 +933,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Virginia Hilda Brunette Maxwell Bottomley, Baroness Bottomley of Nettlestone, (née Garnett; born 12 March 1948) is a British Conservative Party politician and headhunter. She was a Member of Parliament (MP) in the House of Commons from 1984 to 2005. She became a member of the House of Lords in 2005."
     },
     {
       "id": "03-12-1947-fb079820",
@@ -882,7 +956,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.\n\nAfter the end of the Second World War in 1945, during which the US and USSR had been allies, the USSR installed satellite governments in its occupied territories in Eastern Europe and North Korea by 1949, resulting in the political division of Europe (and Germany) by an \"Iron Curtain\". The USSR tested its first nuclear weapon in 1949, four years after the US used its own on Hiroshima and Nagasaki, and allied with the People's Republic of China, founded in 1949."
     },
     {
       "id": "03-12-1947-b54df814",
@@ -903,7 +979,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Willard Mitt Romney (born March 12, 1947) is an American businessman and retired politician who served as a United States senator from Utah from 2019 to 2025 and as the 70th governor of Massachusetts from 2003 to 2007. A member of the Republican Party, he was the party's nominee in the 2012 presidential election.\n\nThe youngest child of former Michigan governor and U.S. Housing and Urban Development Secretary George W. Romney, Romney served as a missionary in France for the Church of Jesus Christ of Latter-day Saints (LDS Church). After earning joint JD–MBA degrees from Harvard University in 1975, Romney moved to Boston and joined Bain & Company in 1977, later becoming its chief executive officer. In 1984 he co-founded Bain Capital, which grew into one of the nation's largest private equity firms.\n\nRomney ran as the Republican nominee in the 1994 United States Senate election in Massachusetts, losing to Democratic incumbent Ted Kennedy. Subsequently, he resumed his position at Bain Capital and later moved to Utah, where a successful stint as president and CEO of the then-struggling 2002 Winter Olympics led to the relaunch of Romney's political career. He subsequently won the 2002 Massachusetts gubernatorial election."
     },
     {
       "id": "03-12-1946-168a285b",
@@ -924,7 +1002,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 74,
+      "extract": "Ferenc Szálasi (6 January 1897 – 12 March 1946) was a Hungarian military officer, politician, Nazi sympathizer and founder of the far-right fascist Arrow Cross Party who headed the government of Hungary during the country's occupation by Nazi Germany in the final stages of World War II.\n\nSzálasi served with distinction during World War I as an officer in the Austro-Hungarian Army. In 1925, he became a staff officer of the restored Kingdom of Hungary under Regent Miklós Horthy. Initially apolitical, Szálasi embraced right-wing ultranationalism in the early 1930s and became a passionate advocate of the irredentist Hungarism. In 1937, he founded the Hungarian National Socialist Party, having retired from the military and fully devoted himself to politics. He attracted considerable support through his virulently nationalist and antisemitic program, while his followers became increasingly radical, leading to his imprisonment in 1938. While in prison, he was proclaimed leader of the far-right Nazi Arrow Cross Party, which quickly became one of the most powerful political forces in the country. Szálasi was granted amnesty in 1940, but had to operate his party clandestinely after Horthy outlawed it on the outbreak of World War II.\n\nFollowing the German occupation of Hungary in March 1944 and Horthy's ousting in October, Szálasi was made head of government and head of state."
     },
     {
       "id": "03-12-1945-3c572bd7",
@@ -945,7 +1025,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Anne Summers (born 12 March 1945) is an Australian writer and columnist, best known as a leading feminist, editor and publisher. She was formerly First Assistant Secretary of the Office of the Status of Women in the Department of the Prime Minister and Cabinet. Her contributions are also noted in The Australian Media Hall of Fame biographical entry."
     },
     {
       "id": "03-12-1942-c039d7d4",
@@ -966,7 +1048,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "The Battle of Java (Invasion of Java, Operation J) was a battle of the Pacific theatre of World War II. It occurred on the island of Java from 28 February–12 March 1942. It involved forces from the Empire of Japan, which invaded on 28 February 1942, and Allied personnel. Allied commanders signed a formal surrender at Japanese headquarters at Bandung on 12 March."
     },
     {
       "id": "03-12-1942-b80a8c20",
@@ -987,7 +1071,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Sir William Henry Bragg (2 July 1862 – 12 March 1942) was a British X-ray crystallographer who uniquely shared a Nobel Prize with his son Lawrence Bragg – the 1915 Nobel Prize in Physics \"for their services in the analysis of crystal structure by means of X-rays,\" an important step in the development of X-ray crystallography."
     },
     {
       "id": "03-12-1940-5ba6661f",
@@ -1008,7 +1094,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 62,
+      "extract": "The Moscow Peace Treaty was signed by Finland and the Soviet Union on 12 March 1940, and the ratifications were exchanged on 21 March. It marked the end of the 105-day Winter War, upon which Finland ceded border areas to the Soviet Union. The treaty was signed by Vyacheslav Molotov, Andrei Zhdanov and Aleksandr Vasilevsky for the Soviet Union, and Risto Ryti, Juho Kusti Paasikivi, Rudolf Walden and Väinö Voionmaa for Finland. The terms of the treaty were not reversed after the dissolution of the Soviet Union. The Karelian question refers to the debate within Finland over the possible reacquisition of this ceded territory."
     },
     {
       "id": "03-12-1940-a3240a6a",
@@ -1024,7 +1112,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "The Turenki rail accident occurred on 12 March 1940, at 05:30 local time (03:30 UTC) near Turenki, Finland, and remains the worst rail accident in Finnish history. A troop train carrying soldiers of the 71st Supply Company and horses south from Loimaa to Viipuri collided with a northbound freight train. The two trains were travelling at 40 km/h (25 mph) and 25–30 km/h (15–19 mph) respectively at the time of collision. The death toll was particularly high due to many troop carriages being crushed; the carriages had initially been located at the rear of the train but were moved to the front just behind the locomotive at Toijala as the train changed direction. Rescue operations were also delayed.\n\nThe accident was caused by a signalling error; the signaller, who was still on probation and who had been awake for the past 36 hours, mistakenly cleared the freight train to pass Turenki north towards the Harviala railroad station, even though the troop train had already passed the latter station which had been chosen as the place the two trains would pass each other. The signaller was sentenced to a two-year, one-month and ten-day prison sentence and to pay 30 000 Finnish marks in compensation."
     },
     {
       "id": "03-12-1938-2fc621e4",
@@ -1045,7 +1135,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The Anschluss, also known as the Anschluß Österreichs (, English: Annexation of Austria), was the annexation of the Federal State of Austria into Nazi Germany on 12 March 1938.\n\nThe idea of an Anschluss (a united Austria and Germany that would form a \"Greater Germany\") arose after the 1871 unification of Germany excluded Austria and the German Austrians from the Prussian-dominated German Empire. It gained support after the Austro-Hungarian Empire fell in 1918. The new Republic of German-Austria attempted to form a union with Germany, but the 1919 Treaty of Saint Germain and Treaty of Versailles forbade both the union and the continued use of the name \"German-Austria\" (Deutschösterreich); they also stripped Austria of some of its territories, such as the Sudetenland. This left Austria without most of the territories it had ruled for centuries amidst an economic crisis.\n\nBy the 1920s, the Anschluss proposal had strong support in both Austria and Germany, particularly from many Austrian citizens of the political left and center. One vehement supporter was prominent Social Democrat leader Otto Bauer, who served as the Austrian foreign minister in 1918–1919. Support for unification with Germany came mainly from the belief that Austria, stripped of its imperial land, was not viable economically."
     },
     {
       "id": "03-12-1934-1f86fd67",
@@ -1066,7 +1158,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Francisco José Ayala Pereda (March 12, 1934 – March 3, 2023) was a Spanish-American evolutionary biologist and philosopher who was a longtime faculty member at the University of California, Irvine, and University of California, Davis.\n\nAyala was previously president and chairman of the board of the American Association for the Advancement of Science. At University of California, Irvine, his academic appointments included University Professor and Donald Bren Professor of Biological Sciences, Ecology & Evolutionary Biology (School of Biological Sciences), Professor of Philosophy (School of Humanities), and Professor of Logic and the Philosophy of Science (School of Social Sciences).\n\nAyala's employment at UC Irvine ended in 2018 after the university issued a report relating to allegations of sexual harassment claims against him. Ayala denied having \"intentionally caused sexual harassment to anybody.\" His name was removed from the School of Biological Sciences, the Science Library, as well as various graduate fellowships, scholarship programs, and endowed chairs."
     },
     {
       "id": "03-12-1933-9b53e846",
@@ -1087,7 +1181,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Great Depression was a severe global economic downturn from 1929 to 1939. The period was marked by high rates of unemployment and poverty, drastic reductions in industrial production and international trade, and widespread bank and business failures around the world. The economic contagion began in 1929 in the United States, the largest economy in the world, with the devastating Wall Street crash of 1929 often considered the beginning of the Depression. Among the countries with the most unemployed were the U.S., the United Kingdom, and Germany.\n\nThe Depression was preceded by a period of industrial growth and social development known as the \"Roaring Twenties\". Much of the profit generated by the boom was invested in speculation, such as in the stock market, contributing to growing wealth inequality. Banks were subject to minimal regulation, resulting in loose lending and widespread debt. By 1929, declining spending had led to reductions in manufacturing output and rising unemployment. Share values continued to rise until the October 1929 crash, after which the slide continued until July 1932, accompanied by a loss of confidence in the financial system. By 1933, the U.S. unemployment rate had risen to 25%, about one-third of farmers had lost their land, and 9,000 of its 25,000 banks had gone out of business."
     },
     {
       "id": "03-12-1932-044f806d",
@@ -1108,7 +1204,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Andrew Jackson Young Jr. (born March 12, 1932) is an American politician, diplomat, and activist. Beginning his career as a pastor, Young was an early leader in the civil rights movement, serving as executive director of the Southern Christian Leadership Conference (SCLC) and as a close confidant to Martin Luther King Jr. A member of the Democratic Party, Young later became active in politics, serving as a U.S. Congressman from Georgia, United States Ambassador to the United Nations in the Carter Administration, and 55th Mayor of Atlanta. He was the first Black American elected to Congress from Georgia since Reconstruction, as well as one of the first two Black Americans elected to Congress from the former Confederacy since Reconstruction. Since leaving office, Young has founded or served in many organizations working on issues of public policy and political lobbying."
     },
     {
       "id": "03-12-1930-e6ba2824",
@@ -1128,7 +1226,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Mohandas Karamchand Gandhi (2 October 1869 – 30 January 1948) was an Indian lawyer, anti-colonial nationalist, and political ethicist who employed nonviolent resistance to lead the successful campaign for India's independence from British rule, and whose legacy would later inspire movements for civil rights and freedom across the world. The honorific Mahātmā (Sanskrit: \"great-souled\", \"venerable\"), first applied to him in 1914 in South Africa, is now used throughout the world.\n\nBorn and raised in a Hindu family in coastal Gujarat, Gandhi was trained in the law at the Inner Temple in London and was called to the bar at the age of 22. After two uncertain years in India, where he was unable to start a successful law practice, Gandhi moved to South Africa in 1893 to represent an Indian merchant in a lawsuit. He went on to live in South Africa for the next 21 years. Here, Gandhi raised a family and first employed nonviolent resistance in a campaign for civil rights. In 1915, aged 45, he returned to India and soon set about organising peasants, farmers, and urban labourers to protest against discrimination and excessive land tax.\n\nAssuming leadership of the Indian National Congress in 1921, Gandhi led nationwide campaigns for easing poverty, expanding women's rights, building religious and ethnic amity, ending untouchability, and, above all, achieving swaraj or self-rule."
     },
     {
       "id": "03-12-1930-34e637a0",
@@ -1149,7 +1249,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Mohandas Karamchand Gandhi (2 October 1869 – 30 January 1948) was an Indian lawyer, anti-colonial nationalist, and political ethicist who employed nonviolent resistance to lead the successful campaign for India's independence from British rule, and whose legacy would later inspire movements for civil rights and freedom across the world. The honorific Mahātmā (Sanskrit: \"great-souled\", \"venerable\"), first applied to him in 1914 in South Africa, is now used throughout the world.\n\nBorn and raised in a Hindu family in coastal Gujarat, Gandhi was trained in the law at the Inner Temple in London and was called to the bar at the age of 22. After two uncertain years in India, where he was unable to start a successful law practice, Gandhi moved to South Africa in 1893 to represent an Indian merchant in a lawsuit. He went on to live in South Africa for the next 21 years. Here, Gandhi raised a family and first employed nonviolent resistance in a campaign for civil rights. In 1915, aged 45, he returned to India and soon set about organising peasants, farmers, and urban labourers to protest against discrimination and excessive land tax.\n\nAssuming leadership of the Indian National Congress in 1921, Gandhi led nationwide campaigns for easing poverty, expanding women's rights, building religious and ethnic amity, ending untouchability, and, above all, achieving swaraj or self-rule."
     },
     {
       "id": "03-12-1930-25fe2e7a",
@@ -1170,7 +1272,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Sir Antony Arthur Acland (12 March 1930 – 8 September 2021) was a British diplomat and a provost of Eton College."
     },
     {
       "id": "03-12-1929-80a31b6b",
@@ -1191,7 +1295,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "Win Tin was a Burmese journalist, politician and political prisoner. He co-founded the National League for Democracy (NLD). He was imprisoned by the military government for 19 years (1989–2008) for his writings and his leadership position in the NLD."
     },
     {
       "id": "03-12-1929-e7f1b93f",
@@ -1212,7 +1318,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "Asa Griggs Candler Sr. (December 30, 1851 – March 12, 1929) was an American business magnate and politician who in 1888 purchased the Coca-Cola recipe for $2300 (equivalent to $82,417 in 2025) from chemist John Stith Pemberton in Atlanta, Georgia. Candler founded the Coca-Cola Company in 1892 and developed it as a major company.\n\nProminent among civic leaders of Atlanta, Candler was elected and served as the 41st mayor of the city, from 1916 to 1919. Candler Field, the site of the present-day Hartsfield–Jackson Atlanta International Airport, was named after him, as is Candler Park in Atlanta. As head of Coca-Cola, he built the Candler Building in Atlanta, as well as one in Kansas City (which became known as the Western Auto Building), a Candler Building in New York City, and one in what is now known as the Inner Harbor area of Baltimore, Maryland."
     },
     {
       "id": "03-12-1928-92b37960",
@@ -1233,7 +1341,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "California is a state in the Western United States. It is bordered by Oregon to the north, the Mexican state of Baja California to the south, Nevada to the east, Arizona to the southeast, and the Pacific Ocean to the west. With a population of over 39 million across an area of 163,696 square miles (423,970 km2), it is the most populous U.S. state and the third largest by land area.\n\nBefore European colonization, California was one of the most culturally and linguistically diverse areas in pre-Columbian North America. European exploration in the 16th and 17th centuries led to the colonization by the Spanish Empire. The area became a part of Mexico in 1821, as a result of its successful war for independence. Following the U.S. conquest of California, part of the Mexican-American War, California was ceded to the United States in 1848. The California gold rush started in 1848 and led to social and demographic changes, including the California genocide. It organized itself and was admitted as the 31st state in 1850 as a free state, following the Compromise of 1850.\n\nGreater Los Angeles and the San Francisco Bay Area are the nation's second and fifth most populous combined statistical areas. Los Angeles is the state's most populous city and is ranked second in population in the nation. California's capital is Sacramento."
     },
     {
       "id": "03-12-1928-1c89211f",
@@ -1253,7 +1363,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "The St. Francis Dam, or the San Francisquito Dam, was a concrete gravity-arch dam located in San Francisquito Canyon in northern Los Angeles County, California, United States, that was built between 1924 and 1926. The dam failed catastrophically in 1928, killing at least 431 people in the subsequent flood, in what is considered to have been one of the worst American civil engineering disasters of the 20th century and the third-greatest loss of life in California history.\n\nThe dam was built to serve the growing water needs of the city of Los Angeles, creating a large regulating and storage reservoir that was an integral part of the Los Angeles Aqueduct. It was located in San Francisquito Canyon of the Sierra Pelona Mountains, about 40 miles (64 km) northwest of downtown Los Angeles, and approximately 10 miles (16 km) north of the present day city of Santa Clarita.\n\nHowever, a defective soil foundation and design flaws led to the dam's collapse just two years after its completion. Its failure ended the career of William Mulholland, the general manager and chief engineer of the Bureau of Water Works and Supply (now the Los Angeles Department of Water and Power)."
     },
     {
       "id": "03-12-1927-d858e763",
@@ -1274,7 +1386,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Emmett Norman Leith (March 12, 1927 in Detroit, Michigan – December 23, 2005 in Ann Arbor, Michigan) was a professor of electrical engineering at the University of Michigan and, with Juris Upatnieks of the University of Michigan, the co-inventor of three-dimensional holography.\n\nLeith received his B.S. in physics from Wayne State University in 1949 and his M.S. in physics in 1952. He received his Ph.D. in electrical engineering from Wayne State in 1978. Much of Leith's holographic work was an outgrowth of his research on synthetic aperture radar (SAR) performed while a member of the Radar Laboratory of the University of Michigan's Willow Run Laboratory beginning in 1952. Leith joined the University of Michigan as a research assistant and was promoted to graduate research assistant in 1955, research associate in 1956, research engineer in 1960, associate professor in 1965, and full professor in 1968.\n\nProfessor Leith and his coworker Juris Upatnieks at the University of Michigan displayed three-dimensional hologram at a conference of the Optical Society of America in 1964."
     },
     {
       "id": "03-12-1927-b9272de6",
@@ -1295,7 +1409,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Raúl Ricardo Alfonsín (12 March 1927 – 31 March 2009) was an Argentine lawyer and statesman who served as president of Argentina from 10 December 1983 to 8 July 1989. He was the first democratically elected president after the National Reorganization Process. Ideologically, he identified as a radical and a social democrat, serving as the leader of the Radical Civic Union from 1983 to 1991, 1993 to 1995, 1999 to 2001 . His political approach was known as \"Alfonsinism\".\n\nBorn in Chascomús, Buenos Aires Province, Alfonsín began his studies of law at the National University of La Plata and was a graduate of the University of Buenos Aires. He was affiliated with the Radical Civic Union (UCR), joining the faction of Ricardo Balbín after the party split. He was elected a deputy in the legislature of the Buenos Aires province in 1958, during the presidency of Arturo Frondizi, and a national deputy during the presidency of Arturo Umberto Illia. He opposed both sides of the Dirty War, and several times filed a writ of Habeas corpus, requesting the freedom of victims of forced disappearances, during the National Reorganization Process. He denounced the crimes of the military dictatorships of other countries and opposed the actions of both sides in the Falklands War as well."
     },
     {
       "id": "03-12-1927-c062b30c",
@@ -1316,7 +1432,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 35,
+      "extract": "Sudharmono (EVO: Soedharmono; 12 March 1927 – 25 January 2006), also known by his nickname Pak Dar, was an Indonesian Army officer and politician who served as the fifth vice president of Indonesia from 1988 until 1993 under the New Order regime. Previously, he served in several positions in the government and military, including as the Chairman of Golkar, State Secretary of Indonesia, and a lieutenant general in the army.\n\nSudharmono was born on 12 March 1927, in Gresik, East Java. He completed his Middle School education in 1945. Following the Proclamation of Indonesian Independence, he dropped out from any further education to join the army in the Indonesian National Revolution. He became the Commander of the Ronggolawe Division in the army, a position which he held throughout the war. After the Dutch retreated from Indonesia in 1949, Sudharmono completed his Secondary education before going to Jakarta in 1952 to join the Military Law Academy, which he completed the course in 1956. He then served in Medan, North Sumatra, as an Army Attorney from 1957 to 1961. He remained in the army until 1968 and served in the Indonesia–Malaysia confrontation and the Supreme Operations Command (KOTI)."
     },
     {
       "id": "03-12-1926-994a386d",
@@ -1337,7 +1455,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "George Ryoichi Ariyoshi (Japanese: 有吉 良一, romanized: Ariyoshi Ryōichi, March 12, 1926 – April 19, 2026) was an American lawyer and politician who served as the third governor of Hawaii from 1974 to 1986. A Democrat, he was Hawaii's longest-serving governor and the first American of Asian descent to serve as governor of a U.S. state. He assumed gubernatorial powers and duties when Governor John A. Burns was declared incapacitated in October 1973 and was elected in 1974 (assuming governorship December 1974), becoming the first Asian-American to be elected governor of a U.S. state or territory. His lengthy tenure of over 13 years is a record likely to remain unbroken due to term limits enacted after he left office."
     },
     {
       "id": "03-12-1925-c0713256",
@@ -1358,7 +1478,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Sun Yat-sen (12 November 1866 – 12 March 1925) was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT). Sun is credited with leading the 1911 Revolution and overthrowing the Qing dynasty. He served as the first president of the Provisional Government of the Republic of China (1912) and as the inaugural premier of the Kuomintang.\n\nBorn to a poor peasant family in Guangdong, Sun was educated in Hawaii before graduating from the Hong Kong College of Medicine for Chinese in 1892. In 1894 he submitted a petition to reform the Qing government to Li Hongzhang, which was rejected. Sun subsequently went into exile and led anti-Qing movements overseas, founding the Revive China Society, the Tongmenghui, and the People's News.\n\nFollowing the 1911 Revolution, Sun proclaimed the establishment of the Republic of China but relinquished the presidency to Beiyang Army leader Yuan Shikai in exchange for securing the Qing court's abdication. After the assassination of Song Jiaoren in 1913, widely attributed to Yuan, Sun led a failed Second Revolution against him, after which Sun fled to Japan. In 1917, Sun established a Constitutional Protection junta in Guangzhou, but before his planned Northern Expedition against the warlords, he was forced to resign due to infighting."
     },
     {
       "id": "03-12-1920-bb625d05",
@@ -1379,7 +1501,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "The Kapp Putsch, also known as the Kapp–Lüttwitz Putsch, was an abortive coup d'état against the German national government in Berlin on 13 March 1920. Named after its leaders Wolfgang Kapp and Walther von Lüttwitz, its goal was to undo the German Revolution of 1918–1919, overthrow the Weimar Republic, and establish an autocratic government. It was supported by parts of the Reichswehr, as well as nationalist and monarchist factions.\n\nAlthough the legitimate German government was forced to flee the city, the coup failed after a few days, when large sections of the German population joined a general strike called by the government. Most civil servants refused to cooperate with Kapp and his allies. Despite its failure, the Putsch had significant consequences for the future of the Weimar Republic. It was also one of the direct causes of the Ruhr uprising a few weeks later, which the government suppressed by military force, after having dealt leniently with leaders of the Kapp Putsch. These events polarised the German electorate, resulting in a shift in the majority after the June 1920 Reichstag election."
     },
     {
       "id": "03-12-1918-34ea05b3",
@@ -1400,7 +1524,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Moscow is the capital and largest city of Russia, situated on the Moskva River in Central Russia. The city has a population estimated at more than 13 million residents within city limits, more than 19.1 million residents in the urban area, and more than 21.5 million residents in the metropolitan area. The city covers an area of 2,511 square kilometers (970 sq mi); the urban area covers 5,891 square kilometers (2,275 sq mi); and the metropolitan area covers more than 26,000 square kilometers (10,000 sq mi). Moscow is among the world's largest cities: the most populous city entirely in Europe, the largest urban and metropolitan areas in Europe, and the largest city by land area on the European continent.\n\nFirst documented in 1147, Moscow became the capital of the Grand Principality of Moscow, which led the unification of Russian lands in the 15th century and became the center of a unified state. Following the proclamation of the Tsardom of Russia in 1547, Moscow remained the country's political and economic center for most of its history. During the reign of Peter the Great, the Russian capital was moved to the newly founded city of Saint Petersburg in 1712, leading to a decline in Moscow's importance throughout the imperial period."
     },
     {
       "id": "03-12-1913-f291dbb7",
@@ -1421,7 +1547,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Capital Hill (postcode: 2600) is the location of Parliament House, Canberra, at the south apex of the land axis of the Parliamentary Triangle."
     },
     {
       "id": "03-12-1913-ad66e6dc",
@@ -1437,7 +1565,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "Yashwantrao Balwantrao Chavan (12 March 1913 – 25 November 1984) was an Indian independence activist and politician who served as 5th Deputy Prime Minister of India in the short-lived Charan Singh ministry in 1979. He served as the last Chief Minister of Bombay State and the first of Maharashtra after the latter was created by the division of Bombay State. His also held significant ministerial post was as the 8th Minister of Finance from 1970 to 1971 and from 1971 to 1974.\n\nHe was a strong Congress leader, co-operative leader, social activist and writer. He was popularly known as Leader of Common People. He advocated social democracy in his speeches and articles and was instrumental in establishing co-operatives in Maharashtra for the betterment of the farmers."
     },
     {
       "id": "03-12-1912-476d8f69",
@@ -1458,7 +1588,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Girl Guides are organisations within the Scout Movement, originally and largely still for girls and women only, with distinct names, emblems, programs and other characteristics. The Girl Guides began in 1910 with the formation of The Girl Guides Association in the United Kingdom, following which, Girl Guide organisations were formed in other countries."
     },
     {
       "id": "03-12-1911-d6e26734",
@@ -1479,7 +1611,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Gustavo Díaz Ordaz Bolaños (12 March 1911 – 15 July 1979) was a Mexican politician and member of the Institutional Revolutionary Party (PRI). He served as the President of Mexico from 1964 to 1970. Previously, he served as a member of the Chamber of Deputies for Puebla's 1st district, a senator of the Congress of the Union for Puebla, and Secretary of the Interior.\n\nDíaz Ordaz was born in San Andrés Chalchicomula, and obtained a law degree from the University of Puebla in 1937 where he later became its vice-rector. He represented Puebla's 1st district in the Chamber of Deputies from 1943 to 1946. Subsequently, he represented the same state in the Chamber of Senators from 1946 to 1952 becoming closely acquainted with then-senator Adolfo López Mateos. Díaz Ordaz was a CIA asset, known by the cryptonym, LITEMPO-2.\n\nDíaz Ordaz joined the campaign of Adolfo Ruiz Cortines for the 1952 election and subsequently worked for the Secretariat of the Interior under Ángel Carvajal Bernal. He became the secretary following López Mateos' victory in the 1958 election, and exercised de facto executive power during the absences of the president, particularly during the Cuban Missile Crisis. In 1963, the PRI announced him as the presidential candidate for the 1964 election, he received 88.81% of the popular vote."
     },
     {
       "id": "03-12-1910-472475e9",
@@ -1500,7 +1634,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Masayoshi Ōhira (大平 正芳, Ōhira Masayoshi; 12 March 1910 – 12 June 1980) was a Japanese politician who served as prime minister of Japan from 1978 until his death in 1980.\n\nBorn in Kagawa Prefecture, Ōhira worked in the Ministry of Finance from 1936, and served as the private secretary to Hayato Ikeda, finance minister from 1949 to 1952. Ōhira was first elected to the Diet in 1952, and served as foreign minister in Ikeda's cabinet from 1962 to 1964 and as international trade and industry minister from 1968 to 1970 under Eisaku Satō. He took over Ikeda's faction of the Liberal Democratic Party and later served as foreign minister from 1972 to 1974 under Kakuei Tanaka and as finance minister from 1974 to 1976 under Takeo Miki. He succeeded Takeo Fukuda as LDP president and prime minister in 1978. After his government was defeated in a no-confidence vote, Ōhira decided to call the 1980 election rather than resign, but died suddenly of a heart attack. He is the most recent Japanese premier to die in office."
     },
     {
       "id": "03-12-1908-ecc7e638",
@@ -1521,7 +1657,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "David Saul Marshall (né Mashal; 12 March 1908 – 12 December 1995) was a Singaporean lawyer, politician, and diplomat who served as the first chief minister of Singapore from April 1955 to June 1956. He resigned after just over a year into his chief ministership after the British rejected his delegation to London regarding negotiations for Singapore's self-governance.\n\nBorn in colonial Singapore to Jewish parents, Marshall studied at Saint Andrew's Secondary School and Raffles Institution. He attended the University of London in 1934, returning to Singapore in 1937 to begin his law practice. In 1938, Marshall began volunteering with the Singapore Volunteer Corps. Following the surrender of Singapore, Marshall became a prisoner-of-war and was interned at Changi Prison before being sent to Japan. He returned to Singapore in 1946 after Japan's surrender. He joined the newly created Progressive Party (PP) the following year, but left in 1953 following disputes with the party and its leader C. C. Tan. He then founded the Labour Front (LF) with Lim Yew Hock and Francis Thomas, serving as its first chairman. The LF contested at the 1955 general election, where they won the most seats with 10, and Marshall was named the first chief minister as the LF's leader.\n\nAs chief minister, Marshall faced strikes and riots, a constitutional crisis, and internal problems with the LF."
     },
     {
       "id": "03-12-1900-a0a53a8b",
@@ -1542,7 +1680,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Sylvi Kekkonen (née Uino; 12 March 1900 – 2 December 1974) was a Finnish writer and the longest-serving First Lady of Finland."
     },
     {
       "id": "03-12-1898-5f8a0455",
@@ -1563,7 +1703,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Zacharias Topelius (14 January 1818 – 12 March 1898) was a Finnish author, poet, journalist, historian, and rector of the University of Helsinki who wrote novels related to Finnish history. He wrote his works exclusively in Swedish, although they were translated early on into Finnish. In Finland Topelius emerged as one of the foremost heirs to Sir Walter Scott’s legacy of exploring the nation through the historical novel."
     },
     {
       "id": "03-12-1881-5b22393e",
@@ -1583,7 +1725,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "Andrew Watson (24 May 1856 – 8 March 1921) was a Scottish footballer who is widely considered to be the first black person to play association football at international level. He played three matches for Scotland between 1881 and 1882. Arthur Wharton was previously commonly thought to be the first black player, as he was the first black professional footballer to play in the Football League, but Watson's career predated him by over a decade. There is evidence that Watson was paid professionally when at Bootle in 1887, two years prior to Wharton becoming a professional with Rotherham Town; however, the Merseyside club did not play in the Football League at the time Watson played there."
     },
     {
       "id": "03-12-1881-4da7ed4c",
@@ -1604,7 +1748,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Väinö Alfred Tanner (12 March 1881 – 19 April 1966; surname until 1895 Thomasson) was a leading figure in the Social Democratic Party of Finland, and a pioneer and leader of the cooperative movement in Finland. He was Prime Minister of Finland in 1926–1927."
     },
     {
       "id": "03-12-1877-e67e27f6",
@@ -1625,7 +1771,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Wilhelm Frick (12 March 1877 – 16 October 1946) was a German politician of the Nazi Party (NSDAP) and convicted war criminal. He served as Minister of the Interior in Adolf Hitler's cabinet from 1933 to 1943 and as the last governor of the Protectorate of Bohemia and Moravia.\n\nAs the head of the Kriminalpolizei (criminal police) in Munich, Frick took part in Hitler's failed Beer Hall Putsch of 1923, for which he was convicted of high treason. He managed to avoid imprisonment and soon afterwards became a leading figure of the Nazi Party (NSDAP) in the Reichstag. In 1930, Frick became the first Nazi to hold a ministerial-level post at any level in Germany. He served in Thuringia as the state Minister of the Interior.\n\nAfter Hitler became Chancellor of Germany in 1933, Frick joined the new government and was named Minister of the Interior. Additionally, on 21 May 1935, Frick was named Generalbevollmächtigter für die Reichsverwaltung (General Plenipotentiary for the Administration of the Reich). He was instrumental in formulating laws that consolidated the Nazi regime (Gleichschaltung), as well as laws that defined the Nazi racial policy, most notoriously the Nuremberg Laws. On 30 August 1939, immediately prior to the outbreak of the Second World War, Frick was appointed by Hitler to the six-person Council of Ministers for Defense of the Reich which operated as a war cabinet."
     },
     {
       "id": "03-12-1869-cd33d075",
@@ -1646,7 +1794,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "George William Forbes (12 March 1869 – 17 May 1947) was a New Zealand politician who served as the 22nd prime minister of New Zealand from 28 May 1930 to 6 December 1935. He was the last leader of the remnant of the Liberal Party having entered the House of Representatives in 1908 as a Radical in that party. Forbes was a co-founder of the United Party in 1927. Later he was a founder of the New Zealand National Party in 1936 and the party's first parliamentary leader.\n\nForbes was born in Lyttelton near Christchurch and he later began farming at Cheviot, North Canterbury. He became active in local politics. Forbes was first elected as a Liberal Party member of parliament in 1908 for the North Canterbury electorate of Hurunui. From the mid-1920s the Liberal Party changed its name twice and Forbes was elected leader in 1925, shortly after it had adopted the name National Party. He was the leader in 1928 when the party changed its name to the United Party, he was again elected leader in May 1930, and he initially led the newly created National Party in 1936. With the long decline of the Liberal Party since 1912, his rise to power as prime minister was somewhat unexpected, until he became the obvious successor to an increasingly incapacitated Sir Joseph Ward in 1930. It was his misfortune to take office during the very worst period of the Great Depression."
     },
     {
       "id": "03-12-1864-82fe176e",
@@ -1667,7 +1817,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 42,
+      "extract": "William Halse Rivers Rivers (12 March 1864 – 4 June 1922) was an English anthropologist, neurologist, ethnologist and psychiatrist known for treatment of First World War officers suffering shell shock. Rivers' most famous patient was the war poet Siegfried Sassoon, with whom he remained close friends until his own sudden death.\n\nDuring the early years of the 20th century, Rivers developed new lines of psychological research. He was the first to use a double-blind procedure in investigating physical and psychological effects of consumption of tea, coffee, alcohol and drugs. For a time he directed centres for psychological studies at two colleges, and he was made a Fellow of St John's College, Cambridge. He also participated in the Torres Strait Islands expedition of 1898, the basis for his seminal work on kinship in anthropology."
     },
     {
       "id": "03-12-1863-d0af76d7",
@@ -1688,7 +1840,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "General Gabriele D'Annunzio, Prince of Montenevoso (12 March 1863 – 1 March 1938), sometimes written d'Annunzio as he used to sign himself, was an Italian poet, playwright, orator, journalist, aristocrat, and Royal Italian Army officer during World War I. He occupied a prominent place in Italian literature from 1889 to 1910 and in its political life from 1914 to 1924. In 1924, he was awarded the title of Prince of Montenevoso by King Victor Emmanuel III. He had the epithets il Profeta (The Prophet) and il Vate (The Poet): vate stems from the Latin vates, meaning a prophetic, divinatory, or inspirational poet.\n\nD'Annunzio was associated with the Decadent movement in his literary works, which interplayed closely with French symbolism and British aestheticism. Such works represented a turn against the naturalism of the preceding romantics and was both sensuous and mystical. He came under the influence of Friedrich Nietzsche, which would find outlets in his literary and later political contributions. His affairs with several women, including Eleonora Duse and Luisa Casati, received public attention. In his politics, which evolved many times, he associated himself with socialism and the progressivist views of the political left, responding to the illiberal and reactionary policies of Luigi Pelloux, as well as with the Historical Far Left."
     },
     {
       "id": "03-12-1863-f1436393",
@@ -1709,7 +1863,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "Vladimir Ivanovich Vernadsky (Russian: Владимир Иванович Вернадский), known in Ukraine as Volodymyr Ivanovych Vernadsky (Ukrainian: Володимир Іванович Вернадський; 12 March [O.S. 28 February] 1863 – 6 January 1945), was a Russian, Ukrainian, and Soviet mineralogist and geochemist who is considered one of the founders of geochemistry, biogeochemistry, and radiogeology. He was one of the founders and the first president of the Ukrainian Academy of Sciences (now National Academy of Sciences of Ukraine). Vladimir Vernadsky is most noted for his 1926 book The Biosphere in which he inadvertently worked to popularize Eduard Suess's 1875 term biosphere, by hypothesizing that life is the geological force that shapes the earth. In 1943 he was awarded the Stalin Prize. Vernadsky's portrait is depicted on the Ukrainian ₴1,000 hryvnia banknote."
     },
     {
       "id": "03-12-1862-9588d6b3",
@@ -1730,7 +1886,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "Brother Jonathan was a paddle steamer that struck an uncharted rock near Point St. George, off the coast of Crescent City, California, on July 30, 1865. The ship was carrying 244 passengers and crew, with a large shipment of gold. Only 19 people survived, making it the deadliest shipwreck up to that time on the Pacific Coast of the United States. Based on the passenger and crew list, 225 people are believed to have died. Its location was not discovered until 1993 and a portion of the gold was recovered in 1996. The ship was also instrumental in setting off the 1862 smallpox epidemic in the Pacific Northwest, which killed thousands of Indigenous people in the region."
     },
     {
       "id": "03-12-1821-935a3d8d",
@@ -1751,7 +1909,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 65,
+      "extract": "Sir John Joseph Caldwell Abbott (March 12, 1821 – October 30, 1893) was the third prime minister of Canada, serving from 1891 to 1892. He held office as the leader of the Conservative Party.\n\nAbbott was born in what is now Saint-André-d'Argenteuil, Quebec. He studied law at McGill University and became one of Montreal's best-known lawyers, later returning to McGill as a professor of law and earning a Doctor of Civil Law degree. He was perhaps best known for his successful defence of the perpetrators of the St. Albans Raid. Abbott involved himself in politics from a young age, signing the Montreal Annexation Manifesto in 1849 – which he later regretted – and winning election to the Legislative Assembly of the Province of Canada in 1860. In the lead-up to Confederation he was a prominent advocate for the rights of English-speaking Quebecers.\n\nIn the 1867 federal election, Abbott was elected to the new House of Commons of Canada as a member of the Conservative Party. A telegram leaked from his office played a key part in the Pacific Scandal of 1873, which led to the downfall of John A. Macdonald's first government. Abbott was appointed to the Senate in 1887, in order to become leader of the Government in the Senate. He became prime minister in June 1891 following Macdonald's death in office."
     },
     {
       "id": "03-12-1811-bb521da8",
@@ -1772,7 +1932,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Peninsular War (1808–1814) was fought in the Iberian Peninsula by the Iberian nations Spain and Portugal, along with the United Kingdom, against the invading and occupying forces of the First French Empire during the Napoleonic Wars. In Spain, it is considered to overlap with the Spanish War of Independence. It overlapped with the War of the Fifth Coalition (1809) and the War of the Sixth Coalition (1812–1814).\n\nThe war can be said to have started when the French and Spanish armies invaded and occupied Portugal in 1807 by transiting through Spain, but it escalated in 1808 after Napoleonic France occupied Spain, which had been its ally. Napoleon Bonaparte forced the abdications of Ferdinand VII and his father Charles IV and then installed his brother Joseph Bonaparte on the Spanish throne and promulgated the Bayonne Constitution. Most Spaniards rejected French rule and fought a bloody war to oust them. The war on the peninsula lasted until the Sixth Coalition defeated Napoleon in 1814, and is regarded as one of the first wars of national liberation. It is also significant for the emergence of large-scale guerrilla warfare.\n\nIn 1808, the Spanish army in Andalusia defeated the French at the Battle of Bailén, considered the first open-field defeat of the Napoleonic army on a European battlefield."
     },
     {
       "id": "03-12-1806-e41eb39e",
@@ -1793,7 +1955,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 64,
+      "extract": "Jane Means Pierce (née Appleton; March 12, 1806 – December 2, 1863) was the first lady of the United States from 1853 to 1857, being married to Franklin Pierce, the 14th president of the United States. Born in Hampton, New Hampshire, she married Pierce, then a congressman, in 1834 despite her family's misgivings. She refused to live in Washington, D.C., and in 1842, she convinced her husband to retire from politics. He sought the Democratic presidential nomination without her knowledge in 1852 and was elected president later that year. Their only surviving son, Benjamin, was killed in a train accident before Franklin's inauguration, sending Jane into a deep depression that afflicted her for the rest of her life. Pierce was a reclusive first lady, spending the first two years of her husband's presidency mourning her son. Her duties at this time were often fulfilled by Abby Kent-Means. After Franklin's presidency, they traveled abroad for two years before settling in Massachusetts. She died of tuberculosis in 1863.\n\nPierce disliked political life and was unhappy in the role of first lady. She took interest in abolitionism, and attempted to influence her husband's decisions on the subject. A Puritan, Pierce was strictly religious and believed the tragedies she suffered were divine retribution for her and her husband's sins."
     },
     {
       "id": "03-12-1795-fea4c312",
@@ -1814,7 +1978,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "William Lyon Mackenzie (March 12, 1795 – August 28, 1861) was a Scottish-born Canadian-American journalist and politician. He founded newspapers critical of the Family Compact, a term used to identify the establishment of Upper Canada. He represented York County in the Legislative Assembly of Upper Canada and aligned with Reformers. He led the rebels in the Upper Canada Rebellion; after its defeat, he unsuccessfully rallied American support for an invasion of Upper Canada as part of the Patriot War. Although popular for criticising government officials, he failed to implement most of his policy objectives. He is one of the most recognizable Reformers of the early 19th century.\n\nRaised in Dundee, Scotland, Mackenzie emigrated to York, Upper Canada, in 1820. He published his first newspaper, the Colonial Advocate in 1824, and was elected a York County representative to the Legislative Assembly in 1827. York became the city of Toronto in 1834 and Mackenzie was elected its first mayor; he declined the Reformers' nomination to run in the 1835 municipal election. He lost his re-election for the Legislative Assembly in 1836; this convinced him that reforms to the Upper Canadian political system could only happen if citizens initiated an armed conflict. In 1837, he rallied farmers in the area surrounding Toronto and convinced Reform leaders to support the Upper Canada Rebellion."
     },
     {
       "id": "03-12-1784-b4a80083",
@@ -1835,7 +2001,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "William Buckland DD, FRS (12 March 1784 – 14 August 1856) was an English theologian, geologist and palaeontologist.\n\nHis work in the early 1820s proved that Kirkdale Cave in North Yorkshire had been a prehistoric hyena den, for which he was awarded the Copley Medal. It was praised as an example of how scientific analysis could reconstruct events in the distant past. He pioneered the use of fossilised faeces in reconstructing ecosystems, coining the term coprolites. Buckland also wrote the first full account of a fossil dinosaur, which he named Megalosaurus in 1824. He also discovered the so-called Red Lady of Paviland, one of the first discovered human skeletons now recognised as coming from the Upper Palaeolithic.\n\nBuckland followed the Gap Theory in interpreting the biblical account of Genesis as two widely separated episodes of creation. It had emerged as a way to reconcile the scriptural account with discoveries in geology suggesting the earth was very old. Early in his career Buckland believed he had found evidence of the biblical flood, but later saw that the glaciation theory of Louis Agassiz gave a better explanation, and played a significant role in promoting it."
     },
     {
       "id": "03-12-1753-1ec0fe67",
@@ -1856,7 +2024,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Jean Denis, comte Lanjuinais (12 March 1753 – 13 January 1827), was a French politician, lawyer, jurist, journalist, and historian."
     },
     {
       "id": "03-12-1735-6033f92f",
@@ -1877,7 +2047,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "François-Emmanuel Guignard, comte de Saint-Priest (12 March 1735 – 26 February 1821), was a French politician and diplomat during the Ancien Régime and French Revolution."
     },
     {
       "id": "03-12-1689-3a7dec75",
@@ -1898,7 +2070,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "James II and VII (14 October 1633 O.S. – 16 September 1701) was King of England and Ireland as James II and King of Scotland as James VII from February 1685 until he was deposed in the 1688 Glorious Revolution. The last Catholic monarch of England, Scotland, and Ireland, his reign was marked by conflicts over religion, absolutism and the divine right of kings; his deposition ended a century of political and civil strife by confirming the primacy of the English Parliament over the Crown.\n\nJames was the second surviving son of Charles I of England and Henrietta Maria of France, and was created Duke of York at birth. His conversion to Catholicism in the 1660s caused growing concern, particularly during the Exclusion Crisis of 1679–81, when attempts were made by Whigs to exclude him from the succession on religious grounds. However, the trauma of the brief republican Commonwealth of England 20 years earlier made the public reluctant to undermine the principle of hereditary succession. At the age of 51, James therefore succeeded to the throne with widespread support following the death of his elder brother, Charles II, with many believing that a Catholic monarchy would be temporary."
     },
     {
       "id": "03-12-1622-841ec69a",
@@ -1919,7 +2093,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Ignatius of Loyola (born Íñigo López de Oñaz y Loyola; c. 23 October 1491 – 31 July 1556) was a Spanish Catholic priest and theologian, who, with six companions, founded the religious order of the Society of Jesus (Jesuits), and became its first Superior General, in Paris in 1541.\n\nIgnatius envisioned the purpose of the Society of Jesus to be missionary work and teaching. In addition to the vows of chastity, obedience and poverty of other religious orders in the church, Loyola instituted a fourth vow for Jesuits of obedience to the Pope, to engage in projects ordained by the pontiff. Jesuits were instrumental in leading the Counter-Reformation.\n\nAs a former soldier, Ignatius paid particular attention to the spiritual formation of his recruits and recorded his method in the Spiritual Exercises (1548). In time, the method has become known as Ignatian spirituality. He was beatified in 1609 and was canonized as a saint on 12 March 1622. His feast day is celebrated on 31 July. He is the patron saint of the Basque provinces of Gipuzkoa and Biscay as well as of the Society of Jesus. He was declared the patron saint of all spiritual retreats by Pope Pius XI in 1922."
     },
     {
       "id": "03-12-1579-42b57162",
@@ -1940,7 +2116,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "The siege of Maastricht was a battle of the Eighty Years' War which lasted from March 12 to July 1, 1579. The Spanish were victorious."
     },
     {
       "id": "03-12-1539-4fe34da5",
@@ -1961,7 +2139,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "Thomas Boleyn, 1st Earl of Wiltshire, 1st Earl of Ormond, 1st Viscount Rochford KG, KB (c. 1477 – 12 March 1539), of Hever Castle in Kent, was an English diplomat and politician. He was the father of Anne Boleyn, the second wife of King Henry VIII, and was thus the maternal grandfather of Queen Elizabeth I. By Henry VIII, he was made a Knight of the Garter in 1523 and was elevated to the peerage as Viscount Rochford in 1525, and in 1529, he was further ennobled as Earl of Wiltshire and Earl of Ormond."
     },
     {
       "id": "03-12-1391-873393ef",
@@ -1982,7 +2162,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Konrad von Wallenrode (c. 1330s – 23 July 1393) was the 24th Grand Master of the Teutonic Knights, serving from 1391 to 1393. Modern sources are friendly towards Konrad, although they claim he was hot-blooded, proud, and had tendencies to be cruel.\n\nKonrad was the inspiration for Adam Mickiewicz's poem Konrad Wallenrod."
     },
     {
       "id": "03-12-1158-dd3b10ed",
@@ -2003,7 +2185,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Munich (German: München [ˈmʏnçn̩] ; Bavarian: Minga [ˈmɪŋɐ] ) is the capital and most populous city of the German state of Bavaria.\n\nAs of 31 December 2025, Munich had a population of 1,505,036 according to the Bavarian State Office for Statistics, making it the third most-populous city in Germany after Berlin and Hamburg. Munich is the largest city in Germany that is not a state of its own, and it ranks as the 11th-largest city in the European Union (EU). The metropolitan area has around 3 million inhabitants, and the broader Munich Metropolitan Region is home to about 6.2 million people. It is the third largest metropolitan region by GDP in the EU. Located on the Isar River near the Alps, it is the seat of the Upper Bavarian administrative region. With 4,800 people per km2, Munich is Germany's most densely populated municipality and the second-largest city in the Bavarian dialect area after Vienna.\n\nThe first record of Munich dates to 1158. The city has played an important role in Bavarian and German history. During the Reformation, it remained Catholic. Munich became the capital of the Kingdom of Bavaria in 1806 and developed as an artistic and technological hub. The House of Wittelsbach ruled until 1918, when the German revolution of 1918–1919 ended their reign and saw the short-lived Bavarian Soviet Republic."
     },
     {
       "id": "03-12-1088-758300d2",
@@ -2024,7 +2208,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "The 1088 papal election subsequent to the death of Pope Victor III in 1087 was held on 12 March 1088. Six cardinal-bishops, assisted by two lower-ranking cardinals, elected Cardinal-Bishop of Ostia Odon de Lagery as the new Pope. He assumed the name Urban II."
     },
     {
       "id": "03-12-538-1b8087d7",
@@ -2045,7 +2231,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The Ostrogoths (Latin: Ostrogothi, Austrogothi) were a Roman-era Germanic people who, in the 5th and 6th centuries, established one of the two major Gothic kingdoms within the Western Roman Empire. The Ostrogoths were associated with the earlier Greuthungi mentioned by Roman authors such as Ammianus Marcellinus, and later identified by the historian Jordanes with the realm of Ermanaric in the 4th century. Ancient sources often referred to them simply as \"Goths,\" but modern scholarship distinguishes them as one of the two main branches of the Gothic peoples, alongside the Visigoths. They drew on large Gothic populations settled in the Balkans and rose to prominence under Theodoric the Great, who in 493 founded the Ostrogothic Kingdom in Italy after defeating Odoacer.\n\nTheodoric belonged to the Amal dynasty, which had gained power in Pannonia after the collapse of Attila's Hunnic empire. Backed by the Byzantine emperor Zeno, Theodoric invaded Italy and established his rule from Ravenna, preserving Roman administration, law, and culture while governing Goths and Romans under parallel systems. His reign marked the height of Ostrogothic power and stability in Italy. After Theodoric's death in 526, dynastic instability weakened the kingdom. In 535, Emperor Justinian I launched the Gothic War (535–554), aiming to restore imperial authority in the West."
     },
     {
       "id": "03-12-0-8fecd3eb",
@@ -2065,7 +2253,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 67,
+      "extract": "Arbor Day is a secular day of observance in which individuals and groups are encouraged to plant trees. Today, many countries observe such a holiday. Though usually observed in the spring, the date varies, depending on climate and suitable planting season."
     },
     {
       "id": "03-12-0-cbcd66fa",
@@ -2080,7 +2270,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "The Mexica New Year (Spanish: Año Nuevo Mexicano or Año Nuevo Azteca) is the celebration of the new year according to the Aztec calendar. The date on which the holiday falls in the Gregorian calendar depends on the version of the calendar used, but it is generally considered to occur at sunrise on 12 March. The holiday is observed in some Nahua communities in Mexico. To celebrate, ocote (pitch-pine) candles are lit on the eve of the new year, along with fireworks, drumming, and singing. Some of the most important events occur in Huauchinango, Naupan, Mexico City, Zongolica, and Xicotepec.\n\nThe latest and more accepted version was proposed by professor Rafael Tena (INAH), based on the studies of Durán, Sahagún and Alfonso Caso (UNAM). His correlation confirms that the first day of the Mexica year was February 13th according to the old Julian calendar or February 23rd of the current Gregorian calendar. Using the same count, it has been verified the date of the birth of Huitzilopochtli, the end of the year and a cycle or \"Tie of the Years,\" and the New Fire Ceremony, day-sign \"1 Tecpatl\" of the year \"2 Acatl,\" corresponding to the date February 22nd.\n\nThis 365-day calendar was corresponded with the solar year, was divided into 18 'months' of 20 days each, plus 5 'nameless' days at the end of the year. Also, there are some codices that show the existence of the leap year."
     },
     {
       "id": "03-12-0-a832f3ed",
@@ -2100,7 +2292,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "Ælfheah the Bald is the commonly used name for Ælfheah (died 12 March 951), the first English Bishop of Winchester of that name. He is sometimes known as Alphege, an older translation of his Old English name."
     },
     {
       "id": "03-12-0-fa04e5e9",
@@ -2115,7 +2309,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "Mauritius is a multi-ethnic, multilingual and plural society with a population composed mainly of four major ethnic and religious groups. It is often depicted as a \"rainbow nation\".\n\nThe island of Mauritius did not have any indigenous population and has been characterized by successive waves of European colonization and multiple immigrations. Under French rule between 1715 and 1810, slaves were imported on the island from mainland Africa and Madagascar.\n\nIndian migrants from Pondicherry first arrived on the island in 1736. Later, massive immigration from the Bhojpuri-speaking regions of India took place following the abolition of slavery in 1835 by the British Empire. After an early influx of Chinese migrants into Mauritius, mostly from Fujian, Cantonese and Hakka migrants from Southern China (Guangdong) settled on the island, first as indentured labourers and later as free merchants. Hakka Sino-Mauritians eventually became the dominant group within the community."
     },
     {
       "id": "03-12-0-04cf9686",
@@ -2135,7 +2331,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "World Day Against Cyber Censorship is an online event held each year on March 12 to draw attention to the ways that governments around the world are deterring and censoring free speech online."
     },
     {
       "id": "03-12-0-daef8fd6",
@@ -2150,7 +2348,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "There are approximately thirteen nationally recognized public holidays celebrated in the Republic of Zambia, a country in Southern Africa.\n\nIf a public holiday falls on a Sunday, the following Monday will be observed as a holiday.\n\nOn the Easter weekend, all four days are declared public holidays."
     }
   ]
 }

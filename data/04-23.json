@@ -1,7 +1,7 @@
 {
   "date": "04-23",
   "display_date": "April 23",
-  "last_updated": "2026-11-24T11:20:16Z",
+  "last_updated": "2026-12-01T11:52:29Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -132,7 +132,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "On 23 April 2024 at 09:32 MYT, two Royal Malaysian Navy helicopters – an AgustaWestland AW139 and a Eurocopter Fennec – collided over the Malaysian town of Lumut during a military parade rehearsal celebrating the 90th anniversary of the Royal Malaysian Navy. Ten people – seven on the AW139 and three on the Fennec – were killed. There were no survivors. Malaysian investigators determined the crash was caused by pilot error."
     },
     {
       "id": "04-23-2022-7a6daec3",
@@ -153,7 +155,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Orrin Grant Hatch (March 22, 1934 – April 23, 2022) was an American attorney and politician who served as a United States senator from Utah from 1977 to 2019. Hatch's 42-year Senate tenure made him the longest-serving Republican U.S. senator in history, overtaking Ted Stevens, until Chuck Grassley surpassed him in 2023.\n\nHatch chaired the Senate Committee on Health, Education, Labor, and Pensions from 1981 to 1987. He served as chair of the Senate Judiciary Committee from 1995 to 2001 and from 2003 to 2005. On January 3, 2015, after the 114th United States Congress was sworn in, he became president pro tempore of the Senate. He was chair of the Senate Finance Committee from 2015 to 2019, and led efforts to pass the Tax Cuts and Jobs Act of 2017."
     },
     {
       "id": "04-23-2019-dc824291",
@@ -169,7 +173,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 1,
+      "extract": "On 22 April 2019, a landslide triggered the collapse of a jade mine near Maw Wun Kalay, Hpakant, Kachin State, Myanmar, trapping at least 54 miners. The deaths of four miners were confirmed, along with the later deaths of two rescue workers. The remaining miners were presumed to have died."
     },
     {
       "id": "04-23-2018-d431343d",
@@ -190,7 +196,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "On April 23, 2018, a vehicle-ramming attack occurred when a rented van was driven along Yonge Street through the North York City Centre business district in Toronto, Ontario, Canada. The driver, 25-year-old Alek Minassian, targeted pedestrians, killing 11 and injuring 15, some critically. The attack started at the intersection of Yonge Street and Finch Avenue and proceeded south along the sidewalks of Yonge Street to near Sheppard Avenue. Nine of the eleven killed were women. The perpetrator was arrested just south of the crime scene, after exiting his vehicle and attempting to commit suicide by cop.\n\nThe attack was labelled by some as misogynist terrorism because Minassian claimed to be an incel seeking revenge for perceived rejection by women, following the lead of Elliot Rodger. Minassian pleaded not criminally responsible to the initial 10 counts of first-degree murder and 16 counts of attempted murder, but was found guilty on all counts. The presiding judge stated that pinpointing Minassian's exact motive was \"close to impossible\", but expert testimony suggested a desire for notoriety. In June 2022, Minassian was sentenced to life in prison with no possibility of parole for 25 years."
     },
     {
       "id": "04-23-2016-33bc43e8",
@@ -211,7 +219,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "Banharn Silpa-archa (Chinese: 馬德祥, Mǎ Déxiáng; 19 August 1932 – 23 April 2016) was a Thai politician who served as the Prime Minister of Thailand from 1995 to 1996. Banharn made a fortune in the construction business before he became a Member of Parliament representing his home province of Suphan Buri. He held different cabinet posts in several governments. In 1994, he became the leader of the Thai Nation Party. In 2008, the party was dissolved by the Constitutional Court and Banharn was banned from politics for five years."
     },
     {
       "id": "04-23-2015-658c69b1",
@@ -232,7 +242,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Pierre Claude Nolin (October 30, 1950 – April 23, 2015) was a Canadian politician and senator. A prominent member of the Conservative Party of Canada from 2004 until his death, he became an influential figure in the Party's parliamentary caucus.\n\nAppointed to the Canadian senate on recommendation of Brian Mulroney on 1993, he was designated as speaker pro tempore in 2013 before being promoted to the office of speaker of the Senate in November 2014. He held the office until his death on April 23, 2015."
     },
     {
       "id": "04-23-2014-e430f8b0",
@@ -248,7 +260,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 2,
+      "extract": "Benjamín Brea (18 September 1946 - 23 April 2014) was a Spanish-born Venezuelan musician, arranger and teacher, mostly associated with jazz, even though he had the advantage to play several music genres in various bands as a soloist as well as sideman and conductor."
     },
     {
       "id": "04-23-2014-59be95fc",
@@ -264,7 +278,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 27,
+      "extract": "Michael Glawogger (3 December 1959 – 23 April 2014) was an Austrian film director, screenwriter and cinematographer, born in Graz.\n\nFrom 1981 to 1982, Glawogger studied at the San Francisco Art Institute, and from 1983 to 1989 at the Vienna Film Academy. Like fellow Austrian director Ulrich Seidl, with whom he collaborated several times, he was mainly known for his documentary films, such as Megacities (1998), Workingman's Death (2005) and Whores' Glory (2011). In 2008 he was a member of the jury at the 30th Moscow International Film Festival."
     },
     {
       "id": "04-23-2013-c9b63b65",
@@ -285,7 +301,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 5,
+      "extract": "Frank William John Olver (December 15, 1924 – April 23, 2013) was a professor of mathematics at the Institute for Physical Science and Technology and Department of Mathematics at the University of Maryland who worked on asymptotic analysis, special functions, and numerical analysis. He was the editor in chief of the NIST Digital Library of Mathematical Functions."
     },
     {
       "id": "04-23-2011-292e9687",
@@ -301,7 +319,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Geoffrey Denis Erskine Russell, 4th Baron Ampthill (15 October 1921 – 23 April 2011), was a British hereditary peer and businessman, whose paternity and succession to the peerage were disputed in the \"Ampthill baby case\".\n\nHis father, John Russell, 3rd Baron Ampthill, had petitioned to disclaim paternity whilst divorcing Russell's mother, Christabel Hulme Hart, in 1923, claiming non-consummation. The petition was rejected on appeal and Russell's mother was granted a declaration that he was legitimate.\n\nEducated at Stowe School, Russell served in the Irish Guards during the Second World War, being commissioned as a captain in 1941. He served with the Guards Armoured Division in France in 1944, where he was wounded, and in Norway in 1945."
     },
     {
       "id": "04-23-2011-2b6f835c",
@@ -317,7 +337,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "James Casey (16 August 1922 – 23 April 2011), known professionally as Jim Casey, was at various times during his long career a Variety comedian on the English music-halls, a scriptwriter for BBC Radio's variety shows and situation comedies, and a senior BBC Radio Light Entertainment producer.\n\nHe was the son of the English Variety comedian Jimmy James, and cousin of comedian Eli Woods.\n\nIn the 1940s, he and Eli Woods appeared in his father's variety act, known as Jimmy James and Co. After retiring from the BBC in the 1980s, he resurrected the act and toured the surviving variety theatres performing it with Woods for the following twenty five years."
     },
     {
       "id": "04-23-2005-df309bd2",
@@ -338,7 +360,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "YouTube is an American online video-sharing platform owned by Google. YouTube was founded on February 14, 2005, by Chad Hurley, Jawed Karim, and Steve Chen, all of whom were former employees at PayPal. Headquartered in San Bruno, California, it is the second-most-visited website in the world, after Google itself. In January 2024, YouTube had reached more than 2.7 billion monthly active users, who collectively watched more than one billion hours of video every day. As of May 2019, videos were being uploaded to the platform at a rate of more than 500 hours of video per minute, and as of mid-2024, there were approximately 14.8 billion videos in total.\n\nOn November 13, 2006, YouTube was purchased by Google for 1.65 billion USD (equivalent to $2.44 billion in 2025). Google expanded YouTube's business model from generating revenue through advertisements alone to paid offerings such as movies and exclusive programming explicitly produced for YouTube. It also offers YouTube Premium, a paid subscription option for watching videos without ads. YouTube incorporated the Google AdSense program, generating more revenue for both YouTube and approved users. In 2025, YouTube's advertising revenue was $40.4 billion.\n\nSince its purchase by Google, YouTube has expanded beyond the core website, creating mobile apps, network television, games, and the ability to link with other platforms."
     },
     {
       "id": "04-23-2005-d2b562ce",
@@ -359,7 +383,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Sir Johannes Bjelke-Petersen (13 January 1911 – 23 April 2005) was an Australian politician and farmer who served as premier of Queensland from 1968 to 1987 as leader of the Queensland National Party (earlier known as the Country Party). He was renowned for his political longevity and the institutional corruption that pervaded his government.\n\nBjelke-Petersen was born in New Zealand's North Island to Danish immigrant parents. His family moved to Australia when he was a child and settled on farming property near Kingaroy, Queensland. He left school at the age of 14 and went into farming. Bjelke-Petersen was elected to the Kingaroy Shire Council in 1946 and to the Queensland Legislative Assembly at the 1947 state election. He would serve in state parliament for over 40 years, holding the seats of Nanango (1947–1950) and Barambah (1950–1987).\n\nBjelke-Petersen was appointed as a government minister in 1963 and succeeded as premier and Country Party leader in 1968 following the death of Jack Pizzey. He would lead the party to seven consecutive election victories, governing in coalition with the Liberal Party until 1983. His first three electoral victories saw his party benefit from a system of rural malapportionment later nicknamed the \"Bjelkemander\", which allowed him to remain premier despite frequently receiving a smaller number of votes than the state's two other major parties."
     },
     {
       "id": "04-23-1998-7ea42eb4",
@@ -380,7 +406,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Konstantinos G. Karamanlis (8 March 1907 – 23 April 1998) was a Greek statesman who was the four-time Prime Minister of Greece and two-term president of the Third Hellenic Republic, serving in the former role from 1955 to 1963 and from 1974 to 1980. A towering figure of Greek politics, his political career spanned portions of seven decades, covering much of the latter half of the 20th century.\n\nBorn near Serres in Macedonia, Karamanlis practiced law until his election to the Hellenic Parliament in 1936 as a member of the conservative People's Party. Rising through the ranks of Greek politics after World War II, Karamanlis became Minister of Labour in 1947, and in 1952 he was named Minister for Public Works in Alexandros Papagos's Greek Rally administration. He was appointed prime minister by King Paul of Greece after Papagos's death in 1955. During his first term, he applied a program of rapid industrialization, heavy investment on infrastructure and improvement on agricultural production, which led to the post-war Greek economic miracle. He also implemented the extension of full voting rights to women, which had stood dormant since 1952."
     },
     {
       "id": "04-23-1995-6f23bec1",
@@ -396,7 +424,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Douglas Lloyd Campbell (May 27, 1895 – April 23, 1995) was a Canadian politician in Manitoba. He served as the 13th premier of Manitoba from 1948 to 1958. He was a member of the Legislative Assembly of Manitoba for 47 years, longer than anyone in the province's history."
     },
     {
       "id": "04-23-1993-33e393a6",
@@ -417,7 +447,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Eritrea, officially the State of Eritrea, is a country in the Horn of Africa region of East Africa. Its capital and largest city is Asmara. The country is bordered by Ethiopia to the south, Sudan to the west, and Djibouti to the southeast. The northeastern and eastern parts of Eritrea have an extensive coastline along the Red Sea. The country has a total area of approximately 117,600 km2 (45,406 sq mi), and includes the Dahlak Archipelago and several of the Hanish Islands.\n\nHominid remains found in Eritrea have been dated to 1 million years old and anthropological research indicates that the area may contain significant records related to human evolution. The Kingdom of Aksum, centred in Eritrea and northern Ethiopia, was established during the first or second century AD and was considered one of the four great powers of the world by the Persian prophet Mani, the founder of Manichaeism. It adopted Christianity around the middle of the fourth century. Beginning in the 12th century, the Zagwe and Solomonid dynasties held fluctuating control over the entire plateau and the Red Sea coast. Eritrea's central highlands, known as Mereb Melash (\"Beyond the Mereb\"), were the northern frontier region of the Ethiopian kingdoms and were ruled by a governor titled the Bahr Negus (\"King of the Sea\")."
     },
     {
       "id": "04-23-1993-e93da4f2",
@@ -438,7 +470,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Sri Lanka, officially the Democratic Socialist Republic of Sri Lanka, formerly known as Ceylon, is an island country in South Asia. It is located in the Indian Ocean, southwest of the Bay of Bengal, and is separated from India by the Gulf of Mannar and the Palk Strait. Sri Lanka shares a maritime border with the Maldives to the southwest and India to the northwest, and lies across the Bay of Bengal from Bangladesh and Myanmar to the northeast and the Andaman and Nicobar Islands of India to the east. Its executive and judicial capital is Colombo, which is also its largest city and the political, financial and cultural centre of the country; neighboring Sri Jayawardenepura Kotte is the legislative capital. Sri Lanka's population is 22 million. About 74% of the population are Sinhalese, who speak the Sinhala language, and about 15% are Tamils who speak the Tamil language. Other long-established ethnic groups include the Moors, Indian Tamils, Burghers, Malays, Chinese, and Vedda.\n\nThe island has a documented history of over 3,000 years, with evidence of prehistoric human settlement dating back 125,000 years. Sri Lanka has been given various names throughout its long history, with Ceylon most notably being used prior to its independence in 1948. The earliest known Buddhist writings in the island, known collectively as the Pali Canon, date back to 29 BCE."
     },
     {
       "id": "04-23-1993-74d7eadf",
@@ -459,7 +493,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Cesario Estrada \"Cesar\" Chavez (March 31, 1927 – April 23, 1993) was an American labor unionist and political activist. Along with Dolores Huerta and Gilbert Padilla, he co-founded the National Farm Workers Association (NFWA), which later merged with the Agricultural Workers Organizing Committee (AWOC) to become the United Farm Workers (UFW). Ideologically, his worldview combined leftist approaches with Catholic social teaching.\n\nBorn in Yuma, Arizona, to a Mexican American family, Chavez began his working life as a manual laborer before spending two years in the US Navy. Relocating to California, where he married, he got involved in the Community Service Organization (CSO), through which he helped laborers register to vote. In 1959, he became the CSO's national director, a position based in Los Angeles. In 1962, he left the CSO to co-found the NFWA, based in Delano, California, through which he launched an insurance scheme, a credit union, and the El Malcriado newspaper for farmworkers. Later that decade, he began organizing strikes among farmworkers, most notably the successful Delano grape strike of 1965–1970. Amid the grape strike, his NFWA merged with Larry Itliong's AWOC to form the UFW in 1967."
     },
     {
       "id": "04-23-1992-b7c780ea",
@@ -480,7 +516,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Tanka Prasad Acharya (Nepali: टंक प्रसाद आचार्य; 11 February 1912 – 23 April 1992), also known as Jeudo-Shahid (\"Living Martyr\"), was a Nepali politician who served as the 19th Prime Minister of Nepal from 1956 to 1957. He was one of the founders and the leader of the Nepal Praja Parishad, the first political party in Nepal with the goal of removing the Rana Dynasty's dictatorship."
     },
     {
       "id": "04-23-1990-0b684ac8",
@@ -501,7 +539,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Namibia, officially the Republic of Namibia, is a country in Southern Africa. It borders the Atlantic Ocean to the west, Zambia (via the Caprivi Strip) and Angola to the north, Botswana to the east, and South Africa to the south; in the northeast, approximating a quadripoint, Zimbabwe lies less than 200 metres (660 ft) away along the Zambezi river near Kazungula, Zambia. Namibia's capital and largest city is Windhoek.\n\nNamibia is the driest country in sub-Saharan Africa, and has been inhabited since prehistoric times by the Khoi, San, Damara and Nama people. Around the 14th century, immigrating Bantu peoples arrived as part of the Bantu expansion. From 1600, the Owambo formed kingdoms, such as Ondonga and Oukwanyama. In 1884, the German Empire established rule over most of the territory, forming a colony known as German South West Africa. Between 1904–08, German troops waged a punitive campaign against the Herero and Nama which escalated into the first genocide of the 20th century. German rule ended during the First World War with a 1915 defeat by South African forces. In 2021, German and Namibian diplomats created a \"reconciliation agreement\" acknowledging atrocities from the German colonial period.\n\nIn 1920, the League of Nations mandated administration of the colony to South Africa."
     },
     {
       "id": "04-23-1986-799a5924",
@@ -517,7 +557,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "James Charles Laker (9 February 1922 – 23 April 1986) was an English professional cricketer. A right-arm off break bowler, Laker is generally regarded as one of the greatest spin bowlers in cricket history.\n\nLaker played for Surrey County Cricket Club from 1946 to 1959 and represented England in 46 Test matches. In 1956, he achieved a still-unequalled world record when he took nineteen (of a maximum twenty) wickets in a Test match at Old Trafford Cricket Ground in Manchester, enabling England to defeat Australia in what has become known as \"Laker's Match\". At club level, he formed a formidable spin partnership with Tony Lock, who was a left-arm orthodox spinner, and they played a key part in the success of the Surrey team through the 1950s including seven consecutive County Championship titles from 1952 to 1958. Laker batted right-handed as a useful tail-ender who scored two first-class centuries. He was considered a good fielder, especially in the gully position.\n\nFor his achievements in 1951, Laker was selected by Wisden Cricketers' Almanack (Wisden) as one of the five Wisden Cricketers of the Year in its 1952 edition. He was selected as the New Zealand Cricket Almanack Player of the Year in 1952 after playing for Auckland in the 1951–52 season."
     },
     {
       "id": "04-23-1986-b6357bb1",
@@ -538,7 +580,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Otto Ludwig Preminger (5 December 1905 – 23 April 1986) was an Austrian-American film and theatre director, film producer and actor. He directed more than 35 feature films in a five-decade career after leaving the theatre, and was one of the most influential directors in Hollywood during the 1940s and 1950s. He was nominated for three Academy Awards, twice for Best Director and once for Best Picture, among many other accolades.\n\nAfter achieving theatrical prominence in Vienna, Preminger emigrated to the United States in the mid-1930s, working as a director for 20th Century Fox. He first gained attention for film noir mysteries such as Laura (1944) and Fallen Angel (1945), while in the 1950s and 1960s, he directed high-profile adaptations of popular novels and stage works. Several of these later films pushed the boundaries of censorship by dealing with themes which were then taboo in Hollywood, such as premarital sexuality (The Moon Is Blue, 1953), drug addiction (The Man with the Golden Arm, 1955), rape (Anatomy of a Murder, 1959) and homosexuality (Advise & Consent, 1962). He also had several acting roles, most famously as a Nazi POW camp commandant in Stalag 17.\n\nPreminger was also notorious for his temperamental and perfectionist attitude on-set, which led to rows with several actors and earned him the nicknames \"Otto the Monster\" and \"Otto the Ogre\"."
     },
     {
       "id": "04-23-1985-2943bafb",
@@ -559,7 +603,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Coca-Cola, or Coke, is a cola soft drink manufactured by the Coca-Cola Company. In 2013, Coke products were sold in over 200 countries and territories worldwide, with consumers drinking more than 1.8 billion company beverage servings each day. Coca-Cola ranked No. 94 in the 2024 Fortune 500 list of the largest United States corporations by revenue. Based on Interbrand's \"best global brand\" study of 2023, Coca-Cola was the world's sixth most valuable brand.\n\nOriginally marketed as a temperance drink and intended as a patent medicine, Coca-Cola was invented in the late 19th century by John Stith Pemberton in Atlanta. In 1888, Pemberton sold the ownership rights to Asa Griggs Candler, a businessman, whose marketing tactics led Coca-Cola to its dominance of the global soft-drink market throughout the 20th and 21st centuries. The name refers to two of its original ingredients: coca leaves and kola nuts (a source of caffeine). The formula of Coca-Cola remains a trade secret; however, a variety of reported recipes and experimental recreations have been published. The secrecy around the formula has been used by Coca-Cola as a marketing aid because only a handful of anonymous employees know the formula. The drink has inspired imitators and created a whole classification of soft drink: colas."
     },
     {
       "id": "04-23-1979-b36023e8",
@@ -580,7 +626,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Clement Blair Peach (25 March 1946 – 24 April 1979) was a New Zealand teacher who was killed during an anti-racism demonstration in Southall, London, England. A campaigner and activist against the far right, in April 1979 Peach took part in an Anti-Nazi League demonstration in Southall against a National Front election meeting in the town hall and was hit on the head, probably by a member of the Special Patrol Group (SPG), a specialist unit within the Metropolitan Police Service. He died in hospital that night.\n\nAn investigation by Commander John Cass of the Metropolitan Police's Complaints Investigation Bureau concluded that Peach had been killed by one of six SPG officers, and others had preserved their silence to obstruct his investigation. The report was not released to the public, but was available to John Burton, the coroner who conducted the inquest; excerpts from a leaked copy were also published in The Leveller and The Sunday Times in early 1980. In May 1980 the jury in the inquest arrived at a verdict of death by misadventure, although press and some pressure groups—notably the National Council for Civil Liberties—expressed concern that no clear answers had been provided, and at the way Burton conducted the inquest.\n\nCelia Stubbs, Peach's partner, campaigned for the Cass report to be released and for a full public inquiry."
     },
     {
       "id": "04-23-1979-b1461836",
@@ -596,7 +644,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "On 23 April 1979, SAETA Flight 011, a Vickers Viscount passenger aircraft of Ecuadorian airline SAETA, crashed in a mountainous region of Pastaza Province, Ecuador, killing all 57 people on board. The wreckage of the aircraft was not found until five years later."
     },
     {
       "id": "04-23-1971-ecc53a02",
@@ -617,7 +667,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 89,
+      "extract": "The Bangladesh Liberation War, also known as the Bangladesh War of Independence, was an armed conflict sparked by the rise of the Bengali nationalist and self-determination movement in East Pakistan, which resulted in the independence of Bangladesh with the help of India. The war began when the Pakistani military junta based in West Pakistan—under the orders of Yahya Khan—launched Operation Searchlight against East Pakistanis on the night of 25 March 1971, initiating the Bangladesh genocide.\n\nIn response to the violence, members of the Mukti Bahini—a guerrilla resistance movement formed by Bengali military, paramilitary and civilians—launched a mass guerrilla war against the Pakistani military, liberating numerous towns and cities in the war's initial months. At first, the Pakistan Army regained momentum during the monsoon, but Bengali guerrillas counterattacked by carrying out widespread sabotage, including through Operation Jackpot against the Pakistan Navy, while the nascent Bangladesh Air Force flew sorties against Pakistani military bases. India joined the war on 3 December 1971 in support of the Mukti Bahini, after Pakistan launched preemptive air strikes on northern India and massive flight of some 10 million East Pakistani Bengals to the Indian state of West Bengal, following waves of emigration since Partition in 1947."
     },
     {
       "id": "04-23-1968-72c68b03",
@@ -638,7 +690,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "04-23-1968-fb178043",
@@ -659,7 +713,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Timothy James McVeigh (April 23, 1968 – June 11, 2001) was an American mass murderer and domestic terrorist who masterminded and perpetrated the Oklahoma City bombing on April 19, 1995. The bombing itself killed 167 people (including 19 children), injured 684 people, and destroyed one-third of the Alfred P. Murrah Federal Building. A rescue worker was killed after the bombing when debris struck her head, bringing the total to 168 killed. It remains the deadliest act of domestic terrorism in U.S. history.\n\nA Gulf War veteran, McVeigh became radicalized by antigovernment beliefs. He sought revenge against the United States federal government for the 1993 Waco siege, as well as the 1992 Ruby Ridge incident. McVeigh expressed particular disapproval of federal agencies such as the Bureau of Alcohol, Tobacco, and Firearms (ATF) and the Federal Bureau of Investigation (FBI) for their handling of issues regarding private citizens. He hoped to inspire a revolution against the federal government, and he defended the bombing as a legitimate tactic against what he saw as a tyrannical government. He was arrested shortly after the bombing and indicted on 160 state offenses and 11 federal offenses, including the use of a weapon of mass destruction. He was found guilty on all counts in 1997 and sentenced to death."
     },
     {
       "id": "04-23-1967-2ee710a2",
@@ -680,7 +736,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 75,
+      "extract": "The Soviet space program (Russian: Космическая программа СССР, romanized: Kosmicheskaya programma SSSR) was the state space program of the Soviet Union, active from 1951 until the dissolution of the Soviet Union in 1991. Unlike its Space Race competitor, the United States, which consolidated its space program under NASA, the Soviet space program was divided between several competing design bureaus led by Korolev, Kerimov, Keldysh, Yangel, Glushko, Chelomey, Makeyev, Chertok and Reshetnev, often under the Ministry of General Machine-Building. The program was an important part of the Soviet claim to superpower status.\n\nFrom the 1890s, Russian scientist Konstantin Tsiolkovsky pioneered the fields of astronautics and rocketry. Soviet rocketry began with the Gas Dynamics Laboratory in 1921, and these endeavors expanded during the 1930s and 1940s. After the surrender of Nazi Germany, German V-2 rocket technology and expertise was utilized by Soviet and by US aerospace alike; Soviet spaceflight began with the derivative R-1 missile tests in 1948. In the 1950s, the Soviet program was formalized, led by Sergei Korolev.\n\nThe Soviet space program set many records in space exploration. In 1957, it achieved the first intercontinental missile (R-7 \"Semyorka\"), orbital launch vehicle (Sputnik), artificial satellite (Sputnik 1), and animal in Earth orbit (Laika the dog)."
     },
     {
       "id": "04-23-1966-6b8f8ca8",
@@ -701,7 +759,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Aeroflot Flight 2723 was a Soviet domestic passenger flight from Bina International Airport to Makhachkala Airport. On 23 April 1966, the Ilyushin Il-14 flying this route ditched in the Caspian Sea following unexplained engine problems. None of the 33 on board survived."
     },
     {
       "id": "04-23-1965-365615a3",
@@ -722,7 +782,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Maria Leonor \"Leni\" Gerona Robredo (née Gerona; born April 23, 1965) is a Filipino lawyer, stateswoman and politician who has been serving as the 18th mayor of Naga since 2025, having previously served as the 14th vice president of the Philippines from 2016 to 2022 under President Rodrigo Duterte.\n\nRobredo is the second female vice president of the Philippines, after Gloria Macapagal Arroyo, and the first from the Bicol Region. She represented Camarines Sur in the Philippine House of Representatives from 2013 to 2016. She later announced her candidacy for the 2016 vice presidential election as the running mate of Mar Roxas. She won the election, defeating Senator Bongbong Marcos by a narrow margin. She has spearheaded multiple programs in the Office of the Vice President (OVP); her flagship anti-poverty program, Angat Buhay (lit. 'Uplifting Lives'), has helped address key areas including education, rural development, and healthcare, in partnership with more than 300 organizations. During the COVID-19 pandemic in the Philippines, the OVP under Robredo responded by providing free shuttle services for frontline workers, swab tests, telehealth services, and raised funds for relief operations across the country. Robredo was awarded by the government of Thailand in 2016 for her work and advocacy in women's empowerment and gender equality."
     },
     {
       "id": "04-23-1961-31106dba",
@@ -738,7 +800,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "The Algiers putsch (Arabic: انقلاب 1961 في الجزائر; French: Putsch d'Alger or Coup d'État d'Alger), also known as the putsch of the generals (Putsch des généraux), was a failed coup d'état intended to force French President Charles de Gaulle not to abandon French Algeria, the resident European community and pro-French Algerians. Organised in French Algeria by retired French Army generals Maurice Challe (former commander-in-chief in French Algeria), Edmond Jouhaud (former Inspector General of the French Air Force), André Zeller (former Chief of Staff of the French Army) and Raoul Salan (former commander-in-chief in French Algeria), it took place from the afternoon of 21 to 26 April 1961 in the midst of the Algerian War (1954–1962) and brought the nation to the brink of a civil war.\n\nThe organisers of the putsch were opposed to the secret negotiations that French Prime Minister Michel Debré's government had started with the anti-colonialist National Liberation Front (FLN). General Salan stated that he joined the coup without concerning himself with its technical planning; however, it has always been considered a four-man coup d'état, or as De Gaulle put it, \"un quarteron de généraux en retraite\" (\"a quartet of generals in retirement\").\n\nThe coup was to come in two phases: an assertion of control in French Algeria's major cities Algiers, Oran and Constantine."
     },
     {
       "id": "04-23-1951-2b5fe54b",
@@ -754,7 +818,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "William Nathan Oatis (January 4, 1914 – September 16, 1997) was an American journalist who gained international attention when he was charged with espionage by the communist Czechoslovakia in 1951. He was subsequently jailed until 1953."
     },
     {
       "id": "04-23-1951-14c9ac68",
@@ -775,7 +841,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Charles Gates Dawes (August 27, 1865 – April 23, 1951) was the 30th vice president of the United States from 1925 to 1929 under President Calvin Coolidge. He was a co-recipient of the Nobel Peace Prize in 1925 for his work on the Dawes Plan for World War I reparations, and a member of the Republican Party.\n\nBorn in Marietta, Ohio, Dawes attended Cincinnati Law School before beginning a legal career in Lincoln, Nebraska. After serving as a gas plant executive, he managed William McKinley's 1896 presidential campaign in Illinois. After the election, McKinley appointed Dawes as the Comptroller of the Currency. He remained in that position until 1901 before forming the Central Trust Company of Illinois. Dawes served as a general during World War I and was the chairman of the general purchasing board for the American Expeditionary Forces. In 1921, President Warren G. Harding appointed Dawes as the first director of the Bureau of the Budget. Dawes served on the Allied Reparations Commission, where he helped formulate the Dawes Plan to aid the struggling German economy.\n\nThe 1924 Republican National Convention nominated President Calvin Coolidge without opposition. After former governor of Illinois Frank O. Lowden declined the vice-presidential nomination, the convention chose Dawes as Coolidge's running mate."
     },
     {
       "id": "04-23-1949-2024b009",
@@ -796,7 +864,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "The Chinese Civil War was fought between the government of the Republic of China (ROC), led by the Kuomintang (KMT), and the Chinese Communist Party (CCP). Armed conflict continued intermittently from 1 August 1927 until Communist victory that led to the Kuomintang's retreat to Taiwan on 7 December 1949.\n\nThe war is generally divided into two phases with an interlude. In 1926 and 1927, the KMT and the CCP, allied with one another in the First United Front, had carried out a very successful campaign, the Northern Expedition, against warlords in central China. The CCP calls this the First Revolutionary Civil War. The united front broke up and war broke out between the KMT and the CCP on 1 August 1927. The CCP calls this the Second Revolutionary Civil War; it lasted until 1937. From 1937 to 1945, hostilities were mostly put on hold as the Second United Front fought the Japanese invasion of China with eventual help from the Allies of World War II. However, armed clashes between the groups remained common.\n\nThe civil war resumed as soon as it became apparent that Japanese defeat was imminent, with the communists gaining the upper hand in the second phase of the war from 1945 to 1949, generally referred to as the Chinese Communist Revolution. The CCP calls this the Third Revolutionary Civil War."
     },
     {
       "id": "04-23-1946-48ba0686",
@@ -817,7 +887,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "Manuel Acuña Roxas (January 1, 1892 – April 15, 1948) was the fifth president of the Philippines, serving from 1946 until his death in 1948. He served briefly as the third and last President of the Commonwealth of the Philippines from May 28, 1946, to July 4, 1946, and became the first President of the Independent Third Philippine Republic after the United States ceded its sovereignty over the Philippines."
     },
     {
       "id": "04-23-1945-6776500a",
@@ -838,7 +910,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Adolf Hitler (20 April 1889 – 30 April 1945) was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945. He rose to power as the leader of the Nazi Party, becoming the chancellor of Germany in 1933 and then taking the title of Führer und Reichskanzler in 1934. Germany's invasion of Poland on 1 September 1939 under his leadership marked the outbreak of the Second World War. Throughout the ensuing conflict, Hitler was closely involved in the direction of German military operations and was central to the perpetration of the genocide of about six million Jews in the Holocaust as well as the deaths of millions of other victims.\n\nHitler was born in Braunau am Inn in Austria-Hungary and moved to Germany in 1913. He was decorated during his service in the German Army in the First World War, receiving the Iron Cross. In 1919, he joined the German Workers' Party (DAP), the precursor of the Nazi Party, and in 1921, was appointed the leader of the Nazi Party. In 1923, he attempted to seize governmental power in a failed coup in Munich and was sentenced to five years in prison, serving just over a year. While there, he dictated the first volume of his autobiography and political manifesto Mein Kampf ('my struggle')."
     },
     {
       "id": "04-23-1943-f9e253f0",
@@ -859,7 +933,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Anthony James Esposito (April 23, 1943 – August 10, 2021) was a Canadian-American professional ice hockey goaltender, who played 16 seasons in the National Hockey League (NHL), 15 of those for the Chicago Blackhawks. He was one of the pioneers of the now popular butterfly style. Tony was the younger brother of Phil Esposito, a centre. Both brothers had notable careers and are enshrined in the Hockey Hall of Fame. Esposito's jersey number 35 was retired by the Blackhawks in 1988.\n\nEsposito won the NHL's Vezina Trophy, then awarded to the goaltender (s) of the team which allowed the fewest goals in the regular season, three times, most notably in 1970, when he recorded the modern (since 1942) NHL record of 15 shutouts in a season. He was also awarded the Calder Trophy as the best rookie in the league that season. He was named to the league's First All-Star Team three times and to the Second All-Star Team two times, and served as one of Canada's two goaltenders in the 1972 Summit Series between Canada and the Soviet Union. In 2017 Esposito was named one of the '100 Greatest NHL Players' in history."
     },
     {
       "id": "04-23-1942-aac2541b",
@@ -875,7 +951,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "The Baedeker Blitz or Baedeker raids was a series of bombing raids by the Luftwaffe on the United Kingdom during World War II in April and May 1942. Towns and cities in England were targeted for their cultural value as part of a demoralisation campaign.\n\nThe Luftwaffe planned the raids in response to the Royal Air Force's (RAF) area bombing offensive against Nazi Germany as a result of the area bombing directive, starting with the bombing of Lübeck in March 1942. Bombers of Luftflotte 3 under the command of Hugo Sperrle attacked sites such as cathedrals, health resorts, and town halls. The aim was to begin a \"tit-for-tat\" exchange with the hope of demoralising the British public and forcing the RAF to reduce their attacks on Germany. The name derives from Baedeker, a series of German tourist guide books used to select targets for bombing.\n\nThe Baedeker Blitz was a strategic failure – German damage to British cities was minimal compared to The Blitz or the RAF bombing raids against Germany, and the Luftwaffe suffered from unsustainable losses. Over 1,600 civilians were killed and tens of thousands of homes were damaged in the main raids. Towns and cities in England continued to be targeted by the Luftwaffe for their cultural value and killing thousands more civilians over the following two years."
     },
     {
       "id": "04-23-1941-8491f93b",
@@ -896,7 +974,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "04-23-1941-4bfcc4f1",
@@ -917,7 +997,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 45,
+      "extract": "Paavo Tapio Lipponen (born 23 April 1941) is a Finnish politician and former reporter. He was prime minister of Finland from 1995 to 2003, and chairman of the Social Democratic Party of Finland from 1993 to 2005. He also served as speaker of the Parliament of Finland from 2003 to 2007 and was his party's nominee in the 2012 Finnish presidential election but received only 6.7% of the votes, making it the biggest defeat the Social Democratic Party had ever received in Finnish presidential elections at the time. Lipponen is currently the oldest living former prime minister of Finland."
     },
     {
       "id": "04-23-1940-3c46db54",
@@ -938,7 +1020,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "The Rhythm Club fire (or The Natchez Dance Hall Holocaust) was a fire in a dance hall in Natchez, Mississippi, on the night of April 23, 1940, which killed 209 Black Americans and severely injured many others. Hundreds of people were trapped inside the building. It is the fourth deadliest assembly and club fire in U.S. history."
     },
     {
       "id": "04-23-1935-dd6c83b2",
@@ -959,7 +1043,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 22,
+      "extract": "The April Constitution of Poland (Polish: Ustawa konstytucyjna 23 IV 1935 or Konstytucja kwietniowa) was the general law passed by the act of the Polish Sejm on 23 April 1935. It introduced in the Second Polish Republic an authoritarian presidential system that no longer operated on the basis of the functional separation of powers. The constitution was adopted in violation of the previous March Constitution of 1921 as well as the rules of procedure of parliament, which is why it was questioned by a significant part of the opposition to the Sanacja government."
     },
     {
       "id": "04-23-1933-8dc4c5d3",
@@ -980,7 +1066,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "Annie Jean Easley (April 23, 1933 – June 25, 2011) was an American computer scientist who contributed significantly to the beginning iterations of NASA's rocket technologies.\n\nEasley was born in 1933 in Birmingham, Alabama, and was raised by a single mother. Segregation disallowed Annie from many normal job opportunities that others of different color and gender might get, but her mother strived for her to have a good education nonetheless. She attended Holy Family High School for most of her schooling life, culminating in her graduating as valedictorian.\n\nFrom there, Easley enrolled at Xavier University in New Orleans to study pharmacy. Her interest in the subject waned from her initial excitement, and she returned to Birmingham briefly in 1945 to vote but was subjected to the poll tax. Her college experiences helped her to encourage other women to overcome some of the voting restrictions."
     },
     {
       "id": "04-23-1927-cab10e38",
@@ -996,7 +1084,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "Cardiff City Football Club (Welsh: Clwb Pêl-droed Dinas Caerdydd) is a professional association football club based in Cardiff, Wales. The club competes in the EFL Championship in the 2026–27 season following promotion. Founded in 1899 as Riverside A.F.C., the club changed its name to Cardiff City in 1908 and entered the Southern Football League in 1910 before joining the English Football League in 1920. The team has spent 17 seasons in the top tier of English football, the longest period being between 1921 and 1929. Their most recent season in the top flight was the 2018–19 Premier League season.\n\nCardiff City is the only team from outside England to have won the FA Cup, doing so in 1927. They have also reached three other cup finals in English competitions, the 1925 FA Cup final against Sheffield United, the 2008 FA Cup final against Portsmouth and the 2012 Football League Cup final against Liverpool, suffering defeat on each occasion. They have won the Welsh Cup on 22 occasions, making them the second-most successful team in the competition's history behind Wrexham.\n\nWith the exception of a short period this century, the team has played in home colours of blue and white since 1908, from which their nickname \"The Bluebirds\" derives."
     },
     {
       "id": "04-23-1923-b4e99812",
@@ -1017,7 +1107,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 47,
+      "extract": "Dolph Briscoe Jr. (April 23, 1923 – June 27, 2010) was an American rancher and businessman from Uvalde, Texas, who was the 41st governor of Texas between 1973 and 1979. He was a conservative Democrat.\n\nBecause of his re-election following an amendment to the Texas Constitution doubling the Governor's term to four years, Briscoe became both the last governor to serve a two-year term and the first to serve a four-year term.\n\nA lifelong resident of Uvalde, Briscoe was first elected to the Texas Legislature in 1948 and served as a state representative from 1949 to 1957. As part of the reform movement in state politics stemming from the Sharpstown scandal, Briscoe won election as governor in 1972. During his six years as governor, Briscoe presided during a period of reform in state government as Texas's population and commerce boomed."
     },
     {
       "id": "04-23-1920-75b93bb1",
@@ -1038,7 +1130,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "The Grand National Assembly of Turkey is the unicameral legislative branch of the Turkish government. It is the sole body given the legislative prerogatives by the unitary Turkish Constitution."
     },
     {
       "id": "04-23-1919-b732e0b3",
@@ -1054,7 +1148,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 14,
+      "extract": "The Estonian Constituent Assembly (Estonian: Asutav Kogu) was elected on 5–7 April 1919, called by the Estonian Provisional Government during the Estonian War of Independence."
     },
     {
       "id": "04-23-1918-88b8b665",
@@ -1075,7 +1171,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks.\n\nThe causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers. Tensions in the Balkans reached a breaking point on 28 June 1914 when Gavrilo Princip, a Bosnian Serb, assassinated Franz Ferdinand, the heir to the Austro-Hungarian throne. Austria-Hungary blamed Serbia and declared war on 28 July, upon which the Russian Empire mobilised in Serbia's defence. In early August, Germany declared war on Russia and France; the United Kingdom entered the war after Germany invaded Belgium. Germany's strategy in 1914 was to quickly defeat France, but its advance was halted in September, and the Western Front solidified into a near-continuous line of fortified trenches."
     },
     {
       "id": "04-23-1916-eba39145",
@@ -1096,7 +1194,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Ivan Ribar (23 April 1916 – 27 November 1943), known as Ivo Lola or Ivo Lolo, was a Yugoslav Croat communist politician and military leader. In the 1930s, he became one of the closest associates of Josip Broz Tito, leader of the Yugoslav Communist Party. In 1936, Ribar became secretary of the Central Committee of SKOJ (Young Communist League of Yugoslavia). During World War II in Yugoslavia, Ribar was among the main leaders of the Yugoslav Partisans and was a member of the Partisan Supreme Headquarters. During the war, he founded and ran several leftist youth magazines. In 1942, Ribar was among the founders of the Unified League of Anti-Fascist Youth of Yugoslavia (USAOJ). He was killed by a German bomb in 1943 near Glamoč while boarding an airplane for Cairo, where he was to become the first representative of Communist Yugoslavia to the Middle East Command.\n\nIn 1944, Ribar was awarded the title of People's Hero of Yugoslavia. Lola was the older of two sons of Ivan Ribar, the first President of Yugoslavia. His brother was another People's Hero, Jurica Ribar."
     },
     {
       "id": "04-23-1915-817fad54",
@@ -1112,7 +1212,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Sir Arnold Alexander Hall (23 April 1915 – 9 January 2000) was an English aeronautical engineer, scientist and industrialist."
     },
     {
       "id": "04-23-1913-079e53fd",
@@ -1133,7 +1235,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Juana de Dios Castrello, better known as Diosa Costello (April 23, 1913 – June 20, 2013), was a Puerto Rican entertainer, performer, producer and club owner, often referred to as \"the Latin Bombshell\"."
     },
     {
       "id": "04-23-1911-91ed7bb1",
@@ -1154,7 +1258,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "Ronald Neame CBE, BSC (23 April 1911 – 16 June 2010) was an English filmmaker. Beginning his career as a cinematographer, for his work on the British war film One of Our Aircraft Is Missing (1943) he received a nomination for the Academy Award for Best Visual Effects. During a partnership with director David Lean, he produced Brief Encounter (1945), Great Expectations (1946), and Oliver Twist (1948), receiving two nominations for the Academy Award for Best Adapted Screenplay.\n\nNeame then moved into directing, and some notable films included, The Man Who Never Was (1956), which chronicled Operation Mincemeat, a British WWII deception operation, The Prime of Miss Jean Brodie (1969), starring Maggie Smith in an Academy Award–winning title role, and the action-adventure disaster film The Poseidon Adventure (1972). He also directed I Could Go On Singing (1963), Judy Garland's last film, and Scrooge (1970), starring Albert Finney.\n\nFor his contributions to the film industry, in 1996 Neame was appointed a Commander of the Order of the British Empire (CBE) and received two BAFTA Awards, including the BAFTA Fellowship, BAFTA's highest honour."
     },
     {
       "id": "04-23-1909-2934921c",
@@ -1170,7 +1276,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "The 1909 Benavente earthquake occurred on 23 April at 17:39 GMT with an epicenter in the Lisbon region of Portugal. The earthquake had an estimated moment magnitude of 6.0 and had maximum Mercalli intensity of IX (Violent). Beneath the Lower Tagus Valley, where the earthquake occurred, is a system of normal faults that were reactivated during the Eocene as reverse faults. The earthquake was caused by movement along one of these buried faults. At least 30 people died and 75 people were injured; the towns of Samora Correia and Muge in Benavente were the hardest-hit, with 90 percent of it destroyed. Another 13,000 people were made homeless. In Lisbon, the earthquake caused minor damage to some homes, started fires, and injured several people."
     },
     {
       "id": "04-23-1899-43716af2",
@@ -1191,7 +1299,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Bertil Gotthard Ohlin (23 April 1899 – 3 August 1979) was a Swedish economist and politician. He was a professor of economics at the Stockholm School of Economics from 1929 to 1965. He was also leader of the People's Party, a social-liberal party which at the time was the largest party in opposition to the governing Social Democratic Party, from 1944 to 1967. He served briefly as Minister of Commerce and Industry from 1944 to 1945 in the Swedish coalition government during World War II. He was President of the Nordic Council in 1959 and 1964.\n\nOhlin's name lives on in one of the standard mathematical models of international free trade, the Heckscher–Ohlin model, which he developed together with Eli Heckscher. He was jointly awarded the Nobel Memorial Prize in Economic Sciences in 1977 together with the British economist James Meade \"for their pathbreaking contribution to the theory of international trade and international capital movements\"."
     },
     {
       "id": "04-23-1899-067ae8f9",
@@ -1212,7 +1322,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Minoru Shirota (代田 稔, Shirota Minoru; 23 April 1899 – 10 March 1982) was a Japanese microbiologist who made pioneering research on gut microbiota and developed the first commercial probiotic. In the 1930, he identified a strain of lactic acid bacteria that is part of normal gut flora that he originally called Lactobacillus casei Shirota, which appeared to help contain the growth of harmful bacteria in the gut. The species was later reclassified as Lactobacillus paracasei.\n\nUsing his novel bacterium, Shirota produced the first probiotic yogurt, named Yakult in 1935. The commercial success of the beverage led to the establishment of the company Yakult Honsha and its subsidiary research organisation Yakult Central Institute in 1935."
     },
     {
       "id": "04-23-1897-83d346df",
@@ -1233,7 +1345,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 82,
+      "extract": "Lester Bowles Pearson (23 April 1897 – 27 December 1972) was a Canadian politician, diplomat, and scholar who served as the 14th prime minister of Canada from 1963 to 1968. He also served as leader of the Liberal Party from 1958 to 1968 and as leader of the Official Opposition from 1958 to 1963.\n\nBorn in Newtonbrook, Ontario (now part of Toronto), Pearson pursued a career in the Department of External Affairs and went on to serve as the Canadian ambassador to the United States from 1944 to 1946. He entered politics in 1948 as Secretary of State for External Affairs, serving in that position until 1957 under William Lyon Mackenzie King and Louis St. Laurent. Pearson was the seventh president of the United Nations General Assembly from 1952 to 1953. In 1953, he was a candidate to become the secretary-general of the United Nations, but was vetoed by the Soviet Union. In 1957, Pearson won the Nobel Peace Prize for proposing the United Nations Emergency Force to resolve the Suez Crisis, for which he received worldwide attention. After the Liberal Party was defeated in the 1957 federal election, Pearson won the leadership of the party the following year. He suffered two consecutive defeats by prime minister John Diefenbaker of the Progressive Conservative Party in the 1958 and 1962 federal elections."
     },
     {
       "id": "04-23-1891-1d79f60e",
@@ -1254,7 +1368,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "The Chilean Civil War of 1891, or the Second Chilean Civil War or Revolution of 1891, was a civil war in Chile fought between forces supporting Congress and forces supporting the President, José Manuel Balmaceda, from 16 January 1891 to 18 September 1891. The war saw a confrontation between the Chilean Army and the Chilean Navy, siding with the president and the Congress, respectively. This conflict ended with the defeat of the Chilean Army and the presidential forces, and with President Balmaceda committing suicide as a consequence of the defeat. In Chilean historiography the war marks the end of the Liberal Republic and the beginning of the Parliamentary Era."
     },
     {
       "id": "04-23-1888-1ef54936",
@@ -1275,7 +1391,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "Georges-Philias Vanier (French: [ʒɔʁʒ vanje]; 23 April 1888 – 5 March 1967) was a Canadian military officer, diplomat, and statesman who served as the 19th governor general of Canada from 1959 to 1967, the first Quebecker and second Canadian-born person to hold the position.\n\nVanier was born and educated in Quebec. In 1906, he was valedictorian when he graduated with a BA from Loyola College. After earning a university degree in law, he served in the Canadian army during the First World War; on the European battlefields, he lost a leg and was commended for his actions with a number of decorations from King George V.\n\nSubsequently, Vanier returned to Canada and remained in the military until the early 1930s, when he was posted to diplomatic missions in Europe. With the outbreak of the Second World War, Vanier once again became active in the military, commanding troops on the home front until the cessation of hostilities in 1945, whereupon he returned to diplomatic circles."
     },
     {
       "id": "04-23-1879-4720fe2d",
@@ -1296,7 +1414,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The University of Notre Dame du Lac (known simply as Notre Dame; ND) is a private Catholic research university in Notre Dame, Indiana, United States. The university was founded in 1842 by members of the Congregation of Holy Cross, a Catholic religious order of priests and brothers. Its main campus covers 1,261 acres (510 ha) in a suburban setting and has landmarks such as the Golden Dome main building, Sacred Heart Basilica, the Grotto of Our Lady of Lourdes, the Word of Life mosaic mural, and Notre Dame Stadium.\n\nNotre Dame is classified among \"R1: Doctoral Universities – Very high research spending and doctorate production\". In the 2025–2026 academic year 13,042 students attended Notre Dame, making it the eighth largest Catholic university in terms of enrollment in the U.S. The university is organized into seven schools and colleges: College of Arts and Letters, College of Science, Notre Dame Law School, School of Architecture, College of Engineering, Mendoza College of Business, and Keough School of Global Affairs. Notre Dame's graduate program includes more than 50 master, doctoral and professional degrees offered by the seven schools.\n\nThe university's athletic teams are members of the NCAA Division I and are known collectively as the Fighting Irish."
     },
     {
       "id": "04-23-1867-bca6f95d",
@@ -1317,7 +1437,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Johannes Andreas Grib Fibiger (23 April 1867 – 30 January 1928) was a Danish physician and professor of anatomical pathology at the University of Copenhagen. He was the recipient of the 1926 Nobel Prize in Physiology or Medicine \"for his discovery of the Spiroptera carcinoma\". He claimed to have shown that the roundworm which he called Spiroptera carcinoma (but is correctly named Gongylonema neoplasticum) could cause stomach cancer (squamous cell carcinoma) in rats and mice. His experimental results were later proven to be a case of mistaken conclusion.\n\nWhile working at the Institute of Pathological Anatomy of University of Copenhagen, Fibiger discovered new roundworms in 1907 from wild rats. He suspected that the roundworms were responsible for stomach cancer in those rats. In 1913, he reported that he could experimentally induce cancer in healthy rats using the roundworms. His discovery was considered \"the greatest contribution to experimental medicine\" at the time. In 1926, he was nominated for the Nobel Prize in Physiology or Medicine along with Katsusaburo Yamagiwa, who had experimentally induced carcinoma by painting crude coal tar on the inner surface of rabbits' ears in 1915. However, they were considered undeserving, and the 1926 prize was not given. In the next year Fibiger alone was retrospectively chosen for the 1926 Nobel Prize."
     },
     {
       "id": "04-23-1865-e8ecccec",
@@ -1338,7 +1460,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Silas Stillman Soule (SOHL; July 26, 1838 – April 23, 1865) was an American abolitionist, teenage conductor on the Underground Railroad, military officer, and early example of what would later be called a \"whistleblower\". He is honored as a hero for disobeying orders to participate in a massacre of Native Americans, and then giving evidence against his commander despite threats on his life.\n\nAs a Kansas Jayhawker, he supported and was a proponent of John Brown's movement in the time of strife leading up to the American Civil War. During the war, Soule joined the Colorado volunteers and rose to the rank of captain in the Union Army. Soule was present at the Sand Creek massacre in 1864, commanding the 1st Colorado Cavalry, Company D, but refused to take part in the killing, and ordered his men not to harm the Native Americans. Afterward, he testified about the massacre at a military hearing. Another soldier murdered Soule two months later, in what some believed was retaliation. Soule's assassination at age 26 brought a tide of outrage on his behalf and sympathy for his widow."
     },
     {
       "id": "04-23-1861-12477119",
@@ -1359,7 +1483,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Field Marshal Edmund Henry Hynman Allenby, 1st Viscount Allenby, (23 April 1861 – 14 May 1936) was a senior British Army officer and imperial governor. He fought in the Second Boer War and in the First World War, in which he led the British Empire's Egyptian Expeditionary Force (EEF) during the Sinai and Palestine Campaign against the Ottoman Empire in the conquest of Palestine.\n\nThe British succeeded in capturing Beersheba, Jaffa, and Jerusalem from October to December 1917. His forces occupied the Jordan Valley during the summer of 1918, then went on to capture northern Palestine and defeat the Ottoman Yildirim Army Group's Eighth Army at the Battle of Megiddo, forcing the Fourth and Seventh Army to retreat towards Damascus. Subsequently, the EEF Pursuit by Desert Mounted Corps captured Damascus and advanced into northern Syria.\n\nDuring this pursuit, he commanded T. E. Lawrence (\"Lawrence of Arabia\"), whose campaign with Faisal's Arab Sherifial Forces assisted the EEF's capture of Ottoman territory and fought the Battle of Aleppo, five days before the Armistice of Mudros ended the campaign on 30 October 1918. He continued to serve in the region as High Commissioner in Egypt from 1919 until 1925."
     },
     {
       "id": "04-23-1853-694e4e44",
@@ -1380,7 +1506,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Winthrop Murray Crane (commonly referred to as W. Murray Crane or simply Murray Crane; April 23, 1853 – October 2, 1920) was an American businessman and Republican Party politician who served as the 40th governor of Massachusetts from 1900 to 1903 and represented that state in the United States Senate from 1904 to 1913.\n\nIn 1879, he secured his family company, paper manufacturer Crane & Co., an exclusive government contract to supply the paper for United States currency, a monopoly the company holds to this day. During the 1890s he became increasingly active in state Republican politics, and became a dominant figure in the local, state, and national party. He was successively elected the 37th lieutenant governor of Massachusetts (in 1896) and 40th governor (in 1899). In 1904, he was appointed to the United States Senate and served until 1913.\n\nCrane advised Presidents Theodore Roosevelt and William Howard Taft. His success as Governor in defusing a Teamsters strike prompted Roosevelt to bring him in as a negotiator to resolve the Coal Strike of 1902. He refused repeated offers for cabinet-level positions and was known to dislike campaigning and giving speeches. Near the end of his career, he served as a political mentor to future President Calvin Coolidge, who was elected vice president one month after Crane's death."
     },
     {
       "id": "04-23-1819-4b8edd4d",
@@ -1401,7 +1529,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Sir Edward William Stafford (23 April 1819 – 14 or 15 February 1901) served as the third premier of New Zealand on three occasions in the mid 19th century. His total time in office is the longest of any leader without a political party. He is described as pragmatic, logical, and clear-sighted."
     },
     {
       "id": "04-23-1818-90286ab6",
@@ -1422,7 +1552,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 38,
+      "extract": "James Anthony Froude (FROOD; 23 April 1818 – 20 October 1894) was an English historian, novelist, biographer, and editor of Fraser's Magazine. From his upbringing amidst the Anglo-Catholic Oxford Movement, Froude intended to become a clergyman, but doubts about the doctrines of the Anglican church, published in his scandalous 1849 novel The Nemesis of Faith, drove him to abandon his religious career. Froude turned to writing history, becoming one of the best-known historians of his time for his History of England from the Fall of Wolsey to the Defeat of the Spanish Armada.\n\nInspired by Thomas Carlyle, Froude's historical writings were often fiercely polemical, earning him a number of outspoken opponents. Froude continued to be controversial until his death for his Life of Carlyle, which he published along with personal writings of Thomas and Jane Welsh Carlyle. These publications led to persistent gossip and discussion of the couple's marital problems."
     },
     {
       "id": "04-23-1815-e03f0ef8",
@@ -1443,7 +1575,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "The Second Serbian Uprising was the second phase of the Serbian Revolution against the Ottoman Empire, which erupted shortly after the re-annexation of the country to the Ottoman Empire in 1813. The occupation was enforced following the defeat of the First Serbian Uprising (1804–1813), during which Serbia existed as a de facto independent state for over a decade. The second revolution ultimately resulted in Serbian semi-independence from the Ottoman Empire. The Principality of Serbia was established, governed by its own parliament, constitution and royal dynasty. De jure independence, however, was attained in 1878, following the decisions of the Congress of Berlin."
     },
     {
       "id": "04-23-1813-1c63301e",
@@ -1464,7 +1598,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 77,
+      "extract": "Stephen Arnold Douglas (né Douglass; April 23, 1813 – June 3, 1861) was an American politician and lawyer from Illinois. A Democrat, he served in the United States Senate for fourteen years and defeated Abraham Lincoln to win reelection in 1858, a campaign known for the pivotal Lincoln–Douglas debates. He was the representative of the Northern Democrats in the 1860 United States presidential election; with the Democrats split between northern and southern factions in the leadup to the American Civil War, he was defeated by Lincoln, the Republican nominee. During his U.S. Senate career, Douglas was one of the brokers of the Compromise of 1850, which sought to avert a sectional crisis over the issue of slavery. To deal with the volatile issue of whether to extend slavery into US territories, Douglas became the foremost advocate of popular sovereignty, which held that the voters of each territory should be allowed to decide. At just 5 feet 4 inches (1.63 m) tall, Douglas was nicknamed the \"Little Giant\" because he was short in physical stature but a forceful and dominant figure in politics.\n\nBorn in Brandon, Vermont, Douglas migrated to Jacksonville, Illinois, in 1833 to establish a legal practice. He experienced early success in politics as a member of the newly formed Democratic Party, serving in the Illinois House of Representatives and various other positions."
     },
     {
       "id": "04-23-1812-ba4606e9",
@@ -1485,7 +1621,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "Sir Frederick Whitaker (23 April 1812 – 4 December 1891) was an English-born New Zealand politician who served twice as the premier of New Zealand and six times as Attorney-General."
     },
     {
       "id": "04-23-1805-f14b1290",
@@ -1506,7 +1644,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Johann Karl Friedrich Rosenkranz (April 23, 1805 – July 14, 1879) was a German philosopher and pedagogue."
     },
     {
       "id": "04-23-1794-b0c5445c",
@@ -1527,7 +1667,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Guillaume-Chrétien de Lamoignon de Malesherbes, often referred to as Malesherbes or Lamoignon-Malesherbes, was a French statesman and minister in the Ancien Régime, and later counsel for the defense of Louis XVI. He is known for his vigorous criticism of royal abuses as President of the Cour des aides and his role, as director of censorship, in helping with the publication of the Encyclopédie. Despite his committed monarchism, his writings contributed to the development of liberalism during the French Age of Enlightenment."
     },
     {
       "id": "04-23-1791-65357000",
@@ -1548,7 +1690,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "James Buchanan Jr. (April 23, 1791 – June 1, 1868) was the 15th president of the United States, serving from 1857 to 1861. A Democrat from Pennsylvania, he upheld a pro-slavery interpretation of the U.S. Constitution that did little to reverse the sectional crisis between the North and South. During his final months in office, seven Southern states seceded in response to the 1860 victory of Republican nominee Abraham Lincoln, forming the Confederacy. On April 12, 1861, Confederate forces attacked Fort Sumter, starting the American Civil War.\n\nDuring his time as a member of the Federalist Party, Buchanan was elected to the Pennsylvania House of Representatives. He won five terms in the U.S. House of Representatives, aligning with the Democratic Party of Andrew Jackson. Buchanan was appointed Minister to Russia by President Jackson in 1832 and became a U.S. senator in 1834. Serving in the Senate until 1845, he became the 17th U.S. secretary of state under President James K. Polk, and served as Minister to the United Kingdom under President Franklin Pierce from 1853 to 1856.\n\nBeginning in 1844, Buchanan became a regular contender for the Democratic Party's presidential nomination. He was nominated and won the 1856 presidential election."
     },
     {
       "id": "04-23-1744-87b0dca0",
@@ -1569,7 +1713,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Charlotte Amalie Wilhelmine of (Schleswig-)Holstein-Plön (Charlotte Amalie Vilhelmine af Slesvig-Holsten-Pløn in Danish) (23 April 1744 – 11 October 1770), was a princess of the Duchy of Schleswig-Holstein-Sonderburg-Plön (or Holstein-Plön), a cadet branch of the Danish royal family. She was born at Plön to Frederick Charles, Duke of Schleswig-Holstein-Sonderburg-Plön and Countess Christiane Armgard von Reventlow, the fourth of five children."
     },
     {
       "id": "04-23-1724-ea915f9c",
@@ -1590,7 +1736,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Johann Sebastian Bach (31 March [O.S. 21 March] 1685 – 28 July 1750) was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music.\n\nThe Bach family had already produced several composers when Johann Sebastian was born in Eisenach, the youngest child of the city musician Johann Ambrosius Bach. After being orphaned at age 10, he lived for five years with his eldest brother, Johann Christoph, then continued his musical education in Lüneburg. In 1703, he returned to Thuringia, working as a musician for Protestant churches in Arnstadt and Mühlhausen."
     },
     {
       "id": "04-23-1702-e584a9bb",
@@ -1611,7 +1759,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Margaret Fell or Margaret Fox (née Askew, formerly Fell; 1614 – 23 April 1702) was a founder and leading member of the Religious Society of Friends. Known popularly as the \"mother of Quakerism,\" she is considered one of the Valiant Sixty early Quaker preachers and missionaries. Her daughters Isabel (Fell) Yeamans and Sarah Fell were also leading Quakers."
     },
     {
       "id": "04-23-1661-6a4ecaac",
@@ -1632,7 +1782,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Charles II (29 May 1630 – 6 February 1685) was King of Scotland from 1649 until 1651 and King of England, Scotland, and Ireland from the 1660 Restoration of the monarchy until his death in 1685.\n\nCharles II was the oldest surviving child of Charles I of England, Scotland and Ireland and Henrietta Maria of France. After Charles I's execution at Whitehall on 30 January 1649, at the climax of the English Civil War, the Parliament of Scotland proclaimed Charles II king on 5 February 1649. However, England entered the period known as the English Interregnum or the English Commonwealth with a republican government eventually led by Oliver Cromwell. Cromwell defeated Charles II at the Battle of Worcester on 3 September 1651, and Charles fled to mainland Europe. Cromwell became Lord Protector of England, Scotland and Ireland. Charles spent the next nine years in exile in France, the Dutch Republic and the Spanish Netherlands. A political crisis after Cromwell's death in 1658 resulted in the restoration of the monarchy in 1660, and Charles was invited to return to Britain. On 29 May 1660, his 30th birthday, he was received in London to public acclaim.\n\nCharles's English Parliament enacted the Clarendon Code, to shore up the position of the re-established Church of England. Charles acquiesced to these new laws even though he favoured a policy of religious tolerance."
     },
     {
       "id": "04-23-1660-2117c862",
@@ -1653,7 +1805,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "The Treaty or Peace of Oliva (Polish: Pokój Oliwski; Swedish: Freden i Oliva; German: Vertrag von Oliva) was one of the peace treaties ending the Second Northern War (1655–1660). It was signed on 3 May [O.S. 23 April] 1660. The Treaty of Oliva, the Treaty of Copenhagen in the same year, and the Treaty of Cardis in the following year marked the high point of the Swedish Empire.\n\nAt Oliwa (Oliva), Poland, peace was made between Sweden, the Polish–Lithuanian Commonwealth, the Habsburgs and Brandenburg-Prussia. Sweden was accepted as sovereign in Swedish Livonia, Brandenburg was accepted as sovereign in Ducal Prussia and John II Casimir Vasa withdrew his claims to the Swedish throne. All occupied territories were restored to their prewar sovereigns. Catholics in Livonia and Prussia were granted religious freedom.\n\nThe signatories were the Habsburg Holy Roman Emperor Leopold I, Elector Frederick William I of Brandenburg and King John II Casimir Vasa of Poland. Magnus Gabriel De la Gardie, the head of the Swedish delegation and the minor regency, signed on behalf of his nephew, King Charles XI of Sweden, who was still a minor."
     },
     {
       "id": "04-23-1655-8a7cdb9d",
@@ -1674,7 +1828,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 16,
+      "extract": "The siege of Santo Domingo was fought between April 23, 1655 and April 30, 1655, at the Spanish Colony of Santo Domingo."
     },
     {
       "id": "04-23-1635-0e8e174c",
@@ -1690,7 +1846,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "The Boston Latin School is a magnet Latin grammar state school in Boston, Massachusetts. It was established on April 23, 1635 and is the oldest public school in the United States."
     },
     {
       "id": "04-23-1521-397d62e8",
@@ -1711,7 +1869,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "The Battle of Villalar was a battle in the Revolt of the Comuneros fought on 23 April 1521 near the town of Villalar in Valladolid province, Spain. The royalist supporters of King Charles I won a crushing victory over the comuneros rebels. Three of the most important rebel leaders were captured, Juan de Padilla, Juan Bravo, and Francisco Maldonado. They were executed the next day, effectively ending armed resistance to Charles I."
     },
     {
       "id": "04-23-1512-5b10ab93",
@@ -1732,7 +1892,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Henry Fitzalan, 12th Earl of Arundel (23 April 1512 – 24 February 1580) was an English nobleman, who over his long life assumed a prominent place at the court of all the later Tudor sovereigns."
     },
     {
       "id": "04-23-1500-3262dc43",
@@ -1753,7 +1915,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 78,
+      "extract": "Pedro Álvares Cabral (born Pedro Álvares de Gouveia; c. 1467 or 1468 – c. 1520) was a Portuguese nobleman, colonizer, military commander, navigator and explorer regarded as the European discoverer of Brazil. He was the first human in history to ever be on four continents, uniting all of them in his famous voyage of 1500, where he also conducted the first substantial exploration of the northeast coast of South America and claimed it for Portugal. While details of Cabral's early life remain unclear, it is known that he came from a minor noble family and received a good education. He was appointed to head an expedition to India in 1500, following Vasco da Gama's newly opened route around Africa. The undertaking had the aim of returning with valuable spices and of establishing trade relations in India—bypassing the monopoly on the spice trade then in the hands of Arab, Turkish and Italian merchants. Although the previous expedition of Vasco da Gama to India, on its sea route, had recorded signs of land west of the southern Atlantic Ocean (in 1497), Cabral led the first known expedition to have touched four continents: Europe, Africa, South America, and Asia.\n\nHis fleet of 13 ships sailed far into the western Atlantic Ocean, perhaps intentionally, and made landfall (April 1500) on what he initially assumed to be a large island."
     },
     {
       "id": "04-23-1400-5006dab3",
@@ -1774,7 +1938,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Aubrey de Vere, 10th Earl of Oxford (c. 1338 – 23 April 1400) was the third son of John de Vere, 7th Earl of Oxford and Maud de Badlesmere, daughter of Bartholomew de Badlesmere, 1st Lord Badlesmere.\n\nAubrey de Vere had three brothers, John, Thomas, and Robert, and three sisters. Margaret, Maud and Elizabeth. His eldest brother, John, married the daughter of Hugh Courtenay, Earl of Devon, but died in 1350 during his father's lifetime. Another brother, Robert, also died in his father's lifetime. Aubrey de Vere's third brother, Thomas, succeeded his father as 8th Earl of Oxford, and was in turn succeeded by his only son, Robert de Vere, 9th Earl of Oxford, who died in 1392 without issue, leaving Aubrey de Vere to inherit the earldom.\n\nIn 1360 Aubrey de Vere was made steward of the royal forest of Havering in Essex. In 1367 was retained to 'abide for life' with the Black Prince, with a substantial allowance. He was knighted, made constable of Wallingford Castle in 1375 and also given the honours of Wallingford and St. Valery, though he gave up Wallingford in 1378 for Hadleigh Castle. Edward III used him as an ambassador in seeking peace with France. In 1381, de Vere became a Chamberlain of the Royal Household and member of the privy council."
     },
     {
       "id": "04-23-1348-76e8823a",
@@ -1795,7 +1961,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "The Most Noble Order of the Garter is an order of chivalry founded by King Edward III in 1348. The most senior order of knighthood in the British honours system, it is outranked in precedence only by the decorations of the Victoria Cross and the George Cross. The Order of the Garter is dedicated to the image and arms of Saint George, England's patron saint.\n\nAppointments are at the Sovereign's sole discretion, typically made in recognition of national contribution, service to the Crown, or for distinguished personal service to the Monarch. Membership of the order is limited to the sovereign, the Prince of Wales, and no more than 24 living members, or Companions. The order also includes Supernumerary Knights and Ladies (e.g., members of the British royal family and foreign monarchs).\n\nThe order's emblem is a garter circlet with the motto Honi soit qui mal y pense (Anglo-Norman for \"shamed be (the person) who thinks evil of it\", in older translations \"evil be to him who thinks of evil\") in gold script. Members of the order wear it on ceremonial occasions."
     },
     {
       "id": "04-23-1343-320a2c13",
@@ -1816,7 +1984,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 39,
+      "extract": "Saint George's Night Uprising in 1343–1345 was an unsuccessful attempt by the indigenous Estonian population in the Duchy of Estonia, the Bishopric of Ösel-Wiek, and the insular territories of the State of the Teutonic Order to rid themselves of German and Danish rulers and landlords who had conquered the country in the 13th century during the Livonian Crusade; and to eradicate the non-indigenous Christian religion. After initial success the revolt was ended by the invasion of the Teutonic Order. In 1346, the Duchy of Estonia was sold for 19,000 Köln marks by the King of Denmark to the Teutonic Order. The shift of sovereignty from Denmark to the State of the Teutonic Order took place on November 1, 1346."
     },
     {
       "id": "04-23-1016-d38560fe",
@@ -1837,7 +2007,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 83,
+      "extract": "Edmund Ironside (c. 991 – 30 November 1016; Old English: Ēadmund, Old Norse: Játmundr, Latin: Edmundus; sometimes also known as Edmund II) was King of the English from 23 April to 30 November 1016. Edmund's reign was spent fighting against a Danish invasion led by Cnut.\n\nEdmund was born sometime between 990 and 993 to King Æthelred the Unready. Little is known about Edmund's life before 1015; the first concrete evidence of his agency was from the late 1000s and he seems to have been close with his brother Æthelstan. Although Edmund possibly fought alongside his father in the campaigns of 1009 to 1011 and the campaign of 1013, when the royal family was forced to flee to Normandy due to Sweyn Forkbeard's invasion that year, Edmund stayed in England with Æthelstan. Æthelstan died in June 1014 and in his will Edmund was the main beneficiary, receiving the sword of Offa and estates in the Danelaw. Edmund inherited Æthelstan's connections in the Five Boroughs. When his close allies Sigeferth and Morcar were executed with the permission of King Æthelred, he revolted, illegally marrying Sigeferth's widow and occupying the Five Boroughs. Edmund issued two charters, on one of which he called himself king.\n\nEdmund's revolt was suddenly ended by the invasion of Sweyn's son Cnut in the summer of 1015."
     },
     {
       "id": "04-23-1014-5d8b516c",
@@ -1858,7 +2030,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 63,
+      "extract": "The Battle of Clontarf (Irish: Cath Chluain Tarbh) took place on 23 April 1014 at Clontarf, near Dublin, on the east coast of Ireland. It pitted an army led by Brian Boru, High King of Ireland, against a Norse-Irish alliance comprising the forces of Sigtrygg Silkbeard, King of Dublin; Máel Mórda mac Murchada, King of Leinster; and a Viking army from abroad led by Sigurd of Orkney and Brodir of Mann. It lasted from sunrise to sunset, and ended in a rout of the Viking and Leinster armies.\n\nIt is estimated that between 7,000 and 10,000 men were killed in the battle, including most of the leaders. Although Brian's forces were victorious, Brian himself was killed, as were his son Murchad and his grandson Toirdelbach. Leinster king Máel Mórda and Viking leaders Sigurd and Brodir were also slain. After the battle, the power of the Vikings and the Kingdom of Dublin was largely broken.\n\nThe battle was an important event in Irish history and is recorded in both Irish and Norse chronicles. In Ireland, the battle came to be seen as an event that freed the Irish from foreign domination, and Brian was hailed as a national hero. This view was especially popular during the period of British rule in Ireland. Although the battle has come to be viewed in a more critical light, it still has a hold on the popular imagination."
     },
     {
       "id": "04-23-711-227fb5cf",
@@ -1879,7 +2053,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 41,
+      "extract": "Year 711 (DCCXI) was a common year starting on Thursday of the Julian calendar. The denomination 711 for this year has been used since the early medieval period, when the Anno Domini calendar era became the prevalent method in Europe for naming years."
     },
     {
       "id": "04-23-599-8aa659d8",
@@ -1900,7 +2076,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 37,
+      "extract": "Year 599 (DXCIX) was a common year starting on Thursday of the Julian calendar. The denomination 599 for this year has been used since the early medieval period, when the Anno Domini calendar era became the prevalent method in Europe for naming years."
     },
     {
       "id": "04-23--215-801e957d",
@@ -1921,7 +2099,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "The Temple of Venus Erycina (Latin: Aedes Veneris Erycinae) was a temple on the Capitoline Hill in Ancient Rome dedicated to Venus Erycina. This was an aspect of the goddess Venus. Later this temple was probably called the Temple of the Capitoline Venus (Aedes Veneris Capitolinae). There was another temple with the same name in Rome, the Temple of Venus Erycina (Quirinal Hill)."
     },
     {
       "id": "04-23-0-f1292b30",
@@ -1941,7 +2121,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 9,
+      "extract": "Castile and León Day (Spanish: Día de Castilla y León) is a holiday celebrated on 23 April in the autonomous community of Castile and León, a subdivision of Spain. The date is the anniversary of the Battle of Villalar, in which Castilian rebels called Comuneros were dealt a crushing defeat by the royalist forces of King Charles I in the Revolt of the Comuneros on 23 April 1521.\n\nCommemoration of the Battle of Villalar was closely associated with liberal politics in Spain from the late 18th century until the 1970s, as conservatives generally sympathized with the royal government. With the demise of General Franco's government, the day has broadened to a more general celebration of Castilian nationalism rather than only liberal politics. The government of Castile and León established 23 April as an official holiday in 1986, although festivals have been held yearly since a decade earlier at Villalar.\n\n23 April is also St. George's Day, there being some crossover between the two holidays."
     },
     {
       "id": "04-23-0-d7393422",
@@ -1961,7 +2143,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 60,
+      "extract": "Adalbert of Prague (Latin: Sanctus Adalbertus; Polish: Święty Wojciech; Czech: svatý Vojtěch; Slovak: svätý Vojtech; Hungarian: Szent Adalbert (Béla); c. 956 – 23 April 997), known in the Czech Republic, Poland and Slovakia by his birth name Wojciech or Vojtěch (Latin: Voitecus), was a Czech missionary, Bishop of Prague, martyr, and Christian saint. He adopted the name Adalbert after Adalbert, bishop of Magdeburg.\n\nAlthough still young, Adalbert was made bishop of Prague in 982. Political conflict and opposition led him to withdraw to Rome in 990, but Pope John XV subsequently sent him back to his diocese, where he founded the abbey of Břevnov. Continued opposition forced him to return once more to Rome. He later undertook missionary work among the Hungarians, Poles, and Prussians, and was martyred in his efforts to convert the Baltic Prussians to Christianity.\n\nAdalbert's influence remained extensive after his death. He was canonized in 999, and his feast day is celebrated on 23 April. He was later declared the patron saint of the Czech Republic, Poland, and the Duchy of Prussia, and is also the patron saint of the Archdiocese of Esztergom in Hungary. Adalbert has traditionally been credited with composing the oldest Czech hymn, Hospodine, pomiluj ny, and Bogurodzica, the oldest known Polish anthem, although his authorship of either work has not been confirmed."
     },
     {
       "id": "04-23-0-3eef1093",
@@ -1981,7 +2165,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "Giles of Assisi (Latin: Aegidius; c. 1190 – 1262), was one of the original companions of Francis of Assisi and holds a leading place among them. St. Francis called him \"The Knight of our Round Table\"."
     },
     {
       "id": "04-23-0-f5dd7141",
@@ -2001,7 +2187,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 7,
+      "extract": "Felix, Fortunatus, and Achilleus were 3rd-century Christian saints who suffered martyrdom during the reign of Caracalla. Felix, a priest, Fortunatus and Achilleus, both deacons, were sent by Irenaeus, to Valence, to convert the locals. It is said that they died c. 212."
     },
     {
       "id": "04-23-0-52b02820",
@@ -2016,7 +2204,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Saint George (Greek: Γεώργιος, romanized: Geṓrgios; died 23 April 303), also George of Lydda, was an early Christian martyr who is venerated as a saint in Christianity. According to holy tradition, he was a soldier in the Roman army. Of Cappadocian Greek origin, he became a member of the Praetorian Guard for Roman emperor Diocletian. During the Diocletianic Persecution, he was sentenced to death for refusing to recant his Christian faith. He became one of the most venerated saints, heroes, and megalomartyrs in Christianity. Since the Crusades, he has been venerated especially as a military saint. He is respected by Christians, Druze, as well as some Muslims as a martyr of monotheistic faith.\n\nIn hagiography, he is immortalised in the legend of Saint George and the Dragon and as one of the most prominent military saints. In Roman Catholicism, he is also venerated as one of the Fourteen Holy Helpers. His feast day, Saint George's Day, is traditionally celebrated on 23 April. Historically, the countries of Portugal, England, Bosnia and Herzegovina, Bulgaria, Georgia, Ukraine, Malta, Ethiopia, Catalonia and Aragon, and the cities of Genoa, Moscow and Beirut have claimed George as their patron saint, as have several other regions, cities, universities, professions, and organizations."
     },
     {
       "id": "04-23-0-05c61931",
@@ -2036,7 +2226,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "The Anglo-Manipur War or Manipuri Rebellion of 1891 was an armed conflict between the British Raj and the Manipur Kingdom.\n\nThe conflict began with a palace coup staged by the general (Senapati) of Manipur, ousting the then-reigning king, Maharaja Surchandra, and installing a half-brother of the king, the heir-apparent, in his place. The British Raj objected to the action and attempted to arrest the general. The effort failed, with the Manipuri forces attacking the British residency and killing the Resident and other British officials present.\n\nThe British Raj responded by launching a military operation lasting from 31 March to 27 April 1891. The general and other rebels were arrested and convicted. Manipur was converted into an Indian princely state, subject to British Paramountcy."
     },
     {
       "id": "04-23-0-603c8fef",
@@ -2056,7 +2248,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "National Sovereignty and Children's Day (Turkish: Ulusal Egemenlik ve Çocuk Bayramı) is a public holiday in Turkey and Northern Cyprus commemorating the foundation of the Grand National Assembly of Turkey, on 23 April 1920."
     },
     {
       "id": "04-23-0-76de559e",
@@ -2076,7 +2270,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Several nations observe or have observed a Navy Day to recognize their navy."
     },
     {
       "id": "04-23-0-94007bd7",
@@ -2096,7 +2292,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 24,
+      "extract": "UN English Day is observed annually on 23 April.\n\nThe event was established by UN's Department of Public Information in 2010 \"to celebrate multilingualism and cultural diversity as well as to promote equal use of all six official languages throughout the Organization\".\n\nFor the English Language Day, April 23 was chosen because it is the date \"traditionally observed as both the birthday and date of death of William Shakespeare\"."
     },
     {
       "id": "04-23-0-b5d70dc9",
@@ -2111,7 +2309,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "World Book Day, also known as World Book and Copyright Day or International Day of the Book, is an annual event organized by UNESCO (United Nations Educational, Scientific and Cultural Organization) to promote reading, publishing, and copyright. The first World Book Day was celebrated on 23 April in 1995, and continues to be recognized on that day. A related event in the United Kingdom and Ireland, also called World Book Day, is observed in March. On the occasion of World Book and Copyright Day, UNESCO along with the advisory committee from the major sectors of the book industry, select the World Book Capital for one year. Each designated World Book Capital City carries out a program of activities to celebrate and promote books and reading. In 2024, Strasbourg was designated as the World Book Capital."
     }
   ]
 }

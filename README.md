@@ -50,6 +50,8 @@ Use a release tag (`@v1.0.0`) for immutable URLs.
       "image_url": "https://…",        // https or null
       "source_url": "https://…",       // https/http or null
       "is_featured": true,             // 3–5 notable items per day
+      "popularity": 87,                // optional integer 0-100, see "popularity and extract" below
+      "extract": "Doctor Who is …",    // optional plain text, <= 1500 chars, 1-3 paragraphs split by "\n\n", Wikipedia lead (CC BY-SA 4.0)
       "providers": ["wikimedia", "muffinlabs"]  // sources that confirmed the event
     }
   ]
@@ -81,14 +83,48 @@ Facts of the second kind reuse the `image_url`, `image_credit` and `source_url` 
 image is always a Commons file with `image_credit`, otherwise `null`. The 3-5 count, id format, text length and
 image rules are enforced by the schema and `scripts/validate_data.py`.
 
+#### `popularity` and `extract`
+
+Both are optional, additive item fields (older consumers ignore them) and are omitted when they cannot be computed.
+
+* `popularity` (integer 0-100): a proxy for how well known the topic is on the web. It uses the item's linked English
+  Wikipedia article (`source_url`): its average monthly pageviews over the last 3 complete months (Wikimedia pageview dumps; Pageviews
+  API, `user` agents) and the number of Wikipedia language editions (Wikidata sitelinks). Each is turned into a
+  percentile against *frozen breakpoints* computed over every article in the dataset, then
+  `round(0.7 * views_percentile + 0.3 * sitelinks_percentile)`; scores are therefore comparable across days.
+  Items whose `source_url` is not an article (the date-article fallback) get no `popularity`.
+  The score reflects the *linked article*: for events that is often the first linked topic (e.g. a country), so
+  treat it as a ranking hint, not as the popularity of the event itself.
+* `extract` (string, at most 1400 characters in practice, schema limit 1500): the introduction of the linked Wikipedia
+  article (TextExtracts API, `exintro` + `explaintext`) for every item that resolves to an article, as one to three
+  paragraphs separated by a blank line (`"\n\n"`). Complete sentences only (never cut mid-sentence), no HTML or
+  reference markers, pronunciation notes removed; omitted for disambiguation pages and when it only repeats
+  `summary`. It is Wikipedia text under CC BY-SA 4.0: show the same credit as for the rest of the data and link
+  `source_url`. Fetched 20 articles per request, one request per second (`popularity.extract_delay_sec`); the text
+  lives in the day files (existing ids are reused, `--refresh` refetches all).
+
+Raw numbers live in `cache/popularity.json` (committed; keyed by article title, not part of the app bundle).
+`python scripts/pipeline.py --mode popularity --refresh` (monthly via `popularity-refresh.yml`) refetches them and
+recomputes the breakpoints; every other run only looks up articles missing from the cache and never moves existing
+scores, so daily diffs stay minimal. Lookups are spaced (`popularity.rate_limit_delay_sec`, `popularity.workers`
+in `sources/sources.json`) and stop for the rest of a run on HTTP 429.
+
+The monthly refresh reads pageviews from the Wikimedia `pageview_complete` dumps (`popularity.views_source: "dumps"`,
+one streamed download per month, the last **3** complete months) because the per-article Pageviews REST API answers
+HTTP 429 after a handful of uncached requests, which makes ~26,000 articles impractical. The REST API is only used
+for the few articles newly added by daily runs, and as a fallback if a dump is unavailable. A full refresh takes
+roughly 2-3 hours locally (3 x ~4 GB dumps, ~26k/20 extract requests at 1 request/s).
+
 `data/manifest.json` holds `schema_version`, `version`, `generated_at`, `total_days` (366 when complete),
-`total_events` and per-day `last_updated` / `event_count` / `did_you_know_count`.
+`total_events` and per-day `last_updated` / `event_count` / `did_you_know_count` / `popularity_count` / `extract_count`.
 
 ### Offline bundle
 
 `python scripts/export_bundle.py` zips `data/*.json` into `higle-offline-bundle.zip`; drop its contents into the
-Flutter app's `assets/data/`. Pushing a tag like `v1.0.0` runs `.github/workflows/release-bundle.yml`, which attaches
-the bundle to a GitHub release.
+Flutter app's `assets/data/`. With `--top-extracts N` it writes the *trimmed* variant: `extract` is kept only on the N
+most popular items per day (the CDN keeps serving the full files), which keeps the app's bundled copy small.
+Pushing a tag like `v1.0.0` runs `.github/workflows/release-bundle.yml`, which attaches the trimmed bundle
+(`higle-offline-bundle.zip`, N = 10) and the full one (`higle-offline-bundle-full.zip`) to a GitHub release.
 
 ## Sources (`sources/sources.json`)
 
@@ -134,6 +170,8 @@ python scripts/pipeline.py --mode rolling                 # yesterday, today, to
 python scripts/pipeline.py --mode rolling --date 11-23    # around a given date
 python scripts/pipeline.py --mode full --start-month 1 --end-month 12 [--force]
 python scripts/pipeline.py --mode dyk [--date 11-23] [--force]   # (re)populate did_you_know in existing files, offline unless within +-2 days of today
+python scripts/pipeline.py --mode popularity [--date 11-23]      # add popularity + extract to existing files (new articles are fetched, cached ones are not)
+python scripts/pipeline.py --mode popularity --refresh           # monthly: refetch all article statistics, recompute breakpoints, rescore all days
 python scripts/validate_data.py [--require-all]
 python scripts/check_config.py                            # sources.json + schema syntax
 python -m pytest
@@ -143,10 +181,11 @@ python -m pytest
 
 | workflow | trigger | purpose |
 | --- | --- | --- |
-| `daily-update.yml` | cron `0 0,12 * * *`, manual (optional `date` MM-DD) | Refresh yesterday/today/tomorrow (UTC) incl. `did_you_know` (`--mode dyk`), validate, commit `chore(data): update daily history events [skip ci]` and push. |
-| `full-backfill.yml` | manual (`start_month`, `end_month`, `force_overwrite`) | Populate all 366 days and their `did_you_know` facts, validate, commit once. Run it on setup or after adding a source. |
+| `daily-update.yml` | cron `0 0,12 * * *`, manual (optional `date` MM-DD) | Refresh yesterday/today/tomorrow (UTC) incl. `did_you_know` (`--mode dyk`) and `popularity`/`extract` (`--mode popularity`), validate, commit `chore(data): update daily history events [skip ci]` and push. |
+| `full-backfill.yml` | manual (`start_month`, `end_month`, `force_overwrite`) | Populate all 366 days and their `did_you_know` facts, validate, commit once. Also adds `popularity`/`extract`; `force_overwrite` rebuilds `cache/popularity.json` (hours). Run it on setup or after adding a source. |
+| `popularity-refresh.yml` | cron `0 3 1 * *`, manual | Monthly: refetch pageviews/sitelinks for every article, recompute breakpoints, rescore all days, validate, commit. |
 | `validate-pr.yml` | PRs/pushes touching `schema/**`, `sources/**`, `scripts/**`, … | JSON/schema syntax checks, unit tests with mock fixtures, data validation. |
-| `release-bundle.yml` | tag `v*` | Builds and attaches `higle-offline-bundle.zip` to a GitHub release. |
+| `release-bundle.yml` | tag `v*` | Builds and attaches `higle-offline-bundle.zip` (extracts on the top 10 items per day) and `higle-offline-bundle-full.zip` to a GitHub release. |
 
 The data-writing workflows need **Settings → Actions → General → Workflow permissions** to allow pushing to `main`
 (they request `contents: write`). If `main` is protected, allow the Actions bot to bypass the rule.
@@ -205,6 +244,8 @@ In the Higle app's About / Credits screen (and wherever the data is redistribute
 
 * "Did you know" facts (`did_you_know[]`) are Wikipedia-derived text under the same licence: show the same credit,
   link `source_url` ("Read on Wikipedia"), and apply the image rules above to their `image_url` / `image_credit`.
+* `extract` is Wikipedia article text (CC BY-SA 4.0): show it with the same credit and a link to `source_url`.
+  `popularity` is derived from Wikimedia Pageviews and Wikidata (CC0) statistics and needs no extra credit.
 * Make the credit text link to the licence and to Wikipedia; offer a "Read full source" link from `source_url`.
 * For every shown image, display `image_credit` (author if present, licence name linked to `license_url`, and a link
   to `file_page_url`) near the image or in an image-credits screen; do not show images without `image_credit`.

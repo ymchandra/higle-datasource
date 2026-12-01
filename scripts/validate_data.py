@@ -20,6 +20,25 @@ ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = ROOT / "schema" / "higle" / "higle-day.schema.json"
 LEAP_YEAR = 2024
 MIN_FACTS = 3
+MAX_EXTRACT_PARAGRAPHS = 3
+
+
+def validate_enrichment(doc: dict) -> list[str]:
+    errors = []
+    for item in doc["items"]:
+        extract = item.get("extract")
+        if not extract:
+            continue
+        if item.get("popularity") is None:
+            errors.append(f"{item['id']}: extract without popularity")
+        if extract.strip() == item["summary"].strip():
+            errors.append(f"{item['id']}: extract equals summary")
+        paragraphs = extract.split("\n\n")
+        if len(paragraphs) > MAX_EXTRACT_PARAGRAPHS or any(not p.strip() or "\n" in p for p in paragraphs):
+            errors.append(f"{item['id']}: extract must be 1-{MAX_EXTRACT_PARAGRAPHS} paragraphs separated by a blank line")
+        if extract.rstrip()[-1] not in ".!?\"'”’)":
+            errors.append(f"{item['id']}: extract does not end with a complete sentence")
+    return errors
 
 
 def expected_keys() -> list[str]:
@@ -76,6 +95,7 @@ def validate_file(path: Path, validator: Draft202012Validator) -> list[str]:
     if len(ids) != len(set(ids)):
         errors.append("duplicate item ids")
     errors.extend(validate_facts(doc))
+    errors.extend(validate_enrichment(doc))
     if not doc["items"]:
         errors.append("items is empty")
     elif len(doc["items"]) >= 3 and sum(i["is_featured"] for i in doc["items"]) < 3:

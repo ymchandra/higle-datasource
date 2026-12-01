@@ -1,7 +1,7 @@
 {
   "date": "11-08",
   "display_date": "November 8",
-  "last_updated": "2026-11-24T11:20:18Z",
+  "last_updated": "2026-12-01T12:57:22Z",
   "sources_used": [
     "wikimedia",
     "muffinlabs"
@@ -11,7 +11,7 @@
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -30,7 +30,7 @@
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
     }
   ],
-  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs.",
+  "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
@@ -138,7 +138,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "General elections were held in Myanmar on 8 November 2020. Voting occurred in all constituencies, excluding seats appointed by or reserved for the military, to elect members to both the upper house — the Amyotha Hluttaw (the House of Nationalities) and the lower house — the Pyithu Hluttaw (the House of Representatives) of the Assembly of the Union, as well as State and Regional Hluttaws (legislatures). Ethnic Affairs Ministers were also elected by their designated electorates on the same day, although only select ethnic minorities in particular states and regions were entitled to vote for them. A total of 1,171 national, state, and regional seats were contested in the election, with polling having taken place in all townships, including areas considered conflict zones and self-administered regions.\n\nOn 1 February 2021, the Tatmadaw (Myanmar Armed Forces) baselessly claimed the results of the election were illegitimate and launched a coup d'état that deposed State Counsellor Aung San Suu Kyi and President Win Myint, causing military-affiliated Vice President Myint Swe to become Acting President. Myint Swe was then able to formally hand power to coup leader Min Aung Hlaing under the Constitution's state of emergency provisions."
     },
     {
       "id": "11-08-2020-fc54ac29",
@@ -159,7 +161,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "George Alexander Trebek (July 22, 1940 – November 8, 2020) was a Canadian and American game show host and television personality. Regarded as a pop culture icon, he was best known for hosting the syndicated quiz show Jeopardy! for 37 seasons from its revival in 1984 until his death in 2020. Trebek also hosted a number of other game shows, including The Wizard of Odds, Double Dare, High Rollers, Battlestars, Classic Concentration, and To Tell the Truth. He made appearances, usually as himself, in numerous films and television series.\n\nA native of Canada, Trebek became a naturalized American citizen in 1998. For his work on Jeopardy!, Trebek received the Daytime Emmy Award for Outstanding Game Show Host eight times. He died on November 8, 2020, at the age of 80, after 20 months with stage IV pancreatic cancer. At the time of his death, Trebek had been contracted to host Jeopardy! until 2022."
     },
     {
       "id": "11-08-2017-34db66ee",
@@ -175,7 +179,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 68,
+      "extract": "The Louvre Abu Dhabi (Arabic: اللوفر أبوظبي, romanized: al-lūfr ʔabū ẓaby; French: Louvre Abou Dabi) is an art museum located on Saadiyat Island in Abu Dhabi, United Arab Emirates. It runs under an agreement between the UAE and France, signed in March 2007, that allows it to use the Louvre's name until 2047, and has been described by the Louvre as \"France's largest cultural project abroad\". It is approximately 24,000 square metres (260,000 ft2) in size, with 8,000 square metres (86,000 ft2) of galleries, making it the largest art museum in the Arabian Peninsula. Artworks from around the world are showcased at the museum, with stated intent to bridge the gap between Eastern and Western art. Louvre Abu Dhabi is one of the first completed projects of the Saadiyat Cultural District, which Abu Dhabi intends to develop into \"a leading destination for art, history and culture\".\n\nBy 2019, the Louvre Abu Dhabi had already attracted 2 million visitors, making it the most visited museum in the Arab world."
     },
     {
       "id": "11-08-2016-8ecef703",
@@ -196,7 +202,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\n\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics. He became the president of his family's real estate business in 1971, renamed it the Trump Organization, and began acquiring and building skyscrapers, hotels, casinos, and golf courses. He launched side ventures, many licensing the Trump name, and filed for six business bankruptcies in the 1990s and 2000s. From 2004 to 2015, he hosted the reality television show The Apprentice, bolstering his reputation as a wealthy tycoon. Presenting himself as a political outsider, Trump won the 2016 presidential election against Democratic Party nominee Hillary Clinton.\n\nDuring his first presidency, Trump imposed a travel ban on seven Muslim-majority countries, expanded the Mexico–United States border wall, and enforced a family separation policy on the border. He rolled back environmental and business regulations, signed the Tax Cuts and Jobs Act, and appointed three Supreme Court justices. He withdrew the U.S. from agreements on climate and trade and started a trade war with China."
     },
     {
       "id": "11-08-2016-f2b3f4c9",
@@ -217,7 +225,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "On 8 November 2016, the Government of India announced the demonetisation of all ₹500 and ₹1,000 banknotes of the Mahatma Gandhi Series. It also announced the issuance of new ₹500 and ₹2000 banknotes in exchange for the demonetised banknotes. Prime Minister Narendra Modi said that this decision would curtail the shadow economy, increase cashless transactions and reduce the use of illicit and counterfeit cash to fund illegal activity and terrorism.\n\nThe announcement of demonetisation was followed by prolonged cash shortages in the weeks that followed, which created significant disruption throughout the economy. People seeking to exchange their banknotes had to stand in lengthy queues, and several deaths were linked to the rush to exchange cash.\n\nAccording to a 2018 report from the Reserve Bank of India ₹15.3 lakh crore (15.3 trillion rupees on the short scale) of the ₹15.41 lakh crore in demonetised bank notes, or approximately 99.3%, were deposited in banks, leading analysts to state that the effort had failed to remove black money from the economy. The BSE SENSEX and NIFTY 50 stock indices fell over 6% on the day after the announcement. The move reduced the country's industrial production and its GDP growth rate. It is estimated that 1.5 million jobs were lost. The move also saw a significant increase in digital and cashless transactions throughout the country."
     },
     {
       "id": "11-08-2015-de477558",
@@ -238,7 +248,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "Rhea May Chiles (née Grafton; December 1, 1930 – November 8, 2015) was First Lady of Florida from 1991 to 1998 during the tenure of her husband, Governor Lawton Chiles. In 2009, she was designated a Distinguished Floridian by the Florida Economics Club at an event hosted by former Florida Supreme Court Chief Justice Major B. Harding and keynoted by former United States Senator Sam Nunn."
     },
     {
       "id": "11-08-2014-87d86f0d",
@@ -259,7 +271,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "Hugo Sánchez Portugal (15 June 1984 – 8 November 2014) was a Spanish-born Mexican footballer and sports commentator with Televisa Deportes. He was the son of former player and manager of the Mexico national football team, Hugo Sánchez."
     },
     {
       "id": "11-08-2013-ba729b1c",
@@ -280,7 +294,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Typhoon Haiyan, known in the Philippines as Super Typhoon Yolanda, was an extremely powerful and catastrophic tropical cyclone that is among the most intense tropical cyclones ever recorded. Upon making landfall, Haiyan devastated portions of Southeast Asia, particularly the Philippines, during early November 2013. It is one of the deadliest typhoons on record in the Philippines, killing at least 6,300 people in the region of Visayas alone. It was the most intense and deadliest tropical cyclone worldwide in 2013.\n\nThe 30th named storm, thirteenth typhoon, and fifth super typhoon of the 2013 Pacific typhoon season, Haiyan originated from a low-pressure area several hundred kilometers east-southeast of Pohnpei in the Federated States of Micronesia on November 2. Tracking generally westward, environmental conditions favored tropical cyclogenesis and the system developed into a tropical depression on the following day. After becoming a tropical storm and receiving the name Haiyan at 00:00 UTC on November 4, 2013, the system began a period of rapid intensification that brought it to typhoon intensity by 18:00 UTC on November 5, 2013."
     },
     {
       "id": "11-08-2013-7a937401",
@@ -301,7 +317,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 46,
+      "extract": "Amanchi Venkata Subrahmanyam (2 January 1957 – 8 November 2013), better known and credited by his initials AVS, was an Indian actor, comedian, producer, director, and journalist known for his works in Telugu cinema. A.V.S. was known particularly for his comic dialogue delivery, and expressions. He starred in over five hundred feature films and has garnered four state Nandi Awards, including Best Comedian, and Best character actor."
     },
     {
       "id": "11-08-2013-27320bbd",
@@ -317,7 +335,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 17,
+      "extract": "William Cooper Davidon (March 18, 1927 – November 8, 2013) was an American professor of physics and mathematics, and a peace activist. As the mastermind of the March 8, 1971, FBI office break-in, in Media, Pennsylvania, Davidon was the informal leader of the Citizens' Commission to Investigate the FBI. The Media break-in resulted in the disclosure of COINTELPRO, which in turn led to subsequent investigations and reforms of the FBI."
     },
     {
       "id": "11-08-2011-7d658ab7",
@@ -338,7 +358,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "A potentially hazardous object (PHO) is a near-Earth object – either an asteroid or a comet – with an orbit that can make close approaches to the Earth and which is large enough to cause significant regional damage in the event of impact. They are conventionally defined as having a minimum orbit intersection distance with Earth of less than 0.05 astronomical units (19.5 lunar distances) and an absolute magnitude of 22 or brighter, the latter of which roughly corresponds to a size larger than 140 meters. More than 99% of the known potentially hazardous objects pose no impact threat over the next 100 years. As of February 2025, just 21 of the known potentially hazardous objects listed on the Sentry Risk Table could not be excluded as potential threats over the next hundred years. Over hundreds if not thousands of years, though, the orbits of some \"potentially hazardous\" asteroids can evolve to live up to their name.\n\nMost of these objects are potentially hazardous asteroids (PHAs), and a few are comets. As of November 2022 there are 2,304 known PHAs (about 8% of the total near-Earth population), of which 153 are estimated to be larger than one kilometer in diameter (see list of § Largest PHAs below). Most of the discovered PHAs are Apollo asteroids (1,965) and fewer belong to the group of Aten asteroids (185)."
     },
     {
       "id": "11-08-2009-b5f0f780",
@@ -354,7 +376,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Vitaly Lazarevich Ginzburg ForMemRS (Russian: Вита́лий Ла́заревич Ги́нзбург; 4 October [O.S. 21 September] 1916 – 8 November 2009) was a Russian physicist who was honored with the Nobel Prize in Physics in 2003, together with Alexei Abrikosov and Anthony Leggett for their \"pioneering contributions to the theory of superconductors and superfluids.\"\n\nHe spent his career in the former Soviet Union and was one of the leading figure in former Soviet program of nuclear weapons, working towards designs of the thermonuclear devices. He became a member of the Russian Academy of Sciences and succeeded Igor Tamm as head of the Department of Theoretical Physics of the Lebedev Physical Institute of the Russian Academy of Sciences (FIAN). After the fall of the Soviet-Union Ginzburg presented himself as an atheist and became an outspoken critic of the Russian Orthodox clergy's influence in Russian society. Yet simultaneously, he publicly identified as an agnostic Jew, served on the board of directors of the Russian Jewish Congress, vocally fought what he considered anti-semitism in Russian society and was a very active supporter and fundraiser for Israel and Zionist causes."
     },
     {
       "id": "11-08-2007-c6e209d2",
@@ -375,7 +399,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Dulce Maramba Quintans-Saguisag (September 5, 1944 – November 8, 2007) was a Filipino politician and former Secretary of the Department of Social Welfare and Development under the administration of former President Joseph Estrada. Saguisag was one of Estrada's eleven cabinet members who withdrew support for Estrada on January 19, 2001, following accusations of massive corruption by the president. Estrada was ousted from office the next day, which is now known in the Philippines as EDSA II.\n\nShe also served as the secretary-general of the Gymnastics Association of the Philippines.\n\nSaguisag was the wife of a former Filipino Senator Rene Saguisag, who was in office from 1987 to 1992."
     },
     {
       "id": "11-08-2006-83d1f183",
@@ -396,7 +422,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Israelis and the Palestinians are engaged in an ongoing military and political conflict about land and self-determination within the former territory of Mandatory Palestine. Key aspects of the conflict have included Palestinian refugees, the Israeli occupation of the West Bank and Gaza Strip, the status of Jerusalem, Israeli settlements, borders, security, water rights, the permit regime in the West Bank and in the Gaza Strip, Palestinian freedom of movement, and the Palestinian right of return.\n\nThe conflict has its origins in the rise of Zionism in the late 19th century in Europe, a movement which aimed to establish a Jewish state through colonization in the region of Palestine. The Zionist movement garnered the support of an imperial power in the 1917 Balfour Declaration issued by Britain, which promised to support the creation of a \"Jewish homeland\" in Palestine. Following British occupation of the formerly Ottoman region during World War I, Mandatory Palestine was established as a British mandate. Increasing Jewish immigration led to the rapid growth of the Yishuv, or Jewish population in Palestine, heightening tensions and conflict between Jews and Arabs over land and economic issues."
     },
     {
       "id": "11-08-2004-66cf994a",
@@ -417,7 +445,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Iraq War (Arabic: حرب العراق, romanized: ḥarb al-ʿirāq), also referred to as the Second Gulf War (Gulf War II), was a protracted armed conflict in Iraq from 2003 to 2011. It began in March 2003 with the invasion by a United States–led coalition, which resulted in the overthrow of the Ba'athist government of Saddam Hussein. During the US occupation of Iraq, the conflict persisted as an insurgency that arose against coalition forces and the newly established Iraqi government. US forces were officially withdrawn in 2011. In 2014, the US became re-engaged in Iraq, leading a new coalition under Combined Joint Task Force – Operation Inherent Resolve, as the conflict evolved into the ongoing Islamic State insurgency.\n\nThe Iraq invasion was part of the Bush administration's broader war on terror, launched in response to the September 11 attacks. In October 2002, the US Congress passed a bipartisan resolution granting Bush authority to use military force against Iraq. The war began on March 20, 2003, when the US, joined by the UK, Australia, and Poland, initiated a \"shock and awe\" bombing campaign. Coalition forces launched a ground invasion, defeating Iraqi forces and toppling the Ba'athist regime. Saddam Hussein was captured in 2003 and executed in 2006."
     },
     {
       "id": "11-08-2002-918f2bf8",
@@ -433,7 +463,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "In the Iraq disarmament crisis of the early 2000s, Iraq, led by president Saddam Hussein, was pressured by the United States and its other adversaries to destroy alleged stockpiles of weapons of mass destruction (WMD)—biological, chemical, and nuclear. In the 1980s, Iraq had programs to produce all three, but in the 1990s, the programs were ended, and the WMD were destroyed. The U.S.' rationale for its 2003 invasion of Iraq was that the country still had WMD, and would use them.\n\nIn 1998, the U.S. officially declared its support for regime change in Iraq. Soon after al-Qaeda's September 11, 2001 attacks (9/11), U.S. president George W. Bush declared America's global \"war on terror\". Five Americans then died in anthrax attacks; the perpetrator is unconfirmed, but U.S. officials publicly speculated it was Iraq. Bush and his administration, spurred by members Dick Cheney and Donald Rumsfeld, alleged in 2002 that Iraq was sponsoring terrorism, linked to al-Qaeda, and had ongoing WMD programs; American officials cited Iraq buying aluminum tubes and documents alleging Iraq wanted uranium as proof of a nuclear weapons program. The U.S. threatened to invade Iraq if the alleged WMD were not destroyed, and their programs not ended. In November 2002, Saddam agreed to let United Nations (UN) inspectors search Iraq for WMD."
     },
     {
       "id": "11-08-1998-1b6c9e17",
@@ -449,7 +481,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Henry Cecil John Hunt, Baron Hunt (22 June 1910 – 7 November 1998) was a British Army officer who is best known as the leader of the successful 1953 British expedition to Mount Everest."
     },
     {
       "id": "11-08-1994-3a1ad35d",
@@ -470,7 +504,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "The Republican Revolution, also known as the Revolution of '94 or Gingrich Revolution, are political slogans that refer to the Republican Party's (GOP) success in the 1994 U.S. midterm elections, which resulted in a net gain of 54 seats in the House of Representatives, and a pick-up of eight seats in the Senate. Led by House minority whip Newt Gingrich, this was the first time the GOP had taken control of the House since 1952."
     },
     {
       "id": "11-08-1987-11a8a850",
@@ -486,7 +522,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 50,
+      "extract": "The Remembrance Day bombing (also known as the Enniskillen bombing or Poppy Day massacre) took place on 8 November 1987 in Enniskillen, County Fermanagh, Northern Ireland. A Provisional Irish Republican Army (IRA) bomb exploded near the town's war memorial (cenotaph) during a Remembrance Sunday ceremony, which was being held to commemorate British military war dead. Eleven people (10 civilians and a police officer) were initially killed, many of them elderly. A twelfth man was fatally wounded, entering a coma from which he would later die, and 63 were injured. The IRA said it had made a mistake and that its target had been the British soldiers parading to the memorial.\n\nThe bombing was strongly condemned by all sides and undermined support for the IRA and Sinn Féin. It also facilitated the passing of the Extradition Act, which made it easier to extradite IRA suspects from the Republic of Ireland to the United Kingdom. Loyalist paramilitaries responded to the bombing with revenge attacks on Catholic civilians. The bombing is often seen as a turning point in the Troubles, an incident that shook the IRA \"to its core\", and spurred on new efforts by Irish nationalists towards a political solution to the conflict."
     },
     {
       "id": "11-08-1986-fff78ef3",
@@ -507,7 +545,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 92,
+      "extract": "Vyacheslav Mikhaylovich Molotov (né Skryabin; 9 March [O.S. 25 February] 1890 – 8 November 1986) was a Soviet politician, diplomat, and revolutionary. He was one of the most prominent figures in the Soviet government during the rule of his benefactor, Joseph Stalin. In addition to serving as Chairman of the Council of People's Commissars from 1930 to 1941, he held office as Minister of Foreign Affairs from 1939 to 1949 and again from 1953 to 1956. The Molotov cocktail was named for him.\n\nAn Old Bolshevik, Molotov joined the Russian Social Democratic Labour Party in 1906 and was arrested and internally exiled twice before the October Revolution of 1917. He briefly headed the party's Secretariat before supporting Stalin's rise to power in the 1920s, becoming one of his closest associates. Molotov was made a full member of the Politburo in 1926 and premier in 1930, overseeing Stalin's agricultural collectivisation (and resulting famine) and his Great Purge. Following his appointment as Foreign Minister in 1939, he signed the Molotov–Ribbentrop Pact with Nazi Germany, which led to their joint occupation of Poland and the ensuing annexation of the Baltic states. During World War II, he became deputy chairman of the State Defence Committee as well as Stalin's main negotiator with the Allies."
     },
     {
       "id": "11-08-1985-e9fab290",
@@ -528,7 +568,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 25,
+      "extract": "Jacques Hnizdovsky (1915 – 1985, born Yakiv Yakovych Hnizdovsky) was a Ukrainian-born American painter, printmaker, graphic designer, illustrator and sculptor."
     },
     {
       "id": "11-08-1983-0a78ed86",
@@ -544,7 +586,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 21,
+      "extract": "TAAG Flight 462 was a TAAG Angola Airlines flight which crashed just after the Boeing 737-200 took off from Lubango Airport in Lubango, Angola, on a regular domestic service as Flight DT 462 to Quatro de Fevereiro Airport in Luanda on November 8, 1983. All 130 occupants onboard were killed."
     },
     {
       "id": "11-08-1980-f317cfe0",
@@ -565,7 +609,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 69,
+      "extract": "Laura Jane Grace (born Thomas James Gabel; November 8, 1980) is an American musician, singer, and songwriter, best known as the founder, lead singer, songwriter, and rhythm guitarist of the punk rock band Against Me!. In addition to Against Me!, Grace fronts the band Laura Jane Grace & the Devouring Mothers, a solo project she started in 2016. Grace is notable for being one of the first highly visible punk rock musicians to publicly come out as transgender, which she did in May 2012. She released her first solo studio album since transitioning, Stay Alive, in 2020, followed by Hole in My Head in 2024."
     },
     {
       "id": "11-08-1977-7d427848",
@@ -586,7 +632,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 28,
+      "extract": "Manolis Andronikos (Greek: Μανόλης Ανδρόνικος) (October 23, 1919 – March 30, 1992) was a Greek archaeologist and a professor at the Aristotle University of Thessaloniki."
     },
     {
       "id": "11-08-1976-518e9651",
@@ -607,7 +655,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Greg and Colin Strause, known professionally as The Brothers Strause, are film directors, producers and special effects artists. They are known for directing the 2007 film Aliens vs. Predator: Requiem and the 2010 film Skyline. The brother duo are also founders of Hydraulx, a special effects company."
     },
     {
       "id": "11-08-1974-e860370c",
@@ -623,7 +673,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 36,
+      "extract": "Ivory Joe Hunter (October 10, 1914 – November 8, 1974) was an American rhythm-and-blues singer, songwriter, and pianist. After a series of hits on the US R&B chart starting in the mid-1940s, he became more widely known for his hit recording \"Since I Met You Baby\" (1956). He was billed as The Baron of the Boogie, and also known as The Happiest Man Alive. His musical output ranged from R&B to blues, boogie-woogie, and country music, and Hunter made a name in all of those genres. Uniquely, he was honored at both the Monterey Jazz Festival and the Grand Ole Opry."
     },
     {
       "id": "11-08-1973-26e83091",
@@ -644,7 +696,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "John Paul Getty III (born Eugene Paul Getty II; November 4, 1956 – February 5, 2011) was a grandson of the American oil tycoon J. Paul Getty, who was once the richest man in the world. While living in Rome in 1973, he was kidnapped by the 'Ndrangheta, an Italian criminal organization based in Calabria, and held for a $17 million ransom. His grandfather initially refused to pay, but, after John Paul Getty III's severed ear was received by a newspaper, his grandfather relented to a new, lower demand, and Getty was released five months after being kidnapped. Getty subsequently developed an addiction to alcohol and other drugs, leading to an overdose and stroke in 1981 at the age of 25, which left him severely disabled for the rest of his life."
     },
     {
       "id": "11-08-1973-0700e0aa",
@@ -660,7 +714,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Faruk Nafiz Çamlıbel (18 May 1898 – 8 November 1973) was a leading Turkish poet, author and later politician. He is one of the Five Syllabists. Together with Behçet Kemal Çağlar, he wrote the lyrics of the Tenth Anniversary March. He served as a member of parliament for Istanbul during the 8th, 9th, 10th, and 11th terms of the Turkish Grand National Assembly (TBMM)."
     },
     {
       "id": "11-08-1968-bd531264",
@@ -681,7 +737,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 59,
+      "extract": "The Vienna Convention on Road Traffic is an international treaty designed to facilitate international road traffic and to increase road safety by establishing standard traffic rules among the contracting parties. The convention was agreed upon at the United Nations Economic and Social Council's Conference on Road Traffic (7 October – 8 November 1968) and concluded in Vienna on 8 November 1968. This conference also produced the Convention on Road Signs and Signals. The convention had amendments on 3 September 1993 and 28 March 2006. There is a European Agreement supplementing the Convention on Road Traffic (1968), which was concluded in Geneva on 1 May 1971."
     },
     {
       "id": "11-08-1968-32eef9e8",
@@ -702,7 +760,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 13,
+      "extract": "Peter Mohr Dam (11 August 1898 – 8 November 1968) was a Faroe Islands politician who was one of the founders of the Social Democratic Javnaðarflokkurin party in 1926."
     },
     {
       "id": "11-08-1966-16152ab2",
@@ -723,7 +783,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "The Massachusetts attorney general is an elected constitutionally defined executive officer of the Massachusetts government. The officeholder is the chief lawyer and law enforcement officer of the Commonwealth of Massachusetts. The officeholder also acts as an advocate and resource for the Commonwealth and its residents in many areas, including consumer protection, combating fraud and corruption, protecting civil rights, and maintaining economic competition. The current attorney general is Andrea Campbell."
     },
     {
       "id": "11-08-1966-a54df301",
@@ -744,7 +806,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "Lyndon Baines Johnson (August 27, 1908 – January 22, 1973), also known as LBJ, was the 36th president of the United States, serving from 1963 to 1969. The 37th vice president, he assumed the presidency following the assassination of John F. Kennedy. Johnson was a Southern Democrat who represented Texas in both houses of the U.S. Congress and earned a reputation as a talented and persuasive legislator. His presidency was marked by the passage of landmark civil rights legislation, the creation of Great Society programs such as Medicare and Medicaid, and a significant escalation in U.S. involvement in the Vietnam War.\n\nBorn in Stonewall, Texas, Johnson worked as a teacher and a congressional aide before winning election to the U.S. House of Representatives in 1937. In 1948, he was controversially declared the winner in the Democratic primary for the U.S. Senate election in Texas before winning the general election. He became Senate majority whip in 1951, Senate Democratic leader in 1953 and majority leader in 1954. Senator Kennedy bested Johnson and his other rivals for the 1960 Democratic presidential nomination before surprising many by offering to make Johnson his vice presidential running mate in order to balance the ticket and appeal to Southern voters. The Kennedy–Johnson ticket won the general election. Johnson assumed the presidency in 1963, after Kennedy was assassinated."
     },
     {
       "id": "11-08-1966-830ec52f",
@@ -765,7 +829,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Gordon James Ramsay (born 8 November 1966) is a British celebrity chef, restaurateur, television presenter and writer. His restaurant group, Gordon Ramsay Restaurants, was founded in 1997 and has been awarded 17 Michelin stars overall, holding nine as of 2026. His signature restaurant, Restaurant Gordon Ramsay in Chelsea, London, has held three Michelin stars since 2001 and is currently led by Chef de Cuisine Kim Ratcharoen. After rising to fame on the British television miniseries Boiling Point in 1999, Ramsay became one of the best-known and most influential chefs in the world.\n\nRamsay's media persona is defined by his fiery temper, aggressive behaviour, strict demeanour and frequent use of profanity, including insults and jokes about contestants and their cooking abilities. He has presented television programmes about cookery, such as the British series Hell's Kitchen (2004), Ramsay's Kitchen Nightmares (2004–2009, 2014) and The F Word (2005–2010), with Kitchen Nightmares winning the 2005 and 2008 British Academy Television Award for Best Feature. He is part of the American versions of Hell's Kitchen (2005–present), Kitchen Nightmares (2007–present), MasterChef (2010–present) and MasterChef Junior (2013–present), as well as Hotel Hell (2012–2016), Gordon Behind Bars (2012), Gordon Ramsay's 24 Hours to Hell and Back (2018–2020) and Next Level Chef (2022–present)."
     },
     {
       "id": "11-08-1965-6666fa67",
@@ -786,7 +852,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 91,
+      "extract": "The British Indian Ocean Territory (BIOT) is a British Overseas Territory situated in the Indian Ocean. The territory comprises the seven atolls of the Chagos Archipelago with over 1,000 individual islands, many very small, amounting to a total land area of 60 square kilometres (23 square miles). The largest and most southerly island is Diego Garcia, 27 square kilometres (10 square miles), the site of a Joint Military Facility of the United Kingdom and the United States. Official administration is remote from London, though the local capital is often regarded as being on Diego Garcia.\n\nMauritius claims that the British government separated the Chagos Archipelago from Mauritius, creating a new colony, the British Indian Ocean Territory (BIOT). There are ongoing negotiations on this dispute.\n\nSince 1971, only personnel of the British and United States military and associated contractors have been legally allowed to live on the Chagos Islands. The forced removal of Chagossians from the Chagos Archipelago occurred between 1968 and 1973. The Chagossians, then numbering about 2,000 people, were expelled by the British government to Mauritius and Seychelles, even from the outlying islands far away from the military base on Diego Garcia. Despite calls from numerous human rights organisations, the British government has repeatedly denied Chagossians the right of return."
     },
     {
       "id": "11-08-1965-13e4cfcc",
@@ -807,7 +875,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 26,
+      "extract": "The Murder (Abolition of Death Penalty) Act 1965 (c. 71) is an act of the Parliament of the United Kingdom. It abolished the death penalty for murder in Great Britain (the death penalty for murder survived in Northern Ireland until 1973). The act replaced the penalty of death with a mandatory sentence of imprisonment for life."
     },
     {
       "id": "11-08-1965-178ab5c1",
@@ -828,7 +898,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The Vietnam War (c. 1955 – 30 April 1975) was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam (Democratic Republic of Vietnam) and South Vietnam (Republic of Vietnam) and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.\n\nThe civil and colonial conflicts in Vietnam became internationalized in 1950. After the defeat of the French Union in the First Indochina War, Vietnam's independence was affirmed at the 1954 Geneva Conference, but the country was divided at the 17th parallel under an agreement between the Viet Minh and the French. The communists under Hồ Chí Minh assumed power in North Vietnam, while the anticommunist regime under Ngô Đình Diệm took control of South Vietnam with US backing."
     },
     {
       "id": "11-08-1965-176d2b06",
@@ -849,7 +921,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Dorothy Mae Kilgallen (July 3, 1913 – November 8, 1965) was an American columnist, journalist, and television game show panelist. After spending two semesters at the College of New Rochelle, she started her career shortly before her 18th birthday as a reporter for the Hearst Corporation's New York Evening Journal. In 1938, she began her newspaper column \"The Voice of Broadway\", which was eventually syndicated to more than 140 papers. In 1950, she became a regular panelist on the television game show What's My Line?, continuing in the role until her death.\n\nKilgallen's columns featured mostly show-business news and gossip, but also ventured into other topics, such as politics and organized crime. She wrote front-page articles for multiple newspapers on the Sam Sheppard trial and, years later, events related to the John F. Kennedy assassination, such as testimony by Jack Ruby."
     },
     {
       "id": "11-08-1960-a5acef78",
@@ -870,7 +944,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "John Fitzgerald Kennedy (May 29, 1917 – November 22, 1963), also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963. A member of the Democratic Party, he represented Massachusetts in both houses of the U.S. Congress before his presidency. Kennedy was the youngest elected president at 43 years, and the first Roman Catholic president.\n\nBorn into the prominent Kennedy family in Brookline, Massachusetts, Kennedy graduated from Harvard University in 1940, joining the U.S. Naval Reserve the following year. During World War II, he commanded PT boats in the Pacific theater. Kennedy's survival following the sinking of PT-109 and his rescue of his fellow sailors made him a war hero and earned the Navy and Marine Corps Medal, but left him with serious injuries. After a brief stint in journalism, Kennedy represented a working-class Boston district in the U.S. House of Representatives from 1947 to 1953. He was subsequently elected to the U.S. Senate, serving as the junior senator from Massachusetts from 1953 to 1960. While in the Senate, Kennedy published his book Profiles in Courage, which won a Pulitzer Prize. Kennedy ran in the 1960 presidential election."
     },
     {
       "id": "11-08-1960-3588fa96",
@@ -891,7 +967,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 43,
+      "extract": "Subroto Mukerjee (Bengali: সুব্রত মুখোপাধ্যায়) (5 March 1911 – 8 November 1960) was an Indian military officer who was the first Indian Commander-in-Chief (C-in-C) of the Indian Air Force. He was awarded several honours during the course of a three-decade-long career, ended by his untimely demise in 1960. Mukerjee has been called the \"Father of the Indian Air Force.\"\n\nBorn in a Bengali family of repute, he was educated both in India and in the United Kingdom. He joined the Royal Air Force and later was one of the first recruits of the Indian Air Force (IAF) in 1933. He flew with the No. 1 Squadron IAF from 1933 to 1941. He saw extensive action in the North-West Frontier Province during this stint and was mentioned in dispatches. He attended the Staff College, Quetta in 1941 before returning to command No. 1 Squadron in 1942. He commanded the RAF Station Kohat from 1943 to 1944 before moving to Air HQ as director of flying training. He was awarded the OBE in 1945.\n\nFollowing the Partition of India, he was appointed Deputy Air Commander, Royal Indian Air Force. After completing the higher command course at the Imperial Defence College, he was appointed Commander-in-Chief of the IAF in 1954. He oversaw the transformation of IAF into an all-jet force. From 1955, he also served as the Chairman of the Chiefs of Staff Committee. He died while on a visit to Tokyo in 1960."
     },
     {
       "id": "11-08-1959-fdd732d9",
@@ -912,7 +990,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 10,
+      "extract": "Frank Sherman \"Dad\" Land (June 21, 1890 – November 8, 1959) was the Founder of the Order of DeMolay. A business and community leader in Kansas City and a member of Ivanhoe Lodge No. 446, Land served as Imperial Potentate of the Shriners and is revered today as the Founder of the Order of DeMolay."
     },
     {
       "id": "11-08-1957-4b746af6",
@@ -933,7 +1013,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 53,
+      "extract": "Operation Grapple was a set of four series of British nuclear weapons tests of early atomic bombs and hydrogen bombs carried out in 1957 and 1958 at Malden Island and Kiritimati (Christmas Island) in the Gilbert and Ellice Islands in the Pacific Ocean (modern Kiribati) as part of the British hydrogen bomb programme. Nine nuclear explosions were initiated, culminating in the United Kingdom becoming the third recognised possessor of thermonuclear weapons, and the restoration of the nuclear Special Relationship with the United States in the form of the 1958 US–UK Mutual Defence Agreement.\n\nDuring the Second World War, Britain had a nuclear weapons project, codenamed Tube Alloys, which was merged with the American Manhattan Project in August 1943. Many of Britain's top scientists participated in the Manhattan Project. After the war, fearing that Britain would lose its great power status, the British government resumed the atomic bomb development effort, now codenamed High Explosive Research.\n\nThe successful test of an atomic bomb in Operation Hurricane in October 1952 represented an extraordinary scientific and technological achievement, but Britain was still several years behind the United States, which had developed the more powerful thermonuclear weapons in the meantime."
     },
     {
       "id": "11-08-1957-2d5ea061",
@@ -954,7 +1036,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 40,
+      "extract": "Pan Am Flight 7 was a westbound round-the-world flight operated by Pan American World Airways. On November 8, 1957, the Boeing 377 Stratocruiser serving the flight, named Clipper Romance of the Skies, crashed in the Pacific Ocean en route to Honolulu International Airport from San Francisco. The crash killed all 36 passengers and eight crew members.\n\nThe flight's fate was not known until about nine hours after its last known radio transmission, by which point the plane would have run out of fuel. No radio reports of any emergencies were received from the flight crew. Under the assumption that the plane could have survived a controlled landing on the ocean surface, the United States Coast Guard launched an extensive search for the plane and any survivors. The week-long hunt became the largest search and rescue operation in the Pacific Ocean up to that date. The bodies of 19 of the victims and pieces of the plane were eventually recovered about 900 nautical miles (1,000 mi; 1,700 km) northeast of Honolulu.\n\nInvestigations into the cause of the crash were inconclusive. Despite theories that the plane may have been brought down by sabotage, poor maintenance, or an in-flight fire, investigators could not find enough evidence to support any definite conclusion."
     },
     {
       "id": "11-08-1956-456ac816",
@@ -975,7 +1059,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Richard Whalley Anthony Curtis (born 8 November 1956) is a British screenwriter, producer and director. One of Britain's most successful comedy screenwriters, he is known for romantic comedy-drama films, including Four Weddings and a Funeral (1994), Notting Hill (1999), Bridget Jones's Diary (2001), Love Actually (2003), Bridget Jones: The Edge of Reason (2004), About Time (2013) and Yesterday (2019), as well as the war drama film War Horse (2011), and for having co-written the sitcoms Blackadder, Mr. Bean and The Vicar of Dibley. His early career saw him write material for the comedy sketch shows Not the Nine O'Clock News and Spitting Image.\n\nIn 2007, Curtis received the BAFTA Fellowship for lifetime achievement from the British Academy of Film and Television Arts. He is the co-founder, with Lenny Henry, of the British charity Comic Relief, which has raised over £1 billion. At the 2008 Britannia Awards, he received the BAFTA Humanitarian Award for co-creating Comic Relief and for his contributions to other charitable causes. In 2024, he received the Jean Hersholt Humanitarian Award from the Academy of Motion Picture Arts and Sciences.\n\nCurtis was listed in The Observer as one of the 50 funniest figures in British comedy in 2003. In 2008, he was ranked number 12 in a list of the \"100 most powerful people in British culture\" compiled by The Telegraph."
     },
     {
       "id": "11-08-1954-acbea396",
@@ -996,7 +1082,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 96,
+      "extract": "Sir Kazuo Ishiguro (Japanese: 石黒 一雄, Hepburn: Ishiguro Kazuo; born 8 November 1954) is a Japanese-British novelist, screenwriter, musician, and short-story writer. He is one of the most critically acclaimed contemporary fiction authors writing in English, having been awarded several major literary prizes, including the 2017 Nobel Prize in Literature. In its citation, the Swedish Academy described Ishiguro as a writer \"who, in novels of great emotional force, has uncovered the abyss beneath our illusory sense of connection with the world\".\n\nIshiguro was born in Nagasaki, Japan, and moved to Britain in 1960 with his parents when he was five. His first two novels, A Pale View of Hills and An Artist of the Floating World, were noted for their explorations of Japanese identity and their mournful tone. He has since explored themes more typically associated with science fiction and historical fiction, while continuing a focus on the outsider's perspective, the search for an unattainable truth, and the sense of recent history as a spider's web in which humans vainly struggle.\n\nHe has been nominated for the Booker Prize four times, winning in 1989 for The Remains of the Day, which was adapted into a film of the same name in 1993."
     },
     {
       "id": "11-08-1953-1c40aef8",
@@ -1017,7 +1105,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "Ivan Alekseyevich Bunin (BOO-neen; alternatively: BOO-nin; 22 October [O.S. 10 October] 1870 – 8 November 1953) was a Russian writer. He became the first Russian writer awarded the Nobel Prize in Literature, in 1933. He carried on the classical Russian traditions in the writing of prose and poetry. The texture of his poems and stories, sometimes referred to as \"Bunin brocade\", is considered to be one of the richest in the language.\n\nBest known for his short novels The Village (1910) and Dry Valley (1912), autobiographical novel The Life of Arseniev (1933, 1939), short stories collection Dark Avenues (1946) and 1917–1918 diary Cursed Days (1926), Bunin was a revered figure among Russian émigrés, European critics, and many of his fellow writers, who viewed him as an heir to the tradition of realism in Russian literature established by Tolstoy and Chekhov."
     },
     {
       "id": "11-08-1950-aa01c4ab",
@@ -1038,7 +1128,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Korean War (25 June 1950 – 27 July 1953) was an armed conflict fought on the Korean Peninsula between North Korea (Democratic People's Republic of Korea; DPRK) and South Korea (Republic of Korea; ROK) and their allies. North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command (UNC).\n\nAfter the end of World War II in 1945, Korea, which had been a Japanese colony for 35 years, was divided by the Soviet Union and the United States into two occupation zones at the 38th parallel, with plans for a future independent state. The zones formed their own governments in 1948 due to political disagreements. North Korea was led by Kim Il Sung in Pyongyang, and South Korea by Syngman Rhee in Seoul; both claimed to be the sole legitimate government of all of Korea.\n\nBoth sides engaged in extensive border clashes while Rhee's government suppressed communist uprisings at Jeju and Yeosu-Suncheon. On 25 June 1950, North Korea launched an invasion of South Korea. In the absence of the Soviet Union's representative, the UN Security Council denounced the invasion, calling on member states to help repel the invasion. UN forces under the unified command comprised 21 countries, with the US providing around 90% of military personnel."
     },
     {
       "id": "11-08-1945-daeda44c",
@@ -1059,7 +1151,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 52,
+      "extract": "John Clifford Farrar (born 8 November 1946) is an Australian music producer, songwriter, arranger, singer, and guitarist. As a musician, Farrar is a former member of several rock and roll groups including The Mustangs (1963–1964), The Strangers (1964–1970), Marvin, Welch & Farrar (1970–1973), and The Shadows (1973–1976). In 1980, he released a solo eponymous album. As a songwriter and producer, he worked with Olivia Newton-John from 1971 to 1989. He wrote her U.S. number-one hit singles: \"Have You Never Been Mellow\" (1975), \"You're the One That I Want\" (1978 duet with John Travolta), and \"Magic\" (1980). He also produced the majority of her recorded material during that time, including her number-one albums, If You Love Me, Let Me Know (1974), Have You Never Been Mellow (1975), and her landmark studio album Physical (1981). He was a co-producer of the soundtracks for the films Grease (1978) and Xanadu (1980).\n\nFarrar also produced Newton-John's first American number-one hit single, \"I Honestly Love You\", which was awarded the Grammy Award for Record of the Year in 1975. In 1969, Farrar married the Australian singer Pat Carroll, who had been Newton-John's singing partner. In July 1970, Farrar and Carroll relocated to the United Kingdom and, since late 1975, they have resided in the United States."
     },
     {
       "id": "11-08-1942-ba37d50f",
@@ -1080,7 +1174,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
     },
     {
       "id": "11-08-1940-0f9151cd",
@@ -1101,7 +1197,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 80,
+      "extract": "The Greco-Italian War, also called the Italo-Greek War, took place between Italy and Greece from 28 October 1940 to 23 April 1941. This conflict began the Balkans campaign of World War II between the Axis powers and the Allies, and eventually turned into the Battle of Greece with British and German involvement. On 10 June 1940, Italy declared war on France and the United Kingdom. By September 1940, the Italians had invaded France, British Somaliland and Egypt. This was followed by a hostile press campaign in Italy against Greece, accused of being a British ally. A number of provocations culminated in the sinking of the Greek light cruiser Elli by the Italians on 15 August. On 28 October, Mussolini issued an ultimatum to Greece demanding the cession of Greek territory, which the Prime Minister of Greece, Ioannis Metaxas, rejected.\n\nItaly's invasion of Greece, launched with the divisions of the Royal Army based in Italian-controlled Albania, badly armed and poorly commanded, resulted in a setback: the Italian forces encountered unexpectedly tenacious resistance by the Hellenic Army and penetrated only a few kilometers into Greek territory and had to contend with the mountainous and muddy terrain on the Albanian–Greek border."
     },
     {
       "id": "11-08-1939-15e8342e",
@@ -1122,7 +1220,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "Munich (German: München [ˈmʏnçn̩] ; Bavarian: Minga [ˈmɪŋɐ] ) is the capital and most populous city of the German state of Bavaria.\n\nAs of 31 December 2025, Munich had a population of 1,505,036 according to the Bavarian State Office for Statistics, making it the third most-populous city in Germany after Berlin and Hamburg. Munich is the largest city in Germany that is not a state of its own, and it ranks as the 11th-largest city in the European Union (EU). The metropolitan area has around 3 million inhabitants, and the broader Munich Metropolitan Region is home to about 6.2 million people. It is the third largest metropolitan region by GDP in the EU. Located on the Isar River near the Alps, it is the seat of the Upper Bavarian administrative region. With 4,800 people per km2, Munich is Germany's most densely populated municipality and the second-largest city in the Bavarian dialect area after Vienna.\n\nThe first record of Munich dates to 1158. The city has played an important role in Bavarian and German history. During the Reformation, it remained Catholic. Munich became the capital of the Kingdom of Bavaria in 1806 and developed as an artistic and technological hub. The House of Wittelsbach ruled until 1918, when the German revolution of 1918–1919 ended their reign and saw the short-lived Bavarian Soviet Republic."
     },
     {
       "id": "11-08-1936-48cb8cad",
@@ -1143,7 +1243,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 97,
+      "extract": "The Spanish Civil War (Spanish: guerra civil española) was fought in Spain from 1936 to 1939 between the Republicans and the Nationalist rebels. Republicans loyal to the left-leaning Popular Front government of the Second Spanish Republic included socialists, anarchists, communists, and separatists, supported by the Soviet Union. The opposing Nationalists were an alliance of Falangists, monarchists, conservatives, and traditionalists, who established the military-led Spanish State and were directly aided by an intervention from Fascist Italy and participation of Nazi Germany. Due to the international political climate at the time, the war was variously viewed as class struggle, religious struggle, or struggle between republican democracy and dictatorship, revolution and counterrevolution, or communism and fascism. The Nationalists won the war in early 1939, and ruled Spain until Franco's death in November 1975.\n\nThe war began after the partial failure of the coup d'état of July 1936 against the Popular Front government by a group of generals of the Spanish Republican Armed Forces. They were supported by right-wing groups including the Christian traditionalist party CEDA; monarchists, including both the opposing Alfonsists and the religious conservative Carlists; and the Falange Española de las JONS, a fascist political party."
     },
     {
       "id": "11-08-1933-e48d9667",
@@ -1164,7 +1266,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 98,
+      "extract": "The Great Depression was a severe global economic downturn from 1929 to 1939. The period was marked by high rates of unemployment and poverty, drastic reductions in industrial production and international trade, and widespread bank and business failures around the world. The economic contagion began in 1929 in the United States, the largest economy in the world, with the devastating Wall Street crash of 1929 often considered the beginning of the Depression. Among the countries with the most unemployed were the U.S., the United Kingdom, and Germany.\n\nThe Depression was preceded by a period of industrial growth and social development known as the \"Roaring Twenties\". Much of the profit generated by the boom was invested in speculation, such as in the stock market, contributing to growing wealth inequality. Banks were subject to minimal regulation, resulting in loose lending and widespread debt. By 1929, declining spending had led to reductions in manufacturing output and rising unemployment. Share values continued to rise until the October 1929 crash, after which the slide continued until July 1932, accompanied by a loss of confidence in the financial system. By 1933, the U.S. unemployment rate had risen to 25%, about one-third of farmers had lost their land, and 9,000 of its 25,000 banks had gone out of business."
     },
     {
       "id": "11-08-1932-58a60603",
@@ -1185,7 +1289,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "Franklin Delano Roosevelt (January 30, 1882 – April 12, 1945), also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945. He is the longest-serving US president and the only one to have served more than two terms. His first two terms centered on combating the Great Depression, while his third and fourth focused on US involvement in World War II. A member of the Democratic Party, Roosevelt served in the New York State Senate from 1911 to 1913 and as the 44th governor of New York from 1929 to 1932.\n\nBorn into the prominent Delano and Roosevelt families, Roosevelt graduated from Harvard University. He was elected to the New York State Senate in 1910, before becoming the assistant secretary of the Navy under President Woodrow Wilson in 1913. Roosevelt was the running mate of James M. Cox on the Democratic ticket in the 1920 presidential election, which Cox lost to Republican nominee Warren G. Harding. In 1921, an illness permanently paralyzed his legs. However, partly through the encouragement of his wife Eleanor, he was elected governor of New York in 1928. As governor, he promoted programs to combat the Great Depression.\n\nRoosevelt defeated President Herbert Hoover in a landslide victory in the 1932 presidential election."
     },
     {
       "id": "11-08-1929-a63cbf7b",
@@ -1201,7 +1307,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 51,
+      "extract": "Bertrand Russell Berns (November 8, 1929 – December 30, 1967), also known as Bert Russell and (occasionally) Russell Byrd, was an American songwriter and record producer of the 1960s. His songwriting credits include \"Twist and Shout\", \"Piece of My Heart\", \"Here Comes the Night\", \"Hang on Sloopy\", \"Cry to Me\", \"Tell Him\" and \"Everybody Needs Somebody to Love\", and his productions include \"Baby, Please Don't Go\", \"Brown Eyed Girl\" and \"Under the Boardwalk\"."
     },
     {
       "id": "11-08-1928-3d7b8f16",
@@ -1217,7 +1325,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 12,
+      "extract": "James Desmond Corcoran (8 November 1928 – 3 January 2004) was an Australian politician who served as the 37th premier of South Australia between February and September 1979, following the resignation of Don Dunstan. During his brief premiership Corcoran also served as state treasurer. Born at Millicent in the southeast of the state, he served in the Australian Army in the Korean War and Malayan Emergency, reaching the rank of captain, and being twice mentioned in despatches. Following his discharge in 1961, Corcoran was elected to the House of Assembly, succeeding his father Jim Corcoran – who retired at the 1962 election – as the member for the electoral district of Millicent representing the Australian Labor Party.\n\nCorcoran was a key figure in the modernisation of the state branch of the Labor Party, which had been in opposition since 1933. When the party gained power in 1965, Corcoran was allocated the portfolios of irrigation, lands and repatriation in the government of Frank Walsh. Upon Walsh's retirement in 1968, Corcoran contested the party leadership but was defeated by Dunstan. In the Dunstan cabinet, Corcoran retained responsibility for irrigation and lands, and replaced repatriation with immigration. In March 1968, he became the first formally appointed deputy premier of the state, and gained the tourism portfolio."
     },
     {
       "id": "11-08-1927-e5653aef",
@@ -1233,7 +1343,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 87,
+      "extract": "Lal Krishna Advani (born 8 November 1927) is an Indian lawyer, journalist, trade unionist and politician who served as the 7th deputy prime minister of India from 2002 to 2004. In 2024, he was awarded India's highest civilian honour, the Bharat Ratna, for his monumental contributions to the nation. He is one of the co-founders of the Bharatiya Janata Party (BJP) and a lifelong member of the Rashtriya Swayamsevak Sangh (RSS), a Hindutva organisation. He was the longest serving Minister of Home Affairs serving for 6 years and 64 days from 1998 to 2004, until his protége Amit Shah overtook him in 2025. He is also the longest serving Leader of the Opposition in the Lok Sabha, as well as the longest serving President of the BJP. He was the BJP's prime ministerial candidate during the 1989, 1991, and 2009 general elections.\n\nAdvani was born in Karachi and migrated to India during the Partition of India and settled down in Bombay where he completed his college education. Advani joined the RSS in 1941 at the age of fourteen and worked as a pracharak (RSS officer) in Rajasthan. In 1951, Advani became a member of the Bharatiya Jana Sangh party founded by Syama Prasad Mookerjee and performed various roles, including supervisor of parliamentary affairs, general secretary, and president of the Delhi unit."
     },
     {
       "id": "11-08-1927-e5b142df",
@@ -1254,7 +1366,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Nguyễn Khánh (8 November 1927 – 11 January 2013) was a Vietnamese military officer and politician. A general of the Army of the Republic of Vietnam, he was the leader of South Vietnam from January 1964 until February 1965 while at the head of a military junta, serving during that time in various capacities, alternatively as head of state and as prime minister. He was involved in or against many coup attempts, failed and successful, from 1960 until his defeat and exile from South Vietnam in 1965. Khánh lived out his later years with his family in exile in the United States. He died in 2013 in San Jose, California, at age 85."
     },
     {
       "id": "11-08-1923-f8119a2f",
@@ -1275,7 +1389,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Beer Hall Putsch, also known as the Munich Putsch, was a failed coup d'état led by Nazi Party leader Adolf Hitler, General Erich Ludendorff, and other Kampfbund leaders in Munich, Bavaria, on 8–9 November 1923, during the Weimar Republic. Inspired by Benito Mussolini's March on Rome, Hitler's goal was to use Munich as a base for a march against Germany's national government in Berlin.\n\nThe putsch began on the evening of 8 November, when Hitler and a contingent of approximately 600 Sturmabteilung (SA) members marched on the beer hall Bürgerbräukeller, where Gustav Ritter von Kahr — the Minister-President of Bavaria who had banned some of Hitler's previous planned gatherings — was delivering a speech. As the SA surrounded the hall, Hitler entered, fired a shot into the ceiling, and claimed that the Bavarian government had been overthrown and that the national revolution had begun. The following day, approximately 2,000 Nazis marched on the Feldherrnhalle, in the city centre, but were confronted by a police cordon, which resulted in the deaths of 15 Nazis, four police officers, and one bystander. Hitler escaped immediate arrest and was spirited off to safety in the countryside. After two days, he was arrested and charged with treason."
     },
     {
       "id": "11-08-1923-f93d5333",
@@ -1296,7 +1412,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 70,
+      "extract": "Jack St. Clair Kilby (November 8, 1923 – June 20, 2005) was an American electrical engineer who took part, along with Robert Noyce of Fairchild Semiconductor, in the realization of the first integrated circuit while working at Texas Instruments in 1958. For this invention, Kilby shared the 2000 Nobel Prize in Physics.\n\nKilby was also a co-inventor of the handheld calculator and the thermal printer, for which he had the patents. He also had patents for seven other inventions."
     },
     {
       "id": "11-08-1922-a74c9e8f",
@@ -1317,7 +1435,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 55,
+      "extract": "Ademir Marques de Menezes (8 November 1922 – 11 May 1996) was a Brazilian footballer, regarded as one of the best forwards in the country's history. He was the top goalscorer of the 1950 FIFA World Cup and scores 32 goals in 39 appearances for the Brazil national team."
     },
     {
       "id": "11-08-1917-f7ede8d8",
@@ -1338,7 +1458,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 61,
+      "extract": "The Council of People's Commissars (CPC) (Russian: Совет народных комиссаров (СНК), romanized: Sovet narodnykh kommissarov (SNK)), commonly known as the Sovnarkom (Совнарком), were the highest executive authorities of the Russian Soviet Federative Socialist Republic (RSFSR), the Soviet Union (USSR), and the Soviet republics from 1917 to 1946.\n\nThe Sovnarkom of the RSFSR was founded in the Russian Republic soon after the October Revolution in 1917 and its role was formalized in the 1918 Constitution of the RSFSR to be responsible to the Congress of Soviets of the RSFSR for the \"general administration of the affairs of the state\". Unlike its predecessor the Russian Provisional Government which had representatives of various political parties, and except for the brief two-party cabinet with the Left Socialist-Revolutionaries from December 1917 to March 1918, the Sovnarkom was a government of a single party, the Bolsheviks. The Sovnarkom of the USSR and Congress of Soviets of the USSR founded in 1922 were modelled on the RSFSR system, and identical Sovnarkom bodies were founded in the Soviet republics and autonomous republics. The Sovnarkom evolved into the main executive of the government of the Soviet Union with its head, the Premier of the USSR, serving as head of government."
     },
     {
       "id": "11-08-1912-3355cb2a",
@@ -1359,7 +1481,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Stylianos Pattakos (Greek: Στυλιανός Παττακός; 8 November 1912 – 8 October 2016) was an officer of the Hellenic Army who was one of the principal leaders of the 1967 Greek coup d'état, along with Colonel Georgios Papadopoulos, and Colonel Nikolaos Makarezos. Together they overthrew Prime Minister Panagiotis Kanellopoulos and established a military dictatorship that ruled Greece from 1967 until 1973. He served as Deputy Prime Minister (1967–1973) and Minister of the Interior (1967–1971)."
     },
     {
       "id": "11-08-1904-0fee9a25",
@@ -1380,7 +1504,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 15,
+      "extract": "Cedric Henning Belfrage (8 November 1904 – 21 June 1990) was an English film critic, journalist, writer and political activist. He is best remembered as a co-founder of the radical US weekly National Guardian. Later Belfrage was referenced as a Soviet agent in the US intelligence Venona project, although it appears he had been working for British Security Co-ordination as a double agent."
     },
     {
       "id": "11-08-1901-2f08b9a3",
@@ -1401,7 +1527,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 23,
+      "extract": "The Gospel riots (Greek: Ευαγγελικά, Evangelika), which took place on the streets of Athens in November 1901, were primarily a protest against the publication in the newspaper Akropolis of a translation into modern spoken Greek of the Gospel of Matthew, although other motives also played a part. The disorder reached a climax on 8 November, \"Black Thursday\", when eight demonstrators were killed.\n\nIn the aftermath of the violence, the Greek Orthodox Church reacted by banning any translation of the Bible into any form of modern demotic Greek, and by forbidding the employment of demoticist teachers, not just in Greece but anywhere in the Ottoman Empire.\n\nThe riots marked a turning-point in the history of the Greek language question, and the beginning of a long period of bitter antagonism between the Orthodox Church and the demoticist movement."
     },
     {
       "id": "11-08-1901-9f9e3cc2",
@@ -1422,7 +1550,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 3,
+      "extract": "Sir James Willson Agnew (2 October 1815 – 8 November 1901) was an Irish-born Australian politician, who was Premier of Tasmania from 1886 to 1887."
     },
     {
       "id": "11-08-1892-e423fc7c",
@@ -1443,7 +1573,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 6,
+      "extract": "On 8 November 1892, the anarchist Émile Henry carried out a bomb attack in Paris. The attack was carried out in response to the army being sent against the striking workers of the Compagnie minière de Carmaux. Henry sent a parcel bomb to the company's headquarters in Paris, located on Avenue de l'Opéra. The company forwarded the parcel to the police, who took possession of it and brought it to the police station on Rue des Bons Enfants. The bomb exploded while the police were handling it, killing four police officers and a Carmaux company's worker. This bombing, along with other attacks during the Era of Attacks, marked an early shift in terrorist strategy: instead of targeting specific individuals, it focused on symbolic locations—in this case, the siege of the mining company as a stand-in for a precise human target. This shift became a hallmark of modern terrorism but was poorly understood by contemporaries.\n\nIt was the most lethal attack in France during the Era of Attacks and preceded other attacks, like the Terminus bombing."
     },
     {
       "id": "11-08-1892-787e7636",
@@ -1464,7 +1596,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "The New Orleans general strike was a general strike in the U.S. city of New Orleans, Louisiana, United States, that began on November 8, 1892. Despite appeals to racial hatred, black and white workers remained united. The general strike ended on November 12, with unions gaining most of their original demands."
     },
     {
       "id": "11-08-1885-12a669a0",
@@ -1485,7 +1619,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "Tomoyuki Yamashita (山下 奉文, Yamashita Tomoyuki; 8 November 1885 – 23 February 1946; also called Tomobumi Yamashita) was a general in the Imperial Japanese Army during World War II. Yamashita led Japanese forces during the invasion of Malaya and Battle of Singapore. His conquest of Malaya and Singapore in 70 days earned him the sobriquet \"The Tiger of Malaya\". He was assigned to defend the Philippines from the advancing Allies later in the war. Although he was unable to prevent the superior Allied forces from advancing, despite dwindling supplies and Allied guerrilla action, he was able to hold on to part of Luzon until after the formal surrender of Japan in August 1945.\n\nUnder Yamashita's command, at least 350,000 to 450,000 were killed. Yamashita was in overall command during the Sook Ching massacre, the Rape of Manila, and other atrocities. After the war, Yamashita was tried for war crimes committed by troops under his command during the Japanese defense of the occupied Philippines in 1944. Yamashita denied ordering those war crimes and said that he did not have knowledge that they occurred. Conflicting evidence was presented during the trial concerning whether Yamashita had implicitly affirmed commission of these crimes in his orders and whether he knew of the crimes being committed. The court eventually found Yamashita guilty and he was executed in February, 1946."
     },
     {
       "id": "11-08-1878-77908284",
@@ -1501,7 +1637,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 30,
+      "extract": "Dorothea Minola Alice Bate (8 November 1878 – 13 January 1951), also known as Dorothy Bate, was a Welsh palaeontologist and pioneer of archaeozoology. Her life's work was to find fossils of recently extinct mammals with a view to understanding how and why giant and dwarf forms evolved."
     },
     {
       "id": "11-08-1873-08de2794",
@@ -1522,7 +1660,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 11,
+      "extract": "Manuel Bretón de los Herreros (19 December 1796 – 8 November 1873) was a Spanish dramatist."
     },
     {
       "id": "11-08-1866-a663f096",
@@ -1543,7 +1683,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "Herbert Austin, 1st Baron Austin (8 November 1866 – 23 May 1941) was an English automobile designer and builder who founded the Austin Motor Company. For the majority of his career he was known as Sir Herbert Austin, and the Northfield bypass is called \"Sir Herbert Austin Way\" after him."
     },
     {
       "id": "11-08-1861-bb1c565e",
@@ -1564,7 +1706,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 99,
+      "extract": "The American Civil War (April 12, 1861 – May 26, 1865; also known by other names) was fought in the United States between the Union (\"the North\") and the Confederacy (\"the South\"), which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans.\n\nDecades of controversy over slavery came to a head when Abraham Lincoln, a Republican who opposed slavery's expansion into the western territories, won the 1860 presidential election. Seven slave states in the South responded to Lincoln's victory by seceding from the United States and forming the Confederate States. The Confederate States seized United States forts and other federal assets in the South. The war began on April 12, 1861, when the Confederate States bombarded Fort Sumter in South Carolina. A wave of enthusiasm for war swept over the North and South, as military recruitment soared. Four more Southern states seceded after the war began and, led by its president Jefferson Davis, the Confederacy comprised eleven states, containing a third of the US population."
     },
     {
       "id": "11-08-1855-7de6f735",
@@ -1585,7 +1729,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Nikolaos Triantafyllakos (Greek: Νικόλαος Τριανταφυλλάκος; 8 November 1855 - 16 September 1939) was a Prime Minister of Greece during a tumultuous time in Greek history from August to September 1922."
     },
     {
       "id": "11-08-1847-52852bfa",
@@ -1606,7 +1752,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 94,
+      "extract": "Abraham Stoker (8 November 1847 – 20 April 1912) was an Irish writer, barrister, literary critic, and theatre manager. He was the author of the Gothic horror novel Dracula (1897) and the creator of the fictional character Count Dracula. The work and its antagonist are regarded as milestones in the fields of Gothic and vampire literature.\n\nStoker was the third of seven children and was bedridden for the first seven years of his life with an undiagnosed illness. He received his initial education at home, before enrolling at Trinity College Dublin in 1864. He excelled as a rugby athlete and was a prominent member of both the university's student union and its philosophical society. It was during this period that Stoker was initially introduced to literature, eventually becoming the auditor of the College Historical Society and writing his first paper.\n\nAt the outset of his career, Stoker spent ten years in the civil service at Dublin Castle, during which time he was also a drama critic for the Dublin Evening Mail. Following this, he was employed as a theatre critic for several newspapers, including the Daily Telegraph, and occasionally wrote short stories and theatre commentaries. He also served as the personal assistant of the actor Sir Henry Irving and the business manager of the West End's Lyceum Theatre, which Irving owned."
     },
     {
       "id": "11-08-1847-51e8cb72",
@@ -1627,7 +1775,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 66,
+      "extract": "Jean Paul Pierre Casimir-Perier (8 November 1847 – 11 March 1907) was a French politician who served as President of France from June 1894 to January 1895."
     },
     {
       "id": "11-08-1837-83dc987d",
@@ -1648,7 +1798,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Tavadi (Prince) Ilia Chavchavadze (Georgian: ილია ჭავჭავაძე; 8 November [O.S. 27 October] 1837 – 12 September 1907) was a Georgian journalist, publisher, writer and poet who spearheaded the revival of Georgian nationalism during the second half of the 19th century in the period of Tsarist rule. To this day, he has been called Georgia's \"most universally revered hero\" and the \"Father of the Nation\" of the modern Georgia.\n\nHe was a leader of contemporary youth intellectual movement named \"Tergdaleulebi\" which spread modern and European liberal ideals in Georgia. Chavchavadze founded two modern newspapers: Sakartvelos Moambe and Iveria.\n\nHe coined the phrase \"Ena, Mamuli, Sartsmunoeba\" (\"Language, Homeland, Faith\"), a slogan of Georgian nationalism."
     },
     {
       "id": "11-08-1836-7230ce30",
@@ -1669,7 +1821,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 48,
+      "extract": "Milton Bradley (November 8, 1836 – May 30, 1911) was an American business magnate, game pioneer and publisher, credited by many with launching the board game industry, with his eponymous enterprise, which was purchased by Hasbro in 1984, and folded in 1998."
     },
     {
       "id": "11-08-1831-63bf2753",
@@ -1690,7 +1844,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 57,
+      "extract": "Edward Robert Lytton Bulwer-Lytton, 1st Earl of Lytton (8 November 1831 – 24 November 1891), was a British statesman, Conservative politician and poet who used the pseudonym Owen Meredith. During his tenure as Viceroy of India between 1876 and 1880, Queen Victoria was proclaimed Empress of India. He served as British Ambassador to France from 1887 to 1891.\n\nHis tenure as Viceroy was controversial for its ruthlessness in both domestic and foreign affairs, especially for his handling of the Great Famine of 1876–1878 and the Second Anglo-Afghan War. His son Victor Bulwer-Lytton, 2nd Earl of Lytton, who was born in India, later served as Governor of Bengal and briefly as acting Viceroy. The senior earl was also the father-in-law of the architect Sir Edwin Lutyens, who designed New Delhi.\n\nLytton was a protégé of Benjamin Disraeli in domestic affairs, and of Richard Lyons, 1st Viscount Lyons, who was his predecessor as Ambassador to France, in foreign affairs. His tenure as Ambassador to Paris was successful, and Lytton was afforded the rare tribute – especially for an Englishman – of a French state funeral in Paris."
     },
     {
       "id": "11-08-1772-d9940e99",
@@ -1711,7 +1867,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 44,
+      "extract": "William Wirt (November 8, 1772 – February 18, 1834) was an American lawyer, politician and author who is credited with turning the position of United States Attorney General into one of influence. The longest-serving attorney general in U.S. history, Wirt also served in the Virginia House of Delegates and was the Anti-Masonic nominee for president in the 1832 election.\n\nOrphaned as a child, Wirt grew up in Maryland but initially pursued a legal career in Virginia, passing the Virginia bar in 1792. After holding various positions, he served as the prosecutor in Aaron Burr's trial for treason. Wirt won election to the Virginia House of Delegates in 1808 and was appointed as a United States Attorney in 1816. The following year, President James Monroe appointed him to the position of United States Attorney General. Wirt remained in that office for the next twelve years, serving under Monroe and John Quincy Adams. He continued his law career after leaving office, primarily in Maryland, and may be best known for representing the Cherokee in Cherokee Nation v. Georgia.\n\nThough Wirt was a former Freemason, the Anti-Masonic Party nominated him for president in 1832. Wirt did not actively campaign for office and refused to publicly speak against Masonry."
     },
     {
       "id": "11-08-1745-19b39f13",
@@ -1732,7 +1890,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 88,
+      "extract": "Charles Edward Louis John Sylvester Maria Casimir Stuart (31 December 1720 – 30 January 1788) was the elder son of James Francis Edward Stuart, making him the grandson of James VII and II, and the Stuart claimant to the thrones of England, Scotland, and Ireland from 1766. He is also known as the Young Pretender, the Young Chevalier and Bonnie Prince Charlie, and to Jacobites as Charles III. He led the failed Jacobite Rising of 1745 in an attempt to restore the Stuart dynasty to the thrones of England, Scotland, and Ireland.\n\nBorn in Rome to the exiled Stuart court, he spent much of his early and later life in Italy. In 1744, he travelled to France to take part in a planned invasion of England to restore the Stuart monarchy under his father. When storms partly wrecked the French fleet, Charles resolved to proceed to Scotland following discussion with leading Jacobites. This resulted in Charles landing by ship on the west coast of Scotland, leading to the Jacobite rising of 1745. The Jacobite forces under Charles initially achieved several victories in the field, including the Battle of Prestonpans in September 1745 and the Battle of Falkirk Muir in January 1746. However, by April 1746, Charles was defeated at Culloden, effectively ending the Stuart cause."
     },
     {
       "id": "11-08-1723-c9996576",
@@ -1753,7 +1913,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 56,
+      "extract": "Vice-Admiral of the White John Byron (8 November 1723 – 1 April 1786) was a Royal Navy officer, explorer, and colonial administrator. He earned the nickname \"Foul-Weather Jack\" in the British press due to his frequent encounters with bad weather at sea. As a midshipman, Byron sailed in a squadron under George Anson on his voyage around the world. However, Byron's ship, HMS Wager, made it only to southern Chile, where it was wrecked. He returned to England with the captain of the ship.\n\nByron was appointed governor of Newfoundland following Hugh Palliser, who left in 1768. He circumnavigated the world as a commodore with his own squadron in 1764–1766. Byron fought in several battles of the Seven Years' War and the American War of Independence, and rose to vice admiral before he died in 1786. His grandsons include the poet Lord Byron and the admiral and explorer George Byron, 7th Baron Byron. One of Byron's great-granddaughters was the mathematician and pioneer in informatics Ada Lovelace."
     },
     {
       "id": "11-08-1687-25d56248",
@@ -1774,7 +1936,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 85,
+      "extract": "Mehmed IV (Ottoman Turkish: محمد رابع, romanized: Meḥmed-i rābi; Turkish: IV. Mehmed; 2 January 1642 – 6 January 1693), nicknamed as Mehmed the Hunter (Turkish: Avcı Mehmed), was the sultan of the Ottoman Empire from 1648 to 1687. He came to the throne at the age of six after his father was overthrown in a coup. Mehmed went on to become the second-longest-reigning sultan in Ottoman history after Suleiman the Magnificent. While the initial and final years of his reign were characterized by military defeat and political instability, during his middle years he oversaw the revival of the empire's fortunes associated with the Köprülü era. Mehmed IV was known by contemporaries as a particularly pious ruler, and was referred to as gazi, or \"holy warrior\" for his role in the many conquests carried out during his long reign.\n\nUnder Mehmed IV's reign, the empire reached the height of its territorial expansion in Europe. From a young age he developed a keen interest in hunting, for which he is known as avcı (translated as \"the Hunter\"). In 1687, Mehmed was overthrown by soldiers disenchanted by the course of the ongoing War of the Holy League. He subsequently retired to Edirne, where he resided and died of natural causes in 1693."
     },
     {
       "id": "11-08-1644-72edf210",
@@ -1795,7 +1959,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 79,
+      "extract": "The Shunzhi Emperor (15 March 1638 – 5 February 1661), personal name Fulin, was the second emperor of the Qing dynasty, and the first Qing emperor to rule over China proper. Upon the death of his father Hong Taiji, a committee of Manchu princes chose the 5-year-old Fulin as successor. The princes also appointed two co-regents: Dorgon, the 14th son of Nurhaci, and Jirgalang, one of Nurhaci's nephews, both of whom were members of the Aisin-Gioro clan. In November 1644, the Shunzhi Emperor was enthroned as emperor of China in Beijing.\n\nFrom 1643 to 1650, political power lay mostly in the hands of the prince regent Dorgon. Under his leadership, the Qing conquered most of the territory of the fallen Ming dynasty, chased Ming loyalist regimes deep into the southwestern provinces, and established the basis of Qing rule over China proper despite highly unpopular policies such as the hair cutting edict of 1645, which forced all Qing male subjects to shave their forehead and braid their remaining hair into a queue resembling that of the Manchus. After Dorgon's death on the last day of 1650, the young Shunzhi Emperor started to rule personally. He tried, with mixed success, to fight corruption and to reduce the political influence of the Manchu nobility."
     },
     {
       "id": "11-08-1620-7a6cc185",
@@ -1816,7 +1982,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 73,
+      "extract": "The Battle of White Mountain was fought on 8 November 1620 outside Prague in the early stages of the Thirty Years' War. An army backing Frederick V led by Christian of Anhalt was defeated by forces supporting his rival Ferdinand II, Holy Roman Emperor, under Bucquoy and Count Tilly.\n\nImperial forces entered Prague on 9 November and Frederick fled into Silesia."
     },
     {
       "id": "11-08-1614-c45453bc",
@@ -1837,7 +2005,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 81,
+      "extract": "Daimyo or daimio (大名, daimyō; English:, DIME-yoh) were powerful Japanese magnates, feudal lords who, from the 15th century to the early Meiji period in the middle 19th century, ruled most of Japan from their vast hereditary land holdings. They were subordinate to the shogun and nominally to the emperor and the kuge (an aristocratic class). In the term, dai (大) means 'large', and myō stands for myōden (名田), meaning 'private land'.\n\nFrom the shugo of the Muromachi period through the Sengoku period to the daimyo of the Edo period, the rank had a long and varied history. The backgrounds of daimyo also varied considerably; while some daimyo clans, notably the Mōri, Shimazu and Hosokawa, were cadet branches of the Imperial family or were descended from the kuge, other daimyo were promoted from the ranks of the samurai, notably during the Edo period.\n\nDaimyo often hired samurai to guard their land, and paid them in land or food, as relatively few could afford to pay them in money. The daimyo era ended soon after the Meiji Restoration, with the adoption of the prefecture system in 1871."
     },
     {
       "id": "11-08-1605-26aa6202",
@@ -1858,7 +2028,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 76,
+      "extract": "Robert Catesby (3 March 1572 – 8 November 1605) was the leader of a group of English Catholics who planned the failed Gunpowder Plot of 1605. Born in Warwickshire, Catesby was educated at Oxford University. His family were prominent recusant Catholics, and presumably to avoid swearing the Oath of Supremacy he left college before taking his degree. He married a Protestant in 1593 and fathered two children, one of whom survived birth and was baptised in a Protestant church. In 1601 he took part in the Essex Rebellion but was captured and fined, after which he sold his estate at Chastleton.\n\nThe Protestant James I, who became King of England in 1603, was less tolerant of Catholics than many persecuted Recusants had hoped. Catesby therefore planned a decapitation strike which he considered tyrannicide, aimed at the Government of England; by blowing up the King and the House of Lords with gunpowder during the State Opening of Parliament. The assassination of the King was to be the prelude to a popular uprising aimed at regime change, through which a Catholic monarch would be seated upon the English throne. Early in 1604, Catesby began to recruit other Catholics to his cause, including Thomas Wintour, John Wright, Thomas Percy, and Guy Fawkes."
     },
     {
       "id": "11-08-1576-fe79e0b6",
@@ -1879,7 +2051,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 90,
+      "extract": "The Eighty Years' War or Dutch Revolt (c. 1566/1568–1648) was an armed conflict in the Habsburg Netherlands between disparate groups of rebels and the Spanish government. The causes of the war included the Reformation, centralisation, excessive taxation, and the rights and privileges of the Dutch nobility and cities.\n\nAfter the initial stages, Philip II of Spain, the sovereign of the Netherlands, deployed his armies and regained control over most of the rebel-held territories. However, widespread mutinies in the Spanish army caused a general uprising. Under the leadership of the exiled William the Silent, the Catholic and Protestant-dominated provinces sought to establish religious peace while jointly opposing the king's regime with the Pacification of Ghent, but the general rebellion failed to sustain itself.\n\nDespite steady military and diplomatic successes by the Governor of Spanish Netherlands and General for Spain, the Duke of Parma, the Union of Utrecht continued their resistance, proclaiming their independence through the 1581 Act of Abjuration and establishing the Calvinist-dominated Dutch Republic in 1588. In the Ten Years thereafter, the Republic (whose heartland was no longer threatened) made conquests in the north and east and received diplomatic recognition from France and England in 1596."
     },
     {
       "id": "11-08-1520-dcbca40c",
@@ -1900,7 +2074,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 71,
+      "extract": "The monarchy of Sweden is centred on the monarchical head of state of Sweden, by law a constitutional and hereditary monarchy with a parliamentary system. There have been kings in what now is the Kingdom of Sweden for more than a millennium. Originally an elective monarchy, it became a hereditary monarchy in the 16th century during the reign of Gustav Vasa, though virtually all monarchs before that belonged to a limited and small number of political families which are considered to be the royal dynasties of Sweden.\n\nThe official continuous count usually begins with the kings who ruled both Svealand and Götaland as one kingdom. Sweden's monarchy is amongst the oldest in the world, with a regnal list stretching back to the tenth century, starting with Eric the Victorious; the Swedish monarchy has, for the past thousand years, undergone cycles of decline and strengthening, culminating in the modern constitutional monarchy.\n\nThe Swedish monarchy has been one of the key features in the development of Swedish culture, having for centuries patronized the arts and sciences. Several of Sweden's most prestigious academies and cultural institutions are under Swedish royal protection. This historical role politically, militarily and culturally, in spite of the country's otherwise liberal leanings, has resulted in the Swedish monarchy being popular."
     },
     {
       "id": "11-08-1291-f8676d4a",
@@ -1921,7 +2097,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 58,
+      "extract": "Venetian glass (Italian: vetro veneziano) is glassware made in Venice, typically on the island of Murano near the city. Traditionally it is made with a soda–lime \"metal\" and is typically elaborately decorated, with various \"hot\" glass-forming techniques, as well as gilding, enamel, or engraving. Production has been concentrated on the Venetian island of Murano since the 13th century. Today Murano is known for its art glass, but it has a long history of innovations in glassmaking in addition to its artistic fame—and was Europe's major center for luxury glass from the High Middle Ages to the Italian Renaissance. During the 15th century, Murano glassmakers created cristallo—which was almost transparent and considered the finest glass in the world. Murano glassmakers also developed a white-colored glass (milk glass called lattimo) that looked like porcelain. They later became Europe's finest makers of mirrors.\n\nDuring the Early Middle Ages, Venice was originally controlled by the Eastern Roman Empire before eventually becoming an independent city state. It flourished as a trading center and seaport in the High Middle Ages. Its connections with the Middle East helped its glassmakers gain additional skills, as glassmaking was more advanced in areas such as Syria and Egypt."
     },
     {
       "id": "11-08-960-2908fdd4",
@@ -1942,7 +2120,9 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "The Battle of Andrassos or Adrassos was fought on 8 November 960 between the Byzantines, led by Leo Phokas the Younger, and the forces of the Hamdanid Emirate of Aleppo under the emir Sayf al-Dawla. It was fought in an unidentified mountain pass in the Taurus Mountains.\n\nSayf al-Dawla had established an emirate based in Aleppo in 945 and quickly emerged as the leading Muslim antagonist of the Byzantine Empire on its eastern frontier. Both sides launched raids and counter-raids with alternating success: the Hamdanids invading the Byzantine provinces of Asia Minor, and the Byzantines raiding Hamdanid possessions in Upper Mesopotamia and northern Syria.\n\nIn mid-960, taking advantage of the absence of much of the Byzantine army on a campaign against the Emirate of Crete, the Hamdanid prince launched another invasion of Asia Minor. He raided deeply and widely into the region of Cappadocia. On his return, however, his army was ambushed by Leo Phokas at the pass of Andrassos. Sayf al-Dawla himself barely escaped, but his army was annihilated."
     },
     {
       "id": "11-08-0-1c891505",
@@ -1962,7 +2142,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "Elisabetta Maria Satellico (31 December 1706 – 8 November 1745) – in religious Maria Crocifissa – was an Italian Roman Catholic professed religious from the Poor Clares who served as her convent's abbess.\n\nHer beatification was celebrated on 10 October 1993."
     },
     {
       "id": "11-08-0-8e91d5a7",
@@ -1982,7 +2164,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 31,
+      "extract": "The Four Crowned Martyrs or Four Holy Crowned Ones (Latin, Sancti Quatuor Coronati) were nine individuals who are venerated as martyrs and saints of Early Christianity."
     },
     {
       "id": "11-08-0-e9a69d66",
@@ -2002,7 +2186,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Godfrey of Amiens (French: Geoffroy d'Amiens) (1066–1115) was a bishop of Amiens. He is a saint in the Catholic Church."
     },
     {
       "id": "11-08-0-f5575be6",
@@ -2022,7 +2208,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 34,
+      "extract": "Johann von Staupitz (c. 1460 – 28 December 1524) was a German Catholic priest and theologian, university preacher, and Vicar General of the Augustinian friars in Germany, who supervised Martin Luther during a critical period in his spiritual life. Martin Luther himself remarked, \"If it had not been for Dr. Staupitz, I should have sunk in hell.\" Although he remained Catholic, died as a Benedictine monk and had repudiated the Reformation, he is commemorated on 8 November as a priest in the Calendar of Saints of the Lutheran Church–Missouri Synod."
     },
     {
       "id": "11-08-0-c390e85d",
@@ -2042,7 +2230,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 54,
+      "extract": "Pope Adeodatus I (570 – 8 November 618), also called Deodatus I or Deusdedit, was the bishop of Rome from 19 October 615 to his death on 8 November 618. He was the first priest to be elected pope since John II in 533. The first use of lead seals or bullae on papal documents is attributed to him. His feast day is 8 November."
     },
     {
       "id": "11-08-0-08e7983f",
@@ -2062,7 +2252,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 20,
+      "extract": "The International Day of Radiology (IDoR) is an annual event promoting the role of medical imaging in modern healthcare. It is celebrated on November 8 each year and coincides with the anniversary of the discovery of x-rays. It was first introduced in 2012, as a joint initiative of the European Society of Radiology (ESR), the Radiological Society of North America (RSNA), and the American College of Radiology (ACR). The International Day of Radiology is acknowledged and celebrated by nearly 200 national, sub-speciality, and related societies around the world. 'Radiographers Association of Madhya Pradesh (India)''' has celebrated this day since 1996 and the theme for this day was raised by '''Mr.Shivakant Vajpai''', Secretary of Madhya Pradesh Radiographers Association, also holding a designation of Radiation Safety Officer and Senior Radiographer in government of Madhya Pradesh, India."
     },
     {
       "id": "11-08-0-eb7afbdc",
@@ -2082,7 +2274,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 18,
+      "extract": "Intersex Day of Remembrance, also known as Intersex Solidarity Day, is an internationally observed civil awareness day designed to highlight issues faced by intersex people. It marks the birthday of Herculine Barbin, a French intersex person whose memoirs were later published by Michel Foucault in Herculine Barbin: Being the Recently Discovered Memoirs of a Nineteenth-century French Hermaphrodite."
     },
     {
       "id": "11-08-0-9598f203",
@@ -2102,7 +2296,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 8,
+      "extract": "National Indigenous Veterans Day (also known as National Aboriginal Veterans Day) is a memorial day observed in Canada in recognition of aboriginal contributions to military service, particularly in the First and Second World Wars and the Korean War. It occurs annually on 8 November. The day was first commemorated in 1993 in Winnipeg, Manitoba in 1994, and officially enshrined in Manitoba law in 2025. Indigenous veterans had to overcome many obstacles to serve Canada in these wars, including adjusting to new cultures, sometimes learning to speak new languages (usually English) and travelling long distances to enlist, in addition to being forcibly enfranchised once they returned from war.\n\nThe memorial was inaugurated in Winnipeg in 1994, and has since spread nationwide."
     },
     {
       "id": "11-08-0-12992d9d",
@@ -2122,7 +2318,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 32,
+      "extract": "A synaxis (Greek: σύναξις \"gathering\"; Slavonic: собор, sobor) is a liturgical assembly in Eastern Christianity (the Eastern Orthodox Church and those Eastern Catholic Churches which follow the Byzantine Rite)."
     },
     {
       "id": "11-08-0-b7cc7c73",
@@ -2142,7 +2340,9 @@
       "is_featured": false,
       "providers": [
         "wikimedia"
-      ]
+      ],
+      "popularity": 29,
+      "extract": "The Victory Day is a public holiday in Azerbaijan that is celebrated on 8 November, in commemoration of Azerbaijan's victory in the Second Nagorno-Karabakh War. Established by the decree of the President of Azerbaijan on 2 December 2020, the holiday is celebrated on the day of the recapture of Shusha. It is a non-working holiday."
     }
   ]
 }

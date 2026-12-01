@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/ymchandra/higle-datasource/schema/higle/higle-day.schema.json",
   "title": "Higle Day",
-  "description": "One calendar day of 'On This Day' history events, as consumed by the Higle Flutter app. license/attribution/sources/modifications/notice_url and items[].image_credit are optional legal metadata; did_you_know is an optional (but always emitted) list of 3-5 fun facts. The app only needs date, display_date, last_updated and items.",
+  "description": "One calendar day of 'On This Day' history events, as consumed by the Higle Flutter app. license/attribution/sources/modifications/notice_url and items[].image_credit are optional legal metadata; items[].popularity (0-100 web-popularity proxy) and items[].extract (longer Wikipedia lead text, 1-3 paragraphs) are optional; did_you_know is an optional (but always emitted) list of 3-5 fun facts. The app only needs date, display_date, last_updated and items.",
   "type": "object",
   "required": ["date", "display_date", "last_updated", "sources_used", "items"],
   "additionalProperties": false,
@@ -143,6 +143,19 @@
           "pattern": "^https?://"
         },
         "is_featured": { "type": "boolean" },
+        "popularity": {
+          "description": "0-100 percentile-style score from the article's average monthly Wikipedia pageviews (last 3 months, 70%) and the number of Wikipedia language editions (30%), relative to the whole dataset. Omitted when the item has no resolvable article.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "extract": {
+          "description": "Plain-text lead of the item's Wikipedia article (complete sentences only, 1-3 paragraphs separated by a blank line, max 1500 characters; CC BY-SA 4.0). Present for items that resolve to a Wikipedia article and when it adds information beyond summary.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500,
+          "pattern": "^[^<>]+$"
+        },
         "providers": {
           "type": "array",
           "items": { "type": "string", "minLength": 1 },
