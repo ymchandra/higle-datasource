@@ -1,17 +1,18 @@
 {
   "date": "12-03",
   "display_date": "December 3",
-  "last_updated": "2026-12-02T09:04:41Z",
+  "last_updated": "2026-12-02T10:03:17Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,88 +29,91 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-03-97b37e0b",
-      "fact": "On December 3, 1992: A test engineer for Sema Group uses a personal computer to send the world's first text message via the Vodafone network to the phone of a colleague.",
-      "tag": "Oddities",
-      "image_url": null,
-      "source_url": "https://en.wikipedia.org/wiki/Sema_Group",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-03-04e5728f",
-      "fact": "On December 3, 1973: Pioneer program: Pioneer 10 sends back the first close-up images of Jupiter.",
+      "id": "dyk-12-03-15c176bd",
+      "fact": "...that a woman found in a bog six centuries after her death was still wearing knee-high leather boots?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pioneer_family.jpg/330px-Pioneer_family.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Frau_von_Peiting%2C_Moorleiche.jpg/330px-Frau_von_Peiting%2C_Moorleiche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "NASA",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Pioneer_family.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Pioneer_program",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-03-9c257552",
-      "fact": "On December 3, 1929: President Herbert Hoover delivers his first State of the Union message to Congress. It is presented in the form of a written message rather than a speech.",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/President_Hoover_portrait.jpg/330px-President_Hoover_portrait.jpg",
-      "image_credit": {
-        "author": "Underwood & Underwood",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:President_Hoover_portrait.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Herbert_Hoover",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-03-ec05f7a9",
-      "fact": "On December 3, 1910: Modern neon lighting is first demonstrated by Georges Claude at the Paris Motor Show.",
-      "tag": "Inventions",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Neon_lights_art_installation.jpg/330px-Neon_lights_art_installation.jpg",
-      "image_credit": {
-        "author": "Amin",
+        "author": "Markus Köllner",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Neon_lights_art_installation.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Frau_von_Peiting,_Moorleiche.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Neon_lighting",
+      "source_url": "https://en.wikipedia.org/wiki/Woman_of_Peiting",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-03-33da15f0",
-      "fact": "On December 3, 1898: The Duquesne Country and Athletic Club defeats an all-star collection of early football players 16–0, in what is considered to be the first all-star game for professional American football.",
-      "tag": "Sports",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/DC%26AC_logo.svg/330px-DC%26AC_logo.svg.png",
+      "id": "dyk-12-03-6eaba469",
+      "fact": "...that one critic of Gateway said it created a \"sense of decay\" in Dún Laoghaire?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gateway_Michael_Warren.jpg/330px-Gateway_Michael_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "William Murphy from Dublin, Ireland",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Gateway_Michael_Warren.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Gateway_(sculpture)",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-03-71b20fac",
+      "fact": "...that the American literary scholar Clarence Brown spent a year in the Soviet Union during the Cold War interviewing the widow of a dissident poet for a book?",
+      "tag": "Culture",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Clarence_Brown_(scholar)",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-03-93c5206e",
+      "fact": "...that an adaptation of the Odyssey established the tradition of Latin epic literature?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/R%C3%B6mischer_Meister_um_125_v._Chr._001_cropped.jpg/330px-R%C3%B6mischer_Meister_um_125_v._Chr._001_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Unknown Roman master",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:R%C3%B6mischer_Meister_um_125_v._Chr._001_cropped.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Odyssia",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-03-58090d30",
+      "fact": "...that Aleksandra Izmailovich described her deportation to Siberia as a \"triumphal procession\"?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Aliaksandra_Izmajlovi%C4%8D_%28Izmajlavi%C4%8Danka%29._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%86%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%96%D1%87_%28%D0%86%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%B0%D0%B2%D1%96%D1%87%D0%B0%D0%BD%D0%BA%D0%B0%29_%281910%E2%80%941919%29.jpg/330px-Aliaksandra_Izmajlovi%C4%8D_%28Izmajlavi%C4%8Danka%29._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%86%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%96%D1%87_%28%D0%86%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%B0%D0%B2%D1%96%D1%87%D0%B0%D0%BD%D0%BA%D0%B0%29_%281910%E2%80%941919%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
         "author": "Unknown authorUnknown author",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:DC%26AC_logo.svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Aliaksandra_Izmajlovi%C4%8D_(Izmajlavi%C4%8Danka)._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%86%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%96%D1%87_(%D0%86%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%B0%D0%B2%D1%96%D1%87%D0%B0%D0%BD%D0%BA%D0%B0)_(1910%E2%80%941919).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Duquesne_Country_and_Athletic_Club",
+      "source_url": "https://en.wikipedia.org/wiki/Aleksandra_Izmailovich",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -2133,8 +2137,8 @@
       "year": 1775,
       "year_display": "1775",
       "category": "events",
-      "title": "American Revolution: USS Alfred becomes the first vessel to fly the Continental Union Flag…",
-      "summary": "American Revolution: USS Alfred becomes the first vessel to fly the Continental Union Flag (precursor to the \"Stars and Stripes\"); the flag is hoisted by John Paul Jones.",
+      "title": "American Revolution: USS Alfred became the first vessel to fly the Continental Union Flag…",
+      "summary": "American Revolution: USS Alfred became the first vessel to fly the Continental Union Flag (precursor to the \"Stars and Stripes\"); the flag was hoisted by John Paul Jones.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/330px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg",
       "image_credit": {
         "author": "John Trumbull",
@@ -2181,12 +2185,12 @@
       "category": "events",
       "title": "Ivan IV succeeds his father Vasili III as Grand Prince of Muscovy at the age of three",
       "summary": "Ivan IV succeeds his father Vasili III as Grand Prince of Muscovy at the age of three.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/IoannIV_reconstruction_by_Gerasimov02.jpg/330px-IoannIV_reconstruction_by_Gerasimov02.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Ivan_grozny_frame.jpg/330px-Ivan_grozny_frame.jpg",
       "image_credit": {
-        "author": "Shakko",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:IoannIV_reconstruction_by_Gerasimov02.jpg"
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ivan_grozny_frame.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Ivan_the_Terrible",
       "is_featured": false,
