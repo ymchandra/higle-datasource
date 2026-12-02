@@ -140,8 +140,8 @@ when events are merged.
 
 URL placeholders: `{MM}`/`{DD}` zero-padded, `{M}`/`{D}` not padded, `{month_name}` lowercase month name.
 
-The User-Agent in `sources.json` is `HigleDatasourceBot/1.0 (https://github.com/ymchandra/higle-datasource; contact@example.com)`.
-**Replace `contact@example.com` with a real contact address** (Wikimedia asks for one).
+The User-Agent in `sources.json` is `HigleDatasourceBot/1.0 (https://github.com/ymchandra/higle-datasource; dev@ymchandra.in)`
+(contact: Higle Team; Wikimedia asks for a real, monitored address - keep it current).
 
 ## How the pipeline works (`scripts/`)
 
@@ -223,11 +223,10 @@ Foundation. This project is not affiliated with or endorsed by the Wikimedia Fou
 
 **Wikimedia User-Agent.** Wikimedia requires an identifying User-Agent with contact details
 ([policy](https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy)); the pipeline sends the
-one from `sources/sources.json`. It includes the repository URL, but **`contact@example.com` is a placeholder the
-owner must replace** with a monitored address.
+one from `sources/sources.json`. It includes the repository URL and the contact address (Higle Team, dev@ymchandra.in).
 
 **Takedown / contact.** Rights holders or Wikimedia/Commons contributors who want content removed can contact
-**`TAKEDOWN-CONTACT-PLACEHOLDER` (owner: replace with a monitored email before making the repo public)**. Include the
+**Higle Team, <dev@ymchandra.in>**. Include the
 affected file/item `id` and the reason; matching items or images will be removed promptly, and upstream
 corrections should be made at the source (Wikipedia/Commons).
 
