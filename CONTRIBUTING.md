@@ -5,6 +5,6 @@ closed without review. The repository is maintained solely by [@ymchandra](https
 (see `.github/CODEOWNERS`).
 
 * Licensing or takedown requests: see "Legal / Attribution" in [README.md](README.md).
-* Security issues: contact the maintainer privately (see README for the contact placeholder), do not file public reports.
+* Security issues: email Higle Team at <dev@ymchandra.in> privately, do not file public reports.
 * You are welcome to fork the project under the terms of [LICENSE](LICENSE) (code) and
   [LICENSE-DATA.md](LICENSE-DATA.md) (data).
