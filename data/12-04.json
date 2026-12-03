@@ -1,17 +1,18 @@
 {
   "date": "12-04",
   "display_date": "December 4",
-  "last_updated": "2026-12-02T09:04:45Z",
+  "last_updated": "2026-12-03T14:25:45Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,94 +29,79 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-04-af1307c9",
-      "fact": "On December 4, 1965: Launch of Gemini 7 with crew members Frank Borman and Jim Lovell. The Gemini 7 spacecraft was the passive target for the first crewed space rendezvous performed by the crew of Gemini 6A.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Gemini_6_7.jpg/330px-Gemini_6_7.jpg",
-      "image_credit": {
-        "author": "NASA",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Gemini_6_7.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Gemini_7",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-04-3e145539",
-      "fact": "On December 4, 1928: Cosmo Gordon Lang was enthroned as the Archbishop of Canterbury, the first bachelor to be appointed in 150 years.",
+      "id": "dyk-12-04-aa582547",
+      "fact": "...that Agnes Chow, a pro-democracy activist, has also reviewed viral videos?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Archb._York_LCCN2014716215.jpg/330px-Archb._York_LCCN2014716215.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Agnes_Chow_on_Tim_Mei_Avenue_%28beschnitten%29.jpg/330px-Agnes_Chow_on_Tim_Mei_Avenue_%28beschnitten%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Bain News Service, publisher",
+        "author": "Honcques Laus",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Agnes_Chow_on_Tim_Mei_Avenue_(beschnitten).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Agnes_Chow",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-04-42e9f9bd",
+      "fact": "...that the Bolivian Local Workers' Federation helped to bring down governments in 1936 and again in 1946, then opposed the governments that replaced them?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Manifestaci%C3%B3n_de_la_FOL%2C_1930.jpg/330px-Manifestaci%C3%B3n_de_la_FOL%2C_1930.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Archb._York_LCCN2014716215.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Manifestaci%C3%B3n_de_la_FOL,_1930.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Cosmo_Gordon_Lang",
+      "source_url": "https://en.wikipedia.org/wiki/Local_Workers'_Federation",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-04-1f45dffb",
-      "fact": "On December 4, 1909: In Canadian football, the First Grey Cup game is played. The University of Toronto Varsity Blues defeat the Toronto Parkdale Canoe Club, 26–6.",
-      "tag": "Sports",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/JoffreyReynolds.jpg/330px-JoffreyReynolds.jpg",
-      "image_credit": {
-        "author": "IcE MaN",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:JoffreyReynolds.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/1st_Grey_Cup",
+      "id": "dyk-12-04-a4b1f4d3",
+      "fact": "...that Tabitha Byron played a \"sassy business lady\" in an advertisement at the age of five?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Tabitha_Byron",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-04-5019e3e3",
-      "fact": "On December 4, 1875: Notorious New York City politician Boss Tweed escapes from prison; he is later recaptured in Spain.",
-      "tag": "Mystery & Crime",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/William_M._%28Boss%29_Tweed%2C_N.Y_-_NARA_-_526217_%28cropped%29.jpg/330px-William_M._%28Boss%29_Tweed%2C_N.Y_-_NARA_-_526217_%28cropped%29.jpg",
-      "image_credit": {
-        "author": "Mathew Benjamin Brady",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:William_M._(Boss)_Tweed,_N.Y_-_NARA_-_526217_(cropped).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/William_M._Tweed",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-04-91cb3b78",
-      "fact": "On December 4, 1872: The American brigantine Mary Celeste is discovered drifting in the Atlantic. Her crew is never found.",
+      "id": "dyk-12-04-1ccf313e",
+      "fact": "...that sodium chloride can be used both in food and in an experimental nuclear reactor?",
       "tag": "Science",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg/330px-Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg",
-      "image_credit": {
-        "author": "Unconfirmed, possibly Honore Pellegrin (1800–c.1870). This speculative attribution is suggested in Paul Begg: Mary…",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_as_Amazon_in_1861_(cropped).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Mary_Celeste",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Molten_Chloride_Reactor_Experiment",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-04-185fffd9",
+      "fact": "...that Krishnaraj sang more than 300 Tamil film songs?",
+      "tag": "Culture",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Krishnaraj_(singer)",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -413,24 +399,6 @@
       ],
       "popularity": 36,
       "extract": "The Port of Savannah is a major U.S. seaport located at Savannah, Georgia. Its facilities for oceangoing vessels line both sides of the Savannah River and are approximately 18 miles (29 km) from the Atlantic Ocean. Operated by the Georgia Ports Authority (GPA), the Port of Savannah competes primarily with the Port of Charleston in Charleston, South Carolina to the northeast, and the Port of Jacksonville in Jacksonville, Florida to the south. The GPA operates one other Atlantic seaport in Georgia, the Port of Brunswick. The state also manages three interior ports linked to the Gulf of Mexico: Port Bainbridge, Port Columbus, and a facility at Cordele, Georgia linked by rail to the Port of Savannah. In the 1950s, the Port of Savannah was the only facility to see an increase in trade while the country experienced a decline in trade of 5%. It was chaired and led by engineer Dr. Blake Van Leer (who also led the US Corps of Engineers).\n\nBetween 2000 and 2005 alone, the Port of Savannah was the fastest-growing seaport in the United States, with a compounded annual growth rate of 16.5 percent (the national average is 9.7 percent)."
-    },
-    {
-      "id": "12-04-1984-a755ebc5",
-      "year": 1984,
-      "year_display": "1984",
-      "category": "deaths",
-      "title": "Jack Mercer",
-      "summary": "Jack Mercer, American animator, screenwriter, voice actor, and singer (born 1910)",
-      "image_url": null,
-      "image_credit": null,
-      "source_url": "https://en.wikipedia.org/wiki/Jack_Mercer",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 54,
-      "extract": "Winfield Bennett Mercer (January 31, 1910 – December 7, 1984), known professionally as Jack Mercer, was an American voice actor. He is best known as the voice of cartoon characters Popeye the Sailor Man and Felix the Cat. The son of vaudeville and Broadway performers, he also performed on the vaudeville and legitimate stages."
     },
     {
       "id": "12-04-1983-6c98e513",
@@ -989,12 +957,12 @@
       "category": "births",
       "title": "Dennis Wilson",
       "summary": "Dennis Wilson, American singer-songwriter, producer, and drummer (died 1983)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Dennis_Wilson_1982_%28portrait_crop%29.jpg/330px-Dennis_Wilson_1982_%28portrait_crop%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Dennis_Wilson_1971_cropped.jpg",
       "image_credit": {
-        "author": "Caribou records",
+        "author": "Universal Pictures",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Dennis_Wilson_1982_(portrait_crop).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Dennis_Wilson_1971_cropped.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Dennis_Wilson",
       "is_featured": false,
@@ -1119,6 +1087,29 @@
       ],
       "popularity": 21,
       "extract": "Stephen Warren Bosworth (December 4, 1939 – January 4, 2016) was an American academic and diplomat. He served as Dean of The Fletcher School at Tufts University and served as United States Special Representative for North Korea Policy from March 2009 to October 2011. He served three times as a U.S. Ambassador, to Tunisia (1979–1981), to the Philippines (1984–1987), and to South Korea (1997–2001). In 1987, he received the American Academy of Diplomacy's Diplomat of the Year Award.\n\nIn February 2009, U.S. Secretary of State Hillary Clinton named Bosworth a Special Representative for North Korea policy."
+    },
+    {
+      "id": "12-04-1938-ceb92ad6",
+      "year": 1938,
+      "year_display": "1938",
+      "category": "deaths",
+      "title": "Tamanishiki San'emon",
+      "summary": "Tamanishiki San'emon, Japanese sumo wrestler, the 32nd Yokozuna (born 1903)",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tamanishiki_with_The_Emperor%27s_Cup.jpg/330px-Tamanishiki_with_The_Emperor%27s_Cup.jpg",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Tamanishiki_with_The_Emperor%27s_Cup.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Tamanishiki_San'emon",
+      "is_featured": false,
+      "providers": [
+        "wikimedia",
+        "muffinlabs"
+      ],
+      "popularity": 15,
+      "extract": "Tamanishiki San'emon (Japanese: 玉錦 三右衛門; Japanese pronunciation: [ta.ma.ɲiꜜ.ɕi̥.kʲi], December 15, 1903 – December 4, 1938) was a Japanese professional sumo wrestler from Kōchi. He was the sport's 32nd yokozuna. He won a total of nine top division yūshō or tournament championships from 1929 to 1936, and was the dominant wrestler in sumo until the emergence of Futabayama. He died whilst still an active wrestler."
     },
     {
       "id": "12-04-1935-41df691f",
@@ -2280,12 +2271,12 @@
       "category": "holidays",
       "title": "Christian feast day: Ada",
       "summary": "Christian feast day: Barbara, and its related observances: Eid il-Burbara, a holiday similar to Halloween in honor of Saint Barbara. (Russia, Israel, Jordan, Lebanon, Palestine, Syria, Turkey)",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Anno_II.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg/330px-Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg",
       "image_credit": {
-        "author": "Unknown authorUnknown author",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Anno_II.jpg"
+        "author": "Anefo",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Paus_Johannes_Paulus_I_(Bestanddeelnr_929-9074)_(cropped).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Saint_Ada",
       "is_featured": false,
