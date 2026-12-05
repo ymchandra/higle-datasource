@@ -1,17 +1,18 @@
 {
   "date": "12-06",
   "display_date": "December 6",
-  "last_updated": "2026-12-02T09:04:54Z",
+  "last_updated": "2026-12-05T05:52:31Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,87 +29,79 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-06-adc3cac2",
-      "fact": "On December 6, 1897: London becomes the world's first city to host licensed taxicabs.",
-      "tag": "Oddities",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/TAXI.jpg/330px-TAXI.jpg",
+      "id": "dyk-12-06-0ca3eaf7",
+      "fact": "...that a Manhattan library had its own theatrical troupe in the 1930s?",
+      "tag": "Culture",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/NYPL_Fort_Washington_Branch.jpg/330px-NYPL_Fort_Washington_Branch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Petar Milošević",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:TAXI.jpg"
+        "author": "Beyond My Ken",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:NYPL_Fort_Washington_Branch.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Taxi",
+      "source_url": "https://en.wikipedia.org/wiki/Fort_Washington_Library",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-06-fa6faf53",
-      "fact": "On December 6, 2015: Venezuelan parliamentary election: For the first time in 17 years, the United Socialist Party of Venezuela loses its majority in parliament.",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Elecciones_parlamentarias_de_Venezuela_de_2015_-_Resultados_por_circunscripci%C3%B3n.svg/330px-Elecciones_parlamentarias_de_Venezuela_de_2015_-_Resultados_por_circunscripci%C3%B3n.svg.png",
-      "image_credit": {
-        "author": "FelipeRev",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Elecciones_parlamentarias_de_Venezuela_de_2015_-_Resultados_por_circunscripci%C3%B3n.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/2015_Venezuelan_parliamentary_election",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-06-b1fd42ca",
-      "fact": "On December 6, 1912: The Nefertiti Bust is discovered.",
-      "tag": "Science",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Nofretete_Neues_Museum.jpg/330px-Nofretete_Neues_Museum.jpg",
-      "image_credit": {
-        "author": "Philip Pikart",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Nefertiti_Bust",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-06-cf7ee60c",
-      "fact": "On December 6, 1957: Project Vanguard: A launchpad explosion of Vanguard TV3 thwarts the first United States attempt to launch a satellite into Earth orbit.",
+      "id": "dyk-12-06-f5cd641f",
+      "fact": "...that Jacqueline Wilson's Clover Moon features a short story written by an 11-year-old fan?",
       "tag": "Space",
       "image_url": null,
-      "source_url": "https://en.wikipedia.org/wiki/Project_Vanguard",
+      "source_url": "https://en.wikipedia.org/wiki/Clover_Moon",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-06-6f14672e",
-      "fact": "December 6 is observed as National Day of Remembrance and Action on Violence Against Women (Canada).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Dec_5_candlelight_vigil_CEP_02_%2815791208999%29.jpg/330px-Dec_5_candlelight_vigil_CEP_02_%2815791208999%29.jpg",
-      "image_credit": {
-        "author": "University of the Fraser Valley",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Dec_5_candlelight_vigil_CEP_02_(15791208999).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/National_Day_of_Remembrance_and_Action_on_Violence_Against_Women",
+      "id": "dyk-12-06-3c035ae3",
+      "fact": "...that Bill Boyd was asked to manage the mob-run Stardust Resort and Casino?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Bill_Boyd_(businessman)",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-06-016782ab",
+      "fact": "...that ice from Maistaller Lacke was once used to keep beer cold?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Maistaller_Moor_1.JPG/330px-Maistaller_Moor_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Photo tirol",
+        "license": "CC BY-SA 3.0 at",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Maistaller_Moor_1.JPG"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Maistaller_Lacke",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-06-b0337ad5",
+      "fact": "...that filming Manousos Oviedo's journey in Pluribus required MG Midget replicas to be built on both sides of the Atlantic?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Manousos_Oviedo",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -910,6 +903,29 @@
       ],
       "popularity": 97,
       "extract": "Bhimrao Ramji Ambedkar (14 April 1891 – 6 December 1956) was an Indian jurist, economist, social reformer and politician who chaired the committee that drafted the Constitution of India based on the debates of the Constituent Assembly of India and the first draft of Sir Benegal Narsing Rau. Ambedkar served as Law and Justice minister in the first cabinet of Jawaharlal Nehru. He later renounced Hinduism and converted to Buddhism, inspiring the Dalit Buddhist movement.\n\nAfter graduating from Elphinstone College, University of Bombay, Ambedkar studied economics at Columbia University and the London School of Economics, receiving doctorates in 1927 and 1923, respectively, and was among a handful of Indian students to have done so at either institution in the 1920s. During his time at Columbia University, Ambedkar came under the influence of John Dewey and his philosophy of pragmatism. He also trained in the law at Gray's Inn, London. In his early career, he was an economist, professor, and lawyer. His later life was marked by his political activities; he became involved in campaigning and negotiations for partition, publishing journals, advocating political rights and social freedom for Dalits, and contributing to the establishment of the state of India. In 1956, he converted to Buddhism, initiating mass conversions of Dalits."
+    },
+    {
+      "id": "12-06-1955-3f238b19",
+      "year": 1955,
+      "year_display": "1955",
+      "category": "births",
+      "title": "Graeme Hughes",
+      "summary": "Graeme Hughes, Australian cricketer, rugby league player, and sportscaster",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Graeme_Hughes.jpg/330px-Graeme_Hughes.jpg",
+      "image_credit": {
+        "author": "Eva Rinaldi",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Graeme_Hughes.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Graeme_Hughes",
+      "is_featured": false,
+      "providers": [
+        "wikimedia",
+        "muffinlabs"
+      ],
+      "popularity": 18,
+      "extract": "Graeme Christopher Hughes (born 6 December 1955) is an Australian sportsman turned broadcaster. He is the last man to have played both rugby league and cricket for New South Wales.\n\nHis father Noel Hughes played cricket for Worcestershire in the 1950s."
     },
     {
       "id": "12-06-1952-f6441e33",
@@ -2144,6 +2160,22 @@
       "extract": "Béla I the Boxer or the Wisent (Hungarian: I. Bajnok or Bölény Béla, Slovak: Belo I.; c. 1015 – 11 September 1063) was King of Hungary from 1060 until his death. He descended from a younger branch of the Árpád dynasty. Béla's baptismal name was Adalbert. He left Hungary in 1031, together with his brothers, Levente and Andrew, after the execution of their father, Vazul. Béla settled in Poland and married Richeza (or Adelaide), daughter of Polish king Mieszko II Lambert.\n\nHe returned to his homeland upon the invitation of his brother Andrew, who had in the meantime been crowned King of Hungary. Andrew assigned the administration of the ducatus or \"duchy\", which encompassed around one-third of the territory of the Kingdom of Hungary, to Béla. The two brothers' relationship became tense when Andrew had his own son, Solomon, crowned king, and forced Béla to publicly confirm Solomon's right to the throne in 1057 or 1058. Béla, assisted by his Polish relatives, rebelled against his brother and dethroned him in 1060. He introduced monetary reform and subdued the last uprising aimed at the restoration of paganism in Hungary. Béla was fatally injured when his throne collapsed while he was sitting on it."
     },
     {
+      "id": "12-06-0-5f252cb2",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Anniversary of the Founding of Quito (Ecuador)",
+      "summary": "Anniversary of the Founding of Quito (Ecuador)",
+      "image_url": null,
+      "image_credit": null,
+      "source_url": "https://en.wikipedia.org/wiki/Public_holidays_in_Ecuador",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 23
+    },
+    {
       "id": "12-06-0-62ee9221",
       "year": 0,
       "year_display": "",
@@ -2164,6 +2196,50 @@
       ],
       "popularity": 44,
       "extract": "An Armed Forces Day, alongside its branch-specific variants often referred to as Army or Soldier's Day, Navy or Sailor's Day, and Air Force or Aviator's Day, is a holiday dedicated to honoring the armed forces, or one of their branches, of a sovereign state, including their personnel, history, achievements, and sacrifices. It's often patriotic or nationalistic in nature, carrying information value outside of the conventional boundaries of a military's subculture and into the wider civilian society. Many nations around the world observe this day. It is usually distinct from a Veterans or Memorial Day, as the former is dedicated to those who previously served and the latter is dedicated to those who perished in the fulfillment of their duties."
+    },
+    {
+      "id": "12-06-0-a0abbd66",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Abraham of Kratia",
+      "summary": "Christian feast day: Nicholas of Myra, and its related observances: Saint Nicholas Day, where Saint Nicholas/Santa Claus leaves little presents in children's shoes. (International)",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Saint_Denise_Callot.jpg/330px-Saint_Denise_Callot.jpg",
+      "image_credit": {
+        "author": "Jacques Callot",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Saint_Denise_Callot.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Abraham_of_Cratia",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 7,
+      "extract": "Saint Nicholas Day, also called the Feast of Saint Nicholas, observed on 6 December (or on its eve on 5 December) in Western Christian countries, and on 19 December in Eastern Christian countries using the old church Calendar, is the feast day of Saint Nicholas of Myra; it falls within the season of Advent. It is celebrated as a Christian festival with particular regard to Saint Nicholas' reputation as a bringer of gifts, as well as through the attendance of church services.\n\nIn Germany and Poland, boys have traditionally dressed as bishops and begged alms for the poor. In the Portuguese city of Guimarães, the Nicolinas, a series of festivities in honor of Saint Nicholas, happen every year. In Poland and Ukraine children wait for St. Nicholas to come and to put a present under their pillows provided that the children were good during the year. Children who behaved badly may expect to find a twig or a piece of coal under their pillows. In the Netherlands and Belgium children put out a shoe filled with hay and a carrot for Saint Nicholas' horse. On Saint Nicholas Day, gifts are tagged with personal humorous rhymes written by the sender."
+    },
+    {
+      "id": "12-06-0-d31394c9",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Adolf Kolping",
+      "summary": "Christian feast day: Adolf Kolping",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Adolph_Kolping.jpg/330px-Adolph_Kolping.jpg",
+      "image_credit": {
+        "author": "http://www.katolsk.no/biografi/akolping.htm",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Adolph_Kolping.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Adolph_Kolping",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 32,
+      "extract": "Adolph Kolping (8 December 1813 – 4 December 1865) was a German Catholic priest and the founder of the Kolping Association. He led the movement for providing and promoting social support for workers in industrialized cities while also working to promote the dignities of workers in accordance with the social magisterium of the faith. He was called Gesellenvater (the Journeymen's Father).\n\nThe beatification for the priest commenced on 21 March 1934 and he was later titled as Venerable in 1989. His beatification was celebrated under Pope John Paul II on 27 October 1991 in Saint Peter's Square; his liturgical feast is not affixed to the date of his death as is the norm but rather on 6 December."
     },
     {
       "id": "12-06-0-68abb044",
@@ -2188,114 +2264,21 @@
       "extract": "Saint Aemilianus (or Aemilius) lived in the 5th century AD, and is known as a physician, confessor, and martyr. In the reign of the Arian Vandal King Huneric, he became emmired in the Arian persecution in Africa. When he resisted conversion to Arianism, he was put to death by being flayed alive.\n\nAemilianus' feast day is celebrated on December 6 in Roman Catholicism, and on December 7 in Eastern Orthodoxy."
     },
     {
-      "id": "12-06-0-af027d84",
+      "id": "12-06-0-6af2d78c",
       "year": 0,
       "year_display": "",
       "category": "holidays",
-      "title": "Christian feast day: Blessed János Scheffler",
-      "summary": "Christian feast day: Blessed János Scheffler",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg/330px-Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg",
-      "image_credit": {
-        "author": "Anefo",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Paus_Johannes_Paulus_I_(Bestanddeelnr_929-9074)_(cropped).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Beatification",
+      "title": "Constitution Day (Spain)",
+      "summary": "Constitution Day (Spain)",
+      "image_url": null,
+      "image_credit": null,
+      "source_url": "https://en.wikipedia.org/wiki/Public_holidays_in_Spain",
       "is_featured": false,
       "providers": [
         "wikimedia"
       ],
-      "popularity": 88,
-      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
-    },
-    {
-      "id": "12-06-0-b2a581a4",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Christian feast day: December 6 (Eastern Orthodox liturgics)",
-      "summary": "Christian feast day: December 6 (Eastern Orthodox liturgics)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Interior_of_Hagia_Sophia_Orthodox_church_in_Warsaw_%2823%29.jpg/330px-Interior_of_Hagia_Sophia_Orthodox_church_in_Warsaw_%2823%29.jpg",
-      "image_credit": {
-        "author": "Radosław Botev",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Interior_of_Hagia_Sophia_Orthodox_church_in_Warsaw_(23).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/December_6_(Eastern_Orthodox_liturgics)",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 4,
-      "extract": "December 6 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective December 6 are broadly the same, no matter which calendar is used."
-    },
-    {
-      "id": "12-06-0-cb0b7e7a",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Christian feast day: Denise and companions",
-      "summary": "Christian feast day: Denise and companions",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Saint_Denise_Callot.jpg/330px-Saint_Denise_Callot.jpg",
-      "image_credit": {
-        "author": "Jacques Callot",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Saint_Denise_Callot.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Denise%2C_Dativa%2C_Leontia%2C_Tertius%2C_Emilianus%2C_Boniface%2C_Majoricus%2C_and_Servus",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 11,
-      "extract": "Denise (Dionysia, Dionisia), Dativa, Leontia, Tertius, Emilianus, Boniface, Majoricus, and Servus are venerated as martyrs by the Catholic Church. They were killed in the late 5th century during the persecution of Trinitarian Christians in Proconsular Africa by the Arian Vandals, according to Victor of Vita. These martyrs were killed during the reign of Arian king Hunneric.\n\nAccording to Victor, Denise was a beautiful and widowed noblewoman, who was killed during this persecution. Denise's son Majoricus was killed during the same persecution, as well as Denise's sister Dativa. Denise was brutally whipped by the authorities.\n\nand then died at the stake with her little child, Majoricus, and her sister Dativa."
-    },
-    {
-      "id": "12-06-0-259d4c48",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Christian feast day: María del Monte Carmelo Sallés y Barangueras",
-      "summary": "Christian feast day: María del Monte Carmelo Sallés y Barangueras",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/SaintMar%C3%ADadelCarmenSall%C3%A9sBarangueras.jpg",
-      "image_credit": {
-        "author": "Unknown Photographer taken circa 1890-1911",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:SaintMar%C3%ADadelCarmenSall%C3%A9sBarangueras.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Carmen_Salles_y_Barangueras",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 20,
-      "extract": "María del Carmen Sallés y Barangueras (9 April 1848 – 25 July 1911), religious name Carmen of Jesus, was a Spanish religious sister. She founded the Missionary Sisters of the Immaculate Conception. Sallés is best known for being a strong advocate of both genders being equal and a staunch defender of the rights of women, since she made this the focus of her life from the beginning of her entrance into religious life. She was beatified on 15 March 1998 and was canonized on 21 October 2012 in Saint Peter's Square."
-    },
-    {
-      "id": "12-06-0-a0abbd66",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Christian feast day: Nicholas of Myra, and its related observances: Saint Nicholas Day, where…",
-      "summary": "Christian feast day: Nicholas of Myra, and its related observances: Saint Nicholas Day, where Saint Nicholas/Santa Claus leaves little presents in children's shoes. (International)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Presov_Slovakia_2048.JPG/330px-Presov_Slovakia_2048.JPG",
-      "image_credit": {
-        "author": "Ing.Mgr. Jozef Kotulič",
-        "license": "CC BY 3.0",
-        "license_url": "https://creativecommons.org/licenses/by/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Presov_Slovakia_2048.JPG"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Saint_Nicholas_Day",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 74,
-      "extract": "Saint Nicholas Day, also called the Feast of Saint Nicholas, observed on 6 December (or on its eve on 5 December) in Western Christian countries, and on 19 December in Eastern Christian countries using the old church Calendar, is the feast day of Saint Nicholas of Myra; it falls within the season of Advent. It is celebrated as a Christian festival with particular regard to Saint Nicholas' reputation as a bringer of gifts, as well as through the attendance of church services.\n\nIn Germany and Poland, boys have traditionally dressed as bishops and begged alms for the poor. In the Portuguese city of Guimarães, the Nicolinas, a series of festivities in honor of Saint Nicholas, happen every year. In Poland and Ukraine children wait for St. Nicholas to come and to put a present under their pillows provided that the children were good during the year. Children who behaved badly may expect to find a twig or a piece of coal under their pillows. In the Netherlands and Belgium children put out a shoe filled with hay and a carrot for Saint Nicholas' horse. On Saint Nicholas Day, gifts are tagged with personal humorous rhymes written by the sender."
+      "popularity": 62,
+      "extract": "Public holidays celebrated in Spain include a mix of religious (Roman Catholic), national and regional observances. Each municipality is allowed to have a maximum of 14 public holidays per year; a maximum of nine of these are chosen by the national government and at least two are chosen locally, including patronal festivals.\n\nIf one of the \"national holidays\" happens to fall on a Sunday the regional governments — the autonomous communities of Spain — can choose an alternate holiday or they can allow local authorities to choose. In practice, except for holidays falling on a Sunday, the regional governments can choose up to three holidays per year; or they can choose fewer to allow for more options at the local level.\n\nSince 2010, Ceuta and Melilla, both autonomous cities of Spain, have declared the Muslim holiday of Eid al-Adha or Feast of the Sacrifice, as an official public holiday. It was the first time a non-Christian religious festival has been officially celebrated in Spain since the Reconquista."
     },
     {
       "id": "12-06-0-7f88f98a",
