@@ -1,17 +1,18 @@
 {
   "date": "12-07",
   "display_date": "December 7",
-  "last_updated": "2026-12-02T09:04:58Z",
+  "last_updated": "2026-12-06T05:38:32Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,93 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-07-40019d7d",
-      "fact": "On December 7, 1904: Comparative fuel trials begin between warships HMS Spiteful and HMS Peterel: Spiteful was the first warship powered solely by fuel oil, and the trials led to the obsolescence of coal in ships of the Royal Navy.",
+      "id": "dyk-12-07-ef8bf6f0",
+      "fact": "...that AKB48 member Momoka Itō is also a Japanese traditional storytelling apprentice under the stage name Kokoko Harukaze II?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Het_Kanonschot_-_Canon_fired_%28Willem_van_de_Velde_II%2C_1707%29.jpg/330px-Het_Kanonschot_-_Canon_fired_%28Willem_van_de_Velde_II%2C_1707%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%E4%BC%8A%E8%97%A4%E7%99%BE%E8%8A%B1_cropped_from_Momoka_Ito_%40Japan_Expo_Thailand_2026.jpg/330px-%E4%BC%8A%E8%97%A4%E7%99%BE%E8%8A%B1_cropped_from_Momoka_Ito_%40Japan_Expo_Thailand_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Willem van de Velde the Younger",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Het_Kanonschot_-_Canon_fired_(Willem_van_de_Velde_II,_1707).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Warship",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-07-5db4efac",
-      "fact": "On December 7, 1842: First concert of the New York Philharmonic, founded by Ureli Corelli Hill.",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/New_York_Philharmonic_at_Avery_Fisher_Hall_%287230083424%29_%28cropped%29.jpg/330px-New_York_Philharmonic_at_Avery_Fisher_Hall_%287230083424%29_%28cropped%29.jpg",
-      "image_credit": {
-        "author": "Jun Seita from Palo Alto, CA, U.S.",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:New_York_Philharmonic_at_Avery_Fisher_Hall_(7230083424)_(cropped).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/New_York_Philharmonic",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-07-442fc811",
-      "fact": "On December 7, 1787: Delaware becomes the first state to ratify the United States Constitution.",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Flag_of_Delaware.svg/330px-Flag_of_Delaware.svg.png",
-      "image_credit": {
-        "author": "xrmap flag collection",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Delaware.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Delaware",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-07-ddc272d0",
-      "fact": "December 7 is observed as National Pearl Harbor Remembrance Day (United States).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/We_here_highly_resolve_that_these_dead_shall_not_have_died_in_vain..._remember_Dec._7th%21.jpg/330px-We_here_highly_resolve_that_these_dead_shall_not_have_died_in_vain..._remember_Dec._7th%21.jpg",
-      "image_credit": {
-        "author": "Boston Public Library",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:We_here_highly_resolve_that_these_dead_shall_not_have_died_in_vain..._remember_Dec._7th!.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/National_Pearl_Harbor_Remembrance_Day",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-07-41442daa",
-      "fact": "On December 7, 2025: British racing driver Lando Norris wins the Formula One World Drivers' Championship in 2025 with McLaren.",
-      "tag": "Sports",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg/330px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg",
-      "image_credit": {
-        "author": "Original: Steffen Prößdorf; Derivative work: Mb2437",
+        "author": "Chanokchon",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_(cropped2).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:%E4%BC%8A%E8%97%A4%E7%99%BE%E8%8A%B1_cropped_from_Momoka_Ito_@Japan_Expo_Thailand_2026.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Lando_Norris",
+      "source_url": "https://en.wikipedia.org/wiki/Momoka_Itō",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-07-9227945b",
+      "fact": "...that The Warrior premiered at the Metropolitan Opera after being rejected by CBS Radio because their conductor disliked the music during rehearsals?",
+      "tag": "Culture",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/The_Warrior_(opera)",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-07-bc46f27f",
+      "fact": "...that Hilda Hellaby calmed down communist-inspired rioters in the soup kitchen that she ran for Chinese immigrants to Canada?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hilda_Hellaby.jpg/330px-Hilda_Hellaby.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Hilda_Hellaby.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Hilda_Hellaby",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-07-474c5c0e",
+      "fact": "...that Chester Marcol, a Green Bay Packers kicker, scored the winning touchdown in a 1980 NFL game after recovering his own blocked field goal?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Chester_Marcol_catches_deflected_field_goal_kick_at_Chester_Marcol_Game.jpg/330px-Chester_Marcol_catches_deflected_field_goal_kick_at_Chester_Marcol_Game.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Russ Kriwanek and John Robb",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Chester_Marcol_catches_deflected_field_goal_kick_at_Chester_Marcol_Game.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Chester_Marcol_Game",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-07-8fb5f4b3",
+      "fact": "...that Kiza Deen played a mother, sister, father and brother in the same play?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Kiza_Deen",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
