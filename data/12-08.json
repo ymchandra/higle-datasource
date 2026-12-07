@@ -1,17 +1,18 @@
 {
   "date": "12-08",
   "display_date": "December 8",
-  "last_updated": "2026-12-02T09:05:03Z",
+  "last_updated": "2026-12-07T05:59:09Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,93 +29,91 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-08-1dc2ce95",
-      "fact": "On December 8, 2019: First confirmed case of COVID-19 in China.",
+      "id": "dyk-12-08-3c42cb78",
+      "fact": "...that Justin Bieber's hair sold for over US$40,000 on eBay in 2011?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Fphar-11-00937-g001.jpg/330px-Fphar-11-00937-g001.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg/330px-P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Colin D. Funk, Craig Laferrière, and Ali Ardakani. Graphic by Ian Dennis - https://www.iandennisgraphics.com",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Fphar-11-00937-g001.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/COVID-19",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-08-d1fe177b",
-      "fact": "On December 8, 2013: Metallica performs a show in Antarctica, making them the first musical act to perform on all seven continents.",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Metallica_March_2024.jpg/330px-Metallica_March_2024.jpg",
-      "image_credit": {
-        "author": "Library of Congress Life",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Metallica_March_2024.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Metallica",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-08-e26c59eb",
-      "fact": "On December 8, 2010: With the second launch of the Falcon 9, and the first launch of the Dragon, SpaceX becomes the first private company to successfully launch, orbit and recover a spacecraft.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/COTS-1_Dragon_After_Return_from_Orbit_%28crop%29.jpg/330px-COTS-1_Dragon_After_Return_from_Orbit_%28crop%29.jpg",
-      "image_credit": {
-        "author": "SpaceX",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:COTS-1_Dragon_After_Return_from_Orbit_(crop).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/SpaceX_COTS_Demo_Flight_1",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-08-e719d9ac",
-      "fact": "On December 8, 1863: Between two and three thousand churchgoers die in the Church of the Company Fire, possibly the largest single building fire by number of victims in modern history.",
-      "tag": "Oddities",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Incendio_de_la_Compa%C3%B1%C3%ADa.jpg",
-      "image_credit": {
-        "author": "Unknown author",
+        "author": "Daniel Torok",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Incendio_de_la_Compa%C3%B1%C3%ADa.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_(cropped_2).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Iglesia_de_la_Compa%C3%B1%C3%ADa_Fire",
+      "source_url": "https://en.wikipedia.org/wiki/Justin_Bieber",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-08-69ec118a",
-      "fact": "December 8 is observed as Battle Day (Falkland Islands).",
+      "id": "dyk-12-08-5a33b990",
+      "fact": "...that Brooklyn's Fox Theatre screened films in conjunction with live shows featuring tap dancing, singing, and roller skating?",
       "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Battle_of_the_Falkland_Islands%2C_1914_%28retouched%29.jpg/330px-Battle_of_the_Falkland_Islands%2C_1914_%28retouched%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cinema_Treasures-Fox_Theatre-229484.jpg/330px-Cinema_Treasures-Fox_Theatre-229484.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "William Lionel Wyllie",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Falkland_Islands,_1914_(retouched).jpg"
+        "author": "Jayar1",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Cinema_Treasures-Fox_Theatre-229484.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Battle_of_the_Falkland_Islands",
+      "source_url": "https://en.wikipedia.org/wiki/Fox_Theatre_(Brooklyn)",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-08-845461ad",
+      "fact": "...that Madhubala's name inspired \"Mantoubala\", the 1959 hit song by Greek singer Stelios Kazantzidis?",
+      "tag": "Culture",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Madhubala_on_2008_stamp.jpg/330px-Madhubala_on_2008_stamp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "India Post, Government of India",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Madhubala_on_2008_stamp.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Madhubala",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-08-8ac49b9f",
+      "fact": "...that a reviewer called the Rollie Eggmaster's recipe book \"a dossier of culinary hate crimes\"?",
+      "tag": "Culture",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Rollie_EggMaster_Ready_to_Go_%28cropped%29.jpg/330px-Rollie_EggMaster_Ready_to_Go_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Adam Dachis",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Rollie_EggMaster_Ready_to_Go_(cropped).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Rollie_Eggmaster",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-08-928df38c",
+      "fact": "...that Ming Ming was sent back to China after she got into a fight with another giant panda, Bao Bao?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Ming_Ming_(giant_panda)",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -210,29 +209,6 @@
       ],
       "popularity": 97,
       "extract": "Coronavirus disease 2019 (COVID-19) is a contagious disease caused by the coronavirus SARS-CoV-2. Starting in January 2020, the disease spread worldwide, resulting in the COVID-19 pandemic. In March 2020, the World Health Organization declared COVID-19 a global health emergency; they declared the end of the emergency on 5 May 2023.\n\nThe symptoms of COVID‑19 can vary but often include fever, fatigue, cough, shortness of breath, loss of smell, and loss of taste. Symptoms may begin one to fourteen days after exposure to the virus. At least a third of people who are infected do not develop noticeable symptoms. Of those who develop symptoms noticeable enough to be classified as patients, most (81%) develop mild to moderate symptoms (up to mild pneumonia), while 14% develop severe symptoms (dyspnea, hypoxia, or more than 50% lung involvement on imaging), and 5% develop critical symptoms (respiratory failure, shock, or multiorgan dysfunction). Older people have a higher risk of developing severe symptoms and dying. Some people experience persistent symptoms (long COVID), for months or years after infection, including fatigue, cognitive issues and shortness of breath. Damage to organs has been observed in a subset.\n\nCOVID‑19 transmission occurs when infectious particles are breathed in or come into contact with the eyes, nose, or mouth."
-    },
-    {
-      "id": "12-08-2018-52d3239d",
-      "year": 2018,
-      "year_display": "2018",
-      "category": "deaths",
-      "title": "David Weatherall",
-      "summary": "David Weatherall, English physician, geneticist, and academic (born 1933)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Jeremy_Farrar_and_David_Weatherall_at_RILD_launch_%2814425802043%29.jpg/330px-Jeremy_Farrar_and_David_Weatherall_at_RILD_launch_%2814425802043%29.jpg",
-      "image_credit": {
-        "author": "University of Exeter from United Kingdom",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Jeremy_Farrar_and_David_Weatherall_at_RILD_launch_(14425802043).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/David_Weatherall",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 15,
-      "extract": "Sir David John Weatherall (9 March 1933 – 8 December 2018) was a British physician and researcher in molecular genetics, haematology, pathology and clinical medicine."
     },
     {
       "id": "12-08-2016-14f6fa3d",
@@ -541,8 +517,8 @@
       "year": 1991,
       "year_display": "1991",
       "category": "events",
-      "title": "Belarusian, Russian and Ukrainian leaders signed the Belovezha Accords (signing ceremony at…",
-      "summary": "Belarusian, Russian and Ukrainian leaders signed the Belovezha Accords (signing ceremony at Viskuli Government House pictured), agreeing to dissolve the Soviet Union and establish the Commonwealth of Independent States.",
+      "title": "Belarusian, Russian and Ukrainian leaders signed the Belovezha Accords (signing pictured)…",
+      "summary": "Belarusian, Russian and Ukrainian leaders signed the Belovezha Accords (signing pictured), agreeing to dissolve the Soviet Union and establish the Commonwealth of Independent States.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/RIAN_archive_848095_Signing_the_Agreement_to_eliminate_the_USSR_and_establish_the_Commonwealth_of_Independent_States.jpg/330px-RIAN_archive_848095_Signing_the_Agreement_to_eliminate_the_USSR_and_establish_the_Commonwealth_of_Independent_States.jpg",
       "image_credit": {
         "author": "U. Ivanov / Ю. Иванов",
@@ -551,35 +527,13 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:RIAN_archive_848095_Signing_the_Agreement_to_eliminate_the_USSR_and_establish_the_Commonwealth_of_Independent_States.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Belovezha_Accords",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 68,
-      "extract": "The Agreement on the creation of the Commonwealth of Independent States (officially), or unofficially the Minsk Agreement and best known as the Belovezha Accords, is the agreement declaring that the Soviet Union (USSR) had effectively ceased to exist and establishing the Commonwealth of Independent States (CIS) in its place as an organization created by the same Union Republics."
-    },
-    {
-      "id": "12-08-1991-380b4b13",
-      "year": 1991,
-      "year_display": "1991",
-      "category": "events",
-      "title": "The leaders of Russia, Belarus and Ukraine sign an agreement dissolving the Soviet Union and…",
-      "summary": "The leaders of Russia, Belarus and Ukraine sign an agreement dissolving the Soviet Union and establishing the Commonwealth of Independent States.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flag_of_Belarus.svg/330px-Flag_of_Belarus.svg.png",
-      "image_credit": {
-        "author": "Nikolai Gusev",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Belarus",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
       ],
-      "popularity": 99,
-      "extract": "Belarus, officially the Republic of Belarus, is a landlocked country in Eastern Europe. It is bordered by Russia to the east and northeast, Ukraine to the south, Poland to the west, and Lithuania and Latvia to the northwest. Belarus spans an area of 207,600 square kilometres (80,200 sq mi) with a population of 9.1 million. The country has a hemiboreal climate and is administratively divided into six regions. Minsk is the capital and largest city; it is administered separately as a city with special status.\n\nFor most of the medieval period, the lands of modern-day Belarus were ruled by independent city-states such as the Principality of Polotsk. By the 14th century these lands had come fully under the Grand Duchy of Lithuania and subsequently the Polish–Lithuanian Commonwealth; this period lasted for 500 years until the 1792–1795 partitions of Poland-Lithuania placed Belarus within the Russian Empire for the first time. In the aftermath of the Russian Revolution in 1917, different states arose competing for legitimacy amid the Civil War, ultimately ending in the rise of the Byelorussian SSR, which became a founding constituent republic of the Soviet Union in 1922.\n\nAfter the Polish-Soviet War (1918–1921), Belarus lost almost half of its territory to Poland."
+      "popularity": 68,
+      "extract": "The Agreement on the creation of the Commonwealth of Independent States (officially), or unofficially the Minsk Agreement and best known as the Belovezha Accords, is the agreement declaring that the Soviet Union (USSR) had effectively ceased to exist and establishing the Commonwealth of Independent States (CIS) in its place as an organization created by the same Union Republics."
     },
     {
       "id": "12-08-1988-9bf0bccf",
@@ -875,22 +829,22 @@
       "year": 1963,
       "year_display": "1963",
       "category": "events",
-      "title": "After being struck by lightning while in a holding pattern, Pan Am Flight 214 crashed near Elkton…",
-      "summary": "After being struck by lightning while in a holding pattern, Pan Am Flight 214 crashed near Elkton, Maryland, U.S., killing all 81 people on board.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/HoldDirectEntry.svg/330px-HoldDirectEntry.svg.png",
+      "title": "Pan Am Flight 214 was struck by lightning while in a holding pattern and crashed near Elkton…",
+      "summary": "Pan Am Flight 214 was struck by lightning while in a holding pattern and crashed near Elkton, Maryland, U.S. killing all 81 people on board.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Pan_am_214_crash_scene_1.jpg/330px-Pan_am_214_crash_scene_1.jpg",
       "image_credit": {
-        "author": "Feòrag NicBhrìde",
+        "author": "Sunpapers Photo-Garrett",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:HoldDirectEntry.svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Pan_am_214_crash_scene_1.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Holding_(aeronautics)",
-      "is_featured": true,
+      "source_url": "https://en.wikipedia.org/wiki/Pan_Am_Flight_214",
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
       ],
-      "popularity": 41,
+      "popularity": 54,
       "extract": "In aviation, holding (or flying a hold) is a maneuver designed to delay an aircraft already in flight while keeping it within a specified airspace; i.e. \"going in circles.\""
     },
     {
@@ -1048,6 +1002,29 @@
       ],
       "popularity": 38,
       "extract": "Khaw Boon Wan (born 8 December 1952) is a Singaporean former politician who served as Minister for Transport between 2015 and 2020, Minister for National Development between 2011 and 2015, and Minister for Health between 2003 and 2011. A member of the governing People's Action Party (PAP), he was the Member of Parliament (MP) for the Moulmein division of Tanjong Pagar Group Representation Constituency (GRC) between 2001 and 2006, and the Sembawang division of Sembawang GRC between 2006 and 2020.\n\nIn 2021, Khaw was appointed the chairperson of SPH Media Trust, a not-for-profit media entity set up by Singapore Press Holdings (SPH) after it underwent a restructuring of its media operations that year.\n\nDuring his political career, Khaw received the moniker \"Mr. Fix-it\", being noted for his appointment to ministerial portfolios related to wedge issues, such as housing and transport."
+    },
+    {
+      "id": "12-08-1952-b2f6ecf7",
+      "year": 1952,
+      "year_display": "1952",
+      "category": "deaths",
+      "title": "Charles Lightoller",
+      "summary": "Charles Lightoller, English sailor, second officer of RMS Titanic (born 1874)",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/CharlesHLightoller.jpg/330px-CharlesHLightoller.jpg",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:CharlesHLightoller.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Charles_Lightoller",
+      "is_featured": false,
+      "providers": [
+        "wikimedia",
+        "muffinlabs"
+      ],
+      "popularity": 75,
+      "extract": "Commander Charles Herbert Lightoller (30 March 1874 – 8 December 1952) was a British merchant mariner and naval officer who was the second officer on board the ocean liner RMS Titanic during its ill-fated maiden voyage, and was the most senior crewmember to survive the disaster.\n\nDuring the sinking, and as one of the officers in charge of loading passengers into lifeboats on the port side, Lightoller strictly enforced the \"women and children only\" protocol, allowing only female passengers and children onto boats and turning away male passengers and female crewmembers. Lightoller went down with the ship and survived the night balancing on Collapsible B with several others before attracting the attention of nearby lifeboats with his whistle.\n\nLightoller served as a commanding officer in the Royal Navy during World War I and he was twice decorated for gallantry. During World War II, in retirement, he voluntarily provided his personal yacht, the Sundowner, and sailed her as one of the \"little ships\" in the Dunkirk evacuation."
     },
     {
       "id": "12-08-1951-4c6875c3",
@@ -1600,6 +1577,28 @@
       "extract": "William Henry Vanderbilt (May 8, 1821 – December 8, 1885) was an American businessman and railroad magnate. Known as \"Billy\", he was the eldest son of Commodore Cornelius Vanderbilt, an heir to his fortune and a prominent member of the Vanderbilt family. Vanderbilt became the richest American after he took over his father's fortune in 1877 until his own death in 1885, passing on a substantial part of the fortune to his wife and children, particularly to his sons Cornelius II and William. He inherited nearly $100 million from his father. The fortune had doubled when he died fewer than nine years later."
     },
     {
+      "id": "12-08-1880-bab833a8",
+      "year": 1880,
+      "year_display": "1880",
+      "category": "events",
+      "title": "At an assembly of 10,000 Boers, Paul Kruger announced the fulfilment of the decision to restore…",
+      "summary": "At an assembly of 10,000 Boers, Paul Kruger announced the fulfilment of the decision to restore the government and volksraad of the South African Republic.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Boerfamily1886.jpg/330px-Boerfamily1886.jpg",
+      "image_credit": {
+        "author": "Joseph Rauscher",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Boerfamily1886.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Boers",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 84,
+      "extract": "Boers (BOORZ; Afrikaans: Boere) are the descendants of the proto Afrikaans-speaking Free Burghers of the eastern Cape frontier in Southern Africa during the 17th, 18th, and 19th centuries. From 1652 to 1795, the Dutch East India Company controlled the Dutch Cape Colony, which the United Kingdom incorporated into the British Empire in 1806. The name of the group is derived from Trekbœr then later \"boer\", which means \"farmer\" in Dutch and Afrikaans.\n\nIn addition, the term Boeren also applied to those who left the Cape Colony during the 19th century to colonise the Orange Free State, and the Transvaal (together known as the Boer Republics), and to a lesser extent Natal. They emigrated from the Cape to live beyond the reach of the British colonial administration, with their reasons for doing so primarily being the new Anglophone common law system being introduced into the Cape and the British abolition of slavery in 1833.\n\nThe term Afrikaners or Afrikaans people is generally used in modern-day South Africa for the white Afrikaans-speaking population of South Africa (the largest group of White South Africans) encompassing the descendants of both the Boers, and the Cape Dutch who did not embark on the Great Trek."
+    },
+    {
       "id": "12-08-1864-e6921471",
       "year": 1864,
       "year_display": "1864",
@@ -2041,7 +2040,7 @@
       "year": 1504,
       "year_display": "1504",
       "category": "events",
-      "title": "Ahmad ibn Abi Jum'ah wrote his Oran fatwa, arguing for the relaxation of Islamic law for forcibly…",
+      "title": "Ahmad ibn Abi Jum'ah wrote the Oran fatwa, arguing for the relaxation of Islamic law for forcibly…",
       "summary": "Ahmad ibn Abi Jum'ah writes his Oran fatwa, arguing for the relaxation of Islamic law requirements for the forcibly converted Muslims in Spain.",
       "image_url": null,
       "image_credit": null,
@@ -2296,12 +2295,12 @@
       "category": "holidays",
       "title": "Liberation Day (Syria)",
       "summary": "Liberation Day (Syria)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Syrians_celebrate_the_fall_of_Assad_at_the_Umayyad_mosque%2C_14_December_2024.jpg/330px-Syrians_celebrate_the_fall_of_Assad_at_the_Umayyad_mosque%2C_14_December_2024.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A.jpg/330px-%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A.jpg",
       "image_credit": {
-        "author": "Voice of America",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Syrians_celebrate_the_fall_of_Assad_at_the_Umayyad_mosque,_14_December_2024.jpg"
+        "author": "Freesyriaa",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Liberation_Day_(Syria)",
       "is_featured": false,
