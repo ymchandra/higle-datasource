@@ -1,17 +1,18 @@
 {
   "date": "12-09",
   "display_date": "December 9",
-  "last_updated": "2026-12-02T09:05:07Z",
+  "last_updated": "2026-12-08T01:11:12Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,87 +29,91 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-09-e24a3761",
-      "fact": "On December 9, 1960: The first episode of Coronation Street, the world's longest-running television soap opera, is broadcast in the United Kingdom.",
+      "id": "dyk-12-09-f557d524",
+      "fact": "...that Saint Casimir is depicted with three hands in the oldest known painting of him?",
+      "tag": "Culture",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%C5%A0ventasis_Kazimieras%2C_1520.jpg/330px-%C5%A0ventasis_Kazimieras%2C_1520.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:%C5%A0ventasis_Kazimieras,_1520.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Three-Handed_Saint_Casimir",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-09-18c28493",
+      "fact": "...that Ashley James was once the spokesperson for a campaign estimating the lifetime cost of menstruation at £20,359?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ashley_James_at_BAFTAs_2026_02_%28cropped%29.jpg/330px-Ashley_James_at_BAFTAs_2026_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "JaceMerlyn",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ashley_James_at_BAFTAs_2026_02_(cropped).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Ashley_James_(broadcaster)",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-09-2a5f2cc7",
+      "fact": "...that a general store owned by Solomon S. Fleming was robbed twice by Confederate soldiers in 1863?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Solomon_Stevenson_Fleming.jpg/330px-Solomon_Stevenson_Fleming.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Franklin Marion Brand",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Solomon_Stevenson_Fleming.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Solomon_S._Fleming",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-09-b404c53a",
+      "fact": "...that brookies were presented on Shark Tank?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Homemade_brookie_with_no_crumbs.jpg/330px-Homemade_brookie_with_no_crumbs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Anitalillie",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Homemade_brookie_with_no_crumbs.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Brookie_(food)",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-09-c9142cc1",
+      "fact": "...that Anthony Marlowe was a boxer before becoming an operatic tenor and film actor?",
       "tag": "Culture",
       "image_url": null,
-      "source_url": "https://en.wikipedia.org/wiki/Coronation_Street",
+      "source_url": "https://en.wikipedia.org/wiki/Anthony_Marlowe_(tenor)",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-09-313dd7b1",
-      "fact": "On December 9, 1987: Israeli–Palestinian conflict: The First Intifada begins in the Gaza Strip and West Bank.",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Occupied_Palestinian_Territories.jpg/330px-Occupied_Palestinian_Territories.jpg",
-      "image_credit": {
-        "author": "Wickey-nl",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Occupied_Palestinian_Territories.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Israeli%E2%80%93Palestinian_conflict",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-09-2be80029",
-      "fact": "On December 9, 1979: The eradication of the smallpox virus is certified, making smallpox the first of only two diseases that have been driven to extinction (with rinderpest in 2011 being the other).",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Child_with_Smallpox_Bangladesh.jpg/330px-Child_with_Smallpox_Bangladesh.jpg",
-      "image_credit": {
-        "author": "Photo Credit: Content Providers(s): CDC/James Hicks",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Child_with_Smallpox_Bangladesh.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Smallpox",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-09-8557b363",
-      "fact": "December 9 is observed as Armed Forces Day (Peru).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ilham_Aliyev_attended_the_parade_10.jpg/330px-Ilham_Aliyev_attended_the_parade_10.jpg",
-      "image_credit": {
-        "author": "Presidential Press and Information Office",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_attended_the_parade_10.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Armed_Forces_Day",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-09-77dfdd56",
-      "fact": "On December 9, 2006: Space Shuttle program: Space Shuttle Discovery is launched on STS-116 carrying the P5 truss segment of the International Space Station.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Shuttle_Patch.svg/330px-Shuttle_Patch.svg.png",
-      "image_credit": {
-        "author": "Original: NASA Vector: Murraybuckley",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Shuttle_Patch.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Space_Shuttle_program",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -211,7 +216,7 @@
       "year_display": "2016",
       "category": "events",
       "title": "Park Geun-hye (pictured), the president of South Korea, was impeached, marking the culmination of…",
-      "summary": "Park Geun-hye (pictured), the president of South Korea, was impeached, marking the culmination of the country's political scandal.",
+      "summary": "Park Geun-hye (pictured), the president of South Korea, was impeached, marking the culmination of a political scandal in the country.",
       "image_url": null,
       "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/Park_Geun-hye",
@@ -404,12 +409,12 @@
       "category": "deaths",
       "title": "James Moody",
       "summary": "James Moody, American saxophonist, flute player, and composer (born 1925)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/JamesMoody.jpg/330px-JamesMoody.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/James_Moody%2C_1963_%28cropped%29.jpg/330px-James_Moody%2C_1963_%28cropped%29.jpg",
       "image_credit": {
-        "author": "Jaime Olmo from Barceloneta, Puerto Rico",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:JamesMoody.jpg"
+        "author": "Salem State Archives",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:James_Moody,_1963_(cropped).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/James_Moody_(saxophonist)",
       "is_featured": false,
@@ -465,29 +470,6 @@
       ],
       "popularity": 74,
       "extract": "The Space Shuttle program was the fourth human spaceflight program carried out by the U.S. National Aeronautics and Space Administration (NASA), which accomplished routine transportation for Earth-to-orbit crew and cargo from 1981 to 2011. Its official program name was carried over from the 1969 plan for the Space Transportation System (STS) of reusable spacecraft. Only the shuttle and supporting rockets were funded for development; a proposed nuclear lunar shuttle in the plan was canceled in 1972. It flew 135 missions and carried 355 astronauts from 16 countries, many on multiple trips.\n\nThe Space Shuttle, composed of an orbiter launched with two reusable solid rocket boosters and a disposable external fuel tank, carried up to eight astronauts and up to 50,000 lb (23,000 kg) of payload into low Earth orbit (LEO). When its mission was complete, the orbiter would reenter the Earth's atmosphere and land like a glider at either the Kennedy Space Center or Edwards Air Force Base.\n\nThe Shuttle is the only winged crewed spacecraft to have achieved orbit and landing, and the first reusable crewed space vehicle that made multiple flights into orbit. Its missions involved carrying large payloads to various orbits including the International Space Station (ISS), providing crew rotation for the space station, and performing service missions on the Hubble Space Telescope."
-    },
-    {
-      "id": "12-09-2003-8926fbb0",
-      "year": 2003,
-      "year_display": "2003",
-      "category": "events",
-      "title": "A blast in the center of Moscow kills six people and wounds several more",
-      "summary": "A blast in the center of Moscow kills six people and wounds several more.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Moscow_Hotel_National_S01.jpg/330px-Moscow_Hotel_National_S01.jpg",
-      "image_credit": {
-        "author": "Ludvig14",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Moscow_Hotel_National_S01.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/2003_Mokhovaya_Street_bombing",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 8,
-      "extract": "The 2003 Mokhovaya Street bombing was the 9 December 2003 suicide bombing on Mokhovaya Street in Moscow.\n\nAccording to police, a female suicide bomber set off an explosive belt on a busy street close to the Moscow Kremlin, killing six people and injuring 14. Moscow's mayor Yuri Luzhkov reported speculation that the bomber had intended to target the nearby Moscow City Hall or State Duma instead. According to the investigation, the suicide bomber was identified as Khadishat (in other sources - Khedizhi) Mangerieva, a widow of a Chechen rebel commander of Kurchaloyevsky District, Ruslan Mangeriev, who was killed during the Second Chechen War."
     },
     {
       "id": "12-09-2003-75463e60",
@@ -1389,8 +1371,8 @@
       "year": 1917,
       "year_display": "1917",
       "category": "events",
-      "title": "World War I: Field Marshal Allenby captures Jerusalem from the Ottoman Empire",
-      "summary": "World War I: Field Marshal Allenby captures Jerusalem from the Ottoman Empire.",
+      "title": "World War I: Field Marshal Allenby captures Jerusalem from the Ottoman Empire, ending 401 years of…",
+      "summary": "World War I: Field Marshal Allenby captures Jerusalem from the Ottoman Empire, ending 401 years of Ottoman occupation.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Bataille_de_Verdun_1916.jpg/330px-Bataille_de_Verdun_1916.jpg",
       "image_credit": {
         "author": "Collection DocAnciens/docpix.fr",
@@ -1833,6 +1815,29 @@
       ],
       "popularity": 34,
       "extract": "Robert Baldwin (May 12, 1804 – December 9, 1858) was an Upper Canadian lawyer and politician who with his political partner Louis-Hippolyte Lafontaine of Lower Canada, led the first responsible government ministry in the Province of Canada. \"Responsible Government\" marked the province's democratic self-government, without a revolution, although not without violence. This achievement also included the introduction of municipal government, the introduction of a modern legal system, reforms to the jury system in Upper Canada, and the abolition of imprisonment for debt. Baldwin is also noted for feuding with the Orange Order and other fraternal societies. The Lafontaine-Baldwin government enacted the Rebellion Losses Bill to compensate Lower Canadians for damages suffered during the Lower Canada Rebellion of 1837–1838. The passage of the Bill outraged Anglo-Canadian Tories in Montreal, resulting in the burning of the Parliament Buildings in Montreal in 1849."
+    },
+    {
+      "id": "12-09-1856-1254815b",
+      "year": 1856,
+      "year_display": "1856",
+      "category": "events",
+      "title": "During the Anglo-Persian War, the Iranian city of Bushehr surrenders to occupying British forces",
+      "summary": "During the Anglo-Persian War, the Iranian city of Bushehr surrenders to occupying British forces.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Koosh-Ab_Battle_Persia_British_cavalry_charge.jpg/330px-Koosh-Ab_Battle_Persia_British_cavalry_charge.jpg",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Koosh-Ab_Battle_Persia_British_cavalry_charge.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Anglo-Persian_War",
+      "is_featured": false,
+      "providers": [
+        "wikimedia",
+        "muffinlabs"
+      ],
+      "popularity": 57,
+      "extract": "The Anglo-Persian War, also known as the Anglo-Iranian War (Persian: جنگ ایران و انگلستان, romanized: Jang-e Irân o Engelestan), was a war fought between the United Kingdom and Iran, which was ruled by the Qajar dynasty. In the war, the British opposed an attempt by Iran to press its claim on the city of Herat. Though Herat had been conquered by Iran in 1856, it had declared itself independent under its own rebellious emir and placed itself under the protection of the British in India and in alliance with the Emirate of Afghanistan. The British campaign was successfully conducted under the leadership of Major General Sir James Outram in two theatres: on the southern coast of Iran near Bushehr and in southern Mesopotamia. The war resulted in the Iranians withdrawing from Herat in 1857 and signing the treaty of Paris to surrender their claims on the city in return for the British withdrawing from southern Iran."
     },
     {
       "id": "12-09-1842-00bad889",
