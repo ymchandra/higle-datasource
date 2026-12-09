@@ -1,17 +1,18 @@
 {
   "date": "12-10",
   "display_date": "December 10",
-  "last_updated": "2026-12-02T09:05:10Z",
+  "last_updated": "2026-12-09T09:23:43Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,94 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-10-1ff1c308",
-      "fact": "On December 10, 1999: Helen Clark is sworn in as Prime Minister of New Zealand, the second woman to hold the post and the first following an election.",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Helen_Clark_official_photo_%28cropped%29.jpg/330px-Helen_Clark_official_photo_%28cropped%29.jpg",
+      "id": "dyk-12-10-b1e77d0f",
+      "fact": "...that 19th-century inventor Amanda Jones was also a poet, business leader, and Spiritualist?",
+      "tag": "Inventions",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Amanda_T_Jones_1870_Geary_history_cropped_infobox.png/330px-Amanda_T_Jones_1870_Geary_history_cropped_infobox.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Global Commission on Drug Policy",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Helen_Clark_official_photo_(cropped).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Helen_Clark",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-10-2741bd31",
-      "fact": "On December 10, 1909: Selma Lagerlöf becomes the first female writer to receive the Nobel Prize in Literature.",
-      "tag": "History Trivia",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Selma_Lagerl%C3%B6f.jpg",
-      "image_credit": {
-        "author": "https://www.nobelprize.org/nobel_prizes/literature/laureates/1909/lagerlof-facts.html",
+        "author": "Same as prior, cropped by me.",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Selma_Lagerl%C3%B6f.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Amanda_T_Jones_1870_Geary_history_cropped_infobox.png"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Selma_Lagerl%C3%B6f",
+      "source_url": "https://en.wikipedia.org/wiki/Amanda_Jones_(inventor)",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-10-3e806269",
-      "fact": "On December 10, 1901: On the fifth anniversary of the death of their founder, Swedish chemist and industrialist Alfred Nobel, the first Nobel Prizes were awarded in Stockholm.",
-      "tag": "Science",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Alfred_Nobel3.jpg/330px-Alfred_Nobel3.jpg",
-      "image_credit": {
-        "author": "Unknown authorUnknown author",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Alfred_Nobel3.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+      "id": "dyk-12-10-043e570e",
+      "fact": "...that the realmships in Final Fantasy XIV: Evercold are inspired by ships from Norse mythology?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Final_Fantasy_XIV:_Evercold",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-10-da757be9",
-      "fact": "On December 10, 2016: Two explosions outside a football stadium in Istanbul, Turkey, kill 38 people and injure 166 others.",
-      "tag": "Sports",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Vodafone_Arena.jpg/330px-Vodafone_Arena.jpg",
-      "image_credit": {
-        "author": "Maurice Flesier",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Vodafone_Arena.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/2016_Be%C5%9Fikta%C5%9F_bombings",
+      "id": "dyk-12-10-269b6bae",
+      "fact": "...that according to The Guardian, Why We Drive challenges the assumption of the AI era that \"most people desire ease, passivity, [and] 'frictionless' interactions with the world of objects\"?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Why_We_Drive",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-10-5e3200c6",
-      "fact": "On December 10, 1896: Alfred Jarry's Ubu Roi premieres in Paris. A riot breaks out at the end of the performance.",
+      "id": "dyk-12-10-dca3a176",
+      "fact": "...that Jonathan Powell played the world premiere of Kaikhosru Shapurji Sorabji's eight-hour composition for piano, Sequentia cyclica, in 2010?",
       "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Alfred_Jarry.jpg/330px-Alfred_Jarry.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Jonathanpowellpianist.jpg/330px-Jonathanpowellpianist.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Atelier Nadar",
+        "author": "Smerus",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Jonathanpowellpianist.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Jonathan_Powell_(musician)",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-10-97875c9d",
+      "fact": "...that Francesco Hayez made two versions of Meditation – one introspective, and one angry?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/La_Meditazione_-_Francesco_Hayez_%281851%29.jpg/330px-La_Meditazione_-_Francesco_Hayez_%281851%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Francesco Hayez",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Alfred_Jarry.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:La_Meditazione_-_Francesco_Hayez_(1851).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Alfred_Jarry",
+      "source_url": "https://en.wikipedia.org/wiki/Meditation_(Hayez)",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -1655,7 +1647,7 @@
       "year_display": "1901",
       "category": "events",
       "title": "On the fifth anniversary of the death of their founder, Swedish chemist and industrialist Alfred…",
-      "summary": "On the fifth anniversary of the death of their founder, Swedish chemist and industrialist Alfred Nobel, the first Nobel Prizes were awarded in Stockholm.",
+      "summary": "On the fifth anniversary of the death of their founder, Swedish chemist and industrialist Alfred Nobel (pictured), the first Nobel Prizes were awarded in Stockholm.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Alfred_Nobel3.jpg/330px-Alfred_Nobel3.jpg",
       "image_credit": {
         "author": "Unknown authorUnknown author",
@@ -1664,7 +1656,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Alfred_Nobel3.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Alfred_Nobel",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -2105,29 +2097,6 @@
       "extract": "The first edition of the Encyclopædia Britannica (1768–1771) was a work of reference published in three volumes in quarto. It was founded by Colin Macfarquhar and Andrew Bell, in Edinburgh, Scotland, and was initially sold unbound in installments over the course of three years. Almost all of the articles were compiled by William Smellie, while Macfarquhar handled printing and Bell the copperplates."
     },
     {
-      "id": "12-10-1736-b069b71a",
-      "year": 1736,
-      "year_display": "1736",
-      "category": "deaths",
-      "title": "António Manoel de Vilhena",
-      "summary": "António Manoel de Vilhena, Portuguese soldier and politician (born 1663)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Il-Belt._Palazz_tal-Gran_Mastru._Manoel_de_Vilhena.jpg/330px-Il-Belt._Palazz_tal-Gran_Mastru._Manoel_de_Vilhena.jpg",
-      "image_credit": {
-        "author": "Unidentified painter",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Il-Belt._Palazz_tal-Gran_Mastru._Manoel_de_Vilhena.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Manoel_de_Vilhena",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 41,
-      "extract": "António Manoel de Vilhena (28 May 1663 – 10 December 1736) was a Portuguese nobleman who was the 66th Prince and Grand Master of the Order of St. John of Jerusalem from 19 June 1722 to his death in 1736. Unlike a number of the other Grand Masters, he was benevolent and popular with the Maltese people. Vilhena is mostly remembered for the founding of Floriana, the construction of Fort Manoel and the Manoel Theatre, and the renovation of the city of Mdina."
-    },
-    {
       "id": "12-10-1684-6ea8e086",
       "year": 1684,
       "year_display": "1684",
@@ -2229,7 +2198,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Papal_States_(pre_1808).svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Papal_States",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -2320,6 +2289,28 @@
       ],
       "popularity": 52,
       "extract": "Eulalia of Mérida (Augusta Emerita in 292 - Augusta Emerita 10 December, 304) was a young Roman Christian martyred in Augusta Emerita, the capital of Lusitania (modern Mérida, Spain), during the Persecution of Christians under Diocletian. Other views place her death at the time of Trajan Decius (AD 249–51). There is debate whether Saint Eulalia of Barcelona, whose story is similar, is the same person. Up till the proclamation of James, son of Zebedee, Eulalia was invoked as the protector of Christian troops in the Reconquista and was patron of the territories of Spain during their formation."
+    },
+    {
+      "id": "12-10-0-e9cfc3c8",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Eustace White",
+      "summary": "Christian feast day: Eustace White",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Saint-polydore-plasden-and-companions.png",
+      "image_credit": {
+        "author": "Lesly Holliday",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Saint-polydore-plasden-and-companions.png"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Eustace_White",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 14,
+      "extract": "Eustace White (1559 - 1591) was a Catholic priest. Due to his service, he was put on trial in December 1591 and subsequently hanged, drawn and quartered at Tyburn on 10 December 1591, along with another priest and three laymen. He is one of the Forty Martyrs of England and Wales and was canonised by Pope Paul VI in 1970."
     },
     {
       "id": "12-10-0-f395b494",
