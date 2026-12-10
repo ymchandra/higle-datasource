@@ -1,17 +1,18 @@
 {
   "date": "12-11",
   "display_date": "December 11",
-  "last_updated": "2026-12-02T09:05:15Z",
+  "last_updated": "2026-12-10T02:19:26Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,92 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-11-2dd709f2",
-      "fact": "On December 11, 1913: More than two years after it was stolen from the Louvre, Leonardo da Vinci's painting Mona Lisa is recovered in Florence, Italy. The thief, Vincenzo Peruggia, is immediately arrested.",
-      "tag": "Mystery & Crime",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/330px-Louvre_Museum_Wikimedia_Commons.jpg",
+      "id": "dyk-12-11-896abe52",
+      "fact": "...that Filipino singer Colet survived a magnitude-7.2 earthquake as a child?",
+      "tag": "Nature",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Colet_Vergara_in_June_2025.jpg/330px-Colet_Vergara_in_June_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Benh LIEU SONG (Flickr)",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg"
+        "author": "Kyla Haines",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Colet_Vergara_in_June_2025.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Louvre",
+      "source_url": "https://en.wikipedia.org/wiki/Colet_(singer)",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-11-c3c6d6e9",
-      "fact": "On December 11, 2020: The Food and Drug Administration issues an Emergency Use Authorization on the Pfizer–BioNTech COVID-19 vaccine, the first COVID-19 vaccine to be approved by the agency.",
-      "tag": "Science",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Seal_of_the_U.S._Food_and_Drug_Administration.png/330px-Seal_of_the_U.S._Food_and_Drug_Administration.png",
-      "image_credit": {
-        "author": "United States Department of the Army",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_U.S._Food_and_Drug_Administration.png"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Food_and_Drug_Administration",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-11-887ac302",
-      "fact": "On December 11, 1901: Guglielmo Marconi transmits the first transatlantic radio signal from Poldhu, Cornwall, England to St. John's, Newfoundland.",
+      "id": "dyk-12-11-0e4f9b30",
+      "fact": "...that in 1957 the Florida Senate urged the board overseeing the Florida Park Service to lease part of Little Talbot Island State Park to a mining company?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Guglielmo_Marconi.jpg/330px-Guglielmo_Marconi.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Forida_Park_Service_logo.png/330px-Forida_Park_Service_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Pach Brothers",
+        "author": "Florida Department of Environmental Protection, Division of Recreation and Parks",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Forida_Park_Service_logo.png"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+      "source_url": "https://en.wikipedia.org/wiki/Florida_Park_Service",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-11-1b3dc697",
-      "fact": "December 11 is observed as National Tango Day (Argentina).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Orquesta_tipica_julio_de_caro.jpg/330px-Orquesta_tipica_julio_de_caro.jpg",
+      "id": "dyk-12-11-faf18df4",
+      "fact": "...that Habil Bey, an Ottoman Circassian who rescued Greeks during the Greek genocide, was buried in a Christian cemetery with a Muslim gravestone placed by those whom he saved?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Habil_Bey.png/330px-Habil_Bey.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
         "author": "Unknown authorUnknown author",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Orquesta_tipica_julio_de_caro.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Habil_Bey.png"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Julio_de_Caro",
+      "source_url": "https://en.wikipedia.org/wiki/Habil_Bey",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-11-c3de69c3",
-      "fact": "December 11 is observed as Pampanga Day (Pampanga province, Philippines).",
+      "id": "dyk-12-11-38166ee4",
+      "fact": "...that Lincoln in the Bardo, the first opera composed by a woman to be premiered by the Metropolitan Opera, opens with the chorus playing kazoos?",
       "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Crater_Lake_at_the_Mount_Pinatubo_Caldera_in_the_Philippines_%283%29.jpg/330px-Crater_Lake_at_the_Mount_Pinatubo_Caldera_in_the_Philippines_%283%29.jpg",
-      "image_credit": {
-        "author": "Lance Vanlewen",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Crater_Lake_at_the_Mount_Pinatubo_Caldera_in_the_Philippines_(3).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Pampanga",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Lincoln_in_the_Bardo_(opera)",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-11-4ae3c0e5",
+      "fact": "...that Olivier Nsengimana worked as a field veterinarian for gorillas?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Olivier_Nsengimana",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -123,8 +117,8 @@
       "year": 2020,
       "year_display": "2020",
       "category": "events",
-      "title": "The Food and Drug Administration issues an Emergency Use Authorization on the Pfizer–BioNTech…",
-      "summary": "The Food and Drug Administration issues an Emergency Use Authorization on the Pfizer–BioNTech COVID-19 vaccine, the first COVID-19 vaccine to be approved by the agency.",
+      "title": "The Food and Drug Administration issues an emergency use authorization on the Pfizer–BioNTech…",
+      "summary": "The Food and Drug Administration issues an emergency use authorization on the Pfizer–BioNTech COVID-19 vaccine, the first COVID-19 vaccine to be approved by the agency.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Seal_of_the_U.S._Food_and_Drug_Administration.png/330px-Seal_of_the_U.S._Food_and_Drug_Administration.png",
       "image_credit": {
         "author": "United States Department of the Army",
@@ -1877,8 +1871,8 @@
       "year": 1789,
       "year_display": "1789",
       "category": "events",
-      "title": "The University of North Carolina at Chapel Hill (structure pictured), one of the oldest public…",
-      "summary": "The University of North Carolina at Chapel Hill (structure pictured), one of the oldest public universities in the United States and the only one to award degrees in the 18th century, was chartered.",
+      "title": "The University of North Carolina at Chapel Hill, one of the oldest public universities in the…",
+      "summary": "The University of North Carolina at Chapel Hill, one of the oldest public universities in the United States and the only one to award degrees in the 18th century, was chartered.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/University_of_North_Carolina_at_Chapel_Hill_seal.svg/330px-University_of_North_Carolina_at_Chapel_Hill_seal.svg.png",
       "image_credit": {
         "author": "University of North Carolina Chapel Hill",
@@ -2221,21 +2215,21 @@
       "year": 0,
       "year_display": "",
       "category": "holidays",
-      "title": "Christian feast day: Cian",
+      "title": "Christian feast day: Blessed Arthur Bell",
       "summary": "Christian feast day: December 11 (Eastern Orthodox liturgics)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Llanberis_Eglwys_Sant_Padarn_-_Church_of_St_Padarn%2C_Llanberis%2C_Gwynedd%2C_Wales_16.jpg/330px-Llanberis_Eglwys_Sant_Padarn_-_Church_of_St_Padarn%2C_Llanberis%2C_Gwynedd%2C_Wales_16.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg/330px-Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg",
       "image_credit": {
-        "author": "Llywelyn2000",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Llanberis_Eglwys_Sant_Padarn_-_Church_of_St_Padarn,_Llanberis,_Gwynedd,_Wales_16.jpg"
+        "author": "Anefo",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Paus_Johannes_Paulus_I_(Bestanddeelnr_929-9074)_(cropped).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Saint_Peris",
+      "source_url": "https://en.wikipedia.org/wiki/Beatification",
       "is_featured": false,
       "providers": [
         "wikimedia"
       ],
-      "popularity": 5,
+      "popularity": 88,
       "extract": "Saint Peris was a little-known Welsh saint of the early Christian period, possibly 6th century.\n\nHe is referred to in the Bonedd y Saint as a 'Cardinal of Rome'. However, he may have been one of the many children of Helig ap Glannog of Tyno Helig. He is believed to have retired to the solitude of Nant Peris in North Wales, and the church in the village is dedicated to him.\n\nFfynnon Peris (or Ffynnon y Sant) is a well in Nant Peris named after the saint, who according to tradition, kept two fish there and drank from it daily. The nearby village of Llanberis is also named after Peris, as is Llyn Peris, a lake between Nant Peris and Llanberis."
     },
     {
