@@ -1,17 +1,18 @@
 {
   "date": "12-12",
   "display_date": "December 12",
-  "last_updated": "2026-12-02T09:05:20Z",
+  "last_updated": "2026-12-11T05:13:39Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,84 +29,79 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-12-5554a409",
-      "fact": "On December 12, 1964: Jomo Kenyatta became the first president of the Republic of Kenya.",
+      "id": "dyk-12-12-97a965ee",
+      "fact": "...that after Marco Romano and Monica Duca Widmer tied at 23,979 votes in a National Council election, they each won a draw?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Jomo_Kenyatta_%28cropped%29_in_June_15th%2C_1966.jpg/330px-Jomo_Kenyatta_%28cropped%29_in_June_15th%2C_1966.jpg",
-      "image_credit": {
-        "author": "Pridan Moshe",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Jomo_Kenyatta_(cropped)_in_June_15th,_1966.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-12-d16c051d",
-      "fact": "On December 12, 1901: Guglielmo Marconi receives the first transatlantic radio signal (the letter \"S\" [•••] in Morse Code), at Signal Hill in St John's, Newfoundland.",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Guglielmo_Marconi.jpg/330px-Guglielmo_Marconi.jpg",
-      "image_credit": {
-        "author": "Pach Brothers",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-12-af0990ef",
-      "fact": "December 12 is observed as Day of Neutrality (Turkmenistan).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Ashgabat_Arch_of_Neutrality.jpg/330px-Ashgabat_Arch_of_Neutrality.jpg",
-      "image_credit": {
-        "author": "Bayram A",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ashgabat_Arch_of_Neutrality.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Day_of_Neutrality",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-12-231f0085",
-      "fact": "On December 12, 1936: Republic of China leader Chiang Kai-shek was kidnapped by Marshal Chang Hsueh-liang, a former warlord of Manchuria.",
-      "tag": "Mystery & Crime",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/330px-Flag_of_the_Republic_of_China.svg.png",
-      "image_credit": {
-        "author": "Sun Yat-sen",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-12-ed7a42e8",
-      "fact": "December 12 is observed as Constitution Day (Russia).",
-      "tag": "Culture",
       "image_url": null,
-      "source_url": "https://en.wikipedia.org/wiki/Constitution_Day",
+      "source_url": "https://en.wikipedia.org/wiki/Marco_Romano_(politician)",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-12-04b4620e",
+      "fact": "...that several nuclear startups are suing the US Nuclear Regulatory Commission, alleging their reactors are too safe for the agency to regulate?",
+      "tag": "History Trivia",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Texas-eastern.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_credit": {
+        "author": "Federal government of the United States",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Texas-eastern.gif"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Texas_v._NRC",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-12-42b24f47",
+      "fact": "...that more than half of the attendees walked out of the first meeting of the Malay National Union of Sarawak due to opposition from traditional leaders?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Malay_National_Union_of_Sarawak",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-12-c14a8448",
+      "fact": "...that the owners of the Stahl House had to add a swimming pool to get a loan for the house?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Case_Study_House_No._22.JPG/330px-Case_Study_House_No._22.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Ovs at English Wikipedia",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Case_Study_House_No._22.JPG"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Stahl_House",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-12-96d11133",
+      "fact": "...that the dark magic mushroom produces both hallucinogenic and poisonous compounds?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Galerina_indica",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -133,46 +129,23 @@
       "year": 2021,
       "year_display": "2021",
       "category": "events",
-      "title": "At the season-ending Abu Dhabi Grand Prix, Max Verstappen overtook Lewis Hamilton on the final lap…",
+      "title": "Dutch Formula One racing driver Max Verstappen wins the controversial 2021 Abu Dhabi Grand Prix…",
       "summary": "Dutch Formula One racing driver Max Verstappen wins the controversial 2021 Abu Dhabi Grand Prix, beating seven-time World Champion Lewis Hamilton to become the first Formula One World Champion to come from the Netherlands.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yas_Marina_Circuit.png/330px-Yas_Marina_Circuit.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2010_Malaysian_GP_opening_lap.jpg/330px-2010_Malaysian_GP_opening_lap.jpg",
       "image_credit": {
-        "author": "Anthony Alessio Tralongo",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit.png"
+        "author": "Morio",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:2010_Malaysian_GP_opening_lap.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/2021_Abu_Dhabi_Grand_Prix",
-      "is_featured": true,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 72,
-      "extract": "The 2021 Abu Dhabi Grand Prix was a Formula One motor race held on 12 December 2021 at the Yas Marina Circuit in Abu Dhabi, United Arab Emirates and the 13th edition of the Abu Dhabi Grand Prix. Contested over 58 laps, it was the twenty-second and final round of the 2021 Formula One World Championship. The race decided both the Drivers' and Constructors' championships; Max Verstappen of the Red Bull Racing team and Lewis Hamilton of the Mercedes-AMG Petronas team both entered the race on 369.5 points, with Verstappen clinching his maiden Drivers' title while Mercedes-AMG Petronas won a record-breaking eighth consecutive Constructors' championship.\n\nHamilton had led most of the race and appeared on course to win his eighth title. Verstappen overtook Hamilton on the final lap after a controversial safety car restart in the last moments of the race. The ensuing dispute stemmed from race director Michael Masi's handling of the safety car, which was seen by some as inconsistent with usual race procedures and sparked a wide debate on whether it was influenced by the closeness of the championship battle and the spectacle, as well as the human element of the decisions. Mercedes immediately protested the race result, which the stewards heard and dismissed. Mercedes had the option to appeal the outcome to the FIA International Court of Appeal, but did not do so."
-    },
-    {
-      "id": "12-12-2021-80091ebd",
-      "year": 2021,
-      "year_display": "2021",
-      "category": "deaths",
-      "title": "Bernie Fowler",
-      "summary": "Bernie Fowler, American politician and environmental advocate (born 1924)",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bernie_Fowler.jpg",
-      "image_credit": {
-        "author": "Doug Gansler",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Bernie_Fowler.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Bernie_Fowler",
+      "source_url": "https://en.wikipedia.org/wiki/Formula_One",
       "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
       ],
-      "popularity": 3,
-      "extract": "Clyde Bernard Fowler (March 30, 1924 – December 12, 2021) was an American politician from Maryland. He was a Calvert County Commissioner from 1970 to 1982, and served in the Maryland Senate between 1983 and 1994. Fowler is best known for his advocacy for the cleanup of the Patuxent River, the largest river to be found entirely within the State of Maryland."
+      "popularity": 98,
+      "extract": "The 2021 Abu Dhabi Grand Prix was a Formula One motor race held on 12 December 2021 at the Yas Marina Circuit in Abu Dhabi, United Arab Emirates and the 13th edition of the Abu Dhabi Grand Prix. Contested over 58 laps, it was the twenty-second and final round of the 2021 Formula One World Championship. The race decided both the Drivers' and Constructors' championships; Max Verstappen of the Red Bull Racing team and Lewis Hamilton of the Mercedes-AMG Petronas team both entered the race on 369.5 points, with Verstappen clinching his maiden Drivers' title while Mercedes-AMG Petronas won a record-breaking eighth consecutive Constructors' championship.\n\nHamilton had led most of the race and appeared on course to win his eighth title. Verstappen overtook Hamilton on the final lap after a controversial safety car restart in the last moments of the race. The ensuing dispute stemmed from race director Michael Masi's handling of the safety car, which was seen by some as inconsistent with usual race procedures and sparked a wide debate on whether it was influenced by the closeness of the championship battle and the spectacle, as well as the human element of the decisions. Mercedes immediately protested the race result, which the stewards heard and dismissed. Mercedes had the option to appeal the outcome to the FIA International Court of Appeal, but did not do so."
     },
     {
       "id": "12-12-2021-ebcfc871",
@@ -441,29 +414,6 @@
       "extract": "Thomas Dobbie Thomson Walkinshaw (14 August 1946 – 12 December 2010) was a British racing car driver from Scotland and the founder of the racing team Tom Walkinshaw Racing (TWR). He was also involved in professional rugby union, as owner of Gloucester Rugby, and chairman of the team owners organisation for the Aviva Premiership."
     },
     {
-      "id": "12-12-2007-33b784fd",
-      "year": 2007,
-      "year_display": "2007",
-      "category": "deaths",
-      "title": "Ike Turner",
-      "summary": "Ike Turner, American singer-songwriter, guitarist, and producer (born 1931)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ike_Turner_1971.jpg/330px-Ike_Turner_1971.jpg",
-      "image_credit": {
-        "author": "Rob Mieremet / Adam Cuerden",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ike_Turner_1971.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Ike_Turner",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 88,
-      "extract": "Izear Luster \"Ike\" Turner Jr. (November 5, 1931 – December 12, 2007) was an American musician, bandleader, songwriter, record producer, and talent scout. An early pioneer of 1950s rock and roll, he is best known for his work in the 1960s and 1970s with his ex-wife Tina Turner as the leader of the Ike & Tina Turner Revue.\n\nA native of Clarksdale, Mississippi, Turner began playing piano in childhood and formed the Kings of Rhythm as a teenager. His first recording, \"Rocket 88\", credited to Jackie Brenston and his Delta Cats, is widely regarded as a contender for the first rock and roll song. During the 1950s, Turner taught himself to play guitar and worked as a talent scout and producer for Sun Records and Modern Records, playing a key role in the early careers of several blues musicians, including B.B. King, Howlin' Wolf, and Bobby Bland. In 1954, he relocated to East St. Louis, where the Kings of Rhythm became one of the leading acts in the Greater St. Louis area. In 1960, Turner formed the Ike & Tina Turner Revue, which went on to achieve major success as a soul and rock crossover act during the decade.\n\nTurner's cocaine addiction, along with allegations of domestic violence described by Tina Turner in her 1986 autobiography I, Tina and the 1993 film adaptation What's Love Got to Do with It, adversely affected his career."
-    },
-    {
       "id": "12-12-2006-a1d1c4e4",
       "year": 2006,
       "year_display": "2006",
@@ -555,8 +505,8 @@
       "year": 2000,
       "year_display": "2000",
       "category": "events",
-      "title": "The U.S. Supreme Court ruled in Bush v. Gore that the recount of ballots cast in Florida for the…",
-      "summary": "The U.S. Supreme Court ruled in Bush v. Gore that the recount of ballots cast in Florida for the presidential election be stopped, effectively making George W. Bush (pictured) the winner.",
+      "title": "The U.S. Supreme Court halted the recount of ballots cast in Florida for the presidential…",
+      "summary": "The U.S. Supreme Court halted the recount of ballots cast in Florida for the presidential election, effectively making George W. Bush the winner against Al Gore.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Seal_of_the_United_States_Supreme_Court.svg/330px-Seal_of_the_United_States_Supreme_Court.svg.png",
       "image_credit": {
         "author": "Original: Optimager Vector: Ipankonin",
@@ -859,7 +809,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece_(1970%E2%80%931975).svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Greek_junta",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia"
       ],
@@ -1349,8 +1299,8 @@
       "year": 1936,
       "year_display": "1936",
       "category": "events",
-      "title": "Republic of China leader Chiang Kai-shek was kidnapped by Marshal Chang Hsueh-liang, a former…",
-      "summary": "Republic of China leader Chiang Kai-shek was kidnapped by Marshal Chang Hsueh-liang, a former warlord of Manchuria.",
+      "title": "Republic of China leader Chiang Kai-shek (pictured) was kidnapped by Marshal Chang Hsueh-liang, a…",
+      "summary": "Republic of China leader Chiang Kai-shek (pictured) was kidnapped by Marshal Chang Hsueh-liang, a former warlord of Manchuria.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/330px-Flag_of_the_Republic_of_China.svg.png",
       "image_credit": {
         "author": "Sun Yat-sen",
@@ -1638,6 +1588,28 @@
       "extract": "Francis Albert Sinatra (December 12, 1915 – May 14, 1998) was an American singer, conductor, and actor. Nicknamed \"Ol' Blue Eyes\" and \"Chairman of the Board\", he is regarded as one of the most influential entertainers of the 20th century.\n\nBorn at home to Italian immigrants in Hoboken, New Jersey, Sinatra began his musical career in the swing era. He joined the Harry James band as the vocalist in 1939 before signing with Columbia Records four years later and becoming the idol of the \"bobby soxers\". In 1946, Sinatra released his debut album, The Voice of Frank Sinatra. He then signed with Capitol Records and released several albums with arrangements by Nelson Riddle, notably In the Wee Small Hours (1955) and Songs for Swingin' Lovers! (1956). In 1960, Sinatra left Capitol Records to start his own record label, Reprise Records, releasing a string of successful albums. He collaborated with Count Basie on Sinatra-Basie: An Historic Musical First (1962) and It Might as Well Be Swing (1964). In 1965, he recorded September of My Years and starred in the Emmy-winning television special Frank Sinatra: A Man and His Music.\n\nAfter releasing Sinatra at the Sands in 1966, Sinatra recorded one of his most famous collaborations with Tom Jobim, Francis Albert Sinatra & Antonio Carlos Jobim. It was followed by 1968's Francis A. & Edward K. with Duke Ellington."
     },
     {
+      "id": "12-12-1911-9833f2a0",
+      "year": 1911,
+      "year_display": "1911",
+      "category": "events",
+      "title": "The final Delhi Durbar, a mass assembly at Coronation Park to mark the succession of an emperor or…",
+      "summary": "The final Delhi Durbar, a mass assembly at Coronation Park to mark the succession of an emperor or empress of India, was held.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Delhi_Durbar%2C_1911.jpg/330px-Delhi_Durbar%2C_1911.jpg",
+      "image_credit": {
+        "author": "Unknown photographer",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Delhi_Durbar,_1911.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Delhi_Durbar",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 66,
+      "extract": "The Delhi Durbar (lit. \"Court of Delhi\") was the imperial mass assembly organized by the British Raj at Coronation Park, Delhi, India, to mark the accession of an emperor or empress of India. The ceremonial name was derived from the Persian term, durbar (royal court). Also known as the Imperial Durbar, it was held three times, in 1877, 1903, and 1911, at the height of the British Empire. The 1911 Durbar was the only one that a sovereign, George V, attended; at the earlier Durbars, the monarch was represented by their viceroy. A Durbar was contemplated in 1937 or 1938 for George VI, the last emperor, but was deferred, primarily on account of the burgeoning independence movement festering in the British Raj. The Durbar was rendered obsolete by the emergence of India and Pakistan as independent nations following World War II."
+    },
+    {
       "id": "12-12-1901-299f011a",
       "year": 1901,
       "year_display": "1901",
@@ -1682,29 +1654,6 @@
       ],
       "popularity": 57,
       "extract": "Sir John Sparrow David Thompson (November 10, 1845 – December 12, 1894) was the fourth prime minister of Canada, serving from 1892 until his death in 1894. He had previously been fifth premier of Nova Scotia for a brief period in 1882. He is the only post-Confederation provincial premier to become prime minister, as of 2026.\n\nThompson was born in Halifax, Nova Scotia. He trained as a lawyer and was called to the bar in 1865. Thompson was elected to the Nova Scotia House of Assembly in 1877 as a representative of the Conservative Party. He became the provincial attorney general the following year, in Simon Holmes's government, and replaced Holmes as premier in 1882. However, he served for only two months before losing the 1882 general election to the Liberal Party. After losing the premiership, he accepted an appointment to the Nova Scotia Supreme Court.\n\nIn 1885, Thompson entered federal politics at the personal request of Prime Minister John A. Macdonald, becoming Minister of Justice. In that role he was the driving force behind the enactment of the Criminal Code. Thompson became prime minister in 1892, following the retirement of John Abbott. He was the first Roman Catholic to hold the position. On a trip to England in 1894, Thompson unexpectedly suffered a heart attack and died, aged 49."
-    },
-    {
-      "id": "12-12-1889-fded7f30",
-      "year": 1889,
-      "year_display": "1889",
-      "category": "deaths",
-      "title": "Viktor Bunyakovsky",
-      "summary": "Viktor Bunyakovsky, Ukrainian-Russian mathematician and theorist (born 1804)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%D0%91%D1%83%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9.jpg/330px-%D0%91%D1%83%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9.jpg",
-      "image_credit": {
-        "author": "Шерер, Набгольц и Ко.",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Viktor_Bunyakovsky",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 28,
-      "extract": "Viktor Yakovlevich Bunyakovsky (Russian: Виктор Яковлевич Буняковский; Ukrainian: Віктор Якович Буняковський, romanized: Viktor Yakovych Buniakovskyi; 16 December [O.S. 4 December] 1804 – 12 December [O.S. 30 November] 1889) was a Russian mathematician, member and later vice president of the Petersburg Academy of Sciences.\n\nBunyakovsky was a mathematician, noted for his work in theoretical mechanics and number theory (see: Bunyakovsky conjecture), and is credited with an early discovery of the Cauchy–Schwarz inequality, proving it for the infinite dimensional case as well as for definite integrals of real-valued functions in 1859, many years prior to Hermann Schwarz's works on the subject."
     },
     {
       "id": "12-12-1881-312b1008",
@@ -1757,8 +1706,8 @@
       "year": 1866,
       "year_display": "1866",
       "category": "events",
-      "title": "England's worst mining disaster occurred when a series of explosions (depicted) caused by…",
-      "summary": "England's worst mining disaster occurred when a series of explosions (depicted) caused by flammable gases ripped through the Oaks Colliery, killing 361 people.",
+      "title": "A series of explosions caused by flammable gases ripped through a coal mine in South Yorkshire…",
+      "summary": "A series of explosions caused by flammable gases ripped through a coal mine in South Yorkshire, killing 361 people in England's worst mining disaster.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/General_View_of_the_Oaks_Colliery%2C_Barnsley%2C_the_Scene_of_the_Late_Disaster_ILN_1866.jpg/330px-General_View_of_the_Oaks_Colliery%2C_Barnsley%2C_the_Scene_of_the_Late_Disaster_ILN_1866.jpg",
       "image_credit": {
         "author": "Unidentified engraver",
@@ -2051,6 +2000,28 @@
       "extract": "Admiral of the Red Samuel Hood, 1st Viscount Hood (12 December 1724 – 27 January 1816) was a Royal Navy officer and politician. As a junior officer he saw action during the War of the Austrian Succession. While in temporary command of Antelope, Hood drove a French ship ashore in Audierne Bay, and captured two privateers in 1757 during the Seven Years' War. He held senior command as Commander-in-Chief, North American Station and then as Commander-in-Chief, Leeward Islands Station.\n\nDuring the American War of Independence, Hood led the British navy to victory at the Battle of the Mona Passage in April 1782. He went on to be Commander-in-Chief, Portsmouth, then First Naval Lord and, after briefly returning to the Portsmouth command, became Commander-in-Chief, Mediterranean Fleet during the French Revolutionary Wars.\n\nFirst elected in a famously fierce by-election, he served as Tory Member of Parliament for Westminster from 1784 to 1788 and from 1790 to 1796, being Member for Reigate between 1789 and 1790."
     },
     {
+      "id": "12-12-1653-a991f688",
+      "year": 1653,
+      "year_display": "1653",
+      "category": "events",
+      "title": "After conflict and infighting, the members of Barebone's Parliament resign their authority",
+      "summary": "After conflict and infighting, the members of Barebone's Parliament resign their authority.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Coat_of_Arms_of_England_%28-1340%29.svg/330px-Coat_of_Arms_of_England_%28-1340%29.svg.png",
+      "image_credit": {
+        "author": "Sodacan",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_England_(-1340).svg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Barebone's_Parliament",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 39,
+      "extract": "Barebone's Parliament, also known as the Little Parliament, the Nominated Assembly and the Parliament of Saints, came into being on 4 July 1653, and was the last attempt of the English Commonwealth to find a stable political form before the installation of Oliver Cromwell as Lord Protector. It was an assembly entirely nominated by Oliver Cromwell and the Army's Council of Officers. It acquired its name from the nominee for the City of London, Praise-God Barebone. The Speaker of the House was Francis Rous. The total number of nominees was 140, 129 from England, five from Scotland and six from Ireland (see the list of MPs).\n\nAfter conflict and infighting, on 12 December 1653, the members of the assembly voted to dissolve it. It was preceded by the Rump Parliament and succeeded by the First Protectorate Parliament."
+    },
+    {
       "id": "12-12-1526-365d20dd",
       "year": 1526,
       "year_display": "1526",
@@ -2097,27 +2068,21 @@
       "extract": "Mary of Enghien, also known as Maria d'Enghien (1367 or 1370 – 9 May 1446), was ruling Countess of Lecce from 1384 to 1446 and Queen of Naples and titular Queen of Sicily, Jerusalem and Hungary from 1406 to 1414 by marriage to Ladislaus of Naples."
     },
     {
-      "id": "12-12-1204-3bb12507",
-      "year": 1204,
-      "year_display": "1204",
-      "category": "deaths",
-      "title": "Maimonides",
-      "summary": "Maimonides, Jewish physician, philosopher, and scholar (born 1135 or 1138)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif/lossy-page1-330px-Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif.jpg",
-      "image_credit": {
-        "author": "Blaisio Ugolino",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Maimonides",
+      "id": "12-12-1254-81c3b3cf",
+      "year": 1254,
+      "year_display": "1254",
+      "category": "events",
+      "title": "Election of pope Alexander IV following the death of pope Innocent IV a couple of days prior",
+      "summary": "Election of pope Alexander IV following the death of pope Innocent IV a couple of days prior.",
+      "image_url": null,
+      "image_credit": null,
+      "source_url": "https://en.wikipedia.org/wiki/1254_papal_election",
       "is_featured": false,
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia"
       ],
-      "popularity": 90,
-      "extract": "Moses ben Maimon (died 12 December 1204), commonly known as Maimonides and also referred to by the Hebrew acronym Rambam, was a Sephardic Jewish rabbi who is widely acknowledged as one of the most prolific and influential Torah scholars of the Middle Ages.\n\nOriginally from Córdoba, where he was born on Passover Eve of 1135 or 1138, his family was exiled from Muslim-ruled Spain shortly after the Almohad Caliphate conquered the Almoravid dynasty in 1148. Over the next two decades, Maimonides resided in Fez, Acre, Jerusalem, Alexandria, and Cairo before settling in Fustat between 1168 and 1171. During this period, he advanced his vocations and became renowned for his achievements as an astronomer, philosopher, and physician—even being appointed to serve as personal physician to Saladin of the Ayyubid Sultanate.\n\nMost contemporary Jews as far as Iraq and Yemen acclaimed Maimonides' writings on halakha and Jewish ethics. While he rose to lead the Jewish community in Egypt, he also had many loud critics, particularly in Spain. He continued to live in Fustat until his death in 1204 and is said to have been buried in Tiberias. The Tomb of Maimonides in Tiberias holds importance as a Jewish pilgrimage site."
+      "popularity": 12,
+      "extract": "The 1254 papal election (11–12 December) took place following the death of Pope Innocent IV and ended with the choice of Raynaldus de' Conti, who took the name Pope Alexander IV. The election was held in Naples, in the former palazzo of Pietro della Vigna, and required only one day.\n\nInnocent IV (Fieschi), who was elected on 25 June 1243, after a vacancy that had lasted more than nineteen months, undertook as his most important task the destruction of Frederick II, who had been excommunicated by his predecessor Gregory IX (Ugo dei Conti di Segni) on 20 March 1239, and by numerous other cardinals and bishops. He was compelled to flee from Rome on 7 June 1244; he reached Genoa on 7 July, suffering from a fever and dysentery. There he remained until October, 1244, when he crossed the Alps, reaching Lyons at the end of November. There he remained, living in exile, until the middle of April 1251. He held a church council at Lyons in 1245, with some 150 bishops, a disappointing number, and issued an order deposing Frederick from the Imperial throne, and his son Conrad as well. Louis IX of France attempted to mediate a peace, but was unsuccessful. Both parties wanted blood."
     },
     {
       "id": "12-12-627-7da1661d",
@@ -2307,6 +2272,23 @@
       ],
       "popularity": 12,
       "extract": "Neutrality Day of Turkmenistan (Turkmen: Bitaraplyk baýramy) is the second most important state holiday in Turkmenistan. This date is celebrated in Turkmenistan annually on December 12. It coincides with the International Day of Neutrality as well as Students Day (since 2003), which is marked together with Neutrality Day. It has been dubbed as Turkmenistan's \"second significant national holiday\"."
+    },
+    {
+      "id": "12-12-0-99a28fc1",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "International Universal Health Coverage Day",
+      "summary": "International Universal Health Coverage Day",
+      "image_url": null,
+      "image_credit": null,
+      "source_url": "https://en.wikipedia.org/wiki/Universal_Health_Coverage_Day",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 9,
+      "extract": "Universal Health Coverage Day is celebrated annually on December 12 and is promoted by the World Health Organization.\n\nDecember 12 is the anniversary of the first unanimous United Nations resolution calling for all nations to provide for their citizens affordable, quality health care.\n\nUHC is promoted as an instrument to help advance the more broadly conceived human right to health, which is based upon a number of international agreements, or widely affirmed international documents."
     }
   ]
 }
