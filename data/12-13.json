@@ -1,17 +1,18 @@
 {
   "date": "12-13",
   "display_date": "December 13",
-  "last_updated": "2026-12-02T09:05:25Z",
+  "last_updated": "2026-12-12T05:01:22Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,93 +29,79 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-13-a10988ce",
-      "fact": "On December 13, 1962: NASA launches Relay 1, the first active repeater communications satellite in orbit.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/330px-NASA_seal.svg.png",
-      "image_credit": {
-        "author": "The original uploader was Vargklo at English Wikipedia.",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:NASA_seal.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/NASA",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-13-011dbbbb",
-      "fact": "On December 13, 1959: Archbishop Makarios III becomes the first President of Cyprus.",
+      "id": "dyk-12-13-ef01adaf",
+      "fact": "...that the Korean royal court had a position dedicated to preparing jang?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/His_Beatitude_Archbishop_of_Nova_Justiniana_and_All_Cyprus_Mr_Georgios.jpg/330px-His_Beatitude_Archbishop_of_Nova_Justiniana_and_All_Cyprus_Mr_Georgios.jpg",
-      "image_credit": {
-        "author": "Church of Cyprus",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:His_Beatitude_Archbishop_of_Nova_Justiniana_and_All_Cyprus_Mr_Georgios.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/List_of_archbishops_of_Cyprus",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Jang_(food)",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-13-731d91dc",
-      "fact": "On December 13, 1642: Abel Tasman is the first recorded European to sight New Zealand.",
+      "id": "dyk-12-13-56160cc5",
+      "fact": "...that Ukrainian influencer and OnlyFans creator Anna Malygon lives in a castle with a butler?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Abel_Tasman_Navigateur_en_Australie_%28cropped%29.jpg/330px-Abel_Tasman_Navigateur_en_Australie_%28cropped%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Anna_Malygon_driver%27s_license_photo_2026_%28cropped%29.png/330px-Anna_Malygon_driver%27s_license_photo_2026_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Unknown authorUnknown author",
+        "author": "W:California Department of Motor Vehicles",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Abel_Tasman_Navigateur_en_Australie_(cropped).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Anna_Malygon_driver%27s_license_photo_2026_(cropped).png"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Abel_Tasman",
+      "source_url": "https://en.wikipedia.org/wiki/Anna_Malygon",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-13-a94adfc4",
-      "fact": "December 13 is observed as Sailor's Day (Brazil).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ilham_Aliyev_attended_the_parade_10.jpg/330px-Ilham_Aliyev_attended_the_parade_10.jpg",
-      "image_credit": {
-        "author": "Presidential Press and Information Office",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_attended_the_parade_10.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Armed_Forces_Day",
+      "id": "dyk-12-13-cd7a2cd2",
+      "fact": "...that anti-poverty activist Luc-André Godbout refused the Order of Canada because he believed accepting it would compromise his solidarity with the poor?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Luc-André_Godbout",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-13-fe5c5a40",
-      "fact": "On December 13, 1972: Apollo program: Eugene Cernan and Harrison Schmitt begin the third and final extra-vehicular activity (EVA) or \"Moonwalk\" of Apollo 17. To date they are the last humans to set foot on the Moon.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Apollo_program.svg/330px-Apollo_program.svg.png",
+      "id": "dyk-12-13-943caa1e",
+      "fact": "...that as Polynesians migrated to new islands across the Pacific, they caused 2,000 bird species to become extinct?",
+      "tag": "Science",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Beech_Forest_%28AU%29%2C_Great_Otway_National_Park%2C_Beauchamp_Falls_--_2019_--_1271.jpg/330px-Beech_Forest_%28AU%29%2C_Great_Otway_National_Park%2C_Beauchamp_Falls_--_2019_--_1271.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Original: NASA Vector: Lommes",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Apollo_program.svg"
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Beech_Forest_(AU),_Great_Otway_National_Park,_Beauchamp_Falls_--_2019_--_1271.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Apollo_program",
+      "source_url": "https://en.wikipedia.org/wiki/Prehistoric_human_impacts_on_the_environment",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-13-750fe85f",
+      "fact": "...that in 1930 Glen Parker Van Eseltine created a new crabapple cultivar with pink double flowers?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Glen_Parker_Van_Eseltine",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -811,28 +798,6 @@
       "extract": "The emperor of Ethiopia, also known as the Atse (Amharic: ዐፄ, \"emperor\"), was the hereditary ruler of the Ethiopian Empire, from at least the 13th century until the abolition of the monarchy in 1975. The emperor was the head of state and head of government, with ultimate executive, judicial and legislative power in that country. A National Geographic article from 1965 called Imperial Ethiopia \"nominally a constitutional monarchy; in fact it was a benevolent autocracy\"."
     },
     {
-      "id": "12-13-1960-a1a26e0c",
-      "year": 1960,
-      "year_display": "1960",
-      "category": "events",
-      "title": "With Haile Selassie (pictured), Emperor of Ethiopia, out of the country, four conspirators staged…",
-      "summary": "With Haile Selassie (pictured), Emperor of Ethiopia, out of the country, four conspirators staged a coup attempt to install Crown Prince Asfaw Wossen on the throne.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Haile_Selassie_in_full_dress_%283x4_cropped%29.jpg/330px-Haile_Selassie_in_full_dress_%283x4_cropped%29.jpg",
-      "image_credit": {
-        "author": "unknown; according to [1] and [2] an official portrait of which b/w copies were distributed by the Ethiopian government",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Haile_Selassie_in_full_dress_(3x4_cropped).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Haile_Selassie",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 96,
-      "extract": "Haile Selassie I (born Tafari Makonnen or Lij Tafari; 23 July 1892 – 27 August 1975) was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia (Enderase) under Empress Zewditu between 1916 and 1930.\n\nWidely considered to be a defining figure in modern Ethiopian history, he is accorded divine importance in Rastafari, an Abrahamic religion that emerged in the 1930s. A few years before he began his reign over the Ethiopian Empire, Selassie defeated Ethiopian army commander Ras Gugsa Welle Bitul, nephew of Empress Taytu Betul, at the Battle of Anchem. He belonged to the Solomonic dynasty, founded by Emperor Yekuno Amlak in 1270.\n\nSelassie, seeking to modernise Ethiopia, introduced political and social reforms including the 1931 constitution and the abolition of slavery in 1942. He led the empire during the Second Italo-Ethiopian War, and after its defeat was exiled to the United Kingdom. When the Italian occupation of East Africa began, he traveled to Anglo-Egyptian Sudan to coordinate the Ethiopian struggle against Fascist Italy; he returned home after the East African campaign of World War II. He dissolved the Federation of Ethiopia and Eritrea, established by the United Nations General Assembly in 1950, and annexed Eritrea as one of Ethiopia's provinces, while also fighting to prevent Eritrean secession."
-    },
-    {
       "id": "12-13-1959-da1b998e",
       "year": 1959,
       "year_display": "1959",
@@ -1177,7 +1142,7 @@
       "year_display": "1931",
       "category": "births",
       "title": "Ida Vos",
-      "summary": "Ida Vos, Dutch Jewish author of books for children and adults (died 2006)[citation needed]",
+      "summary": "Ida Vos, Dutch Jewish author of books for children and adults (died 2006)[citation needed ]",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Ida_Vos_aan_het_voorlezen.jpg/330px-Ida_Vos_aan_het_voorlezen.jpg",
       "image_credit": {
         "author": "Sake Elzinga",
@@ -1334,12 +1299,12 @@
       "category": "births",
       "title": "B. J. Vorster",
       "summary": "B. J. Vorster, South African lawyer and politician, 4th State President of South Africa (died 1983)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/John-Vorster_%28cropped%29.jpg/330px-John-Vorster_%28cropped%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/John-Vorster_%28cropped%29_%282%29.jpg/330px-John-Vorster_%28cropped%29_%282%29.jpg",
       "image_credit": {
         "author": "Unknown authorUnknown author",
         "license": "CC0",
         "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:John-Vorster_(cropped).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:John-Vorster_(cropped)_(2).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/John_Vorster",
       "is_featured": false,
@@ -2060,6 +2025,28 @@
       "extract": "Sir Francis Drake (c. 1540 – 28 January 1596) was an English explorer and privateer known for making the second circumnavigation of the world in a single expedition between 1577 and 1580 (being the first English expedition to accomplish this). He is also known for participating in the early English slaving voyages of his cousin, John Hawkins, and John Lovell. Having started as a simple seaman, in 1588 he was part of the fight against the Spanish Armada as a vice admiral.\n\nAt an early age, Drake was placed into the household of a relative, William Hawkins, a prominent sea captain in Plymouth. In 1572, he set sail on his first independent mission, privateering along the Spanish Main. Drake's circumnavigation began on 13 December 1577. He crossed the Pacific Ocean, until then an area of exclusive Spanish interest, and laid claim to New Albion, plundering coastal towns and ships for treasure and supplies as he went. He arrived back in England on 26 September 1580. Elizabeth I awarded Drake a knighthood in 1581 which he received aboard his galleon the Golden Hind.\n\nDrake's circumnavigation of the Earth inaugurated an era of conflict with the Spanish and in 1585, the Anglo-Spanish War began. Drake was in command of an expedition to the Americas that attacked Spanish shipping and ports."
     },
     {
+      "id": "12-13-1570-9c11ff51",
+      "year": 1570,
+      "year_display": "1570",
+      "category": "events",
+      "title": "The Treaty of Stettin ends the Northern Seven Years' War and stipulates among other things a peace…",
+      "summary": "The Treaty of Stettin ends the Northern Seven Years' War and stipulates among other things a peace treaty between Denmark and Sweden. This results in over forty years of peace in Scandinavia, the longest period in the two centuries following the end of the Kalmar Union.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/StettinPeacesignatures.png/330px-StettinPeacesignatures.png",
+      "image_credit": {
+        "author": "various",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:StettinPeacesignatures.png"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Stettin_(1570)",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 21,
+      "extract": "The Treaty of Stettin (German: Frieden von Stettin, Swedish: Freden i Stettin, Danish: Freden i Stettin) of 13 December 1570, ended the Northern Seven Years' War fought between Sweden and Denmark with its internally fragmented alliance of Lübeck and Poland. It also settled Swedish, Danish, and Holy Roman Imperial claims regarding the Livonian War. Unfavourable for Sweden, the treaty assured Danish hegemony in Northern Europe for a short period. Yet, because of its inconclusiveness, it did not prevent further warfare between Denmark–Norway and Sweden."
+    },
+    {
       "id": "12-13-1560-d87a8e8d",
       "year": 1560,
       "year_display": "1560",
@@ -2178,16 +2165,16 @@
       "year": 0,
       "year_display": "",
       "category": "holidays",
-      "title": "Christian feast day: Blessed Francesco Marinoni",
+      "title": "Christian feast day: Blessed Antonio Grassi",
       "summary": "Christian feast day: Blessed Francesco Marinoni",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/John_Marinoni.jpg/330px-John_Marinoni.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%D0%91%D0%BB%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%B8%D0%BE_%D0%93%D1%80%D0%B0%D1%81%D1%81%D0%B8.jpg/330px-%D0%91%D0%BB%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%B8%D0%BE_%D0%93%D1%80%D0%B0%D1%81%D1%81%D0%B8.jpg",
       "image_credit": {
-        "author": "Enrique López-Tamayo Biosca",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:John_Marinoni.jpg"
+        "author": "Неизвестный автор",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BB%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%B8%D0%BE_%D0%93%D1%80%D0%B0%D1%81%D1%81%D0%B8.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Francesco_Marinoni",
+      "source_url": "https://en.wikipedia.org/wiki/Antonio_Grassi",
       "is_featured": false,
       "providers": [
         "wikimedia"
@@ -2216,6 +2203,28 @@
       ],
       "popularity": 17,
       "extract": "Antiochus of Sulcis (died c. 127 AD) was an early Christian martyr of Sardinia. The island and town of Sant'Antioco are named after him."
+    },
+    {
+      "id": "12-13-0-a095cb89",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: St Lucy and its related observances: National Day (Saint Lucia)",
+      "summary": "Christian feast day: St Lucy and its related observances: Saint Lucia Day (mainly in Scandinavia)",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Lucia-13.12.06.jpg/330px-Lucia-13.12.06.jpg",
+      "image_credit": {
+        "author": "Claudia Gründer",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Lucia-13.12.06.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Public_holidays_in_Saint_Lucia",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 3,
+      "extract": "This is a list of holidays in Saint Lucia."
     },
     {
       "id": "12-13-0-05304c0a",
@@ -2255,28 +2264,6 @@
       ],
       "popularity": 23,
       "extract": "The National Memorial Day for the Victims of the Nanjing Massacre is a national memorial day observed in China on 13 December annually in honor of the Chinese victims of the Nanjing Massacre and the Second Sino-Japanese War. The observance draws attention to Japanese war crimes during this period. It was established in 2014 by the Standing Committee of the 12th National People's Congress.\n\nAlthough the memorial day is named after the Nanjing Massacre, its honorees are not limited to victims of that massacre. Instead the day is to commemorate all who were killed during the era of the Second Sino-Japanese War, including victims of the Nanjing Massacre, victims of chemical weapons, victims of biological warfare, victims of forced labor, comfort women, victims of the Three Alls policy, and victims of indiscriminate bombing."
-    },
-    {
-      "id": "12-13-0-a095cb89",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "National Day (Saint Lucia)",
-      "summary": "Saint Lucia Day (mainly in Scandinavia)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Lucia-13.12.06.jpg/330px-Lucia-13.12.06.jpg",
-      "image_credit": {
-        "author": "Claudia Gründer",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Lucia-13.12.06.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Public_holidays_in_Saint_Lucia",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 3,
-      "extract": "This is a list of holidays in Saint Lucia."
     },
     {
       "id": "12-13-0-43f265ed",
