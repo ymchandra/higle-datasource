@@ -1,17 +1,18 @@
 {
   "date": "12-14",
   "display_date": "December 14",
-  "last_updated": "2026-12-02T09:05:29Z",
+  "last_updated": "2026-12-13T03:52:16Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,94 +29,91 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-14-6cf96f48",
-      "fact": "On December 14, 1985: Wilma Mankiller takes office as the first woman elected to serve as Principal Chief of the Cherokee Nation.",
+      "id": "dyk-12-14-4a2c58eb",
+      "fact": "...that Chen Le-han helped to crack down on her country's largest amphetamine lab?",
+      "tag": "Oddities",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%E9%99%B3%E6%A8%82%E6%B6%B5%E8%82%96%E5%83%8F%EF%BC%882026%E5%B9%B410%E6%9C%8816%E6%97%A5%EF%BC%89.jpg/330px-%E9%99%B3%E6%A8%82%E6%B6%B5%E8%82%96%E5%83%8F%EF%BC%882026%E5%B9%B410%E6%9C%8816%E6%97%A5%EF%BC%89.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Lakulakuchen",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:%E9%99%B3%E6%A8%82%E6%B6%B5%E8%82%96%E5%83%8F%EF%BC%882026%E5%B9%B410%E6%9C%8816%E6%97%A5%EF%BC%89.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Chen_Le-han",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-14-8a7dab2c",
+      "fact": "...that The Guardian described Taylor Swift's \"Cleveland!\" as a \"cut-and-shut of two of her worst songs ever\"?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Wilma_Headshot.png/330px-Wilma_Headshot.png",
-      "image_credit": {
-        "author": "Valerie Red-Horse (Director)",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Wilma_Headshot.png"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Wilma_Mankiller",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Cleveland!",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-14-b6e5f0d4",
-      "fact": "On December 14, 1962: NASA's Mariner 2 becomes the first spacecraft to fly by Venus.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/330px-NASA_seal.svg.png",
+      "id": "dyk-12-14-17efed67",
+      "fact": "...that the Gallo-Roman town of Montaigu-la-Brisette had a well less than 100 metres (330 ft) from a stream, possibly because its inhabitants doubted the running water was safe to drink?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Montaigu-la-Brisette_-_Aquarelle_Thermes_-_D._L._2015.jpg/330px-Montaigu-la-Brisette_-_Aquarelle_Thermes_-_D._L._2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "The original uploader was Vargklo at English Wikipedia.",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:NASA_seal.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/NASA",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-14-3d9b215a",
-      "fact": "On December 14, 1925: Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hans_Heinrich_Palitzsch_1974_poster_Wozzek.jpg/330px-Hans_Heinrich_Palitzsch_1974_poster_Wozzek.jpg",
-      "image_credit": {
-        "author": "MPalitzsch",
+        "author": "Dominique Lepoittevin",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Hans_Heinrich_Palitzsch_1974_poster_Wozzek.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Montaigu-la-Brisette_-_Aquarelle_Thermes_-_D._L._2015.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Wozzeck",
+      "source_url": "https://en.wikipedia.org/wiki/Ancient_settlement_of_Montaigu-la-Brisette",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-14-a378b2b9",
-      "fact": "On December 14, 1918: The 1918 United Kingdom general election occurs, the first where women were permitted to vote. In Ireland the Irish republican political party Sinn Féin wins a landslide victory with nearly 47% of the popular vote.",
+      "id": "dyk-12-14-a31795ff",
+      "fact": "...that Cyril Jefferson won election to the U.S. House of Representatives against an opponent who said Jefferson had a better chance of winning the lottery?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Andrew_Bonar_Law_01.jpg/330px-Andrew_Bonar_Law_01.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/US_Representative_Cyril_Jefferson.jpg/330px-US_Representative_Cyril_Jefferson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Bain News Service",
+        "author": "Ike Hayman, House Creative Services",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Andrew_Bonar_Law_01.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:US_Representative_Cyril_Jefferson.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/1918_United_Kingdom_general_election",
+      "source_url": "https://en.wikipedia.org/wiki/Cyril_Jefferson",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-14-b12ffe72",
-      "fact": "On December 14, 1907: The Thomas W. Lawson, the largest ever ship without a heat engine, runs aground and founders near the Hellweather's Reef within the Isles of Scilly in a gale. The pilot and 15 seamen die.",
-      "tag": "Oddities",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Schooner_%27Thomas_W._Lawson%27_1902-1907a.jpg/330px-Schooner_%27Thomas_W._Lawson%27_1902-1907a.jpg",
+      "id": "dyk-12-14-e03b0754",
+      "fact": "...that a 2010 rally against \"dinosaur judges\" in Taipei helped bring about Taiwan's Judges Act?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/National_Emblem_of_the_Republic_of_China.svg/330px-National_Emblem_of_the_Republic_of_China.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Unknown authorUnknown author",
+        "author": "Sekisama",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Schooner_%27Thomas_W._Lawson%27_1902-1907a.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:National_Emblem_of_the_Republic_of_China.svg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Thomas_W._Lawson_(ship)",
+      "source_url": "https://en.wikipedia.org/wiki/Judges_Act_(Taiwan)",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -455,7 +453,7 @@
       "image_url": null,
       "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/Kosovo_War",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -683,22 +681,22 @@
       "year": 1981,
       "year_display": "1981",
       "category": "events",
-      "title": "The Knesset passed the Golan Heights Law, extending Israeli \"laws, jurisdiction and…",
-      "summary": "The Knesset passed the Golan Heights Law, extending Israeli \"laws, jurisdiction and administration\" to the Golan Heights, effectively annexing the territory internationally recognized as part of Syria.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Israeli_Knesset_Composition_2026.svg/330px-Israeli_Knesset_Composition_2026.svg.png",
+      "title": "Arab–Israeli conflict: Israel's Knesset ratifies the Golan Heights Law, extending Israeli law to…",
+      "summary": "Arab–Israeli conflict: Israel's Knesset ratifies the Golan Heights Law, extending Israeli law to the Golan Heights.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Arab-Israeli_Conflict_Key_Players.svg/330px-Arab-Israeli_Conflict_Key_Players.svg.png",
       "image_credit": {
-        "author": "User:BaoMaoPao",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Israeli_Knesset_Composition_2026.svg"
+        "author": "Oncenawhile",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Arab-Israeli_Conflict_Key_Players.svg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Knesset",
-      "is_featured": true,
+      "source_url": "https://en.wikipedia.org/wiki/Arab%E2%80%93Israeli_conflict",
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
       ],
-      "popularity": 97,
+      "popularity": 90,
       "extract": "The Knesset is the unicameral legislature of Israel. It is responsible for passing laws, electing the president and prime minister and the cabinet, and supervises the work of the government. In addition, the Knesset elects the state comptroller. It also has the power to waive the immunity of its members, remove the president and the state comptroller from office, dissolve the government in a constructive vote of no confidence, and to dissolve itself and call new elections.\n\nThe prime minister may also dissolve the Knesset; however, until an election is held, the Knesset maintains authority in its current composition. The Knesset meets in its building in Givat Ram, Jerusalem. Members of the Knesset are elected nationwide through a closed-list proportional representation system."
     },
     {
