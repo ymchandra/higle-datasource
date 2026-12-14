@@ -1,17 +1,18 @@
 {
   "date": "12-15",
   "display_date": "December 15",
-  "last_updated": "2026-12-02T09:05:34Z",
+  "last_updated": "2026-12-14T03:09:47Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,93 +29,97 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-15-a9ea7e92",
-      "fact": "On December 15, 1970: The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Venera-7_spuskaemiy_apparat.jpg/330px-Venera-7_spuskaemiy_apparat.jpg",
+      "id": "dyk-12-15-a2126405",
+      "fact": "...that kôrêdugaw are sacred clowns who wear trash and impart wisdom?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Photo_prise_lors_du_festival_sur_le_Niger_%28cropped%29.jpg/330px-Photo_prise_lors_du_festival_sur_le_Niger_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Emerezhko",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Venera-7_spuskaemiy_apparat.jpg"
+        "author": "BenArts1",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Photo_prise_lors_du_festival_sur_le_Niger_(cropped).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Venera_7",
+      "source_url": "https://en.wikipedia.org/wiki/Kôrêdugaw",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-15-65779e3d",
-      "fact": "On December 15, 1965: Project Gemini: Gemini 6A, crewed by Wally Schirra and Thomas Stafford, is launched from Cape Kennedy, Florida. Four orbits later, it achieves the first space rendezvous, with Gemini 7.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/GeminiPatch.svg/330px-GeminiPatch.svg.png",
+      "id": "dyk-12-15-3fa9ef03",
+      "fact": "...that Sena people hunt dusky sengis by forcing them into funnel traps?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Elephantulus_fuscus_Peters_1852.jpg/330px-Elephantulus_fuscus_Peters_1852.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Original: NASA Vector: Ttheek",
+        "author": "Wilhelm Müller",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:GeminiPatch.svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Elephantulus_fuscus_Peters_1852.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Project_Gemini",
+      "source_url": "https://en.wikipedia.org/wiki/Dusky_sengi",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-15-d4c2d55e",
-      "fact": "On December 15, 1871: Sixteen-year-old telegraphist Ella Stewart keys and sends the first telegraphed message from Arizona Territory at the Deseret Telegraph Company office in Pipe Spring.",
+      "id": "dyk-12-15-620a5e3b",
+      "fact": "...that Intercity Transit switched all of its bus service to reservation-only during the COVID-19 pandemic?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Eliza_Luella_Stewart_Udall_in_1875.png/330px-Eliza_Luella_Stewart_Udall_in_1875.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Intercity_Transit_902.JPG/330px-Intercity_Transit_902.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "photographer unknown; book written by David King Udall and Pearl Udall Nelson",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Eliza_Luella_Stewart_Udall_in_1875.png"
+        "author": "Bluedisk (talk)",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Intercity_Transit_902.JPG"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Ella_Stewart_Udall",
+      "source_url": "https://en.wikipedia.org/wiki/Intercity_Transit",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-15-b8fca489",
-      "fact": "On December 15, 1869: The short-lived Republic of Ezo is proclaimed in the Ezo area of Japan. It is the first attempt to establish a democracy in Japan.",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Republic_of_Ezo_%28orthographic_projection%29.svg/330px-Republic_of_Ezo_%28orthographic_projection%29.svg.png",
+      "id": "dyk-12-15-03831295",
+      "fact": "...that Lee Sang-ah asked for the release of the horror film she starred in to be timed to the 40th anniversary of her acting debut?",
+      "tag": "Culture",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2017_%EB%B6%80%EC%B2%9C%EA%B5%AD%EC%A0%9C%ED%8C%90%ED%83%80%EC%8A%A4%ED%8B%B1%EC%98%81%ED%99%94%EC%A0%9C%28BIFAN%29_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB_%2833%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "image_credit": {
-        "author": "DannamEmpire",
+        "author": "sj",
         "license": "CC BY 4.0",
         "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Republic_of_Ezo_(orthographic_projection).svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:2017_%EB%B6%80%EC%B2%9C%EA%B5%AD%EC%A0%9C%ED%8C%90%ED%83%80%EC%8A%A4%ED%8B%B1%EC%98%81%ED%99%94%EC%A0%9C(BIFAN)_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB_(33)_(cropped).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Republic_of_Ezo",
+      "source_url": "https://en.wikipedia.org/wiki/Lee_Sang-ah",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-15-34face0c",
-      "fact": "December 15 is observed as Homecoming Day (Alderney).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/German_World_War_II_tower_Jersey.jpg/330px-German_World_War_II_tower_Jersey.jpg",
+      "id": "dyk-12-15-bc106701",
+      "fact": "...that female African buffaloes exhibit \"voting\" behaviour to decide where the herd forages?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/African_buffalo_%28Syncerus_caffer_caffer%29_male_with_cattle_egret.jpg/330px-African_buffalo_%28Syncerus_caffer_caffer%29_male_with_cattle_egret.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "No machine-readable author provided. Man vyi assumed (based on copyright claims).",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:German_World_War_II_tower_Jersey.jpg"
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:African_buffalo_(Syncerus_caffer_caffer)_male_with_cattle_egret.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands",
+      "source_url": "https://en.wikipedia.org/wiki/African_buffalo",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -483,12 +488,12 @@
       "category": "events",
       "title": "U.S. President Jimmy Carter announces that the United States will recognize the People's Republic…",
       "summary": "U.S. President Jimmy Carter announces that the United States will recognize the People's Republic of China and sever diplomatic relations with the Republic of China (Taiwan).",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jimmy_Carter_Official_Portrait2_%283x4_cropped%29.jpg/330px-Jimmy_Carter_Official_Portrait2_%283x4_cropped%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Jimmy_Carter_%28cropped%29.jpg/330px-Jimmy_Carter_%28cropped%29.jpg",
       "image_credit": {
-        "author": "Department of Defense. Department of the Navy. Naval Photographic Center",
+        "author": "White House",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_Official_Portrait2_(3x4_cropped).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_(cropped).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Jimmy_Carter",
       "is_featured": false,
@@ -1231,29 +1236,6 @@
       "extract": "Miguel Arraes de Alencar (15 December 1916 – 13 August 2005) was a Brazilian lawyer and politician. He was mayor of Recife, State Deputy, Federal Deputy and three times Governor of Pernambuco."
     },
     {
-      "id": "12-15-1914-ead2804d",
-      "year": 1914,
-      "year_display": "1914",
-      "category": "events",
-      "title": "A gas explosion at Mitsubishi Hōjō coal mine, in Kyushu, Japan, kills 687",
-      "summary": "A gas explosion at Mitsubishi Hōjō coal mine, in Kyushu, Japan, kills 687.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Mitsubishi_Mine_Explosion.png/330px-Mitsubishi_Mine_Explosion.png",
-      "image_credit": {
-        "author": "File:Mitsubishi logo.svg Evening times-Republican. December 15, 1914 El Paso herald., December 15, 1914 The daily…",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Mine_Explosion.png"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8D_Coal_Mine_Disaster",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 11,
-      "extract": "The Mitsubishi Hōjō mine disaster occurred December 15, 1914, in Kyushu, Japan. A gas explosion at the Hōjō (Hojyo) coal mine killed 687. It is the worst mining accident in Japanese history."
-    },
-    {
       "id": "12-15-1914-6a57a8de",
       "year": 1914,
       "year_display": "1914",
@@ -1304,8 +1286,8 @@
       "year": 1906,
       "year_display": "1906",
       "category": "events",
-      "title": "The Great Northern, Piccadilly and Brompton Railway, a 14.17-kilometre (8.80 mi) long deep-level…",
-      "summary": "The Great Northern, Piccadilly and Brompton Railway, a 14.17-kilometre (8.80 mi) long deep-level underground tube railway connecting Hammersmith and Finsbury Park, London, opened.",
+      "title": "The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a…",
+      "summary": "The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting Hammersmith and Finsbury Park, London, opened.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/GNP%26BR.png/330px-GNP%26BR.png",
       "image_credit": {
         "author": "created by DavidCane",
@@ -1488,22 +1470,22 @@
       "year": 1890,
       "year_display": "1890",
       "category": "events",
-      "title": "Sitting Bull, a Hunkpapa Lakota leader, was killed on Standing Rock Sioux Reservation in South…",
-      "summary": "Sitting Bull, a Hunkpapa Lakota leader, was killed on Standing Rock Sioux Reservation in South Dakota by U.S. Indian agency police.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg/330px-Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg",
+      "title": "Hunkpapa Lakota leader Sitting Bull is killed on Standing Rock Indian Reservation, leading to the…",
+      "summary": "Hunkpapa Lakota leader Sitting Bull is killed on Standing Rock Indian Reservation, leading to the Wounded Knee Massacre.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Walking_Shooter-Wah-Koo-Ta-Mon-Ih._UNC-Pa-Pa_Sioux%2C_1872_-_NARA_-_519012.tif/lossy-page1-330px-Walking_Shooter-Wah-Koo-Ta-Mon-Ih._UNC-Pa-Pa_Sioux%2C_1872_-_NARA_-_519012.tif.jpg",
       "image_credit": {
-        "author": "David F. Barry, Photographer, Bismarck, Dakota Territory",
+        "author": "Unknown authorUnknown author or not provided",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Walking_Shooter-Wah-Koo-Ta-Mon-Ih._UNC-Pa-Pa_Sioux,_1872_-_NARA_-_519012.tif"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Sitting_Bull",
+      "source_url": "https://en.wikipedia.org/wiki/Hunkpapa",
       "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
       ],
-      "popularity": 93,
+      "popularity": 61,
       "extract": "Sitting Bull (c. 1831–37 – December 15, 1890) was a Hunkpapa Lakota leader who led his people during years of resistance against United States government policies. Sitting Bull was killed by Indian agency police accompanied by U.S. officers and supported by U.S. troops on the Standing Rock Indian Reservation during an attempt to arrest him at a time when authorities feared that he would join the Ghost Dance movement.\n\nBefore the Battle of the Little Bighorn, Sitting Bull had a vision in which he saw many soldiers, \"as thick as grasshoppers\", falling upside down into the Lakota camp, which his people took as a foreshadowing of a major victory in which many soldiers would be killed. About three weeks later, the confederated Lakota tribes with the Northern Cheyenne defeated the 7th Cavalry under Lt. Col. George Armstrong Custer on June 25, 1876, annihilating Custer's battalion and seeming to fulfill Sitting Bull's prophetic vision. Sitting Bull's leadership inspired his people to a major victory. In response, the U.S. government sent thousands more soldiers to the area, forcing many of the Lakota to surrender over the next year. Sitting Bull refused to surrender, and in May 1877, he led his band north to Wood Mountain, North-West Territories, now Saskatchewan. He remained there until 1881, when he and most of his band returned to U.S. territory and surrendered to U.S. forces."
     },
     {
@@ -2111,12 +2093,12 @@
       "category": "events",
       "title": "Sicilian Chancellor Stephen du Perche moves the royal court to Messina to prevent a rebellion",
       "summary": "Sicilian Chancellor Stephen du Perche moves the royal court to Messina to prevent a rebellion.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Kingdom_of_Sicily_1190.svg/330px-Kingdom_of_Sicily_1190.svg.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Bandiera_del_Regno_di_Sicilia_4.svg/330px-Bandiera_del_Regno_di_Sicilia_4.svg.png",
       "image_credit": {
-        "author": "Blank map of Europe.svg: maix¿? derivative work: Alphathon",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Kingdom_of_Sicily_1190.svg"
+        "author": "Bandiera_del_Regno_di_Sicilia.svg: Oren neu dag Arms_of_the_Aragonese_Kings_of_Sicily.svg: Heralder derivative work…",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Bandiera_del_Regno_di_Sicilia_4.svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Sicily",
       "is_featured": false,
@@ -2237,12 +2219,34 @@
       "extract": "2nd Amendment Day is a public awareness day observed in Oklahoma, Pennsylvania, and South Carolina in the United States. Its purpose is to promote the view that the Second Amendment to the United States Constitution grants absolute rights to for adult-age Americans to own any type of firearms. The Second Amendment, along with the nine others ratified on December 15, 1791, comprise the Constitution's Bill of Rights."
     },
     {
+      "id": "12-15-0-42fd281d",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Blessed Charles Steeb",
+      "summary": "Christian feast day: Blessed Maria Vittoria De Fornari Strata",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg/330px-Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg",
+      "image_credit": {
+        "author": "Anefo",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Paus_Johannes_Paulus_I_(Bestanddeelnr_929-9074)_(cropped).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Beatification",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
+    },
+    {
       "id": "12-15-0-75dc9101",
       "year": 0,
       "year_display": "",
       "category": "holidays",
       "title": "Christian feast day: Drina Martyrs",
-      "summary": "Christian feast day: December 15 (Eastern Orthodox liturgics)",
+      "summary": "Christian feast day: Maria Crocifissa di Rosa",
       "image_url": null,
       "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/Blessed_Martyrs_of_Drina",
