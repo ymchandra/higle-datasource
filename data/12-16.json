@@ -1,17 +1,18 @@
 {
   "date": "12-16",
   "display_date": "December 16",
-  "last_updated": "2026-12-02T09:05:38Z",
+  "last_updated": "2026-12-15T09:26:09Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,86 +29,91 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-16-1d5a3098",
-      "fact": "On December 16, 1782: British East India Company: Muharram Rebellion: Hada and Mada Miah lead the first anti-British uprising in the subcontinent against Robert Lindsay and his contingents in Sylhet Shahi Eidgah.",
+      "id": "dyk-12-16-2c83c7ee",
+      "fact": "...that the works of 19th-century British painter J. M. W. Turner were derided by a contemporary critic as being painted with \"chocolate, yolk of egg, or currant jelly\"?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Flag_of_the_British_East_India_Company_%281801%29.svg/330px-Flag_of_the_British_East_India_Company_%281801%29.svg.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Turner_selfportrait_%28cropped%29.jpg/330px-Turner_selfportrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "No machine-readable author provided. Yaddah assumed (based on copyright claims).",
+        "author": "J. M. W. Turner",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_British_East_India_Company_(1801).svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Turner_selfportrait_(cropped).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/East_India_Company",
+      "source_url": "https://en.wikipedia.org/wiki/J._M._W._Turner",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-16-74243051",
-      "fact": "On December 16, 1777: Virginia becomes the first state to ratify the Articles of Confederation.",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Articles_page1.jpg/330px-Articles_page1.jpg",
+      "id": "dyk-12-16-e91d2b0e",
+      "fact": "...that the Creed of Pope Pius IV, a summary of Catholic beliefs published in 1564, was by the 19th century sometimes called the \"Profession of Converts\"?",
+      "tag": "Culture",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Portrait_of_Pope_Pius_IV%2C_three-quarter-length%2C_seated_at_a_draped_table_%28Circle_of_Scipione_Pulzone%29.jpg/330px-Portrait_of_Pope_Pius_IV%2C_three-quarter-length%2C_seated_at_a_draped_table_%28Circle_of_Scipione_Pulzone%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "The U.S. Government.",
+        "author": "Circle of Scipione Pulzone",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Articles_page1.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Pius_IV,_three-quarter-length,_seated_at_a_draped_table_(Circle_of_Scipione_Pulzone).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Articles_of_Confederation",
+      "source_url": "https://en.wikipedia.org/wiki/Creed_of_Pius_IV",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-16-773f780c",
-      "fact": "On December 16, 1882: Wales and England contest the first Home Nations (now Six Nations) rugby union match.",
-      "tag": "Sports",
+      "id": "dyk-12-16-43d85b3c",
+      "fact": "...that New Zealand poet Ursula Bethell began writing poetry around the age of 50 and produced most of her work within the following decade?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ursula_Bethell%2C_c1900s_01.jpg/330px-Ursula_Bethell%2C_c1900s_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ursula_Bethell,_c1900s_01.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Ursula_Bethell",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-16-218cfa63",
+      "fact": "...that members of the Hollow Knight: Silksong pre-release community expected Silksong news in part due to Imagine Dragons, Napoleon's marriage, and a chocolate cake?",
+      "tag": "History Trivia",
       "image_url": null,
-      "source_url": "https://en.wikipedia.org/wiki/Wales_national_rugby_union_team",
+      "source_url": "https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong_pre-release_community",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-16-07839a25",
-      "fact": "December 16 is observed as Independence Day, celebrates the independence of Kazakhstan from the Soviet Union in 1991.",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Emblem_of_Kazakhstan_latin.svg/330px-Emblem_of_Kazakhstan_latin.svg.png",
+      "id": "dyk-12-16-a58e7e91",
+      "fact": "...that Kings Road, Fiji's longest road, was not fully paved until 2012?",
+      "tag": "Oddities",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Nausori_Town.jpg/330px-Nausori_Town.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Government of Kazakhstan - SVG for the cyrillic version by User:Bingread, based on \"Векторизация эталонного герба РК…",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Emblem_of_Kazakhstan_latin.svg"
+        "author": "Felix Colatanavanua",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Nausori_Town.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Independence_Day_(Kazakhstan)",
+      "source_url": "https://en.wikipedia.org/wiki/Kings_Road_(Fiji)",
       "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-16-50840e2f",
-      "fact": "December 16 is observed as Day of Reconciliation, formerly celebrated as Day of the Vow by the Afrikaners (South Africa).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/330px-Flag_of_South_Africa.svg.png",
-      "image_credit": {
-        "author": "Flag design by Frederick Brownell, image by Wikimedia Commons users",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Day_of_Reconciliation",
-      "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -234,6 +240,28 @@
       ],
       "popularity": 10,
       "extract": "The 2013 Manila Skyway bus accident occurred on December 16, 2013, between Bicutan and Sucat Exits of South Luzon Expressway in Parañaque, Metro Manila, Philippines, after a bus fell off the Skyway, crushing a delivery van and fatally wounding the van's driver. 19 people died and 19 others were injured. The Highway Patrol Group-National Capital Region-South Luzon Expressway described the incident as the worst to have happened along the Skyway."
+    },
+    {
+      "id": "12-16-2011-d1b336a5",
+      "year": 2011,
+      "year_display": "2011",
+      "category": "events",
+      "title": "Striking oil workers and protesters clashed with police before planned Independence Day…",
+      "summary": "Striking oil workers and protesters clashed with police before planned Independence Day celebrations in Zhanaozen, Kazakhstan, leading to at least 14 deaths and dozens of injuries.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mangystau_Union_Square_Protest_%282011-12-18%29.jpg/330px-Mangystau_Union_Square_Protest_%282011-12-18%29.jpg",
+      "image_credit": {
+        "author": "Amineshaker",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Mangystau_Union_Square_Protest_(2011-12-18).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Zhanaozen_massacre",
+      "is_featured": true,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 40,
+      "extract": "The Zhanaozen massacre (Kazakh: Жаңаөзен оқиғасы, romanized: Jañaözen oqiğasy) took place in Kazakhstan's western Mangystau Region over the weekend of 16–17 December 2011. At least 14 protesters were killed by police in the oil town of Zhanaozen as they clashed with police on the country's Independence Day, with unrest spreading to other towns in the oil-rich oblys, or region. According to Amnesty International, the massacre was a stark illustration of the country's poor human rights record under President Nursultan Nazarbayev."
     },
     {
       "id": "12-16-2011-7d7c34da",
@@ -533,6 +561,29 @@
       "extract": "The Constitution of Bangladesh, officially the Constitution of the People's Republic of Bangladesh, is the supreme law of Bangladesh. The constitution was adopted by the Constituent Assembly of Bangladesh on 4 November 1972, it came into effect on 16 December 1972. The constituent assembly was composed of officials elected in the national and provincial council elections of Pakistan held in 1970. The denial of this electoral body resulted in the Bangladesh Liberation War. The Constitution establishes Bangladesh as a unitary parliamentary republic. Directly borrowing from the four tenets of Mujibism, the political ideas of Sheikh Mujibur Rahman, the constitution states nationalism, socialism, democracy and secularism as its four fundamental principles.\n\nWhile the Constitution nominally declares the protection of fundamental rights and an independent judiciary, it has been often criticized for fostering autocracy and failing to safeguard human rights. The Fundamental Principles of State Policy in Part II are often described as empty rhetoric due to their unjusticiability, while Fundamental Rights in Part III are constrained by extensive, imposable restrictions."
     },
     {
+      "id": "12-16-1971-aee461cd",
+      "year": 1971,
+      "year_display": "1971",
+      "category": "events",
+      "title": "Bangladesh Liberation War and Indo-Pakistani War of 1971: The surrender of the Pakistan Army…",
+      "summary": "Bangladesh Liberation War and Indo-Pakistani War of 1971: The surrender of the Pakistan Army brings an end to both conflicts. This is commemorated annually as Victory Day in Bangladesh and Vijay Diwas in India respectively.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/BangladeshLiberationWarMontage.jpg/330px-BangladeshLiberationWarMontage.jpg",
+      "image_credit": {
+        "author": "ExcelD24",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:BangladeshLiberationWarMontage.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War",
+      "is_featured": false,
+      "providers": [
+        "wikimedia",
+        "muffinlabs"
+      ],
+      "popularity": 88,
+      "extract": "Pakistan, officially the Islamic Republic of Pakistan, is a country in South Asia. It is the fifth-most populous country, with a population of over 241.5 million, having the second-largest Muslim population in the world as of 2023. Islamabad is the nation's capital, while Karachi is its largest city and financial centre. Pakistan is the 33rd-largest country by area. Bounded by the Arabian Sea on the south, the Gulf of Oman on the southwest, and the Sir Creek on the southeast, it shares land borders with India to the east; Afghanistan to the west; Iran to the southwest; and China to the northeast. It shares a maritime border with Oman in the Gulf of Oman, and is separated from Tajikistan in the northwest by Afghanistan's narrow Wakhan Corridor.\n\nPakistan is the site of several ancient cultures, including the 8,500-year-old Neolithic site of Mehrgarh in Balochistan, the Indus Valley Civilisation of the Bronze Age, and the ancient Gandhara civilisation. The regions that compose the modern state of Pakistan were the realm of multiple empires and dynasties, including the Achaemenid, the Maurya, the Kushan, the Gupta; the Umayyad Caliphate in its southern regions, the Hindu Shahis, the Ghaznavids, the Delhi Sultanate, the Samma, the Shah Miris, the Mughals, and finally, the British Raj from 1858 to 1947."
+    },
+    {
       "id": "12-16-1971-cb27cc4c",
       "year": 1971,
       "year_display": "1971",
@@ -554,29 +605,6 @@
       ],
       "popularity": 98,
       "extract": "Bahrain, officially the Kingdom of Bahrain, is an island country in the eastern part of Arabian Peninsula in West Asia. Situated near the western shore of the Persian Gulf, the country comprises a small archipelago of 33 natural islands and an additional 50 artificial islands, centred on Bahrain Island, which makes up around 80 percent of the country's landmass. Bahrain is situated between Qatar and the northeastern coast of Saudi Arabia, to which it is connected by the King Fahd Causeway. The population is 1,588,670 as of 2024, of whom 739,736 (46.6% of the population) are Bahraini nationals, and 848,934 are expatriates (53.4% of the population). Bahrain spans some 760 square kilometres (290 sq mi) and is the third smallest country in Asia after the Maldives and Singapore. The capital and largest city is Manama.\n\nThe area that straddles the present-day territory of Bahrain was once the site of the ancient Dilmun civilisation. It has been famed since antiquity for its pearl fisheries, which were considered the best in the world into the 19th century. Bahrain was one of the earliest areas to be influenced by Islam, during the lifetime of Muhammad in 628. Following a period of Arab rule, Bahrain was ruled by the Portuguese Empire from 1521 until 1602, when they were expelled by Shah Abbas the Great of the Safavid Iran."
-    },
-    {
-      "id": "12-16-1971-aee461cd",
-      "year": 1971,
-      "year_display": "1971",
-      "category": "events",
-      "title": "The surrender of Pakistani forces in Dacca, East Pakistan, concluded the Bangladesh Liberation War…",
-      "summary": "Bangladesh Liberation War and Indo-Pakistani War of 1971: The surrender of the Pakistan Army brings an end to both conflicts. This is commemorated annually as Victory Day in Bangladesh and Vijay Diwas in India respectively.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/330px-Flag_of_Pakistan.svg.png",
-      "image_credit": {
-        "author": "User:Zscout370",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Pakistan",
-      "is_featured": true,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 99,
-      "extract": "Pakistan, officially the Islamic Republic of Pakistan, is a country in South Asia. It is the fifth-most populous country, with a population of over 241.5 million, having the second-largest Muslim population in the world as of 2023. Islamabad is the nation's capital, while Karachi is its largest city and financial centre. Pakistan is the 33rd-largest country by area. Bounded by the Arabian Sea on the south, the Gulf of Oman on the southwest, and the Sir Creek on the southeast, it shares land borders with India to the east; Afghanistan to the west; Iran to the southwest; and China to the northeast. It shares a maritime border with Oman in the Gulf of Oman, and is separated from Tajikistan in the northwest by Afghanistan's narrow Wakhan Corridor.\n\nPakistan is the site of several ancient cultures, including the 8,500-year-old Neolithic site of Mehrgarh in Balochistan, the Indus Valley Civilisation of the Bronze Age, and the ancient Gandhara civilisation. The regions that compose the modern state of Pakistan were the realm of multiple empires and dynasties, including the Achaemenid, the Maurya, the Kushan, the Gupta; the Umayyad Caliphate in its southern regions, the Hindu Shahis, the Ghaznavids, the Delhi Sultanate, the Samma, the Shah Miris, the Mughals, and finally, the British Raj from 1858 to 1947."
     },
     {
       "id": "12-16-1969-b15d36e1",
@@ -1144,24 +1172,6 @@
       "extract": "Charles-Camille Saint-Saëns (UK:, US: ; French: [ʃaʁl kamij sɛ̃sɑ̃ (s)] 9 October 1835 – 16 December 1921) was a French composer, organist, conductor and pianist of the Romantic era. His best-known works include Introduction and Rondo Capriccioso (1863), the Second Piano Concerto (1868), the First Cello Concerto (1872), Danse macabre (1874), the opera Samson and Delilah (1877), the Third Violin Concerto (1880), the Third (\"Organ\") Symphony (1886) and The Carnival of the Animals (1886).\n\nSaint-Saëns was a musical prodigy; he made his concert debut at the age of ten. After studying at the Paris Conservatoire he followed a conventional career as a church organist, first at Saint-Merri, Paris and, from 1858, La Madeleine, the official church of the French Empire. After leaving the post twenty years later, he was a successful freelance pianist and composer, in demand in Europe and the Americas.\n\nAs a young man, Saint-Saëns was enthusiastic for the most modern music of the day, particularly that of Schumann, Liszt and Wagner, although his own compositions were generally within a conventional classical tradition. He was a scholar of musical history and remained committed to the structures worked out by earlier French composers."
     },
     {
-      "id": "12-16-1920-9972472f",
-      "year": 1920,
-      "year_display": "1920",
-      "category": "events",
-      "title": "The Haiyuan earthquake of 8.5Mw rocks the Gansu province in China, killing an estimated 200,000",
-      "summary": "The Haiyuan earthquake of 8.5Mw rocks the Gansu province in China, killing an estimated 200,000.",
-      "image_url": null,
-      "image_credit": null,
-      "source_url": "https://en.wikipedia.org/wiki/1920_Haiyuan_earthquake",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 53,
-      "extract": "The 1920 Haiyuan earthquake (Chinese: 海原大地震; pinyin: Hǎiyuán dà dìzhèn) occurred in Haiyuan County, Ningxia Province, Republic of China at 19:05:53 (UTC+8) on 16 December 1920. It was also called the 1920 Gansu earthquake because Ningxia was a part of Gansu Province when the earthquake occurred. It caused destruction in the Lijunbu-Haiyuan-Ganyanchi area and was assigned the maximum intensity on the Mercalli intensity scale (XII Extreme). Estimates of the death toll range from 258,707 to 273,407, making it one of the deadliest earthquakes in China and disasters in China by death toll."
-    },
-    {
       "id": "12-16-1917-4eae9318",
       "year": 1917,
       "year_display": "1917",
@@ -1649,12 +1659,12 @@
       "category": "births",
       "title": "Stuart Donaldson",
       "summary": "Stuart Donaldson, English-Australian politician, 1st Premier of New South Wales (died 1867)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Stuart_A._Donaldson.jpg/330px-Stuart_A._Donaldson.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Portrait_of_Stuart_A._Donaldson_%28cropped%29.jpg/330px-Portrait_of_Stuart_A._Donaldson_%28cropped%29.jpg",
       "image_credit": {
-        "author": "Not known, see source list",
+        "author": "not stated",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Stuart_A._Donaldson.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Stuart_A._Donaldson_(cropped).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Stuart_Donaldson",
       "is_featured": false,
@@ -1993,12 +2003,12 @@
       "category": "deaths",
       "title": "Afonso de Albuquerque",
       "summary": "Afonso de Albuquerque, Portuguese admiral and politician, 3rd Viceroy of Portuguese India (born 1453)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Retrato_de_Afonso_de_Albuquerque_%28ap%C3%B3s_1545%29_-_Autor_desconhecido.png/330px-Retrato_de_Afonso_de_Albuquerque_%28ap%C3%B3s_1545%29_-_Autor_desconhecido.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Retrato_do_Vice-Rei_Afonso_de_Albuquerque.jpg/330px-Retrato_do_Vice-Rei_Afonso_de_Albuquerque.jpg",
       "image_credit": {
         "author": "Unknown authorUnknown author",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Afonso_de_Albuquerque_(ap%C3%B3s_1545)_-_Autor_desconhecido.png"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Retrato_do_Vice-Rei_Afonso_de_Albuquerque.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Afonso_de_Albuquerque",
       "is_featured": false,
