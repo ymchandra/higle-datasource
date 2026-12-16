@@ -1,17 +1,18 @@
 {
   "date": "12-17",
   "display_date": "December 17",
-  "last_updated": "2026-12-02T09:05:42Z",
+  "last_updated": "2026-12-16T05:31:50Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,94 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-17-1c3a2b7d",
-      "fact": "On December 17, 1967: Harold Holt, the prime minister of Australia, disappeared while swimming near Portsea, Victoria; his body was never recovered.",
-      "tag": "Mystery & Crime",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Harold_Holt_SEATO.jpg/330px-Harold_Holt_SEATO.jpg",
-      "image_credit": {
-        "author": "Frank Wolfe, White House Photo Office",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Harold_Holt_SEATO.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Harold_Holt",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-17-13d204fe",
-      "fact": "On December 17, 2003: SpaceShipOne, piloted by Brian Binnie, makes its first powered and first supersonic flight.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/SpaceShipOne_Flight_15P_photo_Don_Ramey_Logan.jpg/330px-SpaceShipOne_Flight_15P_photo_Don_Ramey_Logan.jpg",
-      "image_credit": {
-        "author": "Don Ramey Logan",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:SpaceShipOne_Flight_15P_photo_Don_Ramey_Logan.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/SpaceShipOne",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-17-9936fb94",
-      "fact": "On December 17, 1989: Fernando Collor de Mello defeats Luiz Inácio Lula da Silva in the second round of the Brazilian presidential election, becoming the first democratically elected President in almost 30 years.",
+      "id": "dyk-12-17-26291d14",
+      "fact": "...that a graffito scratched in the Apollophanes Cave, a rock-cut tomb, is thought to be a woman telling her former lover she is with someone else and asking him not to bang on the wall?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Foto_oficial_do_presidente_Fernando_Collor_de_Melo._%2838405801411%29.jpg/330px-Foto_oficial_do_presidente_Fernando_Collor_de_Melo._%2838405801411%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sidonian_burial_caves%2C_Beit_Guvrin%2C_Israel_%2815713176522%29.jpg/330px-Sidonian_burial_caves%2C_Beit_Guvrin%2C_Israel_%2815713176522%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Ubirajara Dettimar/Presidência da República",
+        "author": "Carole Raddato from FRANKFURT, Germany",
         "license": "CC BY-SA 2.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Foto_oficial_do_presidente_Fernando_Collor_de_Melo._(38405801411).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Sidonian_burial_caves,_Beit_Guvrin,_Israel_(15713176522).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Fernando_Collor_de_Mello",
+      "source_url": "https://en.wikipedia.org/wiki/Apollophanes_Cave",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-17-d191ebc7",
-      "fact": "On December 17, 1945: Kurdistan flag day, the flag of Kurdistan is raised for the first time in Mahabad in eastern Kurdistan.",
+      "id": "dyk-12-17-c3134c85",
+      "fact": "...that VTuber Takane Lui livestreams horse racing?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Flag_of_Kurdistan.svg/330px-Flag_of_Kurdistan.svg.png",
-      "image_credit": {
-        "author": "Unknown authorUnknown author",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Kurdistan.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Flag_of_Kurdistan",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Takane_Lui",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-17-98d44ed6",
-      "fact": "On December 17, 1938: Otto Hahn discovers the nuclear fission of the heavy element uranium, the scientific and technological basis of nuclear energy.",
-      "tag": "Science",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Otto_Hahn_1970.jpg/330px-Otto_Hahn_1970.jpg",
-      "image_credit": {
-        "author": "Basch, [...] / Opdracht Anefo",
-        "license": "CC BY-SA 3.0 nl",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Otto_Hahn_1970.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Otto_Hahn",
+      "id": "dyk-12-17-cc5b574b",
+      "fact": "...that feminist publishers in the women in print movement brought renewed attention to forgotten women's writings by reprinting them for a modern audience?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Women_in_print_movement",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-17-6ba61101",
+      "fact": "...that Chris Mann retired as a police officer after being struck by a drunk driver, then became an attorney representing victims of drunk drivers?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Chris_Mann_by_Shawnee_County_Democrats.jpg/330px-Chris_Mann_by_Shawnee_County_Democrats.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Shawnee County Democrats (#bluekansas)",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Chris_Mann_by_Shawnee_County_Democrats.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Chris_Mann_(politician)",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-17-2c4c8b8f",
+      "fact": "...that the facade of the historic Nihonbashi Nomura Building has been preserved into the base of the Tokyo Midtown Nihonbashi?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Nomura_Securities.JPG/330px-Nomura_Securities.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Lover of Romance",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Nomura_Securities.JPG"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nihonbashi_Nomura_Building",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -144,18 +136,41 @@
       "extract": "Michael Wyschogrod (September 28, 1928 – December 17, 2015) was a Jewish German-American philosopher of religion, Jewish theologian, and activist for Jewish–Christian interfaith dialogue. During his academic career, he taught in philosophy and religion departments of several universities in the United States, Europe, and Israel."
     },
     {
+      "id": "12-17-2015-fa6e8bc4",
+      "year": 2015,
+      "year_display": "2015",
+      "category": "deaths",
+      "title": "Osamu Hayaishi",
+      "summary": "Osamu Hayaishi, American-Japanese biochemist and academic (born 1920)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Osamu_Hayaishi.jpg",
+      "image_credit": {
+        "author": "日本学士院",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Osamu_Hayaishi.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Osamu_Hayaishi",
+      "is_featured": false,
+      "providers": [
+        "wikimedia",
+        "muffinlabs"
+      ],
+      "popularity": 16,
+      "extract": "Osamu Hayaishi MJA (早石 修, Hayaishi Osamu; January 8, 1920 – December 17, 2015), was a Japanese biochemist, physiologist, and military physician. He discovered Oxygenases at the National Institute of Arthritis and Metabolic Diseases, National Institutes of Health in 1955.\n\nCiting his \"outstanding and pioneering contributions to biomedical sciences and enzymology,\" the Wolf Foundation awarded Hayaishi the 1986 Wolf Prize in Medicine \"for his discovery of the oxygenase enzymes and elucidation of their structure and biological importance\".\n\nHayaishi was President of International Union of Biochemistry and Molecular Biology from 1973 to 1976."
+    },
+    {
       "id": "12-17-2014-f2920fcd",
       "year": 2014,
       "year_display": "2014",
       "category": "events",
       "title": "The United States and Cuba re-establish diplomatic relations after severing them in 1961",
       "summary": "The United States and Cuba re-establish diplomatic relations after severing them in 1961.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Cuba_USA_Locator_2.svg/330px-Cuba_USA_Locator_2.svg.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Cuba_United_States_Locator.svg/330px-Cuba_United_States_Locator.svg.png",
       "image_credit": {
-        "author": "The original uploader was Bazonka at English Wikipedia.",
+        "author": "Hogweard",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Cuba_USA_Locator_2.svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Cuba_United_States_Locator.svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations",
       "is_featured": false,
@@ -316,6 +331,29 @@
       ],
       "popularity": 16,
       "extract": "Freddy Breck (Gerhard Breker; 21 January 1942 – 17 December 2008) was a German schlager singer, composer, record producer, and news anchor.\n\nBreck was born in Sonneberg, Thuringia. He studied to be a machinist, then studied singing under Heinz Gietz. He sang schlager songs which were based on well-known classical melodies. His first success was \"Überall auf der Welt\", based on Va, pensiero from Giuseppe Verdi's Nabucco. This he recorded in English as \"We Believe in Tomorrow\" and released it as a single in late 1972 - it topped the South African Charts in early 1973. He went on to score 5 platinum records and 35 gold records over the course of his career.\n\nIn 1978, he issued an English language disc. In the 1980s, he worked as a news presenter for various stations, and wrote music for groups such as the Original Naabtal Duo, the Kastelruther Spatzen and Nina & Mike. He founded his own record label, Sun Day Records, with his wife Astrid in 1998, and in 1999 they released music as a duo, Astrid & Freddy Breck."
+    },
+    {
+      "id": "12-17-2005-105dac09",
+      "year": 2005,
+      "year_display": "2005",
+      "category": "events",
+      "title": "Anti-World Trade Organization protesters riot in Wan Chai, Hong Kong",
+      "summary": "Anti-World Trade Organization protesters riot in Wan Chai, Hong Kong.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/WTO_members_and_observers.svg/330px-WTO_members_and_observers.svg.png",
+      "image_credit": {
+        "author": "BlankMap-World6.svg: Happenstance et al / derivative work: Danlaycock",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:WTO_members_and_observers.svg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+      "is_featured": false,
+      "providers": [
+        "wikimedia",
+        "muffinlabs"
+      ],
+      "popularity": 90,
+      "extract": "The World Trade Organization (WTO) is an intergovernmental organization that regulates and facilitates international trade. Established on 1 January 1995, pursuant to the 1994 Marrakesh Agreement, it succeeded the General Agreement on Tariffs and Trade (GATT), which was created in 1948. As the world's largest international economic organization, the WTO has 166 members, representing over 98% of global trade and global GDP. It is headquartered in Geneva, Switzerland.\n\nThe WTO's primary functions are to provide a framework for negotiating trade agreements and to resolve trade disputes among its members. Its agreements, which are negotiated and signed by the majority of the world's trading nations and ratified in their legislatures, cover trade in goods, services, and intellectual property. The organization operates on the principle of non-discrimination—enshrined in the most-favoured-nation and national treatment provisions—but allows for exceptions for environmental protection, national security, and other objectives.\n\nThe WTO's highest decision-making body is the Ministerial Conference, which convenes biennially and makes decisions by consensus. Day-to-day business is managed by the General Council, composed of representatives from all member states."
     },
     {
       "id": "12-17-2003-426f3ed3",
@@ -1275,8 +1313,8 @@
       "year": 1918,
       "year_display": "1918",
       "category": "events",
-      "title": "About 1,000 demonstrators marched (pictured) on Government House in Darwin, Australia, where they…",
-      "summary": "About 1,000 demonstrators marched (pictured) on Government House in Darwin, Australia, where they burned an effigy of Administrator John Gilruth and demanded his resignation.",
+      "title": "About 1,000 demonstrators marched on Government House in Darwin, Australia, where they burned an…",
+      "summary": "About 1,000 demonstrators marched on Government House in Darwin, Australia, where they burned an effigy of Administrator John Gilruth and demanded his resignation.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Government_House_Darwin.jpg/330px-Government_House_Darwin.jpg",
       "image_credit": {
         "author": null,
@@ -2179,66 +2217,22 @@
       "year": 0,
       "year_display": "",
       "category": "holidays",
-      "title": "Christian feast day: Daniel the Prophet",
-      "summary": "Christian feast day: December 17 (Eastern Orthodox liturgics)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Sir_Peter_Paul_Rubens_-_Daniel_in_the_Lions%27_Den_-_Google_Art_Project.jpg/330px-Sir_Peter_Paul_Rubens_-_Daniel_in_the_Lions%27_Den_-_Google_Art_Project.jpg",
-      "image_credit": {
-        "author": "Peter Paul Rubens",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens_-_Daniel_in_the_Lions%27_Den_-_Google_Art_Project.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Daniel_(biblical_figure)",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 87,
-      "extract": "Daniel (Aramaic and Hebrew: דָּנִיֵּאל, romanized: Dānīyyēʾl, lit. 'God is my Judge'; Greek: Δανιήλ, romanized: Daniḗl; Arabic: دانيال, romanized: Dāniyāl) is the main character of the Book of Daniel. According to the Hebrew Bible, Daniel was a noble Jewish youth of Jerusalem taken into captivity by Nebuchadnezzar II of Babylon, serving the king and his successors with loyalty and ability until the time of the Persian conqueror Cyrus, all the while remaining true to the God of Israel. While some conservative scholars hold that Daniel existed and his book was written in the 6th century BCE, most scholars agree that Daniel, as depicted in the Book of Daniel, was not a historical figure, and that the character was probably based on a similar legendary Daniel from earlier traditions. It follows that much of the book is a cryptic allusion to the reign of the 2nd century BCE Hellenistic king Antiochus IV Epiphanes.\n\nSix cities claim the Tomb of Daniel, the most famous being that in Susa, in southern Iran, at a site known as Shush-e Daniyal."
-    },
-    {
-      "id": "12-17-0-750696f4",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Christian feast day: Josep Manyanet i Vives",
-      "summary": "Christian feast day: Josep Manyanet i Vives",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/PadreManyanetPortrait.jpg",
-      "image_credit": {
-        "author": "www.manyanet-alcobendas.org",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:PadreManyanetPortrait.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Josep_Manyanet_i_Vives",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 15,
-      "extract": "Josep Manyanet i Vives, SF (7 January 1833 – 17 December 1901) was a Catalan Roman Catholic priest and the founder of the Sons of the Holy Family and the Missionary Daughters of the Holy Family. He served in a range of capacities as a parish priest before establishing both religious orders in order to spread devotion to the Holy Family to whom he fostered an intense devotion.\n\nThe sainthood cause commenced under Pope Pius XII on 25 November 1956 – in which he was titled as a Servant of God – while Pope John Paul II named him as Venerable in 1982. The same pope beatified him on his trip to Paris in 1984 and later canonized him as a saint in mid-2004 in Saint Peter's Square."
-    },
-    {
-      "id": "12-17-0-8a5bbc58",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Christian feast day: Lazarus of Bethany (local commemoration in Cuba)",
+      "title": "Christian feast day: Begga",
       "summary": "Christian feast day: Lazarus of Bethany (local commemoration in Cuba)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Eduard_von_Gebhardt_-_The_Raising_of_Lazarus_-_Google_Art_Project_%28cropped%29.jpg/330px-Eduard_von_Gebhardt_-_The_Raising_of_Lazarus_-_Google_Art_Project_%28cropped%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jacob_Jordaens_-_Saint_Begga.jpg/330px-Jacob_Jordaens_-_Saint_Begga.jpg",
       "image_credit": {
-        "author": "Eduard von Gebhardt",
+        "author": "Jacob Jordaens",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Eduard_von_Gebhardt_-_The_Raising_of_Lazarus_-_Google_Art_Project_(cropped).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Saint_Begga.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Lazarus_of_Bethany",
+      "source_url": "https://en.wikipedia.org/wiki/Begga",
       "is_featured": false,
       "providers": [
         "wikimedia"
       ],
-      "popularity": 87,
-      "extract": "Lazarus of Bethany is a figure of the New Testament whose life is restored by Jesus four days after his death, as told in the Gospel of John. The resurrection is considered one of the miracles of Jesus. In the Eastern Orthodox Church, Lazarus is venerated as Righteous Lazarus, the Four-Days Dead. The Eastern Orthodox and Catholic traditions offer varying accounts of the later events of his life.\n\nIn the context of the seven signs in the Gospel of John, the raising of Lazarus at Bethany – today the town of Al-Eizariya in the West Bank, Palestine, which translates to \"the place of Lazarus\" – is the climactic narrative: exemplifying the power of Jesus \"over the last and most irresistible enemy of humanity; death. For this reason, it is given a prominent place in the gospel.\"\n\nThe name Lazarus is frequently used in science and popular culture in reference to apparent restoration to life; for example, the scientific term Lazarus taxon denotes organisms that reappear in the fossil record after a period of apparent extinction, and also the Lazarus sign and the Lazarus syndrome."
+      "popularity": 48,
+      "extract": "Daniel (Aramaic and Hebrew: דָּנִיֵּאל, romanized: Dānīyyēʾl, lit. 'God is my Judge'; Greek: Δανιήλ, romanized: Daniḗl; Arabic: دانيال, romanized: Dāniyāl) is the main character of the Book of Daniel. According to the Hebrew Bible, Daniel was a noble Jewish youth of Jerusalem taken into captivity by Nebuchadnezzar II of Babylon, serving the king and his successors with loyalty and ability until the time of the Persian conqueror Cyrus, all the while remaining true to the God of Israel. While some conservative scholars hold that Daniel existed and his book was written in the 6th century BCE, most scholars agree that Daniel, as depicted in the Book of Daniel, was not a historical figure, and that the character was probably based on a similar legendary Daniel from earlier traditions. It follows that much of the book is a cryptic allusion to the reign of the 2nd century BCE Hellenistic king Antiochus IV Epiphanes.\n\nSix cities claim the Tomb of Daniel, the most famous being that in Susa, in southern Iran, at a site known as Shush-e Daniyal."
     },
     {
       "id": "12-17-0-546748f6",
