@@ -1,17 +1,18 @@
 {
   "date": "12-19",
   "display_date": "December 19",
-  "last_updated": "2026-12-02T09:05:54Z",
+  "last_updated": "2026-12-18T03:48:45Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,76 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-19-1fd51d06",
-      "fact": "On December 19, 1985: Aeroflot Flight 101/435 was hijacked by its co-pilot; it landed in a cow pasture in China, where he was apprehended.",
-      "tag": "Mystery & Crime",
-      "image_url": null,
-      "source_url": "https://en.wikipedia.org/wiki/Aeroflot_Flight_101%2F435",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-19-6304ad45",
-      "fact": "On December 19, 1776: Thomas Paine published the first in a series of pamphlets entitled The American Crisis, opening with the line: \"These are the times that try men's souls.\".",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Laurent_Dabos_%E2%80%93_Thomas_Paine_%E2%80%93_Google_Art_Project.jpg/330px-Laurent_Dabos_%E2%80%93_Thomas_Paine_%E2%80%93_Google_Art_Project.jpg",
+      "id": "dyk-12-19-a65461a5",
+      "fact": "...that small wooden figures called korwars are believed in West Papua to contain the skull and spirit of the deceased, while another aspect of their spirit goes to the Milky Way?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Korwar_figures%2C_northwest_New_Guinea.jpg/330px-Korwar_figures%2C_northwest_New_Guinea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Laurent Dabos",
+        "author": "no publisher indicated, but probably a card issued by the Wereldmuseum (Ethnological Museum), Rotterdam",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Laurent_Dabos_%E2%80%93_Thomas_Paine_%E2%80%93_Google_Art_Project.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Korwar_figures,_northwest_New_Guinea.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Thomas_Paine",
+      "source_url": "https://en.wikipedia.org/wiki/Korwar",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-19-56060802",
-      "fact": "On December 19, 1606: The ships Susan Constant, Godspeed, and Discovery depart England carrying settlers who founded, at Jamestown, Virginia, the first of the thirteen colonies that became the United States.",
-      "tag": "Science",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/JamestownShips.jpg/330px-JamestownShips.jpg",
-      "image_credit": {
-        "author": "Warfieldian",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:JamestownShips.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Susan_Constant",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-19-333f585e",
-      "fact": "On December 19, 2013: The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
-      "tag": "Space",
-      "image_url": null,
-      "source_url": "https://en.wikipedia.org/wiki/European_Space_Agency",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-19-123b6c6a",
-      "fact": "On December 19, 2012: Park Geun-hye is elected the first female president of South Korea.",
+      "id": "dyk-12-19-c096027f",
+      "fact": "...that Eric Armstrong was elected to the Iowa legislature two months after suspending his campaign?",
       "tag": "History Trivia",
       "image_url": null,
-      "source_url": "https://en.wikipedia.org/wiki/Park_Geun-hye",
+      "source_url": "https://en.wikipedia.org/wiki/Eric_Armstrong",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-19-b904dd84",
+      "fact": "...that the uniform of Haiti at the 2026 Winter Olympics initially featured revolutionary leader Toussaint Louverture, but he was removed due to the International Olympic Committee's neutrality policies?",
+      "tag": "Sports",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Haiti.svg/330px-Flag_of_Haiti.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "(colours and size changes of the now deleted versions) Madden, Vzb83, Denelson83, Chanheigeorge, Zscout370 and…",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Haiti_at_the_2026_Winter_Olympics",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-19-b93092f8",
+      "fact": "...that soprano Helen Boatwright was still performing publicly in her 90s?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Helen_Boatwright",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-19-d9533643",
+      "fact": "...that students at Jamia Millia Islamia held demonstrations and a hunger strike to demand the restoration of their student union after twenty years?",
+      "tag": "Inventions",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Site_of_JMISU_Protest_2026_in_Jamia_Millia_Islamia.jpg/330px-Site_of_JMISU_Protest_2026_in_Jamia_Millia_Islamia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Muntaqibah",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Site_of_JMISU_Protest_2026_in_Jamia_Millia_Islamia.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Jamia_Millia_Islamia_student_union_protests_2026",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -130,7 +140,7 @@
       "year": 2016,
       "year_display": "2016",
       "category": "events",
-      "title": "Andrei Karlov (pictured), Russia's ambassador to Turkey, was assassinated at an art gallery in…",
+      "title": "Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara",
       "summary": "Russian ambassador to Turkey Andrei Karlov is assassinated while at an art exhibition in Ankara. The assassin, Mevlüt Mert Altıntaş, is shot and killed by a Turkish guard.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Andrei_Gennadjewitsch_Karlow_3x4_cropped.jpg/330px-Andrei_Gennadjewitsch_Karlow_3x4_cropped.jpg",
       "image_credit": {
@@ -634,7 +644,7 @@
       "year": 1983,
       "year_display": "1983",
       "category": "events",
-      "title": "The Jules Rimet Trophy, awarded to the winner of the FIFA World Cup, was stolen from the offices…",
+      "title": "The Jules Rimet Trophy (replica pictured), awarded to the winner of the FIFA World Cup, was stolen…",
       "summary": "The original FIFA World Cup trophy, the Jules Rimet Trophy, is stolen from the headquarters of the Brazilian Football Confederation in Rio de Janeiro, Brazil.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg/330px-FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg",
       "image_credit": {
@@ -1552,22 +1562,22 @@
       "year": 1912,
       "year_display": "1912",
       "category": "events",
-      "title": "William Van Schaick, captain of the steamship General Slocum which caught fire and killed over one…",
+      "title": "William Van Schaick, captain of the paddle steamer General Slocum which caught fire and killed…",
       "summary": "William Van Schaick, captain of the steamship General Slocum which caught fire and killed over one thousand people, is pardoned by U.S. President William Howard Taft after .mw-parser-output .frac{white-space:nowrap}.mw-parser-output .frac .num,.mw-parser-output .frac .den{font-size:80%;line-height:0;vertical-align:super}.mw-parser-output .frac .den{vertical-align:sub}.mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}3+1⁄2 years in Sing Sing prison.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/%22Look_out%22_%28Transport_Steamer%29_on_Tennessee_River_-_NARA_-_5289791_restored.jpg/330px-%22Look_out%22_%28Transport_Steamer%29_on_Tennessee_River_-_NARA_-_5289791_restored.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Captain_William_H._Van_Schaick.jpg/330px-Captain_William_H._Van_Schaick.jpg",
       "image_credit": {
-        "author": "Mathew Benjamin Brady",
+        "author": "Unknown authorUnknown author",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:%22Look_out%22_(Transport_Steamer)_on_Tennessee_River_-_NARA_-_5289791_restored.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Captain_William_H._Van_Schaick.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Steamboat",
+      "source_url": "https://en.wikipedia.org/wiki/William_Van_Schaick",
       "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
       ],
-      "popularity": 76,
+      "popularity": 1,
       "extract": "A steamboat is a boat that is propelled primarily by steam power, typically driving propellers or paddlewheels. The term steamboat is used to refer to small steam-powered vessels working on lakes, rivers, and in short-sea shipping. The development of the steamboat led to the larger steamship, which is a seaworthy and often ocean-going ship.\n\nSteamboats sometimes use the prefix designation SS, S.S. or S/S (for 'Screw Steamer') or PS (for 'Paddle Steamer'); however, these designations are most often used for steamships."
     },
     {
@@ -2035,8 +2045,8 @@
       "year": 1776,
       "year_display": "1776",
       "category": "events",
-      "title": "Thomas Paine published the first in a series of pamphlets entitled The American Crisis, opening…",
-      "summary": "Thomas Paine published the first in a series of pamphlets entitled The American Crisis, opening with the line: \"These are the times that try men's souls.\"",
+      "title": "Thomas Paine publishes one of a series of pamphlets in The Pennsylvania Journal entitled \"The…",
+      "summary": "Thomas Paine publishes one of a series of pamphlets in The Pennsylvania Journal entitled \"The American Crisis\".",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Laurent_Dabos_%E2%80%93_Thomas_Paine_%E2%80%93_Google_Art_Project.jpg/330px-Laurent_Dabos_%E2%80%93_Thomas_Paine_%E2%80%93_Google_Art_Project.jpg",
       "image_credit": {
         "author": "Laurent Dabos",
