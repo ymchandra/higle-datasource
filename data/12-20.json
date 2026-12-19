@@ -1,17 +1,18 @@
 {
   "date": "12-20",
   "display_date": "December 20",
-  "last_updated": "2026-12-02T09:05:58Z",
+  "last_updated": "2026-12-19T03:44:25Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,94 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-20-330cde1a",
-      "fact": "On December 20, 1977: With the approval of the State Council, China's two largest newspapers, the People's Daily and the Guangming Daily, publish in full for the first time the Second Chinese Character Simplification Scheme.",
-      "tag": "Oddities",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E5%9C%8B%E5%BE%BD.svg/330px-%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E5%9C%8B%E5%BE%BD.svg.png",
-      "image_credit": {
-        "author": "multiple people, e.g. Lin Huiyin and Liang Sicheng, see [2]",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E5%9C%8B%E5%BE%BD.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/State_Council_of_China",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-20-0e408ff9",
-      "fact": "On December 20, 2019: The United States Space Force becomes the first new branch of the United States Armed Forces since 1947.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/United_States_Space_Force_emblem.svg/330px-United_States_Space_Force_emblem.svg.png",
-      "image_credit": {
-        "author": "Own work",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:United_States_Space_Force_emblem.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/United_States_Space_Force",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-20-d6084660",
-      "fact": "On December 20, 2007: Elizabeth II becomes the oldest monarch in the history of the United Kingdom, surpassing Queen Victoria, who lived for 81 years and 243 days.",
-      "tag": "Oddities",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg/330px-Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg",
-      "image_credit": {
-        "author": "Donald McKague",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Elizabeth_II",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-20-34886adb",
-      "fact": "On December 20, 2004: A gang of thieves steal £26.5 million worth of currency from the Donegall Square West headquarters of Northern Bank in Belfast, Northern Ireland, United Kingdom, one of the largest bank robberies in British history.",
-      "tag": "Mystery & Crime",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Northern_Bank%2C_Belfast%2C_May_2010.JPG/330px-Northern_Bank%2C_Belfast%2C_May_2010.JPG",
-      "image_credit": {
-        "author": "Ardfern",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Northern_Bank,_Belfast,_May_2010.JPG"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Northern_Bank_robbery",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-20-528d1a48",
-      "fact": "On December 20, 1968: The Zodiac Killer murders his first two officially confirmed victims, David Arthur Faraday and Betty Lou Jensen, on Lake Herman Road in Benicia, California, United States.",
+      "id": "dyk-12-20-9a09e0f4",
+      "fact": "...that Charles J. Beerstecher, one of the first three members of the California Railroad Commission, was a socialist?",
       "tag": "History Trivia",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Zodiac-Killer.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Charles_Julius_Beerstecher_Oval_Alt_Trim_Edit.png/330px-Charles_Julius_Beerstecher_Oval_Alt_Trim_Edit.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "San Francisco Police Department",
+        "author": "Unknown photographer, courtesy of St. Helena Historical Society",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Zodiac-Killer.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Charles_Julius_Beerstecher_Oval_Alt_Trim_Edit.png"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Zodiac_Killer",
+      "source_url": "https://en.wikipedia.org/wiki/Charles_J._Beerstecher",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-20-77824370",
+      "fact": "...that the construction of the first dedicated opera house in Turkey has been on hold since May 2023 and is expected to restart by the end of 2026 after revisions?",
+      "tag": "Culture",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/İzmir_Opera_House",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-20-e296c263",
+      "fact": "...that the AI VTuber Neuro-sama broke a world record after another VTuber promised to \"show feet\"?",
+      "tag": "Oddities",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Neuro-sama",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-20-27afe3b0",
+      "fact": "...that Australia's first treaty with Indigenous peoples was criticised by an Indigenous politician as integrating with \"colonial government systems\" rather than delivering full sovereign independence?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Coat_of_Arms_of_Victoria.svg/330px-Coat_of_Arms_of_Victoria.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Squiresy92 including elements from Sodacan",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Victoria.svg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Statewide_Treaty_Act_2025",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-20-5ee776fb",
+      "fact": "...that a 17th-century Mughal craftsman created a seamless celestial globe that shows the location of 1,018 stars?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Khalili_Collection_Islamic_Art_sci_0045.1.jpg/330px-Khalili_Collection_Islamic_Art_sci_0045.1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Khalili Collections",
+        "license": "CC BY-SA 3.0 igo",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Islamic_Art_sci_0045.1.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Muhammad_Saleh_Thattvi",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -134,13 +126,13 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Banner_at_Pre%C4%8Dko_elementary.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Zagreb_school_stabbing",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Zagreb_school_stabbing",
       "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
       ],
-      "popularity": 34,
+      "popularity": 5,
       "extract": "On 20 December 2024, a mass stabbing occurred at Prečko Elementary School in Zagreb, Croatia. 19-year-old Leonardo Mušančić stabbed seven people, resulting in the death of a 7-year-old student. Six others, five students and a teacher, also sustained injuries."
     },
     {
@@ -265,7 +257,7 @@
       "category": "events",
       "title": "Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being…",
       "summary": "The Portrait of Suzanne Bloch (1904), by the Spanish artist Pablo Picasso, and O Lavrador de Café by Brazilian modernist painter Cândido Portinari, are stolen from the São Paulo Museum of Art in Brazil. Both will be recovered a few weeks later.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pablo_picasso_1.jpg/330px-Pablo_picasso_1.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg",
       "image_credit": {
         "author": "Argentina. Revista Vea y Lea",
         "license": "Public domain",
@@ -286,7 +278,7 @@
       "year": 2004,
       "year_display": "2004",
       "category": "events",
-      "title": "A gang of thieves steal £26.5 million worth of currency from the Donegall Square West headquarters…",
+      "title": "£26.5 million in cash was stolen from the headquarters of Northern Bank in Belfast, Northern…",
       "summary": "A gang of thieves steal £26.5 million worth of currency from the Donegall Square West headquarters of Northern Bank in Belfast, Northern Ireland, United Kingdom, one of the largest bank robberies in British history.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Northern_Bank%2C_Belfast%2C_May_2010.JPG/330px-Northern_Bank%2C_Belfast%2C_May_2010.JPG",
       "image_credit": {
@@ -296,7 +288,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Northern_Bank,_Belfast,_May_2010.JPG"
       },
       "source_url": "https://en.wikipedia.org/wiki/Northern_Bank_robbery",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -342,7 +334,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Lisbonagreement.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Handover_of_Macau",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -511,8 +503,8 @@
       "year": 1989,
       "year_display": "1989",
       "category": "events",
-      "title": "The United States invasion of Panama deposes Manuel Noriega",
-      "summary": "The United States invasion of Panama deposes Manuel Noriega.",
+      "title": "The United States began an invasion of Panama to topple Manuel Noriega's government after years of…",
+      "summary": "The United States began an invasion of Panama to topple Manuel Noriega's government after years of escalating tension.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Operation_Just_Cause_b.jpg/330px-Operation_Just_Cause_b.jpg",
       "image_credit": {
         "author": "File:Operation Just Cause.png: LLs derivative work: Georgfotoart",
@@ -521,7 +513,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Operation_Just_Cause_b.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/United_States_invasion_of_Panama",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -1066,8 +1058,8 @@
       "year": 1951,
       "year_display": "1951",
       "category": "events",
-      "title": "Experimental Breeder Reactor I near Arco, Idaho, U.S., became the world's first…",
-      "summary": "Experimental Breeder Reactor I near Arco, Idaho, U.S., became the world's first electricity-generating nuclear power plant when it became able to illuminate four 200-watt light bulbs.",
+      "title": "Experimental Breeder Reactor I (EBR-I) near Arco, Idaho, U.S., became the world's first operating…",
+      "summary": "Experimental Breeder Reactor I (EBR-I) near Arco, Idaho, U.S., became the world's first operating nuclear power plant, generating electricity to turn on four 200-watt light bulbs (pictured).",
       "image_url": null,
       "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
@@ -1291,7 +1283,7 @@
       "image_url": null,
       "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/Captain_America",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -1728,12 +1720,12 @@
       "category": "births",
       "title": "Robert J. Van de Graaff",
       "summary": "Robert J. Van de Graaff, American physicist and academic, invented the Van de Graaff generator (died 1967)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Robert_J_van_de_Graaff_faculty_portrait_cropped.png/330px-Robert_J_van_de_Graaff_faculty_portrait_cropped.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Robert_J_van_de_Graaff_faculty_portrait_restoration.jpg/330px-Robert_J_van_de_Graaff_faculty_portrait_restoration.jpg",
       "image_credit": {
         "author": "Unknown authorUnknown author",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Robert_J_van_de_Graaff_faculty_portrait_cropped.png"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Robert_J_van_de_Graaff_faculty_portrait_restoration.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Robert_J._Van_de_Graaff",
       "is_featured": false,
@@ -2088,8 +2080,8 @@
       "year": 1334,
       "year_display": "1334",
       "category": "events",
-      "title": "Cardinal Jacques Fournier, a Cistercian monk, is elected Pope Benedict XII",
-      "summary": "Cardinal Jacques Fournier, a Cistercian monk, is elected Pope Benedict XII.",
+      "title": "Cardinal Jacques Fournier, a Cistercian monk, was elected Pope Benedict XII",
+      "summary": "Cardinal Jacques Fournier, a Cistercian monk, was elected Pope Benedict XII.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Template-Cardinal_%28Bishop%29.svg/330px-Template-Cardinal_%28Bishop%29.svg.png",
       "image_credit": {
         "author": "Own work",
