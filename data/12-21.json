@@ -1,17 +1,18 @@
 {
   "date": "12-21",
   "display_date": "December 21",
-  "last_updated": "2026-12-02T09:06:03Z",
+  "last_updated": "2026-12-20T03:30:24Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,91 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-21-519211ca",
-      "fact": "On December 21, 1937: Snow White and the Seven Dwarfs, the first full-length cel-animated feature in film history, premiered at the Carthay Circle Theatre in Los Angeles.",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Snow_White_and_the_Seven_Dwarfs_%28Style_B%29_poster.jpg/330px-Snow_White_and_the_Seven_Dwarfs_%28Style_B%29_poster.jpg",
+      "id": "dyk-12-21-f39e09ab",
+      "fact": "...that the Danube Flats became the tallest residential building in Austria upon its completion in 2024?",
+      "tag": "Oddities",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Wien_-_Danube_Flats.JPG/330px-Wien_-_Danube_Flats.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Gustaf Tenggren",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Snow_White_and_the_Seven_Dwarfs_(Style_B)_poster.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(film)",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-21-9f0fe530",
-      "fact": "On December 21, 1934: Lieutenant Kijé, the first film composition by Sergei Prokofiev (pictured), premiered.",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kije1934.jpg/330px-Kije1934.jpg",
-      "image_credit": {
-        "author": "Izrail Bograd (1899–1938)",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Kije1934.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Lieutenant_Kij%C3%A9_(Prokofiev)",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-21-9dba25af",
-      "fact": "On December 21, 1923: Nepal and the United Kingdom signed the first treaty that defined the international status of Nepal as an independent and a sovereign nation.",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Map_of_Tibet_in_1905%2C_from-_079_ostindien_%281905%29_%28cropped%29.png/330px-Map_of_Tibet_in_1905%2C_from-_079_ostindien_%281905%29_%28cropped%29.png",
-      "image_credit": {
-        "author": "Herrmann Julius Meyer",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Map_of_Tibet_in_1905,_from-_079_ostindien_(1905)_(cropped).png"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Nepal%E2%80%93Britain_Treaty_of_1923",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-21-12ede4b3",
-      "fact": "On December 21, 1826: Settlers from the United States in Mexican Texas made the first attempt to secede from Mexico, establishing the short-lived Republic of Fredonia.",
-      "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mexican_Texas_1833-en.svg/330px-Mexican_Texas_1833-en.svg.png",
-      "image_credit": {
-        "author": "Kilawyn Punx",
+        "author": "C.Stadler/Bwag",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Mexican_Texas_1833-en.svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Wien_-_Danube_Flats.JPG"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Mexican_Texas",
+      "source_url": "https://en.wikipedia.org/wiki/Danube_Flats",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-21-d57b94b3",
-      "fact": "On December 21, 2020: A great conjunction of Jupiter and Saturn occurs, with the two planets separated in the sky by 0.1 degrees. This is the closest conjunction between the two planets since 1623.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/TheGreatConjunction2020.png/330px-TheGreatConjunction2020.png",
-      "image_credit": {
-        "author": "KSPFanatic102",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:TheGreatConjunction2020.png"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Great_conjunction",
+      "id": "dyk-12-21-37b9b40a",
+      "fact": "...that country singer Zach Top won the first Grammy Award for Best Traditional Country Album after dropping out of a mechanical-engineering degree?",
+      "tag": "Culture",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Zach_Top",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-21-3e09371d",
+      "fact": "...that some climbers use walkie-talkies to communicate when multi-pitch climbing?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Matteo_Della_Bordella_Non_%C3%A8_un_paese_per_vecchi.jpg/330px-Matteo_Della_Bordella_Non_%C3%A8_un_paese_per_vecchi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Ragni di Lecco",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Matteo_Della_Bordella_Non_%C3%A8_un_paese_per_vecchi.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Multi-pitch_climbing",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-21-6fe61110",
+      "fact": "...that Harry W. Low, the first Chinese-American judge in Northern California, also won an Emmy Award?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Harry_W._Low",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-21-cfb11659",
+      "fact": "...that the Arctic Continental Divide intersects the watershed of Wollaston Lake, the world's largest lake that naturally drains to two oceans?",
+      "tag": "Oddities",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%28Facsimile%29_Map_of_North_America_Drawn_by_J._Arrowsmith._Select_Committee_on_the_Hudson%27s_Bay_Company._Nos._224._260._%28IA_dr_facsimile-map-of-north-america-drawn-by-j-arrowsmith-select-committee-_-0009022%29_%28cropped%29.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "John Arrowsmith / Alaskan Boundary Tribunal; Henry Howard Pranter / (U.S.) Government Printing Office; A. Hoen & Co.",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:(Facsimile)_Map_of_North_America_Drawn_by_J._Arrowsmith._Select_Committee_on_the_Hudson%27s_Bay_Company._Nos._224._260._(IA_dr_facsimile-map-of-north-america-drawn-by-j-arrowsmith-select-committee-_-0009022)_(cropped).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Arctic_Divide",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -789,7 +784,7 @@
       "year_display": "1965",
       "category": "events",
       "title": "The United Nations adopted the International Convention on the Elimination of All Forms of Racial…",
-      "summary": "The United Nations adopted the International Convention on the Elimination of All Forms of Racial Discrimination, which 88 member states have since signed.",
+      "summary": "The United Nations adopted the International Convention on the Elimination of All Forms of Racial Discrimination.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_United_Nations.svg/330px-Flag_of_the_United_Nations.svg.png",
       "image_credit": {
         "author": "See File history below for details. Denelson83, Zscout370 ve Madden",
@@ -1269,7 +1264,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Kije1934.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Lieutenant_Kij%C3%A9_(Prokofiev)",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -1322,28 +1317,6 @@
       ],
       "popularity": 15,
       "extract": "Isaac Lee Patterson (September 17, 1859 – December 21, 1929) was the 18th governor of Oregon from 1927 to 1929. An Oregon native, he served in the Oregon Legislative Assembly from 1918 to 1922, and was a farmer in the Willamette Valley. He was the first governor of Oregon born in the state after it was admitted to the Union."
-    },
-    {
-      "id": "12-21-1923-5f7b7936",
-      "year": 1923,
-      "year_display": "1923",
-      "category": "events",
-      "title": "Nepal and the United Kingdom signed the first treaty that defined the international status of…",
-      "summary": "Nepal and the United Kingdom signed the first treaty that defined the international status of Nepal as an independent and a sovereign nation.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Map_of_Tibet_in_1905%2C_from-_079_ostindien_%281905%29_%28cropped%29.png/330px-Map_of_Tibet_in_1905%2C_from-_079_ostindien_%281905%29_%28cropped%29.png",
-      "image_credit": {
-        "author": "Herrmann Julius Meyer",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Map_of_Tibet_in_1905,_from-_079_ostindien_(1905)_(cropped).png"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Nepal%E2%80%93Britain_Treaty_of_1923",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 33,
-      "extract": "The Nepal–Britain Treaty was first discussed in 1921 and the final treaty was signed on 21 December 1923 in Singha Durbar. The 1923 Treaty of Friendship between Nepal and Great Britain formally affirmed the independent status of both countries. Article 1 stated that “the two Governments agree mutually to acknowledge and respect each other's independence, both internal and external.” Although the treaty is often described as Britain’s reaffirmation of Nepalese independence, its wording was explicitly reciprocal, with both governments acknowledging and respecting each other’s internal and external independence.The treaty was recorded in 1925 in the League of Nations."
     },
     {
       "id": "12-21-1923-372da2b0",
@@ -1703,8 +1676,30 @@
       "year": 1879,
       "year_display": "1879",
       "category": "events",
-      "title": "the fictional character of Nora Helmer is first portrayed by Betty Hennings (pictured) at a…",
-      "summary": "the fictional character of Nora Helmer is first portrayed by Betty Hennings (pictured) at a showing of A Doll's House at the Royal Danish Theatre.",
+      "title": "Henrik Ibsen's play A Doll's House premiered at the Royal Danish Theatre in Copenhagen, Denmark…",
+      "summary": "Henrik Ibsen's play A Doll's House premiered at the Royal Danish Theatre in Copenhagen, Denmark, with Betty Hennings in the role of Nora Helmer (pictured).",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ibsen_by_Olrik.jpg/330px-Ibsen_by_Olrik.jpg",
+      "image_credit": {
+        "author": "Henrik Olrik",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ibsen_by_Olrik.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Henrik_Ibsen",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 90,
+      "extract": "Nora Helmer is a fictional character in Henrik Ibsen's 1879 play A Doll's House. She is introduced as a seemingly devoted wife and mother, living in a comfortable middle-class home with her husband Torvald, a recently promoted bank manager, and their three children. After committing forgery to pay for her husband's medical treatment without his knowledge, Nora attempts to deal with the consequences that threaten her marriage.\n\nNora is based on Laura Kieler, a Norwegian journalist and close friend of Ibsen's, who also allegedly committed forgery in order to finance a trip to Italy. Nora's character sparked significant controversy upon the play's release, particularly due to her decision to abandon her domestic life, which challenged 19th-century gender norms. Over time, she has been reinterpreted as a feminist icon and a heroine symbolizing women's struggle for autonomy and self-determination. Her characterization inspired literary and political discussions worldwide, influencing debates on gender roles, marriage, and individual freedom, particularly in early feminist movements and 20th-century Chinese intellectual discourse."
+    },
+    {
+      "id": "12-21-1879-33991cd8",
+      "year": 1879,
+      "year_display": "1879",
+      "category": "events",
+      "title": "the fictional character of Nora Helmer is first portrayed by Betty Hennings at a showing of A…",
+      "summary": "the fictional character of Nora Helmer is first portrayed by Betty Hennings at a showing of A Doll's House at the Royal Danish Theatre.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Betty_Hennings_Nora_1_%28cropped%29.jpg/330px-Betty_Hennings_Nora_1_%28cropped%29.jpg",
       "image_credit": {
         "author": "J. A. Schulz",
@@ -1713,7 +1708,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Betty_Hennings_Nora_1_(cropped).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Nora_Helmer",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -1884,12 +1879,12 @@
       "category": "events",
       "title": "Egyptian–Ottoman War: Egyptian forces decisively defeat Ottoman troops at the Battle of Konya",
       "summary": "Egyptian–Ottoman War: Egyptian forces decisively defeat Ottoman troops at the Battle of Konya.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/1851_Henry_Warren_Map_of_Syria_%28cropped%29.jpg/330px-1851_Henry_Warren_Map_of_Syria_%28cropped%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82%D1%81%D0%BA%D0%BE-%D1%82%D1%83%D1%80%D0%B5%D1%86%D0%BA%D0%B8%D0%B5_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg/330px-thumbnail.jpg",
       "image_credit": {
-        "author": "Henry Warren",
+        "author": "«ВЭС». (СПб; 1912 год).",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:1851_Henry_Warren_Map_of_Syria_(cropped).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82%D1%81%D0%BA%D0%BE-%D1%82%D1%83%D1%80%D0%B5%D1%86%D0%BA%D0%B8%D0%B5_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_(%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3,_1911-1915).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Ottoman_War_(1831%E2%80%931833)",
       "is_featured": false,
@@ -2261,21 +2256,21 @@
       "year": 0,
       "year_display": "",
       "category": "holidays",
-      "title": "Christian feast day: O Oriens",
+      "title": "Christian feast day: Andrew Dũng-Lạc",
       "summary": "Christian feast day: December 21 (Eastern Orthodox liturgics)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/O_antienne_Clavis.png/330px-O_antienne_Clavis.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Saint_Paul_Catholic_Church_%28Westerville%2C_Ohio%29_-_Saint_Andrew_Dung_Lac.jpg/330px-Saint_Paul_Catholic_Church_%28Westerville%2C_Ohio%29_-_Saint_Andrew_Dung_Lac.jpg",
       "image_credit": {
-        "author": "Castorepollux. Ordre des prêcheurs",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:O_antienne_Clavis.png"
+        "author": "Nheyob (cropped by Rabanus Flavus)",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul_Catholic_Church_(Westerville,_Ohio)_-_Saint_Andrew_Dung_Lac.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/O_Antiphons",
+      "source_url": "https://en.wikipedia.org/wiki/Andrew_D%C5%A9ng-L%E1%BA%A1c",
       "is_featured": false,
       "providers": [
         "wikimedia"
       ],
-      "popularity": 49,
+      "popularity": 55,
       "extract": "The O Antiphons (also known as the Great Advent Antiphons or Great Os) are antiphons used at Vespers during the Magnificat on the last seven days of Advent in Western Christian traditions. They likely date to sixth-century Italy, when Boethius refers to the text in The Consolation of Philosophy. They subsequently became one of the key musical features of the days leading up to Christmas.\n\nIn the English-speaking world they are best known in their amalgamated form as the 18th-century hymn \"O Come, O Come, Emmanuel\"."
     },
     {
