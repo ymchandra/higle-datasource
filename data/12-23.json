@@ -1,17 +1,18 @@
 {
   "date": "12-23",
   "display_date": "December 23",
-  "last_updated": "2026-12-02T09:06:13Z",
+  "last_updated": "2026-12-22T05:24:59Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,94 +29,91 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-23-5f86f988",
-      "fact": "On December 23, 1986: Voyager, piloted by Dick Rutan and Jeana Yeager, lands at Edwards Air Force Base in California becoming the first aircraft to fly non-stop around the world without aerial or ground refueling.",
+      "id": "dyk-12-23-ec9a6fcd",
+      "fact": "...that the architect of the Van Allen Building reportedly directed its construction while sitting on a keg of nails across the street?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Voyager_aircraft_return_from_non-stop_trip_around_the_world_%28EC87-0029-02%29.jpg/330px-Voyager_aircraft_return_from_non-stop_trip_around_the_world_%28EC87-0029-02%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/July_18%2C_2005_249_1.JPG/330px-July_18%2C_2005_249_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "NASA Armstrong Flight Research Center / NASA/Thomas Harrop",
+        "author": "Michael J. Kearney",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Voyager_aircraft_return_from_non-stop_trip_around_the_world_(EC87-0029-02).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:July_18,_2005_249_1.JPG"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Rutan_Voyager",
+      "source_url": "https://en.wikipedia.org/wiki/Van_Allen_Building",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-23-8c6f10d4",
-      "fact": "On December 23, 1972: The Immaculate Reception is caught by Franco Harris to win the Pittsburgh Steelers their first ever playoff victory, after defeating the Oakland Raiders.",
+      "id": "dyk-12-23-ae8b2bfe",
+      "fact": "...that Ookami Mio was taught tarot reading by a professional fortune-teller in a series of streams?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Three_Rivers_Stadium.jpg/330px-Three_Rivers_Stadium.jpg",
-      "image_credit": {
-        "author": "dbking",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Three_Rivers_Stadium.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Immaculate_Reception",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Ookami_Mio",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-23-fc76ea00",
-      "fact": "On December 23, 1970: The North Tower of the World Trade Center in Manhattan, New York, New York is topped out at 417 metres (1,368 ft), making it the tallest building in the world.",
-      "tag": "Oddities",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Photo_of_WTC1_%28cropped%29.jpg/330px-Photo_of_WTC1_%28cropped%29.jpg",
+      "id": "dyk-12-23-180264db",
+      "fact": "...that the parliamentary seat of Singaporean politician Raeesah Khan was left vacant after her resignation?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Raeesah_Khan_2_%28cropped%29.jpg/330px-Raeesah_Khan_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Carol M. Highsmith",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Photo_of_WTC1_(cropped).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/1_World_Trade_Center_(1970%E2%80%932001)",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-23-b19324aa",
-      "fact": "On December 23, 1947: The transistor is first demonstrated at Bell Laboratories.",
-      "tag": "Inventions",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Transbauformen.jpg/330px-Transbauformen.jpg",
-      "image_credit": {
-        "author": "Ulfbastel",
-        "license": "CC BY-SA 3.0",
-        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Transbauformen.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Transistor",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-23-6f20caf1",
-      "fact": "On December 23, 1893: The opera Hansel and Gretel by Engelbert Humperdinck is first performed.",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Haensel_und_Gretel_1822-Michelides.jpg/330px-Haensel_und_Gretel_1822-Michelides.jpg",
-      "image_credit": {
-        "author": "Christian Michelides",
+        "author": "The Workers' Party of Singapore",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Haensel_und_Gretel_1822-Michelides.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Raeesah_Khan_2_(cropped).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Hansel_and_Gretel_(opera)",
+      "source_url": "https://en.wikipedia.org/wiki/Resignation_of_Raeesah_Khan",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-23-a4e72674",
+      "fact": "...that Herman S. Hoffman used a fortune inherited from his first wife to enforce his personal preferences about clerical vestments?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Herman_Hoffman.jpg/330px-Herman_Hoffman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Herman_Hoffman.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Herman_S._Hoffman",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-23-79adca7c",
+      "fact": "...that fossils of plane-tree fruits in Macginicarpa were originally misidentified as cattail relatives?",
+      "tag": "Science",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Fossil_Macginicarpa_manchesteri_fruit_v2.jpg/330px-Fossil_Macginicarpa_manchesteri_fruit_v2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Kevmin",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Fossil_Macginicarpa_manchesteri_fruit_v2.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Macginicarpa",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -334,28 +332,6 @@
       ],
       "popularity": 21,
       "extract": "On 23 December 2008, a coup d'état occurred in Guinea, shortly after the death of long-time president Lansana Conté. A junta called the National Council for Democracy and Development (French: Conseil National de la Démocratie et du Development, CNDD), headed by Captain Moussa Dadis Camara, seized power and announced that it planned to rule the country for two years prior to a new presidential election. Camara did indeed step down after Alpha Condé was elected in the 2010 election."
-    },
-    {
-      "id": "12-23-2008-aac0e670",
-      "year": 2008,
-      "year_display": "2008",
-      "category": "events",
-      "title": "The Guinean military engineered a coup d'état, announcing that it planned to rule the country for…",
-      "summary": "The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Guinea_Military_emblem.svg/330px-Guinea_Military_emblem.svg.png",
-      "image_credit": {
-        "author": "FOX 52",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Guinea_Military_emblem.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces",
-      "is_featured": true,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 32,
-      "extract": "The Guinean Armed Forces (French: Forces armées guinéennes) are the armed forces of Guinea. They are responsible for the territorial security of Guinea's border and the defence of the country against external attack and aggression.\n\nGuinea's armed forces are divided into five branches – army, navy, air force, the paramilitary National Gendarmerie and the Republican Guard – whose chiefs report to the Chairman of the Joint Chiefs of Staff, who is subordinate to the Minister of Defense. In addition, regime security forces include the National Police Force (Sûreté National). The Gendarmerie, responsible for internal security, has a strength of several thousand, and is armed with military equipment. It is aided by the Republican Guard, which provides protection for government officials."
     },
     {
       "id": "12-23-2007-fdb7e47b",
@@ -945,22 +921,17 @@
       "year": 1954,
       "year_display": "1954",
       "category": "events",
-      "title": "First successful kidney transplant is performed by J. Hartwell Harrison and Joseph Murray",
-      "summary": "First successful kidney transplant is performed by J. Hartwell Harrison and Joseph Murray.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Kidtransplant.svg/330px-Kidtransplant.svg.png",
-      "image_credit": {
-        "author": "Wiremu Stadtwald Demchick",
-        "license": "CC BY 3.0",
-        "license_url": "https://creativecommons.org/licenses/by/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Kidtransplant.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Kidney_transplantation",
-      "is_featured": false,
+      "title": "Drs. Joseph E. Murray, J. Hartwell Harrison and others at the Peter Bent Brigham Hospital in…",
+      "summary": "Drs. Joseph E. Murray, J. Hartwell Harrison and others at the Peter Bent Brigham Hospital in Boston performed the first successful case of kidney transplantation.",
+      "image_url": null,
+      "image_credit": null,
+      "source_url": "https://en.wikipedia.org/wiki/Joseph_E._Murray",
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
       ],
-      "popularity": 59,
+      "popularity": 50,
       "extract": "Kidney transplant or renal transplant is the organ transplant of a kidney into a patient with end-stage kidney disease (ESRD). Kidney transplant is typically classified as deceased-donor (formerly known as cadaveric) or living-donor transplantation depending on the source of the donor organ. Living-donor kidney transplants are further characterized as genetically related (living-related) or non-related (living-unrelated) transplants, depending on whether a biological relationship exists between the donor and recipient. The first successful kidney transplant was performed in 1954 by a team including Joseph Murray, the recipient's surgeon, and Hartwell Harrison, surgeon for the donor. Murray was awarded a Nobel Prize in Physiology or Medicine in 1990 for this and other work. In 2018, an estimated 95,479 kidney transplants were performed worldwide, 36% of which came from living donors.\n\nBefore receiving a kidney transplant, a person with ESRD must undergo a thorough medical evaluation to make sure that they are healthy enough to undergo transplant surgery. If they are deemed a good candidate, they can be placed on a waiting list to receive a kidney from a deceased donor. Once they are placed on the waiting list, they can receive a new kidney very quickly, or they may have to wait many years; in the United States, the average waiting time is three to five years."
     },
     {
@@ -1671,8 +1642,8 @@
       "year": 1823,
       "year_display": "1823",
       "category": "events",
-      "title": "The poem \"Account of a Visit from St. Nicholas,\" also known as \"'Twas the Night Before Christmas,\"…",
-      "summary": "The poem \"Account of a Visit from St. Nicholas,\" also known as \"'Twas the Night Before Christmas,\" is published anonymously in the Troy Sentinel.",
+      "title": "A Visit from St. Nicholas, also known as The Night Before Christmas, was first published…",
+      "summary": "A Visit from St. Nicholas, also known as The Night Before Christmas, was first published anonymously; authorship was later attributed to Clement Clarke Moore.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/A_Visit_From_St_Nicholas_-_Troy_Sentinel_%28cropped%29.png/330px-A_Visit_From_St_Nicholas_-_Troy_Sentinel_%28cropped%29.png",
       "image_credit": {
         "author": "poem by Clement Moore or Henry Livinsgston",
@@ -1681,7 +1652,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:A_Visit_From_St_Nicholas_-_Troy_Sentinel_(cropped).png"
       },
       "source_url": "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -1704,7 +1675,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Jane_Austen",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -2150,6 +2121,29 @@
       "extract": "The sack of Aleppo in December 962 was a major victory carried out by the Byzantine Empire under Nikephoros Phokas. Aleppo was the capital of the Hamdanid emir Sayf al-Dawla, the Byzantines' chief antagonist at the time."
     },
     {
+      "id": "12-23-558-db50f68a",
+      "year": 558,
+      "year_display": "558",
+      "category": "events",
+      "title": "Chlothar I is crowned King of the Franks",
+      "summary": "Chlothar I is crowned King of the Franks.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Monnaie_d%27argent_de_Clotaire_Ier.jpeg/330px-Monnaie_d%27argent_de_Clotaire_Ier.jpeg",
+      "image_credit": {
+        "author": null,
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Monnaie_d%27argent_de_Clotaire_Ier.jpeg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Chlothar_I",
+      "is_featured": false,
+      "providers": [
+        "wikimedia",
+        "muffinlabs"
+      ],
+      "popularity": 71,
+      "extract": "Chlothar I, sometime called \"the Old\" (French: le Vieux), (died c. December 561) also anglicised as Clotaire from the original French version, was a king of the Franks of the Merovingian dynasty and one of the four sons of Clovis I.\n\nWith his eldest brother Theuderic (c. 485 – 533/34) being the son of Clovis I and his first wife, Chlothar followed his two elder brothers Chlodomer (495–524) and Childebert I (496–558) as third surviving son of Clovis I and his second wife Queen Clotilde, lastly followed by their sister Clotilde (500–531). The name 'Chlothar' means \"glory\".\n\nIn 511, Chlothar I and his three brothers, Theuderic, Chlodomer and Childebert, inherited their shares of their father's kingdom. Chlothar spent most of his life in a campaign to expand his territories at the expense of his relatives and neighbouring realms in all directions."
+    },
+    {
       "id": "12-23-0-38a8f6c2",
       "year": 0,
       "year_display": "",
@@ -2209,6 +2203,28 @@
       ],
       "popularity": 6,
       "extract": "Abassad was a bishop and martyr of the early Christian church. After being tortured, he was beheaded by the command of Arrianus under Diocletian. His feast day is December 23."
+    },
+    {
+      "id": "12-23-0-e78031d4",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian Feast Day: Anthony of St. Ann Galvão",
+      "summary": "Christian Feast Day: Anthony of St. Ann Galvão",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Freigalvao.jpg/330px-Freigalvao.jpg",
+      "image_credit": {
+        "author": null,
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Freigalvao.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Frei_Galv%C3%A3o",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 32,
+      "extract": "Anthony of St. Ann Galvão (Portuguese: Antônio de Sant'Anna Galvão; 13 May 1739 – 23 December 1822), more commonly known as Frei Galvão, was a Brazilian friar of the Franciscan Order.\n\nOne of the best-known religious figures in colonial Brazil renowned for his healing powers, Galvão was canonized by Pope Benedict XVI on 11 May 2007, becoming the first Brazilian-born saint. He was the second Brazilian to be proclaimed a saint by the Catholic Church."
     },
     {
       "id": "12-23-0-4f094243",
@@ -2314,23 +2330,6 @@
       ],
       "popularity": 36,
       "extract": "The Night of the Radishes (Spanish: Noche de Rábanos) is an annual event held on December 23 in Oaxaca, Mexico, dedicated to the carving of oversized radishes (Raphanus sativus) to create scenes that compete for prizes in various categories.\n\nThe event has its origins in the colonial period when radishes were introduced by the Spanish. Oaxaca has a long wood carving tradition and farmers began carving radishes into figures as a way to attract customers' attention at the Christmas market, which was held in the main square on December 23. In 1897, the city instituted the formal competition. As the city has grown, the government has had to dedicate land to the growing of the radishes used for the event, supervising their growth and distribution to competitors. The event has become very popular, attracting over 100 contestants and thousands of visitors. Since the radishes wilt soon after cutting, the works can only be displayed for a number of hours, which has led to very long lines for those wishing to see them. The event also has displays and competitions for works made with corn husks and dried flowers, which are created with the same themes as those with radishes."
-    },
-    {
-      "id": "12-23-0-cfff1e4e",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Tibb's Eve (Newfoundland and Labrador)",
-      "summary": "Tibb's Eve (Newfoundland and Labrador)",
-      "image_url": null,
-      "image_credit": null,
-      "source_url": "https://en.wikipedia.org/wiki/Tibb's_Eve",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 24,
-      "extract": "Tibb's Eve is a folk expression for a day which will never arrive. A celebration held on 23 December in Newfoundland and Labrador is also known as Tibb's/Tipp's Eve."
     },
     {
       "id": "12-23-0-5950f579",
