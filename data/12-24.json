@@ -1,17 +1,18 @@
 {
   "date": "12-24",
   "display_date": "December 24",
-  "last_updated": "2026-12-02T09:06:18Z",
+  "last_updated": "2026-12-23T04:40:06Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,88 +29,73 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-24-56ea9157",
-      "fact": "On December 24, 1979: The first Ariane 1 rocket is launched from ELA-1 at the Guiana Space Centre.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ariane_1_Le_Bourget_FRA_001.jpg/330px-Ariane_1_Le_Bourget_FRA_001.jpg",
-      "image_credit": {
-        "author": "ignis",
-        "license": "CC BY-SA 3.0",
-        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ariane_1_Le_Bourget_FRA_001.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Ariane_1",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-24-9a10fc09",
-      "fact": "On December 24, 1906: Reginald Fessenden transmits the first radio broadcast; consisting of a poetry reading, a violin solo, and a speech.",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Fessenden.JPG/330px-Fessenden.JPG",
-      "image_credit": {
-        "author": "None listed",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Fessenden.JPG"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Reginald_Fessenden",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-24-2394bf29",
-      "fact": "On December 24, 1818: The first performance of \"Silent Night\" takes place in the Nikolauskirche in Oberndorf, Austria.",
+      "id": "dyk-12-24-83fd5366",
+      "fact": "...that Solange Alexandre co-founded and commanded a Resistance cell of more than thirty men who helped to liberate Touraine from Nazi occupation?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Stille_nacht.jpg/330px-Stille_nacht.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Solange_Alexandre_%281b%29.jpg/330px-Solange_Alexandre_%281b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Franz Xaver Gruber (1787–1863)",
+        "author": "Unknown authorUnknown author Anonymous military ID photograph taken during World War II",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Stille_nacht.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Solange_Alexandre_(1b).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Silent_Night",
+      "source_url": "https://en.wikipedia.org/wiki/Solange_Alexandre",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-24-6ad28f45",
-      "fact": "On December 24, 1777: Kiritimati, also called Christmas Island, is discovered by James Cook.",
-      "tag": "Science",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kiritimati-EO.jpg/330px-Kiritimati-EO.jpg",
-      "image_credit": {
-        "author": "NASA",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Kiritimati-EO.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Kiritimati",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-24-0f595b84",
-      "fact": "On December 24, 1952: First flight of Britain's Handley Page Victor strategic bomber.",
+      "id": "dyk-12-24-7a332d78",
+      "fact": "...that chess has been played in Kazakhstan since at least the late Middle Ages?",
       "tag": "History Trivia",
       "image_url": null,
-      "source_url": "https://en.wikipedia.org/wiki/Handley_Page_Victor",
+      "source_url": "https://en.wikipedia.org/wiki/Chess_in_Kazakhstan",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-24-3bec68a0",
+      "fact": "...that members of a neo-Nazi extremist group are graded using \"Murder Points\" based on their criminal activities?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Maniac_Murder_Cult",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-24-4508126b",
+      "fact": "...that Allie Phillips ran for the Tennessee state house after having to travel out-of-state for an abortion and facing potential sepsis?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Allie_Phillips",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-24-f68cbec8",
+      "fact": "that, due to gender bias in voice technology, most GPS voice-assistant automotive navigation systems other than those in Germany use female voices?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Gender_bias_in_voice_technology",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -246,24 +232,6 @@
       ],
       "popularity": 33,
       "extract": "Frédéric Back (April 8, 1924 – December 24, 2013) was a French-Canadian artist and film director of short animated films. During a long career with Radio-Canada, the French-language service of the Canadian Broadcasting Corporation, he was nominated for four Academy Awards, winning two, for his 1981 film Crac and the 1987 film The Man Who Planted Trees."
-    },
-    {
-      "id": "12-24-2012-611b9adf",
-      "year": 2012,
-      "year_display": "2012",
-      "category": "deaths",
-      "title": "Richard Rodney Bennett",
-      "summary": "Richard Rodney Bennett, English-American composer and academic (born 1936)",
-      "image_url": null,
-      "image_credit": null,
-      "source_url": "https://en.wikipedia.org/wiki/Richard_Rodney_Bennett",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 44,
-      "extract": "Sir Richard Rodney Bennett (29 March 1936 – 24 December 2012) was an English composer and pianist. He was noted for his musical versatility, drawing from such sources as jazz, romanticism, and avant-garde; and for his use of twelve-tone technique and serialism. His body of work included over 200 concert works and 50 scores for film and television. He was also active in jazz, as a composer, a pianist, and an occasional vocalist.\n\nFor his scoring work, Bennett was nominated for a total of 10 BAFTA Awards, winning once for Best Original Music for the film Murder on the Orient Express (1974). He was also nominated for three Academy Awards (Far from the Madding Crowd, 1967; Nicholas and Alexandra, 1971; and Murder on the Orient Express) and three Grammy Awards, among other accolades. He was the International Chair of Composition of the Royal Academy of Music, and was knighted in 1998."
     },
     {
       "id": "12-24-2010-b8d33fbf",
@@ -1241,6 +1209,29 @@
       "extract": "Jean Louis Xavier François Darlan (7 August 1881 – 24 December 1942) was a French admiral and political figure. Born in Nérac, Darlan graduated from the École navale in 1902 and quickly advanced through the ranks following his service during World War I. He was promoted to rear admiral in 1929, vice admiral in 1932, and lieutenant admiral in 1937 before finally being made admiral and Chief of the Naval Staff in 1937. In 1939, Darlan was promoted to admiral of the fleet, a rank created specifically for him.\n\nDarlan was Commander-in-Chief of the French Navy at the beginning of World War II. After France's armistice with Germany in June 1940, Darlan served in Philippe Pétain's Vichy regime as Minister of Marine, and in February 1941 he took over as Vice-President of the Council, Minister of Foreign Affairs, Minister of the Interior and Minister of National Defence, making him the de facto head of the Vichy government. In April 1942, Darlan resigned his ministries to Pierre Laval at German insistence, but retained his position as Commander-in-Chief of the French Armed Forces.\n\nDarlan was in Algiers when the Allies invaded French North Africa in November 1942. Allied commander Dwight D. Eisenhower struck a controversial deal with Darlan, recognising him as High Commissioner of France for North and West Africa."
     },
     {
+      "id": "12-24-1941-c456d04c",
+      "year": 1941,
+      "year_display": "1941",
+      "category": "events",
+      "title": "World War II: Benghazi is conquered by the British Eighth Army",
+      "summary": "World War II: Benghazi is conquered by the British Eighth Army.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Benghazi_2007_Cattedrale.JPG/330px-Benghazi_2007_Cattedrale.JPG",
+      "image_credit": {
+        "author": "Siculo73",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Benghazi_2007_Cattedrale.JPG"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Benghazi",
+      "is_featured": false,
+      "providers": [
+        "wikimedia",
+        "muffinlabs"
+      ],
+      "popularity": 87,
+      "extract": "Benghazi (lit. 'Son of Ghazi') is the second-largest city in Libya as well as the largest city in Cyrenaica, with an estimated population of 859,000 in 2023. Located on the Gulf of Sidra in the Mediterranean, Benghazi is also a major seaport.\n\nA Greek colony named Euesperides had existed in the area from around 525 BC. In the 3rd century BC, it was relocated and refounded as the Ptolemaic city of Berenice. Berenice prospered under the Romans, and after the 3rd century AD it superseded Cyrene and Barca as the centre of Cyrenaica. The city went into decline during the Byzantine period and had already been reduced to a small town before its conquest by the Arabs. After around four centuries of peaceful Ottoman rule, in 1911, Italy captured Benghazi and the rest of Tripolitania from the Ottoman Empire during the Italo-Turkish War. Under Italian rule, Benghazi witnessed a period of extensive development and modernization, particularly in the second half of the 1930s under the Italian Libya colony. The city changed hands several times during World War II and was heavily damaged in the process. After the war Benghazi was rebuilt and became the co-capital of the newly independent Kingdom of Libya. Following the 1969 coup d'état by Muammar Gaddafi, Benghazi lost its capital status and all government offices relocated to Tripoli."
+    },
+    {
       "id": "12-24-1940-dfd2e2c0",
       "year": 1940,
       "year_display": "1940",
@@ -1494,7 +1485,7 @@
       "year_display": "1914",
       "category": "events",
       "title": "World War I: British and German soldiers interrupted fighting to celebrate Christmas, beginning…",
-      "summary": "World War I: British and German soldiers interrupted fighting to celebrate Christmas, beginning the Christmas truce .",
+      "summary": "World War I: British and German soldiers interrupted fighting to celebrate Christmas, beginning the Christmas truce.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Bataille_de_Verdun_1916.jpg/330px-Bataille_de_Verdun_1916.jpg",
       "image_credit": {
         "author": "Collection DocAnciens/docpix.fr",
@@ -1963,7 +1954,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:The_Signing_of_the_Treaty_of_Ghent,_Christmas_Eve,_1814_SAAM-1922.5.2_1.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Ghent",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -2133,29 +2124,6 @@
       "extract": "The Republic of Venice, officially the Most Serene Republic of Venice and traditionally known as La Serenissima, was a maritime republic with its capital in Venice, on the northeastern coast of Italy. Founded, according to tradition, in 697 by Paolo Lucio Anafesto, over the course of its 1,100 years of history it established itself as one of the major European commercial and naval powers. Initially extended in the Dogado area (a territory currently comparable to the Metropolitan City of Venice), during its history it annexed a large part of Northeast Italy, Istria, Dalmatia, the coasts of present-day Montenegro and Albania as well as numerous islands in the Adriatic and eastern Ionian seas. At the height of its expansion, between the 13th and 16th centuries, it also governed Crete, Cyprus, the Peloponnese, a number of Greek islands, as well as several cities and ports in the eastern Mediterranean.\n\nThe islands of the Venetian Lagoon in the 7th century, after having experienced a period of substantial increase in population, were organized into Maritime Venice, a Byzantine duchy dependent on the Exarchate of Ravenna. With the fall of the Exarchate and the weakening of Byzantine power, the Duchy of Venice arose, led by a doge and established on the island of Rialto; it prospered from maritime trade with the Byzantine Empire and other eastern states."
     },
     {
-      "id": "12-24-1294-6cbfe7c7",
-      "year": 1294,
-      "year_display": "1294",
-      "category": "events",
-      "title": "Pope Boniface VIII is elected, replacing St. Celestine V, who had resigned",
-      "summary": "Pope Boniface VIII is elected, replacing St. Celestine V, who had resigned.",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Giotto_-_Bonifatius_VIII_%28cropped%29.jpg",
-      "image_credit": {
-        "author": "Giotto",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Giotto_-_Bonifatius_VIII_(cropped).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Pope_Boniface_VIII",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 78,
-      "extract": "Pope Boniface VIII (Latin: Bonifacius PP. VIII, Italian: Bonifacio VIII; born Benedetto Caetani; c. 1230 – 11 October 1303) was head of the Catholic Church and leader of the Papal States from 24 December 1294 until his death in 1303. The Caetani family was of baronial origin with connections to the papacy. He succeeded Pope Celestine V, who had abdicated from the papal throne. Boniface spent his early pontificate abroad in diplomatic roles.\n\nBoniface VIII put forward some of the strongest claims of any pope to temporal as well as spiritual power. He involved himself often with foreign affairs, including in France, Sicily, Italy, and the First War of Scottish Independence. These views, and his chronic intervention in temporal affairs, led to many bitter quarrels with Albert I of Germany, Philip IV of France, and later Dante Alighieri, who expected the pope to soon arrive at the eighth circle of Hell in his Divine Comedy, among the simoniacs.\n\nBoniface systematized canon law by collecting it in a new volume, the Liber Sextus (1298), which continues to be important source material for canon lawyers. He established the first Catholic jubilee year to take place in Rome. Boniface had first entered into conflict with King Philip IV in 1296 when the latter sought to reinforce the nascent nation state by imposing taxes on the clergy and barring them from administration of the law."
-    },
-    {
       "id": "12-24-1144-ba7ae8fb",
       "year": 1144,
       "year_display": "1144",
@@ -2183,8 +2151,8 @@
       "year": 759,
       "year_display": "759",
       "category": "events",
-      "title": "The Tang-dynasty poet Du Fu departed for Chengdu, where he lived for the next five years and…",
-      "summary": "The Tang-dynasty poet Du Fu departed for Chengdu, where he lived for the next five years and composed poems about life in his thatched cottage.",
+      "title": "Tang dynasty poet Du Fu departs for Chengdu, where he is hosted by fellow poet Pei Di",
+      "summary": "Tang dynasty poet Du Fu departs for Chengdu, where he is hosted by fellow poet Pei Di.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Tang_outline_map%2C_661.svg/330px-Tang_outline_map%2C_661.svg.png",
       "image_credit": {
         "author": "Kanguole",
@@ -2193,7 +2161,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Tang_outline_map,_661.svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Tang_dynasty",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -2206,22 +2174,22 @@
       "year": 640,
       "year_display": "640",
       "category": "events",
-      "title": "Pope John IV is elected, several months after his predecessor's death",
-      "summary": "Pope John IV is elected, several months after his predecessor's death.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Papa_Giovanni_IV.png/330px-Papa_Giovanni_IV.png",
+      "title": "Consecration of Pope John IV following the approval of his election several months after his…",
+      "summary": "Consecration of Pope John IV following the approval of his election several months after his predecessor's death.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/St_Michael_the_Archangel%2C_Findlay%2C_OH_-_bread_and_wine_crop_1.jpg/330px-St_Michael_the_Archangel%2C_Findlay%2C_OH_-_bread_and_wine_crop_1.jpg",
       "image_credit": {
-        "author": "Unidentified painter",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Papa_Giovanni_IV.png"
+        "author": "Nheyob, cropped by Tahc",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:St_Michael_the_Archangel,_Findlay,_OH_-_bread_and_wine_crop_1.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Pope_John_IV",
+      "source_url": "https://en.wikipedia.org/wiki/Consecration_in_Christianity",
       "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
       ],
-      "popularity": 59,
+      "popularity": 52,
       "extract": "Pope John IV (Latin: Ioannes IV; died 12 October 642) was the bishop of Rome from 24 December 640 to his death on 12 October 642. His election followed a four-month vacancy. He wrote to the clergy of Ireland and Scotland to tell them of the mistakes they were making with regard to the time of keeping Easter and condemned Monothelitism as heresy.\n\nAccording to sacred tradition, he created the Catholic Church in Croatia with Abbot Martin."
     },
     {
@@ -2245,6 +2213,28 @@
       ],
       "popularity": 28,
       "extract": "Irmina of Oeren (also called Ermina and Hirmina; died 720) was a saint, founder and abbess of a convent in Oeren, near Trier (Trèves), and co-founder of a convent in Echternach (now eastern Luxembourg). Hagiographer Basil Watkins states that Irmina's 12th century biography is \"unreliable\" and it is likely that \"legends about her family tree spiralled out of control\", but she came from one of the most powerful families in the Merovingian kingdom. She might have been Saint Primina, the daughter of Dagobert I and sister of Saint Modesta. She might have been the daughter of Dagobert II and sister of Saint Adela of Pfalze. Historian Ian Wood stated that Irmina is \"traditionally, and probably correctly, identified as Plectrude's mother\".\n\nAccording to many versions of Irmina's biography, when she was fifteen years old, she was engaged to marry a man named Count Hermann, but just before they were to marry, he was killed in a murder-suicide by one of his servants, who \"admired Irmina and could not bear that his master should have her\".\n\nIrmina then married Hugobert, a magnate from the middle Moselle region, who served as seneschal and was a count of the palace at the Merovingian court during the reigns of Theuderic III and Childebert III."
+    },
+    {
+      "id": "12-24-0-0746c4c7",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Blessed Bartolomeo Maria Dal Monte",
+      "summary": "Christian feast day: Blessed Bartolomeo Maria Dal Monte",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg/330px-Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg",
+      "image_credit": {
+        "author": "Anefo",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Paus_Johannes_Paulus_I_(Bestanddeelnr_929-9074)_(cropped).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Beatification",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
     },
     {
       "id": "12-24-0-605f3b6a",
