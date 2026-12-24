@@ -1,17 +1,18 @@
 {
   "date": "12-25",
   "display_date": "December 25",
-  "last_updated": "2026-12-02T09:06:22Z",
+  "last_updated": "2026-12-24T04:45:23Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,94 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-25-73aeb5ed",
-      "fact": "On December 25, 1815: The Handel and Haydn Society, oldest continually performing arts organization in the United States, gives its first performance.",
-      "tag": "Oddities",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Handel_and_Haydn_Society_Logo_2016.svg/330px-Handel_and_Haydn_Society_Logo_2016.svg.png",
+      "id": "dyk-12-25-55d80560",
+      "fact": "...that the Lotus Temple, whose concrete petals drew comparisons to the Sydney Opera House, was built largely by hand by more than 700 labourers?",
+      "tag": "Culture",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/LotusDelhi.jpg/330px-LotusDelhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Original: Handel and Haydn Society Vectorization: SweetCanadianMullet",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Handel_and_Haydn_Society_Logo_2016.svg"
+        "author": "Vandelizer",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:LotusDelhi.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Handel_and_Haydn_Society",
+      "source_url": "https://en.wikipedia.org/wiki/Lotus_Temple",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-25-144d88a5",
-      "fact": "On December 25, 1968: Apollo program: Apollo 8 performs the first successful Trans-Earth injection (TEI) maneuver, sending the crew and spacecraft on a trajectory back to Earth from Lunar orbit.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Apollo_program.svg/330px-Apollo_program.svg.png",
-      "image_credit": {
-        "author": "Original: NASA Vector: Lommes",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Apollo_program.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Apollo_program",
+      "id": "dyk-12-25-cf7cc0e5",
+      "fact": "...that a Harvard biologist helped a Massachusetts city council pass a boycott-and-divest policy concerning Israel and Palestine?",
+      "tag": "Science",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Ben_Ewen-Campen",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-25-e0b61462",
-      "fact": "On December 25, 1946: The first European self-sustaining nuclear chain reaction is initiated within the Soviet Union's F-1 nuclear reactor.",
+      "id": "dyk-12-25-4766cefa",
+      "fact": "...that \"Amarilli, mia bella\" is one of Giulio Caccini's best-known compositions?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Fission_chain_reaction.svg/330px-Fission_chain_reaction.svg.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Le_nuove_musiche_di_Giulio_Caccini_detto_romano..._novamente_con_somma_diligenza_reviste%2C_corrette%2C_et_ristampate_-_btv1b10862673x_%2819_of_48%29.jpg/330px-Le_nuove_musiche_di_Giulio_Caccini_detto_romano..._novamente_con_somma_diligenza_reviste%2C_corrette%2C_et_ristampate_-_btv1b10862673x_%2819_of_48%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "User:Fastfission",
+        "author": "Caccini, Giulio (1551-1618). Compositeur",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Fission_chain_reaction.svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Le_nuove_musiche_di_Giulio_Caccini_detto_romano..._novamente_con_somma_diligenza_reviste,_corrette,_et_ristampate_-_btv1b10862673x_(19_of_48).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Nuclear_chain_reaction",
+      "source_url": "https://en.wikipedia.org/wiki/Amarilli,_mia_bella",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-25-386f8262",
-      "fact": "On December 25, 1941: Admiral Émile Muselier seizes the archipelago of Saint Pierre and Miquelon, which become the first part of France to be liberated by the Free French Forces.",
+      "id": "dyk-12-25-e4577438",
+      "fact": "...that a TV court show judge was elected Georgia's Secretary of State?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/%C3%89mile_Muselier%2C_1882-1965_%28cropped%29.jpg/330px-%C3%89mile_Muselier%2C_1882-1965_%28cropped%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/PennyBrownReynolds_%28cropped%29.jpg/330px-PennyBrownReynolds_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Wide World Photos/ Archival by La Presse",
+        "author": "USDA, Civil Rights",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Muselier,_1882-1965_(cropped).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:PennyBrownReynolds_(cropped).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/%C3%89mile_Muselier",
+      "source_url": "https://en.wikipedia.org/wiki/Penny_Brown_Reynolds",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-25-4b074afc",
-      "fact": "On December 25, 1758: Halley's Comet is sighted by Johann Georg Palitzsch, confirming Edmund Halley's prediction of its passage. This was the first passage of a comet predicted ahead of time.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lspn_comet_halley.jpg/330px-Lspn_comet_halley.jpg",
-      "image_credit": {
-        "author": "NASA/W. Liller",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Halley's_Comet",
+      "id": "dyk-12-25-8d6a084c",
+      "fact": "...that the 1987 anime Ladius has been called a combination of Gundam and Indiana Jones?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Ladius",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -148,8 +140,8 @@
       "year": 2016,
       "year_display": "2016",
       "category": "events",
-      "title": "A Tupolev Tu-154 of the Russian Defence Ministry crashed into the Black Sea shortly after taking…",
-      "summary": "A Russian Defence Ministry Tupolev Tu-154 carrying members of the Alexandrov Ensemble crashes into the Black Sea shortly after takeoff, killing all 92 people on board.",
+      "title": "A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after…",
+      "summary": "A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.",
       "image_url": null,
       "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
@@ -937,29 +929,6 @@
       "extract": "Émile Henry Muselier (17 April 1882 – 2 September 1965) was a French admiral who led the Free French Naval Forces (Forces navales françaises libres, or FNFL) during World War II. He was responsible for the idea of distinguishing his fleet from that of Vichy France by adopting the Cross of Lorraine, which later became the emblem of all of the Free French. After entering the French Naval Academy (École Navale) in 1899, he embarked on a brilliant and eventful military career. He ran unsuccessfully in the legislative elections of 1946 as vice-president of the Rally of Republican Lefts (Rassemblement des gauches républicaines) and then entered private life as a consulting engineer before his retirement in 1960. He is buried in the cemetery of St. Pierre, at Marseille."
     },
     {
-      "id": "12-25-1941-7748a059",
-      "year": 1941,
-      "year_display": "1941",
-      "category": "events",
-      "title": "Second World War: The Japanese occupation of Hong Kong began when Mark Aitchison Young, the…",
-      "summary": "Second World War: The Japanese occupation of Hong Kong began when Mark Aitchison Young, the Governor of Hong Kong, surrendered the territory to Japan after 18 days of fierce fighting.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg",
-      "image_credit": {
-        "author": "Richard Opitz",
-        "license": "CC BY-SA 3.0 de",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-646-5188-17,_Flugzeuge_Junkers_Ju_87.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/World_War_II",
-      "is_featured": true,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 99,
-      "extract": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.\n\nThe causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War (1936–1939), the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland in 1938.\n\nWorld War II began on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between the two states under the Molotov–Ribbentrop Pact."
-    },
-    {
       "id": "12-25-1933-499c77e6",
       "year": 1933,
       "year_display": "1933",
@@ -1012,12 +981,12 @@
       "category": "events",
       "title": "B. R. Ambedkar and his followers burn copies of the Manusmriti in Mahad, Maharashtra, to protest…",
       "summary": "B. R. Ambedkar and his followers burn copies of the Manusmriti in Mahad, Maharashtra, to protest its treatment of Dalit people.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dr._Bhimrao_Ambedkar.jpg/330px-Dr._Bhimrao_Ambedkar.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dr._Bhimrao_Ambedkar_%28lighting%29.jpg/330px-Dr._Bhimrao_Ambedkar_%28lighting%29.jpg",
       "image_credit": {
         "author": "Unknown authorUnknown author",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Dr._Bhimrao_Ambedkar.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Dr._Bhimrao_Ambedkar_(lighting).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
       "is_featured": false,
@@ -1635,6 +1604,29 @@
       "extract": "The Handel and Haydn Society is an American chorus and period instrument orchestra based in Boston, Massachusetts. Known colloquially as 'H+H', the organization has been in continual performance since its founding in 1815, the longest serving such performing arts organization in the United States."
     },
     {
+      "id": "12-25-1814-50b32a36",
+      "year": 1814,
+      "year_display": "1814",
+      "category": "events",
+      "title": "Rev. Samuel Marsden holds the first Christian service on land in New Zealand at Rangihoua Bay",
+      "summary": "Rev. Samuel Marsden holds the first Christian service on land in New Zealand at Rangihoua Bay.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Samuel_marsden.jpg/330px-Samuel_marsden.jpg",
+      "image_credit": {
+        "author": "Artist not credited",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Samuel_marsden.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Samuel_Marsden",
+      "is_featured": false,
+      "providers": [
+        "wikimedia",
+        "muffinlabs"
+      ],
+      "popularity": 30,
+      "extract": "Samuel Marsden (25 June 1765 – 12 May 1838) was an English-born priest of the Church of England in Australia and a prominent member of the Church Missionary Society. He played a leading role in cross-cultural interchange with Māori people and bringing Christianity to New Zealand. Marsden was a prominent figure in early New South Wales, partly through his role as the colony's senior Anglican cleric and as a pioneer of the Australian wool industry. He is also remembered for his harsh punishments meted out as a magistrate at Parramatta, his bigoted social views and his self-serving financial dealings, all of which attracted contemporary criticism."
+    },
+    {
       "id": "12-25-1793-090cbd91",
       "year": 1793,
       "year_display": "1793",
@@ -1787,7 +1779,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -2030,8 +2022,8 @@
       "year": 1066,
       "year_display": "1066",
       "category": "events",
-      "title": "Norman Conquest: William the Conqueror was crowned King of England at Westminster Abbey, but…",
-      "summary": "Norman Conquest: William the Conqueror was crowned King of England at Westminster Abbey, but continued to face rebellions over the following years and was not secure on the throne until after 1072.",
+      "title": "Norman Conquest: William the Conqueror (pictured) was crowned King of England at Westminster…",
+      "summary": "Norman Conquest: William the Conqueror (pictured) was crowned King of England at Westminster Abbey, but continued to face rebellions over the following years and was not secure on the throne until after 1072.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Norman-conquest-1066.svg/330px-Norman-conquest-1066.svg.png",
       "image_credit": {
         "author": "Amitchell125",
@@ -2185,6 +2177,28 @@
       "extract": "Saint Anastasia (died 25 December 304 AD) is a Christian saint and martyr who died at Sirmium in the Roman province of Pannonia Secunda (modern Serbia). In the Eastern Orthodox Church, she is venerated as St. Anastasia the Pharmakolytria, i.e. \"Deliverer from Potions\" (Ἁγία Ἀναστασία ἡ Φαρμακολύτρια). This epithet is also translated as \"One who Cures (Wounds)\" in Lampe's A Patristic Greek Lexicon.\n\nConcerning Anastasia, little is reliably known, save that she died in the persecutions of Diocletian; most stories about her date from several centuries after her death and make her variously a Roman or Sirmian native and a Roman citizen of patrician rank. One legend makes her the daughter of a certain Praetextatus and the pupil of Saint Chrysogonus. Catholic tradition states that her mother was St. Fausta of Sirmium.\n\nAnastasia has long been venerated as a healer and exorcist."
     },
     {
+      "id": "12-25-0-21d9181e",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Blessed Maria Therese von Wüllenweber",
+      "summary": "Christian feast day: Blessed Maria Therese von Wüllenweber",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg/330px-Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg",
+      "image_credit": {
+        "author": "Anefo",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Paus_Johannes_Paulus_I_(Bestanddeelnr_929-9074)_(cropped).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Beatification",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
+    },
+    {
       "id": "12-25-0-d59e3e33",
       "year": 0,
       "year_display": "",
@@ -2205,6 +2219,28 @@
       ],
       "popularity": 8,
       "extract": "December 25 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective December 25 are broadly the same, no matter which calendar is used."
+    },
+    {
+      "id": "12-25-0-80800504",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Eugenia of Rome",
+      "summary": "Christian feast day: Eugenia of Rome",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Saint_Eugenia.jpg",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Saint_Eugenia.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Eugenia_of_Rome",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 37,
+      "extract": "Eugenia of Rome (died c AD 258) was an early Christian Roman martyr whose feast day is celebrated on December 25 in the Roman Catholic Church, on December 24 (January 6, New Style) in the Eastern Catholic Churches and Eastern Orthodox Church, and on January 23 in the Armenian Apostolic Church."
     },
     {
       "id": "12-25-0-45e87b23",
@@ -2273,23 +2309,6 @@
       "extract": "The following are considered public holidays in Taiwan. Some are official holidays, and some are not."
     },
     {
-      "id": "12-25-0-45a65575",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Good Governance Day (India)",
-      "summary": "Good Governance Day (India)",
-      "image_url": null,
-      "image_credit": null,
-      "source_url": "https://en.wikipedia.org/wiki/Good_Governance_Day",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 19,
-      "extract": "Good Governance Day (Hindi: सुशासन दिवस, IAST: Suśāsan Divas) is observed in India annually on the twenty-fifth day of December, the birth anniversary of former-Prime Minister Atal Bihari Vajpayee. Good Governance Day was established in 2014 to honor Prime Minister Vajpayee by fostering awareness among the Indian people of accountability in government.\n\nIn keeping with this principle, the Government of India has decreed Good Governance Day to be a working day for the government."
-    },
-    {
       "id": "12-25-0-d6562f5b",
       "year": 0,
       "year_display": "",
@@ -2310,23 +2329,6 @@
       ],
       "popularity": 19,
       "extract": "Jinnah's birthday, officially Quaid-e-Azam Day and sometimes known as Quaid Day, is a public holiday in Pakistan observed annually on 25 December to celebrate the birthday of the founder of Pakistan, Muhammad Ali Jinnah, known as Quaid-i-Azam (\"Great Leader\"). A major holiday, commemorations for Jinnah began during his lifetime in 1942, and have continued ever since. The event is primarily observed by the government and the citizens of the country where the national flag is hoisted at major architectural structures such as private and public buildings, particularly at the top of Quaid-e-Azam House in Karachi."
-    },
-    {
-      "id": "12-25-0-abda84d9",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Takanakuy (Chumbivilcas Province, Peru)",
-      "summary": "Takanakuy (Chumbivilcas Province, Peru)",
-      "image_url": null,
-      "image_credit": null,
-      "source_url": "https://en.wikipedia.org/wiki/Takanakuy",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 41,
-      "extract": "Takanakuy (Quechua for \"to hit each other\") is an annual established practice of fighting fellow community members held on 25 December, by the inhabitants of Chumbivilcas Province, near Cuzco, in Peru. The practice started in Santo Tomás, the capital of Chumbivilcas, and subsequently spread to other villages and cities, the prominent ones being Cuzco and Lima. The festival consists of dancing and of individuals fighting each other to settle old conflicts.\n\nSome locals claim to obtain several social benefits from the tradition, while others criticize it. Those in favor claim that public brawling offers an alternative method to resolve conflict and create a peaceful society. It has been variously thought of by academics as a rite, ritual or an incipient sport.\n\nThe huaylía de Chumbivilcas, sung by women, is the music traditionally played at the takanakuy fights."
     },
     {
       "id": "12-25-0-c2726ef1",
