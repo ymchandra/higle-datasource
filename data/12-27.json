@@ -1,17 +1,18 @@
 {
   "date": "12-27",
   "display_date": "December 27",
-  "last_updated": "2026-12-02T09:06:31Z",
+  "last_updated": "2026-12-26T04:27:19Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,94 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-27-7104e295",
-      "fact": "On December 27, 1966: The Cave of Swallows, the largest known cave shaft in the world, is discovered in Aquismón, San Luis Potosí, Mexico.",
-      "tag": "Science",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Cotorras-de-cueva.jpg/330px-Cotorras-de-cueva.jpg",
-      "image_credit": {
-        "author": "Onixmtz",
-        "license": "CC BY-SA 3.0",
-        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Cotorras-de-cueva.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Cave_of_Swallows",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-27-deaa8e7f",
-      "fact": "On December 27, 2025: An estimated €30 million were stolen from a Sparkasse bank in Gelsenkirchen, Germany.",
-      "tag": "Mystery & Crime",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sparkasse%2C_Buer%2C_Gelsenkirchen.jpg/330px-Sparkasse%2C_Buer%2C_Gelsenkirchen.jpg",
-      "image_credit": {
-        "author": "GeorgDerReisende@Vicuna",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Sparkasse,_Buer,_Gelsenkirchen.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/2025_Gelsenkirchen_heist",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-27-ee093f06",
-      "fact": "On December 27, 1968: Apollo program: Apollo 8 splashes down in the Pacific Ocean, ending the first orbital crewed mission to the Moon.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Apollo_program.svg/330px-Apollo_program.svg.png",
-      "image_credit": {
-        "author": "Original: NASA Vector: Lommes",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Apollo_program.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Apollo_program",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-27-e4019937",
-      "fact": "On December 27, 1935: Regina Jonas is ordained as the first female rabbi in the history of Judaism.",
+      "id": "dyk-12-27-30e68706",
+      "fact": "...that Irène Joliot-Curie supervised mobile X-ray units during World War I, defended her PhD dissertation in front of 1000 spectators, and helped to develop France's first nuclear reactor?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Regina_Jonas.jpg/330px-Regina_Jonas.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ir%C3%A8ne_Joliot-Curie_working_in_1925_%28cropped%29.jpg/330px-Ir%C3%A8ne_Joliot-Curie_working_in_1925_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "See",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Regina_Jonas.jpg"
+        "author": "Unknown authorUnknown author",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ir%C3%A8ne_Joliot-Curie_working_in_1925_(cropped).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Regina_Jonas",
+      "source_url": "https://en.wikipedia.org/wiki/Irène_Joliot-Curie",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-27-798d5096",
-      "fact": "On December 27, 1927: Kern and Hammerstein's musical play Show Boat, considered to be the first true American musical play, opens at the Ziegfeld Theatre on Broadway.",
+      "id": "dyk-12-27-d9b5a01f",
+      "fact": "...that In dulci jubilo is the title of several compositions by Michael Praetorius setting a carol for between two and twenty voices, with an eight-part version published in Musae Sioniae II in 1607?",
       "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Show_Boat.jpg/330px-Show_Boat.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Michael_Praetorius_Partitur.png/330px-Michael_Praetorius_Partitur.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "T.B. Harms Co.",
+        "author": null,
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Show_Boat.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Michael_Praetorius_Partitur.png"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Show_Boat",
+      "source_url": "https://en.wikipedia.org/wiki/In_dulci_jubilo_(Praetorius)",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-27-f7a98cb7",
+      "fact": "...that a serving European president once told his cameraman to tell Dermot Murnaghan to \"shut up\" on live TV?",
+      "tag": "History Trivia",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Murnaghan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_credit": {
+        "author": "Katie Chan",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Murnaghan.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Dermot_Murnaghan",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-27-b363f1d3",
+      "fact": "...that Fred Patten questioned how the artificial forest in E.Y.E.S. of Mars could survive without technology, given the film's rejection of technology?",
+      "tag": "Space",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/E.Y.E.S._of_Mars",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-27-425f77d3",
+      "fact": "...that a Patrick Stewart-narrated videogame featuring robot overlords has been seen as an allegory of the Nazi occupation of Poland?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/My_Memory_of_Us",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -442,8 +434,8 @@
       "year": 2007,
       "year_display": "2007",
       "category": "events",
-      "title": "Riots erupted in Mombasa, Kenya, after Mwai Kibaki was declared the winner of the presidential…",
-      "summary": "Riots erupted in Mombasa, Kenya, after Mwai Kibaki was declared the winner of the presidential election—the first event in a political, economic, and humanitarian crisis.",
+      "title": "Riots erupt in Mombasa, Kenya, after Mwai Kibaki is declared the winner of the presidential…",
+      "summary": "Riots erupt in Mombasa, Kenya, after Mwai Kibaki is declared the winner of the presidential election, triggering a political, economic, and humanitarian crisis.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mombasa_Island.jpg/330px-Mombasa_Island.jpg",
       "image_credit": {
         "author": "Leo Hempstone",
@@ -452,7 +444,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Mombasa_Island.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Mombasa",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -1002,8 +994,8 @@
       "year": 1949,
       "year_display": "1949",
       "category": "events",
-      "title": "Indonesian National Revolution: Queen Juliana of the Netherlands signed papers that relinquished…",
-      "summary": "Indonesian National Revolution: Queen Juliana of the Netherlands signed papers that relinquished sovereignty of most of the Dutch East Indies, officially recognising the independence of Indonesia.",
+      "title": "Indonesian National Revolution: The Netherlands officially recognizes Indonesian independence. End…",
+      "summary": "Indonesian National Revolution: The Netherlands officially recognizes Indonesian independence. End of the Dutch East Indies.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Indonesia_declaration_of_independence_17_August_1945.jpg/330px-Indonesia_declaration_of_independence_17_August_1945.jpg",
       "image_credit": {
         "author": "Frans Mendur (also Frans Mendoer) (1913 – 1971)",
@@ -1012,7 +1004,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Indonesia_declaration_of_independence_17_August_1945.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -1355,7 +1347,7 @@
       "year": 1922,
       "year_display": "1922",
       "category": "events",
-      "title": "The Imperial Japanese Navy commissioned Hōshō (pictured), the world's first purpose-built aircraft…",
+      "title": "The Imperial Japanese Navy commissioned Hōshō, the world's first purpose-built aircraft carrier",
       "summary": "Japanese aircraft carrier Hōshō becomes the first purpose-built aircraft carrier to be commissioned in the world.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Naval_ensign_of_Japan_%281889%E2%80%931945%29.svg/330px-Naval_ensign_of_Japan_%281889%E2%80%931945%29.svg.png",
       "image_credit": {
@@ -2055,7 +2047,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:New_Netherland_%27NOVI_BELGII_NOVAEQUE_ANGLIAE_NEC_NON_PARTIS_VIRGINIAE_TABULA%27.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/New_Netherland",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia"
       ],
@@ -2169,7 +2161,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Stadtkirche_Marktplatz_Schlosskirche_Wittenberg_Luftbild_2024_Toni_Klemm.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Wittenberg",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia"
       ],
