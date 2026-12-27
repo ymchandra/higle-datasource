@@ -1,17 +1,18 @@
 {
   "date": "12-28",
   "display_date": "December 28",
-  "last_updated": "2026-12-02T09:06:38Z",
+  "last_updated": "2026-12-27T04:05:52Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,94 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-28-dc4ab0b5",
-      "fact": "On December 28, 1948: The DC-3 airliner NC16002 disappears 80 kilometres (50 mi) south of Miami.",
-      "tag": "Mystery & Crime",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Douglas_DC-3%2C_SE-CFP.jpg/330px-Douglas_DC-3%2C_SE-CFP.jpg",
-      "image_credit": {
-        "author": "Towpilot",
-        "license": "CC BY-SA 3.0",
-        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Douglas_DC-3,_SE-CFP.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Douglas_DC-3",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-28-13ea927f",
-      "fact": "On December 28, 2025: Unrest in the form of mass protests erupt across Iran, the largest uprising in the country since the Iranian Revolution.",
-      "tag": "Oddities",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2026_protests_in_Neyshabur.jpg/330px-2026_protests_in_Neyshabur.jpg",
-      "image_credit": {
-        "author": "ماشین باز",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:2026_protests_in_Neyshabur.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_Iranian_protests",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-28-1b9de015",
-      "fact": "On December 28, 1958: \"Greatest Game Ever Played\": The Baltimore Colts defeat the New York Giants in the first ever National Football League sudden death overtime game at New York's Yankee Stadium to win the NFL Championship.",
-      "tag": "Sports",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1958ChampionshipGameProgram.jpg/330px-1958ChampionshipGameProgram.jpg",
-      "image_credit": {
-        "author": "Unknown authorUnknown author",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:1958ChampionshipGameProgram.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/1958_NFL_Championship_Game",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-28-4d950351",
-      "fact": "On December 28, 1944: Maurice Richard becomes the first player to score eight points in one game of NHL ice hockey.",
+      "id": "dyk-12-28-acc73988",
+      "fact": "...that the greater bamboo lemur can consume up to 48 times the lethal dose of cyanide in mammals of comparable sizes?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Maurice_richard_profile.jpg/330px-Maurice_richard_profile.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Prolemur_simus_-_Grand_Hapal%C3%A9mur_-_Adulte_-_Zoologique_de_Paris_27.JPG/330px-Prolemur_simus_-_Grand_Hapal%C3%A9mur_-_Adulte_-_Zoologique_de_Paris_27.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "National Archives of Canada, Thomas Patrick Gorman fonds",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Maurice_richard_profile.jpg"
+        "author": "Cedricguppy - Loury Cédric",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Prolemur_simus_-_Grand_Hapal%C3%A9mur_-_Adulte_-_Zoologique_de_Paris_27.JPG"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Maurice_Richard",
+      "source_url": "https://en.wikipedia.org/wiki/Greater_bamboo_lemur",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-28-cad98afd",
-      "fact": "On December 28, 1918: Constance Markievicz, while detained in Holloway prison, becomes the first woman to be elected Member of Parliament (MP) to the British House of Commons.",
+      "id": "dyk-12-28-b7244a78",
+      "fact": "...that Momosuzu Nene once built a custom-made keyboard live?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Countess_Constance_Markiewicz-1.1.2_%28cropped%29.jpg/330px-Countess_Constance_Markiewicz-1.1.2_%28cropped%29.jpg",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Momosuzu_Nene",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-28-9e378872",
+      "fact": "...that Ashima, the first colour widescreen stereo musical produced in the People's Republic of China, was attacked as a \"poisonous weed\" during the Cultural Revolution?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/1964-01_1964%E5%B9%B4_%E7%94%B5%E5%BD%B1%E9%98%BF%E8%AF%97%E7%8E%9B%E6%BC%94%E5%91%98%E6%9D%A8%E4%B8%BD%E5%9D%A4.jpg/330px-1964-01_1964%E5%B9%B4_%E7%94%B5%E5%BD%B1%E9%98%BF%E8%AF%97%E7%8E%9B%E6%BC%94%E5%91%98%E6%9D%A8%E4%B8%BD%E5%9D%A4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Keogh Brothers Ltd.",
+        "author": "《人民画报》",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Countess_Constance_Markiewicz-1.1.2_(cropped).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:1964-01_1964%E5%B9%B4_%E7%94%B5%E5%BD%B1%E9%98%BF%E8%AF%97%E7%8E%9B%E6%BC%94%E5%91%98%E6%9D%A8%E4%B8%BD%E5%9D%A4.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Constance_Markievicz",
+      "source_url": "https://en.wikipedia.org/wiki/Ashima_(film)",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-28-10ff9663",
+      "fact": "...that Christopher Mellon helped to bring the Pentagon UFO videos to The New York Times after working for the United States Senate and the Department of Defense?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/ChrisMellonMoszkowiczshowJan242023.jpg/330px-ChrisMellonMoszkowiczshowJan242023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Max Moszkowicz",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:ChrisMellonMoszkowiczshowJan242023.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Christopher_Mellon",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-28-786e2063",
+      "fact": "...that a high-speed train with 450 people on board derailed at Northallerton railway station in 1979, but only one person was briefly detained in hospital?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Northallerton_railway_station",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -431,12 +423,12 @@
       "year": 2006,
       "year_display": "2006",
       "category": "events",
-      "title": "Somali Civil War: Troops of Somalia's Transitional Federal Government and their Ethiopian allies…",
-      "summary": "Somali Civil War: Troops of Somalia's Transitional Federal Government and their Ethiopian allies captured Mogadishu unopposed.",
+      "title": "War in Somalia: The militaries of Somalia's Transitional Federal Government and Ethiopian troops…",
+      "summary": "War in Somalia: The militaries of Somalia's Transitional Federal Government and Ethiopian troops capture Mogadishu unopposed.",
       "image_url": null,
       "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -599,29 +591,6 @@
       ],
       "popularity": 99,
       "extract": "The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America. It is a federal republic consisting of 50 states and a federal capital district, Washington, D.C. The 48 contiguous states border Canada to the north and Mexico to the south, with the semi-exclave of Alaska in the northwest and the archipelago of Hawaii in the Pacific Ocean. The United States also asserts sovereignty over five major island territories and various uninhabited islands in Oceania and the Caribbean. It has the world's fourth-largest total area and third-largest population, exceeding 341 million.\n\nPaleo-Indians migrated from North Asia to North America at least 15,000 years ago and formed various civilizations. Beginning in 1607, British colonization established the Thirteen Colonies. The 18th-century American Enlightenment spread values of republicanism and liberalism there, and clashes with the British Crown over taxation without parliamentary representation, among other denied rights, sparked the American Revolution. Independence from Great Britain was formally declared in the Lee Resolution of July 2, 1776, two days before the Declaration of Independence. Victory in the 1775–1783 Revolutionary War confirmed international recognition of U.S. sovereignty."
-    },
-    {
-      "id": "12-28-1973-7a1eef5e",
-      "year": 1973,
-      "year_display": "1973",
-      "category": "births",
-      "title": "Seth Meyers",
-      "summary": "Seth Meyers, American actor, producer, screenwriter, and talk show host",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Seth_Meyers_by_Gage_Skidmore.jpg/330px-Seth_Meyers_by_Gage_Skidmore.jpg",
-      "image_credit": {
-        "author": "Gage Skidmore",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Seth_Meyers_by_Gage_Skidmore.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Seth_Meyers",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 87,
-      "extract": "Seth Adam Meyers (born December 28, 1973) is an American comedian, television host, writer, actor, and producer. He has hosted Late Night with Seth Meyers, a late-night talk show on NBC since 2014. Prior to hosting Late Night, he was a cast member on NBC's sketch comedy series Saturday Night Live (SNL) from 2001 to 2014. He served as SNL's head writer, as well as an anchor of the news parody segment Weekend Update, from 2006 until his departure from the show."
     },
     {
       "id": "12-28-1972-0f83bc04",
@@ -959,29 +928,6 @@
       "extract": "Barbara Thomas Judge, Lady Judge (née Singer; 28 December 1946 – 31 August 2020), previously known as Barbara Singer Thomas, was an American and British lawyer and businesswoman, based in London with dual American-British citizenship.\n\nShe was the first female chairman of the Institute of Directors, a previous chairman of the UK Atomic Energy Authority (UKAEA), the chairman of the United Kingdom's fraud prevention service Cifas, a chairman of the Pension Protection Fund and a British business ambassador on behalf of UK Trade & Investment. She was a trustee of several cultural and charitable institutions and a former trustee of the Royal Academy of Arts and Dementia UK.\n\nShe was often considered one of the UK's most prominent business executives, featuring in power lists compiled by Management Today, Debrett's and BBC Radio Four's Woman's Hour, the latter describing her as \"one of the best-connected women in Britain\"."
     },
     {
-      "id": "12-28-1946-e6ea47e1",
-      "year": 1946,
-      "year_display": "1946",
-      "category": "births",
-      "title": "Edgar Winter",
-      "summary": "Edgar Winter, American singer-songwriter, keyboard player, and producer",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Edgar_Winter_2009_%28cropped%29.jpg/330px-Edgar_Winter_2009_%28cropped%29.jpg",
-      "image_credit": {
-        "author": "Joe Bielawa from MInneapolis, USA",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Edgar_Winter_2009_(cropped).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Edgar_Winter",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 77,
-      "extract": "Edgar Holland Winter (born December 28, 1946) is an American multi-instrumentalist, working as a vocalist along with playing keyboards, saxophone, and percussion. His success peaked in the 1970s with his band the Edgar Winter Group and their popular songs \"Frankenstein\" and \"Free Ride\" which remain staple tracks of classic rock radio. He is the brother of blues singer and guitarist Johnny Winter, who died in 2014."
-    },
-    {
       "id": "12-28-1944-0134b47a",
       "year": 1944,
       "year_display": "1944",
@@ -1252,8 +1198,8 @@
       "year": 1918,
       "year_display": "1918",
       "category": "events",
-      "title": "At the general election in Ireland, Constance Markievicz was elected to the House of Commons of…",
-      "summary": "At the general election in Ireland, Constance Markievicz was elected to the House of Commons of the United Kingdom as the first female member of Parliament, although she never took her seat.",
+      "title": "At the general election in Ireland, Constance Markievicz (pictured) was elected to the House of…",
+      "summary": "At the general election in Ireland, Constance Markievicz (pictured) was elected to the House of Commons of the United Kingdom as the first female member of Parliament, although she never took her seat.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/De_Valera_LCCN2016822004_%28headshot%29.jpg/330px-De_Valera_LCCN2016822004_%28headshot%29.jpg",
       "image_credit": {
         "author": "National Photo Company Collection",
@@ -1337,28 +1283,6 @@
       ],
       "popularity": 55,
       "extract": "The San Francisco Municipal Railway (SF Muni or Muni MEW-nee) is the primary public transit system within San Francisco, California. It operates a system of bus routes (including trolleybuses), the Muni Metro light rail system, three historic cable car lines, and a historic streetcar line. Previously an independent agency, the San Francisco Municipal Railway merged with two other agencies in 1999 to become the San Francisco Municipal Transportation Agency (SFMTA). In 2018, Muni served 46.7 square miles (121 km2) with an operating budget of about $1.2 billion. Muni is the seventh highest-ridership transit system in the United States, with 167,087,000 rides in 2025, and the second highest in California after the Los Angeles County Metropolitan Transportation Authority."
-    },
-    {
-      "id": "12-28-1908-bc39ebd4",
-      "year": 1908,
-      "year_display": "1908",
-      "category": "events",
-      "title": "An earthquake registering 7.1 Mw struck near Messina, which, along with the subsequent tsunami…",
-      "summary": "An earthquake registering 7.1 Mw struck near Messina, which, along with the subsequent tsunami, killed at least 75,000 people in southern Italy.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Underwood_%26_Underwood_%C2%A9_1906_No._10495_-_Messina_-_The_once_beautiful_Water-front_after_the_earthquake_dett.jpg/330px-Underwood_%26_Underwood_%C2%A9_1906_No._10495_-_Messina_-_The_once_beautiful_Water-front_after_the_earthquake_dett.jpg",
-      "image_credit": {
-        "author": "Underwood & Underwood",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Underwood_%26_Underwood_%C2%A9_1906_No._10495_-_Messina_-_The_once_beautiful_Water-front_after_the_earthquake_dett.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/1908_Messina_earthquake",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 69,
-      "extract": "A devastating earthquake occurred on 28 December 1908 in Sicily and Calabria, southern Italy, with a moment magnitude of 7.1 and a maximum Mercalli intensity of XI (Extreme). The epicentre was in the Strait of Messina which separates Sicily from the Italian mainland. The cities of Messina and Reggio Calabria were nearly destroyed and around 120,000 people died, making it the deadliest earthquake in the history of Europe."
     },
     {
       "id": "12-28-1908-87904d65",
@@ -1446,6 +1370,28 @@
       ],
       "popularity": 31,
       "extract": "Carl-Gustaf Arvid Rossby was a Swedish-born American meteorologist who first explained the large-scale motions of the atmosphere in terms of fluid mechanics. He identified and characterized both the jet stream and the long waves in the westerlies that were later named Rossby waves."
+    },
+    {
+      "id": "12-28-1895-ee4d9c68",
+      "year": 1895,
+      "year_display": "1895",
+      "category": "events",
+      "title": "Portuguese conquest of the Gaza Empire: Portuguese cavalry officer Mouzinho de Albuquerque…",
+      "summary": "Portuguese conquest of the Gaza Empire: Portuguese cavalry officer Mouzinho de Albuquerque captured and deposed emperor Gungunhana, in what is now Mozambique.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Chaimite.jpg/330px-Chaimite.jpg",
+      "image_credit": {
+        "author": "AnonymousUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Chaimite.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Gaza_Empire",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 24,
+      "extract": "The Portuguese conquest of the Gaza Empire was an armed conflict that took place in 1895 in territory that is now part of Mozambique. It was part of the Portuguese Campaigns of Pacification and Occupation and Mouzinho de Albuquerque distinguished himself by capturing the Vatua emperor, Gungunhana.\n\nThe occupation of Gaza took place during the Scramble for Africa, and Vatua power was weakened by epidemics, famine, youth emigration and internal revolts by subjugated peoples.\n\nThe Marracuene and Gaza campaigns were the first of the so-called 'age of the centurions', marked by the rapid annexation of territory by experienced officers of the Portuguese Army sent to Africa ahead of large and well-equipped expeditions, which lasted until 1909."
     },
     {
       "id": "12-28-1895-0187e3d5",
@@ -2100,7 +2046,7 @@
       "image_url": null,
       "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/893_Dvin_earthquake",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -2200,6 +2146,28 @@
       "extract": "In the biblical Book of Genesis, Cain and Abel are the first two sons of Adam and Eve. Cain, the firstborn, was a farmer, and his brother Abel was a shepherd. The brothers made sacrifices, each from his own fields, to God. God had regard for Abel's offering, but had no regard for Cain's. Cain killed Abel, and upon God's enquiry, responded with \"Am I my brother's keeper?\". God judged it murder, cursing Cain and sentencing him to a life of transience, but gave him the Mark of Cain to protect him so that he is not killed by others. Cain then dwelt in the land of Nod (נוֹד, 'wandering'), where he built a city and fathered the line of descendants beginning with Enoch. Thus, Cain was the first person born, and Abel the first to die.\n\nCain is interpreted in Jewish, Muslim, and Christian tradition as the first murderer and liar, and Abel the first victim. Cain and Abel have become enduring cultural symbols of fratricide and sibling conflict, referenced and reinterpreted across art, literature, theater, music, and film from medieval times to modern popular culture."
     },
     {
+      "id": "12-28-0-50da0363",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Blessed Hryhoriy Khomyshyn",
+      "summary": "Christian feast day: Blessed Hryhoriy Khomyshyn",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg/330px-Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg",
+      "image_credit": {
+        "author": "Anefo",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Paus_Johannes_Paulus_I_(Bestanddeelnr_929-9074)_(cropped).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Beatification",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
+    },
+    {
       "id": "12-28-0-71b21d52",
       "year": 0,
       "year_display": "",
@@ -2237,6 +2205,28 @@
       ],
       "popularity": 3,
       "extract": "December 28 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective December 28 are broadly the same, no matter which calendar is used."
+    },
+    {
+      "id": "12-28-0-a3b9bd2f",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Gaspar del Bufalo",
+      "summary": "Christian feast day: Gaspar del Bufalo",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gaspare_del_Bufalo.jpg/330px-Gaspare_del_Bufalo.jpg",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Gaspare_del_Bufalo.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Gaspar_del_Bufalo",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 35,
+      "extract": "Gaspar Melchior Balthazar del Bufalo, CPPS (January 6, 1786 – December 28, 1837), also known as Gaspare del Bufalo, was a Catholic priest and the founder of the Missionaries of the Precious Blood. Canonised as a saint in 1954, he is liturgically commemorated on October 21."
     },
     {
       "id": "12-28-0-6ee66e80",
