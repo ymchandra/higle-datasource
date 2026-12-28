@@ -1,17 +1,18 @@
 {
   "date": "12-29",
   "display_date": "December 29",
-  "last_updated": "2026-12-02T09:06:46Z",
+  "last_updated": "2026-12-28T04:35:40Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,91 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-29-7ffab568",
-      "fact": "On December 29, 1860: To counter the French Navy's Gloire, the world's first ironclad warship, the Royal Navy launched HMS Warrior, the world's first iron-hulled armoured warship.",
-      "tag": "Inventions",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/LOGO_MARINE_NATIONALE_2021.svg/330px-LOGO_MARINE_NATIONALE_2021.svg.png",
+      "id": "dyk-12-29-4fd90a9a",
+      "fact": "...that some people put eyelashes on their cars?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Volkswagen_with_eyelashes.jpg/330px-Volkswagen_with_eyelashes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Infographie SIRPA Marine nationale",
+        "author": "Beyond My Ken",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:LOGO_MARINE_NATIONALE_2021.svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_with_eyelashes.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/French_Navy",
+      "source_url": "https://en.wikipedia.org/wiki/Car_lashes",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-29-fc50cb3a",
-      "fact": "On December 29, 1989: Czech writer, philosopher and dissident Václav Havel is elected the first post-communist President of Czechoslovakia.",
+      "id": "dyk-12-29-092aff11",
+      "fact": "...that Zhang Yadi worked to promote dialogue between Han Chinese and Tibetans before she was detained in China?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Vaclav_Havel.jpg/330px-Vaclav_Havel.jpg",
-      "image_credit": {
-        "author": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
-        "license": "CC BY-SA 2.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Vaclav_Havel.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/V%C3%A1clav_Havel",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Zhang_Yadi_(activist)",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-29-e5f8860e",
-      "fact": "On December 29, 1874: The military coup of Gen. Martinez Campos in Sagunto ends the failed First Spanish Republic and the monarchy is restored as Prince Alfonso is proclaimed King of Spain.",
+      "id": "dyk-12-29-f9a6f163",
+      "fact": "...that a U.S. senator called a comedy sketch a \"jarring\" watch?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/General_Arsenio_Mart%C3%ADnez_Campos_%281831-1900%29.jpg/330px-General_Arsenio_Mart%C3%ADnez_Campos_%281831-1900%29.jpg",
-      "image_credit": {
-        "author": "Federico de Madrazo y Kuntz",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:General_Arsenio_Mart%C3%ADnez_Campos_(1831-1900).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Arsenio_Mart%C3%ADnez_Campos",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Sister_(comedy_sketch)",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-29-213755ed",
-      "fact": "December 29 is observed as The fourth day of Kwanzaa (United States).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kwanzaa_Candles-Kinara.svg/330px-Kwanzaa_Candles-Kinara.svg.png",
+      "id": "dyk-12-29-b944fddf",
+      "fact": "...that the developer of Oklahoma City's former main library had to \"beg, borrow, and steal\" to get a loan for its redevelopment?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/OK-OKC-Carnegie-center.JPG/330px-OK-OKC-Carnegie-center.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Nesnad",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Kwanzaa_Candles-Kinara.svg"
+        "author": "Joel Bradshaw",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:OK-OKC-Carnegie-center.JPG"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Kwanzaa",
+      "source_url": "https://en.wikipedia.org/wiki/Carnegie_Centre_(Oklahoma_City)",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-29-6bbf2255",
-      "fact": "December 29 is observed as The fifth day of Christmas (Western Christianity).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adoration_assisi.jpg/330px-Adoration_assisi.jpg",
+      "id": "dyk-12-29-47365b9e",
+      "fact": "...that Nana Alexandria is the only person to have won three Women's Soviet Chess Championships by the age of 20?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nana_Alexandria_1970.jpg/330px-Nana_Alexandria_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Giotto",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Adoration_assisi.jpg"
+        "author": "Verhoeff, Bert / Anefo",
+        "license": "CC BY-SA 3.0 nl",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Nana_Alexandria_1970.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Twelve_Days_of_Christmas",
+      "source_url": "https://en.wikipedia.org/wiki/Nana_Alexandria",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -169,12 +164,12 @@
       "category": "deaths",
       "title": "Jimmy Carter",
       "summary": "Jimmy Carter, American politician, 39th President of the United States (born 1924)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jimmy_Carter_Official_Portrait2_%283x4_cropped%29.jpg/330px-Jimmy_Carter_Official_Portrait2_%283x4_cropped%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Jimmy_Carter_%28cropped%29.jpg/330px-Jimmy_Carter_%28cropped%29.jpg",
       "image_credit": {
-        "author": "Department of Defense. Department of the Navy. Naval Photographic Center",
+        "author": "White House",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_Official_Portrait2_(3x4_cropped).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_(cropped).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Jimmy_Carter",
       "is_featured": false,
@@ -511,24 +506,6 @@
       "extract": "The Anglo-American loan, officially the Anglo-American Loan Agreement, was made to the United Kingdom by the United States on 15 July 1946. The loan helped keep the British economy afloat after the Second World War. The British economist John Maynard Keynes and American diplomat William L. Clayton negotiated the deal.\n\nProblems arose on the American side, with many members of Congress reluctant to approve the agreement and with sharp differences emerging between the Treasury and State Departments. The loan US$3.75 billion (£2.2 billion) (equivalent to $61.91 billion in 2025) at a low interest rate of 2 per cent; Canada loaned US$1.19 billion (£607 million) (equivalent to $19.65 billion in 2025).\n\nIn 1947, the British economy was shaken by a provision requiring the convertibility into U.S. dollars of wartime sterling balances that Britain had borrowed from India and other countries. By 1948, the Marshall Plan provided financial assistance that was not expected to be repaid. Repayment of the loan was completed in 2006, after being extended by six years."
     },
     {
-      "id": "12-29-2005-81fe6545",
-      "year": 2005,
-      "year_display": "2005",
-      "category": "deaths",
-      "title": "Gerda Boyesen",
-      "summary": "Gerda Boyesen, Norwegian-English psychotherapist and author (born 1922)",
-      "image_url": null,
-      "image_credit": null,
-      "source_url": "https://en.wikipedia.org/wiki/Gerda_Boyesen",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 12,
-      "extract": "Gerda Boyesen (May 18, 1922 – December 29, 2005) was the founder of Biodynamic Psychology, a branch of body psychotherapy."
-    },
-    {
       "id": "12-29-2004-39a587d3",
       "year": 2004,
       "year_display": "2004",
@@ -648,7 +625,7 @@
       "year": 1994,
       "year_display": "1994",
       "category": "events",
-      "title": "Turkish Airlines Flight 278 crashed on approach to Van Ferit Melen Airport in Van, Turkey, killing…",
+      "title": "Turkish Airlines Flight 278 (a Boeing 737-400) crashes on approach to Van Ferit Melen Airport in…",
       "summary": "Turkish Airlines Flight 278 (a Boeing 737-400) crashes on approach to Van Ferit Melen Airport in Van, Turkey, killing 57 of the 76 people on board.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Boeing_737-4Y0%2C_Turkish_Airlines_JP171975.jpg/330px-Boeing_737-4Y0%2C_Turkish_Airlines_JP171975.jpg",
       "image_credit": {
@@ -658,7 +635,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Boeing_737-4Y0,_Turkish_Airlines_JP171975.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Turkish_Airlines_Flight_278",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -765,12 +742,12 @@
       "category": "births",
       "title": "Angela Scanlon",
       "summary": "Angela Scanlon, Irish television presenter and general television personality",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Angela_Scanlon.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Angela_Scanlon_at_BBC_Radio_2.jpg/330px-Angela_Scanlon_at_BBC_Radio_2.jpg",
       "image_credit": {
-        "author": "RTÉ Young Peoples Programmes",
-        "license": "CC BY 3.0",
-        "license_url": "https://creativecommons.org/licenses/by/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Angela_Scanlon.png"
+        "author": "Naunton94",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Angela_Scanlon_at_BBC_Radio_2.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Angela_Scanlon",
       "is_featured": false,
@@ -1025,12 +1002,12 @@
       "category": "births",
       "title": "Rick Danko",
       "summary": "Rick Danko, Canadian singer-songwriter, bass player, and producer (died 1999)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rick_Danko_1969.jpg/330px-Rick_Danko_1969.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/The_Band_2005710011.jpg/330px-The_Band_2005710011.jpg",
       "image_credit": {
-        "author": "Capitol Records",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Rick_Danko_1969.jpg"
+        "author": "Heinrich Klaffs",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:The_Band_2005710011.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Rick_Danko",
       "is_featured": false,
@@ -1047,7 +1024,7 @@
       "year_display": "1940",
       "category": "events",
       "title": "Second World War: The Luftwaffe began a major night bombing raid on the British capital as part of…",
-      "summary": "Second World War: The Luftwaffe began a major night bombing raid on the British capital as part of the Blitz, beginning what was later called the \"Second Great Fire of London\".",
+      "summary": "Second World War: The Luftwaffe began a major night bombing raid on the British capital as part of the Blitz, beginning what was later called the Second Great Fire of London (pictured).",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg",
       "image_credit": {
         "author": "Richard Opitz",
@@ -1339,42 +1316,14 @@
       "extract": "Dina Merrill (born Nedenia Marjorie Hutton; December 29, 1923 – May 22, 2017) was an American actress. She had more than a hundred film and television credits from the late 1950s until the 2000s."
     },
     {
-      "id": "12-29-1923-41d98866",
-      "year": 1923,
-      "year_display": "1923",
-      "category": "births",
-      "title": "Shlomo Venezia",
-      "summary": "Shlomo Venezia, Greek-Italian author and Holocaust survivor (died 2012)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Argentina_6183.jpg/330px-Argentina_6183.jpg",
-      "image_credit": {
-        "author": "General Cucombre from New York, USA",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Argentina_6183.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Shlomo_Venezia",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 30,
-      "extract": "Shlomo Venezia (Greek: Σλόμο Βενέτσια; 29 December 1923 – 1 October 2012) was a Greek-born Italian Jew. He was a survivor of the Auschwitz-Birkenau concentration camp."
-    },
-    {
       "id": "12-29-1921-fcef1638",
       "year": 1921,
       "year_display": "1921",
       "category": "births",
       "title": "Dobrica Ćosić",
       "summary": "Dobrica Ćosić, Serbian politician, 1st President of the Federal Republic of Yugoslavia (died 2014)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D1%86%D0%B0_%D0%8B%D0%BE%D1%81%D0%B8%D1%9B_%28Dobrica_Chosich%29%2C_firct_President_of_Federal_Republic_of_Yugoslavia.jpg/330px-%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D1%86%D0%B0_%D0%8B%D0%BE%D1%81%D0%B8%D1%9B_%28Dobrica_Chosich%29%2C_firct_President_of_Federal_Republic_of_Yugoslavia.jpg",
-      "image_credit": {
-        "author": "The original uploader was BoskoM at English Wikipedia.",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D1%86%D0%B0_%D0%8B%D0%BE%D1%81%D0%B8%D1%9B_(Dobrica_Chosich),_firct_President_of_Federal_Republic_of_Yugoslavia.jpg"
-      },
+      "image_url": null,
+      "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/Dobrica_%C4%86osi%C4%87",
       "is_featured": false,
       "providers": [
@@ -1457,8 +1406,8 @@
       "year": 1913,
       "year_display": "1913",
       "category": "events",
-      "title": "Cecil B. DeMille started filming Hollywood's first feature film, The Squaw Man (featured)",
-      "summary": "Cecil B. DeMille started filming Hollywood's first feature film, The Squaw Man (featured).",
+      "title": "Cecil B. DeMille started filming Hollywood's first feature film, The Squaw Man",
+      "summary": "Cecil B. DeMille started filming Hollywood's first feature film, The Squaw Man.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Demille_-_c1920_%283x4_cropped%29.JPG/330px-Demille_-_c1920_%283x4_cropped%29.JPG",
       "image_credit": {
         "author": "Albert Witzel",
@@ -1800,7 +1749,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:LOGO_MARINE_NATIONALE_2021.svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/French_Navy",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia"
       ],
@@ -1829,6 +1778,28 @@
       ],
       "popularity": 75,
       "extract": "José Venustiano Carranza de la Garza (29 December 1859 – 21 May 1920), known as Venustiano Carranza, was a Mexican land owner, revolutionary, and politician who served as the 44th President of Mexico from 1917 until his assassination in 1920, during the Mexican Revolution. He was previously Mexico's de facto head of state as Primer Jefe (Spanish: \"First Chief\") of the Constitutionalist faction from 1914 to 1917, and previously served as a senator and governor for Coahuila. He played the leading role in drafting the Constitution of 1917 and maintained Mexican neutrality in World War I.\n\nBorn in Coahuila to a prominent landowning family, he served as a senator for his state during the Porfiriato, appointed by President and dictator Porfirio Díaz. After becoming alienated from Díaz, he supported the Liberal Francisco Madero's challenge to Díaz during the 1910 presidential election. Madero was defeated in a sham election and imprisoned. Madero ordered an overthrow of the government, sparking the Mexican Revolution, and Díaz resigned in May 1911. As president, Madero appointed Carranza as the governor of Coahuila. When Madero was murdered during the counter-revolutionary Ten Tragic Days coup in February 1913, Carranza drew up the Plan of Guadalupe, a political strategy to oust Madero's usurper, General Victoriano Huerta."
+    },
+    {
+      "id": "12-29-1857-430d4c06",
+      "year": 1857,
+      "year_display": "1857",
+      "category": "events",
+      "title": "An Anglo-French force captures Canton (modern Guangzhou) during the Arrow War",
+      "summary": "An Anglo-French force captures Canton (modern Guangzhou) during the Arrow War.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Bombardment_of_Canton_1857.jpg/330px-Bombardment_of_Canton_1857.jpg",
+      "image_credit": {
+        "author": "Carl Lancedelli (publisher), Jac. Loder (printer of plates)",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Bombardment_of_Canton_1857.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Canton_(1857)",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 28,
+      "extract": "The Battle of Canton (Chinese: 廣州城戰役) was fought by British and French forces against Qing China on 28–31 December 1857 during the Second Opium War. The British High Commissioner, Lord Elgin, was keen to take the city of Canton (Guangzhou) as a demonstration of power and to capture Chinese official Ye Mingchen, who had resisted British attempts to implement the 1842 Treaty of Nanking. Elgin ordered an Anglo-French force to take the town and an assault began on 28 December. Allied forces took control of the city walls on 29 December but delayed entry into the city itself until 5 January. They subsequently captured Ye and some reports state they burnt down much of the town. The ease with which the allies won the battle was one of the reasons for the signing of the Treaty of Tientsin in 1858."
     },
     {
       "id": "12-29-1856-6f06b75f",
@@ -1950,8 +1921,8 @@
       "year": 1812,
       "year_display": "1812",
       "category": "events",
-      "title": "War of 1812: In a three-hour single-ship action, HMS Java (drawing shown) was captured by USS…",
-      "summary": "War of 1812: In a three-hour single-ship action, HMS Java (drawing shown) was captured by USS Constitution off the coast of Brazil.",
+      "title": "War of 1812: In a three-hour single-ship action, HMS Java was captured by USS Constitution off the…",
+      "summary": "War of 1812: In a three-hour single-ship action, HMS Java was captured by USS Constitution off the coast of Brazil.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/War_of_1812_Montage.jpg/330px-War_of_1812_Montage.jpg",
       "image_credit": {
         "author": "Clockwise, from top: George Munger, John David Kelly, Anton Otto Fischer, William Emmons, Edward Percy Moran",
@@ -2244,25 +2215,47 @@
       "extract": "Thomas Becket, also known as Saint Thomas of Canterbury, Thomas of London and later Thomas à Becket (21 December 1119 or 1120 – 29 December 1170), was an English cleric and statesman who served as Lord Chancellor from 1155 to 1162, and then as Archbishop of Canterbury from 1162 until his death in 1170. He is known for his conflict with King Henry II over the rights and privileges of the Church and was murdered by followers of the king. Becket is venerated as a saint and martyr by the Catholic Church and the Anglican Communion.\n\nBorn into a Norman family in London, Becket was educated first at the Merton Priory in Surrey and then successively in London and Paris. He later found work at the household of Theobald of Bec, Archbishop of Canterbury and quickly won his confidence. Theobald would entrust him with a series of important offices and missions, and in 1154 recommended him as Lord Chancellor to King Henry II. In 1162, several months after Theobald's death, Henry appointed Becket Archbishop of Canterbury.\n\nA major rift grew between Henry and Becket as the latter became increasingly ascetic and unexpectedly resisted the king's attempt to reassert royal prerogatives. In 1164, Becket was summoned to a trial by Henry and convicted on charges of contempt of royal authority and malfeasance."
     },
     {
-      "id": "12-29-0-59796453",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Christian feast day: Ebrulf",
-      "summary": "Christian feast day: December 29 (Eastern Orthodox liturgics)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Statue_de_Saint_%C3%89vroult_abbatiale_de_Thiron-Gardais_Eure-et-Loir_France.jpg/330px-Statue_de_Saint_%C3%89vroult_abbatiale_de_Thiron-Gardais_Eure-et-Loir_France.jpg",
+      "id": "12-29-1094-dbc3dd9b",
+      "year": 1094,
+      "year_display": "1094",
+      "category": "events",
+      "title": "Al-Musta'li is installed as Fatimid caliph following the death of his father, Caliph al-Mustansir…",
+      "summary": "Al-Musta'li is installed as Fatimid caliph following the death of his father, Caliph al-Mustansir Billah, resulting in a revolt of his brother Nizar and a split of the Isma'ili movement when Nizar's followers form their Nizari movement.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gold_dinar_of_al-Musta%27li_billah%2C_AH_493.jpg/330px-Gold_dinar_of_al-Musta%27li_billah%2C_AH_493.jpg",
       "image_credit": {
-        "author": "Le Passant",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Statue_de_Saint_%C3%89vroult_abbatiale_de_Thiron-Gardais_Eure-et-Loir_France.jpg"
+        "author": "Unknown, 11th/12th-century mint master",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Gold_dinar_of_al-Musta%27li_billah,_AH_493.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Ebrulf",
+      "source_url": "https://en.wikipedia.org/wiki/Al-Musta'li",
       "is_featured": false,
       "providers": [
         "wikimedia"
       ],
-      "popularity": 7,
+      "popularity": 46,
+      "extract": "Abū al-Qāsim Aḥmad ibn al-Mustanṣir (Arabic: أبو القاسم أحمد بن المستنصر), better known by his regnal name al-Mustaʿlī biʾllāh (المستعلي بالله, lit. 'The One Raised Up by God'), was the ninth Fatimid caliph and the 19th imam of Musta'li Ismailism.\n\nAlthough not the eldest (and most likely the youngest) of the sons of Caliph al-Mustansir Billah, al-Musta'li became caliph through the machinations of his brother-in-law, the vizier al-Afdal Shahanshah. In response, his oldest brother and most likely candidate for their father's succession, Nizar, rose in revolt in Alexandria but was defeated and executed. This caused a major split in the Isma'ili movement. Many communities, especially in Persia and Iraq, split off from the officially sponsored Isma'ili hierarchy and formed their own Nizari movement, holding Nizar and his descendants as the rightful imams.\n\nThroughout his reign, al-Musta'li remained subordinate to al-Afdal, who was the de facto ruler of the Fatimid Caliphate. The Caliphate's core territory in Egypt experienced a period of good government and prosperity, but the Fatimids suffered setbacks in Syria, where they were faced with the advance of the Sunni Seljuk Turks. Al-Afdal managed to recover the port city of Tyre, and even recapture Jerusalem in the turmoil caused by the arrival of the First Crusade in northern Syria."
+    },
+    {
+      "id": "12-29-0-59796453",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: David",
+      "summary": "Christian feast day: December 29 (Eastern Orthodox liturgics)",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/King_David%2C_the_King_of_Israel.jpg/330px-King_David%2C_the_King_of_Israel.jpg",
+      "image_credit": {
+        "author": "Gerard van Honthorst",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:King_David,_the_King_of_Israel.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/David",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 97,
       "extract": "Ebrulf (Evroul, Evroult, Ebrulfus, Ebrulphus) (517–596) was a Frankish hermit, abbot, and saint."
     },
     {
