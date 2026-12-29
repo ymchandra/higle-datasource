@@ -1,17 +1,18 @@
 {
   "date": "12-30",
   "display_date": "December 30",
-  "last_updated": "2026-12-02T09:06:51Z",
+  "last_updated": "2026-12-29T05:47:53Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,92 +29,85 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-30-a93ba49e",
-      "fact": "On December 30, 2005: Tropical Storm Zeta forms in the open Atlantic Ocean, tying the record for the latest tropical cyclone ever to form in the North Atlantic basin.",
-      "tag": "Nature",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Zeta_2006-01-03_1345Z.jpg/330px-Zeta_2006-01-03_1345Z.jpg",
+      "id": "dyk-12-30-7fed5f65",
+      "fact": "...that 18th-century artist Marie-Thérèse Lasselle was an in-law of Shawnee chief Blue Jacket?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Marie-Th%C3%A9r%C3%A8se_Lasselle_Self_Portrait_c_1780.png/330px-Marie-Th%C3%A9r%C3%A8se_Lasselle_Self_Portrait_c_1780.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "National Aeronautics and Space Administration, LANCE/EOSDIS Rapid Response, captured on Terra satellite",
+        "author": "Marie-Therese Lasselle (digitized/published by Heidi A. Strobel)",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Zeta_2006-01-03_1345Z.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Marie-Th%C3%A9r%C3%A8se_Lasselle_Self_Portrait_c_1780.png"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Tropical_Storm_Zeta",
+      "source_url": "https://en.wikipedia.org/wiki/Marie-Thérèse_Lasselle",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-30-41b50e2a",
-      "fact": "On December 30, 1927: The Ginza Line, the first subway line in Asia, opens in Tokyo, Japan.",
+      "id": "dyk-12-30-0f757417",
+      "fact": "...that a game of 1 in 8 Billion can end almost immediately due to infant mortality?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Ginza-Line-Series1031.jpg/330px-Ginza-Line-Series1031.jpg",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/1_in_8_Billion",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-30-7e7a91e8",
+      "fact": "...that the Brooklyn Seltzer Museum's mascots are a pair of anthropomorphic siphon bottles named \"Spritz\" and \"Lil' Spritz\"?",
+      "tag": "Culture",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Brooklyn_Seltzer_Museum_10-18-26_-_12.jpg/330px-Brooklyn_Seltzer_Museum_10-18-26_-_12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "MaedaAkihiko",
+        "author": "Sashimi-b",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ginza-Line-Series1031.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Seltzer_Museum_10-18-26_-_12.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Ginza_Line",
+      "source_url": "https://en.wikipedia.org/wiki/Brooklyn_Seltzer_Museum",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-30-1a388e60",
-      "fact": "On December 30, 1896: Canadian ice hockey player Ernie McLea scores the first hat-trick in Stanley Cup play, and the Cup-winning goal as the Montreal Victorias defeat the Winnipeg Victorias 6–5.",
+      "id": "dyk-12-30-4283cd60",
+      "fact": "...that Ishenbai Kadyrbekov served as the president of Kyrgyzstan for a few hours?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_%2833744033514%29.jpg/330px-Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_%2833744033514%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ishenbai_Kadyrbekov.jpg/330px-Ishenbai_Kadyrbekov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Keith Allison from Hanover, MD, USA",
-        "license": "CC BY-SA 2.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Penguins,_Washington_Capitals,_Bryan_Rust_(33744033514).jpg"
+        "author": "NEXT TV",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ishenbai_Kadyrbekov.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Ice_hockey",
+      "source_url": "https://en.wikipedia.org/wiki/Ishenbai_Kadyrbekov",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-30-2994ecb5",
-      "fact": "December 30 is observed as The fifth day of Kwanzaa (United States).",
+      "id": "dyk-12-30-f8f7a88c",
+      "fact": "...that Steve Lacy surprised himself while recording his third album by improvising a line blaming his father's death on his habit of infidelity?",
       "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kwanzaa_Candles-Kinara.svg/330px-Kwanzaa_Candles-Kinara.svg.png",
-      "image_credit": {
-        "author": "Nesnad",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Kwanzaa_Candles-Kinara.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Kwanzaa",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Oh_Yeah%3F_(album)",
       "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-12-30-995f09ab",
-      "fact": "December 30 is observed as The sixth of the Twelve Days of Christmas (Western Christianity).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adoration_assisi.jpg/330px-Adoration_assisi.jpg",
-      "image_credit": {
-        "author": "Giotto",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Adoration_assisi.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Twelve_Days_of_Christmas",
-      "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -284,7 +278,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Basque_Country.svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Basque_nationalism",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -448,7 +442,7 @@
       "year": 2000,
       "year_display": "2000",
       "category": "events",
-      "title": "A series of bombings occurred around Metro Manila in the Philippines, killing 22 people and…",
+      "title": "Rizal Day bombings: A series of bombs explode in various places in Metro Manila, Philippines…",
       "summary": "Rizal Day bombings: A series of bombs explode in various places in Metro Manila, Philippines within a period of a few hours, killing 22 and injuring about a hundred.",
       "image_url": null,
       "image_credit": null,
@@ -819,7 +813,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Police_of_Finland.svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -1911,8 +1905,8 @@
       "year": 1702,
       "year_display": "1702",
       "category": "events",
-      "title": "Queen Anne's War: James Moore, the British colonial governor of Carolina, abandoned a siege…",
-      "summary": "Queen Anne's War: James Moore, the British colonial governor of Carolina, abandoned a siege against St. Augustine in Spanish Florida and retreated to Charles Town in disgrace.",
+      "title": "Queen Anne's War: James Moore, Governor of the Province of Carolina, abandons the Siege of St.…",
+      "summary": "Queen Anne's War: James Moore, Governor of the Province of Carolina, abandons the Siege of St. Augustine.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/QueenAnnesWarBefore.svg/330px-QueenAnnesWarBefore.svg.png",
       "image_credit": {
         "author": "User:Magicpiano",
@@ -1921,7 +1915,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:QueenAnnesWarBefore.svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Queen_Anne's_War",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -2003,8 +1997,8 @@
       "year": 1460,
       "year_display": "1460",
       "category": "events",
-      "title": "Wars of the Roses: At the Battle of Wakefield, Lancastrian forces destroyed the Yorkist army and…",
-      "summary": "Wars of the Roses: At the Battle of Wakefield, Lancastrian forces destroyed the Yorkist army and killed Richard of York at Sandal Magna in West Yorkshire, England.",
+      "title": "Wars of the Roses: A Lancastrian army defeats a Yorkist army in the Battle of Wakefield, in which…",
+      "summary": "Wars of the Roses: A Lancastrian army defeats a Yorkist army in the Battle of Wakefield, in which the 3rd Duke of York is killed.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Beheading_duke_somerset.jpg/330px-Beheading_duke_somerset.jpg",
       "image_credit": {
         "author": "Ghent master",
@@ -2013,7 +2007,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Beheading_duke_somerset.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Wars_of_the_Roses",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -2148,6 +2142,28 @@
       "extract": "Saint Anysia of Thessalonica (Greek: Άγία Άνυσία; died c. 304) was a Christian virgin and martyr of the 4th century. She was born of pious and affluent parents who \"raised her in Christian piety\". They died when Anysia was young, leaving her their wealth, which she distributed to the poor, choosing to live \"a strict life of fasting, vigil, and prayer\".\n\nAnysia's biography is related by Symeon the Metaphrast in a volume of his work published in 947; according to hagiographer Alban Butler, Anysia's story lacks historical confirmation. During the Diocletianic Persecution, Anysia was on her way to church, but was stopped while passing through the Cassandriote Gate by a soldier, who insisted that she tell him where she was going. In her fright, she made the sign of the cross on her forehead and when she admitted that she was a Christian, he began to force her to make sacrifices to the Roman gods. They struggled and he tried to remove her veil; she spit in his face in defiance. In anger, he killed her by running her through with his sword. The Christians buried her near the gate; when the persecution ended, they built a chapel over her grave.\n\nAnysia is venerated in the Eastern Orthodox Church in countries under Byzantine influence; her feast day is December 30."
     },
     {
+      "id": "12-30-0-78486d38",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Blessed Eugenia Ravasio",
+      "summary": "Christian feast day: Blessed Margherita Colonna",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg/330px-Paus_Johannes_Paulus_I_%28Bestanddeelnr_929-9074%29_%28cropped%29.jpg",
+      "image_credit": {
+        "author": "Anefo",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Paus_Johannes_Paulus_I_(Bestanddeelnr_929-9074)_(cropped).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Beatification",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 88,
+      "extract": "Beatification (from Latin beatus 'blessed' and facere 'to make') is an act by which the Catholic Church formally recognizes that a deceased member of the faithful is believed to have entered Heaven and is capable of interceding on behalf of individuals who pray in their name, permitting a restricted, local form of public veneration.\n\nUnlike canonization, which most Catholic theologians hold to be a final and infallible act of the papal magisterium, beatification is generally regarded as a fallible and provisional judgment, and the veneration it permits is confined to a particular diocese, country, or religious institute rather than extended to the universal Church.\n\nBeati is the plural form, referring to those who have undergone the process of beatification; they possess the title of \"Blessed\" (abbreviation \"Bl.\") before their names and are often referred to in English as \"a Blessed\" or, plurally, \"Blesseds\"."
+    },
+    {
       "id": "12-30-0-d7d2b363",
       "year": 0,
       "year_display": "",
@@ -2256,28 +2272,6 @@
       ],
       "popularity": 4,
       "extract": "Raoul, founder of Vaucelles Abbey or Saint Raoul (died c.1151) is a saint of the Catholic Church who founded the famous monastery of Vaucelles in France. Raoul was an English Benedictine monk who became a follower of St. Bernard of Clairvaux (who founded the Cistercian order)."
-    },
-    {
-      "id": "12-30-0-bd0abbfc",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Rizal Day (Philippines)",
-      "summary": "Rizal Day (Philippines)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/119th_Rizal_Day_commemoration.jpg/330px-119th_Rizal_Day_commemoration.jpg",
-      "image_credit": {
-        "author": "Joseph Vidal",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:119th_Rizal_Day_commemoration.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Rizal_Day",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 30,
-      "extract": "Rizal Day (Spanish: Día de Rizal, Filipino: Araw ni Rizal) is a Philippine national holiday commemorating life and works of José Rizal, a national hero of the Philippines. It is celebrated every December 30, the anniversary of Rizal's 1896 execution at Bagumbayan (present-day Rizal Park) in Manila."
     },
     {
       "id": "12-30-0-6a026349",
