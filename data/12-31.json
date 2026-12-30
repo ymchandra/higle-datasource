@@ -1,17 +1,18 @@
 {
   "date": "12-31",
   "display_date": "December 31",
-  "last_updated": "2026-12-02T09:06:56Z",
+  "last_updated": "2026-12-30T04:48:22Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,94 +29,79 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-12-31-25a5bea1",
-      "fact": "On December 31, 1790: Efimeris, the oldest Greek newspaper of which issues have survived till today, is published for the first time.",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ephemeris_1790.png/330px-Ephemeris_1790.png",
+      "id": "dyk-12-31-18211595",
+      "fact": "...that Moonlight Special Micromouse used an 1895 algorithm as the basis for efficiently exploring a completely unknown contest maze?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Moonlight_Special_Micromouse_Body_Design_%281978%29.jpg/330px-Moonlight_Special_Micromouse_Body_Design_%281978%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Unknown authorUnknown author",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ephemeris_1790.png"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Efimeris",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-31-8d264049",
-      "fact": "On December 31, 2020: The World Health Organization issues its first emergency use validation for a COVID-19 vaccine.",
-      "tag": "Science",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Corona_vaccination_mechanism.webm/330px--Corona_vaccination_mechanism.webm.jpg",
-      "image_credit": {
-        "author": "Lasse Folkersen og Ann-Louise Bergström",
+        "author": "Pacific Northwest National Laboratory Photography",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Corona_vaccination_mechanism.webm"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Moonlight_Special_Micromouse_Body_Design_(1978).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/COVID-19_vaccine",
+      "source_url": "https://en.wikipedia.org/wiki/Moonlight_Special_Micromouse",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-31-4ef54ee9",
-      "fact": "On December 31, 2011: NASA succeeds in putting the first of two Gravity Recovery and Interior Laboratory satellites in orbit around the Moon.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/330px-NASA_seal.svg.png",
-      "image_credit": {
-        "author": "The original uploader was Vargklo at English Wikipedia.",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:NASA_seal.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/NASA",
+      "id": "dyk-12-31-622f3092",
+      "fact": "...that Thandolwenkosi Ngwenya scored in seven consecutive South African Premiership matches, equalling the record for the league?",
+      "tag": "Sports",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Thandolwenkosi_Ngwenya",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-12-31-54ea61dc",
-      "fact": "On December 31, 2004: The official opening of Taipei 101, the tallest skyscraper at that time in the world, standing at a height of 509 metres (1,670 ft).",
-      "tag": "Oddities",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Taipei_101_logo.svg/330px-Taipei_101_logo.svg.png",
-      "image_credit": {
-        "author": "Taipei Financial Center Corporation",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Taipei_101_logo.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Taipei_101",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-12-31-8f186dce",
-      "fact": "On December 31, 1999: The first President of Russia, Boris Yeltsin, resigns from office, leaving Prime Minister Vladimir Putin as the acting President and successor.",
+      "id": "dyk-12-31-2d8b18a7",
+      "fact": "...that almost all computer models of thunderstorms use the same one of the five Arakawa grids?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Arakawa_grids_A_to_E.svg/330px-Arakawa_grids_A_to_E.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Kremlin.ru",
+        "author": "LaminarHurricane",
         "license": "CC BY 4.0",
         "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Arakawa_grids_A_to_E.svg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+      "source_url": "https://en.wikipedia.org/wiki/Arakawa_grids",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-31-57fa8089",
+      "fact": "...that an immigrant councillor in Vermont opposed non-citizen voting by calling voting rights \"the only aspect that will push them to become citizen[s]\"?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Ali_Dieng",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-12-31-681ca810",
+      "fact": "that, by blowing up Joe Hardy's girlfriend in the first paragraph of Dead on Target, the new Hardy Boys series showed that it was \"no more kid stuff\"?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Dead_on_Target_(The_Hardy_Boys)",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -168,7 +154,7 @@
       "category": "events",
       "title": "The World Health Organization issues its first emergency use validation for a COVID-19 vaccine",
       "summary": "The World Health Organization issues its first emergency use validation for a COVID-19 vaccine.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Corona_vaccination_mechanism.webm/330px--Corona_vaccination_mechanism.webm.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Corona_vaccination_mechanism.webm/330px-Corona_vaccination_mechanism.webm.jpg",
       "image_credit": {
         "author": "Lasse Folkersen og Ann-Louise Bergström",
         "license": "CC BY-SA 4.0",
@@ -369,29 +355,6 @@
       "extract": "Per Oscar Heinrich Oscarsson (28 January 1927 – 31 December 2010) was a Swedish actor. He is best known for his role in the 1966 film Hunger, which earned him a Cannes Film Festival Award for Best Actor."
     },
     {
-      "id": "12-31-2009-038621bc",
-      "year": 2009,
-      "year_display": "2009",
-      "category": "deaths",
-      "title": "Cahal Daly",
-      "summary": "Cahal Daly, Irish cardinal and philosopher, Archbishop of Armagh (born 1917)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Coat_of_arms_of_Cahal_Brendan_Daly.svg/330px-Coat_of_arms_of_Cahal_Brendan_Daly.svg.png",
-      "image_credit": {
-        "author": "Own work",
-        "license": "CC BY-SA 2.5",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Cahal_Brendan_Daly.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Cahal_Daly",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 29,
-      "extract": "Cahal Brendan Daly KGCHS (born Charles Brendan Daly, 1 October 1917 – 31 December 2009) was a Roman Catholic cardinal, theologian and writer from County Antrim.\n\nDaly served as the Catholic Primate of All Ireland and Archbishop of Armagh from late 1990 to 1996, the oldest man to take up this role for nearly 200 years. He was later created a Cardinal-Priest of S. Patrizio by Pope John Paul II in the consistory of 28 June 1991."
-    },
-    {
       "id": "12-31-2009-5b2181f0",
       "year": 2009,
       "year_display": "2009",
@@ -521,12 +484,12 @@
       "category": "events",
       "title": "Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's…",
       "summary": "The first President of Russia, Boris Yeltsin, resigns from office, leaving Prime Minister Vladimir Putin as the acting President and successor.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg",
       "image_credit": {
         "author": "Kremlin.ru",
         "license": "CC BY 4.0",
         "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(3x4_cropped;_Rule_of_thirds).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
       "is_featured": false,
@@ -598,7 +561,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Eurozone_map_2026.svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -749,7 +712,7 @@
       "year": 1986,
       "year_display": "1986",
       "category": "events",
-      "title": "Three disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing…",
+      "title": "Disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more…",
       "summary": "Three disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more than 90 people and injuring 140 others, making it the second-deadliest hotel fire in American history.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dupont_Plaza_Fire_USCG.jpg/330px-Dupont_Plaza_Fire_USCG.jpg",
       "image_credit": {
@@ -818,22 +781,17 @@
       "year": 1981,
       "year_display": "1981",
       "category": "events",
-      "title": "A coup d'état in Ghana removes President Hilla Limann's PNP government and replaces it with the…",
+      "title": "Ghanaian president Hilla Limann and his government were overthrown and replaced by a military…",
       "summary": "A coup d'état in Ghana removes President Hilla Limann's PNP government and replaces it with the Provisional National Defence Council led by Flight lieutenant Jerry Rawlings.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ghana_CIA_map_PL.png/330px-Ghana_CIA_map_PL.png",
-      "image_credit": {
-        "author": "Central Intelligence Agency",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Ghana_CIA_map_PL.png"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/1981_Ghanaian_coup_d'%C3%A9tat",
-      "is_featured": false,
+      "image_url": null,
+      "image_credit": null,
+      "source_url": "https://en.wikipedia.org/wiki/Hilla_Limann",
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
       ],
-      "popularity": 15,
+      "popularity": 50,
       "extract": "The 1981 Ghanaian coup d'état was a successful government takeover in Ghana led by Air Force Flight Lieutenant Jerry Rawlings, overthrowing the administration of President Hilla Limann and establishing the Provisional National Defence Council (PNDC), with Jerry Rawlings assuming leadership of the country. The second of two coups to be orchestrated by Jerry Rawlings (the first taking place in 1979), the 1981 coup d'état was motivated by Rawling's dissatisfaction with the management of the country under the Limann administration, as Ghana's economic situation, plagued by spiraling foreign debt and hyperinflation, continued to deteriorate without any real promised political change. Thus, on December 31, 1981, Jerry Rawlings intervened once again in a leftist-backed coup, replacing the government with the PNDC and seeking to transform the country into a Marxist state.\n\nIn the initial first years of the 11 year-long PNDC regime, Ghana underwent a communist experiment as workers councils were established and the country turned to the Soviet Union for support. These efforts were soon abandoned however, with Rawlings making a U-turn and backtracking on his past policies by pursuing liberal economic policies, such as: devaluing the nation's currency, privatizing state enterprises, and doing western-backed Economic Recovery Programs (ERPs) and Structural Adjustment Programs (SAPs)."
     },
     {
@@ -1032,29 +990,6 @@
       ],
       "popularity": 77,
       "extract": "The Federation of Rhodesia and Nyasaland, also known as the Central African Federation (CAF), was a colonial federation that consisted of three southern African territories: the self-governing British colony of Southern Rhodesia and the British protectorates of Northern Rhodesia and Nyasaland. It existed between 1953 and 1963. Rhodesia and Nyasaland bordered Angola (Portuguese province), Bechuanaland (British protectorate), Congo-Léopoldville (Belgian colony before 1960), Mozambique (Portuguese province), South Africa, South West Africa (South African mandate) and Tanganyika (British mandate before 1961).\n\nThe Federation was established on 1 August 1953, with a Governor-General as the Queen's representative at the centre. The constitutional status of the three territories – a self-governing Colony and two Protectorates – was not affected, though certain enactments applied to the Federation as a whole as if it were part of Her Majesty's dominions and a Colony. A novel feature was the African Affairs Board, set up to safeguard the interests of Africans and endowed with statutory powers for that purpose, particularly in regard to discriminatory legislation. The economic advantages to the Federation were never seriously called into question, and the causes of the Federation's failure were purely political: the strong and growing opposition of the African inhabitants."
-    },
-    {
-      "id": "12-31-1961-f3f123ed",
-      "year": 1961,
-      "year_display": "1961",
-      "category": "events",
-      "title": "RTÉ, Ireland's state broadcaster, launches its first national television service",
-      "summary": "RTÉ, Ireland's state broadcaster, launches its first national television service.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/RT%C3%89_logo_%282014%29.svg/330px-RT%C3%89_logo_%282014%29.svg.png",
-      "image_credit": {
-        "author": "™/®Raidió Teilifís Éireann",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:RT%C3%89_logo_(2014).svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/RT%C3%89",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 74,
-      "extract": "Raidió Teilifís Éireann (Irish for 'Radio [and] Television of Ireland'; RTÉ) is an Irish public service broadcaster and news website. It produces and broadcasts programmes on television, radio and online. The radio service began on 1 January 1926, and regular television broadcasts began on 31 December 1961, making RTÉ one of the oldest continuously operating public service broadcasters in the world. It is headquartered in the Donnybrook district of Dublin, with additional news offices and studios across Ireland.\n\nRTÉ is a statutory body, overseen by a board appointed by the Irish government, with general management in the hands of a committee of senior managers – currently an interim leadership team – headed by the director general. RTÉ is regulated by Coimisiún na Meán (lit. 'Media Commission'). It is financed by the television licence fee and through advertising, with some of its services funded solely by advertising, while others are funded solely by the licence fee.\n\nThe current network consists of four main television channels (RTÉ One, RTÉ2, RTÉ KIDSjr and RTÉ News) and four FM radio stations (RTÉ Radio 1, RTÉ 2fm, RTÉ Lyric FM and RTÉ Raidió na Gaeltachta). RTÉ also has a number of digital radio services; RTÉ Gold is its only online station with a full schedule."
     },
     {
       "id": "12-31-1959-93a10640",
@@ -1861,7 +1796,7 @@
       "year_display": "1759",
       "category": "events",
       "title": "Arthur Guinness signed a 9,000-year lease at £45 per annum to the St. James's Gate Brewery in…",
-      "summary": "Arthur Guinness signed a 9,000-year lease at £45 per annum to the St. James's Gate Brewery in Dublin and began brewing Guinness.",
+      "summary": "Arthur Guinness signed a 9,000-year lease at £45 per annum to the St. James's Gate Brewery in Dublin to begin brewing a stout, Guinness.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Arthur_Guinness.jpg/330px-Arthur_Guinness.jpg",
       "image_credit": {
         "author": "User Morrison1917 on en.wikipedia",
@@ -1877,29 +1812,6 @@
       ],
       "popularity": 78,
       "extract": "Arthur Guinness (c. 24 September 1725 – 23 January 1803) was an Irish brewer, entrepreneur, and philanthropist. The inventor of Guinness stout, he founded the Guinness Brewery at St. James's Gate in 1759.\n\nGuinness was born in Clonoughlis, Celbridge, County Kildare, in 1725. His father was employed by Arthur Price, a bishop of the Church of Ireland. Guinness himself was later employed by Price, and upon his death in 1752, both he and his father were bequeathed funds from Price's will. Guinness then worked at his stepmother's public house before founding a brewery in Leixlip. In 1759, during a financial crisis that created an abundance of affordable property, Guinness moved to Dublin and purchased an abandoned brewery from the Rainsford family. It was originally an ale brewery, but Guinness began producing porter in 1778, and by 1799, production of ale ceased with the popularity of his darker beer.\n\nOutside of his brewery, Guinness was socially and politically active. A devout Protestant, he founded the first Sunday school in Dublin in 1786 and frequently argued for his fellow gentry to set a strong moral example. He was largely supportive of Catholic rights in Ireland but opposed the Irish Rebellion of 1798."
-    },
-    {
-      "id": "12-31-1757-88564e4d",
-      "year": 1757,
-      "year_display": "1757",
-      "category": "events",
-      "title": "Empress Elizabeth I of Russia issues her ukase incorporating Königsberg into Russia",
-      "summary": "Empress Elizabeth I of Russia issues her ukase incorporating Königsberg into Russia.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Elizabeth_of_Russia_by_V.Eriksen.jpg/330px-Elizabeth_of_Russia_by_V.Eriksen.jpg",
-      "image_credit": {
-        "author": "Vigilius Eriksen",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_of_Russia_by_V.Eriksen.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Elizabeth_of_Russia",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 90,
-      "extract": "Elizabeth or Elizaveta Petrovna (Russian: Елизаве́та Петро́вна; 29 December [O.S. 18 December] 1709 – 5 January 1762 [O.S. 25 December 1761]) was Empress of Russia from 1741 until her death in 1762. She is notable among Russian monarchs for her decision not to execute a single person during her reign, her numerous construction projects, and her strong opposition to Prussian policies. She was the last person on the agnatic line of the Romanovs as her nephew ascended, thus creating the house of Holstein-Gottorp-Romanov.\n\nThe second-eldest daughter of Tsar Peter the Great (r. 1682–1725), Elizabeth lived through the confused successions of her father's descendants following her half-brother Alexei's death in 1718. The throne first passed to her mother Catherine I of Russia (r. 1725–1727), then to her nephew Peter II, who died in 1730 and was succeeded by Elizabeth's first cousin Anna (r. 1730–1740). After the brief rule of Anna's infant great-nephew, Ivan VI, Elizabeth seized the throne with the military's support and declared her own nephew, the future Peter III, her heir.\n\nDuring her reign Elizabeth continued the policies of her father. Her domestic policies allowed the nobles to gain dominance in local government while shortening their terms of service to the state."
     },
     {
       "id": "12-31-1738-f2e17bdf",
@@ -2068,7 +1980,7 @@
       "year_display": "1501",
       "category": "events",
       "title": "The First Battle of Cannanore commences, seeing the first use of the naval line of…",
-      "summary": "The First Battle of Cannanore commences, seeing the first use of the naval line of battle.[citation needed]",
+      "summary": "The First Battle of Cannanore commences, seeing the first use of the naval line of battle.[citation needed ]",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Batalha_de_Cananor_%E2%80%93_Hist%C3%B3ria_de_Portugal%2C_Popular_e_Ilustrada.jpg/330px-Batalha_de_Cananor_%E2%80%93_Hist%C3%B3ria_de_Portugal%2C_Popular_e_Ilustrada.jpg",
       "image_credit": {
         "author": "Roque Gameiro",
@@ -2160,7 +2072,7 @@
       "year_display": "1225",
       "category": "events",
       "title": "The Lý dynasty of Vietnam ends after 216 years by the enthronement of the boy emperor Trần Thái…",
-      "summary": "The Lý dynasty of Vietnam ends after 216 years by the enthronement of the boy emperor Trần Thái Tông, husband of the last Lý monarch, Lý Chiêu Hoàng, starting the Trần dynasty.[citation needed]",
+      "summary": "The Lý dynasty of Vietnam ends after 216 years by the enthronement of the boy emperor Trần Thái Tông, husband of the last Lý monarch, Lý Chiêu Hoàng, starting the Trần dynasty.[citation needed ]",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Vietnam_%281009-1225%29.png/330px-Vietnam_%281009-1225%29.png",
       "image_credit": {
         "author": "Night Lantern",
@@ -2230,12 +2142,12 @@
       "category": "events",
       "title": "Byzantine general Belisarius completes the conquest of Sicily, defeating the Gothic garrison of…",
       "summary": "Byzantine general Belisarius completes the conquest of Sicily, defeating the Gothic garrison of Palermo (Panormos), and ending his consulship for the year.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Red_Eastern_Roman_Empire_565_CE.svg/330px-Red_Eastern_Roman_Empire_565_CE.svg.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Eastern_Roman_Empire_565_CE.svg/330px-Eastern_Roman_Empire_565_CE.svg.png",
       "image_credit": {
-        "author": "PortosPL31",
+        "author": "Mnohohrishnyi",
         "license": "CC0",
         "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Red_Eastern_Roman_Empire_565_CE.svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Eastern_Roman_Empire_565_CE.svg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Byzantine_Empire",
       "is_featured": false,
@@ -2245,6 +2157,28 @@
       ],
       "popularity": 98,
       "extract": "The Byzantine Empire, also known as the Eastern Roman Empire, was the continuation of the Eastern part of the Roman Empire centred on Constantinople during late antiquity and the Middle Ages. Having survived the fall of the Western Roman Empire in the 5th century AD, it endured until the fall of Constantinople to the Ottoman Empire in 1453. The term 'Byzantine Empire' was coined only after its demise; its citizens used the term 'Roman Empire' and called themselves 'Romans'.\n\nDuring the early centuries of the Roman Empire, the western provinces were Latinised, but the eastern parts kept their Hellenistic culture. Constantine I (r. 324–337) legalised Christianity and founded the new Eastern capital of Constantinople. Theodosius I (r. 379–395) made Christianity the state religion and Greek gradually replaced Latin for official use. The empire adopted a defensive strategy and, throughout its remaining history, experienced recurring cycles of decline and recovery.\n\nThe Byzantine Empire reached its greatest extent under the reign of Justinian I (r. 527–565), who briefly reconquered much of Italy and the western Mediterranean coast. Around 541, the empire was hit by a plague, and prolonged wars with Persia placed fiscal and military strain on the empire, contributing to political and strategic challenges in the decades that followed."
+    },
+    {
+      "id": "12-31-0-80aafde2",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Catherine Labouré",
+      "summary": "Christian feast day: Catherine Labouré",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Catherine_Laboure.jpg",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Catherine_Laboure.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Catherine_Labour%C3%A9",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 69,
+      "extract": "Catherine Labouré, DC (2 May 1806 – 31 December 1876) was a French member of the Daughters of Charity of Saint Vincent de Paul and a Marian visionary. She is believed to have relayed the request from the Blessed Virgin Mary to create the Miraculous Medal, now worn by millions of people around the world. Labouré spent forty years caring for the aged and infirm and is called the patroness of seniors."
     },
     {
       "id": "12-31-0-e1bc8916",
@@ -2267,6 +2201,50 @@
       ],
       "popularity": 4,
       "extract": "December 31 in Eastern Orthodox liturgical calendars is a feast day and a day of commemoration of saints and martyrs. Although some Orthodox churches use the Revised Julian Calendar and others use the traditional Julian calendar, the fixed commemorations for their respective December 31 are broadly the same, no matter which calendar is used."
+    },
+    {
+      "id": "12-31-0-e826fd0c",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: John Francis Regis",
+      "summary": "Christian feast day: John Francis Regis",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/San_Juan_Francisco_de_Regis.jpg/330px-San_Juan_Francisco_de_Regis.jpg",
+      "image_credit": {
+        "author": "Michel Ange Houasse",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:San_Juan_Francisco_de_Regis.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/John_Francis_Regis",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 40,
+      "extract": "John Francis Regis, SJ, commonly known Saint Regis (French: Jean-François Régis; 31 January 1597 – 31 December 1640), was a French Jesuit priest who was canonized in 1737. A tireless preacher and social reformer, Regis is best known for his work with at-risk women and orphans."
+    },
+    {
+      "id": "12-31-0-10cd89f6",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Melania the Younger",
+      "summary": "Christian feast day: Melania the Younger",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Melania_the_Younger%2C_nun_of_Rome_%28Menologion_of_Basil_II%29.jpg/330px-Melania_the_Younger%2C_nun_of_Rome_%28Menologion_of_Basil_II%29.jpg",
+      "image_credit": {
+        "author": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators[1]: Pantoleon with…",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Melania_the_Younger,_nun_of_Rome_(Menologion_of_Basil_II).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Melania_the_Younger",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 37,
+      "extract": "Melania the Younger (c. 383 – 31 December 439) is a Christian saint, Desert Mother, and ascetic who lived during the reign of Emperor Honorius, son of Theodosius I. She is the paternal granddaughter of Melania the Elder.\n\nThe Feast of Melania the Younger is held on 31 December (the Julian calendar's 31 December falls on 13 January on the Gregorian calendar)."
     },
     {
       "id": "12-31-0-c51de241",
