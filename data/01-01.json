@@ -1,17 +1,18 @@
 {
   "date": "01-01",
   "display_date": "January 1",
-  "last_updated": "2026-12-02T08:30:05Z",
+  "last_updated": "2026-12-31T04:53:46Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,94 +29,79 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-01-01-72b64e3a",
-      "fact": "On January 1, 1847: The world's first \"Mercy\" Hospital is founded in Pittsburgh, United States, by a group of Sisters of Mercy from Ireland; the name will go on to grace over 30 major hospitals throughout the world.",
-      "tag": "Oddities",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/UPMCMercy2014a.jpg/330px-UPMCMercy2014a.jpg",
-      "image_credit": {
-        "author": "Crazypaco",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:UPMCMercy2014a.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/UPMC_Mercy",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-01-01-11c64afe",
-      "fact": "On January 1, 1982: Peruvian Javier Pérez de Cuéllar becomes the first Latin American to hold the title of Secretary-General of the United Nations.",
+      "id": "dyk-01-01-5016fa63",
+      "fact": "...that the sinking of U-352 resulted in the first foreign prisoners of war being taken onto American soil since the War of 1812?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Javier_P%C3%A9rez_de_Cu%C3%A9llar_%281982%29.jpg/330px-Javier_P%C3%A9rez_de_Cu%C3%A9llar_%281982%29.jpg",
-      "image_credit": {
-        "author": "Rob Bogaerts for Anefo",
-        "license": "CC BY-SA 3.0 nl",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Javier_P%C3%A9rez_de_Cu%C3%A9llar_(1982).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Javier_P%C3%A9rez_de_Cu%C3%A9llar",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Sinking_of_U-352",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-01-01-429521fe",
-      "fact": "On January 1, 1947: The Canadian Citizenship Act 1946 comes into effect, converting British subjects into Canadian citizens. Prime Minister William Lyon Mackenzie King becomes the first Canadian citizen.",
+      "id": "dyk-01-01-03d29e45",
+      "fact": "...that a 19th-century cookbook by Bipradas Mukhopadhyay included two versions of cheesecake, neither containing cheese?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/330px-Centre_Block_-_Parliament_Hill.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%BE%E0%A6%B8_%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF%E0%A6%BC.jpg/330px-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%BE%E0%A6%B8_%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF%E0%A6%BC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Saffron Blaze",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg"
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%BE%E0%A6%B8_%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF%E0%A6%BC.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Canadian_Citizenship_Act%2C_1946",
+      "source_url": "https://en.wikipedia.org/wiki/Bipradas_Mukhopadhyay",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-01-01-7ef2e011",
-      "fact": "On January 1, 1902: The first American college football bowl game, the Rose Bowl between Michigan and Stanford, is held in Pasadena, California.",
-      "tag": "Sports",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Q1_OSU_Fiesta_Bowl_2019.jpg/330px-Q1_OSU_Fiesta_Bowl_2019.jpg",
-      "image_credit": {
-        "author": "Blervis",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Q1_OSU_Fiesta_Bowl_2019.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Bowl_game",
+      "id": "dyk-01-01-2dc82fd2",
+      "fact": "...that a run on bananas at the retail chain Walmart was believed to have been caused by a promotional deal involving Fire Emblem: Fortune's Weave?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Fire_Emblem:_Fortune's_Weave",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-01-01-70471d1b",
-      "fact": "On January 1, 1739: Bouvet Island in the South Atlantic Ocean, the most remote island in the world, was discovered by French explorer Jean-Baptiste Charles Bouvet de Lozier.",
-      "tag": "Science",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bouvet_Island_on_the_globe_%28Antarctica_centered%29.svg/330px-Bouvet_Island_on_the_globe_%28Antarctica_centered%29.svg.png",
+      "id": "dyk-01-01-a7ad8d4d",
+      "fact": "...that Mike Cobb continued to play in the NFL despite his lung being removed?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mike_Cobb_Detroit_Free_Press_1976.jpg/330px-Mike_Cobb_Detroit_Free_Press_1976.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "TUBS",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Bouvet_Island_on_the_globe_(Antarctica_centered).svg"
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Mike_Cobb_Detroit_Free_Press_1976.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Bouvet_Island",
+      "source_url": "https://en.wikipedia.org/wiki/Mike_Cobb",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-01-01-3bcbb851",
+      "fact": "...that the endangered Mewahang language is viewed positively by some speakers, but by others as a \"men-eater language\"?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Mewahang_language",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -700,7 +686,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5_(%E0%B9%92%E0%B9%95%E0%B9%90%E0%B9%94-%E0%B9%90%E0%B9%95-%E0%B9%93%E0%B9%90).pdf"
       },
       "source_url": "https://en.wikipedia.org/wiki/L%C3%A8se-majest%C3%A9_in_Thailand",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -1462,8 +1448,8 @@
       "year": 1892,
       "year_display": "1892",
       "category": "events",
-      "title": "The immigration station on Ellis Island (pictured) in New York Harbor opened, and would process…",
-      "summary": "The immigration station on Ellis Island (pictured) in New York Harbor opened, and would process almost 12 million immigrants to the United States over the course of its existence.",
+      "title": "The immigration station on Ellis Island in New York Harbor opened, and would process almost 12…",
+      "summary": "The immigration station on Ellis Island in New York Harbor opened, and would process almost 12 million immigrants to the United States over the course of its existence.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aerial_view_of_Ellis_Island%2C_Jersey_City%2C_New_Jersey_LCCN2011635626_-_cropped_balance.jpg/330px-Aerial_view_of_Ellis_Island%2C_Jersey_City%2C_New_Jersey_LCCN2011635626_-_cropped_balance.jpg",
       "image_credit": {
         "author": "Carol M. Highsmith",
@@ -1472,7 +1458,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ellis_Island,_Jersey_City,_New_Jersey_LCCN2011635626_-_cropped_balance.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Ellis_Island",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -1510,13 +1496,8 @@
       "category": "births",
       "title": "Sampurnanand",
       "summary": "Sampurnanand, Indian educator and politician, 3rd Governor of Rajasthan (died 1969)",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Chief_Minister_of_Uttar_Pradesh%2C_Shri_Swarupanand.jpg",
-      "image_credit": {
-        "author": "Unknown authorUnknown author",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Chief_Minister_of_Uttar_Pradesh,_Shri_Swarupanand.jpg"
-      },
+      "image_url": null,
+      "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/Sampurnanand",
       "is_featured": false,
       "providers": [
@@ -2014,7 +1995,7 @@
       "year": 1725,
       "year_display": "1725",
       "category": "events",
-      "title": "J. S. Bach led the first performance of his chorale cantata Jesu, nun sei gepreiset, which…",
+      "title": "J. S. Bach led the first performance of his chorale cantata Jesu, nun sei gepreiset, BWV 41, which…",
       "summary": "J. S. Bach leads the first performance of his chorale cantata Jesu, nun sei gepreiset, BWV 41, which features the trumpet fanfares from the beginning also in the end.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Johann_Sebastian_Bach.jpg/330px-Johann_Sebastian_Bach.jpg",
       "image_credit": {
@@ -2237,6 +2218,28 @@
       "extract": "Fabius Claudius Gordianus Fulgentius, also known as Fulgentius of Ruspe (462 or 467 – 1 January 527 or 533), was a North African Christian prelate who served as Bishop of Ruspe in what is now Tunisia, during the 5th and 6th century. He is venerated as a saint."
     },
     {
+      "id": "01-01-0-4789461d",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Giuseppe Maria Tomasi",
+      "summary": "Christian feast day: Giuseppe Maria Tomasi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Cardinale_Giuseppe_Maria_Tomasi.jpg/330px-Cardinale_Giuseppe_Maria_Tomasi.jpg",
+      "image_credit": {
+        "author": "Vincenzo Milione",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Cardinale_Giuseppe_Maria_Tomasi.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Giuseppe_Maria_Tomasi",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 24,
+      "extract": "Joseph Mary Tomasi (Italian: Giuseppe Maria Tomasi di Lampedusa; 12 September 1649 – 1 January 1713), also known as the \"Saint Duke\", was an Italian Catholic priest, scholar, reformer and cardinal as well as a member of the princely Tomasi family. His scholarship was a significant source of the reforms in the liturgy of the Catholic Church during the 20th century. He was a member of the Theatines.\n\nTomasi was beatified by Pope Pius VII in 1803, and canonized by Pope John Paul II in 1986."
+    },
+    {
       "id": "01-01-0-114ad35a",
       "year": 0,
       "year_display": "",
@@ -2257,6 +2260,28 @@
       ],
       "popularity": 26,
       "extract": "The World Day of Peace is an annual celebration by the Catholic Church, dedicated to universal peace, held on 1 January, the Solemnity of Mary, Mother of God. Pope Paul VI established it in 1967, being inspired by the encyclical Pacem in Terris of Pope John XXIII and with reference to his own encyclical Populorum Progressio. The day was first observed on 1 January 1968.\n\nWorld Day of Peace often has been an occasion on which the Popes made magisterial declarations of social doctrine. Pope Paul VI and Pope John Paul II made important declarations on the Day in each year of their pontificates regarding the United Nations, human rights, women's rights, labor unions, economic development, the right to life, international diplomacy, peace in the Holy Land (including Israel and Palestine), globalization, and terrorism.\n\nIn England and Wales, \"Peace Sunday\" is traditionally observed on the Second Sunday of Ordinary Time, which is the Sunday occurring between 14 and 20 January, inclusive. The British branch of the Pax Christi movement prepares suggested material for it annually."
+    },
+    {
+      "id": "01-01-0-0b2eb96c",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Zygmunt Gorazdowski",
+      "summary": "Christian feast day: Zygmunt Gorazdowski",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Zygmunt_Gorazdowski_%281845-1920%29.jpg",
+      "image_credit": {
+        "author": "op unknown",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Zygmunt_Gorazdowski_(1845-1920).jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Zygmunt_Gorazdowski",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 22,
+      "extract": "Zygmunt Gorazdowski (1 November 1845 – 1 January 1920) was a Polish Roman Catholic priest and the founder of the Sisters of Saint Joseph. Gorazdowski suffered from tuberculosis during his childhood which impeded his studies for the priesthood and which required him to take time off in order to recover before he could be ordained. Once he was ordained he served in various parishes while setting up homes for orphans and single mothers as well as hospices and other establishments for a range of people; he was a prolific writer of catechism and other religious notes for the benefit of his flock.\n\nThe cause for his canonization opened on 1 June 1989 and he became titled as a Servant of God at the onset of the cause; the confirmation of his model life of heroic virtue allowed for him to be titled as Venerable while Pope John Paul II beatified him on his visit to Ukraine on 26 June 2001. Pope Benedict XVI later canonized him as a saint on 23 October 2005 in Saint Peter's Square."
     },
     {
       "id": "01-01-0-64215945",
@@ -2281,48 +2306,26 @@
       "extract": "The Japanese New Year (正月, Shōgatsu) is an annual festival that takes place in Japan. Since 1873, the official Japanese New Year has been celebrated according to the Gregorian calendar, on January 1 of each year, New Year's Day (元日, Ganjitsu).\n\nPrior to 1872, traditional events of the Japanese New Year were celebrated on the first day of the year on the modern Tenpō calendar, the last official lunisolar calendar."
     },
     {
-      "id": "01-01-0-60144f4a",
+      "id": "01-01-0-40c32d9b",
       "year": 0,
       "year_display": "",
       "category": "holidays",
-      "title": "Polar Bear Swim Day",
-      "summary": "Polar Bear Swim Day",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Polar_Bear_Plunge_in_the_water.jpg/330px-Polar_Bear_Plunge_in_the_water.jpg",
+      "title": "Solemnity of Mary, Mother of God (Public holiday in Vatican City)",
+      "summary": "Solemnity of Mary, Mother of God (Public holiday in Vatican City)",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Prayer_Mother_Mary.jpg/330px-Prayer_Mother_Mary.jpg",
       "image_credit": {
-        "author": "eagle102.net",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Polar_Bear_Plunge_in_the_water.jpg"
+        "author": "Preost at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Prayer_Mother_Mary.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Polar_bear_plunge",
+      "source_url": "https://en.wikipedia.org/wiki/Solemnity_of_Mary%2C_Mother_of_God",
       "is_featured": false,
       "providers": [
         "wikimedia"
       ],
-      "popularity": 28,
-      "extract": "A polar bear plunge is an event held during the winter where participants enter a body of water despite the low temperature. In the United States, polar bear plunges are usually held to raise money for a charitable organization. In Canada, polar bear swims are usually held on New Year's Day to celebrate the new year."
-    },
-    {
-      "id": "01-01-0-c2a0550f",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Public Domain Day (multiple countries)",
-      "summary": "Public Domain Day (multiple countries)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_PDD_2027.svg/330px-Logo_PDD_2027.svg.png",
-      "image_credit": {
-        "author": "Cienkamila (talk · contribs); slightly edited by JrandWP (talk · contribs)",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Logo_PDD_2027.svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Public_Domain_Day",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 53,
-      "extract": "Public Domain Day (PDD) is an observance of when copyrights expire and works enter into the public domain. This legal transition of copyright works into the public domain usually happens every year on January 1 based on the individual copyright laws of each country.\n\nThe observance of a \"Public Domain Day\" was initially informal; the earliest known mention was in 2004 by Wallace McLean (a Canadian public domain activist), with support for the idea echoed by Lawrence Lessig. Several websites list the authors whose works are entering the public domain each January 1. There are activities in countries around the world by various organizations all under the banner Public Domain Day."
+      "popularity": 46,
+      "extract": "The Solemnity of Mary, the Holy Mother of God is a feast day of the Blessed Virgin Mary under the aspect of her motherhood of Jesus Christ, whom she had circumcised on the eighth day after his birth in accordance with Levitical Law. Christians see him as the Lord and Son of God.\n\nIt is celebrated since 1969 by the Roman Rite of the Catholic Church on 1 January, the Octave (8th) day of Christmastide, which previously commemorated the Circumcision and Holy Name of Jesus. This solemnity is a Holy Day of Obligation, by virtue of being the Christmas Octave celebration, in areas that have not abrogated it. Given that the Solemnity of Mary, Mother of God falls on New Year's Day, the Watchnight Mass remains a popular tradition that starts in the late hours of the previous day and continues into the early morning. The Eastern Orthodox Church,, along with Christians of Byzantine, West Syriac, and East Syriac Rites celebrate Mary as the Mother of God on 26 December (also known as the Synaxis of the Theotokos), while the Coptic Church (an Oriental Orthodox church) does so on 16 January.\n\nTraditional Catholics, the Lutheran Church and the Anglican Communion, observe the Feast of the Circumcision of Christ and the Holy Name of Jesus on 1 January."
     },
     {
       "id": "01-01-0-c9d56485",
@@ -2367,28 +2370,6 @@
       ],
       "popularity": 85,
       "extract": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day. It was created by activist Maulana Karenga based on Karenga's research of African harvest festival traditions from various parts of West, East, and Southeast Africa. Kwanzaa was first celebrated in 1966. A 2009 estimate placed the number of Americans who celebrate Kwanzaa between 500,000 and 2,000,000."
-    },
-    {
-      "id": "01-01-0-f78d10e7",
-      "year": 0,
-      "year_display": "",
-      "category": "holidays",
-      "title": "Triumph of the Revolution (Cuba)",
-      "summary": "Triumph of the Revolution (Cuba)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Habana_entrance_Fidel_and_Huber_Matos.jpg/330px-Habana_entrance_Fidel_and_Huber_Matos.jpg",
-      "image_credit": {
-        "author": "Unknown authorUnknown author",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Habana_entrance_Fidel_and_Huber_Matos.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Triumph_of_the_Revolution",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 41,
-      "extract": "The Triumph of the Revolution is the historical term for the flight of Fulgencio Batista on January 1, 1959, and the capture of Havana by the 26 July Movement on January 8.\n\nThe flight of Batista from Cuba is marked by an official holiday on January 1."
     }
   ]
 }
