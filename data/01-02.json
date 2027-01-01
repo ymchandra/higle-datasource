@@ -1,17 +1,18 @@
 {
   "date": "01-02",
   "display_date": "January 2",
-  "last_updated": "2026-12-02T08:30:13Z",
+  "last_updated": "2027-01-01T05:12:59Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,92 +29,79 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-01-02-198a960b",
-      "fact": "January 2 is observed as The first day of Blacks and Whites' Carnival, celebrated until January 7 (Colombia).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Pasto_20060106_001.jpg/330px-Pasto_20060106_001.jpg",
-      "image_credit": {
-        "author": null,
-        "license": "CC BY-SA 3.0",
-        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Pasto_20060106_001.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Blacks_and_Whites'_Carnival",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-01-02-01d291e0",
-      "fact": "On January 2, 1981: One of the largest investigations by a British police force ends when serial killer Peter Sutcliffe, the \"Yorkshire Ripper\", is arrested in Sheffield, South Yorkshire.",
-      "tag": "Oddities",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/330px-Flag_of_the_United_Kingdom_%281-2%29.svg.png",
-      "image_credit": {
-        "author": "Original: Acts of Union 1800 Vector: Zscout370",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(1-2).svg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/United_Kingdom",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-01-02-c0c9fdf5",
-      "fact": "On January 2, 1949: Luis Muñoz Marín is inaugurated as the first democratically elected Governor of Puerto Rico.",
+      "id": "dyk-01-02-6626ad8a",
+      "fact": "...that the Guaranty Building, once praised for its \"wealth of ornamentation\", later had its lobby compared to the set of a horror movie?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/President_Eisenhower_and_Governor_Luis_Mu%C3%B1oz_Mar%C3%ADn_in_San_Juan%2C_Puerto_Rico_%281960%29_%28cropped%29.png/330px-President_Eisenhower_and_Governor_Luis_Mu%C3%B1oz_Mar%C3%ADn_in_San_Juan%2C_Puerto_Rico_%281960%29_%28cropped%29.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Guaranty_%28Prudential%29_Building%2C_Church_Street_and_Pearl_Street%2C_Buffalo%2C_NY_-_52674539907.jpg/330px-Guaranty_%28Prudential%29_Building%2C_Church_Street_and_Pearl_Street%2C_Buffalo%2C_NY_-_52674539907.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Trikosko, Marion S.",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:President_Eisenhower_and_Governor_Luis_Mu%C3%B1oz_Mar%C3%ADn_in_San_Juan,_Puerto_Rico_(1960)_(cropped).png"
+        "author": "w_lemay",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Guaranty_(Prudential)_Building,_Church_Street_and_Pearl_Street,_Buffalo,_NY_-_52674539907.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Luis_Mu%C3%B1oz_Mar%C3%ADn",
+      "source_url": "https://en.wikipedia.org/wiki/Guaranty_Building_(Buffalo,_New_York)",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-01-02-ce4362e5",
-      "fact": "On January 2, 1818: The British Institution of Civil Engineers is founded by a group of six engineers; Thomas Telford would later become its first president.",
+      "id": "dyk-01-02-32631aba",
+      "fact": "...that the Greek Constitution of 1952 included provisions giving women the right to vote and hold office?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Institution_of_Civil_Engineers.svg/330px-Institution_of_Civil_Engineers.svg.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/1952_Greek_Constitution.png/330px-1952_Greek_Constitution.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Institution of Civil Engineers",
+        "author": "Greek government",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Institution_of_Civil_Engineers.svg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:1952_Greek_Constitution.png"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Institution_of_Civil_Engineers",
+      "source_url": "https://en.wikipedia.org/wiki/Greek_Constitution_of_1952",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-01-02-6f953d2a",
-      "fact": "January 2 is observed as The ninth of the Twelve Days of Christmas (Western Christianity).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adoration_assisi.jpg/330px-Adoration_assisi.jpg",
-      "image_credit": {
-        "author": "Giotto",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Adoration_assisi.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Twelve_Days_of_Christmas",
+      "id": "dyk-01-02-6116b98b",
+      "fact": "...that Brett Ratcliffe named three beetle species after the dragons of Daenerys Targaryen?",
+      "tag": "Science",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Brett_Ratcliffe",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-01-02-1460a93d",
+      "fact": "...that according to The Private Diary of Pope Francis, the pope saw the Devil after defending a bishop accused of covering up sexual abuse?",
+      "tag": "History Trivia",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/The_Private_Diary_of_Pope_Francis",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-01-02-aac1a1e5",
+      "fact": "...that Elizaveta Levkovich's research into tick-borne encephalitis virus lost researchers not just to the disease, but also to the Gulag?",
+      "tag": "Science",
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Elizaveta_Levkovich",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -142,28 +130,6 @@
       "extract": "On 2 January 2024, a runway collision occurred at Haneda Airport in Tokyo, Japan, involving an Airbus A350, operating as Japan Airlines Flight 516, and a De Havilland Canada Dash 8 operated by the Japan Coast Guard (JA722A). Flight 516 was a scheduled domestic passenger flight from New Chitose Airport near Sapporo, Japan, to Haneda Airport. The Coast Guard plane was scheduled to deliver relief supplies a day after the 2024 Noto earthquake.\n\nAs Japan Airlines Flight 516 was landing, it collided with the Coast Guard aircraft, immediately igniting fires that destroyed both aircraft. Five of the six crew on board the Dash 8 died in the collision, leaving only the captain alive. Everyone on board the A350 survived. Investigations have determined that Japan Airlines Flight 516 was given landing clearance, while the Coast Guard aircraft did not have permission to be on the runway.\n\nThe accident marked the first hull-loss accident involving Japan Airlines since Flight 123 in 1985, and also the first hull-loss accident of an Airbus A350 since its introduction in January 2015."
     },
     {
-      "id": "01-02-2024-cc002c54",
-      "year": 2024,
-      "year_display": "2024",
-      "category": "events",
-      "title": "While landing at Haneda Airport, Japan Airlines Flight 516 collided with a De Havilland Canada…",
-      "summary": "While landing at Haneda Airport, Japan Airlines Flight 516 collided with a De Havilland Canada Dash 8 which killed five people in total.",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/All_haneda.jpg/330px-All_haneda.jpg",
-      "image_credit": {
-        "author": "ブルーノ・プラス",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:All_haneda.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Haneda_Airport",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 88,
-      "extract": "Haneda Airport (羽田空港, Haneda Kūkō; IATA: HND, ICAO: RJTT), officially Tokyo International Airport (東京国際空港, Tōkyō kokusai Kūkō) and sometimes abbreviated to Tokyo-Haneda, is a Japanese international airport, the busier of the two serving the Greater Tokyo Area, the other being Narita International Airport (NRT). It serves as the primary domestic base of Japan's two largest airlines, Japan Airlines (Terminal 1) and All Nippon Airways (Terminal 2), as well as RegionalPlus Wings Corp. (Air Do and Solaseed Air), Skymark Airlines, and StarFlyer. It is located in Ōta, Tokyo, 15 kilometers (9.3 mi) south of Tokyo Station. The facility covers 1,522 hectares (3,761 acres) of land.\n\nHaneda previously carried the IATA airport code TYO, which is now used by airline reservation systems and travel agencies within the Greater Tokyo Area, and was the primary international airport serving Tokyo until 1978; from 1978 to 2010, Haneda handled almost all domestic flights to and from Tokyo as well as \"scheduled charter\" flights to a small number of major cities in East and Southeast Asia, while Narita handled the vast majority of international flights from further locations. In 2010, a dedicated international terminal, currently Terminal 3, was opened at Haneda in conjunction with the completion of a fourth runway, allowing long-haul flights to operate during nighttime."
-    },
-    {
       "id": "01-02-2022-f49f524e",
       "year": 2022,
       "year_display": "2022",
@@ -182,6 +148,28 @@
       "providers": [
         "wikimedia",
         "muffinlabs"
+      ],
+      "popularity": 70,
+      "extract": "The 2022 Kazakh unrest, also known as January Events, Bloody January, or the January Tragedy, was a series of mass protests and civil unrest that began in Kazakhstan on 2 January 2022 after a sudden sharp increase in liquefied petroleum gas prices following the lifting of a government-enforced price cap on 1 January. The protests began peacefully in the oil-producing city of Zhanaozen and quickly spread to other cities in the country, especially the nation's largest city, Almaty, which saw its demonstrations turn into violent riots, fueled by rising dissatisfaction with the government and widespread poverty. During the week-long violent unrest and crackdowns, 227 people were killed and over 9,900 were arrested, according to Kazakh officials.\n\nGrowing discontent with the government and former president Nursultan Nazarbayev, who remained the chairman of the Security Council of Kazakhstan, also influenced larger demonstrations. According to the government's version of events, organised criminal groups hijacked peaceful protests as an attempt at a coup d’état. Kazakhstan's Prosecutor General Berik Asylov stated in January 2023 that suspected organisers of the disturbances included high-ranking officials and members of organised crime groups. As there were no unified opposition groups against the Kazakh government, the unrest appeared to be assembled directly by citizens."
+    },
+    {
+      "id": "01-02-2022-3377dea0",
+      "year": 2022,
+      "year_display": "2022",
+      "category": "events",
+      "title": "Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum…",
+      "summary": "Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum gas, leading to 238 deaths and thousands of injuries across the country in the ensuing days.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg/330px-%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg",
+      "image_credit": {
+        "author": "Kalabaha1969",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/2022_Kazakh_unrest",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
       ],
       "popularity": 70,
       "extract": "The 2022 Kazakh unrest, also known as January Events, Bloody January, or the January Tragedy, was a series of mass protests and civil unrest that began in Kazakhstan on 2 January 2022 after a sudden sharp increase in liquefied petroleum gas prices following the lifting of a government-enforced price cap on 1 January. The protests began peacefully in the oil-producing city of Zhanaozen and quickly spread to other cities in the country, especially the nation's largest city, Almaty, which saw its demonstrations turn into violent riots, fueled by rising dissatisfaction with the government and widespread poverty. During the week-long violent unrest and crackdowns, 227 people were killed and over 9,900 were arrested, according to Kazakh officials.\n\nGrowing discontent with the government and former president Nursultan Nazarbayev, who remained the chairman of the Security Council of Kazakhstan, also influenced larger demonstrations. According to the government's version of events, organised criminal groups hijacked peaceful protests as an attempt at a coup d’état. Kazakhstan's Prosecutor General Berik Asylov stated in January 2023 that suspected organisers of the disturbances included high-ranking officials and members of organised crime groups. As there were no unified opposition groups against the Kazakh government, the unrest appeared to be assembled directly by citizens."
@@ -208,23 +196,6 @@
       ],
       "popularity": 66,
       "extract": "Thomas Spencer Monson (August 21, 1927 – January 2, 2018) was an American religious leader, author, and the 16th president of the Church of Jesus Christ of Latter-day Saints (LDS Church). As president, he was considered by adherents of the religion to be a prophet, seer, and revelator. Monson's early career was as a manager at the Deseret News, a Utah newspaper owned by the LDS Church. He spent most of his life engaged in various church leadership positions and public service.\n\nMonson was ordained an LDS apostle at age 36, served in the First Presidency under three church presidents, and was the President of the Quorum of the Twelve Apostles from March 12, 1995, until he became President of the Church on February 3, 2008. He succeeded Gordon B. Hinckley as church president.\n\nMonson received four honorary doctorate degrees, as well as Scouting America's Silver Buffalo and the World Organization of the Scout Movement's Bronze Wolf—the highest awards in each organization. He was a member of the National Executive Board of Scouting America, the organization's governing body."
-    },
-    {
-      "id": "01-02-2016-c49b6894",
-      "year": 2016,
-      "year_display": "2016",
-      "category": "events",
-      "title": "Nimr al-Nimr, a prominent Shia cleric in Saudi Arabia, was executed by the Saudi government along…",
-      "summary": "Nimr al-Nimr, a prominent Shia cleric in Saudi Arabia, was executed by the Saudi government along with 46 other people.",
-      "image_url": null,
-      "image_credit": null,
-      "source_url": "https://en.wikipedia.org/wiki/Nimr_al-Nimr",
-      "is_featured": false,
-      "providers": [
-        "wikimedia"
-      ],
-      "popularity": 63,
-      "extract": "Ayatollah Sheikh Nimr Baqir al-Nimr (21 June 1959 – 2 January 2016), commonly referred to as Sheikh Nimr, was a Saudi Shia sheikh from Al-Awamiyah in Saudi Arabia's Eastern Province. His arrest and execution were widely condemned by various governments and human rights organizations.\n\nHe was popular among youth and critical of the Saudi Arabian government, advocating for free elections in Saudi Arabia. In 2006, al-Nimr was arrested by Saudi authorities, during which he claimed to have been beaten by the Mabahith, a Saudi secret police agency. In 2009, he criticized Saudi authorities and suggested that if the rights of Saudi Shia were not respected, the Eastern Province should secede. In response, Saudi authorities arrested al-Nimr along with 35 others. During the 2011–12 Saudi Arabian protests, al-Nimr urged protestors to resist police bullets with \"the roar of the word\" rather than violence. The Guardian described al-Nimr as having \"taken the lead in [the] uprising.\"\n\nOn 8 July 2012, Saudi police shot al-Nimr in the leg and arrested him in what police described as an \"exchange of gunfire.\" During the protests against al-Nimr's arrest, police fired into a crowd of thousands, killing two men, Akbar al-Shakhouri and Mohamed al-Felfel. Following his arrest, al-Nimr began a hunger strike and was allegedly tortured."
     },
     {
       "id": "01-02-2016-b1a94bc9",
@@ -365,29 +336,6 @@
       ],
       "popularity": 86,
       "extract": "The Sri Lankan civil war was fought from 1983 to 2009. Beginning on 23 July 1983, it was an intermittent insurgency against the government by the Liberation Tigers of Tamil Eelam (LTTE, also known as the Tamil Tigers) led by Velupillai Prabhakaran. The LTTE fought to create an independent Tamil state called Tamil Eelam in the north-east of the island in response to continuous discrimination and violent persecution against Sri Lankan Tamils by the predominantly Sinhalese government of Sri Lanka.\n\nViolent persecution erupted in the form of the 1956, 1958, 1977, 1981 and 1983 anti-Tamil pogroms, as well as the 1981 burning of the Jaffna Public Library. These were carried out by the majority Sinhalese mobs, often with state support, in the years following Sri Lanka's independence from the British Empire in 1948. Shortly after gaining independence, Sinhalese was recognised as the sole official language of the nation. After a 26-year military campaign, the Sri Lankan military defeated the Tamil Tigers in May 2009, bringing the civil war to an end.\n\nUp to 70,000 had been killed by 2007. Immediately following the end of war, on 20 May 2009, the UN estimated a total of 80,000–100,000 deaths."
-    },
-    {
-      "id": "01-02-2007-84901e33",
-      "year": 2007,
-      "year_display": "2007",
-      "category": "deaths",
-      "title": "Teddy Kollek",
-      "summary": "Teddy Kollek, Hungarian-Israeli politician, Mayor of Jerusalem (born 1911)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Teddy_Kollek_%28cropped%29.jpg/330px-Teddy_Kollek_%28cropped%29.jpg",
-      "image_credit": {
-        "author": "Government Press Office (Harnik Nati) Derivative work: Carnby",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Teddy_Kollek_(cropped).jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Teddy_Kollek",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 53,
-      "extract": "Theodor \"Teddy\" Kollek (Hebrew: טדי קולק‎; 27 May 1911 – 2 January 2007) was an Israeli politician who served as the mayor of Jerusalem from 1965 to 1993."
     },
     {
       "id": "01-02-2004-6bc2b68d",
@@ -765,6 +713,28 @@
       "extract": "The 1971 Ibrox disaster, also known as the Second Ibrox Disaster, was a crush among the crowd at an Old Firm football game (Rangers v Celtic), which led to 66 deaths and more than 200 injuries. It happened on 2 January 1971 on an exit stairway at Ibrox Park (now Ibrox Stadium) in Glasgow, Scotland. It was the worst football disaster in Britain until the Hillsborough disaster in Sheffield, England, in 1989.\n\nThe stadium's owner, Rangers FC, was later ruled to be at fault in a sheriff's judgement on one of the deaths. Rangers did not dispute this ruling and was sued for damages in 60 other cases brought by relatives of the dead."
     },
     {
+      "id": "01-02-1967-4347db7b",
+      "year": 1967,
+      "year_display": "1967",
+      "category": "events",
+      "title": "Ronald Reagan began his career in government when he was sworn in as the 33rd governor of California",
+      "summary": "Ronald Reagan began his career in government when he was sworn in as the 33rd governor of California.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/330px-Official_Portrait_of_President_Reagan_1981.jpg",
+      "image_credit": {
+        "author": "Michael Evans",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 99,
+      "extract": "Ronald Wilson Reagan (February 6, 1911 – June 5, 2004) was an American politician and actor who was the 40th president of the United States from 1981 to 1989. A member of the Republican Party, he became an important figure in the American conservative movement. The period encompassing his presidency is known as the Reagan era.\n\nBorn in Tampico, Illinois, Reagan graduated from Eureka College in 1932 and was hired the next year as a sports broadcaster in Iowa. In 1937, he moved to California where he became a well-known film actor. During his acting career, Reagan was president of the Screen Actors Guild twice from 1947 to 1952 and from 1959 to 1960. In the 1950s, he hosted General Electric Theater and worked as a motivational speaker for General Electric. During the 1964 presidential election, Reagan's \"A Time for Choosing\" speech launched his rise as a leading conservative figure. After being elected governor of California in 1966, he raised state taxes, turned the state budget deficit into a surplus, and implemented crackdowns on university protests. Following his loss to Gerald Ford in the 1976 Republican Party presidential primaries, Reagan won the Republican Party's nomination and then obtained a landslide victory over President Jimmy Carter in the 1980 presidential election."
+    },
+    {
       "id": "01-02-1967-5a8fce06",
       "year": 1967,
       "year_display": "1967",
@@ -785,14 +755,14 @@
         "muffinlabs"
       ],
       "popularity": 99,
-      "extract": "Ronald Wilson Reagan (February 6, 1911 – June 5, 2004) was an American politician and actor who served as the 40th president of the United States from 1981 to 1989. A member of the Republican Party, he became an important figure in the American conservative movement. The period encompassing his presidency is known as the Reagan era.\n\nBorn in Tampico, Illinois, Reagan graduated from Eureka College in 1932 and was hired the next year as a sports broadcaster in Iowa. In 1937, he moved to California where he became a well-known film actor. During his acting career, Reagan was president of the Screen Actors Guild twice from 1947 to 1952 and from 1959 to 1960. In the 1950s, he hosted General Electric Theater and worked as a motivational speaker for General Electric. During the 1964 presidential election, Reagan's \"A Time for Choosing\" speech launched his rise as a leading conservative figure. After being elected governor of California in 1966, he raised state taxes, turned the state budget deficit into a surplus, and implemented crackdowns on university protests. Following his loss to Gerald Ford in the 1976 Republican Party presidential primaries, Reagan won the Republican Party's nomination and then obtained a landslide victory over President Jimmy Carter in the 1980 presidential election."
+      "extract": "Ronald Wilson Reagan (February 6, 1911 – June 5, 2004) was an American politician and actor who was the 40th president of the United States from 1981 to 1989. A member of the Republican Party, he became an important figure in the American conservative movement. The period encompassing his presidency is known as the Reagan era.\n\nBorn in Tampico, Illinois, Reagan graduated from Eureka College in 1932 and was hired the next year as a sports broadcaster in Iowa. In 1937, he moved to California where he became a well-known film actor. During his acting career, Reagan was president of the Screen Actors Guild twice from 1947 to 1952 and from 1959 to 1960. In the 1950s, he hosted General Electric Theater and worked as a motivational speaker for General Electric. During the 1964 presidential election, Reagan's \"A Time for Choosing\" speech launched his rise as a leading conservative figure. After being elected governor of California in 1966, he raised state taxes, turned the state budget deficit into a surplus, and implemented crackdowns on university protests. Following his loss to Gerald Ford in the 1976 Republican Party presidential primaries, Reagan won the Republican Party's nomination and then obtained a landslide victory over President Jimmy Carter in the 1980 presidential election."
     },
     {
       "id": "01-02-1963-6ebc804b",
       "year": 1963,
       "year_display": "1963",
       "category": "events",
-      "title": "Vietnam War: The Viet Cong won its first major victory at the Battle of Ap Bac",
+      "title": "Vietnam War: The Viet Cong won its first major victory at the Battle of Ấp Bắc",
       "summary": "Vietnam War: The Viet Cong wins its first major victory, at the Battle of Ap Bac.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg/330px-U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg",
       "image_credit": {
@@ -838,8 +808,8 @@
       "year": 1959,
       "year_display": "1959",
       "category": "events",
-      "title": "The Soviet Luna 1, the first spacecraft to reach the vicinity of the Moon, was launched by a…",
-      "summary": "The Soviet Luna 1, the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome.",
+      "title": "Luna 1 (replica pictured), the first spacecraft to reach the vicinity of the Moon, was launched by…",
+      "summary": "Luna 1 (replica pictured), the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome in the Soviet Union.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg/330px-RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg",
       "image_credit": {
         "author": "RIAN_archive_510848_Interplanetary_station_Luna_1.jpg: Alexander Mokletsov / Александр Моклецов derivative work…",
@@ -1035,8 +1005,8 @@
       "year": 1944,
       "year_display": "1944",
       "category": "events",
-      "title": "World War II: United States and Australian forces successfully landed in Papua New Guinea in an…",
-      "summary": "World War II: United States and Australian forces successfully landed in Papua New Guinea in an attempt to cut off a Japanese retreat.",
+      "title": "World War II: American and Australian forces successfully landed at Saidor in the Territory of New…",
+      "summary": "World War II: American and Australian forces successfully landed at Saidor in the Territory of New Guinea in an attempt to cut off a Japanese retreat.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg",
       "image_credit": {
         "author": "Richard Opitz",
@@ -1197,12 +1167,12 @@
       "category": "deaths",
       "title": "Roman Dmowski",
       "summary": "Roman Dmowski, Polish politician, Polish Minister of Foreign Affairs (born 1864)",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Roman_Dmowski_in_color.jpg/330px-Roman_Dmowski_in_color.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Roman_Dmowski_LOC_3c35372u.jpg/330px-Roman_Dmowski_LOC_3c35372u.jpg",
       "image_credit": {
-        "author": "Photo: Harris & Ewingcolor: Oldphotosincolor",
+        "author": "Harris & Ewing",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Roman_Dmowski_in_color.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Roman_Dmowski_LOC_3c35372u.jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/Roman_Dmowski",
       "is_featured": false,
@@ -1731,21 +1701,21 @@
       "year": 1860,
       "year_display": "1860",
       "category": "events",
-      "title": "French mathematician Urbain Le Verrier (pictured) announced the putative discovery of the planet…",
-      "summary": "French mathematician Urbain Le Verrier (pictured) announced the putative discovery of the planet Vulcan at a meeting at the French Academy of Sciences in Paris.",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Le_Verrier_colored.jpg",
+      "title": "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of…",
+      "summary": "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Planet-Vulcan_1846_003790.jpg/330px-Planet-Vulcan_1846_003790.jpg",
       "image_credit": {
-        "author": "Unknown authorUnknown author",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Le_Verrier_colored.jpg"
+        "author": "Lith. of E. Jones & G.W. Newman",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Planet-Vulcan_1846_003790.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Urbain_Le_Verrier",
+      "source_url": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)",
       "is_featured": false,
       "providers": [
         "wikimedia"
       ],
-      "popularity": 62,
+      "popularity": 70,
       "extract": "Urbain Jean Joseph Le Verrier (11 March 1811 – 23 September 1877) was a French astronomer and celestial mechanician. and is best known for predicting the existence and position of Neptune using only mathematics.\n\nThe calculations were made to explain discrepancies with Uranus's orbit and the laws of Johannes Kepler and Isaac Newton. Le Verrier sent the coordinates to Johann Gottfried Galle in Berlin, asking him to verify. Galle found Neptune the same night he received Le Verrier's letter, within 1° of the predicted position.\n\nThe discovery of Neptune is widely regarded as a dramatic validation of celestial mechanics, and is one of the most remarkable moments of 19th-century science."
     },
     {
@@ -2234,6 +2204,28 @@
       ],
       "popularity": 80,
       "extract": "Basil of Caesarea, also called Saint Basil the Great (330 – 1 or 2 January 379), was an early Christian prelate. He served as Bishop of Caesarea Mazaca in Cappadocia from 370 until his death in 379. He was an influential theologian who supported the Nicene Creed and opposed heresies within the early Christian church such as Arianism and Apollinarianism.\n\nIn addition to his work as a theologian, Basil's most enduring legacy was the creation of the Basileias, which has been believed to be one of the earliest forms of a Christian hospital for the poor. Basil established guidelines for monastic life which focus on community life, liturgical prayer, and manual labor. Together with Pachomius, he is remembered as a father of communal monasticism in Eastern Christianity. He is considered a saint by the traditions of both Eastern and Western Christianity.\n\nBasil, together with his brother Gregory of Nyssa and his friend Gregory of Nazianzus, are collectively referred to as the Cappadocian Fathers. The Eastern Orthodox Church and Eastern Catholic Churches have given him, together with Gregory of Nazianzus and John Chrysostom, the title of Great Hierarch. Along with them and Athanasius of Alexandria he is also regarded as one of the four Great Greek Church Fathers and is recognized as a Doctor of the Church in the Roman Catholic Church."
+    },
+    {
+      "id": "01-02-0-6740bd59",
+      "year": 0,
+      "year_display": "",
+      "category": "holidays",
+      "title": "Christian feast day: Blessed Guillaume Repin",
+      "summary": "Christian feast day: Blessed Guillaume Repin",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Guillaume_Repin.jpg",
+      "image_credit": {
+        "author": "Jean Clamens",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Guillaume_Repin.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Guillaume_Repin",
+      "is_featured": false,
+      "providers": [
+        "wikimedia"
+      ],
+      "popularity": 7,
+      "extract": "Guillaume Repin (26 August 1709 – 2 January 1794) was a French priest and martyr. He was beatified on 19 February 1984 by Pope John Paul II."
     },
     {
       "id": "01-02-0-a1bbaade",
