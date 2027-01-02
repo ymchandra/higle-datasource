@@ -1,17 +1,18 @@
 {
   "date": "01-03",
   "display_date": "January 3",
-  "last_updated": "2027-01-01T11:03:40Z",
+  "last_updated": "2027-01-02T04:43:10Z",
   "sources_used": [
     "wikimedia",
-    "muffinlabs"
+    "muffinlabs",
+    "wikimedia_dyk"
   ],
   "license": {
     "name": "CC BY-SA 4.0",
     "spdx": "CC-BY-SA-4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
+  "attribution": "Text from English Wikipedia (https://en.wikipedia.org) by Wikipedia contributors, retrieved via the Wikimedia On This Day API; licensed under CC BY-SA 4.0. Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US. 'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0. Compiled and adapted by the Higle datasource project (https://github.com/ymchandra/higle-datasource); changes were made. Not endorsed by the Wikimedia Foundation. Images are linked, not included; each image keeps its own licence (see image_credit). Popularity scores are derived from Wikimedia Pageviews and Wikidata (CC0) statistics; extract fields are Wikipedia article text (CC BY-SA 4.0).",
   "sources": [
     {
       "id": "wikimedia",
@@ -28,92 +29,97 @@
       "license": "CC BY-SA 3.0 US",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
       "attribution": "Text from Wikipedia contributors via the Muffin Labs history API (https://history.muffinlabs.com); licensed under CC BY-SA 3.0 US."
+    },
+    {
+      "id": "wikimedia_dyk",
+      "name": "Wikimedia Featured Feed (Did you know)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "'Did you know' hooks from English Wikipedia (https://en.wikipedia.org/wiki/Wikipedia:Did_you_know) by Wikipedia contributors, retrieved via the Wikimedia featured feed; licensed under CC BY-SA 4.0."
     }
   ],
   "modifications": "Entries were selected, normalised (HTML removed, years parsed, headline titles shortened to about 100 characters with an ellipsis), merged and de-duplicated across sources, ranked, capped per day and category, and sorted. Summaries keep the source wording. did_you_know facts are either Wikipedia \"Did you know\" hooks (text only, reformatted) or one-sentence rewordings of existing entries (prefixed with the date, possibly shortened). Image links are unmodified Wikimedia URLs. popularity is a 0-100 score computed from the linked article's average monthly Wikipedia pageviews over the last 3 complete months (Wikimedia pageview dumps and Pageviews API) and its number of Wikipedia language editions (Wikidata sitelinks), ranked against all articles in the dataset. extract is the opening of the linked English Wikipedia article (Wikipedia TextExtracts API), shortened to complete sentences (at most three paragraphs or 1400 characters), for every item that links to an article.",
   "notice_url": "https://github.com/ymchandra/higle-datasource/blob/main/ATTRIBUTION.md",
   "did_you_know": [
     {
-      "id": "dyk-01-03-190b816c",
-      "fact": "On January 3, 2026: The United States conducts airstrikes across northern Venezuela, including the capital Caracas and captures Venezuelan president Nicolás Maduro and first lady Cilia Flores.",
+      "id": "dyk-01-03-15c39098",
+      "fact": "...that Haru Kazashiro became one half of the Princess Tag Team Champions at age 18?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/330px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E9%A2%A8%E5%9F%8E%E3%83%8F%E3%83%AB2026_%28cropped%29.jpg/330px-%E9%A2%A8%E5%9F%8E%E3%83%8F%E3%83%AB2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Vector file created by Dbenbenn, Zscout370, Jacobolus, Indolences, and Technion.",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg"
+        "author": "Yoccy441",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:%E9%A2%A8%E5%9F%8E%E3%83%8F%E3%83%AB2026_(cropped).jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/United_States",
+      "source_url": "https://en.wikipedia.org/wiki/Haru_Kazashiro",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-01-03-420b8d04",
-      "fact": "On January 3, 2019: Chang'e 4 makes the first soft landing on the far side of the Moon, deploying the Yutu-2 lunar rover.",
-      "tag": "Space",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/ChangE-4_-_PCAM.png/330px-ChangE-4_-_PCAM.png",
-      "image_credit": {
-        "author": "CSNA/Siyu Zhang/Kevin M. Gill",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:ChangE-4_-_PCAM.png"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Chang'e_4",
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ]
-    },
-    {
-      "id": "dyk-01-03-0a35d9c4",
-      "fact": "On January 3, 1953: Frances P. Bolton and her son, Oliver from Ohio, become the first mother and son to serve simultaneously in the U.S. Congress.",
+      "id": "dyk-01-03-87a8b3df",
+      "fact": "...that the history of Paraguay has seen the country at war with every one of its neighbors?",
       "tag": "History Trivia",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Frances_P._Bolton_1940-3_seated.jpg/330px-Frances_P._Bolton_1940-3_seated.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Atlas_Van_der_Hagen-KW1049B13_091-PARAQVARIA_Vulgo_PARAGUAY%2C_Cum_adjacentibus.jpeg/330px-Atlas_Van_der_Hagen-KW1049B13_091-PARAQVARIA_Vulgo_PARAGUAY%2C_Cum_adjacentibus.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Harris-Ewing collection",
+        "author": "Joan Blaeu",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Frances_P._Bolton_1940-3_seated.jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B13_091-PARAQVARIA_Vulgo_PARAGUAY,_Cum_adjacentibus.jpeg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Frances_P._Bolton",
+      "source_url": "https://en.wikipedia.org/wiki/History_of_Paraguay",
       "providers": [
-        "wikimedia",
-        "muffinlabs"
+        "wikimedia_dyk"
       ]
     },
     {
-      "id": "dyk-01-03-a70d8e8c",
-      "fact": "January 3 is observed as The tenth of the Twelve Days of Christmas (Western Christianity).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adoration_assisi.jpg/330px-Adoration_assisi.jpg",
+      "id": "dyk-01-03-c4aafc45",
+      "fact": "...that a sanctuary in the Ligurian Sea has one of the highest densities of whales and dolphins in the Mediterranean?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Santuario_dei_cetacei.png/330px-Santuario_dei_cetacei.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": {
-        "author": "Giotto",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Adoration_assisi.jpg"
-      },
-      "source_url": "https://en.wikipedia.org/wiki/Twelve_Days_of_Christmas",
-      "providers": [
-        "wikimedia"
-      ]
-    },
-    {
-      "id": "dyk-01-03-5804d79e",
-      "fact": "January 3 is observed as Tamaseseri Festival (Hakozaki Shrine, Fukuoka, Japan).",
-      "tag": "Culture",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Hakozakigu01.jpg/330px-Hakozakigu01.jpg",
-      "image_credit": {
-        "author": "Pontafon",
+        "author": "Esculapio",
         "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Hakozakigu01.jpg"
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Santuario_dei_cetacei.png"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Hakozaki_Shrine",
+      "source_url": "https://en.wikipedia.org/wiki/Ligurian_Sea_Cetacean_Sanctuary",
       "providers": [
-        "wikimedia"
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-01-03-d7d8dae3",
+      "fact": "...that Bế Văn Đàn used his body to support a comrade's machine gun and instructed him to \"fire at will\"?",
+      "tag": "History Trivia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/B%E1%BA%BF_V%C4%83n_%C4%90%C3%A0n.jpg/330px-B%E1%BA%BF_V%C4%83n_%C4%90%C3%A0n.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:B%E1%BA%BF_V%C4%83n_%C4%90%C3%A0n.jpg"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Bế_Văn_Đàn",
+      "providers": [
+        "wikimedia_dyk"
+      ]
+    },
+    {
+      "id": "dyk-01-03-35f1c1ae",
+      "fact": "...that 81% of cases in the 1995 Kikwit Ebola outbreak were fatal, according to the Centers for Disease Control and Prevention?",
+      "tag": "Science",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/H%C3%B4pital_G%C3%A9n%C3%A9ral_de_Kikwit%2C_1995.png/330px-H%C3%B4pital_G%C3%A9n%C3%A9ral_de_Kikwit%2C_1995.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_credit": {
+        "author": "CDC",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_G%C3%A9n%C3%A9ral_de_Kikwit,_1995.png"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/1995_Kikwit_Ebola_outbreak",
+      "providers": [
+        "wikimedia_dyk"
       ]
     }
   ],
@@ -296,24 +302,6 @@
       ],
       "popularity": 48,
       "extract": "Herbert David Kelleher (March 12, 1931 – January 3, 2019) was an American billionaire airline businessman and lawyer. He was the co-founder, later CEO, and chairman emeritus of Southwest Airlines until his death in 2019."
-    },
-    {
-      "id": "01-03-2016-7a45a063",
-      "year": 2016,
-      "year_display": "2016",
-      "category": "events",
-      "title": "In response to the execution of Nimr al-Nimr, Iran ends its diplomatic relations with Saudi Arabia",
-      "summary": "In response to the execution of Nimr al-Nimr, Iran ends its diplomatic relations with Saudi Arabia.",
-      "image_url": null,
-      "image_credit": null,
-      "source_url": "https://en.wikipedia.org/wiki/Nimr_al-Nimr",
-      "is_featured": false,
-      "providers": [
-        "wikimedia",
-        "muffinlabs"
-      ],
-      "popularity": 63,
-      "extract": "Ayatollah Sheikh Nimr Baqir al-Nimr (21 June 1959 – 2 January 2016), commonly referred to as Sheikh Nimr, was a Saudi Shia sheikh from Al-Awamiyah in Saudi Arabia's Eastern Province. His arrest and execution were widely condemned by various governments and human rights organizations.\n\nHe was popular among youth and critical of the Saudi Arabian government, advocating for free elections in Saudi Arabia. In 2006, al-Nimr was arrested by Saudi authorities, during which he claimed to have been beaten by the Mabahith, a Saudi secret police agency. In 2009, he criticized Saudi authorities and suggested that if the rights of Saudi Shia were not respected, the Eastern Province should secede. In response, Saudi authorities arrested al-Nimr along with 35 others. During the 2011–12 Saudi Arabian protests, al-Nimr urged protestors to resist police bullets with \"the roar of the word\" rather than violence. The Guardian described al-Nimr as having \"taken the lead in [the] uprising.\"\n\nOn 8 July 2012, Saudi police shot al-Nimr in the leg and arrested him in what police described as an \"exchange of gunfire.\" During the protests against al-Nimr's arrest, police fired into a crowd of thousands, killing two men, Akbar al-Shakhouri and Mohamed al-Felfel. Following his arrest, al-Nimr began a hunger strike and was allegedly tortured."
     },
     {
       "id": "01-03-2016-1da0640f",
@@ -591,12 +579,12 @@
       "category": "events",
       "title": "In Moscow, Russia, George H. W. Bush and Boris Yeltsin sign the second Strategic Arms Reduction…",
       "summary": "In Moscow, Russia, George H. W. Bush and Boris Yeltsin sign the second Strategic Arms Reduction Treaty (START).",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/George_H._W._Bush_presidential_portrait_%28cropped%29_%282%29.jpg/330px-George_H._W._Bush_presidential_portrait_%28cropped%29_%282%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/George_H._W._Bush_presidential_portrait_%28cropped_5%29.jpg/330px-George_H._W._Bush_presidential_portrait_%28cropped_5%29.jpg",
       "image_credit": {
         "author": "David Valdez",
         "license": "Public domain",
         "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped)_(2).jpg"
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped_5).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/George_H._W._Bush",
       "is_featured": false,
@@ -630,8 +618,8 @@
       "year": 1990,
       "year_display": "1990",
       "category": "events",
-      "title": "United States invasion of Panama: Manuel Noriega, the deposed strongman of Panama, surrendered to…",
-      "summary": "United States invasion of Panama: Manuel Noriega, the deposed strongman of Panama, surrendered to American forces outside the apostolic nunciature in Panama City.",
+      "title": "United States invasion of Panama: Manuel Noriega (pictured), the deposed strongman of Panama…",
+      "summary": "United States invasion of Panama: Manuel Noriega (pictured), the deposed strongman of Panama, surrendered outside the apostolic nunciature in Panama City.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Operation_Just_Cause_b.jpg/330px-Operation_Just_Cause_b.jpg",
       "image_credit": {
         "author": "File:Operation Just Cause.png: LLs derivative work: Georgfotoart",
@@ -1307,8 +1295,13 @@
       "category": "births",
       "title": "Glen A. Larson",
       "summary": "Glen A. Larson, American director, producer, and screenwriter, created Battlestar Galactica (died 2014)",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/The_Four_Preps_1959.jpg/330px-The_Four_Preps_1959.jpg",
+      "image_credit": {
+        "author": "Columbia Pictures",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:The_Four_Preps_1959.jpg"
+      },
       "source_url": "https://en.wikipedia.org/wiki/Glen_A._Larson",
       "is_featured": false,
       "providers": [
@@ -1486,12 +1479,12 @@
       "category": "births",
       "title": "W. Michael Blumenthal",
       "summary": "W. Michael Blumenthal, American economist and politician, 64th United States Secretary of the Treasury",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Portrait_of_W._Michael_Blumenthal.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Portrait_of_W_Michael_Blumenthal_in_1977_%28cropped%29.png/330px-Portrait_of_W_Michael_Blumenthal_in_1977_%28cropped%29.png",
       "image_credit": {
-        "author": "United States Department of the Treasury",
-        "license": "Public domain",
-        "license_url": null,
-        "file_page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_W._Michael_Blumenthal.jpg"
+        "author": "GibleG",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_W_Michael_Blumenthal_in_1977_(cropped).png"
       },
       "source_url": "https://en.wikipedia.org/wiki/W._Michael_Blumenthal",
       "is_featured": false,
@@ -1525,8 +1518,8 @@
       "year": 1920,
       "year_display": "1920",
       "category": "events",
-      "title": "Over 640 are killed after a magnitude 6.4 earthquake strikes the Mexican states Puebla and Veracruz",
-      "summary": "Over 640 are killed after a magnitude 6.4 earthquake strikes the Mexican states Puebla and Veracruz.",
+      "title": "A magnitude 6.4 earthquake struck the Mexican states Puebla and Veracruz, killing mor than 640…",
+      "summary": "A magnitude 6.4 earthquake struck the Mexican states Puebla and Veracruz, killing mor than 640 people.",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Saltillo_Lafragua%2C_earthquake_1920_-_panoramio_%285%29.jpg/330px-Saltillo_Lafragua%2C_earthquake_1920_-_panoramio_%285%29.jpg",
       "image_credit": {
         "author": "cz354x",
@@ -1535,7 +1528,7 @@
         "file_page_url": "https://commons.wikimedia.org/wiki/File:Saltillo_Lafragua,_earthquake_1920_-_panoramio_(5).jpg"
       },
       "source_url": "https://en.wikipedia.org/wiki/1920_Xalapa_earthquake",
-      "is_featured": false,
+      "is_featured": true,
       "providers": [
         "wikimedia",
         "muffinlabs"
@@ -1588,6 +1581,29 @@
       ],
       "popularity": 20,
       "extract": "Roger Williams Straus Jr. (January 3, 1917 – May 25, 2004) was an American publisher who was co-founder and chairman of Farrar, Straus and Giroux, a New York book publishing company, and member of the Guggenheim family."
+    },
+    {
+      "id": "01-03-1913-b8a236ec",
+      "year": 1913,
+      "year_display": "1913",
+      "category": "events",
+      "title": "An Atlantic coast storm sets the lowest confirmed barometric pressure reading (955.0 mb (28.20…",
+      "summary": "An Atlantic coast storm sets the lowest confirmed barometric pressure reading (955.0 mb (28.20 inHg)) for a non-tropical system in the continental United States.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Atlantic_Coast_storm_1913-01-03.png/330px-Atlantic_Coast_storm_1913-01-03.png",
+      "image_credit": {
+        "author": "United States Weather Bureau",
+        "license": "Public domain",
+        "license_url": null,
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Coast_storm_1913-01-03.png"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/January_1913_Atlantic_coast_storm",
+      "is_featured": false,
+      "providers": [
+        "wikimedia",
+        "muffinlabs"
+      ],
+      "popularity": 6,
+      "extract": "The January 1913 Atlantic coast storm was a strong extratropical cyclone that affected the eastern coast of the United States on January 3, 1913. It resulted in heavy damage due to the high winds and produced record low pressure readings. The lowest confirmed barometric pressure reading, 955.0 mb (28.20 inHg), for a non-tropical system in the continental United States (CONUS) was recorded during this storm at Canton, New York. This broke the record low of this type set by the January 1886 Blizzard. The lowest pressure reading of this type was later equalled on March 7, 1932, at Block Island, Rhode Island. The next lowest record, 955.2 mb (28.21 inHg), was during the October 2010 North American storm complex on October 26, 2010, at Bigfork, Minnesota."
     },
     {
       "id": "01-03-1913-5c00030b",
@@ -1994,7 +2010,7 @@
         "license_url": null,
         "file_page_url": "https://commons.wikimedia.org/wiki/File:HMS_Clio_c1812.jpg"
       },
-      "source_url": "https://en.wikipedia.org/wiki/Reassertion_of_British_sovereignty_over_the_Falkland_Islands_(1833)",
+      "source_url": "https://en.wikipedia.org/wiki/British_Occupation_of_the_Falkland_Islands_(1833)",
       "is_featured": false,
       "providers": [
         "wikimedia",
@@ -2146,7 +2162,7 @@
       "image_url": null,
       "image_credit": null,
       "source_url": "https://en.wikipedia.org/wiki/Berlingske",
-      "is_featured": true,
+      "is_featured": false,
       "providers": [
         "wikimedia",
         "muffinlabs"
